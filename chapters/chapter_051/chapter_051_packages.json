@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 51,
+  "kural_range": [
+    501,
+    510
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 501,
+      "chapter_number": 51,
+      "chapter_name_tamil": "தெரிந்துதெளிதல்",
+      "chapter_name_english": "Selection and Confidence",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Four Secret Trials of the Royal Granary Keeper",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Before placing deep responsibility in someone's hands, test how steadily they uphold fairness, honesty with wealth, focus over temptation, and courage in moments of fear.",
+      "master_script": {
+        "hook_0_to_3s": "Four secret tests stand between an ordinary helper and a king's most trusted guardian.",
+        "story": "In old Thanjavur, Chief Minister Sembiyan needed one dependable keeper for the kingdom's emergency grain vault. Without announcing any exam, he quietly observed young apprentice Ilan across one busy week. Monday morning, Ilan returned an extra silver coin slipped into his wages. Wednesday noon, he left an uncounted tray of rubies untouched while tallying rice sacks. Friday evening, when festive drums and sweet stalls lured other guards away from their posts, Ilan stayed on duty. And when a sudden midnight storm flung sparks near the timber gate, Ilan stood firm with water buckets instead of bolting in panic. Having watched Ilan pass all four trials, Sembiyan handed him the heavy brass key.",
+        "kural_narration": {
+          "tamil_line1": "அறம்பொருள் இன்பம் உயிரச்சம் நான்கின்",
+          "tamil_line2": "திறந்தெரிந்து தேறப் படும்.",
+          "pronunciation_syllables": "A-ram-po-rul In-pam U-yi-rach-cham Naan-kin | Thi-ran-dhe-rin-dhu The-rap Pa-tum",
+          "iso_15919": "aṟamporuḷ iṉpam uyiraccam nāṉkiṉ / tiṟanterintu tēṟap paṭum.",
+          "recitation_cadence_note": "Measured, regal, confident tempo (~88 BPM). Articulate the four classical pillars cleanly across the opening line ('Aramporul · inpam · uyirachcham · naankin'), pause briefly after 'naankin', and deliver 'thirandherindhu therap patum' with steady, decisive authority."
+        },
+        "kid_friendly_meaning": "Opening Chapter Fifty-One on choosing trustworthy leaders and teammates, Thiruvalluvar names four real-world tests of character: doing what is right, staying honest around money or prizes, resisting fun distractions while on duty, and staying brave when danger strikes. Only someone steady across all four deserves full confidence.",
+        "memorable_closing_line": "True trust is earned when fairness, honesty, focus, and courage all hold strong."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich 2.5D/3D Chola-era heritage storybook animation with warm sandstone arches, glowing brass oil lamps, festive street lantern light, and crisp four-emblem seal graphics.",
+          "color_palette": [
+            "#D4A373 (Thanjavur Sandstone Gold)",
+            "#1D3557 (Midnight Fortress Indigo)",
+            "#E63946 (Ruby Trial Crimson)",
+            "#2A9D8F (Steadfast Jade Teal)",
+            "#FFB703 (Brass Vault Key Amber)"
+          ],
+          "character_design": "Ilan (age 14 apprentice): calm observant dark eyes, neatly tied cotton headband, simple indigo-and-cream tunic with a ledger tucked under one arm. Chief Minister Sembiyan: silver-bearded elder statesman in crisp ivory silk shawl carrying an ornate brass vault key.",
+          "motion_graphics_and_icons": "Four interlocking brass medallion seals lighting up one by one—Balance Scale (Aram/Fairness), Treasure Coin (Porul/Honesty), Drum & Sweet Swirl (Inbam/Focus), Shield in Storm (Uyirachcham/Courage)—merging into a golden palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with intriguing mridangam taps and plucked veena mystery motif (98 BPM); shifts smoothly across four mini-vignettes with bright bell, ruby chime, distant festival tavil, and thunder swell; settles into noble classical flute at 0:24 before a warm brass-and-strings resolution at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Four crisp brass lock tumblers clicking into place"
+            },
+            {
+              "time": "0:05",
+              "cue": "Clink of a single silver coin returned onto a wooden desk + ruby tray shimmer"
+            },
+            {
+              "time": "0:12",
+              "cue": "Distant carnival drums fading behind a firm wooden bolt + crackle of storm wind"
+            },
+            {
+              "time": "0:19",
+              "cue": "Splash of water dousing glowing embers + heavy brass key chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell + golden Olai Chuvadi scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Four medallion seals locking together with a warm golden ring"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded serif-sans hybrid with deep fortress-indigo outline, crisp cream fill, and '#FFB703' brass-amber karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of an ancient Chola granary door with four carved brass lock-rings glowing in sequence as Chief Minister Sembiyan holds up a heavy golden-brass key.",
+            "graphics_and_overlays": "Four glowing seal silhouettes around the keyhole: '4 SECRET TESTS OF TRUST'.",
+            "audio_and_sfx": "Four rhythmic brass lock clicks + intriguing veena pluck.",
+            "on_screen_caption_en": "Four secret tests guard the king's most trusted post. 🗝️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Split storybook panels in old Thanjavur: apprentice Ilan calmly hands back an extra silver coin to the pay clerk, then tallies grain sacks right beside an open tray of rubies without touching a single gem.",
+            "graphics_and_overlays": "Medallions #1 and #2 light up gold: '1. Fairness ✓ · 2. Honesty ✓'.",
+            "audio_and_sfx": "Crisp silver coin clink + subtle gem sparkle over steady mridangam pulse.",
+            "on_screen_caption_en": "Ilan returned extra pay and left uncounted gems untouched."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Through the archway, colorful festival floats and sweet stalls draw other apprentices outside, while Ilan stays at his post—then braves a midnight storm gust to douse stray sparks at the timber gate.",
+            "graphics_and_overlays": "Medallions #3 and #4 ignite: '3. Focus Over Temptation ✓ · 4. Courage Under Fear ✓'.",
+            "audio_and_sfx": "Distant festival drums giving way to thunder rumble and decisive water splash.",
+            "on_screen_caption_en": "He ignored carnival temptations and stood brave in a midnight storm!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Morning sunlight fills the courtyard as Sembiyan places the heavy brass vault key into Ilan's steady hands; the four glowing medallions rise to unfurl the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Four brass seals uniting into one royal emblem labeled 'Proven Worthy of Trust'.",
+            "audio_and_sfx": "Warm brass-key chime transitioning into serene bamboo flute.",
+            "on_screen_caption_en": "Passing all four real-life trials earned Ilan the royal vault key."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll floats above the sandstone courtyard archway. Each Tamil seer illuminates in 4+3 cadence with a bouncing brass-key light marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable karaoke glow + transliteration strip.",
+            "audio_and_sfx": "Classical veena and soft tanpura drone framing clear Tamil recitation.",
+            "on_screen_caption_en": "அறம்பொருள் இன்பம் உயிரச்சம் நான்கின் / திறந்தெரிந்து தேறப் படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Clean illustrated quad-compass showing modern and classical examples: playing fair, returning lost money, finishing duty before playtime, and standing brave when things get scary.",
+            "graphics_and_overlays": "Four-quadrant wheel: 'Righteousness · Honesty · Self-Control · Courage ➔ Full Confidence'.",
+            "audio_and_sfx": "Uplifting string ensemble with gentle bell accents on each quadrant.",
+            "on_screen_caption_en": "Test fairness, honesty, self-control, and courage before giving full trust."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Ilan unlocks the great granary doors to reveal neatly stacked golden grain sacks gleaming in dawn light, framing the four carved brass rings to loop seamlessly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #501 · Chapter 51: Selection and Confidence'.",
+            "audio_and_sfx": "Noble Chola flute-and-strings cadence + resonant brass lock chime.",
+            "on_screen_caption_en": "True trust is earned when fairness, honesty, focus, and courage hold strong! 🛡️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 501,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தஞ்சை நெற்களஞ்சியக் காவலர் தேர்வுக் கதையின் வழியே அறம், பொருள், இன்பம், உயிரச்சம் ஆகிய நான்கு உரைகற்களையும் சிறுவர்களுக்கு எளிமையாகவும் சுவாரசியமாகவும் விளக்குகிறது.",
+          "hook_0_to_3s": "ஒரு சாதாரண உதவியாளன் அரசரின் நம்பிக்கைக்குரிய காவலனாக மாற நான்கு இரகசியச் சோதனைகள் காத்திருந்தன.",
+          "story": "பழங்காலத் தஞ்சாவூரில் அரசின் நெற்களஞ்சியத்தைக் காக்க நேர்மையான ஒரு பொறுப்பாளரை அமைச்சர் செம்பியன் தேடினார். எந்தத் தேர்வையும் அறிவிக்காமல் இளம் உதவியாளன் இளனை ஒரு வாரம் கவனித்தார். திங்களன்று சம்பளத்தில் கூடுதலாக வந்த வெள்ளி நாணயத்தை இளன் திருப்பிக் கொடுத்தான். புதன்கிழமை எண்ணப்படாத மாணிக்கத் தட்டைத் தொடாமல் நெல் மூட்டைகளைக் கணக்கிட்டான். வெள்ளியன்று திருவிழா மேளமும் இனிப்புக் கடைகளும் மற்றவர்களை இழுத்தபோதும் தன் காவல் இடத்தை விட்டு நகரவில்லை. நள்ளிரவுப் புயலில் மரக்கதவருகே தீப்பொறி பறந்தபோதும் அஞ்சி ஓடாமல் தண்ணீர் ஊற்றி அணைத்தான். நான்கு சோதனைகளிலும் வென்ற இளனிடமே களஞ்சியத்தின் பெரிய பித்தளைச் சாவி ஒப்படைக்கப்பட்டது.",
+          "kural_recitation": {
+            "tamil_text": "அறம்பொருள் இன்பம் உயிரச்சம் நான்கின்\nதிறந்தெரிந்து தேறப் படும்.",
+            "native_pronunciation_guide": "அறம்-பொருள் · இன்-பம் · உயி-ரச்-சம் · நான்-கின் | திறந்-தெரிந்-து · தே-றப் · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவரைப் பெரிய பொறுப்புக்குத் தேர்ந்தெடுக்கும் முன் அறநெறி, பண விஷயத்தில் நேர்மை, கடமையில் கவனம் சிதறாத மனஉறுதி, ஆபத்துக் காலத்தில் உயிருக்கு அஞ்சாத துணிச்சல் ஆகிய நான்கு குணங்களையும் ஆராய்ந்த பிறகே அவரை முழுமையாக நம்ப வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நேர்மை, நாணயம், கடமையுணர்வு, துணிச்சல் ஆகிய நான்கிலும் உறுதியாக நிற்பவரே முழு நம்பிக்கைக்கு உரியவர்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அரசரின் நம்பிக்கையைப் பெற நான்கு இரகசியச் சோதனைகள்! 🗝️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கூடுதல் நாணயத்தைத் திருப்பித் தந்தான்; மாணிக்கத்தைத் தொடவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "திருவிழா மயக்கத்திலும் புயல் ஆபத்திலும் கடமையில் நின்றான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நான்கு சோதனைகளிலும் வென்ற இளனுக்குக் களஞ்சியச் சாவி கிடைத்தது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறம்பொருள் இன்பம் உயிரச்சம் நான்கின் / திறந்தெரிந்து தேறப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அறம், நாணயம், மனஉறுதி, துணிவு நான்கையும் ஆய்ந்து தெளிய வேண்டும்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நான்கு குணங்களிலும் உறுதியானவரே முழு நம்பிக்கைக்கு உரியவர்! 🛡️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 501,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Parimelazhagar's and Mu. Varadarajan's classical four-fold test (Aram, Porul, Inbam, Uyirachcham) into an age-appropriate Chola granary-keeper folktale illustrating fairness, financial honesty, focus over festive distraction, and calm bravery.",
+          "hook_0_to_3s": "Four secret tests stand between an ordinary helper and a king's most trusted guardian.",
+          "story": "In old Thanjavur, Chief Minister Sembiyan needed one dependable keeper for the kingdom's emergency grain vault. Without announcing any exam, he quietly observed young apprentice Ilan across one busy week. Monday morning, Ilan returned an extra silver coin slipped into his pay. Wednesday noon, he left an uncounted tray of rubies untouched while tallying rice sacks. Friday evening, when festive drums and sweet stalls drew other guards off duty, Ilan stayed at his post. And when a midnight storm flung sparks near the timber gate, Ilan stood firm with water buckets instead of running away. Seeing Ilan pass all four trials, Sembiyan placed the heavy brass key in his hands.",
+          "kural_recitation": {
+            "tamil_text": "அறம்பொருள் இன்பம் உயிரச்சம் நான்கின்\nதிறந்தெரிந்து தேறப் படும்.",
+            "native_pronunciation_guide": "UH-ram-po-rul IN-pum OO-yi-ruch-chum NAAN-kin / THI-run-dhe-rin-dhu THEH-rup PUH-dum"
+          },
+          "meaning": "Opening Chapter Fifty-One on choosing trustworthy leaders and teammates, Thiruvalluvar names four real-world tests of character: doing what is right, staying honest around money, resisting fun distractions while on duty, and staying brave when danger strikes. Someone who holds steady across all four deserves full confidence.",
+          "closing_line": "True trust is earned when fairness, honesty, focus, and courage all hold strong.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Four secret tests guard the king's most trusted post. 🗝️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ilan returned extra pay and left uncounted gems untouched."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He ignored carnival temptations and stood brave in a storm!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Passing all four trials earned Ilan the royal vault key."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறம்பொருள் இன்பம் உயிரச்சம் நான்கின் / திறந்தெரிந்து தேறப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Test fairness, honesty, focus, and courage before giving full trust."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "True trust holds when fairness, honesty, focus, and courage shine! 🛡️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 502,
+      "chapter_number": 51,
+      "chapter_name_tamil": "தெரிந்துதெளிதல்",
+      "chapter_name_english": "Selection and Confidence",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why the Weaverbirds Chose the Modest Heron",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Confidence belongs to someone raised in good values, free of harmful habits, and possessing the honest conscience that shrinks from any shameful act.",
+      "master_script": {
+        "hook_0_to_3s": "High in the palmyra palms, fifty woven nests swayed above the river, waiting for one trustworthy night guard.",
+        "story": "Elder weaverbird Ponni needed a watch-bird to protect the flock's hanging nests while everyone foraged across the fields. First strutted up a flashy crow who boasted loudly, yet his pockets of feathers still hid shiny threads snatched from neighbors' nests, and he laughed off every complaint without a trace of embarrassment. Next glided down young pond-heron Nila, raised among patient reed-guardians who looked after every hatchling along the bank. Nila steered clear of petty squabbles, and when her wing accidentally brushed loose a single blade of nest-grass, she paused at once, tucked it neatly back in place, and lowered her head because even a small careless mark bothered her conscience. Ponni nodded immediately; the flock's trust belonged with Nila.",
+        "kural_narration": {
+          "tamil_line1": "குடிப்பிறந்து குற்றத்தின் நீங்கி வடுப்பரியும்",
+          "tamil_line2": "நாணுடையான் கட்டே தெளிவு.",
+          "pronunciation_syllables": "Ku-tip-pi-ran-dhu Kut-rat-thin Neen-gi Va-tup-pa-ri-yum | Naa-nu-tai-yaan Kat-te The-li-vu",
+          "iso_15919": "kuṭippiṟantu kuṟṟattiṉ nīṅki vaṭuppariyum / nāṇuṭaiyāṉ kaṭṭē teḷivu.",
+          "recitation_cadence_note": "Gentle, poised, clear-hearted cadence (~86 BPM). Let 'Kutippirandhu · kutratthin · neengi · vatuppariyum' step gracefully across the four seers, then give warm conviction to 'naanutaiyaan katte' before settling serenely on 'thelivu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar explains whom we can safely trust with important duties: someone shaped by good upbringing, free from bad habits or wrongdoing, and guided by 'Naan'—an inner sense of honor that truly dreads leaving any stain on their character.",
+        "memorable_closing_line": "Place your confidence in the one who lives cleanly and shrinks from doing anything shameful."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush 2.5D/3D South Indian riverside nature fable animation with golden-green palmyra fronds, intricately woven baya weaverbird nests, dappled morning water reflections, and expressive feathered characters.",
+          "color_palette": [
+            "#52B788 (Palmyra Frond Green)",
+            "#F4A261 (Woven Reed Honey)",
+            "#457B9D (Kaveri River Blue)",
+            "#F8F9FA (Heron Feather White)",
+            "#E9C46A (Morning Sunbeam Gold)"
+          ],
+          "character_design": "Ponni (elder Baya Weaverbird): bright golden-yellow crown, wise dark eyes, perched beside pendulum grass nests. Cheeky Crow: glossy slate-black feathers tucked with stolen silver threads, smug grin. Nila (young Pond Heron): graceful cream-and-russet plumage, attentive amber eyes, careful gentle posture.",
+          "motion_graphics_and_icons": "Three floating reed-woven badges—Good Roots leaf, Spotless Feather checkmark, Conscience Shield guarding against a dark ink blot ('Vadu' / stain)—flowing into the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with breezy riverside bamboo flute, rustling palm percussion, and light plucked strings (94 BPM); adds a cheeky bassoon riff for the boastful crow, softens into warm harp and veena for Nila's careful gesture, and swells into peaceful classical strings at 0:33.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft breeze rustling hanging grass nests + gentle river ripple"
+            },
+            {
+              "time": "0:05",
+              "cue": "Brassy crow caw + comical jingle of stolen shiny threads dropping out"
+            },
+            {
+              "time": "0:12",
+              "cue": "Graceful heron wing-flutter + tiny grass-blade rustle"
+            },
+            {
+              "time": "0:18",
+              "cue": "Delicate weave-tuck sound + warm approving weaverbird chirp"
+            },
+            {
+              "time": "0:24",
+              "cue": "rippling water-harp chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Chorus of happy weaverbirds + bright sunbeam shimmer"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded organic storybook font with deep river-slate outline, warm ivory fill, and '#E9C46A' golden-reed karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Sweeping vertical shot up tall riverside palmyra palms where fifty golden grass weaverbird nests sway gently in the dawn breeze as elder Ponni scans the sky.",
+            "graphics_and_overlays": "Woven reed banner pop-up: 'WANTED: ONE TRUSTWORTHY NEST GUARD'.",
+            "audio_and_sfx": "Rustling palm leaves + melodic morning bird call.",
+            "on_screen_caption_en": "Fifty swaying nests needed one trustworthy night guard. 🪺"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A loud crow puffs out his chest on a palm branch, while stolen silver threads spill from under his wing—and he simply shrugs and chuckles without any remorse.",
+            "graphics_and_overlays": "Small red blot icon over a feather: 'Careless of Faults & Blame ✗'.",
+            "audio_and_sfx": "Cheeky bassoon note + crow caw + thread-drop clink.",
+            "on_screen_caption_en": "The boastful crow hid stolen threads and shrugged off every fault."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Gentle heron Nila lands beside a hanging nest; when her wing tip loosens one tiny strand of grass, she stops right away and carefully weaves it back into place with an apologetic bow.",
+            "graphics_and_overlays": "Three glowing green-gold badges: 'Good Upbringing ✓ · Fault-Free ✓ · Shrinks from Stain ✓'.",
+            "audio_and_sfx": "Soft harp arpeggio + delicate reed-tuck sound.",
+            "on_screen_caption_en": "Heron Nila lived cleanly and fixed even one loose blade of grass!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Elder weaverbird Ponni presents Nila with a woven golden-grass neck wreath as the flock chirps in relief; golden river light rises into the palm-leaf scroll.",
+            "graphics_and_overlays": "Clean badge: 'Honest Conscience = Worthy of Confidence'.",
+            "audio_and_sfx": "Warm flute phrase + cheerful flock trill.",
+            "on_screen_caption_en": "Because she dreaded any stain on her honor, the flock trusted Nila."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls above the shimmering river and palmyra grove. Each Tamil seer glows in rhythm with a bouncing golden feather marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing feather syllable highlight + phonetic guide.",
+            "audio_and_sfx": "Serene veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "குடிப்பிறந்து குற்றத்தின் நீங்கி வடுப்பரியும் / நாணுடையான் கட்டே தெளிவு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook triptych showing a kind family/community root tree, a spotless white shield repelling muddy splashes, and a glowing heart-compass steering away from wrong choices.",
+            "graphics_and_overlays": "Icon chain: 'Good Values + Clean Habits + Conscience That Fears Dishonor = True Trust'.",
+            "audio_and_sfx": "Warm orchestral strings with gentle chime accents.",
+            "on_screen_caption_en": "Trust those shaped by good values, clean habits, and an honest conscience."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Under twilight stars, Nila stands calm watch on the high palmyra frond while fifty glowing lantern-lit weaverbird nests sway peacefully above the river, looping cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #502 · Chapter 51: Selection and Confidence'.",
+            "audio_and_sfx": "Peaceful riverside lullaby cadence + soft starlight chime.",
+            "on_screen_caption_en": "Place confidence in one who lives cleanly and shrinks from shame! 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 502,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆற்றங்கரைப் பனைமரத் தூக்கணாங்குருவிகள் மற்றும் குளத்து நாரையின் இயற்கை நீதிக்கதை வழியாக நல்ல பண்பு, குற்றமற்ற நடத்தை, பழிக்கு அஞ்சும் நாணம் ஆகியவற்றை குழந்தைகளுக்குப் புரியவைக்கிறது.",
+          "hook_0_to_3s": "ஆற்றங்கரைப் பனைமர உச்சியில் ஆடிக்கொண்டிருந்த ஐம்பது தூக்கணாங்குருவிக் கூடுகளுக்கு நம்பிக்கையான ஒரு இரவுக் காவலர் தேவைப்பட்டார்.",
+          "story": "தூக்கணாங்குருவிகள் இரை தேடச் செல்லும்போது கூடுகளைக் காக்க மூத்த குருவி பொன்னி ஒரு காவலரைத் தேடியது. முதலில் வந்த காகம் தன் பெருமையை உரக்கப் பேசியது; ஆனால் அடுத்தவர் கூட்டிலிருந்து திருடிய பளபளப்பான நூல்கள் அதன் சிறகுக்குள் ஒளிந்திருந்தன, அதைப்பற்றிக் கேட்டபோதும் கொஞ்சம்கூட வெட்கப்படாமல் சிரித்தது. அடுத்து வந்த இளம் நாரை நிலா, ஆற்றங்கரை நாணல் குஞ்சுகளை அன்போடு காக்கும் நற்பண்பு கொண்ட கூட்டத்தில் வளர்ந்தவள். எந்த வம்புச் சண்டைக்கும் போகாத நிலாவின் சிறகு தவறுதலாக ஒரு கூட்டின் சிறு புல்லை அசைத்ததும், உடனே தயங்கி நின்று அந்தப் புல்லை நேர்த்தியாகச் செருகிவைத்தாள். சிறு தவறு நேரக்கூடாது என நாணிய நிலாவிடமே கூடுகளின் காவல் பொறுப்பைப் பொன்னி ஒப்படைத்தது.",
+          "kural_recitation": {
+            "tamil_text": "குடிப்பிறந்து குற்றத்தின் நீங்கி வடுப்பரியும்\nநாணுடையான் கட்டே தெளிவு.",
+            "native_pronunciation_guide": "குடிப்-பிறந்-து · குற்-றத்-தின் · நீங்-கி · வடுப்-பரி-யும் | நாணு-டை-யான் · கட்-டே · தெளி-வு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நல்ல பண்புள்ள சூழலில் வளர்ந்து, குற்றச் செயல்களிலிருந்து விலகி, தன் பெயருக்குச் சிறு பழி வந்துவிடுமோ என்று அஞ்சும் மனசாட்சியும் நாணமும் உடையவரிடமே நாம் நம்பிக்கை வைத்துப் பொறுப்பை ஒப்படைக்க வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "குற்றம் செய்யாமல் வாழ்வதோடு பழிச்செயலுக்கு அஞ்சும் மனசாட்சி கொண்டவரே நம் நம்பிக்கைக்கு ஏற்றவர்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஐம்பது தூக்கணாங்குருவிக் கூடுகளுக்கு ஒரு நல்ல காவலர் தேவை! 🪺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பெருமை பேசிய காகம் தன் தவறுக்காகக் கொஞ்சமும் வெட்கப்படவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நாரை நிலா ஒரு சிறு புல் கலைந்ததற்குக்கூடப் பொறுப்போடு திருத்தினாள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பழிக்கு அஞ்சும் பண்பால் குருவிகளின் முழு நம்பிக்கையைப் பெற்றாள் நிலா."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடிப்பிறந்து குற்றத்தின் நீங்கி வடுப்பரியும் / நாணுடையான் கட்டே தெளிவு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நற்பண்பும் குற்றமற்ற நடத்தையும் பழிக்கு அஞ்சும் நாணமும் முக்கியம்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பழிச்செயலுக்கு அஞ்சும் தூய மனசாட்சி கொண்டவரையே நம்பித் தெளிவோம்! 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 502,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a South Indian baya-weaverbird and pond-heron riverside fable to convey 'குடிப்பிறந்து' (nurtured in good values/community traditions), 'குற்றத்தின் நீங்கி' (free from wrongdoing), and 'வடுப்பரியும் நாண்' (modest conscience that dreads any stain of dishonor) without casteism or adult lecturing.",
+          "hook_0_to_3s": "High in the palmyra palms, fifty woven nests swayed above the river, waiting for one trustworthy night guard.",
+          "story": "Elder weaverbird Ponni needed a watch-bird to protect the flock's hanging nests while everyone gathered grain. First strutted up a loud crow who bragged endlessly, yet stolen shiny threads still peeked from under his wing, and he laughed off every complaint without a bit of shame. Next glided down young pond-heron Nila, raised among patient reed-guardians along the riverbank. Nila stayed clear of greedy quarrels, and when her wing tip accidentally loosened one blade of nest-grass, she stopped at once and tucked it neatly back because even a tiny careless mark bothered her conscience. Ponni chose Nila right away.",
+          "kural_recitation": {
+            "tamil_text": "குடிப்பிறந்து குற்றத்தின் நீங்கி வடுப்பரியும்\nநாணுடையான் கட்டே தெளிவு.",
+            "native_pronunciation_guide": "KU-dip-pi-run-dhu KUT-rut-thin NEEN-gi VUH-dup-puh-ri-yum / NAA-nu-dai-yaan KUT-teh THEH-li-vu"
+          },
+          "meaning": "Thiruvalluvar teaches whom we can safely entrust with responsibility: someone raised with good values, free from harmful habits, and guided by an inner sense of honor that truly dreads leaving any stain on their character.",
+          "closing_line": "Place your confidence in the one who lives cleanly and shrinks from doing anything shameful.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Fifty swaying nests needed one trustworthy night guard. 🪺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The boastful crow hid stolen threads and shrugged off blame."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Heron Nila lived cleanly and fixed even one loose grass blade!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Her honest conscience earned the whole weaverbird flock's trust."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடிப்பிறந்து குற்றத்தின் நீங்கி வடுப்பரியும் / நாணுடையான் கட்டே தெளிவு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Trust those with good values, clean habits, and a careful conscience."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Place confidence in one who lives cleanly and shrinks from shame! 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 503,
+      "chapter_number": 51,
+      "chapter_name_tamil": "தெரிந்துதெளிதல்",
+      "chapter_name_english": "Selection and Confidence",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Star Scholar and the Foaming Chalk Porridge!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even people who have mastered rare learning and live blameless lives are rarely free from every single blind spot when examined closely.",
+      "master_script": {
+        "hook_0_to_3s": "Plop, fizz, SPLAT! A mountain of chalky bubbles erupted straight out of the brass porridge pot.",
+        "story": "Eleven-year-old Kavin was the pride of the village study hall. He could recite giant astronomy tables backward, solve tricky riddles in seconds, and never broke a single school rule. So when the camp cook stepped out to fetch firewood, Kavin volunteered to thicken the bubbling millet porridge himself. Without asking which white jar held roasted rice flour, he scooped two confident ladles from the basket beside the blackboard—and dumped crushed slate-chalk and soapnut powder right into the pot! Foamy white suds volcano-bubbled over the rim and plopped onto Kavin's spotless shawl. Laughing kindly while helping him scrub the pot, the cook reminded everyone that mastering big textbooks doesn't mean knowing every everyday thing.",
+        "kural_narration": {
+          "tamil_line1": "அரியகற்று ஆசற்றார் கண்ணும் தெரியுங்கால்",
+          "tamil_line2": "இன்மை அரிதே வெளிறு.",
+          "pronunciation_syllables": "A-ri-ya-kat-ru Aa-sat-raar Kan-num The-ri-yun-gaal | In-mai A-ri-dhe Ve-li-ru",
+          "iso_15919": "ariyakaṟṟu ācaṟṟār kaṇṇum teriyuṅkāl / iṉmai aritē veḷiṟu.",
+          "recitation_cadence_note": "Lighthearted, insightful, measured cadence (~88 BPM). Let 'Ariyakatru · aasatraar · kannum · theriyungaal' build thoughtful curiosity, pause slightly after 'theriyungaal', and land gently with wry classical wisdom on 'inmai aridhe veliru'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar reminds us to stay realistic when evaluating people: even brilliant scholars who have studied the hardest subjects and have spotless character will rarely be completely free from some small patch of unfamiliarity or blind spot when examined closely.",
+        "memorable_closing_line": "Even the brightest lantern casts a tiny shadow beneath its own base."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, expressive 2.5D/3D slapstick storybook animation set in an open-air South Indian school courtyard kitchen, contrasting crisp star-chart chalkboards with bouncy, iridescent soapnut-foam clouds.",
+          "color_palette": [
+            "#FFB703 (Polished Brass Pot Gold)",
+            "#219EBC (Soapnut Bubble Cyan)",
+            "#3D405B (Blackboard Slate Navy)",
+            "#F4F1DE (Chalk Cloud Cream)",
+            "#E07A5F (Terracotta Kitchen Hearth)"
+          ],
+          "character_design": "Kavin (age 11 scholar): neat parted hair, round spectacles slightly askew with a comical puff of white foam perched on his nose, crisp cream kurta-vest and shoulder shawl. Camp Cook Muthu: cheerful mustached cook carrying firewood, wearing an apron and offering a fresh scrub brush with good humor.",
+          "motion_graphics_and_icons": "Floating geometry & star equations swirling proudly around Kavin before popping into comical cartoon suds-bubbles ('Rice Flour? NOPE—Chalk & Soapnut!'), followed by a glowing lantern diagram with a tiny base shadow."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a comical bubbly tuba-and-xylophone eruption (108 BPM), backs up into a jaunty scholarly harpsichord-veena march for Kavin's textbook brilliance, slides with a slide-whistle into fizzy slapstick percussion, and settles into warm classical flute and strings at 0:24.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical 'plop-fizz-SPLAT!' bubble volcano + brass pot rattle"
+            },
+            {
+              "time": "0:05",
+              "cue": "Crisp chalk-scribble speed-whoosh + admiring bell ding"
+            },
+            {
+              "time": "0:12",
+              "cue": "Confident scoop whoosh + fizzy foaming bubble inflation"
+            },
+            {
+              "time": "0:17",
+              "cue": "Soft 'boop!' as a foam puff lands on Kavin's spectacles + friendly laughter"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear temple chime + golden Olai Chuvadi scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm lantern glow hum + playful xylophone wink"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bouncy rounded display font with slate-navy outline, chalk-white fill, and '#FFB703' / '#219EBC' brass-and-bubble karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a gleaming brass porridge pot suddenly erupting in a giant mountain of snowy chalk-and-soapnut bubbles, leaving 11-year-old Kavin blinking with a puff of foam on his glasses!",
+            "graphics_and_overlays": "Comic splash burst: 'PLOP! FIZZ! SPLAT!'",
+            "audio_and_sfx": "Fizzy bubble eruption + comical tuba 'bloop!'",
+            "on_screen_caption_en": "Plop, fizz, SPLAT! Chalky bubbles erupted from the porridge pot! 🫧"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flashback three minutes earlier: Kavin effortlessly solves a giant star-math board while classmates cheer, then marches over to stir the camp pot all by himself without asking which jar is which.",
+            "graphics_and_overlays": "Floating badges: 'Math Whiz ✓ · Rule-Keeper ✓ · Kitchen Expert... ?'",
+            "audio_and_sfx": "Jaunty pizzicato strings + rapid chalk-solve chime.",
+            "on_screen_caption_en": "Star scholar Kavin aced every scroll and followed every rule..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Mistaking the blackboard chalk-and-soapnut tin for rice flour, Kavin dumps two big scoops into the boiling pot—triggering a hilarious snowy foam fountain right as the cook walks back in!",
+            "graphics_and_overlays": "Arrow label pointing to tin: 'Slate Chalk + Soapnut Powder!'",
+            "audio_and_sfx": "Slide-whistle up + comical bubbling foam pop.",
+            "on_screen_caption_en": "Yet he mistook slate chalk and soapnut powder for rice flour!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin chuckles at himself and helps Cook Muthu rinse out the pot while learning to smell and check kitchen jars; a floating soap bubble shimmers gold and unfurls the palm-leaf scroll.",
+            "graphics_and_overlays": "Warm takeaway tag: 'Deep Learning ≠ Zero Blind Spots'.",
+            "audio_and_sfx": "Good-natured chuckle + gentle scrub-splash melting into bamboo flute.",
+            "on_screen_caption_en": "Even the sharpest, most blameless scholar has an occasional blind spot."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A glowing Olai Chuvadi scroll unfurls above the sunny courtyard study hall. Each Tamil seer lights up in 4+3 rhythm with a bouncing golden star-chalk marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing star karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam framing clear Kural recitation.",
+            "on_screen_caption_en": "அரியகற்று ஆசற்றார் கண்ணும் தெரியுங்கால் / இன்மை அரிதே வெளிறு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side illustration of an astronomer, a master musician, and Kavin—each brilliant and kind, yet each holding one tiny puzzle piece they are still learning.",
+            "graphics_and_overlays": "Visual equation: 'Rare Learning + Pure Character ➔ Still Human (Tiny Blind Spots Exist!)'.",
+            "audio_and_sfx": "Warm uplifting strings with light celesta sparkles.",
+            "on_screen_caption_en": "Look closely, and even rare, blameless scholars aren't know-it-alls!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "A bright brass courtyard lantern shines warmly while casting a tiny round shadow right beneath its base, as Kavin happily labels the rice-flour jar beside the porridge pot to loop to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #503 · Chapter 51: Selection and Confidence'.",
+            "audio_and_sfx": "Cheerful acoustic-classical finish + playful xylophone chime.",
+            "on_screen_caption_en": "Even the brightest lantern casts a tiny shadow beneath its base! 🏮"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 503,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அரிய நூல்களைக் கற்ற மாசற்ற அறிஞரிடமும் சிறு அறியாமை ('வெளிறு') இருக்கக்கூடும் என்ற வள்ளுவரின் நுட்பமான கருத்தை, பள்ளிக்கூடக் கஞ்சிப் பானை நகைச்சுவை நிகழ்வின் மூலம் குழந்தைகளுக்கு உணர்த்துகிறது.",
+          "hook_0_to_3s": "பொளக், புஸ்ஸ், பளார்! பித்தளைக் கஞ்சிப் பானைக்குள்ளிருந்து வெள்ளை நுரை மலைபோலப் பொங்கி வழிந்தது.",
+          "story": "பதினொரு வயது கவின் பாடசாலையின் செல்ல மாணவன். கடினமான வானியல் கணக்குகளைத் தலைகீழாகச் சொல்வான், எந்த விதியையும் மீற மாட்டான். சமையல்காரர் விறகு எடுக்க வெளியே சென்றபோது, கொதிக்கும் கேழ்வரகுக் கஞ்சியில் அரிசி மாவு கலக்கக் கவின் தானாக முன்வந்தான். எந்த டப்பாவில் அரிசி மாவு இருக்கிறது என்று கேட்டுத் தெரிந்துகொள்ளாமல், கரும்பலகை அருகே இருந்த டப்பாவிலிருந்து இரண்டு கரண்டி வெள்ளைப் பொடியை அள்ளிக் கொட்டினான்! அது சுண்ணாம்புக் கட்டியும் பூந்திக்கொட்டைப் பொடியும் கலந்த கலவை! அடுத்த நொடியே கஞ்சிப் பானையிலிருந்து சோப்பு நுரை பொங்கி கவினின் சால்வை மேல் விழுந்தது. சிரித்துக்கொண்டே பானையைக் கழுவ உதவிய சமையல்காரர், பெரிய நூல்களைக் கற்றவருக்கும் நடைமுறையில் தெரியாத சிறு விஷயம் இருக்கலாம் என்பதை உணர்த்தினார்.",
+          "kural_recitation": {
+            "tamil_text": "அரியகற்று ஆசற்றார் கண்ணும் தெரியுங்கால்\nஇன்மை அரிதே வெளிறு.",
+            "native_pronunciation_guide": "அரிய-கற்-று · ஆசற்-றார் · கண்-ணும் · தெரி-யுங்-கால் | இன்-மை · அரி-தே · வெளி-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "கற்பதற்கு அரிய நூல்களை எல்லாம் கற்றுத் தேர்ந்து, எந்தக் குற்றமும் இல்லாமல் வாழ்பவரிடம்கூட நுட்பமாக ஆராய்ந்து பார்த்தால் சிறு அறியாமை இல்லாமல் இருப்பது மிகவும் அரிது என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "எவ்வளவு பிரகாசமாக எரியும் விளக்காக இருந்தாலும் அதன் அடியில் சிறிய நிழல் இருக்கவே செய்யும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பொளக், புஸ்ஸ்! கஞ்சிப் பானையில் பொங்கியது வெள்ளை நுரை! 🫧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வானியல் கணக்குகளில் சிறந்து விளங்கிய ஒழுக்கமான மாணவன் கவின்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அரிசி மாவு என நினைத்துப் பூந்திக்கொட்டைப் பொடியைக் கொட்டிவிட்டான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மிகச் சிறந்த அறிவாளியிடமும் தெரியாத சிறு பகுதி இருக்கலாம்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அரியகற்று ஆசற்றார் கண்ணும் தெரியுங்கால் / இன்மை அரிதே வெளிறு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அரிய நூல் கற்ற குற்றமற்றவரிடமும் சிறு அறியாமை இல்லாதிருப்பது அரிது."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பிரகாசமான விளக்கின் அடியிலும் ஒரு சிறிய நிழல் இருக்கும்! 🏮"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 503,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's insight on 'வெளிறு' (small patches of ignorance/unfamiliarity even in deeply learned, faultless people) into a good-natured school-kitchen slapstick mishap that teaches humility and realistic expectations.",
+          "hook_0_to_3s": "Plop, fizz, SPLAT! A mountain of chalky bubbles erupted straight out of the brass porridge pot.",
+          "story": "Eleven-year-old Kavin was the pride of the study hall. He could recite giant astronomy tables backward, solve tough riddles in seconds, and never broke a single rule. So when the camp cook stepped out for firewood, Kavin volunteered to thicken the bubbling millet porridge himself. Without checking which white tin held roasted rice flour, he scooped two confident ladles from the basket beside the blackboard and dumped slate-chalk and soapnut powder straight into the pot! Snowy suds foamed right over the rim onto his neat shawl. Laughing kindly as they scrubbed the pot together, the cook showed Kavin that mastering hard books doesn't erase every everyday blind spot.",
+          "kural_recitation": {
+            "tamil_text": "அரியகற்று ஆசற்றார் கண்ணும் தெரியுங்கால்\nஇன்மை அரிதே வெளிறு.",
+            "native_pronunciation_guide": "UH-ri-yuh-kut-ru AA-sut-raar KUN-num THEH-ri-yun-gaal / IN-mai UH-ri-dheh VEH-li-ru"
+          },
+          "meaning": "Thiruvalluvar reminds us to stay realistic when choosing or judging people: even brilliant scholars who have mastered rare subjects and live spotless lives are rarely free from every tiny blind spot when examined closely.",
+          "closing_line": "Even the brightest lantern casts a tiny shadow beneath its own base.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Plop, fizz, SPLAT! Chalky bubbles erupted from the porridge pot! 🫧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Star scholar Kavin aced every book and followed every rule..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Yet he mistook slate chalk and soapnut powder for rice flour!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Even the sharpest, most blameless scholar has tiny blind spots."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அரியகற்று ஆசற்றார் கண்ணும் தெரியுங்கால் / இன்மை அரிதே வெளிறு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even deeply learned, spotless people rarely know every single thing."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Even the brightest lantern casts a tiny shadow beneath its base! 🏮"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 504,
+      "chapter_number": 51,
+      "chapter_name_tamil": "தெரிந்துதெளிதல்",
+      "chapter_name_english": "Selection and Confidence",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Chalk-Slate Test That Picked Our Relay Captain",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Since no person is completely faultless, examine both someone's strengths and their shortcomings fairly, then judge them by whichever side outweighs the other.",
+      "master_script": {
+        "hook_0_to_3s": "\"Cross Rohan off the captain list right now, he dropped the baton on Tuesday!\"",
+        "story": "Ten-year-old Tarun folded his arms on the playground steps, ready to reject Rohan from leading their neighborhood relay squad. His twelve-year-old sister Meera slid a small slate and chalk between them instead of arguing back. \"Fair point,\" she said, \"let's put Tuesday's fumble and his loud voice in the fault column—now let's check the strengths column too.\" Together they tallied the rest of the week: Rohan arrived first every morning to chalk the running lanes, shared his water bottle, cheered hardest for the slowest runner, and owned up right away whenever he slipped. Tarun stared at the two lists—five steady strengths towering over two small flaws—and tapped the chalk down with a grin: \"Okay, his good side wins by a mile. Rohan's our captain.\"",
+        "kural_narration": {
+          "tamil_line1": "குணம்நாடிக் குற்றமும் நாடி அவற்றுள்",
+          "tamil_line2": "மிகைநாடி மிக்க கொளல்.",
+          "pronunciation_syllables": "Ku-nam-naa-tik Kut-ra-mum Naa-ti A-vat-rul | Mi-kai-naa-ti Mik-ka Ko-lal",
+          "iso_15919": "kuṇamnāṭik kuṟṟamum nāṭi avaṟṟuḷ / mikaināṭi mikka koḷal.",
+          "recitation_cadence_note": "Balanced, rhythmic, fair-minded tempo (~90 BPM). Let 'Kunamnaatik' and 'kutramum naati' mirror the two pans of a balance scale, pause gently after 'avatrul', and bring clear, decisive warmth to 'mikainaati mikka kolal'."
+        },
+        "kid_friendly_meaning": "Because nobody on Earth is one hundred percent perfect, Thiruvalluvar offers a super fair rule for choosing teammates and leaders: look honestly at a person's good qualities, look honestly at their faults, see which side is greater, and judge them by what truly prevails!",
+        "memorable_closing_line": "Nobody is spotless, so weigh both sides fairly and judge people by what shines most."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 2.5D/3D neighborhood playground storybook animation with sun-warmed stone bleachers, dusty red running lanes, crisp white chalk tallies, and playful golden balance-scale motion graphics.",
+          "color_palette": [
+            "#E76F51 (Running Track Terracotta)",
+            "#2A9D8F (Chalkboard Emerald)",
+            "#E9C46A (Golden Balance Scale)",
+            "#264653 (Slate Charcoal)",
+            "#F4F1DE (Crisp Chalk White)"
+          ],
+          "character_design": "Tarun (age 10): energetic short hair, jersey tee, arms crossed dramatically at first before grinning, holding a relay baton. Meera (age 12): braided ponytail with teal ribbon, track shorts and sneakers, calm problem-solver drawing two neat chalk columns on a slate.",
+          "motion_graphics_and_icons": "Two chalk columns ('Strengths' vs 'Faults') transforming into a lively brass balance scale where five glowing green-gold tokens outweigh two small gray pebbles, lifting into the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with brisk, snappy acoustic guitar and hand-percussion sibling banter groove (104 BPM); ticks rhythmically with xylophone notes as chalk marks tally up; transitions at 0:24 to poised Tamil veena and flute, closing on an upbeat team-spirit strings chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Plastic relay baton tap on stone step + energetic playground ambience"
+            },
+            {
+              "time": "0:06",
+              "cue": "Crisp chalk line drawn down the center of a wooden-framed slate"
+            },
+            {
+              "time": "0:12",
+              "cue": "Five ascending marimba 'ding!' ticks as strengths stack up"
+            },
+            {
+              "time": "0:19",
+              "cue": "Gentle brass balance-scale tip + decisive chalk tap"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm bell harmonic + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful relay whistle + team high-five clap"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean bold athletic-storybook font with slate-charcoal outline, chalk-white fill, and '#E9C46A' / '#2A9D8F' gold-and-emerald karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "10-year-old Tarun waves a red relay baton on the stone bleachers, frowning fiercely at a team roster while 12-year-old sister Meera raises an eyebrow beside him.",
+            "graphics_and_overlays": "Speech-burst banner: '\"CROSS ROHAN OFF THE LIST!\"'",
+            "audio_and_sfx": "Snappy baton tap + lively acoustic guitar strum.",
+            "on_screen_caption_en": "\"Cross Rohan off the list—he dropped the baton on Tuesday!\" 🏃"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Instead of arguing, Meera draws a straight white chalk line down a slate between them—jotting 'Dropped baton · Talks loud' on the right while pointing her chalk to the empty left column.",
+            "graphics_and_overlays": "Two-column slate overlay: 'GOOD QUALITIES | FAULTS (2)'.",
+            "audio_and_sfx": "Crisp chalk-scribble sound + curious pizzicato bass.",
+            "on_screen_caption_en": "Sister Meera drew two columns: Faults on one side, Strengths on the other."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Quick sunlit flashbacks fill the left column: Rohan chalking lanes at dawn, sharing water, cheering the slowest kid across the finish line, and raising his hand honestly when he slipped.",
+            "graphics_and_overlays": "Five glowing green checkmarks stacking high on the 'GOOD QUALITIES (5)' side!",
+            "audio_and_sfx": "Five rising marimba chimes building warm momentum.",
+            "on_screen_caption_en": "Early helper, water-sharer, kind encourager, honest teammate—five big strengths!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The chalk columns morph into a gleaming golden balance scale tipping decisively toward Rohan's good qualities; Tarun grins and circles 'CAPTAIN ROHAN' as the scale's glow unfurls the scroll.",
+            "graphics_and_overlays": "Scale readout: 'Strengths Prevail ➔ Worthy Choice!'",
+            "audio_and_sfx": "Satisfying scale chime melting into serene bamboo flute.",
+            "on_screen_caption_en": "Rohan's strengths outweighed his slip-ups—making the choice crystal clear."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls above the sunlit neighborhood track. Each Tamil seer glows in 4+3 rhythm with a bouncing golden balance-pan marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing scale karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "குணம்நாடிக் குற்றமும் நாடி அவற்றுள் / மிகைநாடி மிக்க கொளல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated golden balance scale weighing bright heart-and-star tokens on one pan against tiny gray pebbles on the other, teaching kids not to reject good people over one small mistake.",
+            "graphics_and_overlays": "Step-by-step flow: '1. Note Good · 2. Note Faults · 3. See Which Is Greater!'",
+            "audio_and_sfx": "Warm uplifting strings + gentle bell accents.",
+            "on_screen_caption_en": "Examine strengths and faults fairly—then judge by whichever is greater!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Tarun and Meera hand the red relay baton to a surprised, happy Rohan on the starting line, framing the baton cleanly to loop back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #504 · Chapter 51: Selection and Confidence'.",
+            "audio_and_sfx": "Upbeat team high-five clap + bright guitar-and-flute finish.",
+            "on_screen_caption_en": "Weigh both sides fairly and judge people by what shines most! ⚖️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 504,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தொடர் ஓட்ட அணியின் தலைவரைத் தேர்ந்தெடுக்க அக்காவும் தம்பியும் சிலேட்டில் நற்குணங்களையும் குறைகளையும் பட்டியலிட்டு எடைபோடும் உரையாடல் வழியாக வள்ளுவரின் நடுநிலையான தேர்வு முறையை விளக்குகிறது.",
+          "hook_0_to_3s": "\"ரோகன் பெயரை இப்போதே நீக்கிவிடு, செவ்வாய்க்கிழமை ஓட்டப்பந்தயக் குச்சியைக் கீழே போட்டுவிட்டான்!\"",
+          "story": "பத்து வயது தருண் விளையாட்டு மைதானப் படியில் கைகளைக் கட்டிக்கொண்டு ரோகனை அணித் தலைவராக்கக் கூடாது என்று பிடிவாதம் பிடித்தான். அவனுடைய பன்னிரண்டு வயது அக்கா மீரா வாக்குவாதம் செய்யாமல் நடுவில் ஒரு சிலேட்டையும் சுண்ணாம்புக் கட்டியையும் வைத்தாள். \"சரி, குச்சியை நழுவவிட்டதும் சத்தமாகப் பேசுவதும் குறைகள் பக்கத்தில் இருக்கட்டும்; இப்போது அவனுடைய நல்ல குணங்களையும் எழுதுவோம்\" என்றாள். இருவருமாக எண்ணிப் பார்த்தார்கள்: தினமும் காலையில் முதலாவதாக வந்து ஓடுபாதைக் கோடுகளைப் போடுவது, தண்ணீரைப் பகிர்ந்து கொடுப்பது, மெதுவாக ஓடுபவரை உற்சாகப்படுத்துவது, தவறு நேர்ந்தால் ஒப்புக்கொள்வது என ஐந்து நற்குணங்கள் நிறைந்திருந்தன. சிலேட்டைப் பார்த்த தருண் புன்னகையோடு சொன்னான், \"சரிதான், குறைகளை விட அவனுடைய நற்குணங்களே அதிகம்; ரோகனே நம் தலைவன்!\"",
+          "kural_recitation": {
+            "tamil_text": "குணம்நாடிக் குற்றமும் நாடி அவற்றுள்\nமிகைநாடி மிக்க கொளல்.",
+            "native_pronunciation_guide": "குணம்-நாடிக் · குற்-ற-மும் · நாடி · அவற்-றுள் | மிகை-நாடி · மிக்-க · கொளல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உலகில் குறையே இல்லாத மனிதர் யாரும் இல்லை; எனவே ஒருவருடைய நற்குணங்களையும் ஆராய்ந்து, அவரிடம் உள்ள குறைகளையும் ஆராய்ந்து, இரண்டில் எது அதிகமாக இருக்கிறதோ அதைக் கொண்டே அவரைப் பற்றி முடிவெடுக்க வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "குறையற்றவர் யாரும் இல்லை என்பதால் நற்குணமும் குறையும் சீர்தூக்கி மிகுந்ததைக் கொண்டே ஒருவரை மதிப்பிடுவோம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"குச்சியை நழுவவிட்ட ரோகனைப் பட்டியலிலிருந்து நீக்கிவிடு!\" 🏃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அக்கா மீரா சிலேட்டில் நற்குணங்கள், குறைகள் என இரு கட்டம் பிரித்தாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "உதவி, பகிர்வு, ஊக்கம், நேர்மை என ஐந்து நற்குணங்கள் உயர்ந்து நின்றன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சிறு குறைகளை விட நற்குணங்களே அதிகம் என்பதால் ரோகன் தேர்வானான்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குணம்நாடிக் குற்றமும் நாடி அவற்றுள் / மிகைநாடி மிக்க கொளல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "குணத்தையும் குற்றத்தையும் ஆராய்ந்து மிகுந்ததைக் கொண்டே தெளிய வேண்டும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "இரு பக்கமும் சீர்தூக்கி அதிகம் ஒளிரும் நற்குணத்தால் மதிப்பிடுவோம்! ⚖️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 504,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Dramatizes Thiruvalluvar's famous balance-scale method ('குணம் நாடிக் குற்றமும் நாடி') through natural sibling banter as a brother and sister weigh a teammate's full record on a chalk slate without any adult lecturing.",
+          "hook_0_to_3s": "\"Cross Rohan off the captain list right now, he dropped the baton on Tuesday!\"",
+          "story": "Ten-year-old Tarun folded his arms on the playground steps, ready to cut Rohan from leading their neighborhood relay team. His older sister Meera slid a slate and chalk between them instead of arguing back. \"Fair point,\" she said, \"let's write Tuesday's fumble and his loud voice under faults—now let's check his strengths too.\" Together they counted the rest of the week: Rohan showed up early every morning to chalk the lanes, shared his water bottle, cheered hardest for the slowest runner, and owned up right away whenever he messed up. Seeing five steady strengths tower over two small flaws, Tarun tapped the slate with a grin: \"Okay, his good side wins by a mile. Rohan's in.\"",
+          "kural_recitation": {
+            "tamil_text": "குணம்நாடிக் குற்றமும் நாடி அவற்றுள்\nமிகைநாடி மிக்க கொளல்.",
+            "native_pronunciation_guide": "KU-num-naa-dik KUT-ruh-mum NAA-di UH-vut-rul / MI-gai-naa-di MIK-kuh KO-lul"
+          },
+          "meaning": "Because no human being is completely faultless, Thiruvalluvar gives us a fair, practical rule: look honestly at someone's good qualities, look honestly at their shortcomings, see which side is greater, and judge them by what truly prevails!",
+          "closing_line": "Nobody is spotless, so weigh both sides fairly and judge people by what shines most.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Cross Rohan off the list—he dropped the baton on Tuesday!\" 🏃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Meera drew two chalk columns: Faults and Good Qualities."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Early helper, water-sharer, kind cheerleader—five big strengths!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Rohan's steady strengths outweighed his small slip-ups."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குணம்நாடிக் குற்றமும் நாடி அவற்றுள் / மிகைநாடி மிக்க கொளல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Weigh both strengths and faults—then judge by whichever prevails!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Weigh both sides fairly and judge people by what shines most! ⚖️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 505,
+      "chapter_number": 51,
+      "chapter_name_tamil": "தெரிந்துதெளிதல்",
+      "chapter_name_english": "Selection and Confidence",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Black Stone That Reveals Pure Gold—and True Character",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Just as a goldsmith's black touchstone reveals whether shiny metal is pure gold or cheap brass, a person's everyday deeds are the true touchstone of their greatness or smallness.",
+      "master_script": {
+        "hook_0_to_3s": "How do you tell pure gold from shiny brass when both bangles gleam the exact same yellow?",
+        "story": "Sheltering from an afternoon drizzle beside Uncle Mani's tiny market workbench in Madurai, nine-year-old Anbu watched two bangles arrive on a velvet tray. One was thick, flashy, and covered in loud floral carvings; the other was slender and plain. Uncle Mani didn't judge by size or shine—he gently rubbed each rim across a smooth, dark black stone called a kattalaik kal. Immediately, the flashy bangle left a dull greenish smudge, while the plain one drew a steady, glowing ribbon of real gold. Just outside in the wet lane, Anbu noticed a boy in a fancy coat step right over an elderly vendor's spilled guavas, while a quiet schoolmate knelt down to gather every fruit back into the basket. Looking back at the black touchstone, Anbu understood at once: actions leave the real mark.",
+        "kural_narration": {
+          "tamil_line1": "பெருமைக்கும் ஏனைச் சிறுமைக்கும் தத்தம்",
+          "tamil_line2": "கருமமே கட்டளைக் கல்.",
+          "pronunciation_syllables": "Pe-ru-maik-kum E-naich Chi-ru-maik-kum That-tham | Ka-ru-ma-me Kat-ta-laik Kal",
+          "iso_15919": "perumaikkum ēṉaic ciṟumaikkum tattam / karumamē kaṭṭaḷaik kal.",
+          "recitation_cadence_note": "Crisp, resonant, proverb-like tempo (~88 BPM). Contrast 'Perumaikkum' and 'enaich chirumaikkum' cleanly, pause lightly after 'thattham', and give ringing, memorable clarity to the famous metaphor 'karumame kattalaik kal'."
+        },
+        "kid_friendly_meaning": "In one of the most famous couplets of the entire Thirukkural, poet Thiruvalluvar compares life to a goldsmith's black testing stone—a 'kattalaik kal.' Fancy clothes or big boasts don't prove anything; each person's own deeds are the touchstone that reveals true greatness or smallness of heart.",
+        "memorable_closing_line": "Words can glitter like brass, yet everyday actions are the touchstone that proves true greatness."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, atmospheric 2.5D/3D slice-of-life storybook animation set along a rain-washed Madurai bazaar awning, contrasting cozy brass oil-lamp workbench glow and velvet-black basalt touchstone against glistening cobblestone puddles.",
+          "color_palette": [
+            "#1B1B1E (Basalt Touchstone Black)",
+            "#FFD166 (24-Karat Streak Gold)",
+            "#8D99AE (Rainy Cobblestone Slate)",
+            "#6B705C (Tarnished Brass Olive)",
+            "#80ED99 (Fresh Market Guava Green)"
+          ],
+          "character_design": "Anbu (age 9): thoughtful wide dark eyes, damp curls under a folded cotton rain-hood, leaning elbows quietly on the wooden bench. Uncle Mani (veteran Madurai goldsmith): half-moon reading glasses, crisp white veshti and vest, steady gentle hands holding the smooth black touchstone.",
+          "motion_graphics_and_icons": "Split comparison on the black touchstone ('Flashy Brass = Dull Smudge' vs 'Pure Gold = Radiant Streak') mirroring the street scene ('Boastful Walk-By' vs 'Kind Helping Hands'), glowing into the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with intimate rain-patter ambience, soft tanpura, and delicate santoor notes (90 BPM); underscores the touchstone rub with a crystalline chime; swells tenderly with solo violin and bamboo flute as the spilled guavas are gathered, blossoming into a classic Tamil veena finale.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Metallic twin-bangle ring + gentle market drizzle patter"
+            },
+            {
+              "time": "0:07",
+              "cue": "Fine mineral 'shhhk' of metal drawn across smooth black basalt touchstone"
+            },
+            {
+              "time": "0:11",
+              "cue": "Low dull thud for brass smudge vs warm pure-gold bell shimmer"
+            },
+            {
+              "time": "0:15",
+              "cue": "Wicker basket tumble on wet stones + soft helpful footsteps placing fruit back"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant goldsmith chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Luminous golden streak sparkle + gentle rain-bell cadence"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Refined rounded storybook font with touchstone-black outline, warm cream fill, and '#FFD166' pure-gold streak karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro close-up on a goldsmith's wooden tray under a warm brass lamp: one oversized carved bangle and one slender plain bangle gleam the exact same bright yellow as 9-year-old Anbu leans in curiously.",
+            "graphics_and_overlays": "Floating comparison tags: 'PURE GOLD... OR SHINY BRASS?'",
+            "audio_and_sfx": "Twin metallic chime + cozy rain drizzle outside.",
+            "on_screen_caption_en": "How do you tell pure gold from shiny brass when both gleam alike? ✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Uncle Mani picks up a smooth jet-black touchstone ('kattalaik kal') and draws both bangles gently across it: the flashy bangle leaves a dull muddy mark, while the plain bangle leaves a bright, unmistakable golden line.",
+            "graphics_and_overlays": "Touchstone close-up labels: 'Dull Smudge (Brass) · Pure Gold Streak (True!)'.",
+            "audio_and_sfx": "Smooth stone rub 'shhhk' + warm golden bell tone.",
+            "on_screen_caption_en": "One rub on the black touchstone revealed pure gold from flashy brass!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Glancing out into the rainy Madurai lane, Anbu sees a boy in a fancy embroidered coat stride past an elder's spilled guavas, while a quiet classmate in a plain shirt kneels to gather every fruit gently.",
+            "graphics_and_overlays": "Subtle golden touchstone-streak glow tracing the helping child's hands.",
+            "audio_and_sfx": "Soft fruit-roll thuds followed by warm violin phrase.",
+            "on_screen_caption_en": "Outside, a quiet helper gathered spilled fruit while a show-off walked past."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Anbu looks from the helping hands back to the golden streak on Uncle Mani's black stone with quiet understanding; the golden streak lifts off the stone to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Visual bridge: 'Deeds = The Touchstone of Character (கட்டளைக் கல்)'.",
+            "audio_and_sfx": "Gentle flute melody rising over soft drizzle.",
+            "on_screen_caption_en": "Just like the black stone tests gold, our actions test our true character."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls above the lamp-lit goldsmith stall. Each Tamil seer glows in 4+3 rhythm as a golden touchstone streak underlines every word.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + golden touchstone-line karaoke + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and santoor accompanying clear Kural recitation.",
+            "on_screen_caption_en": "பெருமைக்கும் ஏனைச் சிறுமைக்கும் தத்தம் / கருமமே கட்டளைக் கல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side visual metaphor: loud speech-bubbles fade like brass tarnish, while kind, honest everyday deeds—helping, sharing, keeping promises—leave bright golden lines across a giant black touchstone.",
+            "graphics_and_overlays": "Equation: 'Greatness or Smallness? ➔ Proven Only by Everyday Deeds!'",
+            "audio_and_sfx": "Warm orchestral strings + clear golden chimes.",
+            "on_screen_caption_en": "Not boasts or looks—our own deeds are the touchstone of greatness!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "The rain clears into golden afternoon light as Anbu hands a washed guava to Uncle Mani beside the gleaming bangles on the tray, framing the two yellow bangles to loop seamlessly to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #505 · Chapter 51: Selection and Confidence'.",
+            "audio_and_sfx": "Serene veena-and-strings resolution + bright gold chime.",
+            "on_screen_caption_en": "Words may glitter, yet everyday actions are the touchstone of greatness! 🪙"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 505,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மதுரை பொற்கொல்லர் பட்டறையின் கறுப்பு உரைகல்லையும் ('கட்டளைக் கல்') மழைத் தெருவில் சிதறிய கொய்யாப்பழங்களை எடுத்துக் கொடுக்கும் சிறுவனின் செயலையும் இணைத்து, செயல்களே குணத்தின் உரைகல் என்ற புகழ்பெற்ற குறளை உயிர்ப்பிக்கிறது.",
+          "hook_0_to_3s": "இரண்டு வளையல்களும் ஒரே மாதிரி மஞ்சளாக மின்னும்போது எது சுத்தத் தங்கம், எது வெறும் பித்தளை என்று எப்படிக் கண்டுபிடிப்பது?",
+          "story": "மதுரை கடைவீதியில் மதிய நேரத் தூறலுக்கு ஒதுங்கிய ஒன்பது வயது அன்பு, மணி மாமாவின் சிறிய பொற்கொல்லர் பட்டறையைக் கவனித்தான். தட்டில் இருந்த இரண்டு வளையல்களில் ஒன்று பெரியதாகவும் ஆடம்பர வேலைப்பாடுகளுடனும் மின்னியது; மற்றொன்று எளிமையாக இருந்தது. மணி மாமா வெளித்தோற்றத்தைப் பார்க்காமல் இரண்டையும் வழவழப்பான கறுப்பு உரைகல்லில் மெதுவாக உரசினார். ஆடம்பர வளையல் மங்கலான கறையை மட்டுமே விட்டது; எளிய வளையலோ பளீரென்ற தங்கக் கோட்டைப் பதித்தது. அதே நேரம் வெளியே ஈரமான தெருவில் ஒரு முதியவரின் கூடையில் இருந்து சிதறிய கொய்யாப்பழங்களை ஆடம்பரச் சட்டை போட்ட சிறுவன் தாண்டிச் செல்ல, எளிய சீருடை அணிந்த மாணவன் குனிந்து எல்லாப் பழங்களையும் பொறுக்கிக் கொடுத்தான். உரைகல்லைத் திரும்பிப் பார்த்த அன்புக்கு உண்மை புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "பெருமைக்கும் ஏனைச் சிறுமைக்கும் தத்தம்\nகருமமே கட்டளைக் கல்.",
+            "native_pronunciation_guide": "பெரு-மைக்-கும் · ஏனைச் · சிறு-மைக்-கும் · தத்-தம் | கரு-ம-மே · கட்-ட-ளைக் · கல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தங்கத்தின் தரத்தை உரசி அறிய உதவும் பொற்கொல்லரின் உரைகல்லைப் போல, ஒருவருடைய உயர்ந்த பெருமையையும் தாழ்ந்த சிறுமையையும் துல்லியமாகக் காட்டும் கட்டளைக் கல் அவர் செய்யும் செயல்களே ஆகும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "வார்த்தைகள் பித்தளை போலப் பளபளக்கலாம்; ஆனால் நாம் செய்யும் செயல்களே நம் பெருமையை நிரூபிக்கும் உண்மையான உரைகல்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரே போல் மின்னும் வளையல்களில் சுத்தத் தங்கம் எது? ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கறுப்பு உரைகல்லில் உரசியதும் தங்கமும் பித்தளையும் தெரிந்துவிட்டன!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வெளியே சிதறிய பழங்களை எளிய சிறுவன் அன்போடு பொறுக்கிக் கொடுத்தான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தங்கத்திற்கு உரைகல் போல மனிதரின் குணத்திற்குச் செயல்களே சான்று."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பெருமைக்கும் ஏனைச் சிறுமைக்கும் தத்தம் / கருமமே கட்டளைக் கல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அவரவர் செயல்களே பெருமைக்கும் சிறுமைக்கும் உண்மையான கட்டளைக் கல்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "சொற்கள் அல்ல, நம் அன்றாடச் செயல்களே குணத்தைக் காட்டும் உரைகல்! 🪙"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 505,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's iconic 'கட்டளைக் கல்' (goldsmith's basalt touchstone) metaphor to life through a quiet rainy-afternoon observation at a traditional Madurai goldsmith's stall paired with a real-life street act of kindness.",
+          "hook_0_to_3s": "How do you tell pure gold from shiny brass when both bangles gleam the exact same yellow?",
+          "story": "Sheltering from an afternoon drizzle beside Uncle Mani's tiny market workbench in Madurai, nine-year-old Anbu watched two bangles arrive on a tray. One was thick, flashy, and covered in loud carvings; the other was slender and plain. Uncle Mani didn't judge by shine—he gently rubbed each rim across a smooth black touchstone called a kattalaik kal. Right away, the flashy bangle left a dull smudge, while the plain one drew a bright ribbon of pure gold. Out in the wet lane, Anbu saw a boy in a fancy coat step right past an elder's spilled guavas, while a quiet classmate knelt to gather every fruit back into the basket. Looking back at the black stone, Anbu understood: actions leave the true mark.",
+          "kural_recitation": {
+            "tamil_text": "பெருமைக்கும் ஏனைச் சிறுமைக்கும் தத்தம்\nகருமமே கட்டளைக் கல்.",
+            "native_pronunciation_guide": "PEH-ru-maik-kum EH-naich CHI-ru-maik-kum THUT-thum / KUH-ru-muh-meh KUT-tuh-laik KUL"
+          },
+          "meaning": "In one of the most beloved couplets of the Thirukkural, poet Thiruvalluvar compares life to a goldsmith's black testing stone—a 'kattalaik kal.' Fancy looks or tall boasts prove nothing; each person's own everyday actions are the touchstone that reveals true greatness or smallness of character.",
+          "closing_line": "Words can glitter like brass, yet everyday actions are the touchstone that proves true greatness.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How do you tell pure gold from shiny brass when both gleam alike? ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One rub on the black touchstone separated pure gold from brass!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Outside, a quiet helper gathered spilled fruit while a show-off walked by."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Just like the black stone tests gold, actions test true character."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பெருமைக்கும் ஏனைச் சிறுமைக்கும் தத்தம் / கருமமே கட்டளைக் கல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Our own deeds—not boasts—are the touchstone of greatness!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Words may glitter, yet everyday actions prove true greatness! 🪙"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 506,
+      "chapter_number": 51,
+      "chapter_name_tamil": "தெரிந்துதெளிதல்",
+      "chapter_name_english": "Selection and Confidence",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why the Ant Colony Rejected the Smooth-Talking Drifter Beetle",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Avoid entrusting vital responsibilities to those who refuse any bond, community, or caring attachment, because without roots they feel no shame in breaking trust.",
+      "master_script": {
+        "hook_0_to_3s": "\"Tomorrow I'll be three hills away, so who cares what anyone thinks!\" bragged Hopper the drifter beetle.",
+        "story": "Right before monsoon rains, the red-earth ant colony needed a night guard for their winter millet vault. Shiny-shelled Hopper the drifter beetle strolled up and volunteered, boasting that he had no family, no home tree, and zero ties anywhere. Wise scout ant Nila decided to test him with a tiny basket of three sesame seeds. By noon, Hopper had munched two seeds and tossed the empty husks aside with a shrug—after all, he planned to fly off before sunset where nobody knew his name! Nila quietly locked the vault and chose steady weaver-ant Velan, whose whole family lived right under the banyan roots and treasured their colony's good name.",
+        "kural_narration": {
+          "tamil_line1": "அற்றாரைத் தேறுதல் ஓம்புக மற்றவர்",
+          "tamil_line2": "பற்றிலர் நாணார் பழி.",
+          "pronunciation_syllables": "At-raa-raith The-ru-dhal Oam-bu-ga Mat-ra-var | Pat-ri-lar Naa-naar Pa-zhi",
+          "iso_15919": "aṟṟārait tēṟutal ōmpuka maṟṟavar / paṟṟilar nāṇār paḻi.",
+          "recitation_cadence_note": "Clear, grounded storytelling tempo (~88 BPM). Articulate the rolled 'ற்ற' cluster crisply in 'At-raa-raith', pause thoughtfully after 'Oam-bu-ga', and give firm moral weight to the closing three seers 'Pat-ri-lar · Naa-naar · Pa-zhi'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns leaders to be careful before handing big responsibilities to someone who refuses any bond with family, friends, or community. When a person cares about nobody and has no roots anywhere, they feel no embarrassment about breaking a promise and walking away—whereas caring ties inspire us to protect our good name!",
+        "memorable_closing_line": "Roots and caring ties keep every promise honest."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Tactile macro-nature 3D miniature animation (A Bug's Life meets warm South Indian terracotta & banyan-root aesthetic) with dewy grass blades, glowing golden grain vaults, and expressive insect characters.",
+          "color_palette": [
+            "#C85A32 (Terracotta Ant-Mound Red)",
+            "#E9B44C (Golden Millet Seed)",
+            "#2D6A4F (Banyan Canopy Green)",
+            "#3D405B (Iridescent Beetle Slate)",
+            "#FAF3DD (Warm Sesame Cream)"
+          ],
+          "character_design": "Nila the scout ant: nimble cinnamon-red ant wearing a tiny leaf-visor and carrying a dewdrop lantern. Hopper the drifter beetle: glossy blue-slate beetle with a Bindle-stick over one shoulder and a careless smirk. Velan the guard ant: sturdy, friendly ant surrounded by cheering nest-mates beneath tangled banyan roots.",
+          "motion_graphics_and_icons": "Miniature leaf-ledger checkmarks, floating broken-chain vs. rooted-banyan badge icons, golden Olai Chuvadi scroll resting across two curved banyan leaves, and glowing seed-syllable karaoke highlights."
+        },
+        "audio_direction": {
+          "bgm": "Playful plucked marimba and bassoon groove (102 BPM) for Hopper's swagger; shifts to brisk percussive tabla-woodblock rhythm during Nila's sesame-seed test; transitions at 0:24 to dignified classical veena and mridangam pulse; resolves with warm acoustic strings.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Cocky beetle wing-buzz + tiny twig snap"
+            },
+            {
+              "time": "0:05",
+              "cue": "Bustling ant-march footsteps + clink of golden millet grains in vault"
+            },
+            {
+              "time": "0:12",
+              "cue": "Comedic 'crunch-crunch!' as Hopper munches two test sesame seeds"
+            },
+            {
+              "time": "0:19",
+              "cue": "Solid wooden acorn-lock 'click!' sealing the colony vault"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant bronze bell + palm-leaf scroll unfurl over banyan roots"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm community cheer of tiny ant antennae tapping in harmony"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Bold rounded sans-serif with dark bark-brown outline, warm cream text fill, and '#E9B44C' golden-seed active word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro close-up of Hopper the shiny drifter beetle lounging on a swaying grass blade with a tiny travel sack, pointing thumb-back toward three distant hills with a careless grin.",
+            "graphics_and_overlays": "Pop-up travel tag: 'NO HOME · NO FLOCK · GONE TOMORROW!'",
+            "audio_and_sfx": "Jaunty bassoon riff + beetle wing-flick sound.",
+            "on_screen_caption_en": "\"Tomorrow I'll be three hills away—who cares what anyone thinks!\" 🪲"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Inside a glowing banyan-root chamber stacked with golden millet grains, Hopper puffs out his chest offering to guard the vault while scout ant Nila tilts her head thoughtfully and hands him a tiny test basket of three sesame seeds.",
+            "graphics_and_overlays": "Tiny test meter above basket: '3-Seed Trust Test!'",
+            "audio_and_sfx": "Curious marimba notes + soft clink of sesame seeds.",
+            "on_screen_caption_en": "Hopper offered to guard the ant vault, so Nila gave him a 3-seed test."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "By midday, Hopper happily munches two of the sesame seeds, flicks the husks onto the ground, and spreads his wings unbothered while Nila watches from a leaf above, jotting a red X on her bark clipboard.",
+            "graphics_and_overlays": "Floating comic shrug bubble: 'Zero ties = Zero shame!'",
+            "audio_and_sfx": "Loud seed crunch + slide-whistle shrug cue.",
+            "on_screen_caption_en": "He ate two seeds without blushing—he planned to fly off anyway!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nila clicks an acorn padlock onto the vault and hands the guard lantern to dependable Velan, whose fellow ants and little larvae wave proudly from their rooted banyan home.",
+            "graphics_and_overlays": "Glowing green root-network lighting up beneath Velan's feet.",
+            "audio_and_sfx": "Crisp lock click + warm acoustic guitar chord.",
+            "on_screen_caption_en": "Nila chose rooted Velan, who cared deeply about his home's good name."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls across two sunlit banyan leaves above the thriving ant village. Each Tamil seer lights up in 4+3 cadence with a glowing golden millet-grain marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on golden palm leaf + phonetic guide underneath.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear recitation.",
+            "on_screen_caption_en": "அற்றாரைத் தேறுதல் ஓம்புக மற்றவர் / பற்றிலர் நாணார் பழி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-screen storybook diagram: on the left, a tumbleweed beetle drifts away leaving spilled grain behind; on the right, an interconnected banyan-tree community holds a shining shield of trust together.",
+            "graphics_and_overlays": "Icon equation: 'Caring Ties + Roots ➔ Pride in Keeping Promises!'",
+            "audio_and_sfx": "Gentle bamboo flute + uplifting string harmony.",
+            "on_screen_caption_en": "Without caring bonds, people feel no shame in breaking trust."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Monsoon raindrops patter safely off the banyan canopy while Nila, Velan, and the ant colony share warm grain cakes inside their cozy lit vault, framing back onto a swaying grass blade outside.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #506 · Chapter 51: Selection and Confidence'.",
+            "audio_and_sfx": "Cozy rain-on-leaves ambience + bright chime finale.",
+            "on_screen_caption_en": "Roots and caring ties keep every promise honest. 🌱"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 506,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் மற்றும் மு. வரதராசனார் உரைகளின்படி 'உலகத்தோடு பற்றும் சுற்றத் தொடர்பும் இல்லாதவர் பழிக்கு நாண மாட்டார்' என்ற கருத்தை, ஆலமரத்தடி எறும்புப் புற்றும் நாடோடி வண்டும் கொண்ட இயற்கை நீதிக்கதையாகக் குழந்தைகளுக்கு விளக்குகிறது.",
+          "hook_0_to_3s": "\"நாளைக்கு நான் மூணு மலை தாண்டிப் பறந்திடுவேன், என்னை யார் என்ன கேட்க முடியும்!\" என்று பெருமை அடித்தது நாடோடி வண்டு.",
+          "story": "மழைக்காலம் வருவதற்குள் தங்கள் தானியக் களஞ்சியத்தைக் காவல் காக்க செம்மண் எறும்புக் கூட்டத்துக்கு ஒரு பொறுப்பான காவலர் தேவைப்பட்டார். பளபளப்பான நாடோடி வண்டு அங்கே வந்து, \"எனக்கு ஊரும் இல்லை, உறவும் இல்லை, எந்தக் கூட்டத்தோடும் ஒட்டுதலும் இல்லை; நானே காவல் காக்கிறேன்!\" என்றது. புத்திசாலி எறும்பு நிலா அதைச் சோதிக்க மூன்று எள்ளு விதைகள் கொண்ட சிறிய கூடையைக் கொடுத்தது. மதியத்துக்குள் இரண்டு விதைகளைக் கொறித்துவிட்டுத் தோலைத் தூக்கிப் போட்ட வண்டு, \"சாயங்காலம் பறந்து போயிடுவேன், இங்கே பழி வந்தால் எனக்கென்ன?\" என்று தோளைக் குலுக்கியது! நிலா உடனே களஞ்சியத்தைப் பூட்டிவிட்டு, ஆலமர வேரடியில் குடும்பத்தோடு வாழ்ந்து தன் கூட்டத்தின் நற்பெயரை மதிக்கும் வேலன் எறும்பையே காவலராகத் தேர்ந்தெடுத்தது.",
+          "kural_recitation": {
+            "tamil_text": "அற்றாரைத் தேறுதல் ஓம்புக மற்றவர்\nபற்றிலர் நாணார் பழி.",
+            "native_pronunciation_guide": "அற்-றா-ரைத் · தே-று-தல் · ஓம்-பு-க · மற்-ற-வர் | பற்-றி-லர் · நா-ணார் · பழி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "குடும்பம், நண்பர்கள், சமூகம் என யாரிடமும் அன்பும் பிணைப்பும் இல்லாதவரிடம் பெரிய பொறுப்புகளை ஒப்படைப்பதைத் தவிர்க்க வேண்டும் என்கிறார் திருவள்ளுவர். எந்தப் பற்றும் இல்லாதவர்கள் தவறு செய்தால் வரும் பழிக்கு வெட்கப்பட மாட்டார்கள்; அன்பான பிணைப்பு உள்ளவர்களோ தங்கள் நற்பெயரைக் காப்பாற்ற நேர்மையாக நடப்பார்கள்!",
+          "closing_line": "அன்பான வேர்களும் பிணைப்புமே கொடுத்த வாக்கை நேர்மையாகக் காப்பாற்றும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"நாளை மூணு மலை தாண்டிப் போயிடுவேன்—பழி வந்தால் எனக்கென்ன!\" 🪲"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "காவல் காக்க வந்த வண்டுக்கு நிலா எறும்பு 3 எள்ளு விதைச் சோதனை வைத்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கூச்சமே இல்லாமல் 2 விதைகளைத் தின்றது அந்த நாடோடி வண்டு!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கூட்டத்தின் நற்பெயரை மதிக்கும் வேலன் எறும்பிடம் பொறுப்பு சேர்ந்தது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அற்றாரைத் தேறுதல் ஓம்புக மற்றவர் / பற்றிலர் நாணார் பழி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உலகத்தோடு பற்றில்லாதவர் பழிக்கு அஞ்சவோ வெட்கப்படவோ மாட்டார்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "அன்பான வேர்களும் பிணைப்புமே வாக்கை நேர்மையாகக் காக்கும். 🌱"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 506,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Parimelazhagar's insight on 'சுற்றம்/பற்று இலர் பழி நாணார்' (those without community attachment feel no shame at blame) into an ant-colony nature fable where caring roots inspire accountability.",
+          "hook_0_to_3s": "\"Tomorrow I'll be three hills away, so who cares what anyone thinks!\" bragged Hopper the drifter beetle.",
+          "story": "Right before monsoon rains, the red-earth ant colony needed a night guard for their winter grain vault. Shiny-shelled Hopper the drifter beetle strolled up and volunteered, boasting that he had no home tree, no flock, and zero ties anywhere. Wise scout ant Nila tested him first with a tiny basket of three sesame seeds. By noon, Hopper had munched two seeds and tossed the husks aside with a shrug. After all, he planned to fly off before sunset where nobody knew his name! Nila quietly locked the vault and picked steady Velan, whose family lived right under the banyan roots and treasured their colony's good name.",
+          "kural_recitation": {
+            "tamil_text": "அற்றாரைத் தேறுதல் ஓம்புக மற்றவர்\nபற்றிலர் நாணார் பழி.",
+            "native_pronunciation_guide": "AT-raa-raith THEH-ru-dhal OAM-bu-ga MAT-ra-var / PAT-ri-lar NAA-naar PUH-zhi"
+          },
+          "meaning": "Thiruvalluvar cautions leaders not to hand important duties to people who refuse any bond with family, friends, or community. Someone with zero attachment anywhere feels no shame in breaking a promise and walking away, while caring bonds help keep us accountable!",
+          "closing_line": "Roots and caring ties keep every promise honest.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Tomorrow I'll be three hills away—who cares what anyone thinks!\" 🪲"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Hopper offered to guard the ant vault, so Nila gave him a 3-seed test."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He ate two seeds without blushing—he planned to fly off anyway!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Nila chose rooted Velan, who cared deeply about his home's good name."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அற்றாரைத் தேறுதல் ஓம்புக மற்றவர் / பற்றிலர் நாணார் பழி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Without caring bonds, people feel no shame in breaking trust."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Roots and caring ties keep every promise honest. 🌱"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 507,
+      "chapter_number": 51,
+      "chapter_name_tamil": "தெரிந்துதெளிதல்",
+      "chapter_name_english": "Selection and Confidence",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Backward Helmet, Upside-Down Map: Picking Favorites vs. Real Skill!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Choosing someone for a crucial duty purely out of personal affection when they lack the needed knowledge invites every kind of blunder.",
+      "master_script": {
+        "hook_0_to_3s": "Manu was wearing his bike helmet backward and holding the town map upside down.",
+        "story": "Yet right before the Saturday park bicycle relay, team captain Kavin penciled his adorable little cousin Manu in as lead route-navigator. Teammate Aarav tapped his handlebars and raised one eyebrow: \"Kavin, why is Manu leading the turns when he thinks the blue river line is a waterslide?\" Kavin rubbed his neck and admitted he picked Manu simply because Manu was his favorite pal in the world. Just then, Manu proudly pointed left while yelling \"Turn right into the duck pond!\" Both boys burst out laughing. Kavin handed Manu the loudest cheerleader tambourine instead, and asked sharp-eyed map whiz Priya to guide the relay safely to the finish.",
+        "kural_narration": {
+          "tamil_line1": "காதன்மை கந்தா அறிவறியார்த் தேறுதல்",
+          "tamil_line2": "பேதைமை எல்லாந் தரும்.",
+          "pronunciation_syllables": "Kaa-dhan-mai Kan-dhaa A-ri-va-ri-yaarth The-ru-dhal | Pe-dhai-mai El-laan Tha-rum",
+          "iso_15919": "kātaṉmai kantā aṟivaṟiyārt tēṟutal / pētaimai ellān tarum.",
+          "recitation_cadence_note": "Warm, lively rhythm (~90 BPM). Give clear, affectionate lift to 'Kaa-dhan-mai Kan-dhaa', articulate 'A-ri-va-ri-yaarth' cleanly without rushing, pause after 'The-ru-dhal', and land decisively on 'Pe-dhai-mai El-laan Tha-rum'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar explains that leaning only on personal fondness to pick someone for a job they don't yet know how to do brings mistake after mistake. Loving our friends and family is wonderful, and true wisdom means giving people responsibilities they actually have the skill to handle!",
+        "memorable_closing_line": "Love your friends with all your heart, and pick every role by real skill."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp, sunlit 3D Saturday-morning neighborhood animation with expressive peer comedy, chalk-drawn relay tracks, leafy gulmohar park trails, and playful map doodle overlays.",
+          "color_palette": [
+            "#FF6B6B (Gulmohar Relay Red)",
+            "#4ECDC4 (Park Pond Turquoise)",
+            "#FFE66D (Tambourine Sunshine Yellow)",
+            "#1A535C (Compass Navy Teal)",
+            "#F7FFF7 (Chalk-Line White)"
+          ],
+          "character_design": "Kavin (pre-teen captain): sporty teal jersey, clipboard in hand, earnest big-cousin grin. Aarav (peer friend): spectacles, orange cycling gloves, dry-humored raised eyebrow. Little cousin Manu: oversized red bike helmet strapped backward, huge gap-toothed smile, holding a crumpled park map upside down. Priya: calm, focused cyclist with a wrist compass.",
+          "motion_graphics_and_icons": "Dotted cartoon map lines looping comically toward quacking ducks, heart icon vs. compass-skill badge scale, golden Olai Chuvadi scroll hovering over the park finish arch, and rhythmic karaoke highlights."
+        },
+        "audio_direction": {
+          "bgm": "Upbeat acoustic ukulele, bicycle-bell chimes, and snappy snare-brush groove (108 BPM); comical tuba boing when Manu points toward the duck pond; transitions at 0:24 into poised classical Tamil flute and veena; finishes with energetic tambourine and acoustic guitar.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crispy paper-map rustle + comic hollow helmet 'bonk!'"
+            },
+            {
+              "time": "0:05",
+              "cue": "Bicycle freewheel clicking + pencil scratch on clipboard"
+            },
+            {
+              "time": "0:13",
+              "cue": "Cheerful shout + startled duck 'quack-quack!' from the pond"
+            },
+            {
+              "time": "0:19",
+              "cue": "Joyful tambourine jingle + crisp compass click"
+            },
+            {
+              "time": "0:24",
+              "cue": "Bright temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Double bicycle bell 'trin-trin!' + finish-ribbon whoosh"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower third. Bold rounded font with deep compass-navy outline, crisp white fill, and '#FFE66D' sunshine-yellow karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Little Manu stands proudly by a park starting line wearing his red helmet backward over his eyes while studying a colorful route map completely upside down.",
+            "graphics_and_overlays": "Rotating arrows around map: 'NORTH IS... DOWN?!'",
+            "audio_and_sfx": "Playful ukulele pluck + comic paper crinkle.",
+            "on_screen_caption_en": "Manu wore his helmet backward and held the map upside down! 🗺️🙃"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavin writes 'NAVIGATOR: MANU' with a giant heart on the relay clipboard while Aarav leans over his handlebars with a skeptical eyebrow, gesturing from the clipboard to clueless Manu.",
+            "graphics_and_overlays": "Floating heart bubble: 'Favorite Cousin!' bumping into a question mark.",
+            "audio_and_sfx": "Pencil scribble + bicycle gear click.",
+            "on_screen_caption_en": "Still, Kavin picked him as navigator just because he loved his cousin!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Manu points enthusiastically to the left straight at a splashy duck pond while calling out 'Right turn!', making three ducks paddle away in alarm as Kavin and Aarav crack up laughing.",
+            "graphics_and_overlays": "Dotted red cartoon arrow diving straight into a 'DUCK POND!' sign.",
+            "audio_and_sfx": "Tuba slide + funny duck quacks + friendly boyish laughter.",
+            "on_screen_caption_en": "\"Turn right!\" yelled Manu—pointing straight left into the duck pond! 🦆"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin grins, spins Manu's helmet the right way round, hands him a shiny yellow tambourine to cheer, and passes the navigator map to compass-ready Priya at the front bike.",
+            "graphics_and_overlays": "Role swap badges: 'Manu = Chief Cheerleader 🎶' · 'Priya = Skilled Navigator 🧭'.",
+            "audio_and_sfx": "Happy tambourine shake + confident bicycle bell.",
+            "on_screen_caption_en": "Manu got the cheer tambourine, and map-whiz Priya led the route!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi scroll unfurls beneath the sunny gulmohar trees overlooking the park track. Each Tamil seer glows in 4+3 cadence with a bouncing golden compass-star.",
+            "graphics_and_overlays": "Canonical Tamil couplet on golden scroll + clear syllable guide below.",
+            "audio_and_sfx": "Melodic Tamil bamboo flute and veena accompanying crisp recitation.",
+            "on_screen_caption_en": "காதன்மை கந்தா அறிவறியார்த் தேறுதல் / பேதைமை எல்லாந் தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Clean visual balance scale: picking an untrained friend purely out of favoritism tips a bike toward comical mud puddles, while pairing affection with real know-how guides the whole team smoothly across the finish banner.",
+            "graphics_and_overlays": "Visual card: 'Fondness Alone ≠ Know-How · Match Tasks to Real Skill!'",
+            "audio_and_sfx": "Warm acoustic strings + steady rhythm pulse.",
+            "on_screen_caption_en": "Picking someone without know-how just out of fondness brings endless blunders."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Priya leads Kavin and Aarav cleanly across the chalk finish line while Manu shakes his tambourine wildly on the grass—before peeking at a snack wrapper upside down with a giggle.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #507 · Chapter 51: Selection and Confidence'.",
+            "audio_and_sfx": "Festive tambourine jingle + bicycle bell finish.",
+            "on_screen_caption_en": "Love your friends dearly, and pick every role by real skill! 🚲🧭"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 507,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'காதன்மை கந்தா' (அன்புடைமையை மட்டுமே பற்றுக்கோடாகக் கொண்டு) அறிய வேண்டியவற்றை அறியாதவரைப் பொறுப்பில் அமர்த்தினால் எல்லா அறியாமையும் விளையும் என்ற பரிமேலழகர் கருத்தை, சிறுவர்களின் சைக்கிள் போட்டி உரையாடல் வழியே நகைச்சுவையுடன் உணர்த்துகிறது.",
+          "hook_0_to_3s": "மனு தன் சைக்கிள் ஹெல்மெட்டைத் திருப்பி மாட்டிக்கொண்டு ஊர் வரைபடத்தைத் தலைகீழாகப் பிடித்திருந்தான்.",
+          "story": "ஆனாலும் சனிக்கிழமை பூங்கா சைக்கிள் போட்டியில், அணித் தலைவன் கவின் தன் செல்லத் தம்பி மனுவையே வழிகாட்டியாக எழுதி வைத்தான்! நண்பன் ஆரவ் சைக்கிள் மணியைத் தட்டி புருவத்தை உயர்த்தினான்: \"கவின், வரைபடத்தில் இருக்கும் நீல ஆற்றுக் கோட்டை சறுக்குமரம் என்று நினைக்கிற மனு எப்படி நமக்கு வழி காட்டுவான்?\" கவின் தயங்கியபடியே, \"அவன் எனக்கு ரொம்பப் பிடிச்ச தம்பியாச்சே, அதான்!\" என்றான். அடுத்த நொடியே மனு இடது பக்கம் இருந்த வாத்துக் குளத்தைக் காட்டி, \"வலது பக்கம் திரும்புங்க!\" என்று கத்த, இருவரும் விழுந்து விழுந்து சிரித்தார்கள். உடனே கவின் மனுவிடம் உற்சாகமாகத் தட்ட ஒரு கஞ்சிராவைக் கொடுத்துவிட்டு, திசை அறிந்த பிரியாவை வழிகாட்டியாகத் தேர்ந்தெடுத்தான்.",
+          "kural_recitation": {
+            "tamil_text": "காதன்மை கந்தா அறிவறியார்த் தேறுதல்\nபேதைமை எல்லாந் தரும்.",
+            "native_pronunciation_guide": "கா-தன்-மை · கந்-தா · அறி-வறி-யார்த் · தே-று-தல் | பே-தை-மை · எல்-லாந் · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரு செயலுக்குத் தேவையான அறிவும் திறமையும் இல்லாதவரை, அவர் மீதுள்ள பாசத்தை மட்டுமே காரணமாக வைத்துப் பொறுப்பில் அமர்த்தினால், அது அடுத்தடுத்துப் பல குழப்பங்களையும் அறியாமையையுமே தரும் என்கிறார் திருவள்ளுவர். அன்பை மனமாரக் காட்டுவோம்; பொறுப்பைத் திறமை பார்த்துக் கொடுப்போம்!",
+          "closing_line": "நண்பர்களை மனமார நேசியுங்கள்; பொறுப்பைத் திறமை பார்த்துத் தேர்ந்தெடுங்கள்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தலைகீழ் வரைபடம், திருப்பி மாட்டிய ஹெல்மெட்டுடன் நின்றான் மனு! 🗺️🙃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பாசத்தினால் அவனையே சைக்கிள் போட்டி வழிகாட்டியாக்கினான் கவின்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வாத்துக் குளத்தைக் காட்டி \"வலது பக்கம் போங்க!\" என்றான் மனு! 🦆"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மனுவுக்குக் கஞ்சிரா, திறமையான பிரியாவுக்கு வழிகாட்டிப் பொறுப்பு!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "காதன்மை கந்தா அறிவறியார்த் தேறுதல் / பேதைமை எல்லாந் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்பை மட்டும் வைத்துத் திறமையற்றவரைத் தேர்ந்தால் குழப்பமே மிஞ்சும்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நண்பர்களை நேசியுங்கள்; பொறுப்பைத் திறமை பார்த்துக் கொடுங்கள்! 🚲🧭"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 507,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures 'காதன்மை கந்தா அறிவறியார்த் தேறுதல்' (choosing the unlearned leaning on personal fondness) through lighthearted peer banter at a neighborhood bike relay—showing kids that true friendship honors real skill rather than blind favoritism.",
+          "hook_0_to_3s": "Manu was wearing his bike helmet backward and holding the town map upside down.",
+          "story": "Yet right before Saturday's park bicycle relay, team captain Kavin penciled his little cousin Manu in as lead route-navigator. Teammate Aarav tapped his handlebars and raised an eyebrow: \"Kavin, why is Manu calling the turns when he thinks that blue river line is a waterslide?\" Kavin rubbed his neck and admitted he picked Manu simply because Manu was his favorite pal in the world. Right on cue, Manu pointed left and shouted, \"Turn right into the duck pond!\" Both boys cracked up laughing. Kavin gave Manu the loudest cheerleader tambourine instead, and asked sharp-eyed map whiz Priya to guide their team to the finish.",
+          "kural_recitation": {
+            "tamil_text": "காதன்மை கந்தா அறிவறியார்த் தேறுதல்\nபேதைமை எல்லாந் தரும்.",
+            "native_pronunciation_guide": "KAA-dhan-mai KAN-dhaa UH-ri-vuh-ri-yaarth THEH-ru-dhal / PEH-dhai-mai EL-laan THUH-rum"
+          },
+          "meaning": "Thiruvalluvar teaches that picking someone for an important job purely out of personal affection—when they haven't learned what the job needs—leads to blunder after blunder. Cherish the people you love, and assign responsibilities based on real know-how!",
+          "closing_line": "Love your friends with all your heart, and pick every role by real skill.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Manu wore his helmet backward and held the map upside down! 🗺️🙃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Still, Kavin picked him as navigator just because he loved his cousin!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"Turn right!\" yelled Manu—pointing straight left into the duck pond! 🦆"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Manu got the cheer tambourine, and map-whiz Priya led the route!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "காதன்மை கந்தா அறிவறியார்த் தேறுதல் / பேதைமை எல்லாந் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Choosing without know-how out of fondness alone brings endless blunders."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Love your friends dearly, and pick every role by real skill! 🚲🧭"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 508,
+      "chapter_number": 51,
+      "chapter_name_tamil": "தெரிந்துதெளிதல்",
+      "chapter_name_english": "Selection and Confidence",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Three Goats, One Spinning Hose, and the Unchecked 'Plant Whisperer'!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Handing important responsibility to an unexamined stranger creates lasting trouble not only today, but also for the future generations who inherit what we leave behind.",
+      "master_script": {
+        "hook_0_to_3s": "SPLASH! BLEAT! CRASH! Three muddy goats were surfing through the school garden sprinkler.",
+        "story": "Every year, fifth-graders passed the school's prized Heritage Mango and Herb Garden down to the incoming fourth-graders. Before a holiday weekend, garden captain Dev needed someone to water the beds—so without asking a single question, he handed the brass gate key to a flashy passerby kid who boasted, \"Relax, I'm a legendary plant whisperer!\" Ten minutes into Saturday, the untested helper cranked the tap full blast, left the gate wide open, and wandered off for ice cream! A wild hose whipped around like a green dragon while three street goats trotted in, munched the marigold border, and trampled next year's sapling nursery into mud soup. Dev and two younger classes spent weeks replanting what one careless five-second choice had wrecked.",
+        "kural_narration": {
+          "tamil_line1": "தேரான் பிறனைத் தெளிந்தான் வழிமுறை",
+          "tamil_line2": "தீரா இடும்பை தரும்.",
+          "pronunciation_syllables": "The-raan Pi-ra-naith The-lin-dhaan Va-zhi-mu-rai | Thee-raa I-dum-bai Tha-rum",
+          "iso_15919": "tērāṉ piṟaṉait teḷintāṉ vaḻimuṟai / tīrā iṭumpai tarum.",
+          "recitation_cadence_note": "Crisp, cautionary rhythm (~88 BPM). Sustain the long vowels in 'The-raan' and 'Thee-raa' for classic Venpa symmetry, pause cleanly after 'Va-zhi-mu-rai', and deliver 'Thee-raa I-dum-bai Tha-rum' with clear storytelling gravity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns that trusting a stranger with key duties without checking their character and track record first doesn't just cause trouble today. Its ripple effects can pass unending hardship down to 'vazhimurai'—the future generations and successors who inherit our work!",
+        "memorable_closing_line": "One unchecked choice today can leave a tangled mess for tomorrow's crew."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "High-energy slapstick 3D cartoon animation with expressive water physics, comical munching goats, sunlit school courtyard garden beds, and crisp visual domino-chain graphics.",
+          "color_palette": [
+            "#2A9D8F (Garden Hose Emerald)",
+            "#F4A261 (Marigold Petal Orange)",
+            "#E76F51 (Terracotta Flower-Pot Clay)",
+            "#457B9D (Sprinkler Splash Blue)",
+            "#FEFAE0 (Sunlit Courtyard Cream)"
+          ],
+          "character_design": "Dev (fifth-grade garden captain): rolled-up sleeves, green canvas apron, holding a soggy mop in disbelief. Flashy passerby kid: mirrored sunglasses, finger-guns pose, licking an ice-cream cone down the street. Three mischievous spotted goats wearing accidental marigold garlands.",
+          "motion_graphics_and_icons": "Domino-tile chain reaction icons ('No Check ➔ Open Gate ➔ Goat Invasion!'), calendar pages flipping to next year's incoming class, golden Olai Chuvadi scroll dry beneath a mango-tree canopy, and splash-drop karaoke markers."
+        },
+        "audio_direction": {
+          "bgm": "Zany pizzicato strings, clarinet runs, and comical percussion (116 BPM) driving the garden chaos; quick record-scratch rewind to Friday's key handoff; serene classical Tamil veena and flute interlude at 0:24; uplifting cooperative acoustic guitar finish.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Wild sprinkler 'whoosh-splash!' + funny goat 'baaa!' + terracotta pot wobble"
+            },
+            {
+              "time": "0:05",
+              "cue": "Brass gate key jingle + breezy 'finger-snap' swagger"
+            },
+            {
+              "time": "0:13",
+              "cue": "Pressurized water-hose whip + happy goat munching marigolds"
+            },
+            {
+              "time": "0:19",
+              "cue": "Squelchy mud boots + teamwork shovel clink"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear bronze bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Fresh seedling sprout 'pop!' + cheerful courtyard bell"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Chunky rounded comic-sans-style bold lettering with dark slate-teal outline, crisp white fill, and '#F4A261' marigold-orange active syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Chaos freeze-frame in a lush school courtyard garden: a green garden hose spins like a lasso spraying rainbows while three grinning goats wearing marigold crowns skid across muddy beds!",
+            "graphics_and_overlays": "Comic burst banner: 'GOAT STAMPEDE IN THE HERITAGE GARDEN?!'",
+            "audio_and_sfx": "Sprinkler whoosh + comical goat bleat + cymbal splash.",
+            "on_screen_caption_en": "SPLASH! BLEAT! Three muddy goats were surfing the garden sprinkler! 🐐💦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick flashback to Friday afternoon: Dev stands under the wooden 'PASS-IT-DOWN HERITAGE GARDEN' sign and tosses the brass key without a single test to a sunglasses-wearing stranger striking a cool pose.",
+            "graphics_and_overlays": "Unchecked clipboard pop-up: 'Experience Checked? ZERO! · References? ZERO!'",
+            "audio_and_sfx": "Rewind zip + key toss clink + jaunty clarinet riff.",
+            "on_screen_caption_en": "Dev gave the garden key to an untested stranger without checking a thing!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The stranger strolls away licking a mango popsicle leaving the tap blasting and gate swinging wide; goats trot straight in and trample the 'NEXT YEAR'S 4TH-GRADE SAPLINGS' tray!",
+            "graphics_and_overlays": "Falling domino icons knocking over 'This Year' and 'Next Year's Class' signs.",
+            "audio_and_sfx": "Water blast roar + crunching marigolds + comical trombone slide.",
+            "on_screen_caption_en": "Open gate, wild hose—even next year's baby saplings got trampled!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Mud-splattered Dev gently shoos the goats out and teams up with younger third- and fourth-graders to replant the nursery trays, pinning a 'TEST FIRST BEFORE TRUSTING' checklist on the gate.",
+            "graphics_and_overlays": "Checklist badge lighting up with a golden checkmark.",
+            "audio_and_sfx": "Gate latch click + warm determined acoustic strum.",
+            "on_screen_caption_en": "One blind choice left weeks of cleanup for incoming classes too."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "Beneath the grand heritage mango tree, a radiant golden Olai Chuvadi scroll unfurls in calm sunlight. Each Tamil seer illuminates in 4+3 rhythm with a glowing mango-leaf marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on golden scroll + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear recitation.",
+            "on_screen_caption_en": "தேரான் பிறனைத் தெளிந்தான் வழிமுறை / தீரா இடும்பை தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook ripple-pond diagram: dropping an 'Untested Stranger' stone sends waves bumping across three concentric rings labeled 'Today', 'Tomorrow', and 'Future Generations (Vazhimurai)'.",
+            "graphics_and_overlays": "Clean visual flow: 'Check Character First ➔ Protect Today & Future Generations!'",
+            "audio_and_sfx": "Gentle santoor ripples + warm orchestral strings.",
+            "on_screen_caption_en": "Trusting an untested stranger passes lasting trouble to future generations."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Fresh green mango saplings stand tall inside the neatly latched garden while Dev carefully tests a new helper's watering skills first—as one curious goat peeks politely from outside the fence.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #508 · Chapter 51: Selection and Confidence'.",
+            "audio_and_sfx": "Cheerful acoustic finale + tiny polite goat bleat.",
+            "on_screen_caption_en": "One unchecked choice today can leave a mess for tomorrow's crew! 🌱🔑"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 508,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பின்புலமும் குணமும் ஆராயாமல் அயலாரை நம்பிப் பொறுப்பை ஒப்படைத்தால், அத்துன்பம் நம்மை மட்டுமல்லாமல் வரும் தலைமுறையினரையும் ('வழிமுறை') பாதிக்கும் என்ற குறள் கருத்தை, பள்ளியின் தலைமுறைத் தோட்டத்தில் புகுந்த ஆடுகளின் நகைச்சுவைக் கதையாக விவரிக்கிறது.",
+          "hook_0_to_3s": "சளப்! மேஏஏ! படார்! பள்ளிக்கூடத் தோட்டத்து நீர்த்தெளிப்பானில் மூன்று சேற்று ஆடுகள் சறுக்கி விளையாடிக்கொண்டிருந்தன!",
+          "story": "ஒவ்வொரு வருடமும் ஐந்தாம் வகுப்பு மாணவர்கள் தங்கள் பள்ளியின் பாரம்பரிய மாமர மூலிகைத் தோட்டத்தை அடுத்த வகுப்பு தம்பி தங்கைகளிடம் பெருமையோடு ஒப்படைப்பார்கள். விடுமுறை வாரத்தில் செடிகளுக்குத் தண்ணீர் ஊற்ற தோட்டத் தலைவன் தேவ் ஆள் தேடியபோது, எதையுமே விசாரிக்காமல், \"நான் செடிகளோடே பேசுவேன்!\" என்று பெருமை அடித்த ஒரு புதிய பையனிடம் தோட்டச் சாவியைக் கொடுத்துவிட்டான். சனிக்கிழமை காலையில் குழாயை முழு வேகத்தில் திறந்துவிட்டு, கதவையும் மூடாமல் ஐஸ்கிரீம் சாப்பிடப் போய்விட்டான் அவன்! உள்ளே புகுந்த மூன்று தெரு ஆடுகள் சாமந்திப் பூக்களை மென்றுவிட்டு, அடுத்த வருட வகுப்புக்காக வளர்த்த இளங்கன்று நாற்றங்காலையே சேற்றுக் கூழாக்கிவிட்டன. ஐந்து நொடியில் ஆராயாமல் எடுத்த ஒரு முடிவு, அடுத்த வகுப்புப் பிள்ளைகளுக்கும் பல வார உழைப்பைக் கொடுத்துவிட்டது!",
+          "kural_recitation": {
+            "tamil_text": "தேரான் பிறனைத் தெளிந்தான் வழிமுறை\nதீரா இடும்பை தரும்.",
+            "native_pronunciation_guide": "தே-ரான் · பிற-னைத் · தெளிந்-தான் · வழி-மு-றை | தீ-ரா · இடும்-பை · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவருடைய குணத்தையும் செயல்களையும் நன்கு ஆராயாமல் புதியவரிடம் முக்கியப் பொறுப்பை ஒப்படைத்தால், அதனால் வரும் துன்பம் நம்மோடு நிற்காது; நம்மைத் தொடர்ந்து வரும் அடுத்தடுத்த தலைமுறையினருக்கும் நீங்காத துன்பத்தைக் கொடுத்துவிடும் என்று எச்சரிக்கிறார் திருவள்ளுவர்!",
+          "closing_line": "இன்று ஆராயாமல் எடுக்கும் ஒரு முடிவு நாளைய தலைமுறைக்கும் பெரும் சுமையாகும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சளப்! மேஏஏ! தோட்டத்து நீர்த்தெளிப்பானில் 3 சேற்று ஆடுகள் ஆட்டம்! 🐐💦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "எதையும் ஆராயாமல் புதியவனிடம் தோட்டச் சாவியைக் கொடுத்தான் தேவ்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "திறந்த கதவு, பீய்ச்சிய குழாய்—அடுத்த வகுப்பு நாற்றங்காலும் பாழானது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஆராயாத ஒரு முடிவு அடுத்த வகுப்புத் தம்பிகளுக்கும் பெரும் சுமையானது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தேரான் பிறனைத் தெளிந்தான் வழிமுறை / தீரா இடும்பை தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஆராயாமல் பிறரை நம்பினால் வரும் தலைமுறைக்கும் நீங்காத துன்பம் வரும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "இன்று ஆராயாமல் எடுக்கும் முடிவு நாளைய குழுவுக்கும் சுமையாகும்! 🌱🔑"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 508,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's warning on 'வழிமுறை தீரா இடும்பை' (trouble cascading even to successors/posterity) into a funny school Heritage Garden mishap where an untested helper wrecks saplings meant for incoming younger classes.",
+          "hook_0_to_3s": "SPLASH! BLEAT! CRASH! Three muddy goats were surfing through the school garden sprinkler.",
+          "story": "Every year, fifth-graders passed their school's prized Heritage Mango Garden down to the incoming fourth-graders. Before a holiday weekend, garden captain Dev needed someone to water the beds. Without checking a single detail, he handed the gate key to a smooth-talking stranger who bragged, \"Relax, I'm a legendary plant whisperer!\" On Saturday morning, that untested helper cranked the hose full blast, left the gate wide open, and strolled off for ice cream! Three street goats trotted in, munched the marigolds, and trampled next year's baby sapling beds into mud soup. Dev and two younger classes spent weeks fixing what one unchecked choice had ruined.",
+          "kural_recitation": {
+            "tamil_text": "தேரான் பிறனைத் தெளிந்தான் வழிமுறை\nதீரா இடும்பை தரும்.",
+            "native_pronunciation_guide": "THEH-raan PI-ruh-naith THEH-lin-dhaan VUH-zhi-mu-rai / THEE-raa I-dum-bai THUH-rum"
+          },
+          "meaning": "Thiruvalluvar warns that trusting an unexamined stranger with important responsibility doesn't just hurt us right now. Its ripple effects can pass lasting trouble down to 'vazhimurai'—the future generations and younger crews who inherit what we protect!",
+          "closing_line": "One unchecked choice today can leave a tangled mess for tomorrow's crew.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SPLASH! BLEAT! Three muddy goats were surfing the garden sprinkler! 🐐💦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Dev gave the garden key to an untested stranger without checking a thing!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Open gate, wild hose—even next year's baby saplings got trampled!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "One blind choice left weeks of cleanup for incoming classes too."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தேரான் பிறனைத் தெளிந்தான் வழிமுறை / தீரா இடும்பை தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Trusting an untested stranger passes lasting trouble to future generations."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "One unchecked choice today can leave a mess for tomorrow's crew! 🌱🔑"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 509,
+      "chapter_number": 51,
+      "chapter_name_tamil": "தெரிந்துதெளிதல்",
+      "chapter_name_english": "Selection and Confidence",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Inside the Rainy Thanjavur Veena Workshop: Test First, Then Trust!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Never entrust anyone with responsibility without testing them first; once tested, confidently assign each person the work that matches their proven strength.",
+      "master_script": {
+        "hook_0_to_3s": "Rain tapped the tiled roof of the Thanjavur workshop while fragrant wood shavings curled on the floor.",
+        "story": "Sitting quietly by the doorway, young Meera watched master instrument-maker Selvam welcome two eager apprentices before crafting a festival veena. Selvam didn't hand out chisels right away. First, he placed three blocks of jackfruit wood before Arun and watched how patiently Arun tapped each block to hear its hollow ring. Next, he asked Yazhini to match two brass strings by ear alone. Once both apprentices proved their true gifts, Selvam didn't hover or nag for a single minute—he calmly entrusted Arun with carving the resonant bowl and Yazhini with setting the twenty-four brass frets in wax, letting their tested skills sing.",
+        "kural_narration": {
+          "tamil_line1": "தேறற்க யாரையும் தேராது தேர்ந்தபின்",
+          "tamil_line2": "தேறுக தேறும் பொருள்.",
+          "pronunciation_syllables": "The-rar-ka Yaa-rai-yum The-raa-dhu Thern-dha-pin | The-ru-ga The-rum Po-rul",
+          "iso_15919": "tēṟaṟka yāraiyum tērātu tērntapiṉ / tēṟuka tēṟum poruḷ.",
+          "recitation_cadence_note": "Poised, musical alliterative cadence (~86 BPM). Highlight Thiruvalluvar's sparkling five-fold 'தே' alliteration ('The-rar-ka ... The-raa-dhu · Thern-dha-pin | The-ru-ga · The-rum') cleanly and rhythmically like plucked veena strings."
+        },
+        "kid_friendly_meaning": "Notice how poet Thiruvalluvar weaves five musical words starting with 'Thae' into one couplet! He teaches two balanced rules: never trust anyone blindly before testing their ability, and once you have tested them well, trust them wholeheartedly with the exact tasks where their proven talents fit!",
+        "memorable_closing_line": "Test carefully first, then match each person to the work where they shine."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, atmospheric 2.5D/3D artisan slice-of-life animation bathed in golden brass-lamp light, monsoon rain glistening outside carved wooden windows, rich jackfruit-wood grain textures, and delicate musical wave ribbons.",
+          "color_palette": [
+            "#B5651D (Seasoned Jackfruit Wood)",
+            "#D4AF37 (Polished Veena Brass)",
+            "#3A5A40 (Monsoon Courtyard Moss)",
+            "#264653 (Deep Indigo Raindrop)",
+            "#FFF8E7 (Warm Lamp-Lit Ivory)"
+          ],
+          "character_design": "Meera (observant pre-teen): braided hair with ribbon, sitting cross-legged sketching in a notebook. Master Selvam: calm craftsman in a cotton kurta with sawdust on his cuffs. Arun: steady-handed woodcarver apprentice listening closely to timber grain. Yazhini: sharp-eared string-tuner apprentice with keen focus.",
+          "motion_graphics_and_icons": "Shimmering golden sound-wave rings rising from tapped wood and tuned brass strings, puzzle-piece skill-match badges, golden Olai Chuvadi scroll framed by lotus-carved pillars, and veena-string karaoke highlights."
+        },
+        "audio_direction": {
+          "bgm": "Gentle monsoon rain ambience layered with contemplative solo Saraswati veena plucks and soft tabla tarang (88 BPM); builds subtly as carving rhythm and string tuning harmonize into a rich raga chord from 0:24 through 0:48.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soothing rain on clay roof tiles + crisp wood-plane curl sound"
+            },
+            {
+              "time": "0:06",
+              "cue": "Three resonant knuckle taps on hollow jackfruit timber"
+            },
+            {
+              "time": "0:12",
+              "cue": "Pure, shimmering brass veena string 'twang-hum' locking into pitch"
+            },
+            {
+              "time": "0:18",
+              "cue": "Rhythmic chisel tap + calm tea-cup set down as Master Selvam steps back"
+            },
+            {
+              "time": "0:24",
+              "cue": "Harmonic tanpura drone + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Luminous finished veena glissando chord echoing into the rain"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Elegant rounded serif-sans hybrid with deep indigo outline, warm ivory fill, and '#D4AF37' polished-brass karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of golden wood shavings curling across a sunlit workbench inside a cozy Thanjavur veena workshop while silver monsoon rain patters off red clay roof tiles outside.",
+            "graphics_and_overlays": "Subtle warm title card: 'THANJAVUR VEENA WORKSHOP · RAINY AFTERNOON'",
+            "audio_and_sfx": "Soft clay-tile rain patter + crisp wood-shaving curl.",
+            "on_screen_caption_en": "Rain tapped the workshop roof as fragrant wood shavings curled... 🌧️🎶"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Meera watches quietly from a wooden stool as Master Selvam holds back the carving tools and first tests Arun with three timber blocks and Yazhini with two unlabelled brass strings.",
+            "graphics_and_overlays": "Floating artisan test icons: 'Timber Ear Test 🪵' & 'Pitch Tuning Test 🎵'.",
+            "audio_and_sfx": "Three hollow timber taps + pure brass string pluck.",
+            "on_screen_caption_en": "Master Selvam didn't guess—he tested Arun's wood-ear and Yazhini's pitch first."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Arun selects the richest-ringing jackfruit block on the third tap, while Yazhini tunes both strings into glowing golden unison—revealing each apprentice's distinct natural strength.",
+            "graphics_and_overlays": "Glowing sound-wave halos matching Arun to 'Resonant Carving' and Yazhini to 'Precision Frets'.",
+            "audio_and_sfx": "Harmonious string resonance chime.",
+            "on_screen_caption_en": "Each test revealed the exact craft where each apprentice truly shone!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Selvam hands Arun the bowl-carving gouge and Yazhini the twenty-four brass frets, then steps back serenely without hovering while both apprentices work in confident harmony.",
+            "graphics_and_overlays": "Two-step golden seal: '1. Test Thoroughly ➔ 2. Entrust Confidently!'",
+            "audio_and_sfx": "Gentle chisel rhythm + warm tanpura swell.",
+            "on_screen_caption_en": "Once tested, Selvam trusted each with their right work without hovering."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "Above the gleaming half-finished Saraswati veena, a golden Olai Chuvadi scroll unfurls. Each of the five 'தே' ('Thae') words sparkles like a plucked golden string in 4+3 Venpa meter.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + musical string-ripple syllable guide.",
+            "audio_and_sfx": "Classical Saraswati veena melody accompanying clear Kural recitation.",
+            "on_screen_caption_en": "தேறற்க யாரையும் தேராது தேர்ந்தபின் / தேறுக தேறும் பொருள்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated puzzle-craft diagram showing different tested talents locking neatly into their matching workshop tasks—building a radiant, singing veena together without doubt.",
+            "graphics_and_overlays": "Flow diagram: 'Never Trust Blindly ➔ Test First ➔ Assign Fitting Duties with Full Trust!'",
+            "audio_and_sfx": "Graceful bamboo flute + soft mridangam cadence.",
+            "on_screen_caption_en": "Never trust without testing; once tested, entrust each with fitting duties!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Master Selvam plucks one rich, golden note on the completed festival veena as Meera sketches a smile in her notebook and raindrops glisten off the tiled eaves outside.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #509 · Chapter 51: Selection and Confidence'.",
+            "audio_and_sfx": "Resonant festival veena glissando + gentle rain fade.",
+            "on_screen_caption_en": "Test carefully first, then match each person to the work where they shine. 🪕✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 509,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தஞ்சாவூர் வீணைப் பட்டறையின் மழைக்கால அமைதியான காட்சியின் வழியே, 'யாரையும் ஆராயாமல் தெளியக்கூடாது; ஆராய்ந்த பின் அவரவர் ஆற்றலுக்கு ஏற்ற செயல்களைச் சந்தேகமின்றி ஒப்படைக்க வேண்டும்' ('தேறும் பொருள்') என்ற பரிமேலழகர் நுட்பத்தை விளக்குகிறது.",
+          "hook_0_to_3s": "தஞ்சாவூர் வீணைப் பட்டறையின் ஓட்டுக் கூரையில் மழை தாளம் போட, உள்ளே பலா மரச் சீவல்கள் மணம் வீசின.",
+          "story": "வாசல் ஓரமாய் அமர்ந்திருந்த சிறுமி மீரா, திருவிழா வீணை செய்வதற்கு முன் தலைமை ஆசாரி செல்வம் இரண்டு சீடர்களை எப்படித் தேர்ந்தெடுக்கிறார் என்பதைக் கவனித்தாள். செல்வம் உடனே உளியைக் கொடுத்துவிடவில்லை. முதலில் அருணிடம் மூன்று பலா மரத் துண்டுகளைக் கொடுத்துத் தட்டி ஒலி கேட்கச் சொன்னார்; யாழினியிடம் இரண்டு பித்தளைத் தந்திகளைக் காதால் கேட்டுச் சுருதி சேர்க்கச் சொன்னார். இருவரின் தனித்திறமையும் உறுதியான பிறகு, செல்வம் கொஞ்சமும் சந்தேகப்படாமல் அருணிடம் வீணைக் குடத்தைக் குடையவும், யாழினியிடம் இருபத்து நான்கு மெட்டுகளை அமைக்கவும் முழு நம்பிக்கையோடு பொறுப்பை ஒப்படைத்தார்.",
+          "kural_recitation": {
+            "tamil_text": "தேறற்க யாரையும் தேராது தேர்ந்தபின்\nதேறுக தேறும் பொருள்.",
+            "native_pronunciation_guide": "தே-றற்-க · யா-ரை-யும் · தே-ரா-து · தேர்ந்-த-பின் | தே-று-க · தே-றும் · பொருள் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரே குறளில் 'தே' என்று தொடங்கும் ஐந்து அழகான சொற்களைத் திருவள்ளுவர் கோத்திருப்பதைக் கேட்டீர்களா? யாரையும் நன்கு ஆராயாமல் நம்பிப் பொறுப்பு கொடுக்கக் கூடாது; ஆராய்ந்து தெளிந்த பிறகோ, அவரவர் திறமைக்கு ஏற்ற பணிகளைத் தயக்கமும் சந்தேகமும் இல்லாமல் ஒப்படைத்து நம்ப வேண்டும்!",
+          "closing_line": "முதலில் நிதானமாக ஆராய்ந்து தெளியுங்கள்; பிறகு அவரவர் ஒளிரும் பணியை நம்பி ஒப்படையுங்கள்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழை நனைந்த தஞ்சாவூர் பட்டறையில் பலா மரச் சீவல்கள் மணம் வீசின... 🌧️🎶"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆசாரி செல்வம் முதலில் அருணின் மர அறிவையும் யாழினியின் சுருதியையும் சோதித்தார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சோதனையில் ஒவ்வொரு சீடரின் தனித்திறமையும் தெளிவாக வெளிப்பட்டது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தெளிந்த பின் அவரவர்க்கு ஏற்ற பணியை முழு நம்பிக்கையோடு ஒப்படைத்தார்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தேறற்க யாரையும் தேராது தேர்ந்தபின் / தேறுக தேறும் பொருள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஆராயாமல் நம்ப வேண்டாம்; ஆராய்ந்த பின் ஏற்ற பணியைத் தயங்காமல் கொடுங்கள்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "முதலில் ஆராய்ந்து தெளியுங்கள்; பிறகு ஏற்ற பணியை நம்பி ஒப்படையுங்கள். 🪕✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 509,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Honors both classical layers of 'தேறுக தேறும் பொருள்' (V.V.S. Aiyar's 'give each the work for which he is fit' and Parimelazhagar's 'entrust fitting duties without lingering doubt') through a serene rainy-afternoon slice-of-life inside a Thanjavur veena workshop.",
+          "hook_0_to_3s": "Rain tapped the tiled roof of the Thanjavur workshop while fragrant wood shavings curled on the floor.",
+          "story": "Sitting quietly by the doorway, young Meera watched master craftsman Selvam welcome two eager apprentices before building a festival veena. Selvam didn't hand out tools blindly. First, he watched Arun patiently tap three blocks of jackfruit wood to hear their hollow ring, and listened as Yazhini tuned two brass strings purely by ear. Once both proved their true strengths, Selvam stepped back completely—entrusting Arun with carving the resonant soundbowl and Yazhini with setting the twenty-four frets, without hovering or second-guessing a single stroke.",
+          "kural_recitation": {
+            "tamil_text": "தேறற்க யாரையும் தேராது தேர்ந்தபின்\nதேறுக தேறும் பொருள்.",
+            "native_pronunciation_guide": "THEH-rar-ka YAA-rai-yum THEH-raa-dhu THERN-dha-pin / THEH-ru-ga THEH-rum PO-rul"
+          },
+          "meaning": "Listen to how Thiruvalluvar weaves five rhythmic words starting with 'Thae' into one couplet! He gives us two golden steps: never entrust anyone with duties before testing them, and once tested, match each person to the work they fit and trust them confidently!",
+          "closing_line": "Test carefully first, then match each person to the work where they shine.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rain tapped the workshop roof as fragrant wood shavings curled... 🌧️🎶"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Master Selvam didn't guess—he tested Arun's wood-ear and Yazhini's pitch first."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Each test revealed the exact craft where each apprentice truly shone!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Once tested, Selvam trusted each with their right work without hovering."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தேறற்க யாரையும் தேராது தேர்ந்தபின் / தேறுக தேறும் பொருள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Never trust without testing; once tested, entrust each with fitting duties!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Test carefully first, then match each person to the work where they shine. 🪕✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 510,
+      "chapter_number": 51,
+      "chapter_name_tamil": "தெரிந்துதெளிதல்",
+      "chapter_name_english": "Selection and Confidence",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Mystery of the Two Dark Watchtowers: Blind Trust vs. Nagging Doubt!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Trusting someone without testing them first and doubting someone who has already proven trustworthy are twin mistakes that both bring endless trouble.",
+      "master_script": {
+        "hook_0_to_3s": "How did young Prince Ilan plunge BOTH of his hilltop watchtowers into the dark on the same night?",
+        "story": "In a starry coastal fortress, Prince Ilan guarded two signal beacons that guided night fishing boats home. For the East Tower, Ilan hired a smooth-talking traveler without a single test—and by midnight, that untested keeper was snoring loudly while his unlit lamp went cold! Panicked, Ilan sprinted to the West Tower, where veteran astronomer-guard Ponni had kept the flame bright through ten stormy monsoons. Suddenly doubting everyone, Ilan flung open Ponni's wind-shutters every two minutes—\"Are you sure you poured sesame oil? Let me inspect that wick!\"—until a gust rushed through the open door and snuffed her steady beacon right out! Standing between two dark towers, Ilan finally solved the riddle: blind trust before testing and nagging suspicion after testing had ruined both lights.",
+        "kural_narration": {
+          "tamil_line1": "தேரான் தெளிவும் தெளிந்தான்கண் ஐயுறவும்",
+          "tamil_line2": "தீரா இடும்பை தரும்.",
+          "pronunciation_syllables": "The-raan The-li-vum The-lin-dhaan-kan Ai-yu-ra-vum | Thee-raa I-dum-bai Tha-rum",
+          "iso_15919": "tērāṉ teḷivum teḷintāṉkaṇ aiyuṟavum / tīrā iṭumpai tarum.",
+          "recitation_cadence_note": "Balanced, resonant royal-fable cadence (~88 BPM). Contrast the two symmetrical halves of line 1—'The-raan The-li-vum' (slight pause) and 'The-lin-dhaan-kan Ai-yu-ra-vum'—before uniting both in the weighty verdict 'Thee-raa I-dum-bai Tha-rum'."
+        },
+        "kid_friendly_meaning": "Closing Chapter Fifty-One, Thiruvalluvar pairs two opposite mistakes that cause the exact same endless trouble: trusting someone before you ever test them, and hovering with unfair suspicion over someone who has already proven loyal and capable. Wise confidence tests carefully first, and then stands steady!",
+        "memorable_closing_line": "Blind trust before testing and nagging doubt after testing both put out the lamp."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Cinematic South Indian storybook folktale animation with moonlit granite watchtowers, glowing brass lighthouse beacons, starry Arabian/Bay coast skies, and dramatic warm-amber vs. cool-midnight lighting.",
+          "color_palette": [
+            "#FFB703 (Beacon Flame Amber)",
+            "#1D3557 (Starry Fortress Midnight)",
+            "#457B9D (Moonlit Sea Slate)",
+            "#E63946 (Royal Cloak Crimson)",
+            "#F1FAEE (Lantern Glow Ivory)"
+          ],
+          "character_design": "Prince Ilan (earnest young royal youth): crimson vest with brass astrolabe badge, windswept hair, rushing breathlessly between towers. Untested East Keeper: boastful traveler snoozing beside an empty oil jar. Veteran Guard Ponni: poised astronomer-watchkeeper with silver-streaked braid, brass telescope, and calm dignity.",
+          "motion_graphics_and_icons": "Twin watchtower silhouette meter ('East Tower: Untested = OUT!' · 'West Tower: Over-Doubted = OUT!'), balanced golden trust compass, golden Olai Chuvadi scroll shining like a constellation above the sea, and flame-spark karaoke markers."
+        },
+        "audio_direction": {
+          "bgm": "Mysterious santoor, low cello pizzicato, and sea-breeze percussion (98 BPM) setting the two-tower riddle; comical snore bassoon in East Tower and frantic strings in West Tower; majestic classical Tamil veena and nadaswaram-flute blend at 0:24; triumphant warm brass-and-strings resolution.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Double lantern 'poof-poof!' extinguishing into coastal wind + mystery chime"
+            },
+            {
+              "time": "0:06",
+              "cue": "Comical loud snore + cold metal lantern clink in East Tower"
+            },
+            {
+              "time": "0:13",
+              "cue": "Hurried stone-stair footsteps + wooden shutter bang + wind gust 'whoosh!'"
+            },
+            {
+              "time": "0:19",
+              "cue": "Flint spark relighting brass beacon + steady warm flame roar"
+            },
+            {
+              "time": "0:24",
+              "cue": "Deep temple bell + golden palm-leaf scroll unfurling across the starry sky"
+            },
+            {
+              "time": "0:43",
+              "cue": "Distant fishing-boat horn chime + twin beacons gleaming brightly"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Bold storybook serif-sans font with midnight-navy outline, lantern-ivory fill, and '#FFB703' beacon-amber active word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Wide shot of a moonlit coastal hill fort with two stone watchtowers—suddenly BOTH glowing golden beacons wink out one after another, leaving young Prince Ilan staring in shock between them.",
+            "graphics_and_overlays": "Mystery puzzle header: '2 TOWERS · 1 NIGHT · BOTH DARK?!'",
+            "audio_and_sfx": "Twin flame 'poof!' + suspenseful santoor flourish.",
+            "on_screen_caption_en": "How did Prince Ilan plunge BOTH watchtowers into the dark in one night? 🏰🕯️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Inside the East Tower, the untested smooth-talking keeper snores curled up in a hammock beside a cold, unlit brass brazier while Ilan slaps his forehead at the doorway.",
+            "graphics_and_overlays": "Mistake #1 tag: 'EAST TOWER: Trusted Without Testing!'",
+            "audio_and_sfx": "Comical bassoon snore + cricket chirp.",
+            "on_screen_caption_en": "In the East Tower, the untested stranger he hired fell fast asleep!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "In the West Tower, proven veteran Ponni tends a steady golden flame, until panicked Ilan yanks open the storm door three times to double-check her wick—letting a sea gust blow the flame right out!",
+            "graphics_and_overlays": "Mistake #2 tag: 'WEST TOWER: Doubted After Proven Worthy!'",
+            "audio_and_sfx": "Frantic shutter bang + sea-wind gust snuffing the flame.",
+            "on_screen_caption_en": "In the West Tower, his nagging doubts threw open the door and blew Ponni's lamp out!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Humbled, Ilan apologizes to loyal Ponni, closes the storm shutter so she can relight the bright West beacon undisturbed, and sets up a real trial test for a new East apprentice.",
+            "graphics_and_overlays": "Twin golden flames rising back into balance.",
+            "audio_and_sfx": "Crisp flint spark + warm steady flame crackle.",
+            "on_screen_caption_en": "Blind trust and unfair suspicion had caused the exact same darkness!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "Between the two relit coastal watchtowers, a luminous golden Olai Chuvadi scroll unfurls under the starry night sky. Each Tamil seer glows in 4+3 meter with a drifting golden lantern-spark.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + clear phonetic syllable guide.",
+            "audio_and_sfx": "Classical Tamil veena and serene flute over gentle ocean waves.",
+            "on_screen_caption_en": "தேரான் தெளிவும் தெளிந்தான்கண் ஐயுறவும் / தீரா இடும்பை தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Golden balance-beam graphic: tipping far left ('Trusting Without Testing') or far right ('Doubting the Proven') drops the lantern, while the centered golden middle ('Test First, Then Trust Steadily') shines across the harbor.",
+            "graphics_and_overlays": "Summary arch: 'Test Before Trusting · Stand Steady Once Proven!'",
+            "audio_and_sfx": "Uplifting string orchestra + gentle harbor bell.",
+            "on_screen_caption_en": "Trusting the untested and doubting the proven both bring endless trouble."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Both East and West beacons beam golden paths across the moonlit sea guiding tiny lantern-lit boats safely into harbor as Ponni and Ilan nod peacefully from the ramparts.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #510 · Chapter 51 Finale: Selection and Confidence'.",
+            "audio_and_sfx": "Warm symphonic finish + distant joyful boat bell.",
+            "on_screen_caption_en": "Blind trust before testing and nagging doubt after testing both put out the lamp. 🔥"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 510,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தெரிந்துதெளிதல் அதிகாரத்தின் முத்தாய்ப்பாக, 'ஆராயாமல் நம்புவதும், ஆராய்ந்து தெளிந்தவரைக் காரணமின்றிச் சந்தேகிப்பதும் ஒரே அளவு நீங்காத துன்பம் தரும்' என்ற பரிமேலழகர் விளக்கத்தை, கடற்கரைக் கோட்டையின் இரு கலங்கரைக் கோபுரக் கதையாகச் சித்தரிக்கிறது.",
+          "hook_0_to_3s": "ஒரே இரவில் தன் மலைக்கோட்டையின் இரண்டு காவல் கோபுர விளக்குகளையும் இளவரசன் இளன் எப்படி இருட்டாக்கினான் தெரியுமா?",
+          "story": "கடற்கரை மலைக்கோட்டையில் இரவுப் படகுகளுக்கு வழிகாட்ட கிழக்கு, மேற்கு என இரண்டு கலங்கரைக் கோபுரங்கள் இருந்தன. கிழக்குக் கோபுரத்துக்கு எந்தச் சோதனையும் இல்லாமல் வாய்ஜாலம் பேசிய புதியவன் ஒருவனை இளன் நியமித்தான்—நள்ளிரவுக்குள் அவன் குறட்டை விட்டுத் தூங்க, விளக்கு அணைந்தே போனது! பதறிப்போன இளன் மேற்குக் கோபுரத்துக்கு ஓடினான். அங்கே பத்து மழைக்காலங்களாகத் தவறாமல் சுடர் காத்த அனுபவசாலி பொன்னி காவல் இருந்தார். திடீரென எல்லார் மீதும் சந்தேகம் கொண்ட இளன், இரண்டு நிமிடத்துக்கு ஒருமுறை கதவைத் திறந்து, \"எண்ணெய் ஊற்றினாயா? திரியைக் காட்டு!\" என்று குறுக்கிட, கடற்காற்று உள்ளே புகுந்து எரிந்த சுடரையும் அணைத்துவிட்டது! இருண்டு போன இரு கோபுர நடுவே நின்ற இளனுக்கு உண்மை புரிந்தது—சோதிக்காத நம்பிக்கையும், சோதித்த பின் கொள்ளும் வீண் சந்தேகமும் விளக்கை அணைத்துவிடும்!",
+          "kural_recitation": {
+            "tamil_text": "தேரான் தெளிவும் தெளிந்தான்கண் ஐயுறவும்\nதீரா இடும்பை தரும்.",
+            "native_pronunciation_guide": "தே-ரான் · தெளி-வும் · தெளிந்-தான்-கண் · ஐ-யுற-வும் | தீ-ரா · இடும்-பை · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இந்த அதிகாரத்தின் நிறைவாகத் திருவள்ளுவர் இரண்டு எதிரெதிர் தவறுகளை ஒன்றாக இணைத்துக் காட்டுகிறார்: ஒருவரை ஆராயாமல் கண்மூடித்தனமாக நம்புவதும், நன்கு ஆராய்ந்து நேர்மையானவர் என்று தெளிந்த பிறகு அவர் மீது வீண் சந்தேகம் கொள்வதும் நீங்காத துன்பத்தையே தரும்!",
+          "closing_line": "சோதிக்கும் முன் கண்மூடி நம்புவதும் சோதித்த பின் வீணாகச் சந்தேகிப்பதும் சுடரை அணைத்துவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரே இரவில் இரண்டு கோபுர விளக்குகளும் இருண்டது எப்படி? 🏰🕯️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கிழக்குக் கோபுரத்தில் சோதிக்காமல் அமர்த்திய புதியவன் தூங்கிவிட்டான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மேற்குக் கோபுரத்தில் வீண் சந்தேகத்தால் கதவைத் திறந்து சுடரை அணைத்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கண்மூடி நம்பிக்கையும் வீண் சந்தேகமும் ஒரே இருட்டைத்தான் தந்தன!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தேரான் தெளிவும் தெளிந்தான்கண் ஐயுறவும் / தீரா இடும்பை தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஆராயாமல் நம்புவதும் தெளிந்தவரைச் சந்தேகிப்பதும் தீராத் துன்பம் தரும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "சோதியாத நம்பிக்கையும் சோதித்த பின் சந்தேகமும் சுடரை அணைக்கும். 🔥"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 510,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Dramatizes Chapter 51's crowning maxim—that 'தேரான் தெளிவும்' (untested trust) and 'தெளிந்தான்கண் ஐயுறவும்' (suspecting the proven) are equally destructive—through a two-watchtower coastal fortress riddle.",
+          "hook_0_to_3s": "How did young Prince Ilan plunge BOTH of his hilltop watchtowers into the dark on the same night?",
+          "story": "In a starry coastal fortress, Prince Ilan oversaw two signal beacons that guided night boats safely home. For the East Tower, Ilan hired a smooth-talking traveler without a single test—and by midnight, that untested keeper was snoring while his lamp went cold! Panicked, Ilan rushed to the West Tower, where veteran guard Ponni had kept the beacon glowing through ten stormy monsoons. Suddenly doubting everyone, Ilan flung open Ponni's wind-shutters every two minutes to inspect her wick—until a sea gust rushed in and blew her steady flame right out! Standing between two dark towers, Ilan saw the truth: blind trust before testing and nagging doubt after testing both snuffed out the light.",
+          "kural_recitation": {
+            "tamil_text": "தேரான் தெளிவும் தெளிந்தான்கண் ஐயுறவும்\nதீரா இடும்பை தரும்.",
+            "native_pronunciation_guide": "THEH-raan THEH-li-vum THEH-lin-dhaan-kan AI-yu-ruh-vum / THEE-raa I-dum-bai THUH-rum"
+          },
+          "meaning": "To conclude Chapter Fifty-One, Thiruvalluvar pairs two opposite mistakes that bring the exact same lasting trouble: trusting someone before you ever test them, and doubting someone loyal after they have already proven trustworthy. Test carefully first, and once someone proves worthy, stand by them with steady confidence!",
+          "closing_line": "Blind trust before testing and nagging doubt after testing both put out the lamp.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How did Prince Ilan plunge BOTH watchtowers into the dark in one night? 🏰🕯️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "In the East Tower, the untested stranger he hired fell fast asleep!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "In the West Tower, his nagging doubts threw open the door and blew Ponni's lamp out!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Blind trust and unfair suspicion had caused the exact same darkness!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தேரான் தெளிவும் தெளிந்தான்கண் ஐயுறவும் / தீரா இடும்பை தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Trusting the untested and doubting the proven both bring endless trouble."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Blind trust before testing and nagging doubt after testing both put out the lamp. 🔥"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
