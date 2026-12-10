@@ -1,0 +1,133 @@
+{
+  "kural_number": 313,
+  "chapter_number": 32,
+  "chapter_name_tamil": "இன்னாசெய்யாமை",
+  "chapter_name_english": "Not doing Evil",
+  "book_name": "Aram (Virtue) — அறத்துப்பால்",
+  "video_title": "The Sandcastle Revenge That Never Happened",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "Hurting back someone who hated and harmed you for no reason only brings you sorrow you cannot escape—revenge always circles home.",
+  "master_script": {
+    "hook_0_to_3s": "'Hold my bucket. I'm flattening his castle right now!'",
+    "story": "Ten-year-old Arjun glared at the big boy who had kicked over his sand fort for no reason at all. His friend Leela didn't take the bucket. 'Then tomorrow he kicks ours, you kick his, and the whole holiday turns into a sand-kicking war.' 'But I never did anything to him!' 'Exactly. You didn't start it. Why start it now?' Arjun huffed at the waves for a long moment. Then he grabbed the spade and dug a deeper moat. 'Fine. But our new fort gets a crocodile.'",
+    "kural_narration": {
+      "tamil_line1": "செய்யாமல் செற்றார்க்கும் இன்னாத செய்தபின்",
+      "tamil_line2": "உய்யா விழுமந் தரும்.",
+      "pronunciation_syllables": "Sey-yaa-mal Set-raark-kum In-naa-dha Sey-dha-pin | Uy-yaa Vi-zhu-man Tha-rum",
+      "iso_15919": "ceyyāmal ceṟṟārkkum iṉṉāta ceytapiṉ / uyyā viḻuman tarum.",
+      "recitation_cadence_note": "Breezy seaside tempo (~92 BPM). Roll 'Seyyaamal · setraarkkum' like small waves, stress 'innaadha' as a warning, pause after 'seydhapin', then drop low and serious on 'uyyaa vizhuman tharum'."
+    },
+    "kid_friendly_meaning": "Even if someone hated you and hurt you when you did nothing wrong, hurting them back will only bring you sorrow you cannot escape. Thiruvalluvar warns that revenge keeps coming back around.",
+    "memorable_closing_line": "Revenge is a boomerang: throw it, and it flies straight back to you."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Bright, breezy 2D-cel animation with sun-bleached beach tones, crisp outlines, and playful squash-and-stretch character acting.",
+      "color_palette": [
+        "#4CC9F0 (Marina Wave Blue)",
+        "#F4D58D (Warm Sand)",
+        "#F28482 (Sunburn Coral)",
+        "#2A9D8F (Sea-Glass Teal)",
+        "#FFFFFF (Seafoam White)"
+      ],
+      "character_design": "Arjun (10): spiky wet hair, oversized sunglasses pushed up, red swim shorts, clutching a yellow bucket. Leela (11): practical, braid tucked under a sun hat, arms folded, dry sense of humor. The big boy: tall, hoodie on the beach, seen mostly from behind. Setting: Chennai's Marina Beach at late afternoon.",
+      "motion_graphics_and_icons": "A looping boomerang icon tracing the revenge cycle, sand-kick dust puffs, a doodled crocodile that comes to life on the new fort, and a sandy-gold Kural scroll."
+    },
+    "audio_direction": {
+      "bgm": "Light ukulele-and-tabla beach groove (108 BPM); comic tuba sting at the hook; bickering pizzicato dialogue bed; reflective strings at 0:18; soft veena at 0:24; sunny whistle finale.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Bucket clank + angry sand stomp"
+        },
+        {
+          "time": "0:04",
+          "cue": "Sand fort crumbling whoosh"
+        },
+        {
+          "time": "0:12",
+          "cue": "Cartoon boomerang whirr looping around"
+        },
+        {
+          "time": "0:19",
+          "cue": "Spade digging + gull cry"
+        },
+        {
+          "time": "0:24",
+          "cue": "Wave wash + palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Toy crocodile snap + friends laughing"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical lower-middle safe zone. Playful rounded font, white fill with teal outline; karaoke highlight moves from '#4CC9F0' wave blue to '#F4D58D' sand gold.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Arjun thrusts his yellow bucket at the camera, sandy-faced and furious, the ruined fort behind him.",
+        "graphics_and_overlays": "Comic speech bubble: 'Hold my bucket!'",
+        "audio_and_sfx": "Bucket clank + tuba sting.",
+        "on_screen_caption_en": "'I'm flattening his castle right now!' 🏖️"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Flashback beat: the big boy kicks Arjun's fort without a word and strolls away; Arjun stares at the rubble.",
+        "graphics_and_overlays": "Label: 'Reason? NONE.'",
+        "audio_and_sfx": "Crumbling sand whoosh.",
+        "on_screen_caption_en": "His fort got kicked over for no reason..."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Leela refuses the bucket and sketches in the sand: kick ➔ kick back ➔ kick again, looping into a spiral.",
+        "graphics_and_overlays": "Animated boomerang circling the spiral.",
+        "audio_and_sfx": "Boomerang whirr + bickering pizzicato.",
+        "on_screen_caption_en": "Leela: 'Kick back, and the war never ends!'"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Arjun huffs at the waves, then grabs the spade and digs a deeper moat with Leela.",
+        "graphics_and_overlays": "The spiral in the sand gets washed away by a gentle wave.",
+        "audio_and_sfx": "Spade digging + gulls.",
+        "on_screen_caption_en": "They built a new fort instead. 🐊"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "Sandy-gold Olai Chuvadi rises from the sea foam; each seer lights up in 4+3 rhythm with a seashell karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet + phonetic guide underneath.",
+        "audio_and_sfx": "Veena + gentle wave wash under clear Kural recitation.",
+        "on_screen_caption_en": "செய்யாமல் செற்றார்க்கும் இன்னாத செய்தபின் / உய்யா விழுமந் தரும்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "A boomerang labeled 'Revenge' flies out from a child's hand and swoops back to knock over that child's own tower.",
+        "graphics_and_overlays": "Icon flow: 'Hurt back ➔ Trouble returns ➔ Sorrow you can't escape'.",
+        "audio_and_sfx": "Whirr + soft thump + reflective strings.",
+        "on_screen_caption_en": "Hurting back brings sorrow you can't escape."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "Arjun and Leela's new fort has a sand crocodile that winks; the big boy pauses, impressed. Camera pushes into the bucket to loop.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #313 · Chapter 32: Not doing Evil'.",
+        "audio_and_sfx": "Croc snap + laughter + whistle.",
+        "on_screen_caption_en": "Revenge is a boomerang. 🪃"
+      }
+    ]
+  }
+}

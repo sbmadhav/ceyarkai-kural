@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 33,
+  "kural_range": [
+    321,
+    330
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 321,
+      "chapter_number": 33,
+      "chapter_name_tamil": "கொல்லாமை",
+      "chapter_name_english": "Not killing",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Fly Swat That Wrecked the Whole Kitchen!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Choosing not to harm any living being is the heart of all goodness, because one act of harming drags a whole chain of other wrongs behind it.",
+      "master_script": {
+        "hook_0_to_3s": "THWACK! A rolled-up newspaper slammed down on the kitchen table.",
+        "story": "Arjun was hunting a buzzing housefly, and he missed! The newspaper flipped the milk cup, the milk splashed the cat, the cat leapt onto the shelf, and a tower of steel tumblers came crashing down. Arjun even started to blame his little sister for the mess. Through all the clatter, the fly sat calmly on the window. Arjun lowered the paper, swung the window open, and let it zoom out into the sunshine. Then he told the truth and grabbed a floor cloth.",
+        "kural_narration": {
+          "tamil_line1": "அறவினை யாதெனின் கொல்லாமை கோறல்",
+          "tamil_line2": "பிறவினை எல்லாந் தரும்.",
+          "pronunciation_syllables": "A-ra-vi-nai Yaa-dhe-nin Kol-laa-mai Koa-ral | Pi-ra-vi-nai El-laan Tha-rum",
+          "iso_15919": "aṟaviṉai yāteṉiṉ kollāmai kōṟal / piṟaviṉai ellān tarum.",
+          "recitation_cadence_note": "Light, clear storytelling tempo (~88 BPM). Pose the first two seers ('Aravinai · yaadhenin') like a gentle question, answer firmly on 'கொல்லாமை' ('kollaamai'), soften on 'koaral', pause, then roll steadily through 'piravinai ellaan' and land with quiet weight on 'tharum'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks what the true work of goodness is, and answers: not killing. Hurting a living thing is never just one wrong. It pulls anger, carelessness, and even lies along behind it. Choosing kindness stops the whole chain before it starts.",
+        "memorable_closing_line": "Hurting never travels alone; kindness stops the chain."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bouncy 2.5D cartoon slapstick animation with squash-and-stretch physics, warm morning kitchen light, and crisp comic-book impact frames.",
+          "color_palette": [
+            "#FFB703 (Morning Kitchen Amber)",
+            "#F1FAEE (Spilled Milk White)",
+            "#8ECAE6 (Steel Tumbler Blue)",
+            "#E76F51 (Terracotta Floor Red)",
+            "#2A9D8F (Window Leaf Teal)"
+          ],
+          "character_design": "Arjun (around 9): spiky black hair, oversized orange T-shirt, expressive eyebrows, wielding a rolled newspaper. His little sister Meena (5) with twin ponytails. A fluffy grey house cat named Pori. A tiny cartoon housefly with goggle eyes. Classic South Indian kitchen with steel tumbler tower, brass shelf, and a sunny wooden window.",
+          "motion_graphics_and_icons": "Comic 'THWACK!' and 'CLANG!' impact bursts, dotted-line domino arrows linking each mishap, a chain of red links labelled Harm, Anger, Mess, Lie, snapped by a golden Kindness key, golden Olai Chuvadi scroll unfurl."
+        },
+        "audio_direction": {
+          "bgm": "Zippy pizzicato and kazoo slapstick romp (120 BPM) for the chase and domino crash; drops to a soft ukulele at 0:18; serene veena and mridangam for the Kural at 0:24; cheerful marimba finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Cartoon newspaper THWACK + zippy fly buzz"
+            },
+            {
+              "time": "0:07",
+              "cue": "Wobbling cup rattle"
+            },
+            {
+              "time": "0:12",
+              "cue": "Milk splash + startled cat yowl + steel tumbler avalanche CLANG"
+            },
+            {
+              "time": "0:19",
+              "cue": "Window latch click + fly buzzing away outdoors"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Squeaky floor-cloth swish + bright marimba sting"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Chunky rounded comic font, white fill with deep charcoal outline, amber '#FFB703' to teal '#2A9D8F' karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Slow-motion close-up: a rolled newspaper slams the table, the goggle-eyed fly zips away unharmed, and Arjun's eyebrows shoot up.",
+            "graphics_and_overlays": "Comic 'THWACK!' burst with wobbling speed lines.",
+            "audio_and_sfx": "Cartoon whack + zippy buzz.",
+            "on_screen_caption_en": "THWACK! 📰 The fly zipped away..."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Arjun tiptoes and lunges around the kitchen chasing the fly, swinging his newspaper while a full milk cup wobbles at the table's edge.",
+            "graphics_and_overlays": "Dotted flight-path doodle of the fly looping around Arjun's head.",
+            "audio_and_sfx": "Pizzicato chase music + cup rattle.",
+            "on_screen_caption_en": "Arjun chased the buzzing fly all over the kitchen..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Domino chain: newspaper flips the cup, milk splashes Pori the cat, Pori leaps onto the shelf, steel tumblers cascade. Arjun points at Meena, then stops himself.",
+            "graphics_and_overlays": "Numbered domino arrows 1 to 5 pop up beside each mishap.",
+            "audio_and_sfx": "Splash, yowl, clattering CLANG avalanche.",
+            "on_screen_caption_en": "One swat: spilled milk, a soaked cat, crashing tumblers, almost a fib!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The fly rests calmly on the window. Arjun lowers the newspaper, opens the window, and the fly buzzes out into the sun. He turns to Meena, admits it was him, and picks up a floor cloth.",
+            "graphics_and_overlays": "Soft glow around the open window; little 'Truth ✔' tag.",
+            "audio_and_sfx": "Gentle ukulele + window latch click.",
+            "on_screen_caption_en": "He set the fly free, told the truth, and grabbed a cloth."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi palm-leaf scroll unfurls across the scene; each Tamil seer lights up in 4 + 3 rhythm with a bouncing golden karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on the scroll + bouncing highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and soft mridangam accompanying a clear, unhurried Kural recitation.",
+            "on_screen_caption_en": "அறவினை யாதெனின் கொல்லாமை கோறல் / பிறவினை எல்லாந் தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A row of red chain links labelled Harm, Anger, Mess, Lie clanks forward until a golden key labelled Kindness snaps the very first link.",
+            "graphics_and_overlays": "Icon flow: 'Harm ➔ every other wrong' crossed out; 'Not harming = true goodness'.",
+            "audio_and_sfx": "Warm strings + soft link-snap chime.",
+            "on_screen_caption_en": "Not harming is true goodness; harming drags every other wrong along."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Arjun and Meena mop the floor together while Pori licks milk off her paw and the fly hovers over a jasmine bush outside the window.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #321 · Chapter 33: Not Killing'.",
+            "audio_and_sfx": "Floor-cloth swish + marimba finale.",
+            "on_screen_caption_en": "Hurting never travels alone. Kindness stops the chain! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 321,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "எவர்சில்வர் டம்ளர்கள், பால் டம்ளர், வீட்டுப் பூனை என்று நம் வீட்டுச் சமையலறைக் காட்சிகளைக் கொண்டு, 'கோறல் பிறவினை எல்லாந் தரும்' என்ற கருத்தைச் சிரிப்பூட்டும் சங்கிலித் தொடராகக் காட்டுகிறது.",
+          "hook_0_to_3s": "டமால்! சுருட்டிய செய்தித்தாள் சமையலறை மேசையில் ஓங்கி அடித்தது!",
+          "story": "ரீங்காரமிடும் ஒரு ஈயை அடிக்கத் துரத்திக்கொண்டிருந்தான் அர்ஜுன். அடி தவறியது! செய்தித்தாள் பால் டம்ளரைக் கவிழ்த்தது, பால் பூனை மேல் கொட்டியது, பூனை அலமாரி மேல் தாவியது, அடுக்கி வைத்த எவர்சில்வர் டம்ளர்கள் எல்லாம் டணார் டணார் என்று கீழே விழுந்தன! அர்ஜுன் தங்கச்சி மீது பழியைப் போடப் பார்த்தான். அந்த நேரம், அந்த ஈ ஜன்னலில் அமைதியாக உட்கார்ந்திருந்தது. அர்ஜுன் செய்தித்தாளைக் கீழே வைத்தான், ஜன்னலைத் திறந்து ஈயை வெளியே பறக்க விட்டான். பிறகு உண்மையைச் சொல்லிவிட்டுத் தரையைத் துடைக்க ஆரம்பித்தான்.",
+          "kural_recitation": {
+            "tamil_text": "அறவினை யாதெனின் கொல்லாமை கோறல்\nபிறவினை எல்லாந் தரும்.",
+            "native_pronunciation_guide": "அற-வினை · யா-தெனின் · கொல்-லா-மை · கோ-றல் | பிற-வினை · எல்-லாந் · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அறச்செயல் எது என்று கேட்டால், எந்த உயிரையும் கொல்லாமைதான் என்கிறார் திருவள்ளுவர். ஒரு உயிருக்குத் தீங்கு செய்வது ஒரு தவறோடு நிற்காது; கோபம், கவனக்குறைவு, பொய் என்று மற்ற எல்லாத் தீய செயல்களையும் கூடவே இழுத்து வரும்!",
+          "closing_line": "தீங்கு தனியாக வருவதில்லை; அன்பு அந்தச் சங்கிலியை உடைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டமால்! 📰 ஈ தப்பிப் பறந்தது..."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "சமையலறை முழுக்க ஈயைத் துரத்தினான் அர்ஜுன்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஒரே அடி: பால் கொட்டியது, பூனை நனைந்தது, டம்ளர்கள் விழுந்தன, பொய்யும் வரப் பார்த்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஈயை விடுவித்தான், உண்மையைச் சொன்னான், தரையைத் துடைத்தான்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறவினை யாதெனின் கொல்லாமை கோறல் / பிறவினை எல்லாந் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கொல்லாமையே அறம்; கொலை மற்ற எல்லாத் தீமைகளையும் இழுத்து வரும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "தீங்கு தனியாக வருவதில்லை; அன்பு சங்கிலியை உடைக்கும்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 321,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a familiar Indian kitchen (steel tumblers, a milk cup, a curious house cat) to turn Valluvar's idea that killing 'brings every other wrong' into a funny domino chain children can see and remember.",
+          "hook_0_to_3s": "THWACK! A rolled-up newspaper slammed down on the kitchen table.",
+          "story": "Arjun was hunting a buzzing housefly, and he missed! The newspaper flipped the milk cup, the milk splashed the cat, the cat leapt onto the shelf, and a tower of steel tumblers came crashing down. Arjun even started to blame his little sister for the mess. Through all the clatter, the fly sat calmly on the window. Arjun lowered the paper, swung the window open, and let it zoom out into the sunshine. Then he told the truth and grabbed a floor cloth.",
+          "kural_recitation": {
+            "tamil_text": "அறவினை யாதெனின் கொல்லாமை கோறல்\nபிறவினை எல்லாந் தரும்.",
+            "native_pronunciation_guide": "uh-ruh-VI-nai YAA-the-nin kol-LAA-mai KOH-ral / pi-ruh-VI-nai el-LAAN tha-RUM"
+          },
+          "meaning": "Thiruvalluvar asks what the true work of goodness is, and answers: not killing. Hurting a living thing is never just one wrong. It pulls anger, carelessness, and even lies along behind it. Choosing kindness stops the whole chain before it starts.",
+          "closing_line": "Hurting never travels alone; kindness stops the chain.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "THWACK! 📰 The fly zipped away..."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Arjun chased the buzzing fly all over the kitchen..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One swat: spilled milk, a soaked cat, crashing tumblers, almost a fib!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "He set the fly free, told the truth, and grabbed a cloth."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறவினை யாதெனின் கொல்லாமை கோறல் / பிறவினை எல்லாந் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Not harming is true goodness; harming drags every other wrong along."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Hurting never travels alone. Kindness stops the chain! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 322,
+      "chapter_number": 33,
+      "chapter_name_tamil": "கொல்லாமை",
+      "chapter_name_english": "Not killing",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Bus Conductor's Lunch That Fed Everyone",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Sharing what we have with the hungry and caring for every living creature is the greatest of all the teachings the wise have gathered.",
+      "master_script": {
+        "hook_0_to_3s": "Steam curled up from a banana-leaf parcel on the bus-stop bench.",
+        "story": "Murugan, the bus conductor, unwrapped his lunch during the ten-minute break: four soft idlis and coconut chutney. A skinny puppy sat a little way off, watching. Murugan tore one idli in half and set it on a clean leaf. He crumbled a corner for the sparrows hopping by the gutter. When a fuzzy caterpillar inched across the bench, he lifted it on a twig to the hedge before anyone sat on it. Then he ate the rest slowly, the puppy dozing against his sandal. The horn sounded. Break over.",
+        "kural_narration": {
+          "tamil_line1": "பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர்",
+          "tamil_line2": "தொகுத்தவற்றுள் எல்லாந் தலை.",
+          "pronunciation_syllables": "Pa-kuth-thun-du Pal-lu-yir Om-bu-dhal Noo-lor | Tho-kuth-tha-vat-rul El-laan Tha-lai",
+          "iso_15919": "pakuttuṇṭu palluyir ōmputal nūlōr / tokuttavaṟṟuḷ ellān talai.",
+          "recitation_cadence_note": "Unhurried, gentle tempo (~84 BPM) like a calm lunch break. Let 'Pakuththundu · palluyir' feel generous and open, give a caring lift to 'ஓம்புதல்' ('ombudhal'), pause after 'noolor', then build quietly through 'thokuththavatrul ellaan' to a settled, confident 'thalai'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says that out of all the good rules wise teachers have ever collected, the very top one is this: share your food with the hungry and protect every living being. Sharing and caring, together, keep lives safe.",
+        "memorable_closing_line": "Half an idli can be a whole kindness."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Soft, painterly 2D slice-of-life animation with gentle handheld camera drift, dappled afternoon light, and cosy grain texture.",
+          "color_palette": [
+            "#F4A261 (Afternoon Sun Orange)",
+            "#2D6A4F (Banana Leaf Green)",
+            "#FEFAE0 (Idli Steam Cream)",
+            "#B5838D (Dusty Bus-Stop Mauve)",
+            "#457B9D (Conductor Uniform Blue)"
+          ],
+          "character_design": "Murugan (around 50): kind crinkled eyes, grey moustache, khaki-blue conductor uniform with a leather ticket bag and whistle. A skinny tan puppy with one floppy ear. Three chirpy sparrows. A fuzzy orange caterpillar. A small town bus stop with a painted tin roof, a weathered bench, a hedge, and a parked red bus.",
+          "motion_graphics_and_icons": "Curling steam ribbons, tiny heart sparks where food is shared, a hand-drawn twig arc guiding the caterpillar, a stack of ancient palm-leaf books with a glowing ribbon lifting 'Share + Protect' to the top, golden Olai Chuvadi scroll unfurl."
+        },
+        "audio_direction": {
+          "bgm": "Quiet acoustic guitar and soft nadaswaram-tinged flute (84 BPM) with distant traffic ambience; warm strings swell gently at 0:18; veena and tanpura for the Kural at 0:24; hopeful light orchestral finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Banana-leaf rustle + soft steam hiss"
+            },
+            {
+              "time": "0:05",
+              "cue": "Puppy's hopeful whimper"
+            },
+            {
+              "time": "0:13",
+              "cue": "Sparrow chirps + crumbs pattering"
+            },
+            {
+              "time": "0:20",
+              "cue": "Bus horn double honk"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bus engine rumbling away + happy puppy yip"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded handwritten-style font, cream fill with deep green outline, orange '#F4A261' to green '#2D6A4F' karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of steam curling from a banana-leaf parcel on a weathered bench; a whistle and ticket bag rest beside it.",
+            "graphics_and_overlays": "Steam ribbons drift upward forming a tiny heart.",
+            "audio_and_sfx": "Leaf rustle + gentle steam hiss.",
+            "on_screen_caption_en": "A quiet lunch break at the bus stop... 🍃"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Murugan unwraps four idlis and chutney; a skinny puppy sits a few steps away, tail thumping softly, eyes on the food.",
+            "graphics_and_overlays": "Small thought-bubble over the puppy: an idli.",
+            "audio_and_sfx": "Soft guitar + hopeful whimper.",
+            "on_screen_caption_en": "Murugan opened his lunch. A hungry puppy watched."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "He halves an idli onto a clean leaf for the puppy, crumbles a corner for the sparrows, then lifts a caterpillar on a twig into the hedge.",
+            "graphics_and_overlays": "Heart sparks pop wherever food is shared; a dotted twig arc to the hedge.",
+            "audio_and_sfx": "Chirps, crumbs, gentle rustle.",
+            "on_screen_caption_en": "Half for the puppy, crumbs for sparrows, a safe ride for a caterpillar."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Murugan eats slowly as the puppy dozes against his sandal; the bus horn honks and he rises, tucking his whistle away.",
+            "graphics_and_overlays": "Clock icon ticking to 'Break over'.",
+            "audio_and_sfx": "Warm strings + double horn honk.",
+            "on_screen_caption_en": "He shared and protected, all in ten minutes."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi palm-leaf scroll unfurls across the scene; each Tamil seer lights up in 4 + 3 rhythm with a bouncing golden karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on the scroll + bouncing highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and soft mridangam accompanying a clear, unhurried Kural recitation.",
+            "on_screen_caption_en": "பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A tall stack of ancient palm-leaf books opens; glowing words float out and rearrange until 'Share food + Protect all life' rises to the top with a crown.",
+            "graphics_and_overlays": "Icon flow: 'Share 🍚 + Protect 🐾 = Number 1 teaching'.",
+            "audio_and_sfx": "Uplifting strings + chime.",
+            "on_screen_caption_en": "Of all the wise rules, the top one: share your food and protect all life."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The red bus pulls away; the puppy wags, sparrows hop on the bench, and the caterpillar munches a leaf in the hedge.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #322 · Chapter 33: Not Killing'.",
+            "audio_and_sfx": "Engine rumble + puppy yip + orchestral finish.",
+            "on_screen_caption_en": "Half an idli can be a whole kindness. 🐾"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 322,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பேருந்து நிறுத்தம், நடத்துநரின் இட்லிச் சாப்பாடு, சிட்டுக்குருவிகள், தெரு நாய்க்குட்டி என்று அன்றாட வாழ்க்கைக் காட்சியில் 'பகுத்துண்டு பல்லுயிர் ஓம்புதல்' என்ற உயர்ந்த அறத்தைக் குழந்தைகள் எளிதாக உணரச் செய்கிறது.",
+          "hook_0_to_3s": "பேருந்து நிறுத்தத்தின் பெஞ்சில், வாழை இலைப் பொட்டலத்திலிருந்து ஆவி மெல்ல எழுந்தது.",
+          "story": "பேருந்து நடத்துநர் முருகன், பத்து நிமிட இடைவேளையில் தன் மதிய உணவைப் பிரித்தார்: நான்கு மெத்தென்ற இட்லி, தேங்காய்ச் சட்னி. ஒல்லியான ஒரு நாய்க்குட்டி கொஞ்சம் தள்ளி உட்கார்ந்து அவரையே பார்த்துக்கொண்டிருந்தது. முருகன் ஒரு இட்லியைப் பாதியாகப் பிய்த்து, சுத்தமான ஒரு இலையில் வைத்தார். சாக்கடை ஓரம் துள்ளிய சிட்டுக்குருவிகளுக்கு ஒரு துண்டைப் பொடித்துத் தூவினார். பெஞ்சின் மேல் ஒரு கம்பளிப்பூச்சி ஊர்ந்து வந்ததும், யாரும் உட்காருவதற்கு முன் அதை ஒரு குச்சியில் ஏற்றிப் புதருக்குள் விட்டார். நாய்க்குட்டி அவர் செருப்பின் மேல் சாய்ந்து தூங்க, மீதியை மெதுவாகச் சாப்பிட்டார். ஹாரன் ஒலித்தது. இடைவேளை முடிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர்\nதொகுத்தவற்றுள் எல்லாந் தலை.",
+            "native_pronunciation_guide": "பகுத்-துண்-டு · பல்-லுயிர் · ஓம்-புதல் · நூ-லோர் | தொகுத்-தவற்-றுள் · எல்-லாந் · தலை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அறநூல் எழுதிய பெரியவர்கள் தொகுத்த எல்லா அறங்களிலும் முதன்மையானது இதுதான் என்கிறார் திருவள்ளுவர்: இருப்பதைப் பசித்தவர்களோடு பகிர்ந்து உண்டு, எல்லா உயிர்களையும் பாதுகாப்பது!",
+          "closing_line": "அரை இட்லிகூட, முழு அன்பாக மாறலாம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பேருந்து நிறுத்தத்தில் ஒரு அமைதியான மதிய இடைவேளை... 🍃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "முருகன் சாப்பாட்டைப் பிரித்தார். பசித்த நாய்க்குட்டி பார்த்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நாய்க்குட்டிக்குப் பாதி, குருவிகளுக்குத் தூள், கம்பளிப்பூச்சிக்குப் பத்திரமான பயணம்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பத்து நிமிடத்தில் பகிர்ந்தார், காத்தார்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அறங்களில் முதன்மையானது: பகிர்ந்து உண்பதும், எல்லா உயிர்களையும் காப்பதும்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "அரை இட்லிகூட முழு அன்பாகும். 🐾"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 322,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds Valluvar's ideal of 'sharing food and protecting all life' in an everyday South Indian scene (a bus conductor's idli lunch, street sparrows, a stray puppy) so children see that the highest virtue fits inside an ordinary ten-minute break.",
+          "hook_0_to_3s": "Steam curled up from a banana-leaf parcel on the bus-stop bench.",
+          "story": "Murugan, the bus conductor, unwrapped his lunch during the ten-minute break: four soft idlis and coconut chutney. A skinny puppy sat a little way off, watching. Murugan tore one idli in half and set it on a clean leaf. He crumbled a corner for the sparrows hopping by the gutter. When a fuzzy caterpillar inched across the bench, he lifted it on a twig to the hedge before anyone sat on it. Then he ate the rest slowly, the puppy dozing against his sandal. The horn sounded. Break over.",
+          "kural_recitation": {
+            "tamil_text": "பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர்\nதொகுத்தவற்றுள் எல்லாந் தலை.",
+            "native_pronunciation_guide": "puh-KUTH-thun-du PAL-lu-yir OHM-bu-dhal NOO-lohr / tho-KUTH-thuh-vat-rul el-LAAN THUH-lai"
+          },
+          "meaning": "Thiruvalluvar says that out of all the good rules wise teachers have ever collected, the very top one is this: share your food with the hungry and protect every living being. Sharing and caring, together, keep lives safe.",
+          "closing_line": "Half an idli can be a whole kindness.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A quiet lunch break at the bus stop... 🍃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Murugan opened his lunch. A hungry puppy watched."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Half for the puppy, crumbs for sparrows, a safe ride for a caterpillar."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "He shared and protected, all in ten minutes."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பகுத்துண்டு பல்லுயிர் ஓம்புதல் நூலோர் / தொகுத்தவற்றுள் எல்லாந் தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Of all the wise rules, the top one: share your food and protect all life."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Half an idli can be a whole kindness. 🐾"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 323,
+      "chapter_number": 33,
+      "chapter_name_tamil": "கொல்லாமை",
+      "chapter_name_english": "Not killing",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Honesty vs. Kindness: Who Gets the Top Spot?",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Not harming any living being stands alone as the finest virtue, and truthfulness comes right after it.",
+      "master_script": {
+        "hook_0_to_3s": "\"Honesty goes at the TOP of the poster!\" Kavin declared, waving a green marker.",
+        "story": "\"No way,\" said his twin, Nila. \"Being kind goes first.\" Their class poster was called 'Our Best Rules,' and only one rule could be number one. Kavin argued that a lie spoils everything. Nila argued that hurting is worse. Then she pointed at the verandah floor: a snail was sliding straight toward Kavin's sneaker. He froze mid-step and hopped right over it. \"Okay,\" he admitted, \"not hurting comes first. But truth is a really close second.\" Nila wrote it down: 1. Don't harm. 2. Don't lie.",
+        "kural_narration": {
+          "tamil_line1": "ஒன்றாக நல்லது கொல்லாமை மற்றதன்",
+          "tamil_line2": "பின்சாரப் பொய்யாமை நன்று.",
+          "pronunciation_syllables": "On-draa-ga Nal-la-dhu Kol-laa-mai Mat-ra-dhan | Pin-saa-rap Poi-yaa-mai Nan-dru",
+          "iso_15919": "oṉṟāka nallatu kollāmai maṟṟataṉ / piṉcārap poyyāmai naṉṟu.",
+          "recitation_cadence_note": "Bright, conversational tempo (~92 BPM). Stress 'Ondraaga' as a confident 'number one', glide through 'nalladhu kollaamai', breathe after 'matradhan', then step down gracefully on 'Pinsaarap' as if handing over second place, ending on a warm, rounded 'nandru'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar ranks the virtues. Number one, standing all alone with nothing equal to it, is not killing or harming any living being. Right behind it, in second place, is never telling a lie. Both are precious, but protecting life comes first.",
+        "memorable_closing_line": "First, harm no one. Then, tell the truth."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp, colourful 2D flat-vector animation with marker-doodle overlays, as if the kids' poster is coming alive around them.",
+          "color_palette": [
+            "#06D6A0 (Green Marker Mint)",
+            "#118AB2 (Poster Board Blue)",
+            "#FFD166 (Gold Medal Yellow)",
+            "#EF476F (Debate Pink)",
+            "#C0C0C0 (Silver Medal Grey)"
+          ],
+          "character_design": "Twins around 10: Kavin with a cowlick, round glasses, striped polo, clutching a green marker; Nila with a short bob, denim pinafore, pencil tucked behind her ear. A glossy brown garden snail with a swirly shell. Setting: a sunny tiled verandah with a big blank chart-paper poster and scattered sketch pens.",
+          "motion_graphics_and_icons": "Doodle-style speech bubbles that bump into each other, a podium with gold and silver medal slots, a hand-drawn snail trail sparkle, poster checkboxes ticking, golden Olai Chuvadi scroll unfurl."
+        },
+        "audio_direction": {
+          "bgm": "Playful ukulele and woodblock back-and-forth (96 BPM) mirroring the debate; a hushed pause with soft glockenspiel at 0:11 for the snail; veena and flute for the Kural at 0:24; upbeat claps-and-strings finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Marker cap pop + squeaky marker swoosh"
+            },
+            {
+              "time": "0:06",
+              "cue": "Comic boing as speech bubbles collide"
+            },
+            {
+              "time": "0:13",
+              "cue": "Record-scratch freeze + tiny snail slither"
+            },
+            {
+              "time": "0:20",
+              "cue": "Marker writing scribble"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Twin high-five clap + medal ding"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold marker-style font, white fill with navy outline, mint '#06D6A0' to gold '#FFD166' karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Kavin stands on a stool waving a green marker at a blank poster, pointing at the empty number-one slot.",
+            "graphics_and_overlays": "Doodle banner 'OUR BEST RULES' with a flashing '#1 = ?'.",
+            "audio_and_sfx": "Marker cap pop + swoosh.",
+            "on_screen_caption_en": "\"Honesty goes at the TOP!\" 🖍️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nila crosses her arms; the twins trade points as doodle speech bubbles bump and bounce between them: 'Lies spoil everything!' versus 'Hurting is worse!'",
+            "graphics_and_overlays": "Bouncing speech bubbles + scoreboard 1 : 1.",
+            "audio_and_sfx": "Ukulele back-and-forth + comic boing.",
+            "on_screen_caption_en": "Only one rule can be number one..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Nila points down: a snail slides toward Kavin's sneaker. Freeze-frame mid-step, then Kavin hops over it carefully.",
+            "graphics_and_overlays": "Sparkly snail trail and a 'Phew!' doodle.",
+            "audio_and_sfx": "Record-scratch + glockenspiel tinkle.",
+            "on_screen_caption_en": "A snail settles the argument!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin shrugs and grins; Nila writes on the poster: '1. Don't harm. 2. Don't lie.'",
+            "graphics_and_overlays": "Checkbox ticks next to each rule.",
+            "audio_and_sfx": "Marker scribble + soft strings.",
+            "on_screen_caption_en": "1. Don't harm. 2. Don't lie."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi palm-leaf scroll unfurls across the scene; each Tamil seer lights up in 4 + 3 rhythm with a bouncing golden karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on the scroll + bouncing highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and soft mridangam accompanying a clear, unhurried Kural recitation.",
+            "on_screen_caption_en": "ஒன்றாக நல்லது கொல்லாமை மற்றதன் / பின்சாரப் பொய்யாமை நன்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A shiny podium appears: 'Not killing' rises alone onto the gold step with no one beside it; 'Not lying' takes the silver step just behind.",
+            "graphics_and_overlays": "Gold 🥇 Not harming · Silver 🥈 Truthfulness.",
+            "audio_and_sfx": "Triumphant strings + medal chime.",
+            "on_screen_caption_en": "Not harming is the unmatched first virtue; truthfulness comes next."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "The twins high-five in front of the finished poster while the snail reaches a potted tulsi plant.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #323 · Chapter 33: Not Killing'.",
+            "audio_and_sfx": "High-five clap + upbeat finale.",
+            "on_screen_caption_en": "First, harm no one. Then, tell the truth. 🐌"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 323,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளிப் போஸ்டருக்காக இரட்டையர்கள் வாதிடும் இயல்பான காட்சியின் மூலம், 'கொல்லாமை முதல், பொய்யாமை அடுத்தது' என்ற வள்ளுவரின் வரிசையைக் குழந்தைகள் தாங்களே யோசித்துப் புரிந்துகொள்ள உதவுகிறது.",
+          "hook_0_to_3s": "\"நேர்மைதான் போஸ்டர்ல முதல் இடம்!\" பச்சை மார்க்கரை ஆட்டிக்கொண்டே அறிவித்தான் கவின்.",
+          "story": "\"முடியவே முடியாது,\" என்றாள் அவன் இரட்டைச் சகோதரி நிலா. \"அன்புதான் முதல்ல.\" வகுப்புக்கான போஸ்டரின் பெயர் 'எங்கள் சிறந்த விதிகள்'; ஆனால் முதல் இடத்தில் ஒன்றுதான் வர முடியும். பொய் எல்லாவற்றையும் கெடுக்கும் என்றான் கவின். தீங்கு செய்வது அதைவிட மோசம் என்றாள் நிலா. அப்போது நிலா தரையைக் காட்டினாள்: ஒரு நத்தை மெல்ல கவினின் ஷூவை நோக்கி ஊர்ந்து வந்தது. கவின் காலைத் தூக்கியபடியே நின்று, அதைக் கவனமாகத் தாண்டினான். \"சரி,\" என்று ஒப்புக்கொண்டான், \"தீங்கு செய்யாததுதான் முதல். ஆனா உண்மை ரொம்பப் பக்கத்துல ரெண்டாவது!\" நிலா எழுதினாள்: 1. கொல்லாமை. 2. பொய்யாமை.",
+          "kural_recitation": {
+            "tamil_text": "ஒன்றாக நல்லது கொல்லாமை மற்றதன்\nபின்சாரப் பொய்யாமை நன்று.",
+            "native_pronunciation_guide": "ஒன்-றாக · நல்-லது · கொல்-லா-மை · மற்-றதன் | பின்-சா-ரப் · பொய்-யா-மை · நன்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அறங்களிலேயே இணையில்லாத, தனிச் சிறப்புடைய முதல் அறம் எந்த உயிரையும் கொல்லாமை என்கிறார் திருவள்ளுவர். அதற்கு அடுத்த இடம் பொய் சொல்லாமைக்கு! இரண்டுமே உயர்ந்தவை; ஆனால் உயிரைக் காப்பதே முதலில்.",
+          "closing_line": "முதலில் யாருக்கும் தீங்கு இல்லை; அடுத்து எப்போதும் உண்மை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"நேர்மைதான் முதல் இடம்!\" 🖍️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "முதல் இடத்தில் ஒரு விதிதான் வர முடியும்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஒரு நத்தை வாதத்தை முடித்து வைத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "1. கொல்லாமை. 2. பொய்யாமை."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒன்றாக நல்லது கொல்லாமை மற்றதன் / பின்சாரப் பொய்யாமை நன்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "இணையில்லாத முதல் அறம் கொல்லாமை; அடுத்தது பொய்யாமை."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "முதலில் தீங்கு இல்லை; அடுத்து உண்மை. 🐌"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 323,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Valluvar's ranking (non-killing first, truthfulness next) into a relatable twin debate over a school poster, letting children reason their way to the answer themselves without an adult lecture.",
+          "hook_0_to_3s": "\"Honesty goes at the TOP of the poster!\" Kavin declared, waving a green marker.",
+          "story": "\"No way,\" said his twin, Nila. \"Being kind goes first.\" Their class poster was called 'Our Best Rules,' and only one rule could be number one. Kavin argued that a lie spoils everything. Nila argued that hurting is worse. Then she pointed at the verandah floor: a snail was sliding straight toward Kavin's sneaker. He froze mid-step and hopped right over it. \"Okay,\" he admitted, \"not hurting comes first. But truth is a really close second.\" Nila wrote it down: 1. Don't harm. 2. Don't lie.",
+          "kural_recitation": {
+            "tamil_text": "ஒன்றாக நல்லது கொல்லாமை மற்றதன்\nபின்சாரப் பொய்யாமை நன்று.",
+            "native_pronunciation_guide": "OHN-draa-guh NUL-luh-dhu kol-LAA-mai MAT-ruh-dhun / PIN-saa-rup POI-yaa-mai NUN-dru"
+          },
+          "meaning": "Thiruvalluvar ranks the virtues. Number one, standing all alone with nothing equal to it, is not killing or harming any living being. Right behind it, in second place, is never telling a lie. Both are precious, but protecting life comes first.",
+          "closing_line": "First, harm no one. Then, tell the truth.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Honesty goes at the TOP!\" 🖍️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Only one rule can be number one..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "A snail settles the argument!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "1. Don't harm. 2. Don't lie."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒன்றாக நல்லது கொல்லாமை மற்றதன் / பின்சாரப் பொய்யாமை நன்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Not harming is the unmatched first virtue; truthfulness comes next."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "First, harm no one. Then, tell the truth. 🐌"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 324,
+      "chapter_number": 33,
+      "chapter_name_tamil": "கொல்லாமை",
+      "chapter_name_english": "Not killing",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Day a Mountain Walked Toward the Ant Hill",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "The truly good path in life is the one that always takes care not to harm even the tiniest living creature.",
+      "master_script": {
+        "hook_0_to_3s": "I'm Chinna the ant, and this morning a mountain started walking toward my home.",
+        "story": "The mountain was Periyamma, the oldest elephant in the forest, leading her herd to the river. Every ant froze, because our hill sat right in the middle of the trail! But Periyamma stopped. She sniffed the ground with her trunk, rumbled softly, and swung her whole herd around in a wide curve through the tall grass. Her little calf grumbled that the long way was slower. Periyamma just kept walking. Not one grain of our hill moved. That day I learned that the biggest feet can choose the gentlest steps.",
+        "kural_narration": {
+          "tamil_line1": "நல்லாறு எனப்படுவது யாதெனின் யாதொன்றும்",
+          "tamil_line2": "கொல்லாமை சூழும் நெறி.",
+          "pronunciation_syllables": "Nal-laa-ru E-nap-pa-du-va-dhu Yaa-dhe-nin Yaa-dhon-drum | Kol-laa-mai Soo-zhum Ne-ri",
+          "iso_15919": "nallāṟu eṉappaṭuvatu yāteṉiṉ yātoṉṟum / kollāmai cūḻum neṟi.",
+          "recitation_cadence_note": "Calm, steady, walking-pace tempo (~80 BPM) like an elephant's stride. Open 'Nallaaru · enappaduvadhu' with gentle curiosity, let 'yaadhenin' hang briefly, place tender emphasis on 'யாதொன்றும்' ('yaadhondrum', not even one), then glide softly through 'kollaamai soozhum' and rest on 'neri'."
+        },
+        "kid_friendly_meaning": "What is the good path in life? Thiruvalluvar answers: it is the way that always thinks carefully about how not to kill anything at all, not even the smallest creature. Good people even watch where they step.",
+        "memorable_closing_line": "The best path is the one where even an ant gets home safe."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush, cinematic 3D nature-documentary-meets-storybook animation with dramatic ant-eye-level macro shots, golden morning haze, and dewy textures.",
+          "color_palette": [
+            "#606C38 (Forest Grass Olive)",
+            "#BC6C25 (Ant Hill Clay)",
+            "#8D99AE (Elephant Hide Grey)",
+            "#FEFAE0 (Morning Haze Cream)",
+            "#0096C7 (River Sparkle Blue)"
+          ],
+          "character_design": "Chinna: a tiny, plucky red ant with big shiny eyes and expressive bent antennae, narrating to camera. Periyamma: a wise, wrinkled matriarch elephant with one chipped tusk and gentle amber eyes. A round, bouncy elephant calf named Kutti. A sandy forest trail with a tall clay ant hill, tall golden grass, and a river shimmering beyond.",
+          "motion_graphics_and_icons": "Seismic ripple rings in the dust with each giant footstep, a dotted map line bending around the ant hill, two-path signpost graphic, 'Not even one!' magnifier icon over a single ant, golden Olai Chuvadi scroll unfurl."
+        },
+        "audio_direction": {
+          "bgm": "Deep, slow tabla and low strings (72 BPM) for the approaching giants; tension hush at 0:08; warm, swelling horns at 0:11 when Periyamma turns; flute and veena for the Kural at 0:24; joyful river-splash orchestral finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Distant BOOM... BOOM... footsteps + tiny ant squeak"
+            },
+            {
+              "time": "0:07",
+              "cue": "Ground tremble + pebbles rattling"
+            },
+            {
+              "time": "0:12",
+              "cue": "Soft elephant trunk sniff + low rumble"
+            },
+            {
+              "time": "0:16",
+              "cue": "Tall grass swishing as the herd curves"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful trumpet + river splash"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Earthy rounded font, cream fill with dark olive outline, clay '#BC6C25' to river-blue '#0096C7' karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro shot at ant level: Chinna faces the camera on top of the ant hill as enormous grey shapes rise on the horizon and dust trembles.",
+            "graphics_and_overlays": "Ripple rings pulse in the dust with each footstep.",
+            "audio_and_sfx": "BOOM... BOOM... + tiny squeak.",
+            "on_screen_caption_en": "\"A mountain is walking toward my home!\" 🐜"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "The herd approaches down the trail; ants freeze in lines as the camera reveals the ant hill sitting dead centre on the path.",
+            "graphics_and_overlays": "Red dotted 'trail' line running straight through the hill.",
+            "audio_and_sfx": "Low tabla + pebble rattle.",
+            "on_screen_caption_en": "Our ant hill sat right in the middle of the trail..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Periyamma halts, lowers her trunk to sniff the hill, rumbles, and leads the herd in a wide curve through the tall grass.",
+            "graphics_and_overlays": "The red trail line bends into a glowing green curve around the hill.",
+            "audio_and_sfx": "Trunk sniff, rumble, grass swish, warm horns.",
+            "on_screen_caption_en": "Periyamma stopped and led the whole herd around."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kutti the calf grumbles at the long way; Periyamma nudges him onward. Close-up: the ant hill stands untouched, not one grain moved.",
+            "graphics_and_overlays": "Magnifier icon on a single ant: 'Not even one!'",
+            "audio_and_sfx": "Gentle strings + calf's grumpy toot.",
+            "on_screen_caption_en": "Not one grain of our hill moved."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi palm-leaf scroll unfurls across the scene; each Tamil seer lights up in 4 + 3 rhythm with a bouncing golden karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on the scroll + bouncing highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and soft mridangam accompanying a clear, unhurried Kural recitation.",
+            "on_screen_caption_en": "நல்லாறு எனப்படுவது யாதெனின் யாதொன்றும் / கொல்லாமை சூழும் நெறி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A forest signpost splits into two paths: the straight path over the ant hill fades to grey, while the curving path glows as 'The Good Path'.",
+            "graphics_and_overlays": "Icon flow: 'Think ➔ Step carefully ➔ No creature harmed = Good Path'.",
+            "audio_and_sfx": "Uplifting flute + chime.",
+            "on_screen_caption_en": "The good path is the one that takes care never to kill even the tiniest creature."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "The herd splashes joyfully at the river while Chinna and the ants wave their antennae from the top of their safe hill.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #324 · Chapter 33: Not Killing'.",
+            "audio_and_sfx": "Trumpet + splash + orchestral finale.",
+            "on_screen_caption_en": "The best path is the one where even an ant gets home safe. 🐘"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 324,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "எறும்பின் பார்வையில், மென்மையான மூத்த யானையின் கதையாக 'நல்லாறு' என்பதைச் சொல்கிறது; 'யாதொன்றும்' என்பது மிகச் சிறிய உயிரையும் உள்ளடக்கும் என்ற பரிமேலழகர் உரைக் கருத்தையும் எதிரொலிக்கிறது.",
+          "hook_0_to_3s": "நான் சின்னா, ஒரு எறும்பு. இன்னிக்குக் காலையில ஒரு மலையே என் வீட்டை நோக்கி நடந்து வந்தது!",
+          "story": "அந்த மலை வேறு யாருமில்லை, காட்டின் மூத்த யானை பெரியம்மாதான்; தன் கூட்டத்தை ஆற்றுக்கு அழைத்துப் போய்க்கொண்டிருந்தது. எறும்புகள் நாங்கள் எல்லாம் அப்படியே உறைந்து நின்றோம். எங்கள் புற்று பாதையின் நடுவிலேயே இருந்தது! ஆனால் பெரியம்மா நின்றது. தும்பிக்கையால் தரையை முகர்ந்து, மெதுவாக உறுமி, தன் கூட்டம் முழுவதையும் உயரமான புல்வெளி வழியாக ஒரு பெரிய வளைவில் திருப்பிக் கூட்டிச் சென்றது. சுற்று வழி ரொம்ப நேரமாகும் என்று குட்டி யானை முணுமுணுத்தது. பெரியம்மா நடந்துகொண்டே இருந்தது. எங்கள் புற்றின் ஒரு மண்துகள்கூட அசையவில்லை. அன்று கற்றுக்கொண்டேன்: பெரிய கால்களும் மென்மையான அடிகளைத் தேர்ந்தெடுக்கலாம்.",
+          "kural_recitation": {
+            "tamil_text": "நல்லாறு எனப்படுவது யாதெனின் யாதொன்றும்\nகொல்லாமை சூழும் நெறி.",
+            "native_pronunciation_guide": "நல்-லா-று · எனப்-படு-வது · யா-தெனின் · யா-தொன்-றும் | கொல்-லா-மை · சூ-ழும் · நெறி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நல்ல வழி எது தெரியுமா? எந்தச் சிறிய உயிரையும் கொல்லாமல் இருக்க, எப்போதும் கவனமாக யோசித்து நடக்கும் வழிதான் என்கிறார் திருவள்ளுவர். நல்லவர்கள் தாங்கள் கால் வைக்கும் இடத்தைக்கூடக் கவனிப்பார்கள்.",
+          "closing_line": "ஒரு எறும்புகூடப் பத்திரமாக வீடு சேரும் பாதையே நல்ல பாதை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"ஒரு மலையே என் வீட்டை நோக்கி வருது!\" 🐜"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "எங்கள் புற்று பாதையின் நடுவிலேயே இருந்தது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பெரியம்மா நின்று, கூட்டம் முழுவதையும் சுற்றி அழைத்துச் சென்றது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எங்கள் புற்றின் ஒரு மண்துகள்கூட அசையவில்லை."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நல்லாறு எனப்படுவது யாதெனின் யாதொன்றும் / கொல்லாமை சூழும் நெறி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "எந்தச் சிறிய உயிரையும் கொல்லாமல் காக்கும் வழியே நல்ல வழி."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "எறும்புகூடப் பத்திரமாக வீடு சேரும் பாதையே நல்ல பாதை. 🐘"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 324,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Retells Valluvar's 'good path' through an ant's eye view of a gentle elephant matriarch, echoing Parimelazhagar's note that 'yaadhondrum' includes even the tiniest one-sensed life.",
+          "hook_0_to_3s": "I'm Chinna the ant, and this morning a mountain started walking toward my home.",
+          "story": "The mountain was Periyamma, the oldest elephant in the forest, leading her herd to the river. Every ant froze, because our hill sat right in the middle of the trail! But Periyamma stopped. She sniffed the ground with her trunk, rumbled softly, and swung her whole herd around in a wide curve through the tall grass. Her little calf grumbled that the long way was slower. Periyamma just kept walking. Not one grain of our hill moved. That day I learned that the biggest feet can choose the gentlest steps.",
+          "kural_recitation": {
+            "tamil_text": "நல்லாறு எனப்படுவது யாதெனின் யாதொன்றும்\nகொல்லாமை சூழும் நெறி.",
+            "native_pronunciation_guide": "nul-LAA-ru eh-NUP-puh-du-vuh-dhu YAA-the-nin YAA-thon-drum / kol-LAA-mai SOO-zhum NEH-ri"
+          },
+          "meaning": "What is the good path in life? Thiruvalluvar answers: it is the way that always thinks carefully about how not to kill anything at all, not even the smallest creature. Good people even watch where they step.",
+          "closing_line": "The best path is the one where even an ant gets home safe.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"A mountain is walking toward my home!\" 🐜"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Our ant hill sat right in the middle of the trail..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Periyamma stopped and led the whole herd around."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Not one grain of our hill moved."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நல்லாறு எனப்படுவது யாதெனின் யாதொன்றும் / கொல்லாமை சூழும் நெறி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "The good path is the one that takes care never to kill even the tiniest creature."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "The best path is the one where even an ant gets home safe. 🐘"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 325,
+      "chapter_number": 33,
+      "chapter_name_tamil": "கொல்லாமை",
+      "chapter_name_english": "Not killing",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Three Hermits and the Contest of Greatness",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Among all who give up worldly life, the greatest is the one who fears harming any being and always protects life.",
+      "master_script": {
+        "hook_0_to_3s": "Three wandering hermits arrived at a riverside village, each sure he was the greatest of all.",
+        "story": "The first boasted that he had fasted for forty days. The second said he had meditated on one leg through an entire monsoon. The villagers asked Valli, the village weaver, to judge. She said nothing and simply watched. At dawn, the third hermit, quiet and thin, swept the path ahead of his feet with a soft broom so no ant would be crushed, and strained his drinking water through cloth, rescuing a struggling beetle. Valli pointed at him. \"Giving things up is hard,\" she said. \"But he gave up harming. That makes him the greatest.\"",
+        "kural_narration": {
+          "tamil_line1": "நிலைஅஞ்சி நீத்தாருள் எல்லாம் கொலைஅஞ்சிக்",
+          "tamil_line2": "கொல்லாமை சூழ்வான் தலை.",
+          "pronunciation_syllables": "Ni-lai-an-ji Neeth-thaa-rul El-laam Ko-lai-an-jik | Kol-laa-mai Soozh-vaan Tha-lai",
+          "iso_15919": "nilaiañci nīttāruḷ ellām kolaiañcik / kollāmai cūḻvāṉ talai.",
+          "recitation_cadence_note": "Measured, folktale-storyteller tempo (~82 BPM). Give 'Nilaianji · neeththaarul ellaam' a slow, reverent sweep, let the echo of 'அஞ்சி' ('anji') in 'Kolaianjik' sound gently serious, pause, then rise with quiet honour through 'kollaamai soozhvaan' and crown the line on 'thalai'."
+        },
+        "kid_friendly_meaning": "Many wise people leave home and comforts behind to live simply. Thiruvalluvar says that among all of them, the very best is the one who truly fears hurting any living being and always chooses not to kill.",
+        "memorable_closing_line": "The greatest heart is the gentlest one."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, textured 2D folktale animation inspired by Tanjore and Kalamkari art, with gold-leaf accents, ornate borders, and soft dawn lighting.",
+          "color_palette": [
+            "#9B2226 (Kalamkari Madder Red)",
+            "#EE9B00 (Saffron Robe Gold)",
+            "#005F73 (Deep River Teal)",
+            "#E9D8A6 (Handloom Cotton Beige)",
+            "#3D405B (Dawn Indigo)"
+          ],
+          "character_design": "Hermit One: stout, proud, with a thick beard and a tall staff. Hermit Two: wiry, balancing on one leg with a smug grin. Hermit Three: thin, quiet, soft-eyed, in a faded saffron cloth, carrying a little peacock-feather broom and a cotton strainer. Valli: a sharp-eyed village weaver in her forties with a handloom shuttle and indigo-dyed saree. A tiny shiny green beetle. A riverside village with a stone ghat, banyan tree, and handlooms.",
+          "motion_graphics_and_icons": "Ornate Kalamkari scroll-frame borders, puffed-up boast bubbles that deflate, glowing footprints with ants safely beside them, a ripple-ring as the beetle is lifted out, a three-step stage with the top step glowing, golden Olai Chuvadi scroll unfurl."
+        },
+        "audio_direction": {
+          "bgm": "Folk-flavoured nadaswaram and thavil (90 BPM) for the boastful arrival; hushed dawn tanpura and birdsong at 0:11; gentle veena for the Kural at 0:24; serene, uplifting string-and-flute finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Village temple bell + footsteps on dusty road"
+            },
+            {
+              "time": "0:05",
+              "cue": "Comic balloon-inflate squeaks as boasts grow"
+            },
+            {
+              "time": "0:12",
+              "cue": "Dawn birdsong + soft broom swish"
+            },
+            {
+              "time": "0:16",
+              "cue": "Water trickling through cloth + tiny beetle buzz"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Handloom shuttle clack + peaceful river flow"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Elegant rounded serif font, beige fill with deep madder-red outline, saffron '#EE9B00' to teal '#005F73' karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Three hermits stride side by side through the village gate under a banyan tree, dust swirling, each puffing out his chest.",
+            "graphics_and_overlays": "Kalamkari border frames the scene; three crown icons with question marks.",
+            "audio_and_sfx": "Temple bell + crunching footsteps.",
+            "on_screen_caption_en": "Three hermits. Each says: 'I'm the greatest!' 🙏"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Hermit One boasts of a forty-day fast, Hermit Two wobbles on one leg; villagers turn to Valli at her loom, who simply keeps weaving and watches.",
+            "graphics_and_overlays": "Boast bubbles inflating: '40 days!' '1 leg, 1 monsoon!'",
+            "audio_and_sfx": "Nadaswaram flourish + inflating squeaks.",
+            "on_screen_caption_en": "Who is the greatest? Valli the weaver will judge."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "At dawn, the third hermit softly sweeps the path ahead of each step, ants scurrying safely aside, then strains water through cloth and gently lifts out a beetle.",
+            "graphics_and_overlays": "Glowing footprints with tiny safe ants beside them; ripple ring around the rescued beetle.",
+            "audio_and_sfx": "Birdsong, broom swish, trickling water.",
+            "on_screen_caption_en": "At dawn, the quiet hermit protected every tiny life."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Valli rises from her loom and points to the third hermit as the boast bubbles of the other two deflate.",
+            "graphics_and_overlays": "Deflating bubbles; a soft halo of light over the gentle hermit.",
+            "audio_and_sfx": "Tanpura drone + deflating whistle.",
+            "on_screen_caption_en": "\"He gave up harming. He is the greatest.\""
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi palm-leaf scroll unfurls across the scene; each Tamil seer lights up in 4 + 3 rhythm with a bouncing golden karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on the scroll + bouncing highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and soft mridangam accompanying a clear, unhurried Kural recitation.",
+            "on_screen_caption_en": "நிலைஅஞ்சி நீத்தாருள் எல்லாம் கொலைஅஞ்சிக் / கொல்லாமை சூழ்வான் தலை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Three hermits stand on a three-step stage; the top step glows as the gentle hermit is gently lifted to it, with ant and beetle icons circling him.",
+            "graphics_and_overlays": "Icon flow: 'Gave up home ✔ + Feared harming ✔✔ = Greatest'.",
+            "audio_and_sfx": "Rising strings + chime.",
+            "on_screen_caption_en": "Among all who renounce, the greatest is the one who fears harming any life."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "All three hermits share the river ghat with villagers at sunrise while the green beetle flies off across the water.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #325 · Chapter 33: Not Killing'.",
+            "audio_and_sfx": "Loom clack + peaceful finale.",
+            "on_screen_caption_en": "The greatest heart is the gentlest one. 🪲"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 325,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "நெசவாளி வள்ளி துறவிகளுக்குத் தீர்ப்புச் சொல்லும் கிராமக் கதையாக இக்குறளை அமைக்கிறது; எறும்பு மிதிபடாமல் பாதையைப் பெருக்குவதும் நீரை வடிகட்டுவதும் நம் மரபில் உள்ள கொல்லாமைக் காட்சிகள்.",
+          "hook_0_to_3s": "மூன்று துறவிகள் ஒரு ஆற்றங்கரை கிராமத்துக்கு வந்தார்கள்; ஒவ்வொருவரும் 'நான்தான் மிகச் சிறந்தவன்!' என்று சொன்னார்கள்.",
+          "story": "நாற்பது நாள் உண்ணாமல் இருந்ததாகப் பெருமையடித்தார் முதல் துறவி. ஒரு மழைக்காலம் முழுவதும் ஒற்றைக் காலில் நின்று தவம் செய்ததாகச் சொன்னார் இரண்டாமவர். ஊர் மக்கள் நெசவாளி வள்ளியைத் தீர்ப்புச் சொல்லக் கேட்டார்கள். அவள் எதுவும் பேசாமல் கவனித்தாள். விடியற்காலையில், அமைதியான, மெலிந்த மூன்றாவது துறவி, எந்த எறும்பும் மிதிபடாமல் இருக்கத் தன் கால்களுக்கு முன்னே மென்மையான துடைப்பத்தால் பாதையைப் பெருக்கினார்; குடிநீரைத் துணியில் வடிகட்டி, அதில் தத்தளித்த ஒரு வண்டைக் காப்பாற்றினார். வள்ளி அவரைக் காட்டினாள். \"எல்லாவற்றையும் துறப்பது கடினம்தான்,\" என்றாள். \"ஆனால் இவர் தீங்கு செய்வதையே துறந்துவிட்டார். அதனால் இவரே சிறந்தவர்.\"",
+          "kural_recitation": {
+            "tamil_text": "நிலைஅஞ்சி நீத்தாருள் எல்லாம் கொலைஅஞ்சிக்\nகொல்லாமை சூழ்வான் தலை.",
+            "native_pronunciation_guide": "நிலை-அஞ்-சி · நீத்-தா-ருள் · எல்-லாம் · கொலை-அஞ்-சிக் | கொல்-லா-மை · சூழ்-வான் · தலை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வீடு, சுகம் எல்லாவற்றையும் துறந்து வாழும் பெரியவர்கள் பலர் உண்டு. அவர்கள் எல்லாரிலும், கொலைப் பாவத்துக்கு அஞ்சி, எந்த உயிரையும் கொல்லாமல் வாழ்பவரே உயர்ந்தவர் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "மிக மென்மையான இதயமே, மிக உயர்ந்த இதயம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மூன்று துறவிகள். ஒவ்வொருவரும்: 'நான்தான் சிறந்தவன்!' 🙏"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "யார் சிறந்தவர்? நெசவாளி வள்ளி தீர்ப்புச் சொல்வாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "விடியலில், அமைதியான துறவி ஒவ்வொரு சிறு உயிரையும் காத்தார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"இவர் தீங்கு செய்வதையே துறந்தார். இவரே சிறந்தவர்.\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நிலைஅஞ்சி நீத்தாருள் எல்லாம் கொலைஅஞ்சிக் / கொல்லாமை சூழ்வான் தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "துறந்தவர்களுள் எல்லாம், கொலைக்கு அஞ்சிக் கொல்லாமையைக் காப்பவரே உயர்ந்தவர்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "மிக மென்மையான இதயமே மிக உயர்ந்தது. 🪲"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 325,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames the Kural as a timeless Tamil village folktale, with a wise weaver judging hermits, and draws on the classical image (found in Indian ascetic traditions) of sweeping the path and straining water to avoid harming tiny creatures.",
+          "hook_0_to_3s": "Three wandering hermits arrived at a riverside village, each sure he was the greatest of all.",
+          "story": "The first boasted that he had fasted for forty days. The second said he had meditated on one leg through an entire monsoon. The villagers asked Valli, the village weaver, to judge. She said nothing and simply watched. At dawn, the third hermit, quiet and thin, swept the path ahead of his feet with a soft broom so no ant would be crushed, and strained his drinking water through cloth, rescuing a struggling beetle. Valli pointed at him. \"Giving things up is hard,\" she said. \"But he gave up harming. That makes him the greatest.\"",
+          "kural_recitation": {
+            "tamil_text": "நிலைஅஞ்சி நீத்தாருள் எல்லாம் கொலைஅஞ்சிக்\nகொல்லாமை சூழ்வான் தலை.",
+            "native_pronunciation_guide": "ni-LAI-un-ji NEETH-thaa-rul el-LAAM ko-LAI-un-jik / kol-LAA-mai SOOZH-vaan THUH-lai"
+          },
+          "meaning": "Many wise people leave home and comforts behind to live simply. Thiruvalluvar says that among all of them, the very best is the one who truly fears hurting any living being and always chooses not to kill.",
+          "closing_line": "The greatest heart is the gentlest one.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Three hermits. Each says: 'I'm the greatest!' 🙏"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Who is the greatest? Valli the weaver will judge."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "At dawn, the quiet hermit protected every tiny life."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"He gave up harming. He is the greatest.\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நிலைஅஞ்சி நீத்தாருள் எல்லாம் கொலைஅஞ்சிக் / கொல்லாமை சூழ்வான் தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Among all who renounce, the greatest is the one who fears harming any life."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "The greatest heart is the gentlest one. 🪲"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 326,
+      "chapter_number": 33,
+      "chapter_name_tamil": "கொல்லாமை",
+      "chapter_name_english": "Not killing",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Oldest Tortoise in the Lotus Pond",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "One who lives by the vow of never harming any creature walks through life without fear; even Death, the eater of lives, does not rush upon such a gentle soul.",
+      "master_script": {
+        "hook_0_to_3s": "The oldest creature in the lotus pond had never hurt a single living thing.",
+        "story": "Aamai Thatha, a wrinkly old tortoise, had watched a hundred monsoons from his flat grey rock. The heron speared frogs, the crane snapped up fish, and the water snake hunted every night, always glancing over their shoulders in fear of getting caught themselves. But Aamai Thatha nibbled only fallen lotus petals and moss. Frogs napped on his shell. Fish tickled his toes. When a young otter asked his secret, he blinked slowly: \"I take no life, little one, so I carry no fear. My days are long and calm.\"",
+        "kural_narration": {
+          "tamil_line1": "கொல்லாமை மேற்கொண் டொழுகுவான் வாழ்நாள்மேல்",
+          "tamil_line2": "செல்லாது உயிருண்ணுங் கூற்று.",
+          "pronunciation_syllables": "Kol-laa-mai Maer-kon Do-zhu-gu-vaan Vaazh-naal-mael | Sel-laa-dhu U-yi-run-nung Koot-ru",
+          "iso_15919": "kollāmai mēṟkoṇ ṭoḻukuvāṉ vāḻnāḷmēl / cellātu uyiruṇṇuṅ kūṟṟu.",
+          "recitation_cadence_note": "Calm, unhurried, deeply peaceful tempo (~80 BPM), like a tortoise's slow stroll. Glide through 'Kollaamai · maerkon · dozhuguvaan · vaazhnaalmael' with gentle steadiness, rest after 'vaazhnaalmael', then deliver 'sellaadhu' softly but firmly before a long, settled finish on 'uyirunnung koottru'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: a person who makes a promise never to kill any living thing, and keeps it every day, is protected in a special way. Even Death, who 'eats up' all lives, does not storm into their days! Gentle hearts live with long, calm, fearless days.",
+        "memorable_closing_line": "Harm no one, fear nothing—that is the tortoise's slow and happy secret."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Soft watercolor-textured 2.5D nature fable animation with dewy morning light, lotus-pond reflections, and gentle ripples; no humans, only expressive pond creatures.",
+          "color_palette": [
+            "#3A7D44 (Lotus Leaf Green)",
+            "#F7A1C4 (Pink Lotus Petal)",
+            "#8D99AE (Tortoise Shell Slate)",
+            "#90E0EF (Still Pond Aqua)",
+            "#FFE8A3 (Dawn Sun Gold)"
+          ],
+          "character_design": "Aamai Thatha: an ancient, wrinkly tortoise with kind droopy eyes, a moss-patched shell, and a tiny lotus petal often stuck on his nose. Nila the otter: a curious, glossy-brown young otter with whiskers that twitch when she thinks. Supporting cast: a sharp-eyed heron, a nervous crane, a sleek water snake, sleepy frogs, and curious fish.",
+          "motion_graphics_and_icons": "Ripple-ring transitions, floating lotus-petal sparkles, gentle heartbeat glow around the tortoise, an hourglass of lotus petals that never empties, and a golden Olai Chuvadi scroll floating on a lily pad."
+        },
+        "audio_direction": {
+          "bgm": "Opens with soft nadaswaram-like reed drone and pond ambience (76 BPM); light marimba and frog-croak percussion through the story; tender bamboo flute and veena at 0:24 for the recitation; a warm, slow string swell for the finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Single water-drop plink + deep, sleepy tortoise yawn"
+            },
+            {
+              "time": "0:05",
+              "cue": "Heron beak splash + nervous crane flap"
+            },
+            {
+              "time": "0:12",
+              "cue": "Frogs plopping happily onto a shell + fish bubbles"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft wind chime as the otter swims close"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurls on a lily pad with a water-bell shimmer"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle ripple swoosh + contented tortoise sigh"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded storybook font with deep moss-green outline, cream fill, and '#F7A1C4' / '#FFE8A3' lotus-to-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Extreme close-up of a wrinkly tortoise eye opening slowly at dawn; pull back to reveal Aamai Thatha on his grey rock in a misty lotus pond.",
+            "graphics_and_overlays": "Floating text: '100 monsoons · 0 creatures harmed'",
+            "audio_and_sfx": "Water-drop plink + sleepy yawn",
+            "on_screen_caption_en": "This old tortoise has NEVER hurt a living thing. 🐢"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick montage: a heron spears a frog, a crane snaps a fish, a snake slithers at night—each one jumps and glances around nervously afterward.",
+            "graphics_and_overlays": "Little jittery 'worry squiggles' appear above the hunters' heads.",
+            "audio_and_sfx": "Splash, snap, hiss + nervous pizzicato",
+            "on_screen_caption_en": "The hunters of the pond always lived looking over their shoulders..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Aamai Thatha munches a fallen lotus petal; frogs nap on his shell and tiny fish tickle his toes. Every creature near him is relaxed.",
+            "graphics_and_overlays": "Soft green 'safe circle' glows around the tortoise.",
+            "audio_and_sfx": "Happy frog plops + bubbly fish giggles",
+            "on_screen_caption_en": "Near Aamai Thatha, every creature felt safe."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nila the otter asks his secret; the tortoise blinks slowly and a lotus-petal hourglass appears beside him, its petals never running out.",
+            "graphics_and_overlays": "Speech bubble: 'I take no life, so I carry no fear.'",
+            "audio_and_sfx": "Warm flute phrase over wind chime",
+            "on_screen_caption_en": "\"I take no life, so I carry no fear.\" 🌸"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls on a giant lily pad; each Tamil seer lights up in 4+3 rhythm as a glowing lotus petal bobs along like a karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing petal highlight + phonetic guide below.",
+            "audio_and_sfx": "Veena and bamboo flute accompanying clear Kural recitation",
+            "on_screen_caption_en": "கொல்லாமை மேற்கொண் டொழுகுவான் வாழ்நாள்மேல் / செல்லாது உயிருண்ணுங் கூற்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A shadowy, cloaked figure labeled 'Death, the life-eater' drifts toward the pond, then stops at the edge of the safe circle and turns away; the tortoise keeps calmly munching.",
+            "graphics_and_overlays": "Icon flow: 'Vow: Harm No Life ➔ Fearless Heart ➔ Long, Calm Days'",
+            "audio_and_sfx": "Low cello note fading into bright harp",
+            "on_screen_caption_en": "One who never kills lives long, calm, and unafraid."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Sunset gold over the pond; Nila floats on her back beside Aamai Thatha, both blinking slowly together, then the camera drifts to the tortoise's eye to loop to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #326 · Chapter 33: Not Killing' + lotus sparkle.",
+            "audio_and_sfx": "Slow warm strings + contented sigh",
+            "on_screen_caption_en": "Harm no one, fear nothing. 🐢🌅"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 326,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆமை தாத்தா, தாமரைக் குளம், கொக்கு, நீர்நாய் போன்ற நம் பஞ்சதந்திரக் கதைச் சூழலில், 'கொல்லாமை' என்ற விரதம் அச்சமில்லாத நீண்ட அமைதியான வாழ்வைத் தரும் என்பதைக் குழந்தைகளுக்கு மென்மையாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "தாமரைக் குளத்தின் மிக வயதான உயிர், இதுவரை ஒரு சின்ன உயிரைக்கூடத் துன்புறுத்தியதில்லை.",
+          "story": "சுருக்கம் விழுந்த ஆமை தாத்தா, தன் தட்டையான சாம்பல் பாறையிலிருந்து நூறு மழைக்காலங்களைப் பார்த்திருந்தார். கொக்கு தவளைகளைக் குத்தியது, நாரை மீன்களைக் கவ்வியது, நீர்ப்பாம்பு இரவெல்லாம் வேட்டையாடியது. ஆனால் அவை எப்போதும் பயத்தோடு திரும்பித் திரும்பிப் பார்த்தன. ஆமை தாத்தாவோ உதிர்ந்த தாமரை இதழ்களையும் பாசியையும் மட்டுமே தின்றார். தவளைகள் அவர் ஓட்டின் மேல் தூங்கின; மீன்கள் அவர் கால்விரல்களைக் கிச்சுகிச்சு மூட்டின. ஒரு குட்டி நீர்நாய் ரகசியம் கேட்டபோது, அவர் மெதுவாகக் கண் சிமிட்டினார்: \"நான் எந்த உயிரையும் எடுப்பதில்லை கண்ணு; அதனால் எனக்குப் பயமே இல்லை. என் நாட்கள் நீளமாகவும் அமைதியாகவும் போகின்றன.\"",
+          "kural_recitation": {
+            "tamil_text": "கொல்லாமை மேற்கொண் டொழுகுவான் வாழ்நாள்மேல்\nசெல்லாது உயிருண்ணுங் கூற்று.",
+            "native_pronunciation_guide": "கொல்-லா-மை · மேற்-கொண் · டொழு-கு-வான் · வாழ்-நாள்-மேல் | செல்-லா-து · உயி-ருண்-ணுங் · கூற்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "எந்த உயிரையும் கொல்லமாட்டேன் என்ற விரதத்தை மேற்கொண்டு அதன்படியே வாழ்பவரின் வாழ்நாளின் மேல், எல்லா உயிர்களையும் கொண்டு செல்லும் கூற்றுவன்கூடப் பாய்ந்து செல்லமாட்டான் என்கிறார் திருவள்ளுவர். மென்மையான மனம் கொண்டவர்களுக்கு நீண்ட, அமைதியான, அச்சமில்லாத வாழ்க்கை கிடைக்கும்!",
+          "closing_line": "யாரையும் துன்புறுத்தாதே, எதற்கும் அஞ்சாதே—இதுதான் ஆமை தாத்தாவின் இனிய ரகசியம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "இந்த ஆமை தாத்தா ஒரு உயிரைக்கூடத் துன்புறுத்தியதில்லை! 🐢"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "குளத்தின் வேட்டைக்காரர்கள் எப்போதும் பயத்தோடு வாழ்ந்தன..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆமை தாத்தாவின் அருகில் எல்லா உயிர்களும் நிம்மதியாக இருந்தன."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"நான் உயிர் எடுப்பதில்லை; அதனால் பயமில்லை.\" 🌸"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொல்லாமை மேற்கொண் டொழுகுவான் வாழ்நாள்மேல் / செல்லாது உயிருண்ணுங் கூற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கொல்லாதவரின் வாழ்நாளைக் கூற்றுவனும் நெருங்கான்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "துன்புறுத்தாதே, அஞ்சாதே! 🐢🌅"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 326,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic Indian pond fable (tortoise, heron, crane, otter) so children grasp Thiruvalluvar's idea of 'Death not entering the days' of a non-killer as a calm, long, fearless life—without any frightening imagery.",
+          "hook_0_to_3s": "The oldest creature in the lotus pond had never hurt a single living thing.",
+          "story": "Aamai Thatha, a wrinkly old tortoise, had watched a hundred monsoons from his flat grey rock. The heron speared frogs, the crane snapped up fish, and the water snake hunted every night, always glancing over their shoulders in fear of getting caught themselves. But Aamai Thatha nibbled only fallen lotus petals and moss. Frogs napped on his shell. Fish tickled his toes. When a young otter asked his secret, he blinked slowly: \"I take no life, little one, so I carry no fear. My days are long and calm.\"",
+          "kural_recitation": {
+            "tamil_text": "கொல்லாமை மேற்கொண் டொழுகுவான் வாழ்நாள்மேல்\nசெல்லாது உயிருண்ணுங் கூற்று.",
+            "native_pronunciation_guide": "KOL-laa-mai MAER-kon DO-zhu-gu-vaan VAAZH-naal-mael / SEL-laa-dhu U-yi-run-nung KOOT-ru"
+          },
+          "meaning": "Thiruvalluvar says: a person who makes a promise never to kill any living thing, and keeps it every day, is protected in a special way. Even Death, who 'eats up' all lives, does not storm into their days! Gentle hearts live with long, calm, fearless days.",
+          "closing_line": "Harm no one, fear nothing—that is the tortoise's slow and happy secret.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "This old tortoise has NEVER hurt a living thing. 🐢"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The hunters of the pond always lived looking over their shoulders..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Near Aamai Thatha, every creature felt safe."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"I take no life, so I carry no fear.\" 🌸"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொல்லாமை மேற்கொண் டொழுகுவான் வாழ்நாள்மேல் / செல்லாது உயிருண்ணுங் கூற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "One who never kills lives long, calm, and unafraid."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Harm no one, fear nothing. 🐢🌅"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 327,
+      "chapter_number": 33,
+      "chapter_name_tamil": "கொல்லாமை",
+      "chapter_name_english": "Not killing",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Woodcutter, the Cobra, and the Storm",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Never take away another creature's sweet life, not even to save your own; every life is as precious to its owner as yours is to you.",
+      "master_script": {
+        "hook_0_to_3s": "The bravest thing Velan the woodcutter ever did was lower his axe.",
+        "story": "Long ago in the Kolli Hills, a wild storm chased Velan into a hollow banyan trunk. Lightning flashed, and there, coiled in the dark, was a cobra, hood raised, just as frightened as he was. His axe was right in his hand. One swing and he'd be safe! But Velan remembered his mother's words: every creature loves its life exactly as much as you love yours. Slowly, he set the axe down and stayed perfectly still. All night, man and snake shared the shelter, listening to the rain. At dawn, the cobra slid quietly away into the ferns.",
+        "kural_narration": {
+          "tamil_line1": "தன்னுயிர் நீப்பினும் செய்யற்க தான்பிறிது",
+          "tamil_line2": "இன்னுயிர் நீக்கும் வினை.",
+          "pronunciation_syllables": "Than-nu-yir Neep-pi-num Sey-yar-ka Thaan-pi-ri-dhu | In-nu-yir Neek-kum Vi-nai",
+          "iso_15919": "taṉṉuyir nīppiṉum ceyyaṟka tāṉpiṟitu / iṉṉuyir nīkkum viṉai.",
+          "recitation_cadence_note": "Solemn, resolute, storytelling tempo (~84 BPM). Give 'Thannuyir neeppinum' a grave, weighty start, pause meaningfully after 'seyyarka' as if lowering the axe, then soften to a tender, lingering 'innuyir' before closing firmly on 'neekkum vinai'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar gives one of his strongest rules: even if your own life is in danger, do not do the deed that takes away another creature's sweet life. Every living thing treasures its life just like you do, so its life is 'innuyir'—a sweet, precious life!",
+        "memorable_closing_line": "A life is sweet to the one who lives it—so let it live."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich hand-painted folktale animation with flickering lightning silhouettes, deep forest blues, and warm amber ember-glow inside the banyan hollow; textured like an old Tanjore-inspired storybook.",
+          "color_palette": [
+            "#1B263B (Stormy Night Indigo)",
+            "#E09F3E (Amber Hollow Glow)",
+            "#2D6A4F (Kolli Forest Green)",
+            "#C9D6DF (Lightning Silver)",
+            "#9E2A2B (Folk-Tale Crimson Border)"
+          ],
+          "character_design": "Velan: a lean young woodcutter with a red-checked towel tied on his head, a simple veshti, kind worried eyes, and a well-worn axe. The cobra: a glossy olive-brown snake with a softly patterned hood, drawn with big frightened eyes, not menacing. Setting: misty Kolli Hills forest with a gigantic hollow banyan tree.",
+          "motion_graphics_and_icons": "Lightning-flash cuts, folk-art border frames, a shimmering 'heartbeat' glow shown inside both Velan and the cobra to show equal precious lives, and a golden palm-leaf scroll unfurling in the morning sun."
+        },
+        "audio_direction": {
+          "bgm": "Starts with thunder and dramatic thavil drum rolls (92 BPM); tense low strings inside the hollow; a calm, steady rain-and-veena lullaby from 0:18; serene bamboo flute for the recitation at 0:24; a hopeful dawn melody of nadaswaram and strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Deep thunder crack + axe resting on wood thunk"
+            },
+            {
+              "time": "0:04",
+              "cue": "Heavy rain roar + running footsteps on wet leaves"
+            },
+            {
+              "time": "0:10",
+              "cue": "Cobra hiss + lightning flash zap"
+            },
+            {
+              "time": "0:16",
+              "cue": "Axe gently laid on the ground, soft thud"
+            },
+            {
+              "time": "0:24",
+              "cue": "Morning birdsong + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Rustle of ferns as the snake slides away + bright dawn chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold folk-storybook serif with indigo outline, warm ivory fill, and '#E09F3E' / '#C9D6DF' amber-to-silver karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Lightning freezes a silhouette of Velan lowering his axe; the frame then cracks into a folk-art border reading 'Kolli Hills, Long Ago'.",
+            "graphics_and_overlays": "Title flourish: 'The bravest thing he ever did...'",
+            "audio_and_sfx": "Thunder crack + soft axe thunk",
+            "on_screen_caption_en": "The bravest thing Velan did: lower his axe. ⚡"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Velan runs through pouring rain and squeezes into a hollow banyan; a lightning flash reveals a cobra coiled inches away, hood raised, eyes wide with fear.",
+            "graphics_and_overlays": "Two shaky heartbeat icons, one over Velan, one over the cobra.",
+            "audio_and_sfx": "Rain roar + hiss + thavil roll",
+            "on_screen_caption_en": "A storm, a hollow tree... and a frightened cobra! 🐍"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Velan's grip tightens on the axe; a memory bubble shows his mother saying, 'Every creature loves its life as much as you love yours.'",
+            "graphics_and_overlays": "Memory bubble in soft sepia; both heartbeats glow the same golden size.",
+            "audio_and_sfx": "Tense strings melting into a gentle hum",
+            "on_screen_caption_en": "Every creature loves its life as much as we do."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Velan slowly sets the axe down and stays still; man and snake sit through the night as the rain softens.",
+            "graphics_and_overlays": "Label: 'Even to save myself, I will not take a life.'",
+            "audio_and_sfx": "Soft rain lullaby on veena",
+            "on_screen_caption_en": "Even to save himself, he would not take a life."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "At first light, a golden Olai Chuvadi unrolls across the banyan's roots; each Tamil seer glows in 4+3 rhythm with a dewdrop karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + dewdrop highlight + phonetic guide below.",
+            "audio_and_sfx": "Bamboo flute and veena accompanying clear Kural recitation",
+            "on_screen_caption_en": "தன்னுயிர் நீப்பினும் செய்யற்க தான்பிறிது / இன்னுயிர் நீக்கும் வினை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split screen: Velan's glowing heart and the cobra's glowing heart, equal in size; a sweet golden light labeled 'Innuyir = sweet life' links them.",
+            "graphics_and_overlays": "Icon flow: 'My life = precious · Its life = precious ➔ Never take a life'",
+            "audio_and_sfx": "Warm rising strings",
+            "on_screen_caption_en": "Never take a sweet life—not even to save your own."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The cobra slides calmly into the ferns as sunlight streams in; Velan picks up his axe, smiles to himself, and walks home, looping back to the lightning silhouette.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #327 · Chapter 33: Not Killing' + dawn sparkle.",
+            "audio_and_sfx": "Hopeful nadaswaram + fern rustle",
+            "on_screen_caption_en": "A life is sweet to its owner—let it live. 🌅"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 327,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "கொல்லிமலைக் காடு, ஆலமரப் பொந்து, விறகுவெட்டி வேலன் என நம் நாட்டுப்புறக் கதைச் சுவையோடு, 'தன்னுயிர் போனாலும் பிற இன்னுயிரை நீக்காதே' என்ற உயர்ந்த அறத்தை வீரமும் இரக்கமுமாகக் குழந்தைகளுக்குக் காட்டுகிறது.",
+          "hook_0_to_3s": "விறகுவெட்டி வேலன் செய்த மிகப் பெரிய வீரச் செயல்—தன் கோடரியைக் கீழே வைத்ததுதான்.",
+          "story": "முன்னொரு காலத்தில், கொல்லிமலையில் பெரும் புயல் அடித்தபோது, வேலன் ஒரு ஆலமரப் பொந்துக்குள் ஓடி ஒளிந்தான். மின்னல் வெட்டியது; இருட்டில் சுருண்டு, படமெடுத்து நின்றது ஒரு நல்லபாம்பு! அதுவும் அவனைப் போலவே பயந்திருந்தது. கையில் கோடரி இருந்தது; ஒரே வீச்சில் தப்பிவிடலாம்! ஆனால் அம்மாவின் சொல் நினைவுக்கு வந்தது: \"உனக்கு உன் உயிர் எவ்வளவு இனிதோ, ஒவ்வொரு உயிருக்கும் அதன் உயிர் அவ்வளவு இனிது.\" மெல்ல கோடரியைக் கீழே வைத்து, அசையாமல் அமர்ந்தான். இரவு முழுவதும் மனிதனும் பாம்பும் மழைச் சத்தம் கேட்டபடி ஒரே பொந்தில் இருந்தனர். விடியலில், பாம்பு அமைதியாகப் பெரணிச் செடிகளுக்குள் நழுவிச் சென்றது.",
+          "kural_recitation": {
+            "tamil_text": "தன்னுயிர் நீப்பினும் செய்யற்க தான்பிறிது\nஇன்னுயிர் நீக்கும் வினை.",
+            "native_pronunciation_guide": "தன்-னுயிர் · நீப்-பி-னும் · செய்-யற்-க · தான்-பிறி-து | இன்-னுயிர் · நீக்-கும் · வினை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தன் உயிரே போகும் நிலை வந்தாலும், அதைக் காப்பதற்காக வேறொரு உயிரின் இனிய உயிரை நீக்கும் செயலைச் செய்யக்கூடாது என்கிறார் திருவள்ளுவர். ஒவ்வொரு உயிருக்கும் தன் உயிர் 'இன்னுயிர்'—இனிமையானது, விலைமதிப்பில்லாதது!",
+          "closing_line": "ஒவ்வொரு உயிரும் அதற்கு இனிது; அதனால் அதை வாழ விடு.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "வேலனின் பெரிய வீரம்: கோடரியைக் கீழே வைத்தது! ⚡"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "புயல், ஆலமரப் பொந்து... பயந்த ஒரு நல்லபாம்பு! 🐍"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நமக்கு நம் உயிர் போல, ஒவ்வொரு உயிருக்கும் அதன் உயிர் இனிது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தன்னைக் காக்கக்கூட அவன் உயிர் எடுக்கவில்லை."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தன்னுயிர் நீப்பினும் செய்யற்க தான்பிறிது / இன்னுயிர் நீக்கும் வினை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தன்னுயிர் போனாலும், பிற இன்னுயிரை நீக்காதே!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "ஒவ்வொரு உயிரும் இனிது—வாழ விடு! 🌅"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 327,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Retells the Kural as a Tamil hill-country folktale so that the strong ideal ('even at the cost of your own life') is felt as quiet courage and empathy rather than fear; the cobra is drawn as frightened, not villainous.",
+          "hook_0_to_3s": "The bravest thing Velan the woodcutter ever did was lower his axe.",
+          "story": "Long ago in the Kolli Hills, a wild storm chased Velan into a hollow banyan trunk. Lightning flashed, and there, coiled in the dark, was a cobra, hood raised, just as frightened as he was. His axe was right in his hand. One swing and he'd be safe! But Velan remembered his mother's words: every creature loves its life exactly as much as you love yours. Slowly, he set the axe down and stayed perfectly still. All night, man and snake shared the shelter, listening to the rain. At dawn, the cobra slid quietly away into the ferns.",
+          "kural_recitation": {
+            "tamil_text": "தன்னுயிர் நீப்பினும் செய்யற்க தான்பிறிது\nஇன்னுயிர் நீக்கும் வினை.",
+            "native_pronunciation_guide": "THAN-nu-yir NEEP-pi-num SEY-yar-ka THAAN-pi-ri-dhu / IN-nu-yir NEEK-kum VI-nai"
+          },
+          "meaning": "Thiruvalluvar gives one of his strongest rules: even if your own life is in danger, do not do the deed that takes away another creature's sweet life. Every living thing treasures its life just like you do, so its life is 'innuyir'—a sweet, precious life!",
+          "closing_line": "A life is sweet to the one who lives it—so let it live.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "The bravest thing Velan did: lower his axe. ⚡"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A storm, a hollow tree... and a frightened cobra! 🐍"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Every creature loves its life as much as we do."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Even to save himself, he would not take a life."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தன்னுயிர் நீப்பினும் செய்யற்க தான்பிறிது / இன்னுயிர் நீக்கும் வினை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Never take a sweet life—not even to save your own."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "A life is sweet to its owner—let it live. 🌅"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 328,
+      "chapter_number": 33,
+      "chapter_name_tamil": "கொல்லாமை",
+      "chapter_name_english": "Not killing",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Ten Rupees a Fish? The Twins' Big Kite Debate",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even when killing promises a big profit, the wise and noble-hearted see any gain won by taking a life as the lowest kind of gain.",
+      "master_script": {
+        "hook_0_to_3s": "\"Ten rupees a fish, Nila! Think of the kite we could buy!\"",
+        "story": "Kavin pointed at the temple pond, where orange fish flashed like sparks. \"Uncle at the market pays ten rupees each. Catch twenty, and the giant eagle kite is ours!\" Nila folded her arms. \"And the fish?\" \"Well... they'd be dinner.\" \"So our kite flies because twenty fish stop swimming? That's not a prize, that's a bad bargain.\" Kavin kicked a pebble and thought about it for a long time. \"Okay. What if we sell lemon juice at the temple gate instead?\" By evening, sticky and sunburnt, they had enough for a smaller kite. It flew perfectly.",
+        "kural_narration": {
+          "tamil_line1": "நன்றாகும் ஆக்கம் பெரிதெனினும் சான்றோர்க்குக்",
+          "tamil_line2": "கொன்றாகும் ஆக்கங் கடை.",
+          "pronunciation_syllables": "Nan-draa-gum Aak-kam Pe-ri-dhe-ni-num Saan-droark-kuk | Kon-draa-gum Aak-kang Ka-dai",
+          "iso_15919": "naṉṟākum ākkam periteṉiṉum cāṉṟōrkkuk / koṉṟākum ākkaṅ kaṭai.",
+          "recitation_cadence_note": "Bright, thoughtful, conversational tempo (~92 BPM). Let 'Nandraagum aakkam peridheninum' rise as if weighing a tempting offer, pause after 'saandrorkkuk', then drop to a clear, decisive, lower tone on 'kondraagum aakkang kadai', landing the final 'kadai' crisply."
+        },
+        "kid_friendly_meaning": "People may say, 'Killing can bring you great riches and blessings!' But Thiruvalluvar says that for wise, noble-hearted people, any gain that comes from taking a life is the lowest, poorest kind of gain. A big reward can never make killing right.",
+        "memorable_closing_line": "A small kite flown with a clean heart soars higher than a big one bought with lives."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Sunny, bouncy 2D flat-color cartoon with bold outlines and comic-panel split screens, set around a South Indian temple tank with stone steps and gopuram in the background.",
+          "color_palette": [
+            "#FF7F11 (Temple Fish Orange)",
+            "#FFD23F (Lemon Juice Yellow)",
+            "#3BCEAC (Temple Tank Teal)",
+            "#EE4266 (Eagle Kite Red)",
+            "#540D6E (Twilight Gopuram Purple)"
+          ],
+          "character_design": "Kavin (age 10): spiky hair, mismatched socks, big dreamer energy, always holding a kite catalogue. Nila (age 10, his twin): two thick braids with yellow ribbons, round glasses, arms-folded thinker. Setting: a busy temple tank with orange fish, stone steps, and a bustling temple gate.",
+          "motion_graphics_and_icons": "Comic split-screen panels for the debate, a floating 'price tag' that flips to show a sad fish face, ka-ching coin icons, a scale balancing 'big gain' against 'one life', and a red eagle kite fluttering across transitions."
+        },
+        "audio_direction": {
+          "bgm": "Playful ukulele and mridangam groove (110 BPM) for the banter; a thoughtful pause with solo veena at 0:11; upbeat clapping rhythm for the lemon-juice stall montage; gentle bamboo flute and tanpura for the recitation at 0:24; joyful kite-flying strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Cash-register ka-ching + fish splash"
+            },
+            {
+              "time": "0:06",
+              "cue": "Kite catalogue page flip + excited squeak"
+            },
+            {
+              "time": "0:11",
+              "cue": "Record-scratch as Nila asks 'And the fish?'"
+            },
+            {
+              "time": "0:16",
+              "cue": "Pebble kick plink + thoughtful hmm"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple bell + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Kite string whir + whoosh into the sky"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Chunky comic-book font with purple outline, white fill, and '#FF7F11' / '#FFD23F' orange-to-lemon karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Kavin bursts into frame holding a kite catalogue open to a giant red eagle kite, pointing dramatically at the temple tank.",
+            "graphics_and_overlays": "Floating price tag: '₹10 per fish = 1 GIANT KITE?!'",
+            "audio_and_sfx": "Ka-ching + splash",
+            "on_screen_caption_en": "\"Ten rupees a fish! Think of the kite!\" 🪁"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Comic split screen: Kavin counting on his fingers, dreaming of the eagle kite; Nila on the other side, eyebrows raised, watching the orange fish swim.",
+            "graphics_and_overlays": "Thought bubbles: Kavin = kite · Nila = fish swimming happily.",
+            "audio_and_sfx": "Page flip + playful ukulele",
+            "on_screen_caption_en": "Kavin had a plan: catch twenty fish, sell them..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Nila asks, 'And the fish?' The price tag flips over to show twenty little fish faces; Kavin's dream kite deflates.",
+            "graphics_and_overlays": "A balance scale: 'Big gain' on one side, 'Twenty lives' on the other, tipping hard toward lives.",
+            "audio_and_sfx": "Record scratch + veena pause",
+            "on_screen_caption_en": "\"Our kite flies because twenty fish stop swimming?\""
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin kicks a pebble, thinks, then snaps his fingers; quick montage of the twins squeezing lemons and selling juice at the temple gate.",
+            "graphics_and_overlays": "Coin counter ticking up: ₹5... ₹20... ₹60!",
+            "audio_and_sfx": "Clapping rhythm + coin clinks",
+            "on_screen_caption_en": "\"What if we sell lemon juice instead?\" 🍋"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls across the temple tank steps; each Tamil seer glows in 4+3 rhythm while a tiny orange fish leaps along as the karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + leaping fish highlight + phonetic guide below.",
+            "audio_and_sfx": "Tanpura and bamboo flute accompanying clear Kural recitation",
+            "on_screen_caption_en": "நன்றாகும் ஆக்கம் பெரிதெனினும் சான்றோர்க்குக் / கொன்றாகும் ஆக்கங் கடை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A treasure chest labeled 'gain from killing' opens to reveal only dust; beside it, a small honest coin pouch glows warmly as wise elders nod.",
+            "graphics_and_overlays": "Icon flow: 'Big gain + taking a life = LOWEST gain · Honest gain = true wealth'",
+            "audio_and_sfx": "Uplifting strings + soft chime",
+            "on_screen_caption_en": "Even a big gain from killing is the lowest gain."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "The twins fly a small red kite above the gopuram at sunset while the orange fish swim below; the kite swoops back toward the catalogue page to loop to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #328 · Chapter 33: Not Killing' + kite-tail sparkle.",
+            "audio_and_sfx": "Kite whir + joyful strings",
+            "on_screen_caption_en": "Clean hearts fly kites higher. 🪁✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 328,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "கோயில் குளம், ஆரஞ்சு மீன்கள், கோயில் வாசலில் எலுமிச்சைச் சாறு விற்பனை என நம் ஊர்ச் சூழலில், 'கொன்றாகும் ஆக்கம் கடை' என்ற கருத்தை இரட்டையர்கள் தாங்களே பேசித் தெளியும் விதமாக அமைக்கிறது.",
+          "hook_0_to_3s": "\"ஒரு மீனுக்குப் பத்து ரூபாய், நிலா! நாம வாங்கப்போற பட்டத்தை நினைச்சுப் பாரு!\"",
+          "story": "கவின் கோயில் குளத்தைக் காட்டினான்; அங்கே ஆரஞ்சு மீன்கள் தீப்பொறி போல மின்னின. \"சந்தையில மாமா ஒரு மீனுக்குப் பத்து ரூபாய் தருவாரு. இருபது பிடிச்சா, அந்தப் பெரிய கழுகுப் பட்டம் நம்மளது!\" நிலா கை கட்டிக்கொண்டாள். \"அப்போ மீன்கள்?\" \"அது... யாருக்காவது சாப்பாடு ஆகும்.\" \"இருபது மீன்கள் நீந்தறதை நிறுத்தினாதான் நம்ம பட்டம் பறக்குமா? அது பரிசு இல்லை, மோசமான பேரம்!\" கவின் ஒரு கூழாங்கல்லை உதைத்து, நீண்ட நேரம் யோசித்தான். \"சரி. கோயில் வாசல்ல எலுமிச்சைச் சாறு விற்கலாமா?\" மாலைக்குள், கை பிசுபிசுக்க, வெயிலில் கறுத்து, ஒரு சின்னப் பட்டம் வாங்கப் பணம் சேர்த்தார்கள். அது அருமையாகப் பறந்தது.",
+          "kural_recitation": {
+            "tamil_text": "நன்றாகும் ஆக்கம் பெரிதெனினும் சான்றோர்க்குக்\nகொன்றாகும் ஆக்கங் கடை.",
+            "native_pronunciation_guide": "நன்-றா-கும் · ஆக்-கம் · பெரி-தெனி-னும் · சான்-றோர்க்-குக் | கொன்-றா-கும் · ஆக்-கங் · கடை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உயிரைக் கொல்வதால் பெரிய நன்மையும் செல்வமும் கிடைக்கும் என்று சிலர் சொன்னாலும், சான்றோர்களுக்குக் கொலையால் வரும் ஆக்கம் மிகவும் இழிவானதே என்கிறார் திருவள்ளுவர். எவ்வளவு பெரிய லாபமும் கொலையைச் சரியாக்கிவிடாது!",
+          "closing_line": "தூய மனத்தோடு பறக்கும் சின்னப் பட்டம், உயிர் விலை கொடுத்து வாங்கிய பெரிய பட்டத்தைவிட உயரப் பறக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"ஒரு மீனுக்குப் பத்து ரூபாய்! பட்டத்தை நினை!\" 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கவினின் திட்டம்: இருபது மீன் பிடித்து விற்பது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"மீன்கள் நீந்துவதை நிறுத்தினால்தான் பட்டம் பறக்குமா?\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"எலுமிச்சைச் சாறு விற்கலாமா?\" 🍋"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நன்றாகும் ஆக்கம் பெரிதெனினும் சான்றோர்க்குக் / கொன்றாகும் ஆக்கங் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கொலையால் வரும் பெரிய ஆக்கமும் இழிவானதே!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "தூய மனம், உயரும் பட்டம்! 🪁✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 328,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns the classical idea of wealth gained through sacrificial killing into a relatable twin debate about earning pocket money, letting the children reason it out themselves without an adult lecture.",
+          "hook_0_to_3s": "\"Ten rupees a fish, Nila! Think of the kite we could buy!\"",
+          "story": "Kavin pointed at the temple pond, where orange fish flashed like sparks. \"Uncle at the market pays ten rupees each. Catch twenty, and the giant eagle kite is ours!\" Nila folded her arms. \"And the fish?\" \"Well... they'd be dinner.\" \"So our kite flies because twenty fish stop swimming? That's not a prize, that's a bad bargain.\" Kavin kicked a pebble and thought about it for a long time. \"Okay. What if we sell lemon juice at the temple gate instead?\" By evening, sticky and sunburnt, they had enough for a smaller kite. It flew perfectly.",
+          "kural_recitation": {
+            "tamil_text": "நன்றாகும் ஆக்கம் பெரிதெனினும் சான்றோர்க்குக்\nகொன்றாகும் ஆக்கங் கடை.",
+            "native_pronunciation_guide": "NAN-draa-gum AAK-kam PE-ri-dhe-ni-num SAAN-droark-kuk / KON-draa-gum AAK-kang KA-dai"
+          },
+          "meaning": "People may say, 'Killing can bring you great riches and blessings!' But Thiruvalluvar says that for wise, noble-hearted people, any gain that comes from taking a life is the lowest, poorest kind of gain. A big reward can never make killing right.",
+          "closing_line": "A small kite flown with a clean heart soars higher than a big one bought with lives.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Ten rupees a fish! Think of the kite!\" 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin had a plan: catch twenty fish, sell them..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"Our kite flies because twenty fish stop swimming?\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"What if we sell lemon juice instead?\" 🍋"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நன்றாகும் ஆக்கம் பெரிதெனினும் சான்றோர்க்குக் / கொன்றாகும் ஆக்கங் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even a big gain from killing is the lowest gain."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Clean hearts fly kites higher. 🪁✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 329,
+      "chapter_number": 33,
+      "chapter_name_tamil": "கொல்லாமை",
+      "chapter_name_english": "Not killing",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Kumar the 'Bug-Swatting Hero' Makes a Mess",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Those who make harming and killing their habit may think they look strong, but people with true understanding see such cruelty as low and mean.",
+      "master_script": {
+        "hook_0_to_3s": "What has six legs, two wings, and just made Kumar flip the entire kitchen upside down?",
+        "story": "THWACK! Kumar, the self-declared Bug-Swatting Hero of Ward Five, chased a buzzing fly with a rolled-up newspaper. THWACK! A steel tumbler flew. THWACK! The rice sieve rolled off the shelf, bounced on the cat, and launched a cloud of flour over Aunt Lalitha's fresh murukku. The fly landed calmly on the window. Kumar's little sister Revathi simply placed a cup over it, slid a postcard underneath, and let it out into the garden. Aunt Lalitha, coated in flour, looked at the 'hero.' Then she looked at Revathi. Nobody needed to say who the real hero was.",
+        "kural_narration": {
+          "tamil_line1": "கொலைவினைய ராகிய மாக்கள் புலைவினையர்",
+          "tamil_line2": "புன்மை தெரிவா ரகத்து.",
+          "pronunciation_syllables": "Ko-lai-vi-nai-ya Raa-gi-ya Maak-kal Pu-lai-vi-nai-yar | Pun-mai The-ri-vaa Ra-gath-thu",
+          "iso_15919": "kolaiviṉaiya rākiya mākkaḷ pulaiviṉaiyar / puṉmai terivā rakattu.",
+          "recitation_cadence_note": "Steady, crisp, slightly serious tempo (~88 BPM) after the slapstick. Mark each seer of 'Kolaivinaiya · raagiya · maakkal · pulaivinaiyar' evenly, pause after 'pulaivinaiyar', then let 'punmai therivaa ragaththu' land slow and knowing, like a wise person quietly shaking their head."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says that people who make killing their way of life may think they're tough, but in the eyes of the wise—those who can tell what is truly low and mean—they are seen as doing the lowest kind of work. Real strength is gentleness!",
+        "memorable_closing_line": "Swatting makes noise; kindness makes heroes."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Zany, fast-paced 2D slapstick cartoon with squash-and-stretch animation, speed lines, and slow-motion freeze frames, set in a cheerful, cluttered South Indian kitchen.",
+          "color_palette": [
+            "#F94144 (Slapstick Tomato Red)",
+            "#F9C74F (Murukku Golden)",
+            "#F8F9FA (Flour Cloud White)",
+            "#43AA8B (Garden Window Green)",
+            "#277DA1 (Steel Tumbler Blue)"
+          ],
+          "character_design": "Kumar (age 9): gap-toothed grin, cape made from a bedsheet, rolled-up newspaper 'sword,' overconfident strut. Revathi (age 6): tiny, calm, serious eyes, pigtails, holding a steel cup and a postcard. Aunt Lalitha: plump, cheerful aunt in a cotton saree with a plate of murukku. Bonus: a startled ginger cat and a very relaxed fly with tiny sunglasses.",
+          "motion_graphics_and_icons": "Comic 'THWACK!' text bursts, domino-chain arrows tracking flying objects, slow-motion flour explosion, a 'Hero-meter' gauge that swings from Kumar to Revathi, and a golden palm-leaf scroll that blows away the last of the flour."
+        },
+        "audio_direction": {
+          "bgm": "Frantic circus-style nadaswaram and tavil chase music (128 BPM); sudden silence on the flour explosion; a soft, gentle mandolin theme for Revathi's rescue; calm veena and flute for the recitation at 0:24; cheeky xylophone finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Triple THWACK + buzzing fly zip"
+            },
+            {
+              "time": "0:05",
+              "cue": "Steel tumbler clang + rice sieve wobble"
+            },
+            {
+              "time": "0:09",
+              "cue": "Cat yowl + giant flour poof"
+            },
+            {
+              "time": "0:13",
+              "cue": "Cup gently clinks over the fly + postcard slide"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple-bell ding + scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheeky fly buzz + xylophone ding"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Wobbly cartoon font with blue outline, white fill, and '#F94144' / '#F9C74F' tomato-to-golden karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze frame of a messy kitchen mid-chaos: Kumar airborne with a newspaper, flour floating, the cat mid-leap, and a tiny fly wearing sunglasses.",
+            "graphics_and_overlays": "Riddle text: '6 legs + 2 wings = TOTAL CHAOS?!'",
+            "audio_and_sfx": "Triple THWACK + buzz",
+            "on_screen_caption_en": "6 legs, 2 wings... and a WHOLE kitchen flipped? 🪰"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Unfreeze: Kumar in his bedsheet cape swings wildly; a steel tumbler flies, the rice sieve rolls off the shelf and bounces on the cat.",
+            "graphics_and_overlays": "Domino arrows: 'Newspaper ➔ Tumbler ➔ Sieve ➔ Cat ➔ ???'",
+            "audio_and_sfx": "Clang, wobble, yowl + circus chase music",
+            "on_screen_caption_en": "The 'Bug-Swatting Hero' was NOT helping..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Slow-motion flour explosion over Aunt Lalitha and her murukku; the fly lands calmly on the windowsill.",
+            "graphics_and_overlays": "Big puffy 'POOF!' text; fly gives a tiny wave.",
+            "audio_and_sfx": "Giant flour poof + sudden silence",
+            "on_screen_caption_en": "POOF! Flour everywhere... and the fly? Totally fine."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Revathi quietly places a cup over the fly, slides a postcard underneath, and releases it into the garden. Flour-covered Aunt Lalitha looks from Kumar to Revathi.",
+            "graphics_and_overlays": "Hero-meter needle swings from 'Kumar' to 'Revathi'.",
+            "audio_and_sfx": "Cup clink + gentle mandolin",
+            "on_screen_caption_en": "The real hero didn't swat at all. 💚"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "The flour clears to reveal a golden Olai Chuvadi on the kitchen counter; each Tamil seer glows in 4+3 rhythm with a little bouncing murukku karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + murukku highlight + phonetic guide below.",
+            "audio_and_sfx": "Calm veena and flute accompanying clear Kural recitation",
+            "on_screen_caption_en": "கொலைவினைய ராகிய மாக்கள் புலைவினையர் / புன்மை தெரிவா ரகத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Two thought-clouds: a 'tough guy' who harms creatures shrinks small and grey in the eyes of wise elders, while a gentle helper grows bright and tall.",
+            "graphics_and_overlays": "Icon flow: 'Killing as a habit ➔ seen as LOW by the wise · Gentleness ➔ true strength'",
+            "audio_and_sfx": "Soft strings + warm chime",
+            "on_screen_caption_en": "The wise see cruelty as low, never as strong."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kumar, still floury, sheepishly hangs up his newspaper and helps Revathi open the window; the fly does a loop-de-loop outside, swooping back to the frozen chaos frame to loop.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #329 · Chapter 33: Not Killing' + flour sparkle.",
+            "audio_and_sfx": "Cheeky buzz + xylophone ding",
+            "on_screen_caption_en": "Swatting makes noise. Kindness makes heroes. 🦸"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 329,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "நம் வீட்டுச் சமையலறை, முறுக்குத் தட்டு, எவர்சில்வர் டம்ளர், சித்தி என்ற பழக்கமான சூழலில், சிரிப்போடு 'கொலைவினையர் அறிவுடையோர் நெஞ்சில் புலைவினையர்' என்ற கருத்தை எளிமையாக்குகிறது.",
+          "hook_0_to_3s": "ஆறு கால், இரண்டு இறக்கை—இது எப்படிக் குமாரின் சமையலறையையே தலைகீழாக்கியது?",
+          "story": "டப்! டப்! டப்! 'வார்டு ஐந்தின் பூச்சி அடிக்கும் வீரன்' என்று தன்னைத்தானே அறிவித்துக்கொண்ட குமார், சுருட்டிய செய்தித்தாளோடு ஒரு ஈயைத் துரத்தினான். டப்! எவர்சில்வர் டம்ளர் பறந்தது. டப்! சல்லடை அலமாரியிலிருந்து உருண்டு, பூனையின் மேல் குதித்து, லலிதா சித்தியின் சுடச்சுட முறுக்கின் மேல் மாவு மேகத்தைப் பொழிந்தது! ஈயோ நிம்மதியாகச் சன்னலில் போய் உட்கார்ந்தது. குமாரின் தங்கை ரேவதி அமைதியாக ஒரு குவளையை ஈயின் மேல் கவிழ்த்து, கீழே ஒரு அஞ்சல் அட்டையை நுழைத்து, அதைத் தோட்டத்தில் விடுவித்தாள். மாவு பூசிய சித்தி 'வீரனைப்' பார்த்தார்; பிறகு ரேவதியைப் பார்த்தார். உண்மையான வீரர் யார் என்று யாரும் சொல்லத் தேவையில்லை.",
+          "kural_recitation": {
+            "tamil_text": "கொலைவினைய ராகிய மாக்கள் புலைவினையர்\nபுன்மை தெரிவா ரகத்து.",
+            "native_pronunciation_guide": "கொலை-வினை-ய · ரா-கி-ய · மாக்-கள் · புலை-வினை-யர் | புன்-மை · தெரி-வா · ரகத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "கொலையையே தொழிலாகக் கொண்டவர்கள் தங்களை வலிமையானவர்கள் என்று நினைக்கலாம்; ஆனால் இழிவு எது என்று ஆராய்ந்து அறியும் அறிஞர்களின் உள்ளத்தில், அவர்கள் இழிந்த தொழில் செய்பவர்களாகவே தோன்றுவார்கள் என்கிறார் திருவள்ளுவர். உண்மையான வலிமை மென்மையே!",
+          "closing_line": "அடிப்பது சத்தம் மட்டும்தான்; அன்புதான் வீரம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஆறு கால், இரண்டு இறக்கை... சமையலறையே தலைகீழ்! 🪰"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'பூச்சி அடிக்கும் வீரன்' உதவவே இல்லை..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "டப்! எங்கும் மாவு... ஈயோ நிம்மதியாக!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உண்மையான வீரர் அடிக்கவே இல்லை! 💚"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொலைவினைய ராகிய மாக்கள் புலைவினையர் / புன்மை தெரிவா ரகத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கொலைவினையரை அறிஞர்கள் இழிவாகவே காண்பர்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "அடிப்பது சத்தம்; அன்புதான் வீரம்! 🦸"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 329,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses gentle slapstick around an everyday fly-swatting moment so children laugh first, then notice that the wise admire gentle rescue, not harm; the classical idea of killers being seen as 'low' is softened into 'cruelty never looks heroic.'",
+          "hook_0_to_3s": "What has six legs, two wings, and just made Kumar flip the entire kitchen upside down?",
+          "story": "THWACK! Kumar, the self-declared Bug-Swatting Hero of Ward Five, chased a buzzing fly with a rolled-up newspaper. THWACK! A steel tumbler flew. THWACK! The rice sieve rolled off the shelf, bounced on the cat, and launched a cloud of flour over Aunt Lalitha's fresh murukku. The fly landed calmly on the window. Kumar's little sister Revathi simply placed a cup over it, slid a postcard underneath, and let it out into the garden. Aunt Lalitha, coated in flour, looked at the 'hero.' Then she looked at Revathi. Nobody needed to say who the real hero was.",
+          "kural_recitation": {
+            "tamil_text": "கொலைவினைய ராகிய மாக்கள் புலைவினையர்\nபுன்மை தெரிவா ரகத்து.",
+            "native_pronunciation_guide": "KO-lai-vi-nai-ya RAA-gi-ya MAAK-kal PU-lai-vi-nai-yar / PUN-mai THE-ri-vaa RA-gath-thu"
+          },
+          "meaning": "Thiruvalluvar says that people who make killing their way of life may think they're tough, but in the eyes of the wise—those who can tell what is truly low and mean—they are seen as doing the lowest kind of work. Real strength is gentleness!",
+          "closing_line": "Swatting makes noise; kindness makes heroes.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "6 legs, 2 wings... and a WHOLE kitchen flipped? 🪰"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The 'Bug-Swatting Hero' was NOT helping..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "POOF! Flour everywhere... and the fly? Totally fine."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The real hero didn't swat at all. 💚"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொலைவினைய ராகிய மாக்கள் புலைவினையர் / புன்மை தெரிவா ரகத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "The wise see cruelty as low, never as strong."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Swatting makes noise. Kindness makes heroes. 🦸"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 330,
+      "chapter_number": 33,
+      "chapter_name_tamil": "கொல்லாமை",
+      "chapter_name_english": "Not killing",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "What the Rain Taught at the Bus Stop",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "The wise of old taught that a life of suffering and sorrow can be the echo of harm done to other lives; cruelty never stays small, it returns to the one who causes it—so choose kindness, and never mock anyone who suffers.",
+      "master_script": {
+        "hook_0_to_3s": "Rain drummed on the tin roof of the bus stop, and Ponni counted the drips.",
+        "story": "Under the shelter sat Ponni, her brother Arul, and a shivering brown puppy. Last week, Arul had thrown pebbles at that same puppy just to see it run. Now the bus was late, the wind was cold, and the puppy pressed itself against the far wall, trembling whenever Arul moved. Ponni held out half her biscuit, and the puppy crept over and curled up on her feet, warm as a blanket. Arul hugged his wet knees alone. \"It remembers,\" he said quietly. Ponni nodded. \"Hurting something doesn't stay over there. It comes back and sits with you.\"",
+        "kural_narration": {
+          "tamil_line1": "உயிருடம்பின் நீக்கியா ரென்ப செயிருடம்பின்",
+          "tamil_line2": "செல்லாத்தீ வாழ்க்கை யவர்",
+          "pronunciation_syllables": "U-yi-ru-dam-bin Neek-ki-yaa Ren-ba Se-yi-ru-dam-bin | Sel-laath-thee Vaazhk-kai Ya-var",
+          "iso_15919": "uyiruṭampiṉ nīkkiyā reṉpa ceyiruṭampiṉ / cellāttī vāḻkkai yavar",
+          "recitation_cadence_note": "Quiet, reflective, rain-soaked tempo (~78 BPM). Speak 'Uyirudambin neekkiyaa renba' slowly and thoughtfully, take a soft breath after 'seyirudambin', then let 'sellaaththee vaazhkkai yavar' fall gently and sadly, like the last drops from a roof edge."
+        },
+        "kid_friendly_meaning": "In Thiruvalluvar's time, wise elders taught that people living with painful sickness and hard, unhappy lives may once have taken lives from bodies. For us today, the lesson is simple: harm doesn't stay small or far away—it comes back to the one who caused it. So let's always be kind, and never mock anyone who is suffering.",
+        "memorable_closing_line": "Kindness is a roof that keeps you dry; cruelty is a leak you build yourself."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Muted, painterly 2D slice-of-life animation with soft rain textures, reflective puddles, and cool blue-grey tones warmed by small pools of golden light, inspired by gentle Tamil short-film aesthetics.",
+          "color_palette": [
+            "#5C6B73 (Rainy Slate Grey)",
+            "#9DB4C0 (Misty Window Blue)",
+            "#C2A878 (Wet Puppy Brown)",
+            "#F2CC8F (Biscuit Warm Gold)",
+            "#E0E1DD (Soft Cloud White)"
+          ],
+          "character_design": "Ponni (age 11): calm, observant girl with a long plait, a faded school bag, and a half-eaten Marie biscuit. Arul (age 8, her brother): restless, wet-haired, oversized school shirt, fidgety hands, learning a quiet lesson. The puppy: a small, scruffy brown street puppy with one flopped ear and wary eyes. Setting: a tin-roofed village bus stop on a rainy afternoon.",
+          "motion_graphics_and_icons": "Slow drip-count numbers fading in, a gentle 'echo ripple' that travels out from an action and returns to its source, a warm glowing halo around Ponni's kind gesture, and a golden palm-leaf scroll appearing in the rain-washed light."
+        },
+        "audio_direction": {
+          "bgm": "Soft solo piano and rain ambience (72 BPM); a faint, sad cello line during the flashback; a warm, tender veena phrase when the puppy curls up; serene bamboo flute for the recitation at 0:24; a quiet, hopeful piano-and-strings close at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rain drumming on tin roof + single drip plink"
+            },
+            {
+              "time": "0:05",
+              "cue": "Distant pebble skitter in flashback + puppy yelp (muffled)"
+            },
+            {
+              "time": "0:11",
+              "cue": "Puppy's soft whimper + biscuit crinkle"
+            },
+            {
+              "time": "0:17",
+              "cue": "Gentle puppy sigh as it curls up"
+            },
+            {
+              "time": "0:24",
+              "cue": "Rain softens + palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bus horn in the distance + last drip plink"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded handwritten-style font with slate outline, white fill, and '#9DB4C0' / '#F2CC8F' misty-to-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of raindrops falling from a rusty tin roof edge, each drip numbered softly; pull back to show Ponni counting them under the bus shelter.",
+            "graphics_and_overlays": "Faint drip counter: '1... 2... 3...'",
+            "audio_and_sfx": "Rain on tin + drip plink",
+            "on_screen_caption_en": "Rain on a tin roof. Ponni counts the drips. 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Wide shot of the shelter: Ponni, Arul, and a shivering puppy pressed against the far wall; a desaturated flashback shows Arul throwing pebbles at the puppy last week.",
+            "graphics_and_overlays": "Flashback frame in grey sepia with a small 'last week' tag.",
+            "audio_and_sfx": "Muffled pebble skitter + sad cello",
+            "on_screen_caption_en": "Last week, Arul threw pebbles at this puppy..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ponni holds out half her biscuit; the puppy creeps over and curls up on her feet. Arul reaches out, and the puppy flinches away.",
+            "graphics_and_overlays": "Warm golden halo around Ponni and the puppy; cold blue tint around Arul.",
+            "audio_and_sfx": "Biscuit crinkle + tender veena",
+            "on_screen_caption_en": "The puppy chose the warm, kind feet."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Arul hugs his wet knees alone and whispers, 'It remembers.' An echo ripple travels from the old pebble back to Arul.",
+            "graphics_and_overlays": "Echo ripple graphic: 'Harm ➔ ➔ ➔ returns to the harmer'",
+            "audio_and_sfx": "Soft rain + gentle piano",
+            "on_screen_caption_en": "\"Hurting something comes back and sits with you.\""
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "The rain softens and a golden Olai Chuvadi appears in the light beyond the shelter; each Tamil seer glows in 4+3 rhythm with a falling raindrop karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + raindrop highlight + phonetic guide below.",
+            "audio_and_sfx": "Bamboo flute accompanying clear Kural recitation",
+            "on_screen_caption_en": "உயிருடம்பின் நீக்கியா ரென்ப செயிருடம்பின் / செல்லாத்தீ வாழ்க்கை யவர்"
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle storybook panel of wise elders under a banyan tree explaining that harm done to lives returns as hardship; then a modern panel shows children choosing to share, help, and protect animals.",
+            "graphics_and_overlays": "Icon flow: 'Harm to lives ➔ sorrow returns · Kindness ➔ warmth returns' + a small note: 'Never mock anyone who suffers'",
+            "audio_and_sfx": "Hopeful strings + soft chime",
+            "on_screen_caption_en": "The wise said: harm to lives returns as sorrow."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Arul shyly offers his own biscuit; after a pause, the puppy sniffs and wags once. A bus headlight glows through the mist as the camera tilts up to the dripping roof to loop.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #330 · Chapter 33: Not Killing' + raindrop sparkle.",
+            "audio_and_sfx": "Distant bus horn + last drip plink",
+            "on_screen_caption_en": "Kindness keeps you dry. Cruelty leaks back. ☔"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 330,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மழைநாள், தகரக் கூரைப் பேருந்து நிறுத்தம், தெருநாய்க்குட்டி, மேரி பிஸ்கட் என நம் ஊர் வாழ்க்கைச் சித்திரத்தில், 'பிற உயிருக்குச் செய்த தீங்கு திரும்ப நம்மையே வந்து சேரும்' என்ற உரையாசிரியர்களின் கருத்தை, துன்புறுவோரை இகழக் கூடாது என்ற நினைவூட்டலோடு மென்மையாகச் சொல்கிறது.",
+          "hook_0_to_3s": "பேருந்து நிறுத்தத்தின் தகரக் கூரையில் மழை தாளம் போட்டது; பொன்னி சொட்டுகளை எண்ணிக்கொண்டிருந்தாள்.",
+          "story": "நிழற்குடையின் கீழ் பொன்னி, அவள் தம்பி அருள், நடுங்கும் ஒரு பழுப்பு நாய்க்குட்டி. போன வாரம், அது ஓடுவதைப் பார்க்க வேண்டும் என்பதற்காகவே அருள் அதே குட்டியின் மேல் கூழாங்கற்களை எறிந்திருந்தான். இப்போது பேருந்து தாமதம், காற்று குளிர்; அருள் அசையும் போதெல்லாம் குட்டி நடுங்கியபடி தூரச் சுவரோடு ஒட்டிக்கொண்டது. பொன்னி தன் பிஸ்கட்டில் பாதியை நீட்டினாள்; குட்டி மெல்ல வந்து அவள் கால்களின் மேல் போர்வை போலச் சுருண்டு படுத்தது. அருள் தன் ஈர முழங்கால்களைத் தனியாகக் கட்டிக்கொண்டான். \"அதுக்கு ஞாபகம் இருக்கு,\" என்றான் மெதுவாக. பொன்னி தலையசைத்தாள். \"ஒரு உயிரைத் துன்புறுத்தினா, அது அங்கேயே நிக்காது. திரும்பி வந்து நம்ம பக்கத்துலயே உட்கார்ந்துக்கும்.\"",
+          "kural_recitation": {
+            "tamil_text": "உயிருடம்பின் நீக்கியா ரென்ப செயிருடம்பின்\nசெல்லாத்தீ வாழ்க்கை யவர்",
+            "native_pronunciation_guide": "உயி-ருடம்-பின் · நீக்-கி-யா · ரென்-ப · செயி-ருடம்-பின் | செல்-லாத்-தீ · வாழ்க்-கை · யவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நோய் நிறைந்த உடம்போடும் வறுமையான துன்ப வாழ்க்கையோடும் வாழ்பவர்கள், முன்பு உயிர்களை உடம்பிலிருந்து நீக்கியவர்கள் என்று அறிஞர்கள் சொல்வார்கள் என்கிறார் திருவள்ளுவர். நமக்கான பாடம்: பிற உயிருக்குச் செய்யும் தீங்கு திரும்ப நம்மிடமே வரும். அதனால் எப்போதும் அன்பாக இருப்போம்; துன்பப்படும் யாரையும் கேலி செய்யமாட்டோம்.",
+          "closing_line": "அன்பு நம்மை நனையாமல் காக்கும் கூரை; கொடுமை நாமே போட்டுக்கொள்ளும் ஓட்டை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தகரக் கூரையில் மழை; பொன்னி சொட்டுகளை எண்ணுகிறாள். 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "போன வாரம் அருள் இந்தக் குட்டி மேல் கல் எறிந்தான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நாய்க்குட்டி அன்பான கால்களையே தேர்ந்தெடுத்தது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"துன்புறுத்தினால், அது திரும்பி வந்து நம்மோடு உட்காரும்.\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உயிருடம்பின் நீக்கியா ரென்ப செயிருடம்பின் / செல்லாத்தீ வாழ்க்கை யவர்"
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உயிருக்குச் செய்த தீங்கு துன்பமாகத் திரும்பும் என்றனர் அறிஞர்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "அன்பு காக்கும் கூரை; கொடுமை ஓட்டை! ☔"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 330,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "The classical teaching that diseased, impoverished lives reflect past killing is gently reframed for children as 'harm returns to the harmer' through a quiet bus-stop moment, with an explicit reminder never to mock or blame people who are sick or poor.",
+          "hook_0_to_3s": "Rain drummed on the tin roof of the bus stop, and Ponni counted the drips.",
+          "story": "Under the shelter sat Ponni, her brother Arul, and a shivering brown puppy. Last week, Arul had thrown pebbles at that same puppy just to see it run. Now the bus was late, the wind was cold, and the puppy pressed itself against the far wall, trembling whenever Arul moved. Ponni held out half her biscuit, and the puppy crept over and curled up on her feet, warm as a blanket. Arul hugged his wet knees alone. \"It remembers,\" he said quietly. Ponni nodded. \"Hurting something doesn't stay over there. It comes back and sits with you.\"",
+          "kural_recitation": {
+            "tamil_text": "உயிருடம்பின் நீக்கியா ரென்ப செயிருடம்பின்\nசெல்லாத்தீ வாழ்க்கை யவர்",
+            "native_pronunciation_guide": "U-yi-RU-dam-bin NEEK-ki-yaa REN-ba SE-yi-RU-dam-bin / SEL-laath-thee VAAZHK-kai YA-var"
+          },
+          "meaning": "In Thiruvalluvar's time, wise elders taught that people living with painful sickness and hard, unhappy lives may once have taken lives from bodies. For us today, the lesson is simple: harm doesn't stay small or far away—it comes back to the one who caused it. So let's always be kind, and never mock anyone who is suffering.",
+          "closing_line": "Kindness is a roof that keeps you dry; cruelty is a leak you build yourself.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rain on a tin roof. Ponni counts the drips. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Last week, Arul threw pebbles at this puppy..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The puppy chose the warm, kind feet."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"Hurting something comes back and sits with you.\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உயிருடம்பின் நீக்கியா ரென்ப செயிருடம்பின் / செல்லாத்தீ வாழ்க்கை யவர்"
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "The wise said: harm to lives returns as sorrow."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Kindness keeps you dry. Cruelty leaks back. ☔"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

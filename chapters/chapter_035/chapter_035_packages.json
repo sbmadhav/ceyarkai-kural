@@ -1,0 +1,2321 @@
+{
+  "chapter_number": 35,
+  "kural_range": [
+    341,
+    350
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 341,
+      "chapter_number": 35,
+      "chapter_name_tamil": "துறவு",
+      "chapter_name_english": "Renunciation",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Monkey Who Couldn't Let Go of One Peanut",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Whatever we truly let go of can no longer bring us worry or pain; each thing we release is one less sorrow to carry.",
+      "master_script": {
+        "hook_0_to_3s": "Clink! A little monkey's fist was stuck tight inside a clay jar.",
+        "story": "Kutti the monkey had squeezed his paw into the narrow jar to grab a fistful of peanuts. Now his fist was too fat to pull out. He tugged, he hopped, he dragged the jar across the riverbank, whimpering. An old tortoise blinked at him and said only, 'Open your hand.' 'But then I lose the peanuts!' Kutti tugged again, and again. At last, too tired to argue, he uncurled his fingers. The peanuts tumbled back, and his paw slid free. He stretched, scratched his ear, and swung up into the mango tree, lighter than he had felt all day.",
+        "kural_narration": {
+          "tamil_line1": "யாதனின் யாதனின் நீங்கியான் நோதல்",
+          "tamil_line2": "அதனின் அதனின் இலன்.",
+          "pronunciation_syllables": "Yaa-dha-nin Yaa-dha-nin Neen-gi-yaan Noa-dhal | A-dha-nin A-dha-nin I-lan",
+          "iso_15919": "yātaṉiṉ yātaṉiṉ nīṅkiyāṉ nōtal / ataṉiṉ ataṉiṉ ilaṉ.",
+          "recitation_cadence_note": "Gentle, swinging tempo (~88 BPM) like a monkey rocking on a branch. Let the doubled 'Yaadhanin · Yaadhanin' echo softly, the second slightly lighter; pause after 'Nodhal', then mirror the echo with 'Adhanin · Adhanin' and land with a calm, released sigh on 'Ilan'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: whatever thing a person lets go of, that thing can no longer cause them sorrow. Every grip we loosen—on a toy, a grudge, or wanting more—is one less worry to carry.",
+        "memorable_closing_line": "An open paw can climb any tree."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Soft 2.5D storybook animation with painterly riverbank textures, dappled green-gold forest light, and expressive cartoon animal acting.",
+          "color_palette": [
+            "#6A994E (Riverbank Moss Green)",
+            "#BC6C25 (Clay Jar Terracotta)",
+            "#FEFAE0 (Morning Mist Cream)",
+            "#DDA15E (Peanut Shell Tan)",
+            "#283618 (Deep Jungle Olive)"
+          ],
+          "character_design": "Kutti: small bonnet macaque with oversized ears, tufted head fur, and huge honey-brown eyes that show every feeling. Old Aamai: wrinkled, slow-blinking tortoise with a moss-patched shell and a calm half-smile. Setting: a sunny Tamil riverbank with a mango tree, smooth stones, and a narrow-necked clay jar.",
+          "motion_graphics_and_icons": "Tiny peanut icons trapped in a glowing 'grip' circle, worry-squiggles above Kutti's head that dissolve the moment his fingers open, a golden Olai Chuvadi palm-leaf scroll unfurling from the mango branches, and floating 'let-go' feather sparkles."
+        },
+        "audio_direction": {
+          "bgm": "Starts with plucky pizzicato and a playful mridangam tap (100 BPM) during the struggle; slows to a patient bansuri phrase at 0:11; settles into serene veena and flute for the Kural at 0:24; ends with a light, breezy marimba melody at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Ceramic 'clink!' + monkey squeak"
+            },
+            {
+              "time": "0:05",
+              "cue": "Clay jar scraping over pebbles"
+            },
+            {
+              "time": "0:12",
+              "cue": "Slow tortoise blink 'bloop' + river trickle"
+            },
+            {
+              "time": "0:17",
+              "cue": "Peanuts rattling back into the jar + soft 'whoosh' of freedom"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Leafy swish as Kutti swings into the mango tree"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with deep olive outline, cream fill, and '#DDA15E' / '#6A994E' peanut-to-leaf karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Extreme close-up: Kutti's fist wedged inside a clay jar, his wide eyes darting from the jar to the camera.",
+            "graphics_and_overlays": "Bouncing 'CLINK!' comic burst + a tiny trapped-peanut icon.",
+            "audio_and_sfx": "Ceramic clink + surprised squeak.",
+            "on_screen_caption_en": "Clink! A monkey's paw is stuck in a jar! 🐒"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kutti hops, tugs, and drags the rattling jar across the riverbank, tail flailing, getting more and more frustrated.",
+            "graphics_and_overlays": "Red worry-squiggles pile up above his head with each tug.",
+            "audio_and_sfx": "Pebble scraping + comic huffing breaths.",
+            "on_screen_caption_en": "Kutti won't let go of his fistful of peanuts..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Old Aamai the tortoise blinks slowly from a sunny stone and says, 'Open your hand.' Kutti hesitates, then uncurls his fingers—peanuts drop, paw slides free.",
+            "graphics_and_overlays": "Glowing 'grip' circle around the fist cracks and fades into sparkles.",
+            "audio_and_sfx": "Slow blink 'bloop' + peanut rattle + soft freedom whoosh.",
+            "on_screen_caption_en": "He opens his hand... and he's free!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kutti stretches his freed paw, scratches his ear, and looks back at the jar, no longer worried about it at all.",
+            "graphics_and_overlays": "Worry-squiggles dissolve into floating feathers.",
+            "audio_and_sfx": "Gentle bansuri phrase + bird chirps.",
+            "on_screen_caption_en": "What you let go of can't trouble you anymore. 🍃"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls between the mango branches; each seer glows in turn as it is recited.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + leaf-shaped karaoke highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and bansuri accompanying clear Kural recitation.",
+            "on_screen_caption_en": "யாதனின் யாதனின் நீங்கியான் நோதல் / அதனின் அதனின் இலன்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-screen montage: a child releasing a kite string to share, a boy forgiving a friend, a girl handing back extra sweets—each releasing a small grey cloud that drifts away.",
+            "graphics_and_overlays": "Icon flow: 'Let go of it ➔ Its worry goes too ➔ Lighter heart!'",
+            "audio_and_sfx": "Warm strings + soft wind-chime twinkles.",
+            "on_screen_caption_en": "Whatever you let go of can no longer bring you sorrow."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kutti swings freely through the mango tree and waves at the tortoise, then dangles back toward the jar to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #341 · Chapter 35: Renunciation' + leaf sparkle.",
+            "audio_and_sfx": "Breezy marimba finish + leafy swish.",
+            "on_screen_caption_en": "An open paw can climb any tree. 🌳"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 341,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Draws on the familiar குரங்கும் ஜாடியும் folk image, a riverbank மாமரம், and a wise ஆமை, so young Tamil listeners feel 'நீங்குதல்' (letting go) as simple relief.",
+          "hook_0_to_3s": "க்ளிங்! ஒரு குட்டிக் குரங்கின் கை, மண் ஜாடிக்குள் இறுக்கமாய் மாட்டிக்கொண்டது.",
+          "story": "குட்டி என்ற குரங்கு, குறுகிய வாய் உள்ள ஜாடிக்குள் கையை நுழைத்து, ஒரு பிடி வேர்க்கடலையை அள்ளியது. இப்போது மூடிய கை வெளியே வரவே இல்லை! அது இழுத்தது, குதித்தது, ஜாடியை ஆற்றங்கரை முழுக்க இழுத்துக்கொண்டு சிணுங்கியது. பாறையில் இருந்த வயதான ஆமை மெதுவாகக் கண் சிமிட்டி, 'கையைத் திற' என்று மட்டும் சொன்னது. 'திறந்தால் கடலை போயிடுமே!' என்று குட்டி மீண்டும் இழுத்தது. கடைசியில், களைத்துப் போய் விரல்களைத் திறந்தது. கடலை உள்ளே விழுந்தது; கை சட்டென்று விடுபட்டது. குட்டி காதைச் சொறிந்துகொண்டு மாமரத்தில் லேசாகத் தாவி ஏறியது.",
+          "kural_recitation": {
+            "tamil_text": "யாதனின் யாதனின் நீங்கியான் நோதல்\nஅதனின் அதனின் இலன்.",
+            "native_pronunciation_guide": "யா-த-னின் · யா-த-னின் · நீங்-கி-யான் · நோ-தல் | அ-த-னின் · அ-த-னின் · இ-லன் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவன் எந்தெந்தப் பொருளின் மேல் உள்ள பற்றை விட்டு விடுகிறானோ, அந்தந்தப் பொருளால் அவனுக்குத் துன்பம் வருவதில்லை என்கிறார் திருவள்ளுவர். ஒவ்வொரு பிடியையும் தளர்த்தும்போது, ஒரு கவலை குறைகிறது!",
+          "closing_line": "திறந்த கை, எந்த மரத்திலும் ஏறும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "க்ளிங்! குரங்கின் கை ஜாடிக்குள் மாட்டிக்கொண்டது! 🐒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கடலையை விட மனமில்லாமல் குட்டி இழுக்கிறது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கையைத் திறந்ததும்... விடுதலை!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "விட்டதெல்லாம் இனி நம்மை வருத்தாது. 🍃"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "யாதனின் யாதனின் நீங்கியான் நோதல் / அதனின் அதனின் இலன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "எதை விடுகிறோமோ, அதனால் வரும் துன்பமும் விலகும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "திறந்த கை, எந்த மரத்திலும் ஏறும். 🌳"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 341,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the classic South Asian 'monkey and the jar' fable to make Thiruvalluvar's idea of freedom through letting go concrete and gently funny for ages 5–12.",
+          "hook_0_to_3s": "Clink! A little monkey's fist was stuck tight inside a clay jar.",
+          "story": "Kutti the monkey had squeezed his paw into the narrow jar to grab a fistful of peanuts. Now his fist was too fat to pull out. He tugged, he hopped, he dragged the jar across the riverbank, whimpering. An old tortoise blinked at him and said only, 'Open your hand.' 'But then I lose the peanuts!' Kutti tugged again, and again. At last, too tired to argue, he uncurled his fingers. The peanuts tumbled back, and his paw slid free. He stretched, scratched his ear, and swung up into the mango tree, lighter than he had felt all day.",
+          "kural_recitation": {
+            "tamil_text": "யாதனின் யாதனின் நீங்கியான் நோதல்\nஅதனின் அதனின் இலன்.",
+            "native_pronunciation_guide": "YAA-dha-nin YAA-dha-nin NEEN-gi-yaan NOA-dhal / A-dha-nin A-dha-nin I-lan"
+          },
+          "meaning": "Thiruvalluvar says: whatever thing a person lets go of, that thing can no longer cause them sorrow. Every grip we loosen—on a toy, a grudge, or wanting more—is one less worry to carry.",
+          "closing_line": "An open paw can climb any tree.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Clink! A monkey's paw is stuck in a jar! 🐒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kutti won't let go of his fistful of peanuts..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He opens his hand... and he's free!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "What you let go of can't trouble you anymore. 🍃"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "யாதனின் யாதனின் நீங்கியான் நோதல் / அதனின் அதனின் இலன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Let go of a thing, and its sorrow leaves too."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "An open paw can climb any tree. 🌳"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 342,
+      "chapter_number": 35,
+      "chapter_name_tamil": "துறவு",
+      "chapter_name_english": "Renunciation",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Too Much in the Backpack for the Hill!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "If you want real joy, let go of what weighs you down early; after letting go, many delights arrive.",
+      "master_script": {
+        "hook_0_to_3s": "\"You are NOT carrying the whole toy box up the hill!\"",
+        "story": "Meera, nine, stared at her older brother Kavin's bulging backpack: cricket bat, three comics, a board game, and a toy truck. 'I need all of it,' he insisted. 'Then you'll be crawling by the first bend,' she said, packing only water and a snack. Kavin huffed and marched ahead. By the second bend he was red-faced and puffing, while Meera skipped past spotting butterflies. Kavin sat on a rock, unzipped the bag, and left everything by the trail shelter for the walk down. 'Should've done that at the bottom,' he admitted. Together they raced to the top and watched clouds roll over the valley.",
+        "kural_narration": {
+          "tamil_line1": "வேண்டின்உண் டாகத் துறக்க துறந்தபின்",
+          "tamil_line2": "ஈண்டுஇயற் பால பல.",
+          "pronunciation_syllables": "Vayn-din-un Taa-gath Thu-rak-ka Thu-randh-a-pin | Een-du-i-yar Paa-la Pa-la",
+          "iso_15919": "vēṇṭiṉuṇ ṭākat tuṟakka tuṟantapiṉ / īṇṭuiyaṟ pāla pala.",
+          "recitation_cadence_note": "Brisk, hopeful walking tempo (~96 BPM) like feet on a hill path. Give a firm, encouraging lift to 'Thurakka', a short breath after 'Thurandhapin', then let 'Eenduiyar Paala Pala' open up brightly, with a playful bounce on the final 'Pala'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: if you wish for joy, let go while there is still time—early! After letting go, many happy things come to you right here in this life. For children, it means dropping heavy wants early so the whole journey feels light.",
+        "memorable_closing_line": "Pack light at the bottom; feel rich at the top."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright 2D/2.5D adventure-cartoon look with crisp outlines, sunlit hill trails, and wide cinematic valley views.",
+          "color_palette": [
+            "#4CC9F0 (Open Sky Blue)",
+            "#80B918 (Hill Grass Green)",
+            "#F77F00 (Backpack Orange)",
+            "#FFE066 (Butterfly Sunshine Yellow)",
+            "#5E548E (Distant Mountain Violet)"
+          ],
+          "character_design": "Meera (age 9): short braids, scuffed sneakers, a tiny canvas sling with a water bottle, quick sideways grin. Kavin (age 11): mop of curly hair, cap worn backwards, huge orange backpack bulging with a cricket bat handle and a toy truck wheel poking out. Setting: a winding trail up a green hill near the Western Ghats with a small stone rest shelter.",
+          "motion_graphics_and_icons": "Item icons stacking above Kavin's backpack with a rising 'weight meter', sweat-drop pops, butterfly trails following Meera, golden Olai Chuvadi scroll unfurling against the valley sky, and joy-sparkle icons bursting at the summit."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a cheeky ukulele and handclap groove (108 BPM) for the argument; gets a heavy, plodding tuba joke at 0:11 as Kavin struggles; brightens into nadaswaram-tinged flute and veena for the Kural at 0:24; finishes with a soaring summit melody at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Zipper rip + thud of an overstuffed backpack"
+            },
+            {
+              "time": "0:06",
+              "cue": "Comics and toys clattering as Kavin crams them in"
+            },
+            {
+              "time": "0:12",
+              "cue": "Heavy footsteps + exaggerated puffing breaths"
+            },
+            {
+              "time": "0:17",
+              "cue": "Bag unzipping + items set down with a relieved sigh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Wind whoosh at the summit + cheerful whistle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with deep violet outline, white fill, and '#F77F00' / '#FFE066' orange-to-sunshine karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Meera blocks the doorway, arms crossed, pointing at Kavin's overstuffed backpack as a toy truck wheel pops out of the zip.",
+            "graphics_and_overlays": "Bold speech bubble: 'NOT the whole toy box!'",
+            "audio_and_sfx": "Zipper rip + backpack thud.",
+            "on_screen_caption_en": "\"You're NOT carrying the whole toy box!\" 🎒"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavin crams in a bat, comics, and a board game; Meera packs just water and a snack; they set off up the hill trail.",
+            "graphics_and_overlays": "Weight meter above Kavin's bag climbs into the red.",
+            "audio_and_sfx": "Clattering toys + playful ukulele.",
+            "on_screen_caption_en": "Kavin packs everything. Meera packs light..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "At the second bend Kavin is puffing on a rock while Meera skips past with butterflies. He unzips the bag and leaves the extras at the trail shelter for the way down.",
+            "graphics_and_overlays": "Weight meter drops to green with a 'ding!' as items are set aside.",
+            "audio_and_sfx": "Puffing breaths + zip + relieved sigh.",
+            "on_screen_caption_en": "He finally lets the heavy stuff go!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin, now light, laughs and races Meera up the path. 'Should've done that at the bottom!'",
+            "graphics_and_overlays": "Sparkle trail behind the two running kids.",
+            "audio_and_sfx": "Upbeat flute run + footsteps.",
+            "on_screen_caption_en": "Letting go early makes the whole climb fun. 🦋"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls across the valley sky; each seer lights up as clouds drift behind.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + butterfly karaoke highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வேண்டின்உண் டாகத் துறக்க துறந்தபின் / ஈண்டுஇயற் பால பல."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Montage of simple joys appearing one by one after letting go: a cool breeze, a rainbow over the valley, a shared snack, laughter on the summit.",
+            "graphics_and_overlays": "Icon flow: 'Let go early ➔ Light heart ➔ Many joys!'",
+            "audio_and_sfx": "Rising strings + twinkling bells.",
+            "on_screen_caption_en": "Let go early, and many joys come to you here."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The siblings sit on the summit rock watching clouds roll by; Kavin pretends to lift his empty bag like a feather, looping back to the doorway in Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #342 · Chapter 35: Renunciation' + cloud sparkle.",
+            "audio_and_sfx": "Soaring summit melody + wind whoosh.",
+            "on_screen_caption_en": "Pack light at the bottom; feel rich at the top. ⛰️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 342,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a familiar family மலைப்பயணம் and அண்ணன்–தங்கை banter so children feel 'உண்டாகத் துறக்க' (let go early, while you still can) as practical, joyful wisdom.",
+          "hook_0_to_3s": "\"பொம்மைப் பெட்டி முழுக்க மலைக்குத் தூக்கிட்டு வரக்கூடாது!\"",
+          "story": "ஒன்பது வயசு மீரா, அண்ணன் கவினின் உப்பிய பையைப் பார்த்தாள்: கிரிக்கெட் மட்டை, மூணு காமிக்ஸ், ஒரு விளையாட்டுப் பலகை, ஒரு பொம்மை லாரி! 'எல்லாமே வேணும்' என்றான் கவின். 'அப்போ முதல் வளைவிலேயே தவழ்ந்துதான் போவே' என்று சொல்லி, மீரா தண்ணீரும் கொஞ்சம் தின்பண்டமும் மட்டும் எடுத்தாள். இரண்டாவது வளைவில் கவின் மூச்சு வாங்கி முகம் சிவந்தான்; மீரா பட்டாம்பூச்சிகளைப் பார்த்துத் துள்ளிச் சென்றாள். கவின் ஒரு பாறையில் உட்கார்ந்து, பையைத் திறந்து, எல்லாவற்றையும் ஓய்வு மண்டபத்தில் வைத்தான். 'கீழேயே இதைச் செஞ்சிருக்கணும்' என்று ஒப்புக்கொண்டான். இருவரும் ஓடி உச்சியை அடைந்து, பள்ளத்தாக்கில் மேகங்கள் உருள்வதைப் பார்த்தார்கள்.",
+          "kural_recitation": {
+            "tamil_text": "வேண்டின்உண் டாகத் துறக்க துறந்தபின்\nஈண்டுஇயற் பால பல.",
+            "native_pronunciation_guide": "வேண்-டின்-உண் · டா-கத் · து-றக்-க · து-றந்-த-பின் | ஈண்-டு-இ-யற் · பா-ல · ப-ல (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இன்பம் வேண்டுமானால், காலம் இருக்கும்போதே பற்றை விட்டுவிடு; விட்ட பிறகு இந்த வாழ்க்கையிலேயே பல இன்பங்கள் வந்து சேரும் என்கிறார் திருவள்ளுவர். சுமையை முன்னதாகவே இறக்கினால், பயணம் முழுக்க மகிழ்ச்சி!",
+          "closing_line": "அடிவாரத்தில் லேசான பை; உச்சியில் நிறைந்த மனம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"பொம்மைப் பெட்டி முழுக்க வேண்டாம்!\" 🎒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கவின் எல்லாவற்றையும் எடுக்கிறான்; மீரா லேசாக..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கனமானவற்றை இறக்கி வைத்தான் கவின்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "முன்னதாகவே விட்டால், பயணம் முழுக்க ஆனந்தம். 🦋"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வேண்டின்உண் டாகத் துறக்க துறந்தபின் / ஈண்டுஇயற் பால பல."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "காலத்தோடு துறந்தால், பல இன்பங்கள் இங்கேயே!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "அடிவாரத்தில் லேசான பை; உச்சியில் நிறைந்த மனம். ⛰️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 342,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns 'renounce while there is still time' into a relatable sibling hike, showing that dropping extra wants early makes room for many joys along the way.",
+          "hook_0_to_3s": "\"You are NOT carrying the whole toy box up the hill!\"",
+          "story": "Meera, nine, stared at her older brother Kavin's bulging backpack: cricket bat, three comics, a board game, and a toy truck. 'I need all of it,' he insisted. 'Then you'll be crawling by the first bend,' she said, packing only water and a snack. Kavin huffed and marched ahead. By the second bend he was red-faced and puffing, while Meera skipped past spotting butterflies. Kavin sat on a rock, unzipped the bag, and left everything by the trail shelter for the walk down. 'Should've done that at the bottom,' he admitted. Together they raced to the top and watched clouds roll over the valley.",
+          "kural_recitation": {
+            "tamil_text": "வேண்டின்உண் டாகத் துறக்க துறந்தபின்\nஈண்டுஇயற் பால பல.",
+            "native_pronunciation_guide": "VAYN-din-un TAA-gath THU-rak-ka THU-randh-a-pin / EEN-du-i-yar PAA-la PA-la"
+          },
+          "meaning": "Thiruvalluvar says: if you wish for joy, let go while there is still time—early! After letting go, many happy things come to you right here in this life. For children, it means dropping heavy wants early so the whole journey feels light.",
+          "closing_line": "Pack light at the bottom; feel rich at the top.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"You're NOT carrying the whole toy box!\" 🎒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin packs everything. Meera packs light..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He finally lets the heavy stuff go!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Letting go early makes the whole climb fun. 🦋"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வேண்டின்உண் டாகத் துறக்க துறந்தபின் / ஈண்டுஇயற் பால பல."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Let go early, and many joys come to you here."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Pack light at the bottom; feel rich at the top. ⛰️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 343,
+      "chapter_number": 35,
+      "chapter_name_tamil": "துறவு",
+      "chapter_name_english": "Renunciation",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Five Sneaky Thieves and One Paper Kite",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "To stay focused on what truly matters, we must master our five senses and set aside all the cravings that pull at them—together, not one at a time.",
+      "master_script": {
+        "hook_0_to_3s": "Five sneaky thieves robbed Arjun's afternoon—and not one of them had hands.",
+        "story": "Arjun, ten, sat down to finish his kite for tomorrow's festival. Sniff—the smell of hot vadai floated in. He ran to the kitchen, came back, and glued the tail on upside down. Then the TV blared cartoons in the hall. He peeked 'for one minute'—and sat on the wet glue. His tablet buzzed. Distracted, he tripped and the string unravelled into a tangle over the cat. Covered in glue and string, Arjun laughed, switched off the TV, put the tablet in a drawer, closed the window, and saved the vadai for later—all at once. Twenty quiet minutes later, his kite was finished and flying in the courtyard.",
+        "kural_narration": {
+          "tamil_line1": "அடல்வேண்டும் ஐந்தன் புலத்தை விடல்வேண்டும்",
+          "tamil_line2": "வேண்டிய வெல்லாம் ஒருங்கு.",
+          "pronunciation_syllables": "A-dal-vayn-dum Ain-dhan Pu-lath-thai Vi-dal-vayn-dum | Vayn-di-ya Vel-laam O-run-gu",
+          "iso_15919": "aṭalvēṇṭum aintaṉ pulattai viṭalvēṇṭum / vēṇṭiya vellām oruṅku.",
+          "recitation_cadence_note": "Steady, determined tempo (~92 BPM) with a gentle drum-like pulse. Stress the parallel 'Adalvendum' and 'Vidalvendum' like two firm footsteps, hold a beat after 'Vidalvendum', then gather 'Vendiya Vellaam' together and close smoothly and completely on 'Orungu' (all at once)."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: one must conquer the pull of the five senses—sight, sound, smell, taste, and touch—and give up all the things they crave, together at once. Pushing away only one distraction lets the others sneak in!",
+        "memorable_closing_line": "Shut all five doors, and the kite takes off."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Zippy 2D slapstick cartoon with squash-and-stretch motion, bold outlines, and warm afternoon home interiors.",
+          "color_palette": [
+            "#E63946 (Kite Paper Red)",
+            "#F1FAEE (Glue-Splash White)",
+            "#A8DADC (Courtyard Sky Aqua)",
+            "#457B9D (Kite Spine Blue)",
+            "#FFB703 (Hot Vadai Gold)"
+          ],
+          "character_design": "Arjun (age 10): spiky hair that gets stickier as the story goes, round glasses sliding down his nose, a striped T-shirt slowly collecting glue and string. Mittai the cat: chubby orange tabby who ends up wrapped like a parcel. Five cartoon 'sense thieves': cheeky floating icons of an eye, ear, nose, tongue, and hand wearing tiny bandit masks.",
+          "motion_graphics_and_icons": "Masked sense-thief icons that tug Arjun in different directions, a domino chain of mishaps shown with comic speed lines, a 'Focus Shield' bubble that snaps shut when all five are blocked together, and a golden Olai Chuvadi scroll unrolling like a kite tail."
+        },
+        "audio_direction": {
+          "bgm": "Kicks off with a cheeky bassoon and woodblock slapstick theme (112 BPM); each mishap gets a comic sting; snaps into calm silence at 0:18; flows into gentle veena and flute for the Kural at 0:24; ends with a breezy, soaring kite melody at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Five quick cartoon 'boing' pops as the thief icons appear"
+            },
+            {
+              "time": "0:05",
+              "cue": "Sizzling vadai + long sniff"
+            },
+            {
+              "time": "0:08",
+              "cue": "TV cartoon blare + squelch of sitting on glue"
+            },
+            {
+              "time": "0:12",
+              "cue": "Tablet buzz + trip + cat yowl tangled in string"
+            },
+            {
+              "time": "0:18",
+              "cue": "Click-click-clunk as TV, drawer, and window close + sudden calm"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Kite flapping in the wind + triumphant whistle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with navy outline, white fill, and '#E63946' / '#FFB703' kite-red-to-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Five masked cartoon sense icons—eye, ear, nose, tongue, hand—tiptoe across Arjun's half-built red kite.",
+            "graphics_and_overlays": "Title card burst: 'FIVE SNEAKY THIEVES!'",
+            "audio_and_sfx": "Five quick 'boing' pops.",
+            "on_screen_caption_en": "Five sneaky thieves... with no hands! 🕵️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "The nose-thief tugs Arjun to the kitchen for vadai; back at the table he glues the tail upside down. The ear-thief drags him to the blaring TV—he sits right on the glue.",
+            "graphics_and_overlays": "Speed lines + 'OOPS #1', 'OOPS #2' stamps.",
+            "audio_and_sfx": "Sizzle + sniff + TV blare + glue squelch.",
+            "on_screen_caption_en": "Vadai smell, cartoon noise... OOPS!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The tablet buzzes; Arjun trips and the kite string wraps Mittai the cat like a parcel. Arjun sits in the mess and laughs.",
+            "graphics_and_overlays": "'OOPS #3' stamp + tangled string doodles.",
+            "audio_and_sfx": "Buzz + trip + cat yowl.",
+            "on_screen_caption_en": "Tablet buzz... cat in a tangle! 🐱"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Arjun switches off the TV, puts the tablet in a drawer, shuts the window, and covers the vadai—all at once. A 'Focus Shield' bubble snaps closed around him.",
+            "graphics_and_overlays": "All five thief icons bounce off the shield together.",
+            "audio_and_sfx": "Click-click-clunk + sudden peaceful hush.",
+            "on_screen_caption_en": "He closes ALL five doors at once."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls like a long kite tail; each seer lights up in rhythm.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + kite-shaped karaoke highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அடல்வேண்டும் ஐந்தன் புலத்தை விடல்வேண்டும் / வேண்டிய வெல்லாம் ஒருங்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Diagram of five glowing sense-doors closing together while a calm inner lamp brightens; Arjun's hands work steadily as the kite comes together.",
+            "graphics_and_overlays": "Icon flow: 'Master all 5 senses ➔ Let go of cravings together ➔ Clear, strong mind!'",
+            "audio_and_sfx": "Calm strings + soft temple bell.",
+            "on_screen_caption_en": "Master all five senses; let every craving go together."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Arjun flies his finished kite high over the courtyard while Mittai, untangled, chases its shadow—then the five thief icons peek in to loop to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #343 · Chapter 35: Renunciation' + kite sparkle.",
+            "audio_and_sfx": "Breezy kite melody + flapping wind.",
+            "on_screen_caption_en": "Shut all five doors, and the kite takes off. 🪁"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 343,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the smell of hot வடை, a blaring TV, and a பட்டம் for the festival—everyday Tamil home moments—to make 'ஐம்புலன்களை அடக்குதல்' funny, vivid, and memorable.",
+          "hook_0_to_3s": "ஐந்து திருடர்கள் அர்ஜுனின் மதியத்தைத் திருடினார்கள்—ஆனால் ஒருவருக்கும் கையே இல்லை!",
+          "story": "பத்து வயசு அர்ஜுன், நாளைய திருவிழாவுக்காகப் பட்டம் செய்ய உட்கார்ந்தான். சூடான வடையின் வாசனை வந்தது! சமையலறைக்கு ஓடி வந்து, பட்டத்தின் வாலைத் தலைகீழாக ஒட்டினான். பிறகு கூடத்தில் டிவியில் கார்ட்டூன் சத்தம். 'ஒரே நிமிஷம்' என்று எட்டிப் பார்த்து, ஈரப் பசை மேலேயே உட்கார்ந்தான்! டேப்லெட் 'பீப்' என்றது; தடுமாறி விழுந்ததில் நூல் முழுக்கப் பூனை மேல் சுற்றிக்கொண்டது. பசையும் நூலுமாக அர்ஜுன் சிரித்தான். டிவியை அணைத்தான், டேப்லெட்டை டிராயரில் வைத்தான், ஜன்னலை மூடினான், வடையைப் பிறகு சாப்பிட வைத்தான்—எல்லாம் ஒரே நேரத்தில்! இருபது நிமிஷத்தில் பட்டம் முற்றத்தில் பறந்தது.",
+          "kural_recitation": {
+            "tamil_text": "அடல்வேண்டும் ஐந்தன் புலத்தை விடல்வேண்டும்\nவேண்டிய வெல்லாம் ஒருங்கு.",
+            "native_pronunciation_guide": "அ-டல்-வேண்-டும் · ஐந்-தன் · பு-லத்-தை · வி-டல்-வேண்-டும் | வேண்-டி-ய · வெல்-லாம் · ஒ-ருங்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பார்வை, கேள்வி, மணம், சுவை, தொடுதல் என்ற ஐந்து புலன்களின் ஆசைகளையும் வெல்ல வேண்டும்; அவை விரும்பும் பொருள்கள் எல்லாவற்றையும் ஒருசேர விட வேண்டும் என்கிறார் திருவள்ளுவர். ஒன்றை மட்டும் விலக்கினால், மற்றவை உள்ளே நுழைந்துவிடும்!",
+          "closing_line": "ஐந்து கதவையும் சேர்த்து மூடு; பட்டம் தானாய்ப் பறக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கையில்லாத ஐந்து திருடர்கள்! 🕵️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வடை வாசனை, டிவி சத்தம்... அச்சச்சோ!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "டேப்லெட் பீப்... பூனை நூலில் சிக்கியது! 🐱"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஐந்து கதவுகளையும் ஒரே நேரத்தில் மூடினான்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அடல்வேண்டும் ஐந்தன் புலத்தை விடல்வேண்டும் / வேண்டிய வெல்லாம் ஒருங்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஐம்புலன்களை வென்று, ஆசைகளை ஒருசேர விடு."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "ஐந்து கதவையும் சேர்த்து மூடு; பட்டம் பறக்கும். 🪁"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 343,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Personifies the five senses as comic 'thieves' and uses a festival kite project so kids grasp why the Kural says to let go of cravings all together (ஒருங்கு), not one by one.",
+          "hook_0_to_3s": "Five sneaky thieves robbed Arjun's afternoon—and not one of them had hands.",
+          "story": "Arjun, ten, sat down to finish his kite for tomorrow's festival. Sniff—the smell of hot vadai floated in. He ran to the kitchen, came back, and glued the tail on upside down. Then the TV blared cartoons in the hall. He peeked 'for one minute'—and sat on the wet glue. His tablet buzzed. Distracted, he tripped and the string unravelled into a tangle over the cat. Covered in glue and string, Arjun laughed, switched off the TV, put the tablet in a drawer, closed the window, and saved the vadai for later—all at once. Twenty quiet minutes later, his kite was finished and flying in the courtyard.",
+          "kural_recitation": {
+            "tamil_text": "அடல்வேண்டும் ஐந்தன் புலத்தை விடல்வேண்டும்\nவேண்டிய வெல்லாம் ஒருங்கு.",
+            "native_pronunciation_guide": "A-dal-VAYN-dum AIN-dhan PU-lath-thai VI-dal-VAYN-dum / VAYN-di-ya VEL-laam O-RUN-gu"
+          },
+          "meaning": "Thiruvalluvar says: one must conquer the pull of the five senses—sight, sound, smell, taste, and touch—and give up all the things they crave, together at once. Pushing away only one distraction lets the others sneak in!",
+          "closing_line": "Shut all five doors, and the kite takes off.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Five sneaky thieves... with no hands! 🕵️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Vadai smell, cartoon noise... OOPS!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Tablet buzz... cat in a tangle! 🐱"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "He closes ALL five doors at once."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அடல்வேண்டும் ஐந்தன் புலத்தை விடல்வேண்டும் / வேண்டிய வெல்லாம் ஒருங்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Master all five senses; let every craving go together."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Shut all five doors, and the kite takes off. 🪁"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 344,
+      "chapter_number": 35,
+      "chapter_name_tamil": "துறவு",
+      "chapter_name_english": "Renunciation",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Monk Who Said No to a Gift Bag",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "For one who has taken a vow of simplicity, owning nothing is natural; holding on to even one thing can pull the mind back into worry and confusion.",
+      "master_script": {
+        "hook_0_to_3s": "Rain drummed softly on the tin roof of the village bus stop.",
+        "story": "Revathi, eight, waited under the shelter with her father. Beside them sat a wandering monk in a faded saffron cloth, holding only a wooden bowl. She noticed he had no bag, no umbrella, nothing else at all. Quietly, she held out her spare cloth bag with the bright parrot print. 'For your things,' she said. The monk smiled and gently pushed it back. 'Thank you, little one. But a bag asks to be filled. Soon I would want things to put in it, and then worry about losing them.' The bus came. Revathi watched him walk into the rain, light and unhurried, the bowl held in both hands.",
+        "kural_narration": {
+          "tamil_line1": "இயல்பாகும் நோன்பிற்கொன்று இன்மை உடைமை",
+          "tamil_line2": "மயலாகும் மற்றும் பெயர்த்து.",
+          "pronunciation_syllables": "I-yal-paa-gum Noan-bir-kon-dru In-mai U-dai-mai | Ma-ya-laa-gum Mat-rum Pe-yarth-thu",
+          "iso_15919": "iyalpākum nōṉpiṟkoṉṟu iṉmai uṭaimai / mayalākum maṟṟum peyarttu.",
+          "recitation_cadence_note": "Slow, rain-soft tempo (~80 BPM), almost a whisper. Let 'Iyalpaagum Noanbirkondru' glide calmly, place a clear gentle stress on 'Inmai' (having nothing), pause after 'Udaimai', then let 'Mayalaagum Matrum Peyarththu' drift down like a raindrop settling."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: for those who live by a vow of simplicity, having nothing is natural. Owning even one thing can bring back the confusion and attachment they left behind. For us, it reminds us that each 'just one more' thing can quietly tie down our hearts.",
+        "memorable_closing_line": "An empty bag never stays empty for long."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Gentle hand-painted watercolor animation with soft rain textures, muted monsoon light, and quiet, lingering camera moves.",
+          "color_palette": [
+            "#8D99AE (Monsoon Cloud Grey)",
+            "#E07A5F (Faded Saffron Robe)",
+            "#3D405B (Wet Asphalt Indigo)",
+            "#81B29A (Roadside Banana-Leaf Green)",
+            "#F4F1DE (Rain-Light Ivory)"
+          ],
+          "character_design": "Revathi (age 8): thick plait with a ribbon, school pinafore damp at the hem, thoughtful dark eyes that notice small things. Her father: quiet man with a folded black umbrella. The monk: elderly, thin, bare-footed, in a faded saffron cloth, holding a smooth wooden bowl, with a calm, crinkled smile. Setting: a rural Tamil Nadu bus shelter with a tin roof, peeling paint, and rain-soaked banana trees across the road.",
+          "motion_graphics_and_icons": "Slow raindrop ripples, a soft parrot-print bag glowing as an 'offered gift', faint thought-bubbles showing imaginary items piling into the bag and turning into tangled worry-threads, and a golden Olai Chuvadi scroll unrolling with rain trickling down its edges."
+        },
+        "audio_direction": {
+          "bgm": "Begins with ambient rain and a single soft tanpura drone (70 BPM); a delicate solo veena enters at 0:11; a gentle bansuri carries the Kural at 0:24; ends with a warm, unresolved flute phrase fading into rain at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady rain on a tin roof"
+            },
+            {
+              "time": "0:06",
+              "cue": "Wooden bowl softly tapping a bench"
+            },
+            {
+              "time": "0:12",
+              "cue": "Rustle of a cloth bag being offered"
+            },
+            {
+              "time": "0:20",
+              "cue": "Distant bus horn + tyres on wet road"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Barefoot footsteps fading into rain"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded soft kid-friendly font with indigo outline, ivory fill, and '#E07A5F' / '#81B29A' saffron-to-leaf karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Wide, still shot of a tin-roofed bus stop in heavy rain; drops drip from the edge in a slow rhythm.",
+            "graphics_and_overlays": "Soft title fade: 'A rainy bus stop'.",
+            "audio_and_sfx": "Rain on tin roof.",
+            "on_screen_caption_en": "Rain on a tin roof... 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Revathi sits beside her father and glances at the monk who holds only a wooden bowl. Her eyes travel: no bag, no umbrella, nothing else.",
+            "graphics_and_overlays": "Faint dotted outlines where a bag and umbrella 'should' be.",
+            "audio_and_sfx": "Bowl tapping bench + rain.",
+            "on_screen_caption_en": "The monk owns only a wooden bowl."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Revathi offers her parrot-print cloth bag. The monk smiles and gently pushes it back.",
+            "graphics_and_overlays": "Thought bubble: the bag fills with items that tangle into grey worry-threads.",
+            "audio_and_sfx": "Cloth rustle + soft veena.",
+            "on_screen_caption_en": "\"A bag asks to be filled.\""
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The bus pulls in; Revathi watches through the window as the monk walks into the rain, light and unhurried.",
+            "graphics_and_overlays": "Gentle glow around the monk's bowl.",
+            "audio_and_sfx": "Bus horn + tyres on wet road.",
+            "on_screen_caption_en": "Owning nothing kept his heart light."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls against the misty banana trees; each seer glows as rain trickles down.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + raindrop karaoke highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical bansuri and tanpura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இயல்பாகும் நோன்பிற்கொன்று இன்மை உடைமை / மயலாகும் மற்றும் பெயர்த்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Simple visual: a calm, clear pond representing a mind with nothing to cling to; one pebble labelled 'just one thing' drops in, and ripples spread back out.",
+            "graphics_and_overlays": "Icon flow: 'Owning nothing ➔ Calm vow ➔ One thing held ➔ Ripples of worry return'",
+            "audio_and_sfx": "Soft strings + water-drop plinks.",
+            "on_screen_caption_en": "For a vow of simplicity, even one thing brings back confusion."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Revathi folds her parrot bag thoughtfully on the bus as raindrops race down the glass, then the scene drifts back to the tin roof of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #344 · Chapter 35: Renunciation' + raindrop sparkle.",
+            "audio_and_sfx": "Unresolved flute phrase + rain.",
+            "on_screen_caption_en": "An empty bag never stays empty for long. 👜"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 344,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the scene at a rainy கிராமப் பேருந்து நிறுத்தம் with a wandering துறவி holding only a திருவோடு-like bowl, honoring the Tamil tradition of reverence for simple renunciants.",
+          "hook_0_to_3s": "கிராமப் பேருந்து நிறுத்தத்தின் தகரக் கூரையில் மழை மெதுவாகத் தாளம் போட்டது.",
+          "story": "எட்டு வயசு ரேவதி, அப்பாவுடன் நிழற்குடையின் கீழ் காத்திருந்தாள். பக்கத்தில் வெளுத்த காவி உடையில் ஒரு துறவி, கையில் ஒரு மரக் கிண்ணம் மட்டும். பையும் இல்லை, குடையும் இல்லை, வேறு எதுவுமே இல்லை என்பதை அவள் கவனித்தாள். மெதுவாக, கிளி படம் போட்ட தன் உதிரித் துணிப்பையை நீட்டினாள். 'உங்க பொருள்களுக்கு' என்றாள். துறவி புன்னகைத்து, அதை மெல்லத் திருப்பிக் கொடுத்தார். 'நன்றி, கண்ணு. ஆனா பை இருந்தா அதை நிரப்பணும்னு தோணும். அப்புறம் அதைத் தொலைச்சிடுவேனோன்னு கவலையும் வரும்.' பேருந்து வந்தது. கிண்ணத்தை இரு கைகளிலும் பிடித்தபடி, அவர் லேசாக, நிதானமாக மழைக்குள் நடந்து போவதை ரேவதி பார்த்துக்கொண்டிருந்தாள்.",
+          "kural_recitation": {
+            "tamil_text": "இயல்பாகும் நோன்பிற்கொன்று இன்மை உடைமை\nமயலாகும் மற்றும் பெயர்த்து.",
+            "native_pronunciation_guide": "இ-யல்-பா-கும் · நோன்-பிற்-கொன்-று · இன்-மை · உ-டை-மை | ம-ய-லா-கும் · மற்-றும் · பெ-யர்த்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தவம் செய்பவர்க்கு ஒரு பொருளும் இல்லாமல் இருப்பதே இயல்பு; ஒரு பொருளை வைத்திருந்தாலும், அது மீண்டும் மயக்கத்தையும் பற்றையும் கொண்டு வரும் என்கிறார் திருவள்ளுவர். 'இன்னும் ஒன்றே ஒன்று' என்பதும் மனதைக் கட்டிப்போடும்!",
+          "closing_line": "காலிப் பை, நீண்ட நாள் காலியாக இருப்பதில்லை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தகரக் கூரையில் மழைத் தாளம்... 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "துறவியிடம் ஒரு மரக் கிண்ணம் மட்டுமே."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"பை இருந்தா நிரப்பணும்னு தோணும்.\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எதுவும் இல்லாததால் அவர் மனம் லேசாக இருந்தது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இயல்பாகும் நோன்பிற்கொன்று இன்மை உடைமை / மயலாகும் மற்றும் பெயர்த்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தவத்தார்க்கு ஒரு பொருளும் மீண்டும் மயக்கம் தரும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "காலிப் பை, நீண்ட நாள் காலியாக இருப்பதில்லை. 👜"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 344,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Presents the ascetic's vow of non-possession through a quiet, respectful bus-stop encounter, letting children observe rather than be lectured.",
+          "hook_0_to_3s": "Rain drummed softly on the tin roof of the village bus stop.",
+          "story": "Revathi, eight, waited under the shelter with her father. Beside them sat a wandering monk in a faded saffron cloth, holding only a wooden bowl. She noticed he had no bag, no umbrella, nothing else at all. Quietly, she held out her spare cloth bag with the bright parrot print. 'For your things,' she said. The monk smiled and gently pushed it back. 'Thank you, little one. But a bag asks to be filled. Soon I would want things to put in it, and then worry about losing them.' The bus came. Revathi watched him walk into the rain, light and unhurried, the bowl held in both hands.",
+          "kural_recitation": {
+            "tamil_text": "இயல்பாகும் நோன்பிற்கொன்று இன்மை உடைமை\nமயலாகும் மற்றும் பெயர்த்து.",
+            "native_pronunciation_guide": "I-yal-PAA-gum NOAN-bir-kon-dru IN-mai U-dai-mai / MA-ya-LAA-gum MAT-rum PE-yarth-thu"
+          },
+          "meaning": "Thiruvalluvar says: for those who live by a vow of simplicity, having nothing is natural. Owning even one thing can bring back the confusion and attachment they left behind. For us, it reminds us that each 'just one more' thing can quietly tie down our hearts.",
+          "closing_line": "An empty bag never stays empty for long.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rain on a tin roof... 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The monk owns only a wooden bowl."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"A bag asks to be filled.\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Owning nothing kept his heart light."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இயல்பாகும் நோன்பிற்கொன்று இன்மை உடைமை / மயலாகும் மற்றும் பெயர்த்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "For one under a vow, even one possession brings back confusion."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "An empty bag never stays empty for long. 👜"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 345,
+      "chapter_number": 35,
+      "chapter_name_tamil": "துறவு",
+      "chapter_name_english": "Renunciation",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The King Who Carried His Gifts Back Home",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Those who seek the highest freedom find even their own body a burden to rise beyond; why then would they tie themselves to more possessions and bonds?",
+      "master_script": {
+        "hook_0_to_3s": "A king once brought a hundred gifts to a man who owned nothing—and carried all hundred back home.",
+        "story": "Long ago, King Vira rode into the forest with carts of silk, gold coins, and a carved palanquin for the sage Maadhavar, who lived beneath a banyan tree. 'Please accept these,' said the king. The sage did not answer. Instead, he lit a small paper sky lantern and tied a tiny pebble to it. It wobbled and stayed low. He snipped the thread—and the lantern rose glowing into the dusk. 'I am trying to rise beyond all bonds,' he said softly. 'For me, even this body feels like a heavy coat on the way. Why would I add a palanquin?' The king bowed, and the carts rolled home full.",
+        "kural_narration": {
+          "tamil_line1": "மற்றும் தொடர்ப்பாடு எவன்கொல் பிறப்பறுக்கல்",
+          "tamil_line2": "உற்றார்க்கு உடம்பும் மிகை.",
+          "pronunciation_syllables": "Mat-rum Tho-darp-paa-du E-van-kol Pi-rap-pa-ruk-kal | Ut-raark-ku U-dam-bum Mi-gai",
+          "iso_15919": "maṟṟum toṭarppāṭu evaṉkol piṟappaṟukkal / uṟṟārkku uṭampum mikai.",
+          "recitation_cadence_note": "Stately, storyteller tempo (~84 BPM) with a rising, questioning lilt on 'Evankol' (why then?). Let 'Pirapparukkal' roll firmly, pause after it, then rise gently through 'Utraarkku Udambum' and release 'Migai' softly upward like a lantern lifting into the night."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: for those striving to be free from the cycle of births, even their own body feels like extra weight. Why then would they take on other ties and possessions? The deeper one's goal, the lighter one must travel.",
+        "memorable_closing_line": "Snip the string, and the lantern finds the stars."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich Tamil folk-art inspired 2.5D animation blending Tanjore-style gold accents with soft forest dusk lighting and glowing lantern effects.",
+          "color_palette": [
+            "#1D3557 (Dusk Forest Navy)",
+            "#FFC300 (Sky Lantern Gold)",
+            "#9D0208 (Royal Silk Crimson)",
+            "#588157 (Banyan Leaf Green)",
+            "#FFF3E0 (Lantern Paper Glow)"
+          ],
+          "character_design": "King Vira: tall, kind-eyed ruler with a curled moustache, jewelled crown, and crimson silk angavastram. Sage Maadhavar: slender elder with a white beard, simple ochre cloth, and serene half-closed eyes, seated on a mat under a vast banyan tree. Attendants pushing ox-carts heaped with silk rolls, coin chests, and a carved palanquin.",
+          "motion_graphics_and_icons": "Gift icons stacking into a towering pile, a thin glowing thread tying a pebble to a paper lantern, the thread snipping with a sparkle as the lantern soars, Tanjore-gold border flourishes, and a golden Olai Chuvadi scroll unfurling across the starry sky."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a regal nadaswaram and thavil fanfare (100 BPM) for the royal procession; quietens to a mysterious solo veena at 0:11 as the lantern is lit; a serene bansuri and tanpura carry the Kural at 0:24; ends with a luminous choral hum as the lantern rises at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Royal conch blast + ox-cart wheels creaking"
+            },
+            {
+              "time": "0:06",
+              "cue": "Coins jingling in chests + silk rustling"
+            },
+            {
+              "time": "0:12",
+              "cue": "Match strike + soft lantern flame whoosh"
+            },
+            {
+              "time": "0:17",
+              "cue": "Thread 'snip!' + rising shimmer"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Night crickets + gentle wind carrying the lantern"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with deep navy outline, warm glow fill, and '#FFC300' / '#9D0208' lantern-gold-to-crimson karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A royal procession of ox-carts piled high with gifts winds into a misty forest, then the same carts are shown rolling back out, still full.",
+            "graphics_and_overlays": "Storybook title card: 'A HUNDRED GIFTS... ALL RETURNED?'",
+            "audio_and_sfx": "Conch blast + creaking cart wheels.",
+            "on_screen_caption_en": "A hundred gifts... all carried back home? 👑"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "King Vira kneels before Sage Maadhavar under the banyan, gesturing to silk, coins, and a carved palanquin.",
+            "graphics_and_overlays": "Gift icons stacking into a wobbly tower.",
+            "audio_and_sfx": "Coins jingling + silk rustling.",
+            "on_screen_caption_en": "The king offers silk, gold, and a palanquin..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The sage silently lights a paper lantern, ties a pebble to it—it wobbles low—then snips the thread, and the lantern soars into the dusk.",
+            "graphics_and_overlays": "Glowing thread snaps with a sparkle; lantern trails gold.",
+            "audio_and_sfx": "Match strike + flame whoosh + snip + shimmer.",
+            "on_screen_caption_en": "Snip! The lantern rises free. 🏮"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "'For me, even this body is a heavy coat. Why add a palanquin?' The king bows deeply.",
+            "graphics_and_overlays": "Soft gold Tanjore border frames the bow.",
+            "audio_and_sfx": "Gentle veena + rustling banyan leaves.",
+            "on_screen_caption_en": "\"Even this body is a heavy coat for me.\""
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls across the starry sky beside the rising lantern; each seer glows in turn.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + lantern-flame karaoke highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical bansuri and tanpura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "மற்றும் தொடர்ப்பாடு எவன்கொல் பிறப்பறுக்கல் / உற்றார்க்கு உடம்பும் மிகை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Visual metaphor: a soul-light inside a lantern rises higher as threads labelled 'riches', 'palanquin', and finally a soft cloak labelled 'body' fall away.",
+            "graphics_and_overlays": "Icon flow: 'Seeking true freedom ➔ Even the body is extra ➔ Why add more ties?'",
+            "audio_and_sfx": "Ascending strings + choral hum.",
+            "on_screen_caption_en": "To one seeking freedom from rebirth, even the body is too much."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "The empty carts roll home under the stars as the tiny lantern becomes one more star; the scene loops back to the procession in Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #345 · Chapter 35: Renunciation' + lantern sparkle.",
+            "audio_and_sfx": "Luminous choral hum + crickets + wind.",
+            "on_screen_caption_en": "Snip the string, and the lantern finds the stars. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 345,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Echoes classic Tamil அரசன்–முனிவர் folktales under an ஆலமரம், with Tanjore-gold art and a வான் விளக்கு metaphor to make 'பிறப்பறுக்கல்' and 'உடம்பும் மிகை' feel gentle and poetic.",
+          "hook_0_to_3s": "ஒரு அரசன், எதுவும் இல்லாத ஒருவருக்கு நூறு பரிசுகள் கொண்டு வந்தான்—நூறையும் திரும்ப எடுத்துக்கொண்டு போனான்!",
+          "story": "முன்னொரு காலத்தில், வீர மன்னன் பட்டு, பொற்காசுகள், செதுக்கிய பல்லக்கு நிறைந்த வண்டிகளுடன் காட்டுக்குச் சென்றான். ஆலமரத்தடியில் வாழ்ந்த மாதவர் முனிவருக்கு அவற்றைக் கொடுக்க நினைத்தான். 'தயவுசெய்து ஏற்றுக்கொள்ளுங்கள்' என்றான். முனிவர் பதில் சொல்லவில்லை. ஒரு சிறிய காகித வான் விளக்கை ஏற்றி, அதில் ஒரு சிறு கல்லைக் கட்டினார். விளக்கு தள்ளாடித் தாழ்வாகவே நின்றது. நூலை அறுத்தார்—விளக்கு ஒளிர்ந்தபடி அந்தி வானில் உயர்ந்தது! 'எல்லாப் பிணைப்புகளையும் கடந்து உயர முயல்கிறேன். எனக்கு இந்த உடம்பே ஒரு கனமான போர்வை போல. பல்லக்கு எதற்கு?' என்றார். மன்னன் தலை வணங்கினான்; வண்டிகள் நிறைந்தபடியே திரும்பின.",
+          "kural_recitation": {
+            "tamil_text": "மற்றும் தொடர்ப்பாடு எவன்கொல் பிறப்பறுக்கல்\nஉற்றார்க்கு உடம்பும் மிகை.",
+            "native_pronunciation_guide": "மற்-றும் · தொ-டர்ப்-பா-டு · எ-வன்-கொல் · பி-றப்-ப-றுக்-கல் | உற்-றார்க்-கு · உ-டம்-பும் · மி-கை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறவியை அறுக்க முயல்பவர்களுக்கு அவர்களுடைய உடம்பே மிகையான சுமை; அப்படியிருக்க, வேறு பொருள்களோடும் தொடர்புகளோடும் பிணைத்துக்கொள்வது எதற்கு என்று கேட்கிறார் திருவள்ளுவர். உயர்ந்த இலக்கு உள்ளவர், லேசாகப் பயணிக்க வேண்டும்!",
+          "closing_line": "நூலை அறு; விளக்கு விண்மீனைத் தொடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "நூறு பரிசுகள்... எல்லாம் திரும்பின? 👑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பட்டு, பொன், பல்லக்கு—அரசனின் பரிசுகள்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நூல் அறுந்தது! விளக்கு உயர்ந்தது. 🏮"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"எனக்கு இந்த உடம்பே கனமான போர்வை.\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மற்றும் தொடர்ப்பாடு எவன்கொல் பிறப்பறுக்கல் / உற்றார்க்கு உடம்பும் மிகை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிறப்பறுக்க முயல்வார்க்கு உடம்பும் மிகை!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "நூலை அறு; விளக்கு விண்மீனைத் தொடும். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 345,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames the Kural's lofty idea of freedom from rebirth through a gentle royal folktale and a sky-lantern image, keeping the body-as-burden concept poetic and non-frightening for ages 5–12.",
+          "hook_0_to_3s": "A king once brought a hundred gifts to a man who owned nothing—and carried all hundred back home.",
+          "story": "Long ago, King Vira rode into the forest with carts of silk, gold coins, and a carved palanquin for the sage Maadhavar, who lived beneath a banyan tree. 'Please accept these,' said the king. The sage did not answer. Instead, he lit a small paper sky lantern and tied a tiny pebble to it. It wobbled and stayed low. He snipped the thread—and the lantern rose glowing into the dusk. 'I am trying to rise beyond all bonds,' he said softly. 'For me, even this body feels like a heavy coat on the way. Why would I add a palanquin?' The king bowed, and the carts rolled home full.",
+          "kural_recitation": {
+            "tamil_text": "மற்றும் தொடர்ப்பாடு எவன்கொல் பிறப்பறுக்கல்\nஉற்றார்க்கு உடம்பும் மிகை.",
+            "native_pronunciation_guide": "MAT-rum THO-darp-PAA-du E-van-KOL PI-rap-pa-RUK-kal / UT-raark-ku U-dam-bum MI-gai"
+          },
+          "meaning": "Thiruvalluvar says: for those striving to be free from the cycle of births, even their own body feels like extra weight. Why then would they take on other ties and possessions? The deeper one's goal, the lighter one must travel.",
+          "closing_line": "Snip the string, and the lantern finds the stars.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A hundred gifts... all carried back home? 👑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The king offers silk, gold, and a palanquin..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Snip! The lantern rises free. 🏮"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"Even this body is a heavy coat for me.\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மற்றும் தொடர்ப்பாடு எவன்கொல் பிறப்பறுக்கல் / உற்றார்க்கு உடம்பும் மிகை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "To one seeking freedom from rebirth, even the body is too much."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Snip the string, and the lantern finds the stars. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 346,
+      "chapter_number": 35,
+      "chapter_name_tamil": "துறவு",
+      "chapter_name_english": "Renunciation",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "My Tower, Your Tower… or OUR Tower?",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When we cut away the proud feelings of 'I' and 'mine', we rise higher than anything pride could ever build.",
+      "master_script": {
+        "hook_0_to_3s": "\"That's MY tower! Get your bucket away from it!\"",
+        "story": "On the windy Marina sand, ten-year-old Nila and her little brother Sezhiyan each guarded a lopsided sand tower. \"Mine's taller!\" \"Mine has a flag!\" Every wave nibbled both towers a little lower. Finally Sezhiyan plopped his bucket right between them. \"What if there's no mine?\" Nila shrugged, and together they packed one wide, strong base. Their single tower rose so high that a passing seagull landed on top like a king. Nila brushed sand off her knees. \"Okay. 'Ours' is a much better word.\"",
+        "kural_narration": {
+          "tamil_line1": "யானென தென்னுஞ் செருக்கறுப்பான் வானோர்க்",
+          "tamil_line2": "குயர்ந்த உலகம் புகும்",
+          "pronunciation_syllables": "Yaa-ne-na Then-nun Se-ruk-ka-rup-paan Vaa-nork | Ku-yarn-dha U-la-gam Pu-gum",
+          "iso_15919": "yāṉeṉa teṉṉuñ cerukkaṟuppāṉ vāṉōrk / kuyarnta ulakam pukum",
+          "recitation_cadence_note": "Calm, steady, quietly triumphant tempo (~84 BPM). Give a firm, clipped stress to 'செருக்கறுப்பான்' (se-ruk-ka-rup-paan, 'he who cuts off pride') like a single clean cut, pause after 'வானோர்க்', then let 'குயர்ந்த உலகம் புகும்' rise gently upward in pitch, as if climbing."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says the feelings 'I am the greatest' and 'this is all MINE' are nothing but pride. A person who cuts that pride away reaches a world even higher than the heavens of the gods!",
+        "memorable_closing_line": "Drop the 'mine,' and watch how high you rise."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Sun-washed 2.5D seaside storybook animation with grainy sand textures, foamy turquoise waves, and soft golden late-afternoon light.",
+          "color_palette": [
+            "#F4D58D (Warm Beach Sand)",
+            "#2EC4B6 (Marina Wave Teal)",
+            "#FF6B6B (Kite-Red Flag)",
+            "#1D3557 (Deep Bay Navy)",
+            "#FFFFFF (Sea-Foam White)"
+          ],
+          "character_design": "Nila (age 10): tall, practical, two braids tied with blue ribbons, rolled-up jeans and an orange tee. Sezhiyan (age 6): round-cheeked, oversized sunhat, striped shorts, green plastic bucket. A cheeky grey-white seagull. Background: Chennai's Marina beach with a lighthouse and distant fishing boats.",
+          "motion_graphics_and_icons": "Two rival 'MINE!' speech bubbles that bump and pop, a wave-meter nibbling tower heights, a dashed line merging two towers into one, and a golden Olai Chuvadi scroll unfurling on the sand."
+        },
+        "audio_direction": {
+          "bgm": "Playful marimba and hand-clap rivalry beat (100 BPM) for the squabble; softens at 0:11 into ukulele and light strings; turns at 0:24 to serene nadaswaram-flute and veena; lifts into a bright, breezy finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Plastic bucket thunk + indignant whistle sting"
+            },
+            {
+              "time": "0:06",
+              "cue": "Wave whoosh + crumbling sand trickle"
+            },
+            {
+              "time": "0:12",
+              "cue": "Bucket plop between towers + soft 'hmm' chime"
+            },
+            {
+              "time": "0:20",
+              "cue": "Sand-packing pats + seagull squawk landing"
+            },
+            {
+              "time": "0:24",
+              "cue": "Ocean-shell chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle wave lap + sparkle rise"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Rounded chunky sans-serif with navy outline, white fill, and '#2EC4B6' to '#F4D58D' wave-to-sand karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up: Nila's hand blocks Sezhiyan's green bucket from her sand tower, both kids glaring nose-to-nose as a wave rolls in behind them.",
+            "graphics_and_overlays": "Two red 'MINE!' bubbles bonk together.",
+            "audio_and_sfx": "Comic standoff sting + wave whoosh.",
+            "on_screen_caption_en": "\"That's MY tower!\" 🏰"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Side-by-side towers: Nila adds height, Sezhiyan adds a twig flag; each wave licks both towers lower while they keep bickering.",
+            "graphics_and_overlays": "Tower-height meters dropping with each wave.",
+            "audio_and_sfx": "Marimba rivalry beat + sand trickle.",
+            "on_screen_caption_en": "Two towers, two bosses… and the waves kept winning."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Sezhiyan sets his bucket down in the gap between towers and looks up. Nila pauses, shrugs, and kneels beside him.",
+            "graphics_and_overlays": "A dashed outline sketches ONE wide base joining both spots.",
+            "audio_and_sfx": "Bucket plop + soft curious chime.",
+            "on_screen_caption_en": "\"What if there's no 'mine'?\""
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Fast montage of four hands packing sand; one big tower rises past both old heights. A seagull lands on top like a king.",
+            "graphics_and_overlays": "Label: 'Mine + Mine ➔ Ours = Higher!'",
+            "audio_and_sfx": "Ukulele swell + seagull squawk.",
+            "on_screen_caption_en": "One shared tower rose higher than both! 🐦"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls across the smooth wet sand at sunset; each seer glows in 4+3 rhythm with a seashell karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide below.",
+            "audio_and_sfx": "Veena and flute under clear Kural recitation.",
+            "on_screen_caption_en": "யானென தென்னுஞ் செருக்கறுப்பான் வானோர்க் / குயர்ந்த உலகம் புகும்"
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "The tower dissolves into a staircase of light climbing past clouds and stars, while tiny 'I' and 'MINE' pebbles drop away into the sea.",
+            "graphics_and_overlays": "Icon flow: 'Cut I & Mine ➔ Lighter Heart ➔ Higher than the Heavens'",
+            "audio_and_sfx": "Rising strings + gentle bell chimes.",
+            "on_screen_caption_en": "Cut the pride of 'I' and 'mine' and rise higher than the heavens!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Nila and Sezhiyan sit back-to-back beside their tower as the seagull salutes; camera pulls back to loop to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #346 · Chapter 35: Renunciation'.",
+            "audio_and_sfx": "Breezy finish + wave lap.",
+            "on_screen_caption_en": "Drop the 'mine,' and watch how high you rise. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 346,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மெரினா கடற்கரை, மணல் கோபுரம், அக்கா-தம்பி சண்டை போன்ற நெருக்கமான தமிழ்க் குடும்பக் காட்சிகளின் வழியே 'யான், எனது' என்ற செருக்கைக் குழந்தைகள் எளிதாக உணர வைக்கிறது.",
+          "hook_0_to_3s": "\"அது என் கோபுரம்! உன் வாளியை அங்கே வைக்காதே!\"",
+          "story": "காற்று வீசும் மெரினா மணலில், பத்து வயசு நிலாவும் அவள் தம்பி செழியனும் ஆளுக்கு ஒரு மணல் கோபுரத்தைக் காவல் காத்தார்கள். \"என்னுடையதுதான் உயரம்!\" \"என்னுடையதில் கொடி இருக்கு!\" ஒவ்வொரு அலையும் இரண்டு கோபுரங்களையும் கொஞ்சம் கொஞ்சமாகக் கரைத்தது. கடைசியில் செழியன் தன் வாளியை இரண்டுக்கும் நடுவில் வைத்தான்: \"'என்னுடையது'ன்னு எதுவுமே இல்லாம செஞ்சா என்ன?\" நிலா தோளைக் குலுக்கினாள். இருவரும் சேர்ந்து ஒரே அகலமான அடித்தளம் போட்டார்கள். அந்த ஒரே கோபுரம் எவ்வளவு உயரமாக வளர்ந்ததென்றால், ஒரு கடற்பறவை அதன் உச்சியில் ராஜா மாதிரி வந்து உட்கார்ந்தது! நிலா முழங்காலில் ஒட்டிய மணலைத் தட்டினாள்: \"சரி, 'நம்முடையது'ங்கிற வார்த்தைதான் ரொம்ப நல்லா இருக்கு.\"",
+          "kural_recitation": {
+            "tamil_text": "யானென தென்னுஞ் செருக்கறுப்பான் வானோர்க்\nகுயர்ந்த உலகம் புகும்",
+            "native_pronunciation_guide": "யா-னென · தென்-னுஞ் · செ-ருக்-க-றுப்-பான் · வா-னோர்க் | கு-யர்ந்-த · உல-கம் · பு-கும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'நான்தான் பெரியவன்', 'இது எல்லாம் எனக்கு மட்டும்தான்' என்ற எண்ணங்கள் வெறும் செருக்கு என்கிறார் திருவள்ளுவர். அந்த 'யான், எனது' என்ற செருக்கை அறுத்தவன், தேவர்களுக்கும் எட்டாத உயர்ந்த உலகத்தை அடைவான்!",
+          "closing_line": "'எனது' என்பதை விட்டுவிடு; நீ வானத்தை விட உயரே எழுவாய்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"அது என் கோபுரம்!\" 🏰"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இரண்டு கோபுரம், இரண்டு முதலாளிகள்... அலைதான் ஜெயித்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"'என்னுடையது' இல்லாம செஞ்சா என்ன?\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சேர்ந்து கட்டிய ஒரே கோபுரம் ரொம்ப உயரம்! 🐦"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "யானென தென்னுஞ் செருக்கறுப்பான் வானோர்க் / குயர்ந்த உலகம் புகும்"
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "'யான், எனது' செருக்கை அறுத்தால், தேவர் உலகை விட உயரலாம்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "'எனது' என்பதை விடு; உயரே எழு! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 346,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns the abstract 'pride of I and mine' (யான், எனது) into a familiar sibling squabble over a sandcastle, so children feel how dropping 'mine' lets something greater rise.",
+          "hook_0_to_3s": "\"That's MY tower! Get your bucket away from it!\"",
+          "story": "On the windy Marina sand, ten-year-old Nila and her little brother Sezhiyan each guarded a lopsided sand tower. \"Mine's taller!\" \"Mine has a flag!\" Every wave nibbled both towers a little lower. Finally Sezhiyan plopped his bucket right between them. \"What if there's no mine?\" Nila shrugged, and together they packed one wide, strong base. Their single tower rose so high that a passing seagull landed on top like a king. Nila brushed sand off her knees. \"Okay. 'Ours' is a much better word.\"",
+          "kural_recitation": {
+            "tamil_text": "யானென தென்னுஞ் செருக்கறுப்பான் வானோர்க்\nகுயர்ந்த உலகம் புகும்",
+            "native_pronunciation_guide": "YAA-ne-na THEN-nun SE-ruk-ka-RUP-paan VAA-nork / KU-yarn-dha OO-la-gam PU-gum"
+          },
+          "meaning": "Thiruvalluvar says the feelings 'I am the greatest' and 'this is all MINE' are nothing but pride. A person who cuts that pride away reaches a world even higher than the heavens of the gods!",
+          "closing_line": "Drop the 'mine,' and watch how high you rise.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"That's MY tower!\" 🏰"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Two towers, two bosses… and the waves kept winning."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"What if there's no 'mine'?\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "One shared tower rose higher than both! 🐦"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "யானென தென்னுஞ் செருக்கறுப்பான் வானோர்க் / குயர்ந்த உலகம் புகும்"
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Cut the pride of 'I' and 'mine' and rise higher than the heavens!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Drop the 'mine,' and watch how high you rise. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 347,
+      "chapter_number": 35,
+      "chapter_name_tamil": "துறவு",
+      "chapter_name_english": "Renunciation",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Monkey Who Wouldn't Let Go",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Troubles hold on tightly to those who hold on tightly to their greedy attachments; loosen your grip and you go free.",
+      "master_script": {
+        "hook_0_to_3s": "I'm Kuttan the monkey, and my paw is stuck inside a pot of peanuts.",
+        "story": "Under the tamarind tree sat a narrow-necked clay pot full of roasted peanuts. Kuttan squeezed his paw inside and grabbed the biggest fistful he could. But now his fist was too fat to come out! He tugged, hopped, rolled, and squealed, and the pot bonked along behind him all afternoon. From a branch, an old squirrel chattered, \"Open your paw.\" Kuttan frowned... then slowly uncurled his fingers. The peanuts dropped, and his paw slid right out. He scratched his head. \"So the pot was never holding me. I was holding it.\"",
+        "kural_narration": {
+          "tamil_line1": "பற்றி விடாஅ இடும்பைகள் பற்றினைப்",
+          "tamil_line2": "பற்றி விடாஅ தவர்க்கு.",
+          "pronunciation_syllables": "Pat-ri Vi-daa-a I-dum-bai-gal Pat-ri-naip | Pat-ri Vi-daa-a Tha-vark-ku",
+          "iso_15919": "paṟṟi viṭāa iṭumpaikaḷ paṟṟiṉaip / paṟṟi viṭāa tavarkku.",
+          "recitation_cadence_note": "Gripping, rhythmic, slightly tugging tempo (~92 BPM). Stretch the alapedai vowel in both 'விடாஅ' (vi-daa-a) like a long, stubborn pull, echo the repeated 'பற்றி' crisply each time, and release the final 'தவர்க்கு' softly, like fingers letting go."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says sorrows grab tight and never let go of people who grab tight to their attachments and never let go. Loosen your grip on greedy wants, and troubles loosen their grip on you.",
+        "memorable_closing_line": "Tight grip, tight trouble. Open paw, free paw."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm hand-painted 2D jungle fable look with gouache textures, dappled tamarind-leaf shadows, and expressive squash-and-stretch animal animation.",
+          "color_palette": [
+            "#8D5524 (Clay Pot Terracotta)",
+            "#6A994E (Tamarind Leaf Green)",
+            "#F2CC8F (Roasted Peanut Gold)",
+            "#3D405B (Shady Trunk Slate)",
+            "#F4F1DE (Morning Mist Cream)"
+          ],
+          "character_design": "Kuttan: a small, wiry bonnet macaque with a tufted cap of hair, huge amber eyes, and a long curly tail; very stubborn eyebrows. Old Squirrel: a three-striped palm squirrel with grey whiskers and a calm, knowing squint. Setting: a sun-dappled tamarind grove at the edge of a Tamil village.",
+          "motion_graphics_and_icons": "A tug-of-war rope icon between paw and pot, a 'GRIP-O-METER' dial, peanut-shaped sparkle bursts, and a golden Olai Chuvadi scroll unrolling from a tamarind branch."
+        },
+        "audio_direction": {
+          "bgm": "Bouncy tabla-and-bassoon jungle groove (106 BPM) during the struggle; slows at 0:11 into a thoughtful kalimba; shifts at 0:24 into serene veena and bamboo flute; ends with a light, cheeky pizzicato flourish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Hollow clay 'clonk' + frustrated monkey squeak"
+            },
+            {
+              "time": "0:05",
+              "cue": "Peanut rattle inside pot + cartoon tug-strain stretch"
+            },
+            {
+              "time": "0:09",
+              "cue": "Bonk-bonk of pot dragging over roots"
+            },
+            {
+              "time": "0:14",
+              "cue": "Squirrel chitter + soft wind-chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Wooden chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Paw 'pop!' release + happy chatter"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Bouncy rounded hand-lettered font with dark slate outline, cream fill, and '#F2CC8F' peanut-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "POV close-up from Kuttan's face as he holds up the clay pot jammed on his paw and stares straight at the camera with a sigh.",
+            "graphics_and_overlays": "Hand-drawn arrow pointing at the pot: 'STUCK.'",
+            "audio_and_sfx": "Clay clonk + squeak.",
+            "on_screen_caption_en": "My paw is stuck in a pot of peanuts! 🐒"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flashback: Kuttan spots the pot under the tamarind, squeezes his paw in, and grabs a huge fistful. He tugs, but his fat fist won't come out.",
+            "graphics_and_overlays": "GRIP-O-METER needle slams to 'MAX'.",
+            "audio_and_sfx": "Peanut rattle + stretch-strain.",
+            "on_screen_caption_en": "One big fistful... and now the fist won't fit out!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Slapstick montage: Kuttan hops, rolls, and drags the bonking pot over roots. The old squirrel peeks down from a branch.",
+            "graphics_and_overlays": "Tiny squirrel speech bubble: 'Open your paw.'",
+            "audio_and_sfx": "Bonk-bonk + squirrel chitter.",
+            "on_screen_caption_en": "\"Open your paw,\" said the old squirrel."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kuttan frowns, then slowly uncurls his fingers. Peanuts tumble out and his paw slides free; he scratches his head, puzzled.",
+            "graphics_and_overlays": "Grip-O-Meter falls to 'FREE'; tug-rope snaps loose.",
+            "audio_and_sfx": "Paw pop + kalimba glide.",
+            "on_screen_caption_en": "The pot wasn't holding him. He was holding the pot!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls from the tamarind branch; each seer lights up in 4+3 rhythm with a bouncing peanut marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide.",
+            "audio_and_sfx": "Veena and flute under clear Kural recitation.",
+            "on_screen_caption_en": "பற்றி விடாஅ இடும்பைகள் பற்றினைப் / பற்றி விடாஅ தவர்க்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split screen: a clenched fist wrapped by grey storm-cloud 'sorrows'; then an open palm with the clouds drifting away into sunshine.",
+            "graphics_and_overlays": "Icon flow: 'Hold tight ➔ Trouble holds tight · Let go ➔ Trouble lets go'",
+            "audio_and_sfx": "Soft strings + chime.",
+            "on_screen_caption_en": "Cling to wants, and sorrows cling to you. Let go, and they let go!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kuttan swings happily through the grove, empty-pawed, and waves to the squirrel; loop cut back to the stuck pot.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #347 · Chapter 35: Renunciation'.",
+            "audio_and_sfx": "Pizzicato flourish + chatter.",
+            "on_screen_caption_en": "Tight grip, tight trouble. Open paw, free paw! 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 347,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "புளியமரத்தோப்பு, மண் பானை, வறுத்த வேர்க்கடலை, அணில் போன்ற தமிழ் கிராமத்து அடையாளங்களுடன் 'குரங்கும் பானையும்' நாட்டுப்புறக் கதையை இணைத்து, 'பற்றி விடாஅ' என்ற இரட்டைச் சொல்லாட்சியைக் குழந்தைகள் நினைவில் வைக்க உதவுகிறது.",
+          "hook_0_to_3s": "நான்தான் குட்டன் குரங்கு... என் கை ஒரு வேர்க்கடலைப் பானைக்குள்ள மாட்டிக்கிச்சு!",
+          "story": "புளியமரத்தடியில் குறுகிய கழுத்துள்ள ஒரு மண் பானை; உள்ளே முழுக்க வறுத்த வேர்க்கடலை! குட்டன் கையை உள்ளே நுழைத்து ஒரு பெரிய கைப்பிடி அள்ளினான். ஆனால் இப்போது மூடிய கை வெளியே வரவே இல்லை! இழுத்தான், குதித்தான், உருண்டான், கத்தினான். மதியம் முழுக்க பானை அவன் பின்னாலேயே டொக் டொக் என்று இழுபட்டு வந்தது. கிளையிலிருந்து ஒரு வயதான அணில் கீச்சிட்டது: \"கையைத் திற!\" குட்டன் முகத்தைச் சுளித்தான்... பிறகு மெதுவாக விரல்களை விரித்தான். கடலை கீழே விழுந்தது, கை சுலபமாக வெளியே வந்தது! தலையைச் சொறிந்தான் குட்டன்: \"பானை என்னைப் பிடிக்கல... நான்தான் பானையைப் பிடிச்சிருந்தேன்!\"",
+          "kural_recitation": {
+            "tamil_text": "பற்றி விடாஅ இடும்பைகள் பற்றினைப்\nபற்றி விடாஅ தவர்க்கு.",
+            "native_pronunciation_guide": "பற்-றி · விடா-அ · இடும்-பை-கள் · பற்-றி-னைப் | பற்-றி · விடா-அ · தவர்க்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்; 'விடாஅ' அளபெடையை நீட்டி ஒலிக்கவும்)"
+          },
+          "meaning": "பற்றுகளை இறுகப் பிடித்து விடாதவர்களை, துன்பங்களும் இறுகப் பிடித்து விடாது என்கிறார் திருவள்ளுவர். பேராசையின் பிடியைத் தளர்த்தினால், துன்பத்தின் பிடியும் தானே தளரும்!",
+          "closing_line": "இறுக்கிய கைக்கு இறுக்கமான துன்பம்; திறந்த கைக்கு விடுதலை!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "என் கை வேர்க்கடலைப் பானைக்குள்ள மாட்டிக்கிச்சு! 🐒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பெரிய கைப்பிடி அள்ளினான்... கை வெளியே வரலை!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"கையைத் திற!\" என்றது வயதான அணில்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பானை அவனைப் பிடிக்கல; அவன்தான் பானையைப் பிடிச்சிருந்தான்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பற்றி விடாஅ இடும்பைகள் பற்றினைப் / பற்றி விடாஅ தவர்க்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பற்றைப் பிடித்தால் துன்பம் பிடிக்கும்; விட்டால் அதுவும் விடும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "இறுக்கிய கைக்குத் துன்பம்; திறந்த கைக்கு விடுதலை! 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 347,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Retells the classic South Asian 'monkey and the jar' fable so children see Thiruvalluvar's point physically: the tighter we cling, the tighter trouble clings back.",
+          "hook_0_to_3s": "I'm Kuttan the monkey, and my paw is stuck inside a pot of peanuts.",
+          "story": "Under the tamarind tree sat a narrow-necked clay pot full of roasted peanuts. Kuttan squeezed his paw inside and grabbed the biggest fistful he could. But now his fist was too fat to come out! He tugged, hopped, rolled, and squealed, and the pot bonked along behind him all afternoon. From a branch, an old squirrel chattered, \"Open your paw.\" Kuttan frowned... then slowly uncurled his fingers. The peanuts dropped, and his paw slid right out. He scratched his head. \"So the pot was never holding me. I was holding it.\"",
+          "kural_recitation": {
+            "tamil_text": "பற்றி விடாஅ இடும்பைகள் பற்றினைப்\nபற்றி விடாஅ தவர்க்கு.",
+            "native_pronunciation_guide": "PAT-ri vi-DAA-a i-DUM-bai-gal PAT-ri-naip / PAT-ri vi-DAA-a tha-VARK-ku"
+          },
+          "meaning": "Thiruvalluvar says sorrows grab tight and never let go of people who grab tight to their attachments and never let go. Loosen your grip on greedy wants, and troubles loosen their grip on you.",
+          "closing_line": "Tight grip, tight trouble. Open paw, free paw.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "My paw is stuck in a pot of peanuts! 🐒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One big fistful... and now the fist won't fit out!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"Open your paw,\" said the old squirrel."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The pot wasn't holding him. He was holding the pot!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பற்றி விடாஅ இடும்பைகள் பற்றினைப் / பற்றி விடாஅ தவர்க்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Cling to wants, and sorrows cling to you. Let go, and they let go!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Tight grip, tight trouble. Open paw, free paw! 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 348,
+      "chapter_number": 35,
+      "chapter_name_tamil": "துறவு",
+      "chapter_name_english": "Renunciation",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Case of the Snagged Kite",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Those who let go completely rise to the highest goal; holding on to even a little keeps us tangled in confusion.",
+      "master_script": {
+        "hook_0_to_3s": "Two kites. Same wind, same string. Only one touched the clouds, and here's the clue.",
+        "story": "At the Pongal kite contest, Kavin's red kite kept dipping and diving, straight into the old fishing net drying on Raja Mama's fence. Meena's plain blue kite? Already a tiny dot near the clouds. Kavin turned detective. Same paper. Same string. Same wind. Then he spotted it: a little pouch dangling from his kite's tail, packed with his three lucky marbles. \"Just in case,\" he mumbled. Meena's kite carried nothing at all. Kavin freed his kite from the net, untied the pouch, and launched again. Up, up, up it went. Case closed.",
+        "kural_narration": {
+          "tamil_line1": "தலைப்பட்டார் தீரத் துறந்தார் மயங்கி",
+          "tamil_line2": "வலைப்பட்டார் மற்றை யவர்.",
+          "pronunciation_syllables": "Tha-laip-pat-taar Thee-rath Thu-ran-dhaar Ma-yan-gi | Va-laip-pat-taar Mat-rai Ya-var",
+          "iso_15919": "talaippaṭṭār tīrat tuṟantār mayaṅki / valaippaṭṭār maṟṟai yavar.",
+          "recitation_cadence_note": "Clue-by-clue detective tempo (~88 BPM). Lift 'தலைப்பட்டார்' (tha-laip-pat-taar) brightly upward like a kite catching wind, keep 'தீரத் துறந்தார்' firm and complete, then let 'மயங்கி வலைப்பட்டார்' wobble slightly lower and slower, as if snagged, before settling on 'மற்றை யவர்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says those who let go of their attachments completely reach the highest goal. Those who keep holding on, even a little, get confused and tangled, caught in a net just like Kavin's kite.",
+        "memorable_closing_line": "Even one little 'just in case' can keep a kite from the sky."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp 2.5D 'kid detective' storybook look with paper-cut textures, bold festival colors, magnifying-glass vignettes, and breezy sky gradients.",
+          "color_palette": [
+            "#E63946 (Kavin's Kite Red)",
+            "#457B9D (Meena's Sky Blue)",
+            "#FFB703 (Pongal Sugarcane Gold)",
+            "#6D597A (Fishing-Net Plum)",
+            "#F1FAEE (Cloud Paper White)"
+          ],
+          "character_design": "Kavin (age 9): spiky hair, round detective glasses, a red checked shirt, and a toy notebook. Meena (age 9): calm and quick, short bob, sky-blue pavadai, holding a spool of plain string. Raja Mama: friendly fisherman neighbor in a lungi, mending nets in the background. Setting: a coastal Tamil village terrace during Pongal, sugarcane stalks and kolam patterns everywhere.",
+          "motion_graphics_and_icons": "Magnifying-glass reveal circles, a pinned clue board with red string ('Paper ✓ String ✓ Wind ✓ ?'), a glowing marble pouch spotlight, and a golden Olai Chuvadi scroll tied to a kite tail."
+        },
+        "audio_direction": {
+          "bgm": "Sneaky pizzicato-and-ghatam detective groove (98 BPM); clue 'stings' on each discovery at 0:11; shifts at 0:24 to serene veena and flute; soars into a wind-swept string finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Kite flutter + detective 'dun-dun' sting"
+            },
+            {
+              "time": "0:05",
+              "cue": "Kite crash rustle into rope net"
+            },
+            {
+              "time": "0:11",
+              "cue": "Magnifying-glass 'zoom' + paper rustle"
+            },
+            {
+              "time": "0:16",
+              "cue": "Marble clink inside cloth pouch"
+            },
+            {
+              "time": "0:24",
+              "cue": "Wind-chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Kite whoosh up + 'case closed' stamp thump"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Typewriter-inspired rounded bold font with plum outline, white fill, and '#E63946' to '#457B9D' kite-to-sky karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Wide sky: a blue kite soars high while a red kite wobbles low; a magnifying-glass circle frames the difference.",
+            "graphics_and_overlays": "Text stamp: 'CASE #348: THE SNAGGED KITE'.",
+            "audio_and_sfx": "Detective sting + kite flutter.",
+            "on_screen_caption_en": "Two kites. Same wind. Only one touched the clouds. 🔍"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavin's red kite dips and dives right into the fishing net on Raja Mama's fence, while Meena's blue kite shrinks to a dot near the clouds.",
+            "graphics_and_overlays": "Clue board: 'Paper ✓ String ✓ Wind ✓'",
+            "audio_and_sfx": "Rustle crash + pizzicato.",
+            "on_screen_caption_en": "Kavin's kite kept diving into the fishing net..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin inspects his kite with his magnifying glass and discovers a little pouch tied to the tail holding three lucky marbles.",
+            "graphics_and_overlays": "Spotlight circle on the pouch: 'CLUE!'",
+            "audio_and_sfx": "Zoom + marble clink.",
+            "on_screen_caption_en": "The clue: a pouch of lucky marbles, 'just in case.'"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Close-up comparison: Meena's kite tail is bare; Kavin unties the pouch, sets it down, and frees his kite from the net.",
+            "graphics_and_overlays": "Label: 'Carry nothing ➔ Fly highest'",
+            "audio_and_sfx": "Clue sting + gentle wind.",
+            "on_screen_caption_en": "Meena's kite carried nothing at all."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls along a kite string across the blue sky; each seer glows in 4+3 rhythm with a tiny kite-shaped karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide.",
+            "audio_and_sfx": "Veena and flute under clear Kural recitation.",
+            "on_screen_caption_en": "தலைப்பட்டார் தீரத் துறந்தார் மயங்கி / வலைப்பட்டார் மற்றை யவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Diagram: a free kite rising to a glowing summit, beside a kite wobbling with tiny weights into a misty net.",
+            "graphics_and_overlays": "Icon flow: 'Let go fully ➔ Reach the top · Hold a little ➔ Tangled in the net'",
+            "audio_and_sfx": "Soaring strings.",
+            "on_screen_caption_en": "Let go completely and rise. Hold on and get tangled!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Kavin's red kite climbs beside Meena's blue one; he stamps his notebook 'CASE CLOSED' and the camera loops back to the sky.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #348 · Chapter 35: Renunciation'.",
+            "audio_and_sfx": "Kite whoosh + stamp thump.",
+            "on_screen_caption_en": "Even one little 'just in case' can keep a kite from the sky. 🪁"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 348,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பொங்கல் பட்டத் திருவிழா, மீனவர் வலை, கோலிக்குண்டு போன்ற தமிழ்க் கடற்கரைக் கிராம அடையாளங்களின் வழியே, குறளின் 'வலைப்பட்டார்' என்ற உவமையைக் குழந்தைகள் கண்ணால் காணும் துப்பறியும் புதிராக மாற்றுகிறது.",
+          "hook_0_to_3s": "ஒரே காற்று, ஒரே நூல், இரண்டு பட்டங்கள். ஒன்று மட்டும்தான் மேகத்தைத் தொட்டது. துப்பு இதோ!",
+          "story": "பொங்கல் பட்டப் போட்டியில், கவினின் சிவப்புப் பட்டம் மேலே போகாமல் தாழ்ந்து தாழ்ந்து, ராஜா மாமா வேலியில் காய வைத்திருந்த பழைய மீன்வலையிலேயே போய் விழுந்தது. மீனாவின் சாதாரண நீலப் பட்டமோ, மேகத்துக்குப் பக்கத்தில் ஒரு சின்னப் புள்ளியாகப் பறந்தது! கவின் துப்பறிவாளன் ஆனான். அதே காகிதம், அதே நூல், அதே காற்று. அப்போதுதான் கண்டுபிடித்தான்: அவன் பட்டத்தின் வாலில் ஒரு சின்னப் பை தொங்கியது; உள்ளே அவனுடைய மூன்று 'அதிர்ஷ்ட' கோலிக்குண்டுகள்! \"சும்மா ஒரு பாதுகாப்புக்கு,\" என்று முணுமுணுத்தான். மீனாவின் பட்டம் எதையுமே சுமக்கவில்லை. கவின் வலையிலிருந்து பட்டத்தை விடுவித்து, பையை அவிழ்த்து வைத்தான். மேலே, மேலே, மேலே பறந்தது பட்டம்! வழக்கு முடிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "தலைப்பட்டார் தீரத் துறந்தார் மயங்கி\nவலைப்பட்டார் மற்றை யவர்.",
+            "native_pronunciation_guide": "தலைப்-பட்-டார் · தீ-ரத் · துறந்-தார் · மயங்-கி | வலைப்-பட்-டார் · மற்-றை · யவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "முற்றிலுமாகப் பற்றை விட்டவர்களே உயர்ந்த நிலையை அடைகிறார்கள்; கொஞ்சமாவது பற்றை வைத்திருப்பவர்கள் மயங்கி, அறியாமை என்னும் வலையில் சிக்கிக்கொள்கிறார்கள் என்கிறார் திருவள்ளுவர். கவினின் பட்டம் மாதிரியே!",
+          "closing_line": "ஒரு சின்ன 'இருக்கட்டுமே'கூட பட்டத்தை வானத்துக்குப் போகவிடாமல் தடுத்துவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "இரண்டு பட்டம், ஒரே காற்று; ஒன்று மட்டும் மேகம் தொட்டது! 🔍"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கவினின் பட்டம் மீன்வலையிலேயே விழுந்தது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "துப்பு: 'இருக்கட்டுமே'ன்னு கட்டிய கோலிக்குண்டுப் பை!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மீனாவின் பட்டம் எதையுமே சுமக்கவில்லை."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தலைப்பட்டார் தீரத் துறந்தார் மயங்கி / வலைப்பட்டார் மற்றை யவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "முழுதும் விட்டால் உயரம்; கொஞ்சம் பிடித்தாலும் வலை!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "ஒரு சின்ன 'இருக்கட்டுமே'கூட பட்டத்தைத் தடுக்கும்! 🪁"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 348,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's image of the 'net' (வலை) as a kid-detective puzzle at a Pongal kite festival, showing that holding back even a small attachment keeps you tangled.",
+          "hook_0_to_3s": "Two kites. Same wind, same string. Only one touched the clouds, and here's the clue.",
+          "story": "At the Pongal kite contest, Kavin's red kite kept dipping and diving, straight into the old fishing net drying on Raja Mama's fence. Meena's plain blue kite? Already a tiny dot near the clouds. Kavin turned detective. Same paper. Same string. Same wind. Then he spotted it: a little pouch dangling from his kite's tail, packed with his three lucky marbles. \"Just in case,\" he mumbled. Meena's kite carried nothing at all. Kavin freed his kite from the net, untied the pouch, and launched again. Up, up, up it went. Case closed.",
+          "kural_recitation": {
+            "tamil_text": "தலைப்பட்டார் தீரத் துறந்தார் மயங்கி\nவலைப்பட்டார் மற்றை யவர்.",
+            "native_pronunciation_guide": "THA-laip-pat-taar THEE-rath THU-ran-dhaar MA-yan-gi / VA-laip-pat-taar MAT-rai YA-var"
+          },
+          "meaning": "Thiruvalluvar says those who let go of their attachments completely reach the highest goal. Those who keep holding on, even a little, get confused and tangled, caught in a net just like Kavin's kite.",
+          "closing_line": "Even one little 'just in case' can keep a kite from the sky.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Two kites. Same wind. Only one touched the clouds. 🔍"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin's kite kept diving into the fishing net..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The clue: a pouch of lucky marbles, 'just in case.'"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Meena's kite carried nothing at all."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தலைப்பட்டார் தீரத் துறந்தார் மயங்கி / வலைப்பட்டார் மற்றை யவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Let go completely and rise. Hold on and get tangled!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Even one little 'just in case' can keep a kite from the sky. 🪁"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 349,
+      "chapter_number": 35,
+      "chapter_name_tamil": "துறவு",
+      "chapter_name_english": "Renunciation",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Boy Who Couldn't Leave the House",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "The very moment we stop clinging, the endless spinning stops too; keep clinging, and we keep going round and round.",
+      "master_script": {
+        "hook_0_to_3s": "CRASH! Boing… thud. That's the sound of Bala trying to catch the school bus.",
+        "story": "Bala had one foot out the door when he remembered his robot. He dashed back, grabbed it, and knocked over his cricket bat. He grabbed the bat, and down tumbled his comic books. He scooped up the comics, and out rolled his marbles. Every time he reached the door, he spun right back for one more thing. Round and round, like a top that couldn't stop! Outside, the bus honked. Bala looked at his overflowing arms, sighed, and set everything down on the bed. Then he simply walked out the door. The bus was still waiting.",
+        "kural_narration": {
+          "tamil_line1": "பற்றற்ற கண்ணே பிறப்பறுக்கும் மற்று",
+          "tamil_line2": "நிலையாமை காணப் படும்.",
+          "pronunciation_syllables": "Pat-rat-ra Kan-nae Pi-rap-pa-ruk-kum Mat-ru | Ni-lai-yaa-mai Kaa-nap Pa-dum",
+          "iso_15919": "paṟṟaṟṟa kaṇṇē piṟappaṟukkum maṟṟu / nilaiyāmai kāṇap paṭum.",
+          "recitation_cadence_note": "Bright, bouncy tempo (~94 BPM) that suddenly steadies. Snap 'பற்றற்ற கண்ணே' crisply, like a door clicking shut on the chaos, give 'பிறப்பறுக்கும்' a clean decisive cut, then let 'நிலையாமை காணப் படும்' sway gently, like a spinning top slowing down."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says that the very moment our clinging ends, the endless cycle of being born again and again is cut. If we keep clinging, we keep spinning: coming and going, never settled, just like Bala running back again and again.",
+        "memorable_closing_line": "Put it down, and the door opens."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Zippy 2D cartoon-slapstick animation with bold outlines, rubber-hose squash-and-stretch, speed lines, and a cozy cluttered Tamil apartment interior.",
+          "color_palette": [
+            "#FFBE0B (School Bus Yellow)",
+            "#FB5607 (Spinning-Top Orange)",
+            "#3A86FF (Bala's Uniform Blue)",
+            "#8338EC (Comic-Book Purple)",
+            "#FFF8E7 (Morning Wall Cream)"
+          ],
+          "character_design": "Bala (age 9): mop of curly hair, oversized blue school uniform, one sock up and one down, backpack bulging; wildly expressive eyebrows. Props with personality: a wobbly toy robot, a cricket bat, a stack of comics, a clattering jar of marbles. Setting: a small Chennai flat with a front door, a bed, and a window showing a yellow school bus.",
+          "motion_graphics_and_icons": "A looping 'door ➔ back ➔ door ➔ back' arrow that spins faster and faster, a spinning-top icon wobbling around Bala, a stopwatch ticking, and a golden Olai Chuvadi scroll unrolling on the doorframe."
+        },
+        "audio_direction": {
+          "bgm": "Frantic ragtime piano with kanjira hits (128 BPM) for the domino chaos; screeches to a stop at 0:18 then breathes into a calm acoustic guitar; turns at 0:24 to serene veena and flute; finishes with a cheerful brass 'ta-da' at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crash + spring 'boing' + thud"
+            },
+            {
+              "time": "0:04",
+              "cue": "Robot beep + bat clatter"
+            },
+            {
+              "time": "0:07",
+              "cue": "Comic-book avalanche + marbles skittering"
+            },
+            {
+              "time": "0:12",
+              "cue": "Spinning-top whirr looping faster + bus horn honk"
+            },
+            {
+              "time": "0:18",
+              "cue": "Record-scratch stop + soft sigh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple-bell chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Front door click + brass 'ta-da'"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Bouncy comic-book font with purple outline, white fill, and '#FFBE0B' bus-yellow karaoke highlight that shakes on every crash.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Smash cut: Bala sprawled on the floor in a pile of toys, a marble rolling past his nose, the school bus visible through the window.",
+            "graphics_and_overlays": "Comic burst text: 'CRASH! BOING! THUD!'",
+            "audio_and_sfx": "Crash + boing + thud.",
+            "on_screen_caption_en": "CRASH! Boing… thud. 🚌"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Domino montage: Bala grabs the robot, the bat falls; grabs the bat, the comics tumble; scoops the comics, the marbles roll away.",
+            "graphics_and_overlays": "Counter ticking up: 'Things grabbed: 1… 2… 3… 4…'",
+            "audio_and_sfx": "Clatter + avalanche + skitter.",
+            "on_screen_caption_en": "One more thing… and one more… and one more!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Bala zooms between bed and door in a blur, spinning like a top, never quite getting out; the bus honks outside.",
+            "graphics_and_overlays": "Looping arrow spins faster: 'Door ➔ Back ➔ Door ➔ Back'",
+            "audio_and_sfx": "Spinning whirr + bus honk.",
+            "on_screen_caption_en": "Round and round, like a top that couldn't stop!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Everything freezes. Bala looks at his overflowing arms, sighs, sets it all on the bed, and calmly walks out the door.",
+            "graphics_and_overlays": "The looping arrow snaps into a straight line out the door.",
+            "audio_and_sfx": "Record scratch + sigh + door click.",
+            "on_screen_caption_en": "He put it all down... and walked right out."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls across the doorframe like a welcome banner; each seer glows in 4+3 rhythm with a spinning-top karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide.",
+            "audio_and_sfx": "Veena and flute under clear Kural recitation.",
+            "on_screen_caption_en": "பற்றற்ற கண்ணே பிறப்பறுக்கும் மற்று / நிலையாமை காணப் படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A glowing spinning top circles endlessly, labeled 'clinging'; a pair of scissors snips its string and it settles into calm, still light.",
+            "graphics_and_overlays": "Icon flow: 'Clinging ➔ Spinning again and again · Let go ➔ The cycle is cut'",
+            "audio_and_sfx": "Gentle strings + chime.",
+            "on_screen_caption_en": "The moment clinging ends, the endless spinning ends too."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Bala hops onto the bus, waving; through the window, his toys sit happily on the bed. Loop back to the crash.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #349 · Chapter 35: Renunciation'.",
+            "audio_and_sfx": "Brass 'ta-da' + bus pulling away.",
+            "on_screen_caption_en": "Put it down, and the door opens. 🚪"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 349,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளிப் பேருந்து, கிரிக்கெட் மட்டை, கோலிக்குண்டு, பம்பரம் போன்ற தமிழ்க் குழந்தைகளுக்குப் பழக்கமான பொருட்களைக் கொண்டு, 'நிலையாமை' என்ற சுழற்சியை வேடிக்கையான காலைப் பரபரப்பாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "டமால்! டொய்ங்... தொப்! இது பாலா ஸ்கூல் பஸ்ஸைப் பிடிக்க முயற்சி பண்ற சத்தம்.",
+          "story": "பாலா ஒரு காலை வாசலுக்கு வெளியே வைத்ததும், ரோபோ ஞாபகம் வந்தது. ஓடிப்போய் அதை எடுத்தான்; கிரிக்கெட் மட்டை கீழே விழுந்தது. மட்டையை எடுத்தான்; காமிக்ஸ் புத்தகங்கள் சரிந்தன. காமிக்ஸை அள்ளினான்; கோலிக்குண்டுகள் உருண்டோடின! வாசல் வரை வருவான், உடனே இன்னொரு பொருளுக்காகத் திரும்பி ஓடுவான். நிற்காத பம்பரம் மாதிரி சுற்றிச் சுற்றி வந்தான்! வெளியே பஸ் 'பாம் பாம்' என்று ஹாரன் அடித்தது. நிரம்பி வழியும் கைகளைப் பார்த்துப் பெருமூச்சு விட்டான் பாலா; எல்லாவற்றையும் கட்டிலில் வைத்தான். பிறகு சுலபமாக வாசல் வழியே நடந்து போனான். பஸ் இன்னும் காத்திருந்தது!",
+          "kural_recitation": {
+            "tamil_text": "பற்றற்ற கண்ணே பிறப்பறுக்கும் மற்று\nநிலையாமை காணப் படும்.",
+            "native_pronunciation_guide": "பற்-றற்-ற · கண்-ணே · பிறப்-பறுக்-கும் · மற்-று | நிலை-யா-மை · கா-ணப் · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இருவகைப் பற்றும் அற்ற அந்தக் கணமே, பிறவிச் சுழற்சி அறுபடும் என்கிறார் திருவள்ளுவர். பற்றை விடாவிட்டால், பாலா மீண்டும் மீண்டும் திரும்பி ஓடியது போல, வருவதும் போவதுமான நிலையாமையே தொடரும்.",
+          "closing_line": "கீழே வை; கதவு திறக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டமால்! டொய்ங்... தொப்! 🚌"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இன்னும் ஒண்ணு... இன்னும் ஒண்ணு... இன்னும் ஒண்ணு!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நிற்காத பம்பரம் மாதிரி சுற்றிச் சுற்றி!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எல்லாவற்றையும் கீழே வைத்தான்... வாசல் திறந்தது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பற்றற்ற கண்ணே பிறப்பறுக்கும் மற்று / நிலையாமை காணப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பற்று அற்ற கணமே, சுழற்சியும் அறுபடும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "கீழே வை; கதவு திறக்கும். 🚪"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 349,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a funny, relatable morning-rush domino disaster to picture 'நிலையாமை' (endless coming-and-going) and the instant freedom that comes when clinging stops.",
+          "hook_0_to_3s": "CRASH! Boing… thud. That's the sound of Bala trying to catch the school bus.",
+          "story": "Bala had one foot out the door when he remembered his robot. He dashed back, grabbed it, and knocked over his cricket bat. He grabbed the bat, and down tumbled his comic books. He scooped up the comics, and out rolled his marbles. Every time he reached the door, he spun right back for one more thing. Round and round, like a top that couldn't stop! Outside, the bus honked. Bala looked at his overflowing arms, sighed, and set everything down on the bed. Then he simply walked out the door. The bus was still waiting.",
+          "kural_recitation": {
+            "tamil_text": "பற்றற்ற கண்ணே பிறப்பறுக்கும் மற்று\nநிலையாமை காணப் படும்.",
+            "native_pronunciation_guide": "PAT-rat-ra KAN-nay PI-rap-pa-RUK-kum MAT-ru / NI-lai-YAA-mai KAA-nap PA-dum"
+          },
+          "meaning": "Thiruvalluvar says that the very moment our clinging ends, the endless cycle of being born again and again is cut. If we keep clinging, we keep spinning: coming and going, never settled, just like Bala running back again and again.",
+          "closing_line": "Put it down, and the door opens.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CRASH! Boing… thud. 🚌"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One more thing… and one more… and one more!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Round and round, like a top that couldn't stop!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "He put it all down... and walked right out."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பற்றற்ற கண்ணே பிறப்பறுக்கும் மற்று / நிலையாமை காணப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "The moment clinging ends, the endless spinning ends too."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Put it down, and the door opens. 🚪"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 350,
+      "chapter_number": 35,
+      "chapter_name_tamil": "துறவு",
+      "chapter_name_english": "Renunciation",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Vine and the Steady Pole",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Hold on to the One who clings to nothing, and that single steady hold helps you let go of every other clinging.",
+      "master_script": {
+        "hook_0_to_3s": "Rain drips from the courtyard roof. A tiny jasmine vine is reaching for anything it can find.",
+        "story": "In Paati's rainy courtyard, Yazhini watched a young jasmine vine. Its curly tendrils grabbed a plastic chair, and the chair slid away. They grabbed a broom, and the broom toppled. They grabbed a flapping towel, and the towel blew off the line. Each time, the vine flopped back into the mud. Without a word, Paati pushed one smooth bamboo pole deep into the soil. It didn't lean on the wall. It didn't hold anything. It just stood, still and free. Within days, the vine wound around that one pole, let go of everything else, and climbed toward the sun.",
+        "kural_narration": {
+          "tamil_line1": "பற்றுக பற்றற்றான் பற்றினை அப்பற்றைப்",
+          "tamil_line2": "பற்றுக பற்று விடற்கு.",
+          "pronunciation_syllables": "Pat-ru-ga Pat-rat-raan Pat-ri-nai Ap-pat-raip | Pat-ru-ga Pat-ru Vi-dar-ku",
+          "iso_15919": "paṟṟuka paṟṟaṟṟāṉ paṟṟiṉai appaṟṟaip / paṟṟuka paṟṟu viṭaṟku.",
+          "recitation_cadence_note": "Slow, devotional, rain-soft tempo (~76 BPM), the gentle finale of the chapter. Let the six echoing 'பற்று' sounds ripple evenly like raindrops, place a reverent hush on 'பற்றற்றான்' (the One free of all clinging), and resolve 'பற்று விடற்கு' quietly, like a knot loosening."
+        },
+        "kid_friendly_meaning": "In the final verse on renunciation, Thiruvalluvar says: hold on to the One who clings to nothing, God, who is perfectly free. Hold on to Him, so that you can let go of every other clinging.",
+        "memorable_closing_line": "Hold the One who holds nothing, and every other knot comes loose."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Soft, painterly 2D watercolor animation with gentle rain streaks, glistening wet stone, slow parallax, and a meditative, unhurried camera.",
+          "color_palette": [
+            "#52796F (Monsoon Vine Green)",
+            "#CAD2C5 (Rain-Mist Grey)",
+            "#D4A373 (Bamboo Pole Tan)",
+            "#FEFAE0 (Jasmine Bloom Ivory)",
+            "#354F52 (Wet Courtyard Stone)"
+          ],
+          "character_design": "Yazhini (age 8): quiet and observant, short hair clipped with a jasmine pin, a mustard pavadai, sitting on the thinnai steps hugging her knees. Paati: slim grandmother in a soft green cotton saree, silver bun, moving slowly and wordlessly. The jasmine vine: expressive curly tendrils that reach like tiny hands. Setting: a traditional Tamil home's open-to-sky mutram courtyard in the monsoon.",
+          "motion_graphics_and_icons": "Tiny tendril 'hands' outlined in soft light, gentle ripple rings in puddles, a single golden glow along the bamboo pole, and a golden Olai Chuvadi scroll unfurling between rain-streaked pillars."
+        },
+        "audio_direction": {
+          "bgm": "Sparse solo veena with soft rain ambience (72 BPM); a tender bamboo flute enters at 0:18 as the pole is planted; at 0:24 a serene veena-and-tanpura bed carries the recitation; ends at 0:43 with a warm, sustained string chord and a single temple bell.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady rain drip from clay roof tiles"
+            },
+            {
+              "time": "0:05",
+              "cue": "Plastic chair scrape + broom clatter"
+            },
+            {
+              "time": "0:09",
+              "cue": "Towel flap in wind + soft mud plop"
+            },
+            {
+              "time": "0:16",
+              "cue": "Bamboo pole pressed into wet soil"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple-bell chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Rain softening to drips + single bell"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Gentle rounded serif-sans font with stone-green outline, ivory fill, and '#D4A373' bamboo-gold karaoke highlight that glows softly.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Slow push-in on rain dripping from courtyard roof tiles; a tiny jasmine vine stretches its tendrils into the air.",
+            "graphics_and_overlays": "Soft glowing outline around reaching tendrils.",
+            "audio_and_sfx": "Rain drips.",
+            "on_screen_caption_en": "A tiny vine reaches for anything it can find. 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Yazhini watches from the thinnai as the vine grabs a plastic chair that slides, then a broom that topples.",
+            "graphics_and_overlays": "Faint dotted lines show each grab and each fall.",
+            "audio_and_sfx": "Chair scrape + broom clatter.",
+            "on_screen_caption_en": "It grabbed a chair... a broom... and fell each time."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The vine grabs a flapping towel that blows away; it flops back into the mud. Paati quietly plants a smooth bamboo pole deep in the soil.",
+            "graphics_and_overlays": "A single gentle glow travels up the bamboo pole.",
+            "audio_and_sfx": "Towel flap + mud plop + pole into soil.",
+            "on_screen_caption_en": "Then Paati planted one steady bamboo pole."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Time-lapse: the pole stands still and free, leaning on nothing; the vine winds around it, lets go of everything else, and climbs toward the sun.",
+            "graphics_and_overlays": "Label: 'Holds nothing · Stands free'",
+            "audio_and_sfx": "Bamboo flute rising.",
+            "on_screen_caption_en": "The vine held that one pole and let go of the rest."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls between rain-streaked pillars; each seer glows in 4+3 rhythm with a jasmine-bud karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide.",
+            "audio_and_sfx": "Veena and tanpura under clear Kural recitation.",
+            "on_screen_caption_en": "பற்றுக பற்றற்றான் பற்றினை அப்பற்றைப் / பற்றுக பற்று விடற்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Many tangled threads around a small glowing heart loosen one by one as a single golden thread rises to a calm, radiant light above.",
+            "graphics_and_overlays": "Icon flow: 'Hold the One who holds nothing ➔ All other knots loosen'",
+            "audio_and_sfx": "Warm strings + soft chime.",
+            "on_screen_caption_en": "Hold on to the One who clings to nothing, and let go of all else."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "The rain eases; Yazhini touches the first white jasmine bloom at the top of the pole. Camera tilts up to the dripping roof to loop.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #350 · Chapter 35: Renunciation'.",
+            "audio_and_sfx": "Single temple bell + gentle drips.",
+            "on_screen_caption_en": "Hold the One who holds nothing, and every knot comes loose. 🌼"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 350,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மழைக்கால முற்றம், திண்ணை, மல்லிகைக் கொடியின் 'பற்றுக்கம்பிகள்', பாட்டியின் மூங்கில் கம்பு என்ற தமிழ் வீட்டுக் காட்சிகளின் வழியே, 'பற்றற்றான் பற்றினைப் பற்றுக' என்ற இறைப்பற்றுக் கருத்தை மென்மையாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "முற்றத்துக் கூரையிலிருந்து மழைத்துளி சொட்டுது. ஒரு குட்டி மல்லிகைக் கொடி கிடைச்சதையெல்லாம் பிடிக்கத் தேடுது.",
+          "story": "பாட்டியின் மழை நனைந்த முற்றத்தில், யாழினி ஒரு இளம் மல்லிகைக் கொடியைக் கவனித்தாள். அதன் சுருண்ட பற்றுக்கம்பிகள் ஒரு பிளாஸ்டிக் நாற்காலியைப் பிடித்தன; நாற்காலி நகர்ந்துவிட்டது. ஒரு துடைப்பத்தைப் பிடித்தன; துடைப்பம் சாய்ந்தது. காற்றில் ஆடும் துண்டைப் பிடித்தன; துண்டு கொடியிலிருந்து பறந்தது. ஒவ்வொரு முறையும் மல்லிகைக் கொடி சேற்றில் விழுந்தது. பாட்டி ஒரு வார்த்தையும் பேசாமல், ஒரு வழுவழுப்பான மூங்கில் கம்பை மண்ணில் ஆழமாக நட்டாள். அது சுவரில் சாயவில்லை; எதையும் பிடிக்கவில்லை; அசையாமல், சுதந்திரமாக நின்றது. சில நாட்களிலேயே கொடி அந்த ஒரே கம்பைச் சுற்றிக்கொண்டது, மற்ற எல்லாவற்றையும் விட்டுவிட்டது, சூரியனை நோக்கி ஏறியது.",
+          "kural_recitation": {
+            "tamil_text": "பற்றுக பற்றற்றான் பற்றினை அப்பற்றைப்\nபற்றுக பற்று விடற்கு.",
+            "native_pronunciation_guide": "பற்-று-க · பற்-றற்-றான் · பற்-றி-னை · அப்-பற்-றைப் | பற்-று-க · பற்-று · விடற்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "துறவு அதிகாரத்தின் நிறைவுக் குறள் இது: எந்தப் பற்றும் இல்லாத இறைவனின் பற்றை மட்டும் பற்றிக்கொள்; நம்மிடம் உள்ள மற்ற எல்லாப் பற்றுகளையும் விடுவதற்கே அந்தப் பற்றைப் பற்றிக்கொள் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "பற்றில்லாதவனைப் பற்று; மற்ற முடிச்சுகள் தாமே அவிழும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரு குட்டி மல்லிகைக் கொடி எதையாவது பிடிக்கத் தேடுது. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நாற்காலி... துடைப்பம்... ஒவ்வொரு முறையும் விழுந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பாட்டி ஒரே ஒரு மூங்கில் கம்பை நட்டாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அந்த ஒரு கம்பைப் பற்றி, மற்றதை எல்லாம் விட்டது கொடி."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பற்றுக பற்றற்றான் பற்றினை அப்பற்றைப் / பற்றுக பற்று விடற்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பற்றற்ற இறைவனைப் பற்று; மற்ற பற்றுகள் விலகும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பற்றில்லாதவனைப் பற்று; முடிச்சுகள் தாமே அவிழும். 🌼"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 350,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a quiet monsoon-courtyard image, a jasmine vine finding one steady pole, to express Thiruvalluvar's devotional finale: clinging to the One free of all clinging (God) frees us from every other clinging.",
+          "hook_0_to_3s": "Rain drips from the courtyard roof. A tiny jasmine vine is reaching for anything it can find.",
+          "story": "In Paati's rainy courtyard, Yazhini watched a young jasmine vine. Its curly tendrils grabbed a plastic chair, and the chair slid away. They grabbed a broom, and the broom toppled. They grabbed a flapping towel, and the towel blew off the line. Each time, the vine flopped back into the mud. Without a word, Paati pushed one smooth bamboo pole deep into the soil. It didn't lean on the wall. It didn't hold anything. It just stood, still and free. Within days, the vine wound around that one pole, let go of everything else, and climbed toward the sun.",
+          "kural_recitation": {
+            "tamil_text": "பற்றுக பற்றற்றான் பற்றினை அப்பற்றைப்\nபற்றுக பற்று விடற்கு.",
+            "native_pronunciation_guide": "PAT-ru-ga PAT-rat-raan PAT-ri-nai ap-PAT-raip / PAT-ru-ga PAT-ru vi-DAR-ku"
+          },
+          "meaning": "In the final verse on renunciation, Thiruvalluvar says: hold on to the One who clings to nothing, God, who is perfectly free. Hold on to Him, so that you can let go of every other clinging.",
+          "closing_line": "Hold the One who holds nothing, and every other knot comes loose.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A tiny vine reaches for anything it can find. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "It grabbed a chair... a broom... and fell each time."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then Paati planted one steady bamboo pole."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The vine held that one pole and let go of the rest."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பற்றுக பற்றற்றான் பற்றினை அப்பற்றைப் / பற்றுக பற்று விடற்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Hold on to the One who clings to nothing, and let go of all else."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Hold the One who holds nothing, and every knot comes loose. 🌼"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

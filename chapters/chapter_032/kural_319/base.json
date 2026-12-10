@@ -1,0 +1,133 @@
+{
+  "kural_number": 319,
+  "chapter_number": 32,
+  "chapter_name_tamil": "இன்னாசெய்யாமை",
+  "chapter_name_english": "Not doing Evil",
+  "book_name": "Aram (Virtue) — அறத்துப்பால்",
+  "video_title": "The Pit Dug at Breakfast",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "Harm you do to others in the morning comes back to you by afternoon, all on its own.",
+  "master_script": {
+    "hook_0_to_3s": "What can you send away at breakfast that always finds its way home by lunch?",
+    "story": "Long ago, in a village of clay roofs, a jealous jaggery trader named Sengodan woke early and dug a hidden pit on the market road, hoping his rival's bullock cart would tip over. All morning he chuckled. But by afternoon, rushing home with a cart piled high with jaggery blocks, Sengodan forgot his own trap. Crunch! His wheel sank, the jaggery tumbled, and the village ants held a feast. His rival, passing by, quietly helped him pull the cart out.",
+    "kural_narration": {
+      "tamil_line1": "பிறர்க்கின்னா முற்பகல் செய்யின் தமக்குஇன்னா",
+      "tamil_line2": "பிற்பகல் தாமே வரும்.",
+      "pronunciation_syllables": "Pi-rar-kkin-naa Mur-pa-gal Sei-yin Tha-mak-kin-naa | Pir-pa-gal Thaa-mae Va-rum",
+      "iso_15919": "piṟarkkiṉṉā muṟpakal ceyyiṉ tamakkuiṉṉā / piṟpakal tāmē varum.",
+      "recitation_cadence_note": "Storyteller's folktale tempo (~88 BPM). Read 'பிறர்க்கின்னா முற்பகல் செய்யின்' with a sly morning lilt, turn on 'தமக்குஇன்னா' like a boomerang reversing, and let 'பிற்பகல் தாமே வரும்' arrive slowly and certainly, like the afternoon sun."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar says: if you do harm to others in the morning, harm will come back to you by the afternoon — all by itself, without anyone sending it. Hurtful deeds are like boomerangs; they always return.",
+    "memorable_closing_line": "Harm sent out at breakfast comes home for lunch."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Warm folk-art animation inspired by Tamil kalamkari and temple-wall murals, with flat ochre layers, decorative borders, and a sun that visibly travels across the sky.",
+      "color_palette": [
+        "#D98E04 (Jaggery Gold)",
+        "#7F4F24 (Market Road Earth)",
+        "#FFE8A3 (Morning Sun Butter)",
+        "#C1440E (Afternoon Sun Rust)",
+        "#1D3557 (Mural Indigo Outline)"
+      ],
+      "character_design": "Sengodan: a round-bellied jaggery trader with a curled moustache, mustard veshti and a sneaky shovel. His rival Muthaiyan: tall, calm, white turban, gentle bullocks with painted horns. A marching line of cheerful red ants as comic chorus.",
+      "motion_graphics_and_icons": "A smiling sun disc sliding from left (முற்பகல்) to right (பிற்பகல்) across the top border, a boomerang-shaped dotted path from the pit back to Sengodan, jaggery blocks tumbling in slow-motion, golden Olai Chuvadi framed by mural borders."
+    },
+    "audio_direction": {
+      "bgm": "Village nadaswaram and thavil groove (100 BPM) for the morning mischief; playful pizzicato at 0:11 as the sun moves; comic tuba-thump at 0:16; veena and mridangam recitation at 0:24; cheerful folk-band finale at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Rooster crow + riddle chime"
+        },
+        {
+          "time": "0:05",
+          "cue": "Shovel 'chunk-chunk' + sly chuckle"
+        },
+        {
+          "time": "0:12",
+          "cue": "Clock-tick sun slide + bullock bells"
+        },
+        {
+          "time": "0:16",
+          "cue": "Wheel CRUNCH + jaggery blocks thudding"
+        },
+        {
+          "time": "0:24",
+          "cue": "Temple bell + scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Ants' tiny trumpet fanfare + cart creak"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly sans-serif with soft drop shadow; Tamil Kural lines in a classic Tamil serif on the golden scroll with seer-by-seer karaoke highlight; max two lines per caption, 1.2s minimum on screen.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "A mural-style sun rises over clay-roofed huts; a boomerang spins across the sky and lands back where it started as the narrator poses the riddle.",
+        "graphics_and_overlays": "Decorative riddle banner: 'Sent at breakfast… home by lunch?'",
+        "audio_and_sfx": "Rooster crow + riddle chime.",
+        "on_screen_caption_en": "What do you send at breakfast that comes home by lunch? 🪃"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Dawn: Sengodan sneaks onto the market road with a shovel, digs a pit, covers it with palm fronds, and chuckles as he eyes Muthaiyan's house.",
+        "graphics_and_overlays": "Sun disc at the left border labelled 'Forenoon'.",
+        "audio_and_sfx": "Shovel chunk-chunk + sly chuckle.",
+        "on_screen_caption_en": "At dawn, jealous Sengodan dug a hidden pit..."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "The sun slides across the top border; Sengodan hurries home in the afternoon with a towering load of jaggery, whistling, completely forgetting the pit.",
+        "graphics_and_overlays": "Dotted boomerang path from pit curving back toward Sengodan's cart.",
+        "audio_and_sfx": "Bullock bells + ticking sun slide.",
+        "on_screen_caption_en": "By afternoon, he rushed home… and forgot his own trap."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "CRUNCH! His wheel drops into the pit; jaggery blocks tumble; delighted ants march in for a feast. Muthaiyan arrives and quietly helps lift the cart.",
+        "graphics_and_overlays": "Sun disc at the right border labelled 'Afternoon'; boomerang lands with a 'thunk'.",
+        "audio_and_sfx": "Wheel crunch + comic tuba + ant trumpets.",
+        "on_screen_caption_en": "CRUNCH! The harm came right back to him. 🐜"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A radiant Olai Chuvadi (golden palm-leaf scroll) unfurls in the story's world; each Tamil seer glows in 4+3 rhythm with a bouncing golden karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + seer-by-seer highlight + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+        "on_screen_caption_en": "பிறர்க்கின்னா முற்பகல் செய்யின் தமக்குஇன்னா / பிற்பகல் தாமே வரும்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Split mural panel: left half, morning — a hand pushing harm outward; right half, afternoon — the same harm curving back to that same person, sun travelling overhead.",
+        "graphics_and_overlays": "Icon flow: 'Harm in the morning ➔ Comes back by afternoon ➔ All by itself'.",
+        "audio_and_sfx": "Pizzicato strings + gentle temple bells.",
+        "on_screen_caption_en": "Harm done in the morning returns by afternoon, on its own."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "Sengodan, sticky with jaggery, sheepishly fills the pit with Muthaiyan; the ants wave tiny flags; the sun sets and the boomerang spins back to Scene 1.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #319 · Chapter 32: Not doing Evil'.",
+        "audio_and_sfx": "Cheerful folk-band finale.",
+        "on_screen_caption_en": "Harm sent out at breakfast comes home for lunch. 🍯"
+      }
+    ]
+  }
+}
