@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 16,
+  "kural_range": [
+    151,
+    160
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 151,
+      "chapter_number": 16,
+      "chapter_name_tamil": "பொறையுடைமை",
+      "chapter_name_english": "The Possession of Patience, Forbearance",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Why the Meadow Hill Held Up the Grumbling Gopher",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Just as the steady Earth safely holds up even those who dig into it, bearing patiently with people who insult or speak harshly to us is the highest virtue.",
+      "master_script": {
+        "hook_0_to_3s": "Scratch-thump-kick! Down in the dark, Diggs the gopher grumbled at the very dirt holding up his roof.",
+        "story": "Tunneling fast beneath sunlit Meadow Hill, prickly gopher Diggs kicked loose clods and muttered, 'Stiff, clumsy soil, get out of my way!' Up on a clover stem, a fiery red beetle clicked his wings: 'Hey Hill, drop a clod on his snout!' Yet broad Meadow Hill stayed calm, weaving sturdy grass roots overhead so Diggs's ceiling wouldn't cave in and letting cool dew trickle down to his dusty whiskers. Blinking up at the safe, steady arch above him, Diggs went quiet and gently patted the warm earth he had just insulted.",
+        "kural_narration": {
+          "tamil_line1": "அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை",
+          "tamil_line2": "இகழ்வார்ப் பொறுத்தல் தலை.",
+          "pronunciation_syllables": "A-kazh-vaa-raith Thaan-gum Ni-lam-po-lath Tham-mai | I-kazh-vaarp Po-ruth-thal Tha-lai",
+          "iso_15919": "akaḻvārait tāṅkum nilampōlat tammai / ikaḻvārp poṟuttal talai.",
+          "recitation_cadence_note": "Grounded, warm, dignified tempo (~86 BPM). Let 'Akazhvaaraith · thaangum · nilampolath · thammai' carry the calm steadiness of the earth, pause briefly after 'thammai', and place clear, noble weight on 'பொறுத்தல் தலை' ('poruththal thalai')."
+        },
+        "kid_friendly_meaning": "Opening Chapter Sixteen on Patience, poet Thiruvalluvar points straight beneath our feet! Even when people dig deep into the ground with shovels or claws, the Earth still holds them up so they never fall. In the very same way, staying calm and patient even when someone speaks unfairly to us is the crown of good character.",
+        "memorable_closing_line": "Steady as the ground beneath our feet, true greatness holds firm even when words dig deep."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm tactile cut-away diorama 2.5D/3D storybook animation showing both sunlit wildflower meadow above and cozy root-woven soil burrow below.",
+          "color_palette": [
+            "#8D5B4C (Rich Terracotta Loam)",
+            "#52B788 (Clover Meadow Green)",
+            "#F4A261 (Sunlit Amber Root)",
+            "#FFD166 (Golden Scroll Ochre)",
+            "#E0FBFC (Cool Dewdrop Sky)"
+          ],
+          "character_design": "Diggs the gopher: scruffy cinnamon fur, oversized digging paws, smudge of soil on his nose, expressive ears that droop when humbled. Fiery red click-beetle perched on a clover leaf above; personified gentle warmth of Meadow Hill shown via glowing golden root-arches.",
+          "motion_graphics_and_icons": "Split-level underground cross-section zoom, glowing golden root-arch reinforcement lines, shimmering dewdrop trail, and radiant Olai Chuvadi palm-leaf scroll sprouting gently from living meadow grass."
+        },
+        "audio_direction": {
+          "bgm": "Starts with quirky bassoon and muted percussive woodblocks (100 BPM) for Diggs's frantic digging; warms at 0:11 into rich cello and acoustic harp representing the steady Earth; transitions at 0:24 into classical Tamil veena and mridangam soft pulse; finishes with an uplifting pastoral strings swell at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rhythmic dirt-scratching 'scritch-thump!' + pebble tumble"
+            },
+            {
+              "time": "0:06",
+              "cue": "Feisty beetle wing-click + tiny grumpy gopher huff"
+            },
+            {
+              "time": "0:12",
+              "cue": "Warm resonant low earth-hum as roots weave tightly overhead"
+            },
+            {
+              "time": "0:16",
+              "cue": "Single crystalline dewdrop 'plink!' landing on dusty whiskers"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle meadow breeze rustle + warm acoustic guitar harmonic"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Rounded bold kid-friendly font with deep earth-brown outline, cream-white fill, and '#52B788' / '#FFD166' meadow-to-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Dynamic cut-away cross-section of a sunny green hill: underground, Diggs the gopher furiously kicks dirt clods backward while scowling up at his tunnel roof.",
+            "graphics_and_overlays": "Playful dirt-puff comic bursts: 'SCRATCH! THUMP! KICK!'",
+            "audio_and_sfx": "Snappy woodblock rhythm + rapid claw-digging 'scritch-thump!'",
+            "on_screen_caption_en": "Scratch-thump-kick! Diggs grumbled at the dirt holding up his roof! 🐾"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Diggs mutters irritably as pebbles bounce off his tail; up in the grass above, a tiny red beetle waves his antennae indignantly toward the shaking burrow below.",
+            "graphics_and_overlays": "Speech-icon bubbles: Diggs ('Clumsy soil!') vs. Beetle ('Drop a clod on him!')",
+            "audio_and_sfx": "Quirky bassoon grumble + crisp beetle wing-clicks.",
+            "on_screen_caption_en": "'Clumsy soil!' Diggs complained, while a beetle urged the hill to cave in."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Instead of shaking, Meadow Hill glows with calm amber light as fine grass roots interlace like a protective bridge over Diggs's head, and a cool dewdrop lands right on his dusty nose.",
+            "graphics_and_overlays": "Soft golden arch lines tracing the sturdy root ceiling: 'STEADY & SAFE'",
+            "audio_and_sfx": "Deep soothing cello chord + delicate dewdrop 'plink!'",
+            "on_screen_caption_en": "Yet Meadow Hill wove strong roots overhead to keep Diggs safe!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Diggs's ears soften; he looks up in quiet awe at the sturdy earthen arch holding him safe and pats the warm burrow wall gently as golden light rises toward the meadow.",
+            "graphics_and_overlays": "Gentle earth-emblem icon blooming into an unfurling golden scroll.",
+            "audio_and_sfx": "Warm harp arpeggio blending into serene bamboo flute.",
+            "on_screen_caption_en": "The very earth he insulted was patiently holding him up. 🌱"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi palm-leaf scroll unfurls above the wildflower hillock. Each Tamil seer lights up in 4+3 cadence with a bouncing golden leaf-sprout marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + syllable-synced golden leaf marker + transliteration guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை / இகழ்வார்ப் பொறுத்தல் தலை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook montage: on the left, gardeners digging soil that firmly supports their boots; on the right, calm animal friends standing steady and peaceful even when noisy wind gusts blow harsh chatter past them.",
+            "graphics_and_overlays": "Visual comparison badge: 'Earth Supports Diggers = Patience Bears Harsh Words (Supreme Virtue!)'",
+            "audio_and_sfx": "Warm pastoral strings + gentle chime accents.",
+            "on_screen_caption_en": "Like Earth holding up those who dig it, bearing harsh words is supreme virtue!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Diggs pops cheerfully out of his neat burrow entrance beside the friendly red beetle, planting a tiny clover seed in the rich soil before ducking back down in a smooth loop to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #151 · Chapter 16: Patience & Forbearance'",
+            "audio_and_sfx": "Uplifting acoustic-orchestral cadence + soft meadow breeze.",
+            "on_screen_caption_en": "Steady as the ground beneath us, true greatness holds firm when words dig deep. 🌍"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 151,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திருவள்ளுவரின் புகழ்பெற்ற 'அகழ்வாரைத் தாங்கும் நிலம்போல' என்ற உவமையைச் சுரங்கம் தோண்டும் எலியும் பசுமையான மேட்டு நிலமும் கொண்ட உயிரோட்டமான இயற்கை நீதிக்கதையாகக் குழந்தைகளுக்கு எளிமையாகச் சித்தரிக்கிறது.",
+          "hook_0_to_3s": "சரக்-தொப்-படக்! பூமிக்கடியில் வளை தோண்டியபடியே, தன்னைத் தாங்கிப் பிடிக்கும் மண்ணையே திட்டிக்கொண்டிருந்தது சின்ன வளை எலி டிக்ஸ்!",
+          "story": "வெயில் காயும் பசுமையான மேட்டு நிலத்தின் அடியில் வேகமாய்த் தோண்டிய டிக்ஸ், மண் கட்டிகளை எட்டி உதைத்து, 'மோசமான கரடுமுரடு மண்ணே, வழியை விடு!' என்று முணுமுணுத்தது. மேலே புல்லில் அமர்ந்திருந்த சிவப்பு வண்டு, 'ஏ நிலமே, அதன் மூக்கில் ஒரு மண்கட்டியை உதிர்த்து விடு!' என்று கத்தியது. ஆனால் பொறுமையான அந்த நிலமோ கோபப்படவே இல்லை; வளை இடிந்து விழாதபடி புல் வேர்களைக் கூரைபோல் பின்னிப் பாதுகாத்து, குளிர்ந்த பனித்துளியையும் எலியின் மீசையில் சொட்டியது. தன்னைக் காக்கும் மண்ணின் பெருந்தன்மையைக் கண்ட டிக்ஸ் அமைதியாகி, அந்தக் கதகதப்பான மண்ணை அன்போடு தடவிக் கொடுத்தது.",
+          "kural_recitation": {
+            "tamil_text": "அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை\nஇகழ்வார்ப் பொறுத்தல் தலை.",
+            "native_pronunciation_guide": "அகழ்-வாரைத் · தாங்-கும் · நிலம்-போலத் · தம்-மை | இகழ்-வார்ப் · பொறுத்-தல் · தலை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'பொறையுடைமை' அதிகாரத்தின் முதல் குறளிலேயே திருவள்ளுவர் நம் காலடியில் இருக்கும் பூமியைக் காட்டுகிறார்! தன்னைத் தோண்டுபவர்களையும் விழாமல் தாங்கிப் பிடிக்கும் நிலத்தைப் போல, நம்மை இகழ்ந்து கடுமையாகப் பேசுபவர்களையும் பொறுத்துக்கொள்வதே தலைசிறந்த பண்பாகும்.",
+          "closing_line": "நம்மைத் தாங்கும் பூமியைப் போல், சுடுசொற்கள் விழுந்தாலும் கலங்காமல் நிற்பதே உயர்ந்த பெருமை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சரக்-தொப்! தன்னைத் தாங்கும் மண்ணையே திட்டியது வளை எலி டிக்ஸ்! 🐾"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'மோசமான மண்!' என்று எலி திட்ட, வண்டோ மண்ணை இடியச் சொன்னது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆனால் மேட்டு நிலம் வேர்களைப் பின்னி எலியைப் பத்திரமாய்க் காத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தான் திட்டிய மண்ணே தன்னை விழாமல் தாங்குவதை எலி உணர்ந்தது. 🌱"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை / இகழ்வார்ப் பொறுத்தல் தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தோண்டுவோரைத் தாங்கும் நிலம்போல் இகழ்வாரைப் பொறுப்பதே தலையாய அறம்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பூமியைப் போல் சுடுசொற்களையும் பொறுத்து நிற்பதே உயர்ந்த பெருமை. 🌍"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 151,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's famous earth-and-digger simile ('akazhvaarai thaangum nilam pola') alive as an underground animal fable with a grumbling gopher and a root-woven meadow hill, making forbearance concrete and memorable for ages 5–12.",
+          "hook_0_to_3s": "Scratch-thump-kick! Down in the dark, Diggs the gopher grumbled at the very dirt holding up his roof.",
+          "story": "Tunneling fast beneath sunlit Meadow Hill, prickly gopher Diggs kicked loose clods and muttered, 'Stiff, clumsy soil, get out of my way!' Up on a clover stem, a fiery red beetle clicked his wings: 'Hey Hill, drop a clod on his snout!' Yet broad Meadow Hill stayed calm, weaving sturdy grass roots overhead so Diggs's ceiling wouldn't cave in and letting cool dew trickle down to his dusty whiskers. Blinking up at the safe, steady arch above him, Diggs went quiet and gently patted the warm earth he had just insulted.",
+          "kural_recitation": {
+            "tamil_text": "அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை\nஇகழ்வார்ப் பொறுத்தல் தலை.",
+            "native_pronunciation_guide": "UH-kazh-vaa-raith THAAN-gum NI-lam-po-lath THUM-mai / EE-kazh-vaarp PO-ruth-thal THUH-lai"
+          },
+          "meaning": "Opening Chapter Sixteen on Patience, poet Thiruvalluvar points straight beneath our feet! Even when people dig deep into the ground with shovels or claws, the Earth still holds them up so they never fall. In the very same way, staying calm and patient even when someone speaks unfairly to us is the crown of good character.",
+          "closing_line": "Steady as the ground beneath our feet, true greatness holds firm even when words dig deep.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Scratch-thump-kick! Diggs grumbled at the dirt holding up his roof! 🐾"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'Clumsy soil!' Diggs complained, while a beetle urged the hill to cave in."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Yet Meadow Hill wove strong roots overhead to keep Diggs safe!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The very earth he insulted was patiently holding him up. 🌱"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை / இகழ்வார்ப் பொறுத்தல் தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Like Earth holding up those who dig it, bearing harsh words is supreme virtue!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Steady as the ground beneath us, true greatness holds firm when words dig deep. 🌍"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 152,
+      "chapter_number": 16,
+      "chapter_name_tamil": "பொறையுடைமை",
+      "chapter_name_english": "The Possession of Patience, Forbearance",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Grudge Notebook That Turned Into a Paper Glider",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Always forgive when someone crosses the line and wrongs you, even if you could get even; better still than forgiving is forgetting the wrong altogether without keeping score.",
+      "master_script": {
+        "hook_0_to_3s": "\"I totally forgave you yesterday, Kavin, which is why it's written on page four of my notebook!\"",
+        "story": "Up on their breezy rooftop terrace, ten-year-old twins Nila and Kavin were taping cardboard-box racers. Yesterday, Kavin had carelessly sat on Nila's painted flag and joked that it looked crooked. Now Nila tapped her pocket notepad labeled 'Official Oops List' and announced she would only mention it twice today. Kavin handed over his sturdiest bamboo stick to fix her flag and grinned: 'If my mistake still has its own page number, did it really get evicted?' Nila burst out laughing, tore out page four, folded it into a paper glider, and launched the whole grudge out into the afternoon breeze.",
+        "kural_narration": {
+          "tamil_line1": "பொறுத்தல் இறப்பினை என்றும் அதனை",
+          "tamil_line2": "மறத்தல் அதனினும் நன்று.",
+          "pronunciation_syllables": "Po-ruth-thal I-rap-pi-nai En-drum A-dha-nai | Ma-rath-thal A-dha-ni-num Nan-dru",
+          "iso_15919": "poṟuttal iṟappiṉai eṉṟum ataṉai / maṟattal ataṉiṉum naṉṟu.",
+          "recitation_cadence_note": "Light, clear, uplifting cadence (~92 BPM). Highlight the internal rhyme between 'பொறுத்தல்' ('poruththal' — forgiving) at the start of line 1 and 'மறத்தல்' ('maraththal' — forgetting) at the start of line 2, landing brightly on 'அதனினும் நன்று' ('adhaninum nandru')."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar shares a two-level secret for a happy heart! Level one: whenever someone goes too far and hurts or annoys you, forgive them instead of paying them back. Level two—which is even better—let the memory go completely so it doesn't sit heavy inside your mind!",
+        "memorable_closing_line": "Forgiving puts down the heavy rock, and forgetting lets you skip down the trail hands-free."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp, breezy 2.5D/3D storybook animation set on a sun-drenched South Indian rooftop terrace with colorful cardboard craft supplies, fluttering laundry lines, and open sky.",
+          "color_palette": [
+            "#3A86FF (Rooftop Breeze Azure)",
+            "#FFBE0B (Marigold Cardboard Gold)",
+            "#FB5607 (Painted Racer Coral)",
+            "#8338EC (Notebook Ink Violet)",
+            "#F8F9FA (Paper Glider White)"
+          ],
+          "character_design": "Nila (age 10): braided pigtails with blue ribbons, denim craft apron smudged with poster paint, holding a tiny spiral notepad. Twin brother Kavin (age 10): messy curls, rolled-up plaid shirt sleeves, holding masking tape and a smooth bamboo dowel.",
+          "motion_graphics_and_icons": "Playful 'Level 1: Forgive ➔ Level 2: Forget!' badge meter, scribbled grudge lines lifting off paper like disappearing ink, crisp paper-airplane loop trail morphing into the golden palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Playful acoustic ukulele, finger snaps, and marimba banter groove (106 BPM) during the twins' rooftop exchange; lifts into an airy flute swirl at 0:18 as the paper glider takes flight; settles into serene Tamil veena and bamboo flute at 0:24; closes with a bright, carefree guitar-and-strings finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp spiral-notebook flip + playful pencil tap"
+            },
+            {
+              "time": "0:07",
+              "cue": "Cardboard box thump + masking-tape zip"
+            },
+            {
+              "time": "0:14",
+              "cue": "Crisp paper tear + snappy origami fold creases"
+            },
+            {
+              "time": "0:19",
+              "cue": "Breezy 'whoosh!' as the paper glider catches an updraft"
+            },
+            {
+              "time": "0:24",
+              "cue": "Shimmering wind-chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful cardboard-racer zoom + bright bell ding"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded bold font with deep indigo outline, bright white fill, and '#FFBE0B' / '#3A86FF' sunny-sky karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Ten-year-old Nila stands beside a half-built cardboard race car on the sunny terrace, waving open page four of a tiny pocket notebook while twin brother Kavin scratches his head with a grin.",
+            "graphics_and_overlays": "Hand-drawn notebook pop-up: 'PAGE 4: Officially Forgiven (Do Not Forget!)'",
+            "audio_and_sfx": "Snappy ukulele strum + crisp notebook page flip.",
+            "on_screen_caption_en": "\"I forgave you yesterday—it's right here on page four!\" 📓"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick split-panel flashback of Kavin accidentally squashing Nila's painted paper flag yesterday; back in the present, Kavin offers a sturdy bamboo dowel with a sheepish half-smile.",
+            "graphics_and_overlays": "Doodle arrow pointing to the bent flag, then to Kavin's peace-offering stick.",
+            "audio_and_sfx": "Playful marimba plucks + comic cardboard 'boing!'",
+            "on_screen_caption_en": "Kavin broke Nila's flag yesterday, and Nila was still keeping score."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin chuckles, pointing lightly at the notebook; Nila pauses, catches the comedy of keeping a 'forgiven' scorecard, laughs out loud, and folds page four into a sleek paper glider.",
+            "graphics_and_overlays": "Scribbled grudge text dissolving into sparkles as crisp origami folds crease.",
+            "audio_and_sfx": "Snappy paper-fold foley + bright marimba ascending run.",
+            "on_screen_caption_en": "Keeping a scorecard in a notebook isn't really letting it go!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nila launches the paper glider into the blue sky; riding the breeze, the white glider glows gold and spirals smoothly into the unfurling palm-leaf scroll.",
+            "graphics_and_overlays": "Breezy trail text: 'Forgive = Good · Forget = Even Better!'",
+            "audio_and_sfx": "Airy wind 'whoosh!' + rising bamboo flute melody.",
+            "on_screen_caption_en": "Nila folded the grudge into a glider and let the breeze carry it off! ✈️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll floats against the bright blue terrace sky. Each Tamil seer illuminates in 4+3 meter with a tiny golden paper-glider karaoke pointer.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + rhyming highlight on 'பொறுத்தல்' and 'மறத்தல்'.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying crisp Kural recitation.",
+            "on_screen_caption_en": "பொறுத்தல் இறப்பினை என்றும் அதனை / மறத்தல் அதனினும் நன்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful two-step visual metaphor: first, a kid sets down a heavy gray 'Grudge' stone (Level 1: Forgive); second, the stone poofs into a flock of light butterflies while the kid runs free (Level 2: Forget).",
+            "graphics_and_overlays": "Two-star level meter: '★ Forgive Wrongs Always ➔ ★★ Forget Them Completely!'",
+            "audio_and_sfx": "Warm acoustic guitar and strings + fluttery chime sparkle.",
+            "on_screen_caption_en": "Forgiving a wrong is always good, and forgetting it completely is even better!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Nila and Kavin zoom side-by-side across the terrace in their repaired cardboard racers with a freshly taped flag flying high, looping smoothly back toward Scene 1's rooftop angle.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #152 · Chapter 16: Patience & Forbearance'",
+            "audio_and_sfx": "Joyful ukulele-and-strings finale + cheerful racer 'whoosh!'",
+            "on_screen_caption_en": "Forgiving puts down the rock, and forgetting lets you skip hands-free! 🌤️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 152,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திருவள்ளுவரின் இனிமையான 'பொறுத்தல் – மறத்தல்' என்ற எதுகை நயத்தை, மொட்டை மாடியில் விளையாடும் இரட்டைச் சகோதரர்களின் 'தப்புக் கணக்கு நோட்டு' காகித விமானமாய்ப் பறக்கும் நகைச்சுவை நிகழ்வின் வழி குழந்தைகளுக்கு உணர்த்துகிறது.",
+          "hook_0_to_3s": "\"நேத்தே உன்னை மன்னிச்சுட்டேன் கவின்; அதனாலதான் என் நோட்டுப் புத்தகத்துல நாலாவது பக்கத்துல அதை எழுதி வெச்சிருக்கேன்!\"",
+          "story": "காற்றோட்டமான மொட்டை மாடியில் பத்து வயது இரட்டையர்களான நிலாவும் கவினும் அட்டைப்பெட்டி வண்டி கட்டிக்கொண்டிருந்தார்கள். நேற்று நிலா வரைந்த கொடியின் மேல் கவின் தெரியாமல் உட்கார்ந்து உடைத்ததோடு, 'கொடி கோணலா இருக்கு' என்றும் கேலி செய்திருந்தான். இன்று தன் சின்னக் குறிப்பேட்டைத் தட்டிக் காட்டிய நிலா, 'இன்னிக்கு ரெண்டு தடவை மட்டும்தான் அதை ஞாபகப்படுத்துவேன்!' என்றாள். உடனே கவின் தன் உறுதியான மூங்கில் குச்சியைக் கொடுத்துச் சிரித்தபடியே, 'நோட்டுக்குள்ள பக்கம் போட்டு வெச்சிருந்தா அது நிஜமாவே மன்னிச்சதாகுமா?' என்று கேட்டான். நிலாவுக்குச் சிரிப்பு வந்துவிட்டது; உடனே அந்த நாலாம் பக்கத்தைக் கிழித்துக் காகித விமானமாய் மடித்துக் காற்றில் பறக்க விட்டாள்!",
+          "kural_recitation": {
+            "tamil_text": "பொறுத்தல் இறப்பினை என்றும் அதனை\nமறத்தல் அதனினும் நன்று.",
+            "native_pronunciation_guide": "பொறுத்-த · லிறப்-பினை · என்-று · மத-னை | மறத்-த · லத-னினும் · நன்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மனசு எப்போதும் லேசாக இருக்கத் திருவள்ளுவர் இரண்டு படிகளைச் சொல்கிறார்! மற்றவர்கள் வரம்பு மீறி நமக்குத் தீங்கு செய்தாலும் அதை எப்போதும் பொறுத்து மன்னிப்பது நல்லது; ஆனால் அந்தத் தவறை மனசுக்குள் கணக்கு வைக்காமல் அடியோடு மறந்துவிடுவது பொறுத்தலை விடவும் சிறந்தது!",
+          "closing_line": "மன்னிப்பது பாரத்தைக் கீழே வைக்கும்; மறப்பதோ சிறகு விரித்து உற்சாகமாய் ஓட வைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"நேத்தே மன்னிச்சுட்டேன்; அதான் நாலாம் பக்கத்துல எழுதி வெச்சிருக்கேன்!\" 📓"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கவின் உடைத்த கொடியை இன்னும் நோட்டில் கணக்கு வைத்திருந்தாள் நிலா."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மனசுக்குள் கணக்கு வைத்தால் அது முழுமையாய் மன்னித்ததாகுமா!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அந்தப் பக்கத்தைக் காகித விமானமாக்கிக் காற்றில் பறக்க விட்டாள் நிலா! ✈️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பொறுத்தல் இறப்பினை என்றும் அதனை / மறத்தல் அதனினும் நன்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிறர் தவறைப் பொறுப்பது நல்லது; அதை அடியோடு மறப்பது அதனினும் நன்று!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "மன்னிப்பது பாரத்தை இறக்கும்; மறப்பதோ உற்சாகமாய் ஓட வைக்கும்! 🌤️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 152,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's famous rhyming pair 'poruththal' (forgiving/bearing) and 'maraththal' (forgetting) through lighthearted twin banter over a 'forgiven mistakes notebook' turned paper glider—zero adult lecturing needed.",
+          "hook_0_to_3s": "\"I totally forgave you yesterday, Kavin, which is why it's written on page four of my notebook!\"",
+          "story": "Up on their breezy rooftop terrace, ten-year-old twins Nila and Kavin were taping cardboard-box racers. Yesterday, Kavin had carelessly sat on Nila's painted flag and joked that it looked crooked. Now Nila tapped her pocket notepad labeled 'Official Oops List' and announced she would only mention it twice today. Kavin handed over his sturdiest bamboo stick to fix her flag and grinned: 'If my mistake still has its own page number, did it really get evicted?' Nila burst out laughing, tore out page four, folded it into a paper glider, and launched the whole grudge out into the afternoon breeze.",
+          "kural_recitation": {
+            "tamil_text": "பொறுத்தல் இறப்பினை என்றும் அதனை\nமறத்தல் அதனினும் நன்று.",
+            "native_pronunciation_guide": "PO-ruth-thal EE-rup-pi-nai EN-drum UH-dha-nai / MUH-ruth-thal UH-dha-ni-num NUN-dru"
+          },
+          "meaning": "Poet Thiruvalluvar shares a two-level secret for a happy heart! Level one: whenever someone goes too far and hurts or annoys you, forgive them instead of paying them back. Level two—which is even better—let the memory go completely so it doesn't sit heavy inside your mind!",
+          "closing_line": "Forgiving puts down the heavy rock, and forgetting lets you skip down the trail hands-free.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"I forgave you yesterday—it's right here on page four!\" 📓"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin broke Nila's flag yesterday, and Nila was still keeping score."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Keeping a scorecard in a notebook isn't really letting it go!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Nila folded the grudge into a glider and let the breeze carry it off! ✈️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பொறுத்தல் இறப்பினை என்றும் அதனை / மறத்தல் அதனினும் நன்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Forgiving a wrong is always good, and forgetting it completely is even better!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Forgiving puts down the rock, and forgetting lets you skip hands-free! 🌤️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 153,
+      "chapter_number": 16,
+      "chapter_name_tamil": "பொறையுடைமை",
+      "chapter_name_english": "The Possession of Patience, Forbearance",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Cartwheel Crash That Proved What Real Strength Is!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Just as turning away a hungry guest is the worst kind of poverty, patiently putting up with foolish provocations is the mightiest kind of strength.",
+      "master_script": {
+        "hook_0_to_3s": "Lifting two heavy brass water pots takes muscle, yet the strongest move at the festival didn't use a single bicep.",
+        "story": "Eleven-year-old Roshan could hoist two full brass water pots at the village welcome booth, making sure no weary guest ever left unfed. Suddenly, show-off cousin Boopathi cartwheeled past with his eyes shut—bonking a murukku tin sky-high, tangling himself like a mummy in marigold strings, and loudly blaming Roshan's 'slippery shadow' for tripping him! The whole lane froze, expecting tough Roshan to roar. Instead, Roshan calmly caught the falling murukku tin on his sandal toe, served two hungry travelers warm snacks first, and quietly unwound a marigold from Boopathi's ear. Everybody cheered: Roshan's patience was stronger than his muscles!",
+        "kural_narration": {
+          "tamil_line1": "இன்மையுள் இன்மை விருந்தொரால் வன்மையுள்",
+          "tamil_line2": "வன்மை மடவார்ப் பொறை.",
+          "pronunciation_syllables": "In-mai-yul In-mai Vi-run-dho-raal Van-mai-yul | Van-mai Ma-da-vaarp Po-rai",
+          "iso_15919": "iṉmaiyuḷ iṉmai viruntorāl vaṉmaiyuḷ / vaṉmai maṭavārp poṟai.",
+          "recitation_cadence_note": "Crisp, balanced, energetic cadence (~92 BPM). Emphasize the symmetric parallel contrast: 'இன்மையுள் இன்மை' ('inmaiyul inmai' — poverty of poverties) paired with 'வன்மையுள் வன்மை' ('vanmaiyul vanmai' — might of mights), resolving firmly on 'மடவார்ப் பொறை' ('madavaarp porai')."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar pairs two bold truths side by side! Turning away a guest without sharing hospitality is the poorest way anyone can act, even with a full pantry. And on the flip side, staying calm and patient when someone acts foolishly isn't weakness at all; it is the greatest strength of strengths!",
+        "memorable_closing_line": "Real strength isn't how loud you roar back; it's staying steady when someone acts plain silly."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant, high-energy 2.5D/3D slapstick storybook animation set at a festive South Indian street welcome pandal draped in mango leaves and bright marigold garlands.",
+          "color_palette": [
+            "#FF9F1C (Festival Marigold Orange)",
+            "#2EC4B6 (Pandal Canopy Teal)",
+            "#E71D36 (Festive Pennant Crimson)",
+            "#FFD166 (Polished Brass Pot Gold)",
+            "#3D5A80 (Cool Evening Indigo)"
+          ],
+          "character_design": "Roshan (age 11): sturdy athletic build, cheerful calm eyes, rolled-up festive kurta sleeves, balancing brass kudam pots effortlessly. Cousin Boopathi (age 10): lanky, dramatic expressions, crooked headband, comically wrapped head-to-toe in orange marigold garlands.",
+          "motion_graphics_and_icons": "Comic slow-motion murukku-tin arc trajectory, playful 'MUSCLE METER vs. PATIENCE POWER METER' bar maxing out on Patience, and golden Olai Chuvadi scroll framed by marigold petals."
+        },
+        "audio_direction": {
+          "bgm": "Festive nadaswaram-inspired woodwind and upbeat tavil/dholak rhythm (110 BPM) that hits a comedic slide-whistle pause during Boopathi's cartwheel crash at 0:06; settles into a cool, confident bass-and-marimba groove at 0:12; shifts to classical Tamil veena and mridangam at 0:24; ends with a triumphant festival brass-and-strings fanfare at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Solid metallic 'clang-ring!' of two heavy brass water pots lifted cleanly"
+            },
+            {
+              "time": "0:06",
+              "cue": "Comedic cartwheel 'whoosh-bonk!' + spinning tin rattle + garland rustle"
+            },
+            {
+              "time": "0:12",
+              "cue": "Neat 'ting!' as murukku tin lands upright on Roshan's sandal toe"
+            },
+            {
+              "time": "0:18",
+              "cue": "Cheerful crowd 'ooooh-yay!' + soft comical flower pluck"
+            },
+            {
+              "time": "0:24",
+              "cue": "Auspicious bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful festival drum flourish + bright power-up sparkle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded festival-poster font with deep navy outline, crisp white fill, and '#FF9F1C' / '#2EC4B6' marigold-to-teal karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Eleven-year-old Roshan effortlessly lifts two gleaming brass water pots at a colorful festival welcome booth while hungry travelers arrive with smiles.",
+            "graphics_and_overlays": "Pop-up strength badge: 'BRASS POT LIFT: Strong! · REAL SUPERPOWER: Loading...'",
+            "audio_and_sfx": "Upbeat festive drumbeat + resonant brass pot ring.",
+            "on_screen_caption_en": "Lifting brass pots takes muscle—yet the strongest move used zero biceps! 💪"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Cousin Boopathi cartwheels in with eyes squeezed shut, bumping the table, launching a murukku tin skyward, tangling in marigold garlands, and pointing accusingly at Roshan's shadow on the ground!",
+            "graphics_and_overlays": "Slapstick dotted crash-line + comic bubble: 'Your slippery shadow tripped me!'",
+            "audio_and_sfx": "Zany slide-whistle 'whoosh-bonk!' + tin clatter + crowd gasp-freeze.",
+            "on_screen_caption_en": "Boopathi crashed mid-cartwheel—and blamed Roshan's 'slippery shadow'!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Cool as a cucumber, Roshan catches the falling murukku tin neatly on one raised sandal toe, serves warm banana-leaf snacks to the waiting travelers first, and unloops a marigold string from Boopathi's ear.",
+            "graphics_and_overlays": "Animated 'PATIENCE POWER METER' shooting right past '100% MIGHTY!'",
+            "audio_and_sfx": "Crisp 'ting!' catch + groovy confident marimba beat + relieved laughter.",
+            "on_screen_caption_en": "Roshan stayed cool, welcomed his guests first, and untangled Boopathi!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Sheepish Boopathi helps hold a snack tray while festival lanterns glow gold and swirl upward into the unfurling palm-leaf scroll.",
+            "graphics_and_overlays": "Twin emblem icons: 'Welcome Guests Warmly + Bear Foolishness Calmly = True Might!'",
+            "audio_and_sfx": "Warm crowd cheer fading into graceful bamboo flute.",
+            "on_screen_caption_en": "Welcoming guests is true wealth, and staying patient is super-strength! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls beneath the mango-leaf and marigold archway. Each Tamil seer lights up in 4+3 cadence with a bouncing golden marigold-blossom marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + twin-column highlight on 'இன்மையுள் இன்மை' and 'வன்மையுள் வன்மை'.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இன்மையுள் இன்மை விருந்தொரால் வன்மையுள் / வன்மை மடவார்ப் பொறை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side storybook comparison: on one card, welcoming a guest with food turns a simple home rich; on the second card, a calm kid stands unshaken like a mountain beside a silly whirling cartoon tornado.",
+            "graphics_and_overlays": "Clear visual equation: 'Neglecting Guests = Worst Poverty | Bearing Silly Blame = Greatest Strength!'",
+            "audio_and_sfx": "Uplifting orchestral strings + festive bell chimes.",
+            "on_screen_caption_en": "Turning away guests is the worst poverty; bearing foolishness is the greatest strength!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Roshan hands Boopathi a crunchy murukku with a grin before smoothly hoisting the two gleaming brass water pots again, looping cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #153 · Chapter 16: Patience & Forbearance'",
+            "audio_and_sfx": "Triumphant festival percussion-and-strings cadence + crisp murukku crunch.",
+            "on_screen_caption_en": "Real strength isn't roaring back; it's staying steady when someone acts silly! 🏆"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 153,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திருவிழா வரவேற்புப் பந்தலில் விருந்தோம்பலும், சாமந்தி மாலையில் சிக்கிக்கொண்டு அசட்டுத்தனமாய்ப் பழிபோடும் சிறுவனைப் பொறுமையாய்க் கையாளும் நகைச்சுவைக் காட்சியும் சேர்ந்து, 'பொறுமையே வலிமையுள் பெரிய வலிமை' என்ற வள்ளுவர் கருத்தைக் குழந்தைகளுக்குக் கொண்டாட்டமாய் விளக்குகிறது.",
+          "hook_0_to_3s": "நிறைகுடம் தண்ணீரைத் தூக்குவதற்குப் புஜபலம் போதும்; ஆனால் திருவிழாவில் தெரிந்த மாபெரும் பலத்திற்குத் தசைபலமே தேவைப்படவில்லை!",
+          "story": "பதினொரு வயது ரோஷன் திருவிழா வரவேற்புப் பந்தலில் இரண்டு கனமான பித்தளைக் குடங்களை அநாயாசமாய்த் தூக்கி வைத்து, வந்த விருந்தினர் யாருமே பசியோடு திரும்பாதபடி உபசரித்தான். அப்போது வீரதீரமாய்க் கண்ணை மூடிக்கொண்டு பல்டி அடித்து வந்த உறவுக்காரப் பையன் பூபதி, முறுக்குத் தட்டை வானத்தில் தட்டிவிட்டு, சாமந்தி மாலைகளுக்குள் சுற்றிக்கொண்டு விழுந்தான்; விழுந்ததும் போதாதென்று, 'ரோஷனோட வழுக்கும் நிழல்தான் என் காலை இடறிவிட்டது!' என்று கத்தினான்! ரோஷன் கோபத்தில் கத்துவான் என்று எல்லோரும் நினைக்க, அவனோ கீழே விழுந்த முறுக்கு டப்பாவைத் தன் காலால் லாவகமாய்த் தாங்கிப் பிடித்து, முதலில் விருந்தினருக்குப் பலகாரம் பரிமாறிவிட்டு, பூபதியின் காதில் சிக்கிய பூமாலையை அமைதியாய் அவிழ்த்து விட்டான். தசைபலத்தை விட ரோஷனின் பொறுமையே பெரிய பலம் என்று தெருவே கைதட்டியது!",
+          "kural_recitation": {
+            "tamil_text": "இன்மையுள் இன்மை விருந்தொரால் வன்மையுள்\nவன்மை மடவார்ப் பொறை.",
+            "native_pronunciation_guide": "இன்-மையு · ளின்-மை · விருந்-தொரால் · வன்-மையுள் | வன்-மை · மட-வார்ப் · பொறை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "திருவள்ளுவர் இரண்டு அழகான உண்மைகளை ஒப்பிட்டுக் காட்டுகிறார்! வீடு தேடி வந்த விருந்தினரை உபசரிக்காமல் திருப்பி அனுப்புவது வறுமையிலும் கொடிய வறுமை; அதேபோல, விவரம் புரியாமல் வம்பு செய்பவர்களைக் கோபப்படாமல் பொறுத்துக்கொள்வது பலவீனம் அல்ல, அதுவே வலிமையிலும் மிகப் பெரிய வலிமை!",
+          "closing_line": "பதிலுக்குக் கத்துவது பலம் அல்ல; அசட்டு வம்புக்கும் அசராமல் நிற்பதே நிஜமான வலிமை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "குடம் தூக்கப் புஜபலம் போதும்; ஆனால் நிஜமான பலம் வேறொன்று! 💪"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கண்ணை மூடிப் பல்டி அடித்து விழுந்த பூபதி, ரோஷனின் நிழல் மேல் பழி போட்டான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ரோஷன் கோபப்படாமல் விருந்தினரை உபசரித்து, பூபதியின் மாலையையும் அவிழ்த்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "விருந்தோம்பலே சிறந்த செல்வம்; பொறுமையே மாபெரும் வலிமை! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்மையுள் இன்மை விருந்தொரால் வன்மையுள் / வன்மை மடவார்ப் பொறை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "விருந்தினரைப் போற்றாததே வறுமை; அறியாதார் பிழையைப் பொறுப்பதே பேராற்றல்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பதிலுக்குக் கத்துவதல்ல பலம்; அசராமல் பொறுப்பதே நிஜமான வலிமை! 🏆"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 153,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Honors both halves of Thiruvalluvar's classic parallel analogy—Tamil 'virundhombal' (welcoming guests) and bearing with foolish provocations ('madavaarp porai')—through a lively festival slapstick mishap showing kids that patience is mighty strength, never weakness.",
+          "hook_0_to_3s": "Lifting two heavy brass water pots takes muscle, yet the strongest move at the festival didn't use a single bicep.",
+          "story": "Eleven-year-old Roshan could hoist two full brass water pots at the village welcome booth, making sure no weary guest ever left unfed. Suddenly, show-off cousin Boopathi cartwheeled past with his eyes shut—bonking a murukku tin sky-high, tangling himself like a mummy in marigold strings, and loudly blaming Roshan's 'slippery shadow' for tripping him! The whole lane froze, expecting tough Roshan to roar. Instead, Roshan calmly caught the falling murukku tin on his sandal toe, served two hungry travelers warm snacks first, and quietly unwound a marigold from Boopathi's ear. Everybody cheered: Roshan's patience was stronger than his muscles!",
+          "kural_recitation": {
+            "tamil_text": "இன்மையுள் இன்மை விருந்தொரால் வன்மையுள்\nவன்மை மடவார்ப் பொறை.",
+            "native_pronunciation_guide": "IN-mai-yul IN-mai VI-run-dho-raal VUN-mai-yul / VUN-mai MUH-da-vaarp PO-rai"
+          },
+          "meaning": "Poet Thiruvalluvar pairs two bold truths side by side! Turning away a guest without sharing hospitality is the poorest way anyone can act, even with a full pantry. And on the flip side, staying calm and patient when someone acts foolishly isn't weakness at all; it is the greatest strength of strengths!",
+          "closing_line": "Real strength isn't how loud you roar back; it's staying steady when someone acts plain silly.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Lifting brass pots takes muscle—yet the strongest move used zero biceps! 💪"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Boopathi crashed mid-cartwheel—and blamed Roshan's 'slippery shadow'!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Roshan stayed cool, welcomed his guests first, and untangled Boopathi!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Welcoming guests is true wealth, and staying patient is super-strength! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்மையுள் இன்மை விருந்தொரால் வன்மையுள் / வன்மை மடவார்ப் பொறை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Turning away guests is the worst poverty; bearing foolishness is the greatest strength!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Real strength isn't roaring back; it's staying steady when someone acts silly! 🏆"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 154,
+      "chapter_number": 16,
+      "chapter_name_tamil": "பொறையுடைமை",
+      "chapter_name_english": "The Possession of Patience, Forbearance",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Brimming Clay Pitcher at the Morning Market",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "If we want our fullness of character, honor, and inner dignity never to slip away, we must carefully cherish and practice patience every day.",
+      "master_script": {
+        "hook_0_to_3s": "In the bustle of the morning clay-pot market, a brimming water pitcher only keeps its fullness if its rim holds steady when bumped.",
+        "story": "Nine-year-old Meera sat beside her potter aunt Shenbagam behind rows of smooth red clay pitchers and tiny oil lamps. Every vendor on the lane admired Aunt Shenbagam's calm dignity. Then a hurried shopper elbowed the stall, chipped a small clay lamp, and grumbled loudly that the aisle was too tight! Meera clenched her fists, sure her aunt would snap back. Instead, Shenbagam drew one quiet breath, set the chipped lamp gently aside, and spoke with calm steadiness until the shopper paused, lowered his voice, and apologized. Watching water settle unbroken inside a thick-rimmed clay pitcher on the table, Meera saw how patience keeps good character full.",
+        "kural_narration": {
+          "tamil_line1": "நிறையுடைமை நீங்காமை வேண்டின் பொறையுடைமை",
+          "tamil_line2": "போற்றி யொழுகப் படும்.",
+          "pronunciation_syllables": "Ni-rai-yu-dai-mai Neen-gaa-mai Ven-din Po-rai-yu-dai-mai | Pot-ri Yo-zhu-kap Pa-dum",
+          "iso_15919": "niṟaiyuṭaimai nīṅkāmai vēṇṭiṉ poṟaiyuṭaimai / pōṟṟi yoḻukap paṭum.",
+          "recitation_cadence_note": "Poised, contemplative, resonant cadence (~84 BPM). Bring out the musical chime between 'நிறையுடைமை' ('niraiyudaimai' — fullness of noble character) and 'பொறையுடைமை' ('poraiyudaimai' — possession of patience), finishing with gentle authority on 'போற்றி யொழுகப் படும்'."
+        },
+        "kid_friendly_meaning": "In Tamil, 'Niraiyudaimai' means fullness of noble character—being steady, honorable, and complete inside. Poet Thiruvalluvar explains that even great character spills away the moment we lose our temper; so if we want our goodness and honor to stay with us always, we must guard and practice patience every single day.",
+        "memorable_closing_line": "Patience is the sturdy rim that keeps your best character full to the brim."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Serene, atmospheric 2.5D/3D painterly storybook animation evoking a misty morning South Indian potter's market stall with warm terracotta textures, woven reed mats, and clear water reflections.",
+          "color_palette": [
+            "#C85A32 (Kiln-Fired Terracotta)",
+            "#457B9D (Calm Pitcher Water Blue)",
+            "#E9C46A (Morning Market Sunlight)",
+            "#2A9D8F (Woven Banana-Fiber Sage)",
+            "#FAF3E0 (Soft Clay-Slip Cream)"
+          ],
+          "character_design": "Meera (age 9): observant dark eyes, neat single braid with a terracotta bead, olive-green cotton tunic, sitting on a low wooden stool. Aunt Shenbagam: poised village potter in a rust-bordered handloom sari with clay-dusted fingers and composed, steady posture.",
+          "motion_graphics_and_icons": "Close-up concentric water ripples calming inside a clay pot rim, glowing twin Tamil word-pair badges ('நிறையுடைமை = Fullness of Character' guarded by 'பொறையுடைமை = Patience'), and golden palm-leaf scroll rising over shimmering water."
+        },
+        "audio_direction": {
+          "bgm": "Gentle morning acoustic guitar, soft tabla pulse, and ambient market murmur (88 BPM); briefly tenses with a muted string tremolo at the bumped table at 0:08, then relaxes into warm bansuri flute and harp harmonics at 0:13; transitions to classical Tamil veena at 0:24; resolves with peaceful warm strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft clay-pot resonance tap + gentle water ripple shimmer"
+            },
+            {
+              "time": "0:07",
+              "cue": "Wooden table jostle + tiny terracotta 'clink-chip!'"
+            },
+            {
+              "time": "0:13",
+              "cue": "Calm, steady exhale + water surface settling to glass stillness"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm resonant ceramic hum + soft bell chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle tanpura drone + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Clear water-drop harmonic + tranquil acoustic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Clean rounded serif-sans hybrid font with deep slate-blue outline, warm cream fill, and '#E9C46A' / '#457B9D' sunlight-on-water karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro shot of a sunlit terracotta pitcher brimming to the top with crystal-clear water on a bustling market table; even as passersby brush past, its thick clay rim holds every drop inside.",
+            "graphics_and_overlays": "Subtle golden ring around the pot's sturdy rim: 'FULL TO THE BRIM'",
+            "audio_and_sfx": "Warm clay resonance + delicate water shimmer.",
+            "on_screen_caption_en": "A brimming clay pitcher keeps its fullness only when its rim holds steady. 🏺"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nine-year-old Meera watches quietly beside Potter Aunt Shenbagam as an impatient shopper jostles the stall edge, chipping a small clay lamp and waving irritably at the narrow aisle.",
+            "graphics_and_overlays": "Tiny jagged frustration-spark icon above the hurried shopper as Meera tenses.",
+            "audio_and_sfx": "Table thud + sharp terracotta 'clink!' + tense string tremolo.",
+            "on_screen_caption_en": "A hurried shopper chipped a clay lamp and snapped roughly at Aunt Shenbagam!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Aunt Shenbagam takes one slow breath, sets the chipped lamp aside calmly, and answers in an even, respectful voice; disarmed by her poise, the shopper softens and bows his head in apology.",
+            "graphics_and_overlays": "Rippling water circles smoothing out into a mirror-still golden reflection.",
+            "audio_and_sfx": "Soothing bansuri flute phrase + settling water chime.",
+            "on_screen_caption_en": "Shenbagam stayed calm and steady until the shopper paused and apologized."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Meera looks at her reflection in the brimming clay pitcher on the stall; the mirror-like water gleams gold and lifts smoothly into the unfurling palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing shield-rim label: 'Patience Protects Fullness of Character!'",
+            "audio_and_sfx": "Gentle harp arpeggio leading into tanpura drone.",
+            "on_screen_caption_en": "Meera saw how patience keeps a person's good character unbroken. ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls above the quiet rows of sunlit terracotta pots. Each Tamil seer glows in 4+3 cadence with a golden clay-lamp flame marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + paired highlight on 'நிறையுடைமை' and 'பொறையுடைமை'.",
+            "audio_and_sfx": "Classical Tamil veena and soft tabla accompanying poised Kural recitation.",
+            "on_screen_caption_en": "நிறையுடைமை நீங்காமை வேண்டின் பொறையுடைமை / போற்றி யொழுகப் படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Visual contrast diagram: a cracked, impatient pot spills its glowing golden water when bumped, whereas a pot reinforced with a golden 'Patience' rim stays radiant and full through every wobble.",
+            "graphics_and_overlays": "Icon guide: 'Want Noble Character Always? ➔ Guard & Practice Patience Daily!'",
+            "audio_and_sfx": "Warm chamber strings + crystalline chime accents.",
+            "on_screen_caption_en": "To keep noble character from ever leaving you, cherish and practice patience!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Meera carefully places a fresh clay pitcher brimming with clear morning water onto the front of the market table, matching the exact framing of Scene 1 for a seamless loop.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #154 · Chapter 16: Patience & Forbearance'",
+            "audio_and_sfx": "Peaceful acoustic guitar and strings finish + clear water harmonic.",
+            "on_screen_caption_en": "Patience is the sturdy rim that keeps your best character full to the brim. 💧"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 154,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "காலை நேர மண்பாண்டச் சந்தையில் தளும்பாமல் நிற்கும் நிறைகுடத்தைக் காட்சிப் படிமமாகக் கொண்டு, 'நிறையுடைமை' (சான்றாண்மை, குணநிறைவு) நம்மை விட்டு நீங்காதிருக்கப் 'பொறையுடைமையை' (பொறுமையை) போற்றி வாழ வேண்டும் என்ற வள்ளுவர் கருத்தைக் குழந்தைகளுக்கு இயல்பாய் உணர்த்துகிறது.",
+          "hook_0_to_3s": "பரபரப்பான காலை நேர மண்பாண்டச் சந்தையில், யாராவது இடித்தாலும் தண்ணீர் சிந்தாமல் இருக்க நிறைகுடத்திற்கு உறுதியான விளிம்பு அவசியம்.",
+          "story": "ஒன்பது வயது மீரா தன் அத்தை செண்பகத்துடன் வரிசையாய் அடுக்கிய மண்பானைகளுக்கும் அகல் விளக்குகளுக்கும் பின்னால் அமர்ந்திருந்தாள். செண்பகம் அத்தையின் நிதானமான பண்பை அந்தத் தெருவே மதிக்கும். அப்போது அவசரமாய் வந்த ஒருவர் மேசையை இடித்து ஒரு சின்ன அகல் விளக்கை உடைத்ததோடு, 'வழியே குறுகலா இருக்கு!' என்று எரிச்சலோடு கத்தினார். அத்தை பதிலுக்குக் கோபப்படுவார் என்று மீரா கைகளை இறுக்கினாள். ஆனால் செண்பகமோ ஆழமாய் மூச்சிழுத்து, உடைந்த விளக்கை ஓரமாய் வைத்துவிட்டு அமைதியான குரலில் பேச, வந்தவரே வெட்கப்பட்டு மன்னிப்புக் கேட்டார். மேசையில் இருந்த மண்பானைக்குள் தண்ணீர் தளும்பாமல் தெளிவாய் நிற்பதைப் பார்த்த மீராவுக்கு, பொறுமையே நிறைவான குணத்தைக் காக்கும் விளிம்பு என்று புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "நிறையுடைமை நீங்காமை வேண்டின் பொறையுடைமை\nபோற்றி யொழுகப் படும்.",
+            "native_pronunciation_guide": "நிறை-யுடைமை · நீங்-காமை · வேண்-டின் · பொறை-யுடைமை | போற்-றி · யொழு-கப் · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'நிறையுடைமை' என்றால் சான்றாண்மை—அதாவது நற்குணங்கள் நிரம்பிய உயர்ந்த பண்பு! கோபத்தில் நிதானம் இழந்தால் அந்த நிறைவான குணம் சிந்திப் போய்விடும்; எனவே நற்குணமும் பெருமையும் நம்மை விட்டு எப்போதும் விலகாமல் இருக்க வேண்டுமானால், பொறுமையைப் போற்றிப் பாதுகாத்து வாழ வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நற்குணம் என்னும் நிறைகுடம் சிந்தாமல் காக்கும் உறுதியான விளிம்பே பொறுமை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "உறுதியான விளிம்பு இருந்தால்தான் நிறைகுடம் இடித்தாலும் சிந்தாது. 🏺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அவசரமாய் வந்த ஒருவர் அகல் விளக்கை உடைத்துவிட்டுக் கோபமாய்க் கத்தினார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "செண்பகம் அத்தை நிதானமாய்ப் பேசவும், அவரே அமைதியாகி மன்னிப்புக் கேட்டார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பொறுமையே ஒருவரின் நிறைவான பண்பைக் காக்கும் என்று உணர்ந்தாள் மீரா. ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நிறையுடைமை நீங்காமை வேண்டின் பொறையுடைமை / போற்றி யொழுகப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சான்றாண்மை நம்மை விட்டு நீங்காதிருக்கப் பொறுமையைப் போற்றி வாழ வேண்டும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நற்குணம் என்னும் நிறைகுடம் சிந்தாமல் காக்கும் விளிம்பே பொறுமை. 💧"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 154,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates the classical Tamil pairing of 'niraiyudaimai' (fullness of noble character/integrity) and 'poraiyudaimai' (forbearance) through the everyday visual metaphor of a brimming terracotta water pitcher whose sturdy rim keeps its fullness from spilling when bumped.",
+          "hook_0_to_3s": "In the bustle of the morning clay-pot market, a brimming water pitcher only keeps its fullness if its rim holds steady when bumped.",
+          "story": "Nine-year-old Meera sat beside her potter aunt Shenbagam behind rows of smooth red clay pitchers and tiny oil lamps. Every vendor on the lane admired Aunt Shenbagam's calm dignity. Then a hurried shopper elbowed the stall, chipped a small clay lamp, and grumbled loudly that the aisle was too tight! Meera clenched her fists, sure her aunt would snap back. Instead, Shenbagam drew one quiet breath, set the chipped lamp gently aside, and spoke with calm steadiness until the shopper paused, lowered his voice, and apologized. Watching water settle unbroken inside a thick-rimmed clay pitcher on the table, Meera saw how patience keeps good character full.",
+          "kural_recitation": {
+            "tamil_text": "நிறையுடைமை நீங்காமை வேண்டின் பொறையுடைமை\nபோற்றி யொழுகப் படும்.",
+            "native_pronunciation_guide": "NI-rai-yu-dai-mai NEEN-gaa-mai VAYN-din PO-rai-yu-dai-mai / POT-ri YO-zhu-kup PUH-dum"
+          },
+          "meaning": "In Tamil, 'Niraiyudaimai' means fullness of noble character—being steady, honorable, and complete inside. Poet Thiruvalluvar explains that even great character spills away the moment we lose our temper; so if we want our goodness and honor to stay with us always, we must guard and practice patience every single day.",
+          "closing_line": "Patience is the sturdy rim that keeps your best character full to the brim.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A brimming clay pitcher keeps its fullness only when its rim holds steady. 🏺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A hurried shopper chipped a clay lamp and snapped roughly at Aunt Shenbagam!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Shenbagam stayed calm and steady until the shopper paused and apologized."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Meera saw how patience keeps a person's good character unbroken. ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நிறையுடைமை நீங்காமை வேண்டின் பொறையுடைமை / போற்றி யொழுகப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "To keep noble character from ever leaving you, cherish and practice patience!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Patience is the sturdy rim that keeps your best character full to the brim. 💧"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 155,
+      "chapter_number": 16,
+      "chapter_name_tamil": "பொறையுடைமை",
+      "chapter_name_english": "The Possession of Patience, Forbearance",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Mystery of the Weightless Gold in Thanjavur",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Wise people think nothing of someone who strikes back in revenge, yet they cherish and guard in their hearts like carefully wrapped gold those who forgive and forbear.",
+      "master_script": {
+        "hook_0_to_3s": "What kind of gold weighs zero grams on a jeweler's scale, yet stays wrapped inside the safest velvet pouch in town?",
+        "story": "In old Thanjavur's goldsmith lane, Master Artisan Muthu challenged twelve-year-old apprentice Arul to solve that riddle before sunset. Out by the river steps, a rattling bullock cart splashed mud onto two passing weavers. The first weaver chased the cart flinging mud right back until elders shook their heads and walked past both of them. The second weaver quietly rinsed his hem and steadied the startled bullock. Back at the workshop, Muthu untied the crimson velvet pouch to reveal an heirloom palm-leaf roll naming that gentle weaver's family—remembered for generations because wise hearts treasure patient people like pure wrapped gold.",
+        "kural_narration": {
+          "tamil_line1": "ஒறுத்தாரை ஒன்றாக வையாரே வைப்பர்",
+          "tamil_line2": "பொறுத்தாரைப் பொன்போற் பொதிந்து.",
+          "pronunciation_syllables": "O-ruth-thaa-rai On-draa-ka Vai-yaa-re Vaip-par | Po-ruth-thaa-raip Pon-por Po-dhin-dhu",
+          "iso_15919": "oṟuttārai oṉṟāka vaiyārē vaippar / poṟuttāraip poṉpōṟ potintu.",
+          "recitation_cadence_note": "Regal, musical, jewel-clear cadence (~88 BPM). Bring out the rich Tamil alliteration (monai) and rhyme (edhugai): 'ஒறுத்தாரை ஒன்றாக' ('oruththaarai ondraaka') contrasted against 'பொறுத்தாரைப் பொன்போற் பொதிந்து' ('poruththaaraip ponpor podhindhu'), letting the final three 'பொ-' words gleam like polished gold."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar contrasts two choices when someone wrongs us! When a person rushes to get revenge, wise people don't admire them at all, because striking back only copies the wrongdoer. Yet when someone chooses calm patience instead of payback, the world treasures their name in its heart like pure gold wrapped in soft cloth!",
+        "memorable_closing_line": "Getting even fades like mud in the street, while quiet patience is treasured like pure gold in every wise heart."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich heritage folktale 2.5D/3D storybook animation set in a lamp-lit Chola-era Thanjavur goldsmith workshop opening onto a sunlit stone river ghat.",
+          "color_palette": [
+            "#FFD700 (24-Karat Burnished Gold)",
+            "#800F2F (Velvet Pouch Crimson)",
+            "#5C4033 (Carved Cedar Chest)",
+            "#48CAE4 (Cauvery River Shimmer)",
+            "#FFF8E7 (Heirloom Palm-Leaf Ivory)"
+          ],
+          "character_design": "Arul (age 12): curious bright eyes, neat topknot/cropped curls, apprentice cotton vest with a small brass loupe hung on a cord. Master Goldsmith Muthu: silver-streaked mustache, spectacles perched on his nose, holding delicate brass balance scales and a crimson velvet pouch.",
+          "motion_graphics_and_icons": "Delicate brass balance scale tipping toward glowing heart-gold, muddy splash droplets fading gray vs. crimson-wrapped golden aura around the patient weaver, and ornate golden Olai Chuvadi scroll emerging right from the velvet pouch."
+        },
+        "audio_direction": {
+          "bgm": "Intriguing plucked gottuvadyam/veena and soft bell-chime mystery motif (94 BPM) inside the workshop; shifts briskly with wooden cart wheels and percussive beats at 0:06; blossoms into warm classical flute and strings at 0:14; flows seamlessly into traditional Tamil veena and mridangam at 0:24; concludes with a noble golden heritage orchestral finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Delicate brass jeweler's scale 'ting!' + soft velvet ribbon rustle"
+            },
+            {
+              "time": "0:07",
+              "cue": "Rattling wooden cart wheel + comical mud-puddle 'splat!'"
+            },
+            {
+              "time": "0:13",
+              "cue": "Gentle river-water rinse splash + calm ox bell chime"
+            },
+            {
+              "time": "0:19",
+              "cue": "Cedar chest latch click + warm golden shimmer swell"
+            },
+            {
+              "time": "0:24",
+              "cue": "Pure temple-gold chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Resonant brass scale chime + uplifting heritage strings"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Crisp storybook bold font with deep burgundy-brown outline, ivory-white fill, and '#FFD700' / '#48CAE4' burnished-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Inside an old Thanjavur goldsmith shop, twelve-year-old apprentice Arul peers closely at a crimson velvet pouch resting on brass balance scales that read zero grams while glowing faintly from within.",
+            "graphics_and_overlays": "Floating riddle tag: '0 GRAMS ON THE SCALE... YET PRICELESS GOLD?'",
+            "audio_and_sfx": "Mysterious veena pluck + crystalline brass scale 'ting!'",
+            "on_screen_caption_en": "What kind of gold weighs zero grams yet stays locked in velvet? ⚖️✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Through the workshop archway by the river steps, a rattling bullock cart splashes mud on two weavers; the first weaver angrily flings mud right back while town elders shake their heads and walk away.",
+            "graphics_and_overlays": "Fading gray badge over the mud-fight: 'Angry Payback = Zero Respect'",
+            "audio_and_sfx": "Cart-wheel clatter + mud 'splat!' + low muted woodwind sigh.",
+            "on_screen_caption_en": "When mud splashed two weavers, one threw mud back and lost everyone's respect."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The second weaver calmly rinses his cloth in the river and pats the startled bullock steady; watching elders nod with deep admiration while Master Muthu beckons Arul back to the bench.",
+            "graphics_and_overlays": "Warm golden halo ripple around the calm weaver's kind gesture.",
+            "audio_and_sfx": "Refreshing river splash + gentle ox-bell ring + warm flute melody.",
+            "on_screen_caption_en": "The second weaver stayed calm, rinsed his hem, and steadied the startled ox."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Muthu opens the crimson velvet pouch to reveal an engraved heirloom palm-leaf honor roll bearing that patient weaver's family name, glowing like pure gold as it rises into the Kural scroll.",
+            "graphics_and_overlays": "Shimmering banner: 'Patient Hearts = Treasured Like Wrapped Gold!'",
+            "audio_and_sfx": "Velvet ribbon untie + radiant harp-and-bell shimmer.",
+            "on_screen_caption_en": "Inside the velvet pouch were names of patient souls treasured like pure gold! 🪙"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A regal golden Olai Chuvadi scroll unfurls above the velvet cloth and brass scales. Each Tamil seer illuminates in 4+3 rhythm with a bouncing golden coin-medallion marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + sparkling gold emphasis on 'பொறுத்தாரைப் பொன்போற் பொதிந்து'.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஒறுத்தாரை ஒன்றாக வையாரே வைப்பர் / பொறுத்தாரைப் பொன்போற் பொதிந்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split heritage illustration: on one side, angry payback blows away like dry dust; on the other side, wise elders hold a glowing golden jewel wrapped safely inside soft crimson cloth over their hearts.",
+            "graphics_and_overlays": "Comparison scroll: 'Revenge = Ignored by the Wise | Patience = Wrapped Like Gold in Wise Hearts!'",
+            "audio_and_sfx": "Noble orchestral strings + delicate goldsmith chime.",
+            "on_screen_caption_en": "Revenge wins zero respect, while patient people are prized like wrapped gold!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Arul carefully ties the crimson velvet pouch and sets it back onto the gleaming brass scale where it glows warmly, matching Scene 1's exact composition for a clean loop.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #155 · Chapter 16: Patience & Forbearance'",
+            "audio_and_sfx": "Rich heritage strings-and-flute finale + pure brass scale chime.",
+            "on_screen_caption_en": "Getting even fades like mud, while patience is treasured like pure gold! 💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 155,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தஞ்சாவூர் பொற்கொல்லர் பட்டறையின் 'எடையில்லாத தங்கம்' என்ற புதிர்க்கதை வழியே, பழிக்குப் பழி வாங்குபவரை அறிவுடையோர் மதிக்க மாட்டார்கள்; பொறுத்தவரையோ 'பொன்போற் பொதிந்து' போற்றுவார்கள் என்ற வள்ளுவரின் அழகிய உவமையைக் குழந்தைகளுக்குப் பதிய வைக்கிறது.",
+          "hook_0_to_3s": "தராசில் வைத்தால் ஒரு கிராம் கூட எடை காட்டாது; ஆனால் ஊரிலேயே மிகப் பத்திரமான பட்டுப் பைக்குள் முடிந்து வைக்கப்பட்டிருக்கும் தங்கம் எது தெரியுமா?",
+          "story": "பழங்காலத் தஞ்சாவூர்ப் பொற்கொல்லர் வீதியில், ஆசான் முத்து தன் பன்னிரண்டு வயதுச் சீடன் அருளிடம் இந்தப் புதிரை மாலைக்குள் கண்டுபிடிக்கச் சொன்னார். சற்று நேரத்தில் ஆற்றங்கரைப் படியருகே வேகமாய்ச் சென்ற மாட்டுவண்டி, இரண்டு நெசவாளர்கள் மேல் சேற்றை வாரி இறைத்தது. முதல் நெசவாளர் கோபமாய் வண்டியின் பின்னால் ஓடிப் பதிலுக்குச் சேற்றை வீச, பெரியவர்கள் தலையை அசைத்துக்கொண்டே இருவரையும் கடந்து சென்றார்கள். இரண்டாம் நெசவாளரோ அமைதியாய்க் கரையைக் கழுவிவிட்டு, மிரண்ட காளையையும் தடவிக் கொடுத்தார். பட்டறைக்குத் திரும்பியதும் முத்து அந்தச் சிவப்புப் பட்டுப் பையைப் பிரித்துக் காட்டினார்; உள்ளே இருந்த ஓலையில் அந்தப் பொறுமையான நெசவாளர் குடும்பத்தின் பெயர் தலைமுறை தலைமுறையாய்ப் பொன்போல் போற்றி எழுதப்பட்டிருந்தது!",
+          "kural_recitation": {
+            "tamil_text": "ஒறுத்தாரை ஒன்றாக வையாரே வைப்பர்\nபொறுத்தாரைப் பொன்போற் பொதிந்து.",
+            "native_pronunciation_guide": "ஒறுத்-தாரை · ஒன்-றாக · வை-யாரே · வைப்-பர் | பொறுத்-தாரைப் · பொன்-போற் · பொதிந்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நமக்கு ஒருவர் தீங்கு செய்தால் நடக்கும் இரண்டு வழிகளைத் திருவள்ளுவர் ஒப்பிடுகிறார்! பொறுமை இல்லாமல் பதிலுக்குத் தண்டிக்க ஓடுபவரை அறிவுடைய பெரியோர் ஒரு பொருட்டாகவே மதிக்க மாட்டார்கள்; ஆனால் அந்தத் தீங்கைப் பொறுத்துக்கொள்பவரையோ விலையுயர்ந்த தங்கத்தைத் துணியில் பொதிந்து காப்பது போல் தங்கள் நெஞ்சில் வைத்துப் போற்றுவார்கள்!",
+          "closing_line": "பழிவாங்கும் கோபம் தெருச்சேறு போல் மறையும்; அமைதியான பொறுமையோ சான்றோர் நெஞ்சில் பசும்பொன்னாய் நிலைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தராசில் எடை காட்டாத, பட்டுப் பைக்குள் போற்றப்படும் தங்கம் எது? ⚖️✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "சேறு பட்டதும் பதிலுக்குச் சேற்றை வீசியவரைப் பெரியோர் மதிக்கவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "இரண்டாம் நெசவாளரோ அமைதியாய்க் கரையைக் கழுவி, மிரண்ட காளையையும் தேற்றினார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பட்டுப் பைக்குள் பொறுமையாளர்களின் பெயர்கள் பொன்போல் போற்றப்பட்டிருந்தன! 🪙"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒறுத்தாரை ஒன்றாக வையாரே வைப்பர் / பொறுத்தாரைப் பொன்போற் பொதிந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பழிவாங்குவோரை உலகம் மதியாது; பொறுத்தவரையோ பொன்போல் நெஞ்சில் போற்றும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பழிவாங்கும் கோபம் மறையும்; பொறுமையோ பசும்பொன்னாய் நெஞ்சில் நிலைக்கும்! 💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 155,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Dramatizes Thiruvalluvar's vivid metaphor 'ponpor podhindhu vaippar' (wrapping and treasuring like pure gold in one's heart) through a Chola-town goldsmith apprentice riddle contrasting fleeting payback with enduring respect.",
+          "hook_0_to_3s": "What kind of gold weighs zero grams on a jeweler's scale, yet stays wrapped inside the safest velvet pouch in town?",
+          "story": "In old Thanjavur's goldsmith lane, Master Artisan Muthu challenged twelve-year-old apprentice Arul to solve that riddle before sunset. Out by the river steps, a rattling bullock cart splashed mud onto two passing weavers. The first weaver chased the cart flinging mud right back until elders shook their heads and walked past both of them. The second weaver quietly rinsed his hem and steadied the startled bullock. Back at the workshop, Muthu untied the crimson velvet pouch to reveal an heirloom palm-leaf roll naming that gentle weaver's family—remembered for generations because wise hearts treasure patient people like pure wrapped gold.",
+          "kural_recitation": {
+            "tamil_text": "ஒறுத்தாரை ஒன்றாக வையாரே வைப்பர்\nபொறுத்தாரைப் பொன்போற் பொதிந்து.",
+            "native_pronunciation_guide": "O-ruth-thaa-rai ON-draa-ka VAI-yaa-ray VAIP-par / PO-ruth-thaa-raip PON-por PO-dhin-dhu"
+          },
+          "meaning": "Poet Thiruvalluvar contrasts two choices when someone wrongs us! When a person rushes to get revenge, wise people don't admire them at all, because striking back only copies the wrongdoer. Yet when someone chooses calm patience instead of payback, the world treasures their name in its heart like pure gold wrapped in soft cloth!",
+          "closing_line": "Getting even fades like mud in the street, while quiet patience is treasured like pure gold in every wise heart.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What kind of gold weighs zero grams yet stays locked in velvet? ⚖️✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "When mud splashed two weavers, one threw mud back and lost everyone's respect."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The second weaver stayed calm, rinsed his hem, and steadied the startled ox."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Inside the velvet pouch were names of patient souls treasured like pure gold! 🪙"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒறுத்தாரை ஒன்றாக வையாரே வைப்பர் / பொறுத்தாரைப் பொன்போற் பொதிந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Revenge wins zero respect, while patient people are prized like wrapped gold!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Getting even fades like mud, while patience is treasured like pure gold! 💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 156,
+      "chapter_number": 16,
+      "chapter_name_tamil": "பொறையுடைமை",
+      "chapter_name_english": "The Possession of Patience, Forbearance",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Captain Mango and the Great Picnic Splat!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Getting back at someone who wronged you brings only a fleeting, hollow thrill for a single day, whereas forgiving with patience earns genuine honour that endures.",
+      "master_script": {
+        "hook_0_to_3s": "SPLAT! A runaway spoonful of bright yellow mango chutney catapulted across the school picnic mat and landed smack on Kavin's crisp white shirt!",
+        "story": "Clumsy classmate Mani had tripped over a steel tiffin carrier, launching that golden blotch right across the courtyard! Everyone froze. Mani hid behind a banana leaf, bracing for eleven-year-old Kavin to flick spiced buttermilk right back and kick off a messy food-fight victory laugh. Instead, Kavin squinted at the round yellow stain, picked up two tiny curry-leaf stems to frame it like cool sunglasses, and announced, 'Everyone, meet Captain Mango!' The whole courtyard burst into relieved laughter, Mani handed over napkins, and months later the entire school still cheered the boy who turned a splat into friendship.",
+        "kural_narration": {
+          "tamil_line1": "ஒறுத்தார்க்கு ஒருநாளை இன்பம் பொறுத்தார்க்குப்",
+          "tamil_line2": "பொன்றுந் துணையும் புகழ்.",
+          "pronunciation_syllables": "O-ruth-thaark-ku O-ru-naa-lai In-pam Po-ruth-thaark-kup | Pon-drun Thu-nai-yum Pu-kazh",
+          "iso_15919": "oṟuttārkku orunāḷai iṉpam poṟuttārkkup / poṉṟun tuṇaiyum pukaḻ.",
+          "recitation_cadence_note": "Upbeat yet poised classical cadence (~88 BPM). Contrast 'Oruththaarkku · orunaalai · inpam' with light, fleeting crispness, pause briefly, then let 'poruththaarkkup · pondrun · thunaiyum · pukazh' ring out with warm, enduring resonance."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar compares two choices when someone upsets us: striking back in revenge gives at most a brief, pretend thrill for one day, while patiently forgiving earns lasting respect and good fame for as long as the world remembers!",
+        "memorable_closing_line": "Getting even feels big for a single afternoon, while choosing forgiveness shines for a lifetime."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive 2.5D/3D stylized storybook animation with slapstick comic timing, sun-dappled South Indian school courtyard textures, lush green banana leaves, and warm golden-hour rim lighting.",
+          "color_palette": [
+            "#FFB703 (Mango Chutney Gold)",
+            "#2A9D8F (Banana Leaf Jade)",
+            "#FB8500 (Courtyard Terracotta)",
+            "#1D3557 (School Uniform Navy)",
+            "#FFFDF7 (Crisp Cotton White)"
+          ],
+          "character_design": "Kavin (age 11): cheerful expressive eyes, neat wavy black hair, navy shorts and white cotton school shirt sporting a comical round mango-yellow blotch turned into 'Captain Mango' with curry-leaf sunglasses. Mani (age 11): round spectacles slightly askew, apologetic grin, holding stacked stainless-steel tiffin boxes.",
+          "motion_graphics_and_icons": "Slow-motion comic trajectory dotted-arc for the flying chutney spoon, split-screen thought bubble contrasting a fizzling '1-Day Sparkler' (payback) vs. a glowing 'Everlasting Trophy Star' (patience), and a radiant golden Olai Chuvadi palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with bouncy comic xylophone and tabla slapstick groove (108 BPM); pauses on a comedic record-scratch hush at 0:09; warms into cheerful acoustic guitar and flute laughter at 0:13; transitions to regal Tamil veena and mridangam soft pulse at 0:24; swells into an inspiring brass-and-strings anthem at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Cartoon catapult 'boing-whizz-SPLAT!' + startled crow caw"
+            },
+            {
+              "time": "0:05",
+              "cue": "Clattering stainless-steel tiffin carrier + sudden courtyard hush"
+            },
+            {
+              "time": "0:12",
+              "cue": "Playful 'pop-pop!' as Kavin places curry-leaf sunglasses above the mango blotch"
+            },
+            {
+              "time": "0:16",
+              "cue": "Warm wave of kids' friendly giggles and relieved applause"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Triumphant school-band chime + sparkling badge flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded kid-friendly font with deep navy outline, crisp white text, and '#FFB703' mango-gold active karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Extreme slow-motion arc of a bright yellow dollop of mango chutney flying across a sunny school picnic mat and landing right in the center of Kavin's crisp white shirt!",
+            "graphics_and_overlays": "Comic action burst badge: 'SPLAT!' with dotted flight-path arrow.",
+            "audio_and_sfx": "Whistling projectile whoosh + juicy comic splat.",
+            "on_screen_caption_en": "SPLAT! Mango chutney landed right on Kavin's white shirt! 🥭💥"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Clumsy Mani untangles his foot from a steel tiffin box and peeks nervously behind a giant banana leaf while classmates hold their breath, wondering if Kavin will fling buttermilk back.",
+            "graphics_and_overlays": "Wobbling thought bubble above the mat: 'Food Fight Payback?!'",
+            "audio_and_sfx": "Clinking tiffin tins + suspenseful pizzicato pause.",
+            "on_screen_caption_en": "Mani tripped—and braced for an angry food-fight payback!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin looks down at the round yellow stain, grins, places two curved curry-leaf stems above it like cool shades, and strikes a superhero pose as 'Captain Mango!' while Mani and the class laugh in relief.",
+            "graphics_and_overlays": "Sparkling comic speech banner: 'MEET CAPTAIN MANGO!'",
+            "audio_and_sfx": "Cheery acoustic guitar strum + lively group laughter.",
+            "on_screen_caption_en": "Instead, Kavin turned the stain into funny 'Captain Mango'! 😎"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Mani gratefully shares crispy murukku with Kavin; months later on the school honour board, Kavin's 'Kindness Captain' photo shines brightly and swirls into a golden scroll.",
+            "graphics_and_overlays": "Glowing ribbon: 'Forgiveness = Lasting Respect!'",
+            "audio_and_sfx": "Warm flute melody lifting smoothly toward the scroll.",
+            "on_screen_caption_en": "Months later, the whole school still celebrated his kindness!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi scroll unfurls over the banyan-shaded school courtyard. Each Tamil seer lights up in 4+3 rhythm with a bouncing golden mango-blossom marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden syllable tracker + transliteration bar.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஒறுத்தார்க்கு ஒருநாளை இன்பம் பொறுத்தார்க்குப் / பொன்றுந் துணையும் புகழ்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated split-card visual: on the left, a tiny 'Payback' sparkler fizzles out in a puff of grey smoke as one calendar page flips; on the right, a 'Patience & Forgiveness' lantern glows brighter as seasons and years roll by.",
+            "graphics_and_overlays": "Visual comparison: 'Revenge = 1-Day Fizzle 💨 · Patience = Lifelong Honour 🌟'",
+            "audio_and_sfx": "Soft fizzle pop on left + radiant orchestral swell on right.",
+            "on_screen_caption_en": "Payback fades in a day, while forgiveness earns lifelong praise!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavin and Mani clink crisp murukku rings on the sunny picnic mat wearing matching paper 'Captain Mango' badges, framing cleanly to loop back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #156 · Chapter 16: Patience & Forbearance'.",
+            "audio_and_sfx": "Upbeat symphonic guitar button + bright chime.",
+            "on_screen_caption_en": "Getting even fades fast; choosing forgiveness shines for life! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 156,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளி மதிய உணவு வேளையில் நடக்கும் வேடிக்கையான மாங்காய்த் துவையல் குறும்பு நிகழ்வின் வழியே, பழிவாங்கும் ஒருநாள் பொய்யின்பத்திற்கும் பொறுமையின் அழியாப் புகழுக்கும் உள்ள வேறுபாட்டை குழந்தைகளுக்கு எளிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "பளார்! பள்ளி மதிய உணவுப் பாயின் குறுக்கே பறந்து வந்த மஞ்சள் மாங்காய்த் துவையல், கவின் அணிந்திருந்த பளிச் வெள்ளைச் சட்டையின் நடுவே விழுந்தது!",
+          "story": "கால் தடுக்கி டிபன் பாக்ஸில் இடித்துவிட்ட நண்பன் மணி, வாழை இலைக்குப் பின்னால் பதுங்கிக்கொண்டான். பதினொரு வயது கவின் பதிலுக்கு மோரைத் தெளித்துச் சண்டை போடுவான் என்று எல்லோரும் மூச்சைப் பிடித்துப் பார்த்தார்கள். ஆனால் கவினோ சட்டையில் படிந்த வட்டமான மஞ்சள் கறையை உற்றுப் பார்த்துவிட்டு, இரண்டு சின்னக் கறிவேப்பிலைக் குச்சிகளைக் கண்ணாடி போல அதன் மேல் வைத்து, 'இதோ கேப்டன் மாங்காய்!' என்று சிரித்தான்! வகுப்பே கலகலவெனச் சிரித்து மகிழ்ந்தது; ஆண்டு முழுக்கப் பள்ளியே கவினின் பெருந்தன்மையைப் பாராட்டியது.",
+          "kural_recitation": {
+            "tamil_text": "ஒறுத்தார்க்கு ஒருநாளை இன்பம் பொறுத்தார்க்குப்\nபொன்றுந் துணையும் புகழ்.",
+            "native_pronunciation_guide": "ஒறுத்-தார்க்-கு · ஒரு-நா-ளை · இன்-பம் · பொறுத்-தார்க்-குப் | பொன்-றுந் · துணை-யும் · புகழ் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நமக்குத் தவறு செய்தவரைப் பதிலுக்குத் தண்டித்தால், அந்த ஒரு நாள் மட்டுமே அற்பமான மகிழ்ச்சி கிடைக்கும்; ஆனால் மறந்து மன்னித்துப் பொறுத்துக் கொண்டவர்களுக்கோ உலகம் உள்ளளவும் நிலைத்த புகழ் கிடைக்கும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "பதிலடி தரும் மகிழ்ச்சி ஒரு நாளில் மறையும், மன்னிக்கும் பொறுமையோ வாழ்நாள் முழுதும் ஒளிரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பளார்! கவின் வெள்ளைச் சட்டையில் விழுந்த மாங்காய்த் துவையல்! 🥭💥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கால் தடுக்கிய மணி பதிலடிக்குப் பயந்து பதுங்கினான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கவினோ அந்தக் கறையைக் 'கேப்டன் மாங்காய்' ஆக்கிச் சிரித்தான்! 😎"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஆண்டு முழுதும் பள்ளி கவினின் பொறுமையைப் பாராட்டியது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒறுத்தார்க்கு ஒருநாளை இன்பம் பொறுத்தார்க்குப் / பொன்றுந் துணையும் புகழ்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பழிவாங்கினால் ஒருநாள் இன்பம்; பொறுத்தாலோ அழியாப் புகழ்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பதிலடி ஒரு நாளில் மறையும்; மன்னிக்கும் குணமோ என்றும் ஒளிரும்! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 156,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a lighthearted school-courtyard tiffin mishap (mango chutney on a crisp white shirt) to make Thiruvalluvar's contrast between a fleeting one-day thrill of payback and lifelong honour immediately relatable for ages 5–12.",
+          "hook_0_to_3s": "SPLAT! A runaway spoonful of bright yellow mango chutney catapulted across the school picnic mat and landed smack on Kavin's crisp white shirt!",
+          "story": "Clumsy classmate Mani had tripped over a steel lunchbox, launching that golden blotch right across the courtyard! Everyone froze. Mani hid behind a banana leaf, bracing for eleven-year-old Kavin to flick buttermilk right back and start a messy food fight. Instead, Kavin squinted at the round yellow stain, framed it with two tiny curry-leaf stems like cool sunglasses, and announced, 'Everyone, meet Captain Mango!' The whole courtyard burst into relieved laughter, Mani handed over napkins, and all year long the school cheered the boy who turned a splat into friendship.",
+          "kural_recitation": {
+            "tamil_text": "ஒறுத்தார்க்கு ஒருநாளை இன்பம் பொறுத்தார்க்குப்\nபொன்றுந் துணையும் புகழ்.",
+            "native_pronunciation_guide": "oh-ruth-THAARK-ku oh-ru-NAA-lai IN-pam po-ruth-THAARK-kup / PON-drun thu-NAI-yum PU-kazh"
+          },
+          "meaning": "Thiruvalluvar compares two choices when someone messes up or hurts us: striking back in revenge brings at most a hollow thrill for one single day, while forgiving with patience earns genuine respect and praise that lasts as long as the world remembers!",
+          "closing_line": "Getting even feels big for a single afternoon, while choosing forgiveness shines for a lifetime.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SPLAT! Mango chutney landed right on Kavin's white shirt! 🥭💥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Mani tripped and braced for an angry food-fight payback!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Instead, Kavin turned the stain into funny 'Captain Mango'! 😎"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "All year long, the whole school celebrated his kindness!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒறுத்தார்க்கு ஒருநாளை இன்பம் பொறுத்தார்க்குப் / பொன்றுந் துணையும் புகழ்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Payback fades in one day; forgiveness earns lifelong praise!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Getting even fades fast; choosing forgiveness shines for life! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 157,
+      "chapter_number": 16,
+      "chapter_name_tamil": "பொறையுடைமை",
+      "chapter_name_english": "The Possession of Patience, Forbearance",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Chalk Crease and the Scraped Knee",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even when others treat you unfairly, feeling compassion for the trouble their own unkindness brings upon them—and refusing to do wrong back—is true goodness.",
+      "master_script": {
+        "hook_0_to_3s": "\"Go on, kick his kit bag into the mud puddle so he learns a lesson!\" whispered Ravi across the cricket boundary.",
+        "story": "Moments earlier, sore loser Dev had stomped across ten-year-old Nila's freshly drawn chalk crease to ruin her turn—and immediately slipped on loose gravel, scraping his knee while both captains benched him for breaking the rules. Ravi nudged Nila toward Dev's open cricket bag near the puddle. Nila looked over at Dev sitting alone under the neem tree, wincing at his stinging knee and drooping his head in embarrassment. 'Look how much trouble his own foul move already brought him,' Nila told Ravi quietly. Setting down her bat, she walked over with clean water to rinse the grit off Dev's knee and redrew the chalk line fair and square.",
+        "kural_narration": {
+          "tamil_line1": "திறனல்ல தற்பிறர் செய்யினும் நோநொந்து",
+          "tamil_line2": "அறனல்ல செய்யாமை நன்று.",
+          "pronunciation_syllables": "Thi-ra-nal-la Thar-pi-rar Sey-yi-num No-non-dhu | A-ra-nal-la Sey-yaa-mai Nan-dru",
+          "iso_15919": "tiṟaṉalla taṟpiṟar ceyyiṉum nōnontu / aṟaṉalla ceyyāmai naṉṟu.",
+          "recitation_cadence_note": "Compassionate, steady, and grounded tempo (~86 BPM). Give gentle, empathetic weight to 'நோநொந்து' ('no-nondhu' — grieving with compassion for the wrongdoer's self-inflicted sorrow), then resolve clearly and firmly on 'aranalla · seyyaamai · nandru'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches an extraordinary kind of empathy: even if someone does something unfair or mean to you, feel sorry for the mess and unhappiness their bad choice creates for them, and never copy them by doing anything unfair back!",
+        "memorable_closing_line": "Feel sorry for the tangle an unkind act leaves behind, and keep your own hands gentle and fair."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D/3D storybook animation set on a neighborhood maidan cricket pitch ringed by shady neem trees, sunlit red-earth pitch textures, and crisp white chalk lines.",
+          "color_palette": [
+            "#E76F51 (Maidan Red Clay)",
+            "#2A9D8F (Neem Canopy Teal-Green)",
+            "#E9C46A (Afternoon Sunbeam Gold)",
+            "#264653 (Cricket Jersey Slate)",
+            "#F4F1DE (Chalk Line Cream)"
+          ],
+          "character_design": "Nila (age 10): braided hair tied with teal ribbons, rolled-up jersey sleeves, holding a piece of white chalk and a steel water bottle with calm confidence. Ravi (age 10): energetic wicketkeeper gloves, mischievous whisper pose that softens into respect. Dev (age 10): scuffed knee, dusty shorts, contrite expression beneath a neem tree.",
+          "motion_graphics_and_icons": "Crossed-out mud-splash temptation doodle fading away, warm golden empathy-heart ripple around Nila, fresh glowing chalk-line redraw animation, and radiant golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with tense plucked strings and light tabla taps (98 BPM) during Ravi's whisper; softens at 0:12 into a tender acoustic guitar and solo bansuri flute melody as Nila notices Dev's loneliness; flows into serene veena and tambura drone at 0:24; closes with warm uplifting strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Hushed conspiratorial whisper + distant cricket-ball wooden knock"
+            },
+            {
+              "time": "0:05",
+              "cue": "Gravel skid scuff + umpire whistle chirp"
+            },
+            {
+              "time": "0:13",
+              "cue": "Gentle neem leaves rustling in afternoon breeze"
+            },
+            {
+              "time": "0:18",
+              "cue": "Refreshing splash of clean water from bottle + crisp chalk stroke on earth"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Friendly glove high-five pat + warm harp harmonic"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded bold font with deep slate outline, cream-white fill, and '#E9C46A' warm sun-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up at a neighborhood cricket pitch: Ravi cups a wicketkeeper glove beside his mouth, pointing conspiratorially toward a rival player's open kit bag sitting right beside a mud puddle.",
+            "graphics_and_overlays": "Mischievous dotted arrow pointing from boot to bag to puddle: 'PAYBACK?!'",
+            "audio_and_sfx": "Urgent whisper + tense plucked bass note.",
+            "on_screen_caption_en": "\"Kick his cricket bag into the mud so he learns a lesson!\" 🏏"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick flashback beat: Dev angrily scuffs out Nila's white chalk batting crease, immediately slips on loose pebbles, scrapes his knee, and gets benched under the neem tree looking miserable.",
+            "graphics_and_overlays": "Red referee card icon over scuffed chalk crease.",
+            "audio_and_sfx": "Gravel skid + sharp whistle + subdued sigh.",
+            "on_screen_caption_en": "Dev had ruined Nila's chalk line—and scraped his knee slipping!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Looking at Dev sitting all alone holding his scraped knee in shame, Nila shakes her head gently at Ravi—feeling genuine pity for how miserable Dev's unfair act already made him.",
+            "graphics_and_overlays": "Mud-splash bubble pops and transforms into a warm golden empathy-heart ripple.",
+            "audio_and_sfx": "Soft acoustic guitar + rustling neem leaves.",
+            "on_screen_caption_en": "Nila saw how miserable Dev's own foul temper already made him."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nila walks over with her water bottle to help rinse the grit off Dev's knee, then draws a crisp new chalk crease while Ravi nods with quiet respect.",
+            "graphics_and_overlays": "Glowing chalk line sweeping upward to unfurl the golden scroll.",
+            "audio_and_sfx": "Gentle water pour + crisp chalk-draw swoosh + flute lift.",
+            "on_screen_caption_en": "She helped clean his knee and kept her own actions fair! 🤍"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls above the sunlit neem-bordered cricket ground. Each Tamil seer glows in 4+3 cadence with a bouncing chalk-white and gold star marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing syllable marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft tambura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "திறனல்ல தற்பிறர் செய்யினும் நோநொந்து / அறனல்ல செய்யாமை நன்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook diagram: a dark thorny knot ('Unfair Act') tangles the person who threw it; Nila looks on with a warm compassionate lantern ('Pity Their Trouble') and chooses a clean golden path ('Never Do Wrong Back').",
+            "graphics_and_overlays": "Visual triad: 'Unfairness Hurts the Doer ➔ Feel Compassion ➔ Stay Fair & Kind!'",
+            "audio_and_sfx": "Warm chamber strings + gentle bell accent.",
+            "on_screen_caption_en": "Pity the trouble bad deeds bring—and never do wrong in return!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Dev, wearing a neat bandage, bowls fairly to Nila while Ravi cheers behind the stumps in golden afternoon light, framing smoothly to loop back to the cricket boundary.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #157 · Chapter 16: Patience & Forbearance'.",
+            "audio_and_sfx": "Clean cricket bat tap + uplifting acoustic chord.",
+            "on_screen_caption_en": "Keep your heart compassionate and your own hands gentle and fair! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 157,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் மற்றும் மு. வரதராசனார் உரைகளின்படி 'நோநொந்து' (தீங்கு செய்தவர்க்கு அதனால் வரும் துன்பத்திற்காக இரங்கி வருந்தி) என்ற ஆழமான அறக்கருத்தை, சிறுவர் கிரிக்கெட் மைதான உரையாடல் வழியாக இயல்பாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "\"பேசாம அவன் கிரிக்கெட் பையை அந்தச் சேற்றில் தள்ளிவிடு நிலா, அப்போதான் அவனுக்குப் புத்தி வரும்!\" என்று எல்லைக்கோட்டருகே கிசுகிசுத்தான் ரவி.",
+          "story": "சற்று முன்புதான், தோல்வியைத் தாங்க முடியாத தேவ் பத்து வயது நிலா வரைந்த சுண்ணாம்புக் கோட்டைக் காலால் அழித்தான்; அந்த வேகத்தில் கூழாங்கல்லில் வழுக்கி விழுந்து முழங்கால் சிராய்த்து, ஆட்டத்திலிருந்தும் வெளியேற்றப்பட்டான். வேப்பமரத்தடியில் தனியாக அமர்ந்து வலியிலும் வெட்கத்திலும் தலைகுனிந்திருந்த தேவைப் பார்த்தாள் நிலா. 'அவன் செய்த தவறே அவனுக்கு எவ்வளவு கஷ்டத்தைக் கொடுத்துவிட்டது பார் ரவி' என்று மெதுவாகச் சொன்ன நிலா, தன் தண்ணீர் பாட்டிலை எடுத்துச் சென்று தேவ்வின் காயத்தைக் கழுவிக் கொடுத்துவிட்டு, புதுக்கோட்டை நேர்மையாக வரைந்தாள்.",
+          "kural_recitation": {
+            "tamil_text": "திறனல்ல தற்பிறர் செய்யினும் நோநொந்து\nஅறனல்ல செய்யாமை நன்று.",
+            "native_pronunciation_guide": "திற-னல்ல · தற்-பிறர் · செய்-யினும் · நோ-நொந்து | அற-னல்ல · செய்-யாமை · நன்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறர் நமக்குத் தகுதியற்ற கொடிய செயல்களைச் செய்தாலும், அந்தத் தவறால் அவர்களுக்கு வரப்போகும் துன்பத்தை நினைத்து இரக்கப்பட்டு, பதிலுக்கு நாம் அறமல்லாத எதையும் செய்யாமல் இருப்பதே மிகச் சிறந்த பண்பு என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "தீமை செய்தவர் படும் துயரத்திற்கு இரக்கம் கொள்வோம், நம் கைகளால் என்றும் அறத்தையே செய்வோம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"அவன் கிரிக்கெட் பையைச் சேற்றில் தள்ளிப் பாடம் புகட்டு!\" 🏏"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கோட்டை அழித்த தேவ் வழுக்கி விழுந்து காயம்பட்டு ஒதுங்கினான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அவன் தவறால் அவனே படும் துயரைக் கண்டு நிலா இரங்கினாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பதிலடி தராமல் காயம் கழுவி நேர்மையாக ஆடினாள் நிலா! 🤍"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "திறனல்ல தற்பிறர் செய்யினும் நோநொந்து / அறனல்ல செய்யாமை நன்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தீமை செய்தவர்க்கும் இரங்கி, பதிலுக்குத் தீமை செய்யாதிருப்பதே நன்று!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "மனதில் கருணையும் செயலில் நேர்மையும் என்றும் காப்போம்! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 157,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Parimelazhagar and Mu. Varadarajan's subtle insight on 'நோநொந்து' (grieving out of compassion for the suffering a wrongdoer brings upon themselves) through peer-to-peer neighborhood cricket banter without any adult lecture.",
+          "hook_0_to_3s": "\"Go on, kick his kit bag into the mud puddle so he learns a lesson!\" whispered Ravi across the cricket boundary.",
+          "story": "Moments earlier, sore loser Dev had stomped across ten-year-old Nila's freshly drawn chalk line to ruin her turn—and immediately slipped on loose gravel, scraping his knee while both captains benched him for breaking the rules. Ravi nudged Nila toward Dev's open bag near the mud. Nila looked at Dev sitting alone under the neem tree, wincing at his stinging knee and hanging his head in shame. 'Look how much trouble his own foul move already brought him,' Nila told Ravi quietly. She walked over with clean water to rinse the grit off Dev's knee and redrew the crease fair and square.",
+          "kural_recitation": {
+            "tamil_text": "திறனல்ல தற்பிறர் செய்யினும் நோநொந்து\nஅறனல்ல செய்யாமை நன்று.",
+            "native_pronunciation_guide": "thi-ra-NAL-la thar-PI-rar SEY-yi-num NO-non-dhu / a-ra-NAL-la sey-YAA-mai NAN-dru"
+          },
+          "meaning": "Thiruvalluvar teaches an extraordinary kind of empathy: even when others do something unfair or hurtful to you, feel sorry for the trouble and sorrow their own bad choice brings upon them, and refuse to do anything unfair back!",
+          "closing_line": "Feel sorry for the tangle an unkind act leaves behind, and keep your own hands gentle and fair.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Kick his cricket bag into the mud so he learns a lesson!\" 🏏"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Dev had ruined Nila's chalk line and scraped his knee slipping!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Nila saw how miserable Dev's own foul temper already made him."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "She helped rinse his knee and kept her own actions fair! 🤍"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "திறனல்ல தற்பிறர் செய்யினும் நோநொந்து / அறனல்ல செய்யாமை நன்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Pity the trouble bad deeds bring; never do wrong in return!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Keep your heart kind and your own hands gentle and fair! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 158,
+      "chapter_number": 16,
+      "chapter_name_tamil": "பொறையுடைமை",
+      "chapter_name_english": "The Possession of Patience, Forbearance",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Boastful Wild Boar and the River Tortoise",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "When proud, arrogant behaviour pushes others to wrong you, rise above and conquer them through your own calm dignity and forbearance rather than stooping to their level.",
+      "master_script": {
+        "hook_0_to_3s": "Down by the forest stream, a puffed-up young wild boar decided he owned the entire watering hole.",
+        "story": "Snorting loudly to show off his strength, the boastful boar stomped right into the shallows, kicking muddy water across an old river tortoise's clean mossy shell! Weaver birds chattered from the reeds, waiting to see if the tortoise would snap at the boar's hoof. Instead, the tortoise calmly waited for the swirling mud to settle, rinsed his shell in clear current, and nudged a sweet fallen wood-apple up the slippery bank right to the panting boar's snout. Blinking in quiet shame at such unshakable grace, the proud boar lowered his tusks, backed out of the mud, and let every small creature drink first.",
+        "kural_narration": {
+          "tamil_line1": "மிகுதியான் மிக்கவை செய்தாரைத் தாந்தம்",
+          "tamil_line2": "தகுதியான் வென்று விடல்.",
+          "pronunciation_syllables": "Mi-ku-dhi-yaan Mik-ka-vai Sey-dhaa-raith Thaan-dham | Tha-ku-dhi-yaan Ven-dru Vi-tal",
+          "iso_15919": "mikutiyāṉ mikkavai ceytārait tāntam / takutiyāṉ veṉṟu viṭal.",
+          "recitation_cadence_note": "Regal, poised, and triumphant rhythm (~88 BPM). Bring out the musical rhyme between 'மிகுதியான்' ('mikudhiyaan' — out of arrogance) and 'தகுதியான்' ('thakudhiyaan' — by one's noble dignity), finishing cleanly and decisively on 'vendru vital'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar gives us a secret superpower: if someone acts meanly out of puffed-up pride, never stoop down to fight dirty and lose your own goodness. Instead, win them over completely with your calm, noble patience!",
+        "memorable_closing_line": "Calm dignity wins battles that loud pride can never touch."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush 2.5D/3D illustrated nature-fable animation inspired by classical Panchatantra and South Indian forest streams, featuring sparkling river ripples, swaying bamboo reeds, and dappled emerald sunlight.",
+          "color_palette": [
+            "#2D6A4F (Forest Canopy Emerald)",
+            "#48CAE4 (Clear Stream Aqua)",
+            "#BC6C25 (Riverbank Sienna)",
+            "#DDA15E (Wood-Apple Ochre)",
+            "#FEFAE0 (Sunlit Reed Cream)"
+          ],
+          "character_design": "Old River Tortoise: wise amber eyes, intricately patterned olive-and-gold dome shell, unhurried dignified posture. Young Wild Boar: bristly russet fur, puffed chest and upturned snout at first, softening to drooped ears and humble posture. Supporting weaver birds perched on hanging reed nests.",
+          "motion_graphics_and_icons": "Muddy splash rings settling into crystal-clear concentric gold ripples, floating balance scale showing 'Quiet Dignity (தகுதி)' outweighing 'Loud Pride (மிகுதி)', and a glowing golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with brash bassoon stomps and rattling percussion (102 BPM) for the boastful boar; settles at 0:11 into tranquil harp harmonics, flowing stream ambience, and gentle bamboo flute for the tortoise; rises into majestic Tamil veena at 0:24; finishes with a noble pastoral string cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Haughty boar snort + heavy hoof thud on riverbank"
+            },
+            {
+              "time": "0:05",
+              "cue": "Big muddy water splash + startled weaver-bird chirps"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soothing clear river trickle + gentle pebble roll of wood-apple"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft humbled snort + happy bird trills"
+            },
+            {
+              "time": "0:24",
+              "cue": "Crystalline forest chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Peaceful water-drop chime + warm orchestral button"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold storybook font with deep forest-green outline, warm cream text, and '#48CAE4' / '#DDA15E' aqua-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A chest-puffed young wild boar poses dramatically atop a mossy boulder beside a sparkling forest watering hole, tossing his snout as tiny frogs hop aside.",
+            "graphics_and_overlays": "Playful crown doodle wobbling above the boar: 'KING OF THE STREAM?!'",
+            "audio_and_sfx": "Comedic bassoon puff + boastful snort.",
+            "on_screen_caption_en": "A puffed-up wild boar acted like he owned the whole stream! 🐗"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Showing off, the boar charges into the shallows and splashes muddy water right onto a peaceful river tortoise's shell while weaver birds peep anxiously from overhead reeds.",
+            "graphics_and_overlays": "Mud-splatter icons + bird speech cloud: 'Will Tortoise snap back?!'",
+            "audio_and_sfx": "Heavy splash + lively reed rustle + bird chatter.",
+            "on_screen_caption_en": "He splashed muddy water right onto a calm river tortoise!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Unbothered, the steady tortoise lets clear stream water wash his shell clean, then gently nudges a fragrant fallen wood-apple up the bank right toward the tired, panting boar.",
+            "graphics_and_overlays": "Golden calm-ripples spreading outward from the tortoise's shell.",
+            "audio_and_sfx": "Clear water chime + warm solo bamboo flute.",
+            "on_screen_caption_en": "Calmly, the tortoise washed clean and shared a sweet wood-apple! 🐢"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Humbled by the tortoise's quiet nobility, the boar lowers his tusks, steps out of the mud so the water turns crystal-clear, and bows aside for rabbits and birds to drink.",
+            "graphics_and_overlays": "Wobbling pride-crown dissolves into a glowing golden badge of dignity.",
+            "audio_and_sfx": "Gentle harp arpeggio lifting into the golden scroll.",
+            "on_screen_caption_en": "Humbled by quiet dignity, the proud boar stepped politely aside!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls over the crystal-clear forest stream framed by bamboo arches. Each Tamil seer lights up in 4+3 cadence with a bouncing golden lotus-bud marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing lotus-bud syllable highlight + phonetic line.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "மிகுதியான் மிக்கவை செய்தாரைத் தாந்தம் / தகுதியான் வென்று விடல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook emblem view: stormy puff-clouds of 'Arrogance (மிகுதி)' blow harmlessly past a steady golden mountain of 'Noble Patience (தகுதி)', turning into a peaceful rainbow breeze.",
+            "graphics_and_overlays": "Clean equation: 'Loud Arrogance vs. Calm Forbearance ➔ Noble Dignity Wins!'",
+            "audio_and_sfx": "Uplifting strings + gentle wind-chime shimmer.",
+            "on_screen_caption_en": "Overcome arrogant wrongs through your own calm, noble patience!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The tortoise, boar, and weaver birds share a peaceful drink by the sunlit riverbank boulder, framing back cleanly toward Scene 1's watering hole.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #158 · Chapter 16: Patience & Forbearance'.",
+            "audio_and_sfx": "Warm pastoral string resolution + sparkling stream chime.",
+            "on_screen_caption_en": "Calm dignity wins battles that loud pride can never touch! 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 158,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'மிகுதியான்' (மனச்செருக்கால்) மற்றும் 'தகுதியான்' (பொறுமைப் பண்பால்) என்ற திருவள்ளுவரின் அழகிய சொல் நயத்தை, காட்டு ஓடையின் காட்டுப்பன்றி மற்றும் ஆமை நீதிக்கதை வழியாகக் குழந்தைகளுக்குச் சுவையாக வழங்குகிறது.",
+          "hook_0_to_3s": "காட்டு ஓடைக்கரையில் இருந்த இளம் காட்டுப்பன்றி ஒன்று, அந்த நீர்த்துறை முழுக்கத் தனக்கே சொந்தம் என்று இறுமாப்போடு திரிந்தது.",
+          "story": "தன் பலத்தைக் காட்டுவதற்காக உறுமியபடியே நீரில் குதித்த அந்தப் பன்றி, கரையோரம் அமைதியாக இருந்த முதிய ஆமையின் ஓட்டின் மேல் சேற்று நீரை வாரி இறைத்தது! ஆமை பதிலுக்கு அதன் காலைக் கடிக்குமா என்று தூக்கணாங்குருவிகள் நாணல் புதரிலிருந்து எட்டிப் பார்த்தன. ஆனால் ஆமையோ சேறு அடங்கும் வரை நிதானமாகக் காத்திருந்து, தெளிந்த நீரில் தன் ஓட்டைக் கழுவிவிட்டு, கரையில் விழுந்த இனிய விளாம்பழம் ஒன்றை மூச்சிரைத்து நின்ற பன்றியின் பக்கம் தள்ளியது. அந்தப் பெருந்தன்மையைக் கண்டு வெட்கித் தலைகுனிந்த பன்றி, சேற்றை விட்டு விலகி எல்லாச் சிறு உயிர்களும் நீர் அருந்த வழிவிட்டது.",
+          "kural_recitation": {
+            "tamil_text": "மிகுதியான் மிக்கவை செய்தாரைத் தாந்தம்\nதகுதியான் வென்று விடல்.",
+            "native_pronunciation_guide": "மிகு-தியான் · மிக்-கவை · செய்-தாரைத் · தாந்-தம் | தகு-தியான் · வென்-று · விடல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஆணவத்தாலும் மனச்செருக்காலும் நமக்குத் தீமை செய்பவர்களிடம் நாமும் பதிலுக்குக் கோபப்பட்டுத் தாழ்ந்துவிடக் கூடாது; நம்முடைய உயர்ந்த பொறுமைப் பண்பினாலேயே அவர்களை வென்றுவிட வேண்டும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "ஆணவத்தின் கூச்சலை அமைதியான பொறுமையின் தகுதி மிக எளிதாக வென்றுவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "காட்டு ஓடையே தனக்குச் சொந்தம் எனத் திரிந்த காட்டுப்பன்றி! 🐗"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆமையின் மேல் சேற்று நீரை வாரி இறைத்து வம்பு செய்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நிதானமான ஆமையோ இனிய விளாம்பழத்தைப் பகிர்ந்து கொடுத்தது! 🐢"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஆமையின் பெருந்தன்மையால் வெட்கி வழிவிட்டது காட்டுப்பன்றி!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மிகுதியான் மிக்கவை செய்தாரைத் தாந்தம் / தகுதியான் வென்று விடல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "செருக்கால் தீமை செய்தவரை நம் பொறுமைப் பண்பால் வென்றிடுவோம்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "ஆணவத்தை அமைதியான பொறுமையின் தகுதி எளிதாக வெல்லும்! 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 158,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's classic wordplay between 'மிகுதி' (arrogant excess) and 'தகுதி' (noble forbearance/dignity) to life as a timeless forest-stream animal fable without human preaching.",
+          "hook_0_to_3s": "Down by the forest stream, a puffed-up young wild boar decided he owned the entire watering hole.",
+          "story": "Snorting loudly to show off his strength, the boastful boar stomped right into the shallows, kicking muddy water across an old river tortoise's mossy shell! Weaver birds chattered from the reeds, waiting to see if the tortoise would snap at the boar's hoof. Instead, the tortoise calmly waited for the swirling mud to settle, rinsed his shell in clear current, and nudged a sweet fallen wood-apple up the bank right to the panting boar's snout. Blinking in quiet shame at such steady grace, the proud boar lowered his tusks, backed out of the mud, and let every small creature drink first.",
+          "kural_recitation": {
+            "tamil_text": "மிகுதியான் மிக்கவை செய்தாரைத் தாந்தம்\nதகுதியான் வென்று விடல்.",
+            "native_pronunciation_guide": "mi-ku-dhi-YAAN MIK-ka-vai sey-DHAA-raith THAAN-dham / tha-ku-dhi-YAAN VEN-dru VI-tal"
+          },
+          "meaning": "Thiruvalluvar shares a true superpower: when someone treats you badly out of puffed-up pride, never stoop down to copy their rudeness and lose your own goodness. Rise above and win them over completely with your calm, noble patience!",
+          "closing_line": "Calm dignity wins battles that loud pride can never touch.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A puffed-up wild boar acted like he owned the whole stream! 🐗"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "He splashed muddy water right onto a calm river tortoise!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Calmly, the tortoise washed clean and shared a wood-apple! 🐢"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Humbled by quiet dignity, the proud boar stepped aside!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மிகுதியான் மிக்கவை செய்தாரைத் தாந்தம் / தகுதியான் வென்று விடல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Conquer arrogant wrongs through your own noble patience!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Calm dignity wins battles that loud pride can never touch! 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 159,
+      "chapter_number": 16,
+      "chapter_name_tamil": "பொறையுடைமை",
+      "chapter_name_english": "The Possession of Patience, Forbearance",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Quiet Peace at Platform Four",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "People who stay patient and untainted when others cross all bounds of politeness with harsh words possess a heart as spotless and pure as saintly sages.",
+      "master_script": {
+        "hook_0_to_3s": "Monsoon rain drummed against the tin roof of the town bus stand while steam curled up from brass cups of cardamom tea.",
+        "story": "Nine-year-old Meena sat on her wooden trunk beside the enquiry window, watching timetable clerk Anbu Anna guide delayed passengers. Suddenly, a soaked traveler shoved past the queue and barked rude, unfair insults through the grille, blaming Anbu Anna as if he had ordered the rainstorm himself! Meena gripped her umbrella handle tight, expecting Anbu Anna to snap right back. Instead, Anbu Anna kept his voice as clear and unclouded as mountain spring water, checked the detour chart, and wrote down a dry shelter bench and the exact replacement bus number. Watching the grumpy man mumble a quiet apology, Meena realized you don't need a distant mountaintop to have a spotless, peaceful heart.",
+        "kural_narration": {
+          "tamil_line1": "துறந்தாரின் தூய்மை உடையர் இறந்தார்வாய்",
+          "tamil_line2": "இன்னாச்சொல் நோற்கிற் பவர்.",
+          "pronunciation_syllables": "Thu-ran-dhaa-rin Thooi-mai U-tai-yar I-ran-dhaar-vaai | In-naach-chol Nor-kir Pa-var",
+          "iso_15919": "tuṟantāriṉ tūymai uṭaiyar iṟantārvāy / iṉṉāccol nōṟkiṟ pavar.",
+          "recitation_cadence_note": "Serene, luminous, and contemplative cadence (~84 BPM). Let 'துறந்தாரின் · தூய்மை · உடையர்' shimmer with crystal clarity, pause softly before 'இறந்தார்வாய்', and carry 'இன்னாச்சொல் · நோற்கிற் · பவர்' with steady, unshakable calm."
+        },
+        "kid_friendly_meaning": "People often admire wise sages living quietly on peaceful hills for having pure, cloudless hearts. Thiruvalluvar says anyone right in the middle of everyday life who hears rude, hurtful words without letting anger dirty their heart is every bit as pure!",
+        "memorable_closing_line": "A heart that stays spotless in a storm of harsh words shines with pure peace anywhere."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric cozy slice-of-life 2.5D/3D animation with monsoon rain streaks, warm glowing tungsten bus-stand lanterns, gleaming brass tea tumblers, and serene luminous water-lotus motifs.",
+          "color_palette": [
+            "#3D5A80 (Monsoon Evening Indigo)",
+            "#98C1D9 (Mountain Spring Mist)",
+            "#F4A261 (Warm Tea-Stall Amber)",
+            "#E0FBFC (Spotless Lotus White)",
+            "#293241 (Iron Grille Charcoal)"
+          ],
+          "character_design": "Meena (age 9): observant dark eyes, yellow rain cape folded over neat braids, perched attentively on a painted tin trunk holding a blue umbrella. Anbu Anna (late 20s): calm steady posture, neat khadi shirt, round reading glasses, tranquil expression even amid busy bus-stand bustle.",
+          "motion_graphics_and_icons": "Jagged grey speech-bolts dissolving harmlessly against a crystal-clear lotus aura around Anbu Anna, subtle visual parallel matching the bustling bus window with a serene misty hilltop sage silhouette, and a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with gentle monsoon rain ambience, distant bus horn, and lo-fi santoor notes (88 BPM); briefly roughens with a sharp cello scratch during the traveler's outburst at 0:08; clears immediately at 0:13 into pure, crystalline bansuri flute and harp harmonics; flows into classical Tamil veena at 0:24; ends on a peaceful glowing chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady rain on tin roof + soft clink of brass tea tumblers"
+            },
+            {
+              "time": "0:07",
+              "cue": "Splashy footsteps + gruff garbled grumble at enquiry grille"
+            },
+            {
+              "time": "0:14",
+              "cue": "Calm deep breath + crisp fountain-pen writing on paper slip"
+            },
+            {
+              "time": "0:20",
+              "cue": "Soft water-bell chime as grumpy traveler's shoulders relax"
+            },
+            {
+              "time": "0:24",
+              "cue": "Pure temple bell harmonic + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle rain tapering to birdsong + serene harp harmonic"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded font with deep indigo outline, pure lotus-white fill, and '#98C1D9' / '#F4A261' crystal-to-amber karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Cozy wide shot of a rain-washed Tamil town bus stand under warm amber lamps: nine-year-old Meena sits on her trunk watching steam curl from brass tea cups beside the enquiry window.",
+            "graphics_and_overlays": "Soft silver rain streaks + glowing sign: 'PLATFORM 4 · ENQUIRY'.",
+            "audio_and_sfx": "Soothing monsoon patter on tin roof + gentle santoor plucks.",
+            "on_screen_caption_en": "Rain drummed on the bus-stand roof as Meena watched the counter. 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "An impatient, rain-soaked traveler cuts the line and barks unfair insults at clerk Anbu Anna for the storm delay while Meena squeezes her umbrella handle tightly.",
+            "graphics_and_overlays": "Jagged stormy speech-scribbles bouncing toward the ticket window.",
+            "audio_and_sfx": "Gruff agitated grumbling + low cello tension.",
+            "on_screen_caption_en": "A rude traveler cut the line and yelled unfairly at Anbu Anna!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Without a flicker of anger, Anbu Anna keeps his voice calm and clear, checks the route chart, and slides a neatly written platform slip through the window.",
+            "graphics_and_overlays": "Jagged speech-scribbles dissolve like raindrops hitting a spotless glowing white lotus.",
+            "audio_and_sfx": "Crystalline flute note + neat pen-on-paper scribble.",
+            "on_screen_caption_en": "Anbu Anna stayed crystal-calm and wrote down helpful directions. 🪷"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The traveler lowers his gaze, mumbles a quiet thank-you, and steps back calmly; through Meena's eyes, a soft golden glow of pure hilltop stillness surrounds Anbu Anna right in the busy station.",
+            "graphics_and_overlays": "Subtle translucent silhouette of a peaceful mountain peak behind the counter.",
+            "audio_and_sfx": "Warm harp chord lifting smoothly into the golden scroll.",
+            "on_screen_caption_en": "Right in a noisy station, his heart stayed spotless and peaceful!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi unfurls as the rain parts to reveal clean twilight stars above the bus stand. Each Tamil seer glows in 4+3 rhythm with a bouncing white-lotus pearl.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing lotus-pearl syllable highlight + transliteration.",
+            "audio_and_sfx": "Classical Tamil veena and tambura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "துறந்தாரின் தூய்மை உடையர் இறந்தார்வாய் / இன்னாச்சொல் நோற்கிற் பவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side storybook panels linked by one golden heart: on one side, a serene sage meditating on a quiet hill; on the other, an everyday helper enduring harsh words without anger—both shining with identical crystal purity.",
+            "graphics_and_overlays": "Visual match: 'Enduring Harsh Words Calmly = Pure Heart of a Sage ✨'",
+            "audio_and_sfx": "Serene strings + pure crystal chime.",
+            "on_screen_caption_en": "Bearing harsh words without anger keeps your heart sage-pure!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Meena boards her bus and waves to Anbu Anna under the warm station lantern as gentle evening rain falls again, looping seamlessly back to Scene 1's rain-washed roof.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #159 · Chapter 16: Patience & Forbearance'.",
+            "audio_and_sfx": "Gentle acoustic-flute cadence + soft rain chime.",
+            "on_screen_caption_en": "A heart that stays spotless in harsh storms shines anywhere! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 159,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அன்றாட வாழ்வின் பரபரப்புக்கு நடுவே நின்றும் வரம்பு மீறிப் பேசுபவரின் கொடுஞ்சொற்களைப் பொறுப்பவர் துறவியைப் போலவே மாசற்ற தூய மனதினர் என்ற பரிமேலழகர் உரையை, மழைக்காலப் பேருந்து நிலைய நிகழ்வின் வழியே சித்தரிக்கிறது.",
+          "hook_0_to_3s": "மழைத்துளிகள் பேருந்து நிலையத் தகரக் கூரையில் தாளம் போட, பித்தளை தம்ளர்களிலிருந்து ஏலக்காய்த் தேநீர் ஆவி மெல்ல மேலெழுந்தது.",
+          "story": "ஒன்பது வயது மீனா விசாரணை ஜன்னல் அருகே தன் பெட்டியின் மேல் அமர்ந்து, தாமதமான பேருந்துகளுக்கு வழிகாட்டிக் கொண்டிருந்த அன்பு அண்ணாவைக் கவனித்தாள். திடீரென வரிசையை முந்திக்கொண்டு வந்த பயணி ஒருவர், மழையை அன்பு அண்ணாவே வரவழைத்தது போல எல்லை மீறிக் கடுமையான சொற்களால் திட்டினார்! அன்பு அண்ணா பதிலுக்குக் கத்துவார் என்று மீனா குடையை இறுக்கிப் பிடித்தாள். ஆனால் அன்பு அண்ணாவோ மலை ஊற்று நீர் போலத் தெளிவான குரலில் மாற்றுப் பேருந்து எண்ணையும் அமர உலர்ந்த இடத்தையும் சீட்டில் எழுதிக் கொடுத்தார். திட்டியவர் வெட்கத்துடன் மன்னிப்புக் கேட்டு நகர்ந்தபோது, தூய அமைதிக்கு மலைக்குகை தேவையில்லை, பொறுமையான மனமே போதும் என்று உணர்ந்தாள் மீனா.",
+          "kural_recitation": {
+            "tamil_text": "துறந்தாரின் தூய்மை உடையர் இறந்தார்வாய்\nஇன்னாச்சொல் நோற்கிற் பவர்.",
+            "native_pronunciation_guide": "துறந்-தாரின் · தூய்-மை · உடை-யர் · இறந்-தார்-வாய் | இன்-னாச்-சொல் · நோற்-கிற் · பவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அமைதியான இடத்தில் தவம் செய்யும் துறவிகளின் மனம் தூய்மையானது என்று உலகம் போற்றும்; ஆனால் அன்றாட வாழ்வில் வரம்பு கடந்து பிறர் வீசும் கொடிய சொற்களைக் கோபப்படாமல் பொறுத்துக் கொள்பவர்களும் அந்தத் துறவிகளைப் போலவே மாசற்ற தூய்மை உடையவர்கள் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "கடுஞ்சொல் புயலிலும் கலங்காமல் மாசற்று நிற்கும் மனமே எங்கும் தூய ஒளியாய் வீசும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழை பெய்யும் பேருந்து நிலையத்தில் மீனா கவனித்த காட்சி. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வரிசையை மீறிய பயணி அன்பு அண்ணாவைக் கடுமையாகத் திட்டினார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அன்பு அண்ணா கோபமின்றி அமைதியாக மாற்று வழி எழுதிக் கொடுத்தார். 🪷"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கூச்சலுக்கு நடுவிலும் மாசற்ற தூய அமைதியோடு திகழ்ந்த மனம்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "துறந்தாரின் தூய்மை உடையர் இறந்தார்வாய் / இன்னாச்சொல் நோற்கிற் பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வரம்பு மீறிய கொடுஞ்சொல்லைப் பொறுப்பவர் துறவியைப் போல் தூயவர்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "கடுஞ்சொல் புயலிலும் கலங்காத மனமே என்றும் தூய்மையாய் ஒளிரும்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 159,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Parimelazhagar and Solomon Pappaiya's point—that an everyday person living amidst daily bustle who endures rude speech without inner stain ('மனம் மாசு இன்மை') equals the purity of world-renouncing ascetics—through a quiet rainy-evening bus-stand observation.",
+          "hook_0_to_3s": "Monsoon rain drummed against the tin roof of the town bus stand while steam curled up from brass cups of cardamom tea.",
+          "story": "Nine-year-old Meena sat on her trunk beside the enquiry window, watching clerk Anbu Anna help delayed passengers. Suddenly, a soaked traveler shoved past the line and barked rude, unfair insults through the grille, blaming Anbu Anna as if he had caused the rainstorm himself! Meena gripped her umbrella handle tight, expecting Anbu Anna to shout back. Instead, Anbu Anna kept his voice as clear and calm as spring water, checked the detour chart, and wrote down a dry bench and the exact replacement bus number. Watching the grumpy man mumble a quiet apology, Meena saw that true, spotless peace lives right inside a patient heart.",
+          "kural_recitation": {
+            "tamil_text": "துறந்தாரின் தூய்மை உடையர் இறந்தார்வாய்\nஇன்னாச்சொல் நோற்கிற் பவர்.",
+            "native_pronunciation_guide": "thu-ran-DHAA-rin THOOI-mai u-TAI-yar i-ran-DHAAR-vaai / in-NAACH-chol NOR-kir PA-var"
+          },
+          "meaning": "People admire wise sages on quiet mountaintops for having pure, peaceful hearts. Thiruvalluvar says anyone right in the middle of everyday life who patiently endures rude, hurtful words from people who forget their manners has a heart just as spotless and pure!",
+          "closing_line": "A heart that stays spotless in a storm of harsh words shines with pure peace anywhere.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rain drummed on the bus-stand roof as Meena watched the counter. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A rude traveler cut the line and yelled unfairly at Anbu Anna!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Anbu Anna stayed crystal-calm and wrote helpful directions. 🪷"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Right in a noisy station, his heart stayed spotless and calm!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "துறந்தாரின் தூய்மை உடையர் இறந்தார்வாய் / இன்னாச்சொல் நோற்கிற் பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Bearing harsh words without anger keeps your heart sage-pure!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "A heart that stays spotless in harsh storms shines anywhere! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 160,
+      "chapter_number": 16,
+      "chapter_name_tamil": "பொறையுடைமை",
+      "chapter_name_english": "The Possession of Patience, Forbearance",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Mystery of the Golden Palm Medal",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Those who practice strict self-discipline by fasting without food are truly admirable, yet they stand second to those who patiently endure bitter, hurtful words spoken by others.",
+      "master_script": {
+        "hook_0_to_3s": "In an ancient Chola festival pavilion, two contenders vied for the Golden Palm Medal of Self-Mastery: who do you think won first place?",
+        "story": "On a raised mat sat proud Master Somasundaram, who had fasted from sunrise to sunset without tasting a single steamed sweet dumpling! Everyone clapped—until a tired bullock-cart driver accidentally brushed his mat and Somasundaram lost his temper, shouting angrily! Across the lane, twelve-year-old apprentice bell-maker Velan worked steadily while a jealous rival mocked his clay mold with stinging, unkind taunts. Velan swallowed every sharp word in calm silence, polished his bronze bell until it sang crystal-clear, and even lent the rival his spare chisel. The village poet awarded the faster honourable second place, and pinned first place on Velan!",
+        "kural_narration": {
+          "tamil_line1": "உண்ணாது நோற்பார் பெரியர் பிறர்சொல்லும்",
+          "tamil_line2": "இன்னாச்சொல் நோற்பாரின் பின்.",
+          "pronunciation_syllables": "Un-naa-dhu Nor-paar Pe-ri-yar Pi-rar-sol-lum | In-naach-chol Nor-paa-rin Pin",
+          "iso_15919": "uṇṇātu nōṟpār periyar piṟarcollum / iṉṉāccol nōṟpāriṉ piṉ.",
+          "recitation_cadence_note": "Majestic, riddle-resolving classical cadence (~88 BPM). Give genuine honour to 'உண்ணாது · நோற்பார் · பெரியர்' ('They who fast are indeed great!'), pause thoughtfully for dramatic turn, and land with warm surprise and emphasis on 'பிறர்சொல்லும் · இன்னாச்சொல் · நோற்பாரின் · பின்' ('right AFTER those who endure harsh words!')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar ends Chapter Sixteen with a wonderful twist! Going without food in a strict fast takes amazing willpower, so fasters are truly great—yet they still come in second place right behind people who patiently endure mean, hurtful words without snapping back!",
+        "memorable_closing_line": "Skipping a meal takes willpower, yet swallowing a sharp word with grace is the greatest strength of all."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich historical Tamil folktale 2.5D/3D storybook illustration set in a festive Chola-era mandapam pavilion draped with mango-leaf toranams, gleaming bronze craftwork, carved sandstone pillars, and warm oil-lamp glow.",
+          "color_palette": [
+            "#D4A373 (Carved Sandstone Ochre)",
+            "#FFB703 (Golden Palm Medal)",
+            "#2A9D8F (Festival Toranam Green)",
+            "#9B2226 (Chola Silk Crimson)",
+            "#FFF8E7 (Steamed Kozhukattai Ivory)"
+          ],
+          "character_design": "Velan (age 12): focused young bronze-craftsman apprentice wearing a simple cotton waist-cloth and tool pouch, steady hands polishing a small gleaming temple bell. Master Somasundaram: tall elder faster sitting cross-legged beside untouched sweet baskets, dignified until startled into a comical frown. Village Poet-Judge: silver-haired scholar holding the Golden Palm Medal.",
+          "motion_graphics_and_icons": "Mystery winner podium graphic ('2nd Place vs. 1st Place?'), ringing golden bell sound-waves dissolving thorny taunt-bubbles, gleaming Golden Palm Medal reveal, and a radiant Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with intriguing ancient South Indian flute, harp, and soft mridangam puzzle motif (96 BPM); hits a comic sour tambura twang when the faster shouts at 0:10; rings out with a pure bronze bell and warm veena melody for Velan at 0:15; transitions to classical Kural recitation accompaniment at 0:24; peaks in a festive Chola celebratory finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Festive temple courtyard murmur + mysterious harp glissando"
+            },
+            {
+              "time": "0:08",
+              "cue": "Creaking cart wheel + sudden grumpy shout interrupting polite applause"
+            },
+            {
+              "time": "0:15",
+              "cue": "Pure, singing bronze hand-bell chime echoing cleanly"
+            },
+            {
+              "time": "0:21",
+              "cue": "Joyful village cheer + medal ribbon pin click"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant tanpura chord + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Celebratory mridangam flourish + shimmering bronze bell sustain"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded heritage-inspired font with deep crimson-brown outline, ivory fill, and '#FFB703' golden-bronze karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "In a festive Chola stone pavilion hung with mango leaves, a village poet holds up a gleaming Golden Palm Medal between two contenders while townsfolk lean in curiously.",
+            "graphics_and_overlays": "Floating mystery podium question badge: 'WHO WINS 1ST PLACE IN INNER STRENGTH?'",
+            "audio_and_sfx": "Intriguing harp flourish + festive courtyard buzz.",
+            "on_screen_caption_en": "Two contenders vied for the Golden Medal: who won first place? 🏅"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Master Somasundaram proudly ignores trays of steaming dumplings all day—until a passing cartwheel bumps his mat corner and he instantly loses his cool, waving his arms angrily!",
+            "graphics_and_overlays": "Fasting badge 'Skipped Meals ✓' wobbles as a red 'Lost Temper!' cloud pops up.",
+            "audio_and_sfx": "Polite applause cut off by cart bump + comical grumpy outburst.",
+            "on_screen_caption_en": "The proud faster skipped food all day—then snapped at one bump!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Nearby, twelve-year-old apprentice Velan endures a jealous rival's loud taunts without a word of anger, calmly polishing his bronze bell until it rings crystal-clear and lending the rival a spare chisel.",
+            "graphics_and_overlays": "Pure golden sound-rings from Velan's bell melt the rival's thorny speech bubbles.",
+            "audio_and_sfx": "Clear singing bronze bell tone + warm flute phrase.",
+            "on_screen_caption_en": "Young Velan bore sharp taunts calmly and even shared his chisel! 🔔"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The village poet bows respectfully to award the faster Second Place, then pins the shining First-Place Golden Palm Medal onto surprised, humble Velan!",
+            "graphics_and_overlays": "Podium reveal: '#2 Mastering Hunger · #1 Mastering Patience!'",
+            "audio_and_sfx": "Warm village applause + shimmering chime lifting into the scroll.",
+            "on_screen_caption_en": "Fasting won second place—enduring harsh words won FIRST! 🥇"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A grand golden Olai Chuvadi unfurls beneath the carved pavilion pillars lit by brass lamps. Each Tamil seer glows in 4+3 cadence with a bouncing golden bell karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden-bell syllable tracker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "உண்ணாது நோற்பார் பெரியர் பிறர்சொல்லும் / இன்னாச்சொல் நோற்பாரின் பின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated two-step honour podium: a disciplined faster stands tall and honoured on the silver #2 step, looking up admiringly at a calm, forgiving child standing on the golden #1 step as harsh word-arrows turn into flower petals.",
+            "graphics_and_overlays": "Clear ranking visual: 'Fasting = Great (#2) · Bearing Bitter Words = Greatest (#1)!'",
+            "audio_and_sfx": "Majestic strings + gentle bell cascade.",
+            "on_screen_caption_en": "Fasters are great—right behind those who endure bitter words!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Velan rings his gleaming bronze bell beside his friendly rival under the festive pavilion toranams, framing smoothly back to the Golden Palm Medal of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #160 · Chapter 16 Finale: Patience & Forbearance'.",
+            "audio_and_sfx": "Festive Chola string-and-bell finale.",
+            "on_screen_caption_en": "Swallowing a sharp word with grace is the greatest strength of all! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 160,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'உண்ணாது நோற்பார் பெரியர்' என்று தொடங்கி இறுதியில் 'பின்' என்ற ஒற்றைச் சொல்லால் திருப்பம் தரும் திருவள்ளுவரின் அழகிய கவிதை உத்தியை, சோழர் காலத் திருவிழா மண்டபப் புதிர் கதையாகச் சிறுவர்களுக்குச் சுவைபட விவரிக்கிறது.",
+          "hook_0_to_3s": "பழங்காலச் சோழர் திருவிழா மண்டபத்தில் மன உறுதிக்கான தங்கப் பனைப் பதக்கத்திற்கு இருவர் போட்டியிட்டார்கள்; முதல் பரிசு யாருக்குக் கிடைத்திருக்கும்?",
+          "story": "மேடையில் அமர்ந்திருந்த சோமசுந்தரனார் காலையிலிருந்து ஒரு கொழுக்கட்டையைக்கூடத் தொடாமல் கடும் உண்ணாநோன்பு இருந்தார்! எல்லோரும் கைதட்டிய நேரத்தில், மாட்டுவண்டி ஓட்டுநர் ஒருவர் தவறுதலாகப் பாயின் ஓரத்தை மிதித்ததும் சோமசுந்தரனார் கோபத்தில் கத்திவிட்டார்! எதிர் வரிசையில் பன்னிரண்டு வயது வெண்கல மணி வார்க்கும் சிறுவன் வேலன் வேலை செய்தபோது, பொறாமை கொண்ட சக மாணவன் கடுமையான சொற்களால் அவனைக் கேலி செய்தான். வேலனோ அத்தனை சுடுசொற்களையும் அமைதியாகப் பொறுத்துக்கொண்டு, இனிய ஓசை எழுப்பும் மணியை உருவாக்கியதோடு அந்த மாணவனுக்குத் தன் உளியையும் கொடுத்து உதவினான். புலவர் நடுவர் நோன்பு இருந்தவருக்கு இரண்டாம் இடமும், பொறுமை காத்த வேலனுக்கு முதல் பரிசும் வழங்கிப் பாராட்டினார்!",
+          "kural_recitation": {
+            "tamil_text": "உண்ணாது நோற்பார் பெரியர் பிறர்சொல்லும்\nஇன்னாச்சொல் நோற்பாரின் பின்.",
+            "native_pronunciation_guide": "உண்-ணாது · நோற்-பார் · பெரி-யர் · பிறர்-சொல்லும் | இன்-னாச்-சொல் · நோற்-பாரின் · பின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உணவைத் தவிர்த்துப் பசியைப் பொறுத்து நோன்பு இருப்பவர்கள் நிச்சயமாகப் பெரியவர்கள்தான்; ஆனால் பிறர் வீசும் கொடுமையான சொற்களைக் கோபமின்றிப் பொறுத்துக் கொள்பவர்களுக்கு அடுத்த நிலையில்தான் அவர்கள் பெரியவர்கள் ஆவார்கள் என்று அழகான திருப்பத்தோடு முடிக்கிறார் திருவள்ளுவர்!",
+          "closing_line": "பசியைப் பொறுப்பது மன உறுதி என்றால், பிறர் சுடுசொல்லைப் புன்னகையோடு பொறுப்பதே தலைசிறந்த வலிமை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மன உறுதிக்கான தங்கப் பதக்கம்: முதல் பரிசு யாருக்கு? 🏅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நாள் முழுதும் நோன்பிருந்தவர் சிறு இடிபட்டதும் கோபத்தில் கத்தினார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சுடுசொல் பொறுத்த வேலனோ அமைதியாய் உதவியும் செய்தான்! 🔔"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உண்ணாநோன்புக்கு இரண்டாம் இடம்; சொல் பொறுமைக்கே முதல் இடம்! 🥇"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உண்ணாது நோற்பார் பெரியர் பிறர்சொல்லும் / இன்னாச்சொல் நோற்பாரின் பின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கடுஞ்சொல் பொறுப்பவர்க்கு அடுத்த நிலையில்தான் நோன்பிருப்பவர் பெரியர்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பிறர் சுடுசொல்லைப் பொறுத்துக் கொள்வதே தலைசிறந்த மன வலிமை! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 160,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's memorable syntax twist—praising fasters as 'great' ('பெரியர்') only to reveal in the final word ('பின்') that they rank second to those who endure harsh speech—into an engaging Chola-era village contest mystery.",
+          "hook_0_to_3s": "In an ancient Chola festival pavilion, two contenders vied for the Golden Palm Medal of Self-Mastery: who do you think won first place?",
+          "story": "On a raised mat sat proud Master Somasundaram, who had fasted from sunrise to sunset without tasting a single sweet dumpling! Everyone clapped—until a passing cart driver accidentally bumped his mat corner and Somasundaram lost his temper, shouting angrily! Across the lane, twelve-year-old apprentice bell-maker Velan worked steadily while a jealous rival mocked his clay mold with stinging taunts. Velan swallowed every sharp word in calm silence, polished his bronze bell until it rang crystal-clear, and even lent the rival his spare chisel. The village poet awarded the faster honourable second place, and pinned first place on Velan!",
+          "kural_recitation": {
+            "tamil_text": "உண்ணாது நோற்பார் பெரியர் பிறர்சொல்லும்\nஇன்னாச்சொல் நோற்பாரின் பின்.",
+            "native_pronunciation_guide": "un-NAA-dhu NOR-paar PE-ri-yar pi-rar-SOL-lum / in-NAACH-chol nor-PAA-rin PIN"
+          },
+          "meaning": "Thiruvalluvar closes Chapter Sixteen with a brilliant twist! People who practice strict discipline by fasting without food are truly great—yet they still rank second, coming right behind those who patiently endure mean, hurtful words without snapping back!",
+          "closing_line": "Skipping a meal takes willpower, yet swallowing a sharp word with grace is the greatest strength of all.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Two contenders vied for the Golden Medal: who won first place? 🏅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The proud faster skipped food all day—then snapped at one bump!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Young Velan bore sharp taunts calmly and shared his chisel! 🔔"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Fasting won second place; enduring harsh words won FIRST! 🥇"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உண்ணாது நோற்பார் பெரியர் பிறர்சொல்லும் / இன்னாச்சொல் நோற்பாரின் பின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Fasters are great—right behind those who endure bitter words!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Swallowing a sharp word with grace is the greatest strength! 🌟"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

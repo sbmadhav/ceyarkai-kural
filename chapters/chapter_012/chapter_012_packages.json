@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 12,
+  "kural_range": [
+    111,
+    120
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 111,
+      "chapter_number": 12,
+      "chapter_name_tamil": "நடுவு நிலைமை",
+      "chapter_name_english": "Impartiality",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Kingfisher Referee Who Refused to Play Favorites!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Impartiality is a supreme virtue when we give everyone—close friend, complete stranger, or old rival—their fair due by the very same rule.",
+      "master_script": {
+        "hook_0_to_3s": "\"Give me first prize, Kavi—I'm your best friend!\" chattered Cheeky Squirrel.",
+        "story": "Perched on a mossy river boulder, Kavi the Kingfisher judged the Forest Berry-Toss using a straight reed stick. Three players stepped up: his best pal Squirrel, a grumpy Porcupine who had once prickly-poked his tail, and a shy River Otter nobody knew. When the berries landed, Otter's rolled closest to the center ring, Porcupine's came second, and Squirrel's bounced wide. Squirrel winked, expecting a buddy bonus! Instead, Kavi measured each throw cleanly with the same reed and handed Otter the golden jamun crown, Porcupine second place, and Squirrel a fair rematch turn. Soon the whole riverbank cheered—because Kavi's reed never bent for anyone!",
+        "kural_narration": {
+          "tamil_line1": "தகுதி எனவொன்று நன்றே பகுதியால்",
+          "tamil_line2": "பாற்பட்டு ஒழுகப் பெறின்.",
+          "pronunciation_syllables": "Tha-ku-dhi E-na-von-dru Nan-dre Pa-ku-dhi-yaal | Paar-pat-tu O-zhu-kap Pe-rin",
+          "iso_15919": "takuti eṉavoṉṟu naṉṟē pakutiyāl / pāṟpaṭṭu oḻukap peṟiṉ.",
+          "recitation_cadence_note": "Clear, poised, balanced tempo (~88 BPM). Articulate the first four seers ('Thakudhi · enavondru · nandre · pakudhiyaal') with steady, even weight like a level scale, pause briefly after 'pakudhiyaal', and deliver 'paarpattu ozhukap perin' with warm conviction."
+        },
+        "kid_friendly_meaning": "Opening Chapter Twelve on Impartiality, poet Thiruvalluvar teaches that fairness—called 'Thakudhi'—is the greatest goodness of all, when we treat every group of people—friends, strangers, and even rivals—with the exact same honesty and give each one what they truly earn.",
+        "memorable_closing_line": "True fairness treats a best friend, a stranger, and a rival by the very same rule."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 2.5D/3D painterly woodland fable illustration with dappled riverside sunlight, tactile mossy textures, and crisp geometric measurement overlays.",
+          "color_palette": [
+            "#0077B6 (Kingfisher Cobalt Blue)",
+            "#F4A261 (Riverbank Amber Ochre)",
+            "#2A9D8F (Mossy Reed Emerald)",
+            "#9B2226 (Ripe Jamun Berry Plum)",
+            "#FFF8E7 (Sunlit Pebble Cream)"
+          ],
+          "character_design": "Kavi the Kingfisher: jewel-blue crest, orange vest-feathers, wearing a tiny woven grass referee whistle and holding a straight green river-reed ruler. Cheeky striped palm squirrel, round-quilled porcupine, and sleek whisker-twitching river otter around a carved mossy boulder target.",
+          "motion_graphics_and_icons": "Glowing dotted measurement circles around the target ring, three playful badges ('Friend · Rival · Stranger') leveling onto an animated balance beam, and a radiant golden Olai Chuvadi scroll floating over the shimmering stream."
+        },
+        "audio_direction": {
+          "bgm": "Playful woodland marimba, pizzicato strings, and bamboo percussion (102 BPM) during the berry contest; settles into a poised, dignified veena and bansuri flute duet at 0:24; finishes with an uplifting forest-ensemble swell at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Cheeky squirrel chatter + crisp grass-whistle 'tweet!'"
+            },
+            {
+              "time": "0:05",
+              "cue": "Three playful 'plop-roll-boing!' berry tosses onto mossy stone"
+            },
+            {
+              "time": "0:12",
+              "cue": "Comedic wink 'ding!' followed by crisp wooden reed-tap measurement clicks"
+            },
+            {
+              "time": "0:18",
+              "cue": "Cheerful riverbank applause + otter splash + porcupine quill rustle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant brass balance-chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bright marimba flourish + kingfisher wing-flutter zing"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Rounded bold storybook font with deep forest-navy outline, warm cream fill, and '#0077B6' / '#F4A261' cobalt-to-amber karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up on a cheeky striped palm squirrel leaning over a mossy referee boulder, winking hugely at Kavi the Kingfisher, who holds a straight green reed stick cleanly upright.",
+            "graphics_and_overlays": "Speech-bubble badge with a crooked crown arrow: 'BEST-FRIEND BONUS?!'",
+            "audio_and_sfx": "Squirrel chatter + crisp referee grass-whistle 'tweet!'",
+            "on_screen_caption_en": "\"Give me first prize, Kavi—I'm your best friend!\" 🐿️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Wide shot of the riverside Berry-Toss ring: shy Otter's berry sits right beside the center pebble, grumpy Porcupine's berry rests second-closest, and Squirrel's berry bounces well outside the chalk ring.",
+            "graphics_and_overlays": "Three character tags popping above them: 'Friend · Old Rival · New Stranger'.",
+            "audio_and_sfx": "Playful marimba rhythm + three distinct 'plop, roll, boing!' berry sounds.",
+            "on_screen_caption_en": "Friend Squirrel, rival Porcupine, and stranger Otter all tossed berries!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ignoring Squirrel's hopeful wink, Kavi hops down and lays the exact same straight reed from the center pebble to each berry, placing the woven jamun-berry crown gently on shy Otter's head and a silver leaf medal on Porcupine.",
+            "graphics_and_overlays": "Glowing cyan ruler lines showing exact distances: '1st: Otter · 2nd: Porcupine · Fair Rematch: Squirrel'.",
+            "audio_and_sfx": "Crisp measuring taps + warm woodwind chord of honest judgment.",
+            "on_screen_caption_en": "Kavi measured every throw with the exact same straight reed!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Porcupine relaxes his quills in respect, Otter claps happily, and Squirrel grins and shakes Otter's paw as Kavi's straight reed glows golden and rises toward the sky.",
+            "graphics_and_overlays": "Animated golden balance scale leveling Friend, Stranger, and Rival evenly.",
+            "audio_and_sfx": "Gentle river stream ambience + resonant brass chime.",
+            "on_screen_caption_en": "Everyone trusted Kavi because his rule never tilted for anyone! ⚖️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi scroll unfurls above the sunlit riverbank. Each Tamil seer lights up in 4+3 cadence as a glowing kingfisher-feather marker glides across the lines.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden feather highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "தகுதி எனவொன்று நன்றே பகுதியால் / பாற்பட்டு ஒழுகப் பெறின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-triptych storybook animation showing fairness in action across three panels—sharing fairly with a close buddy, welcoming a newcomer equally, and scoring an old rival honestly—all united under one glowing golden rule.",
+            "graphics_and_overlays": "Clean icon equation: 'Friend = Stranger = Rival ➔ True Fairness (Thakudhi)!'",
+            "audio_and_sfx": "Warm orchestral strings + soft tabla pulse.",
+            "on_screen_caption_en": "Fairness shines brightest when friends, strangers, and rivals get equal justice!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavi perches back on the mossy boulder holding his straight reed upright while all three forest animals line up cheerfully for Round Two, looping seamlessly into Scene 1's pose.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #111 · Chapter 12: Impartiality' + golden scale emblem.",
+            "audio_and_sfx": "Joyful marimba-flute finale + crisp kingfisher wing zing.",
+            "on_screen_caption_en": "True fairness treats friend, stranger, and rival by the very same rule! ⚖️✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 111,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகரும் சாலமன் பாப்பையாவும் விளக்கும் 'நண்பர், அயலார், பகைவர்' எனும் முப்பகுதியினரிடமும் பாரபட்சமின்றி நடக்கும் 'தகுதி' (நடுவு நிலைமை) என்ற அறத்தை ஆற்றங்கரை மீன்கொத்திப் பறவை நடுவர் கதையின் வழியே குழந்தைகளுக்கு எளிமையாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "\"கவி, நான்தானே உன் உயிர் நண்பன்! முதல் பரிசை எனக்கே கொடுத்துடு!\" என்று கண்ணடித்தது சுட்டி அணில்.",
+          "story": "ஆற்றங்கரைப் பாறை மேல் அமர்ந்திருந்த மீன்கொத்திப் பறவை கவி, நேர்த்தியான நாணல் குச்சியால் 'நாவற்பழக் குறி' போட்டியை நடத்தியது. போட்டியில் அதன் நெருங்கிய நண்பன் அணில், முன்பு ஒருமுறை முள்ளால் குத்திய முள்ளம்பன்றி, புதிதாக வந்த நீர்நாய் மூவரும் பழங்களை உருட்டினர். நீர்நாயின் பழம் நடுவட்டத்தைத் தொட்டது; முள்ளம்பன்றியின் பழம் இரண்டாவதாக நின்றது; அணிலின் பழமோ வெளியே உருண்டது! அணில் நட்புக்காகப் பரிசு கிடைக்கும் என்று எதிர்பார்த்தது. ஆனால் கவியோ ஒரே நாணல் குச்சியால் நேர்மையாக அளந்து, முதல் பரிசை நீர்நாய்க்கும் இரண்டாம் பரிசை முள்ளம்பன்றிக்கும் வழங்கியது. கவியின் நடுவுநிலைமையைக் கண்டு காடே கைதட்டிப் பாராட்டியது!",
+          "kural_recitation": {
+            "tamil_text": "தகுதி எனவொன்று நன்றே பகுதியால்\nபாற்பட்டு ஒழுகப் பெறின்.",
+            "native_pronunciation_guide": "தகு-தி · என-வொன்-று · நன்-றே · பகு-தி-யால் | பாற்-பட் · டொழு-கப் · பெறின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நண்பர், முன்பின் தெரியாத அயலார், நமக்குப் பிடிக்காத பகைவர் ஆகிய எல்லாப் பிரிவினரிடமும் ஒருதலைச் சார்பாக நிற்காமல், அவரவருக்கு உரிய நீதியைத் தவறாமல் வழங்கினால், 'நடுவு நிலைமை' என்னும் அந்தத் தகுதியே மிகச் சிறந்த அறமாகும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நண்பரானாலும் அயலாரானாலும் பகைவரானாலும் ஒரே நீதியைக் கடைப்பிடிப்பதே உண்மையான நடுவுநிலைமை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"நான்தானே உன் நண்பன்! முதல் பரிசை எனக்கே கொடு!\" 🐿️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நண்பன் அணில், முள்ளம்பன்றி, புதிய நீர்நாய் மூவரும் போட்டியிட்டனர்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மீன்கொத்தி கவி ஒரே நாணலால் பாரபட்சமின்றி அளந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "யாருக்காகவும் வளைந்து கொடுக்காத கவியைக் காடே பாராட்டியது! ⚖️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தகுதி எனவொன்று நன்றே பகுதியால் / பாற்பட்டு ஒழுகப் பெறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நண்பர், அயலார், பகைவர் யாவர்க்கும் ஒரே நீதி வழங்குவதே தகுதி!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "எல்லோரிடமும் ஒரே நேர்மையைக் காட்டுவதே உயர்ந்த அறம்! ⚖️✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 111,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Parimelazhagar's classical three divisions ('பகுதி' — friend, stranger, and rival) into a lively riverbank animal fable where a kingfisher referee measures every throw with one unbending reed.",
+          "hook_0_to_3s": "\"Give me first prize, Kavi—I'm your best friend!\" chattered Cheeky Squirrel.",
+          "story": "Perched on a mossy river boulder, Kavi the Kingfisher judged the Forest Berry-Toss using a straight reed stick. Three players stepped up: his best pal Squirrel, a grumpy Porcupine who had once poked his tail, and a shy River Otter nobody knew. When the berries landed, Otter's rolled closest to the center ring, Porcupine's came second, and Squirrel's bounced wide. Squirrel winked, expecting a buddy bonus! Instead, Kavi measured each throw cleanly with the same reed and awarded Otter the jamun crown, Porcupine second place, and Squirrel a fair rematch turn. The whole riverbank cheered—because Kavi's reed never tilted for anyone!",
+          "kural_recitation": {
+            "tamil_text": "தகுதி எனவொன்று நன்றே பகுதியால்\nபாற்பட்டு ஒழுகப் பெறின்.",
+            "native_pronunciation_guide": "THUH-ku-dhi EH-nuh-von-dru NUN-dray PUH-ku-dhi-yaal / PAAR-put-tu OH-zhu-kup PEH-rin"
+          },
+          "meaning": "Opening Chapter Twelve on Impartiality, poet Thiruvalluvar teaches that fairness—called 'Thakudhi'—is a supreme virtue when we stand steady and give every person—whether close friend, stranger, or rival—their rightful, honest share without playing favorites.",
+          "closing_line": "True fairness treats a best friend, a stranger, and a rival by the very same rule.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Give me first prize, Kavi—I'm your best friend!\" 🐿️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Friend Squirrel, rival Porcupine, and stranger Otter tossed berries!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Kavi measured every throw with the exact same straight reed!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Everyone trusted Kavi because his rule never tilted! ⚖️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தகுதி எனவொன்று நன்றே பகுதியால் / பாற்பட்டு ஒழுகப் பெறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "True fairness gives friends, strangers, and rivals equal justice!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Treat friend, stranger, and rival by the very same rule! ⚖️✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 112,
+      "chapter_number": 12,
+      "chapter_name_tamil": "நடுவு நிலைமை",
+      "chapter_name_english": "Impartiality",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Eighty-Year-Old Brass Scale That Never Lost Its Shine",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Prosperity earned through steady honesty and fairness never decays; it endures as a protective blessing for future generations.",
+      "master_script": {
+        "hook_0_to_3s": "Every morning before sunrise, two brass pans clink into quiet balance on Madurai's spice street.",
+        "story": "On a drizzly Tuesday, Meena sat beside the wooden counter watching her father wipe an eighty-year-old brass balance scale stamped with her great-grandfather's initials. Across the lane, louder shops with flashy banners and tricky weights had opened and shut within a single season. Yet customers still walked three wet blocks under umbrellas just to buy cardamom weighed on that old brass beam—always level down to the last green pod. Meena rested her chin on her hands and realized why their little shop stood strong: what her great-grandfather earned fairly was still sheltering her family four generations later.",
+        "kural_narration": {
+          "tamil_line1": "செப்பம் உடையவன் ஆக்கஞ் சிதைவின்றி",
+          "tamil_line2": "எச்சத்திற் கேமாப்பு உடைத்து.",
+          "pronunciation_syllables": "Sep-pam U-tai-ya-van Aak-kanj Chi-dhai-vin-dri | Ech-chath-thir Ke-maap-pu U-taith-thu",
+          "iso_15919": "ceppam uṭaiyavaṉ ākkañ citaiviṉṟi / eccattiṟ kēmāppu uṭaittu.",
+          "recitation_cadence_note": "Warm, grounded, reassuring cadence (~86 BPM). Let 'Seppam · utaiyavan · aakkanj · chidhaivindri' ring with quiet dignity like polished brass, pause softly after 'chidhaivindri', and emphasize 'echchaththir kemaappu' as an enduring generational shield."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar explains that 'Seppam' means straight, unswerving fairness. Unlike quick riches won by tricks that vanish overnight, the prosperity of a fair and honest person never crumbles—it stays strong and becomes a safe, lasting blessing for their children and grandchildren too!",
+        "memorable_closing_line": "Honest, fair work builds a treasure that protects a family for generations."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Cozy 2.5D watercolor-and-light slice-of-life animation with warm brass reflections, soft morning monsoon drizzle outside an old South Indian spice shop, and heirloom woodgrain textures.",
+          "color_palette": [
+            "#D4A373 (Heirloom Polished Brass)",
+            "#588157 (Fresh Cardamom Pod Green)",
+            "#6D597A (Morning Drizzle Slate)",
+            "#FFB703 (Lantern Amber Glow)",
+            "#FAF3DD (Warm Parchment Cream)"
+          ],
+          "character_design": "Meena (age 10): calm observant dark eyes, neatly braided hair with a green ribbon, teal cotton kurti, resting elbows thoughtfully on a worn teak counter beside her father in a crisp white veshti and rolled sleeves polishing a gleaming antique brass balance scale ('Tharasu').",
+          "motion_graphics_and_icons": "Subtle golden balance-needle aligning dead-center at 90 degrees, a glowing four-generation family-tree silhouette blooming behind the brass scale, and a luminous Olai Chuvadi scroll framed by cardamom leaves."
+        },
+        "audio_direction": {
+          "bgm": "Gentle early-morning acoustic guitar, warm santoor, and soft rain ambience (88 BPM); transitions at 0:24 into classical veena and mridangam soft pulse; swells at 0:33 with warm cello and violin harmony celebrating generational legacy.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Pure, bell-like metallic 'clink-ring' of two brass scale pans settling level"
+            },
+            {
+              "time": "0:06",
+              "cue": "Soft cloth polishing brass + gentle morning drizzle patter on tiled awning"
+            },
+            {
+              "time": "0:13",
+              "cue": "Fragrant cardamom pods pouring softly into brass pan + pointer locking center"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm wooden shop-bell chime as umbrella-carrying neighbors arrive"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple-brass tone + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Comforting harmonic chime + gentle brass scale equilibrium ding"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Warm rounded serif-sans hybrid font with deep walnut outline, cream white fill, and '#FFB703' / '#588157' brass-and-cardamom karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro close-up in warm lantern light: two gleaming antique brass scale pans sway gently and settle into razor-sharp, dead-center alignment as morning rain mists the street behind them.",
+            "graphics_and_overlays": "Glowing vertical alignment line with crisp badge: '80 YEARS · PERFECT BALANCE'.",
+            "audio_and_sfx": "Pure metallic brass 'clink-ring!' + soft rain hush.",
+            "on_screen_caption_en": "Every dawn, two 80-year-old brass pans settle into perfect balance. ⚖️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ten-year-old Meena watches her father polish her great-grandfather's engraved initials on the scale, while across the wet lane, shuttered flashy stalls with peeling 'SUPER BARGAIN!' posters stand empty.",
+            "graphics_and_overlays": "Subtle time-lapse contrast: flashy trick-stall fading out vs. steady brass-scale lantern glowing.",
+            "audio_and_sfx": "Gentle acoustic guitar + cloth buffing sound + soft drizzle.",
+            "on_screen_caption_en": "Flashy trick-weight stalls came and went, while this old scale endured."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Smiling neighbors fold wet umbrellas at the doorway as Meena's father adds one final green cardamom pod until the brass pointer stands straight upright—not a gram short, not a gram tilted.",
+            "graphics_and_overlays": "Zoom-in circle on the pointer needle clicking gently to 0° dead-center.",
+            "audio_and_sfx": "Dry spice pods rustling + crisp equilibrium chime.",
+            "on_screen_caption_en": "Neighbors walked blocks in the rain for a measure honest to the last pod!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Meena traces the engraved initials on the wooden base; a warm golden reflection ripples from great-grandfather's hands to grandfather, to father, to Meena, wrapping the shop like a protective umbrella.",
+            "graphics_and_overlays": "Golden generational arc: 'Fairness (Seppam) ➔ Lasting Shelter Across Generations'.",
+            "audio_and_sfx": "Warm santoor arpeggio rising softly.",
+            "on_screen_caption_en": "Her great-grandfather's fairness still sheltered her family four generations on! 🌿"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls above the gleaming brass scale. Each Tamil seer illuminates in 4+3 rhythm as a tiny golden scale-emblem glides smoothly across the couplet.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden scale karaoke marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "செப்பம் உடையவன் ஆக்கஞ் சிதைவின்றி / எச்சத்திற் கேமாப்பு உடைத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A golden banyan tree grows from a balanced brass scale—its deep roots labeled 'Honest Fairness (Seppam)' and its wide canopy sheltering children and grandchildren beneath sunny skies.",
+            "graphics_and_overlays": "Icon flow: 'Upright Heart ➔ Unwasting Prosperity ➔ Shield for Future Generations!'",
+            "audio_and_sfx": "Rich cello and violin swell with gentle chimes.",
+            "on_screen_caption_en": "Fair-earned wealth never crumbles—it protects future generations too!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Meena gently taps the balanced brass pan with one finger; it sways lightly and settles back into dead-center glow, looping smoothly into Scene 1's close-up.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #112 · Chapter 12: Impartiality' + heirloom brass seal.",
+            "audio_and_sfx": "Warm acoustic resolution + pure brass equilibrium chime.",
+            "on_screen_caption_en": "Honest, fair work builds a treasure that protects a family for generations. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 112,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'செப்பம்' (தராசு முள் சாயாத நேர்மை) மற்றும் 'எச்சத்திற்கு ஏமாப்பு' (தலைமுறைக்கும் பாதுகாப்பு) என்ற வள்ளுவரின் கருத்தை, மதுரை நறுமணத் தெருவில் நான்கு தலைமுறைகளாக நேர்மையாக எடை போடும் பித்தளைத் தராசு காட்சியின் மூலம் உணர்த்துகிறது.",
+          "hook_0_to_3s": "விடியற்காலை மழைத் தூறலில், மதுரை நறுமணத் தெருவில் இரண்டு பித்தளைத் தட்டுகள் சாயாமல் சமமாக நின்றன.",
+          "story": "மழை தூறிய செவ்வாய்க்கிழமை காலையில், தன் கொள்ளுத் தாத்தாவின் பெயர் பொறித்த எண்பது ஆண்டுப் பழமையான பித்தளைத் தராசை அப்பா துடைப்பதை மீனா அமைதியாகப் பார்த்துக் கொண்டிருந்தாள். எதிர் வரிசையில் எடையைக் குறைத்து விற்ற பளபளப்பான கடைகள் சில மாதங்களிலேயே மூடப்பட்டுவிட்டன. ஆனால், ஒரு ஏலக்காய் கூடக் குறையாமல் நேர்மையாக நிறுக்கும் அந்தப் பழைய தராசைத் தேடி மக்கள் குடை பிடித்து மூன்று தெருக்கள் நடந்து வந்தார்கள். கொள்ளுத் தாத்தா நேர்மையால் சேர்த்த நற்பெயரும் செல்வமும் நான்காம் தலைமுறையான தன் குடும்பத்தையும் இன்றும் பாதுகாப்பதை மீனா புரிந்துகொண்டாள்.",
+          "kural_recitation": {
+            "tamil_text": "செப்பம் உடையவன் ஆக்கஞ் சிதைவின்றி\nஎச்சத்திற் கேமாப்பு உடைத்து.",
+            "native_pronunciation_guide": "செப்-ப · முடை-யவ · னாக்-கஞ் · சிதை-வின்-றி | எச்-சத்-திற் · கேமாப் · புடைத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தராசு முள் போலச் சாயாத நடுவுநிலைமை கொண்டவரின் செல்வம் ஒருபோதும் அழிவதில்லை; அது அவருக்கு மட்டுமல்லாமல், அவருக்குப் பின் வரும் தலைமுறையினருக்கும் உறுதியான பாதுகாப்பாகவும் நன்மையாகவும் நிலைத்து நிற்கும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நடுவுநிலைமையோடு சேர்க்கும் நற்செல்வம் தலைமுறை தலைமுறையாகக் குடும்பத்திற்குப் பாதுகாப்பாக நிற்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "எண்பது ஆண்டுப் பித்தளைத் தராசு இன்றும் சாயாமல் சமமாக நிற்கிறது! ⚖️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஏமாற்றிய கடைகள் மறைந்தன; நேர்மையான தராசு நிலைத்து நின்றது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "துல்லியமான எடையை நம்பி மக்கள் மழையிலும் தேடி வந்தனர்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கொள்ளுத் தாத்தாவின் நேர்மை நான்கு தலைமுறையையும் காக்கிறது! 🌿"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செப்பம் உடையவன் ஆக்கஞ் சிதைவின்றி / எச்சத்திற் கேமாப்பு உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நீதியாளரின் செல்வம் அழியாமல் வழித்தோன்றல்களுக்கும் அரணாகும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நேர்மையால் சேர்த்த செல்வம் தலைமுறைக்கும் நிலையான பாதுகாப்பு! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 112,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's 'செப்பம்' (rectitude/level balance) and 'எச்சத்திற்கு ஏமாப்பு' (enduring safeguard for posterity) to life through an heirloom brass balance scale in a quiet Madurai spice-shop morning.",
+          "hook_0_to_3s": "Every morning before sunrise, two brass pans clink into quiet balance on Madurai's spice street.",
+          "story": "On a drizzly Tuesday, Meena sat beside the wooden counter watching her father wipe an eighty-year-old brass balance scale stamped with her great-grandfather's initials. Across the lane, louder stalls with flashy banners and tricky weights had opened and shut within a single season. Yet neighbors still walked three wet blocks under umbrellas just to buy cardamom weighed on that old brass beam—always level down to the last green pod. Resting her chin on her hands, Meena saw why their shop stood strong: what her great-grandfather earned fairly was still sheltering her family four generations later.",
+          "kural_recitation": {
+            "tamil_text": "செப்பம் உடையவன் ஆக்கஞ் சிதைவின்றி\nஎச்சத்திற் கேமாப்பு உடைத்து.",
+            "native_pronunciation_guide": "SEP-pum OO-dai-yuh-vun AAK-kunj CHI-dhai-vin-dri / ECH-chuth-thir KAY-maap-pu OO-daith-thu"
+          },
+          "meaning": "Poet Thiruvalluvar teaches that 'Seppam' means steady, upright fairness. Unlike dishonest gains that quickly fade away, the prosperity of a fair and impartial person never perishes—it endures and serves as a strong, comforting shield for their children and future generations.",
+          "closing_line": "Honest, fair work builds a treasure that protects a family for generations.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Every dawn, two 80-year-old brass pans settle into balance. ⚖️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Flashy trick-weight stalls vanished, while this old scale endured."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Neighbors walked blocks for a measure honest to the last pod!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Great-grandfather's fairness still sheltered four generations! 🌿"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செப்பம் உடையவன் ஆக்கஞ் சிதைவின்றி / எச்சத்திற் கேமாப்பு உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Fair-earned prosperity never crumbles—it protects posterity too!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Honest, fair work protects a family for generations. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 113,
+      "chapter_number": 12,
+      "chapter_name_tamil": "நடுவு நிலைமை",
+      "chapter_name_english": "Impartiality",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Sneaky Sandal Nudge and the Purple Lemonade Splat!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even if an unfair choice seems to bring nothing but sweet rewards, abandon any gain won by stepping away from fairness that very instant.",
+      "master_script": {
+        "hook_0_to_3s": "SPLAT! One sneaky nudge of a sandal turned a championship scoreboard into purple lemonade soup.",
+        "story": "At the courtyard marble finals, scorekeeper Ravi noticed something tempting: if he slid his sandal two inches to smudge the chalk boundary string, his team would win the giant jar of mango candies! He sneaked one toe forward—and snagged the string tied to the score stool! Down tipped the pitcher of purple jamun lemonade, soaking Ravi's scoreboard into mush while a passing goat happily crunched his chalk stick! Wiping purple drops off his nose, Ravi chuckled, canceled the crooked point on the spot, and stretched a fresh, honest chalk line. Even a sweet prize isn't worth keeping for one second if fairness gets bent!",
+        "kural_narration": {
+          "tamil_line1": "நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை",
+          "tamil_line2": "அன்றே யொழிய விடல்.",
+          "pronunciation_syllables": "Nan-dre Tha-ri-num Na-tu-vi-kan-dhaam Aak-kath-thai | An-dre Yo-zhi-ya Vi-tal",
+          "iso_15919": "naṉṟē tariṉum naṭuvikantām ākkattai / aṉṟē yoḻiya viṭal.",
+          "recitation_cadence_note": "Crisp, decisive, energetic cadence (~92 BPM). Give bright contrast between 'Nandre tharinum' (even if it yields good) and 'natuvikandhaam aakkaththai' (gain from leaving fairness), then land firmly and immediately on 'andre yozhiya vital'!"
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar gives a crystal-clear rule: even if breaking fairness seems harmless and hands you a shiny reward, any gain that comes from stepping off the fair path should be dropped that very day—that very instant—without waiting!",
+        "memorable_closing_line": "If a prize comes from bending the rules, let it go that very second!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bouncy, expressive 3D cartoon slapstick comedy set in a sun-drenched Tamil courtyard with colorful glass marbles, comical domino-physics motion blurs, and vibrant fruit-juice splashes.",
+          "color_palette": [
+            "#7209B7 (Jamun Lemonade Purple)",
+            "#FFBE0B (Mango Candy Gold)",
+            "#FB5607 (Terracotta Courtyard Clay)",
+            "#3A86FF (Glass Marble Swirl Blue)",
+            "#FFFFFF (Crisp Chalk-Line White)"
+          ],
+          "character_design": "Ravi (age 9): mischievous grin turning into comical wide-eyed surprise, tousled hair, striped polo shirt and comfy sandals, holding a clipboard and referee whistle; accompanied by marble-playing friends and a cheerful white courtyard goat chewing chalk.",
+          "motion_graphics_and_icons": "Rube-Goldberg dotted domino arrows showing 'Toe Nudge ➔ Snagged String ➔ Wobbling Stool ➔ Purple Splash!', comical red 'X — UNFAIR POINT DROPPED!' stamp, and a glowing golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Mischievous tiptoe bassoon, xylophone, and tabla groove (112 BPM) building up to a comical brass slide-whistle crash at 0:12; pivots at 0:24 into clear, noble Tamil veena and flute; wraps up with a cheerful, snappy acoustic bounce at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical cartoon 'SPLAT!' + fizzy lemonade bubble pop"
+            },
+            {
+              "time": "0:06",
+              "cue": "Sneaky tiptoe pluck + sandal scraping chalk string ('twang!')"
+            },
+            {
+              "time": "0:12",
+              "cue": "Wobbling wooden stool + splashy lemonade pour + funny goat 'bleat-crunch!'"
+            },
+            {
+              "time": "0:19",
+              "cue": "Crisp chalk-line snap ('ping!') + kids' good-natured laughter"
+            },
+            {
+              "time": "0:24",
+              "cue": "Bright bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Glass marble 'clack-clink!' victory strike + upbeat whistle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Chunky comic-storybook font with deep plum outline, crisp white fill, and '#FFBE0B' / '#3A86FF' candy-gold and marble-blue karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze-frame mid-splash: nine-year-old Ravi stands frozen with purple jamun lemonade dripping off his referee clipboard while a white goat beside him happily munches a piece of white chalk!",
+            "graphics_and_overlays": "Comic burst bubble: 'SPLAT! HOW ONE SNEAKY TOE CAUSED THIS!'",
+            "audio_and_sfx": "Juicy cartoon 'SPLAT!' + comical record-scratch rewind zing.",
+            "on_screen_caption_en": "SPLAT! One sneaky sandal turned the scoreboard into purple soup! 🟣💦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rewind ten seconds: a gleaming blue marble rests half an inch short of the chalk string. Eyeing the jumbo jar of golden mango candies, Ravi sneakily slides his sandal to nudge the chalk line closer.",
+            "graphics_and_overlays": "Dotted arrow between sandal and candy jar: 'TINY CHEAT = BIG CANDY PRIZE?'",
+            "audio_and_sfx": "Sneaky pizzicato bassoon tiptoes + tempting candy-jar sparkle.",
+            "on_screen_caption_en": "One tiny toe-nudge on the chalk line would win the jumbo candy jar..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Slapstick domino chain! Ravi's toe hooks the taut chalk string—jerking the score stool leg—tipping the purple lemonade pitcher straight onto his scorecard as the goat trots in and crunches the rolling chalk!",
+            "graphics_and_overlays": "Fast comic chain pop-ups: 'TWANG! ➔ WOBBLE! ➔ SPLASH! ➔ CHOMP!'",
+            "audio_and_sfx": "String twang + slide-whistle tumble + splash + funny goat bleat-crunch!",
+            "on_screen_caption_en": "TWANG! His sneaky nudge tipped the lemonade pitcher right onto his chart! 🐐"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Laughing at his own purple-splattered nose, Ravi holds up both hands to wave off the unfair point immediately, grabs fresh chalk, and snaps a bright, arrow-straight boundary line.",
+            "graphics_and_overlays": "Glowing badge: 'UNFAIR GAIN? DROP IT RIGHT NOW!' morphing into golden light.",
+            "audio_and_sfx": "Good-natured laughter + crisp chalk-string 'snap-ring!'",
+            "on_screen_caption_en": "Ravi laughed, tossed out the crooked point, and redrew the line fair and square!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi scroll unfurls over the sunlit courtyard. Each Tamil seer glows in 4+3 cadence as a sparkling glass-marble karaoke marker bounces cleanly from word to word.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing glass-marble highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை / அன்றே யொழிய விடல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated split-choice road: a crooked shortcut holding a shiny trophy crumbles like wobbly jelly, while a straight golden path labeled 'Fairness' stays rock-solid under happy kids marching together.",
+            "graphics_and_overlays": "Clean visual rule: 'Unfair Gain (Even If Sweet!) ➔ Let It Go That Very Instant!'",
+            "audio_and_sfx": "Bright uplifting strings and rhythmic mridangam beat.",
+            "on_screen_caption_en": "Even if unfair gain looks sweet, let it go that very instant!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Both marble teams share mango candies fairly around the gleaming straight chalk line while the goat wears Ravi's referee whistle, freezing playfully to loop back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #113 · Chapter 12: Impartiality' + sparkling marble icon.",
+            "audio_and_sfx": "Snappy acoustic guitar finish + crisp marble 'clink!'",
+            "on_screen_caption_en": "If a prize comes from bending the rules, let it go that very second! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 113,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'நன்றே தரினும்... அன்றே ஒழிய விடல்' என்ற வள்ளுவரின் உடனடி அறக் கட்டளையை, தெருக் கோலிக்குண்டு போட்டியில் எல்லைக் கயிற்றை நகர்த்த முயன்று நாவற்பழச் சாறு கொட்டும் நகைச்சுவைக் காட்சியின் வழியாகக் குழந்தைகளுக்கு உற்சாகமாக விளக்குகிறது.",
+          "hook_0_to_3s": "பளார்! செருப்பால் இரகசியமாகத் தள்ளிய ஒரே ஒரு அசைவில் புள்ளிப் பலகையே ஊதா நிற நாவற்பழச் சாறில் நனைந்தது!",
+          "story": "முற்றத்துக் கோலிக்குண்டு இறுதிப் போட்டியில் புள்ளிகள் எழுதிய ரவிக்கு ஒரு சபலம் வந்தது—சுண்ணாம்பு எல்லைக் கயிற்றைக் காலால் இரண்டு விரற்கடை தள்ளினால் பெரிய மாம்பழ மிட்டாய் ஜாடி தன் அணிக்கே கிடைக்கும்! மெதுவாகக் காலை நீட்டினான்; கயிறு முக்காலியின் காலை இழுக்க, மேலே இருந்த நாவற்பழ ஜூஸ் குடம் கவிழ்ந்து புள்ளிப் பலகையே ஊதா கூழானது! உருண்ட சுண்ணாம்புக் கட்டியைப் பக்கத்து ஆடு கரகரவெனக் கடித்துத் தின்றது! மூக்கில் வழிந்த சாற்றைத் துடைத்துச் சிரித்த ரவி, அந்த நொடியே தவறான புள்ளியை நீக்கிவிட்டு நேர்மையான புதுக் கோட்டைக் கிழித்தான்!",
+          "kural_recitation": {
+            "tamil_text": "நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை\nஅன்றே யொழிய விடல்.",
+            "native_pronunciation_guide": "நன்-றே · தரி-னும் · நடு-விகந்-தா · மாக்-கத்-தை | அன்-றே · யொழி-ய · விடல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தீமையே இல்லாமல் முழுக்க நன்மையே தருவதுபோல் தெரிந்தாலும், நடுவுநிலைமை தவறுவதால் கிடைக்கும் எந்த இலாபத்தையும் பரிசையும் சற்றும் தாமதிக்காமல் அப்பொழுதே கைவிட்டுவிட வேண்டும் என்று திருவள்ளுவர் உறுதியாகக் கூறுகிறார்.",
+          "closing_line": "நேர்மை தவறிக் கிடைக்கும் பரிசு எவ்வளவு இனிப்பாக இருந்தாலும் அதை அப்பொழுதே விட்டுவிடு!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பளார்! ஒரு குறும்பு அசைவால் புள்ளிப் பலகை ஊதா கூழானது! 🟣💦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "எல்லைக் கயிற்றைச் சற்றே நகர்த்தினால் மிட்டாய் ஜாடி கிடைக்குமே..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கயிறு இழுக்க ஜூஸ் குடம் கவிழ்ந்தது; சுண்ணாம்பை ஆடு தின்றது! 🐐"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சிரித்துக்கொண்டே தவறான புள்ளியை அப்போதே நீக்கினான் ரவி!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை / அன்றே யொழிய விடல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நன்மையே தந்தாலும் நீதி தவறி வரும் இலாபத்தை உடனே கைவிடுக!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "விதியை வளைத்துக் கிடைக்கும் பரிசை அந்த நொடியே விட்டுவிடு! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 113,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's urgent counsel—'அன்றே ஒழிய விடல்' (renounce unjust gain that very instant, even if it brings profit)—into a funny courtyard marble-game domino mishap kids immediately relate to.",
+          "hook_0_to_3s": "SPLAT! One sneaky nudge of a sandal turned a championship scoreboard into purple lemonade soup.",
+          "story": "At the courtyard marble finals, scorekeeper Ravi noticed something tempting: if he slid his sandal two inches to move the chalk boundary string, his team would win the giant jar of mango candies! He sneaked one toe forward—and snagged the string tied to the score stool! Down tipped the pitcher of purple jamun lemonade, soaking Ravi's scoreboard into mush while a passing goat happily crunched his chalk stick! Wiping purple drops off his nose, Ravi chuckled, canceled the crooked point on the spot, and stretched a fresh, honest chalk line. Even a sweet prize isn't worth keeping for one second if fairness gets bent!",
+          "kural_recitation": {
+            "tamil_text": "நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை\nஅன்றே யொழிய விடல்.",
+            "native_pronunciation_guide": "NUN-dray THUH-ri-num NUH-du-vi-kun-dhaam AAK-kuth-thai / UN-dray YO-zhi-yuh VI-dul"
+          },
+          "meaning": "Poet Thiruvalluvar gives a crystal-clear rule: even if stepping away from fairness seems to bring pure advantage and sweet rewards, let go of any unfair gain that very day—that very moment—without holding onto it!",
+          "closing_line": "If a prize comes from bending the rules, let it go that very second!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SPLAT! One sneaky sandal turned the chart into purple soup! 🟣💦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One tiny toe-nudge on the chalk line would win the candy jar..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "TWANG! His sneaky nudge tipped lemonade right onto his chart! 🐐"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Ravi laughed, dropped the unfair point, and redrew a fair line!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நன்றே தரினும் நடுவிகந்தாம் ஆக்கத்தை / அன்றே யொழிய விடல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even if unfair gain looks sweet, drop it that very instant!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "If a prize comes from bending rules, let it go right away! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 114,
+      "chapter_number": 12,
+      "chapter_name_tamil": "நடுவு நிலைமை",
+      "chapter_name_english": "Impartiality",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Mystery of the Two Unnamed Stone Rest-Houses!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Whether someone lived with true fairness or without it becomes unmistakable through the lasting legacy, good name, and upright children they leave behind.",
+      "master_script": {
+        "hook_0_to_3s": "Two unnamed stone rest-houses stood beside a river—how could travelers tell which builder was fair and which was crooked?",
+        "story": "Young stone-carver apprentice Velan stopped at Twin-Bridge Crossroads to solve an old village riddle. Decades ago, two master builders—one strictly fair, one greedy—had each raised a riverside rest-house and a family, yet neither chiseled his name onto any pillar. Looking closer, Velan solved it in a heartbeat! On the north porch, the builder's grown children cheerfully poured cool clay-pot water equally for rich merchants and dusty potters alike, and passersby blessed their parent's memory. On the south porch, weeds tangled cracked steps where elders still remembered unpaid masons. No stone nameplate was needed—what each life left behind told everything.",
+        "kural_narration": {
+          "tamil_line1": "தக்கார் தகவிலர் என்பது அவரவர்",
+          "tamil_line2": "எச்சத்தாற் காணப் படும்.",
+          "pronunciation_syllables": "Thak-kaar Tha-ka-vi-lar En-pa-dhu A-va-ra-var | Ech-chath-thaar Kaa-nap Pa-tum",
+          "iso_15919": "takkār takavilar eṉpatu avaravar / eccattāṟ kāṇap paṭum.",
+          "recitation_cadence_note": "Thoughtful, resonant storytelling cadence (~86 BPM). Contrast 'Thakkaar' (the fair and worthy) and 'thakavilar' (those lacking fairness) clearly in the opening two seers, flow smoothly through 'enpadhu avaravar', and land with clear revelation on 'echchaththaar kaanap patum'."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar explains how time reveals everyone's true character! Whether a person lived fairly ('Thakkaar') or unfairly ('Thakavilar') is clearly seen by their 'Echcham'—the upright values of the children they raise and the lasting good name or blame that remains after them.",
+        "memorable_closing_line": "A fair life needs no carved nameplate; the good legacy and kind footsteps left behind tell the whole story."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich 2.5D heritage Tamil folktale illustration with carved granite mandapam pillars, terracotta water pots, warm golden afternoon river light, and detective-clue magnifying highlights.",
+          "color_palette": [
+            "#BC6C25 (Terracotta Water-Pot Clay)",
+            "#DDA15E (Sunlit Granite Sandstone)",
+            "#283618 (Banyan Shade Olive)",
+            "#457B9D (Cool River Breeze Blue)",
+            "#FEFAE0 (Ivory Chisel Dust)"
+          ],
+          "character_design": "Velan (age 11): curious observant gaze, cotton headband of a young sculptor apprentice, ochre tunic with a small wooden mallet tucked in his sash. Two contrasting heritage stone mandapams (rest-houses) beside a winding Tamil river.",
+          "motion_graphics_and_icons": "Glowing magnifying clue rings over blank granite pillars, footsteps blooming into lotus motifs on the fair side versus tangled brambles on the unfair side, and a radiant golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Intriguing heritage mystery motif on plucked veena, bamboo flute, and soft frame drum (90 BPM); blossoms into warm, heartwarming strings at 0:12 as Velan spots the clue; ceremonial veena solo at 0:24; uplifting folk-orchestral finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Mysterious bamboo-flute question trill + soft stone echo"
+            },
+            {
+              "time": "0:06",
+              "cue": "Footsteps on river gravel + gentle tap on uncarved granite pillar"
+            },
+            {
+              "time": "0:12",
+              "cue": "Refreshing cool water pouring from clay pot + warm laughter of travelers"
+            },
+            {
+              "time": "0:18",
+              "cue": "Dry wind rustle through weeds on cracked south steps + 'aha!' chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple bell harmonic chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm river breeze + resonant stone-chisel bell ding"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Heritage storybook sans-serif font with deep olive-charcoal outline, warm ivory fill, and '#DDA15E' / '#457B9D' sandstone-gold and river-blue karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Eleven-year-old sculptor apprentice Velan stands at a riverside fork looking between two ancient stone rest-houses whose front pillars have blank, uncarved name-plaques.",
+            "graphics_and_overlays": "Two glowing mystery question seals over the blank pillars: 'NO NAMES CARVED — WHO WAS FAIR?'",
+            "audio_and_sfx": "Curious flute trill + crisp mystery chime.",
+            "on_screen_caption_en": "Two unnamed stone rest-houses—how could anyone tell which builder was fair? 🔍"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Velan runs his fingers across the smooth blank granite pillar as an animated flashback silhouette shows two builders from long ago—one measuring stones honestly, one cutting corners—before fading back to present day.",
+            "graphics_and_overlays": "Parchment riddle tag: '1 Fair Builder · 1 Crooked Builder · 0 Nameplates'.",
+            "audio_and_sfx": "Plucked veena mystery rhythm + gentle river flow.",
+            "on_screen_caption_en": "Long ago, one fair builder and one greedy builder left zero nameplates."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "At the north rest-house, the builder's kind grown children ladle cool clay-pot water equally to a silk-clad trader and a tired barefoot potter, while across the path weeds cover the empty, chipped south porch.",
+            "graphics_and_overlays": "Side-by-side clue glow: 'North: Kind Children & Grateful Praise' vs. 'South: Weeds & Old Grumbles'.",
+            "audio_and_sfx": "Cool water pouring + welcoming chatter contrasting with dry weed rustle.",
+            "on_screen_caption_en": "North had kind children and grateful memories; south had weeds and grumbles!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Velan nods knowingly with a quiet smile as golden footsteps and blooming jasmine vines trace from the north rest-house straight up into a glowing golden scroll.",
+            "graphics_and_overlays": "Shimmering key label: 'Echcham = Upright Children & Enduring Good Name!'",
+            "audio_and_sfx": "Warm discovery chord on flute and strings.",
+            "on_screen_caption_en": "No carved sign was needed—what each life left behind revealed the truth! 🌿"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi scroll unfurls above Twin-Bridge River. Each Tamil seer lights up in 4+3 cadence guided by a glowing golden sculptor's lotus-emblem.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden lotus karaoke marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "தக்கார் தகவிலர் என்பது அவரவர் / எச்சத்தாற் காணப் படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Two trees grow beside a stream: the 'Fair Life (Thakkaar)' tree bears sweet fruit, shade, and thriving saplings around it, while the crooked tree leaves behind dry thorns.",
+            "graphics_and_overlays": "Visual comparison: 'Fair or Unfair? ➔ Seen Clearly by Legacy & Offspring (Echcham)!'",
+            "audio_and_sfx": "Uplifting heritage strings and gentle chimes.",
+            "on_screen_caption_en": "Whether someone lived fairly is seen by the legacy and children they leave behind!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Accepting a cup of cool water at the north porch, Velan steps back to the river fork gazing across both stone rest-houses, looping smoothly into Scene 1's framing.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #114 · Chapter 12: Impartiality' + heritage lotus seal.",
+            "audio_and_sfx": "Warm folk-orchestral cadence + clear bell chime.",
+            "on_screen_caption_en": "A fair life needs no nameplate; the good legacy left behind tells all! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 114,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் கூறும் 'நன்மக்கள்' மற்றும் மு.வரதராசனார், சாலமன் பாப்பையா கூறும் 'எஞ்சி நிற்கும் புகழும் பிள்ளைகளின் ஒழுக்கமும்' ஆகிய இரு மரபுப் பொருள்களையும் இணைத்து, பெயர்ப் பலகை இல்லாத இரு கர்மண்டபங்களின் புதிர் வழியே விளக்குகிறது.",
+          "hook_0_to_3s": "ஆற்றங்கரையில் பெயரே பொறிக்கப்படாத இரண்டு கல் மண்டபங்கள்—இதில் எதைக் கட்டியவர் நீதியாளர் என்று எப்படிக் கண்டுபிடிப்பது?",
+          "story": "இளம் சிற்பிச் சீடன் வேலன் இரட்டைப் பாலம் கிராமத்தில் ஒரு பழைய புதிரை எதிர்கொண்டான். பல ஆண்டுகளுக்கு முன் நேர்மையான சிற்பி ஒருவரும், பேராசை கொண்ட சிற்பி ஒருவரும் ஆளுக்கொரு கல் மண்டபம் கட்டி குடும்பம் நடத்தினர்; ஆனால் இருவருமே தூணில் தங்கள் பெயரைச் செதுக்கவில்லை! அருகே சென்று பார்த்த வேலனுக்கு நொடியில் விடை கிடைத்தது. வடக்கு மண்டபத்தில் அச்சிற்பியின் பிள்ளைகள் செல்வந்தர்க்கும் ஏழைத் தொழிலாளர்க்கும் ஒரே அன்போடு குளிர்ந்த பானை நீர் வழங்கினர்; ஊராரும் அவர் பெயரைப் போற்றினர். தெற்கு மண்டபமோ கூலி ஏமாந்த பழைய குறையோடு புதர் மண்டிக் கிடந்தது! ஒருவர் விட்டுச் செல்லும் நன்மக்களும் நற்பெயருமே அவரின் நீதியைக் காட்டிக் கொடுத்தன.",
+          "kural_recitation": {
+            "tamil_text": "தக்கார் தகவிலர் என்பது அவரவர்\nஎச்சத்தாற் காணப் படும்.",
+            "native_pronunciation_guide": "தக்-கார் · தக-வில · ரென்-ப · தவர-வ | ரெச்-சத்-தாற் · காணப் · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவர் நடுவுநிலைமை உடைய நேர்மையாளரா அல்லது நீதி தவறியவரா என்பதை, அவருக்குப் பின் எஞ்சி நிற்கும் அவருடைய பிள்ளைகளின் நற்பண்புகளாலும் நிலைத்த புகழ் அல்லது பழியாலும் தெளிவாக அறிந்து கொள்ளலாம் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நேர்மையான வாழ்விற்குப் பெயர்ப்பலகை தேவையில்லை; விட்டுச் செல்லும் நற்புகழும் நன்மக்களுமே சாட்சி.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பெயரில்லாத இரு மண்டபங்கள்—எவர் நீதியாளர் என எப்படி அறிவது? 🔍"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நேர்மையாளரும் பேராசைக்காரரும் தூணில் தங்கள் பெயரைப் பொறிக்கவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வடக்கே பண்பான பிள்ளைகளும் புகழும்; தெற்கே புதரும் பழியும்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "விட்டுச் சென்ற நற்பெயரும் நன்மக்களுமே உண்மையைக் காட்டின! 🌿"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தக்கார் தகவிலர் என்பது அவரவர் / எச்சத்தாற் காணப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நீதியாளரா இல்லையா என்பதை எஞ்சி நிற்கும் புகழும் மக்களும் காட்டும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "நேர்மையான வாழ்விற்கு விட்டுச் செல்லும் நற்புகழே சிறந்த அடையாளம்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 114,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Weaves together both classical interpretations of 'எச்சம்'—upright children/posterity (Parimelazhagar, G.U. Pope) and enduring reputation/legacy (Mu. Varadarajan, Solomon Pappaiya)—through a riverside village builder mystery.",
+          "hook_0_to_3s": "Two unnamed stone rest-houses stood beside a river—how could travelers tell which builder was fair and which was crooked?",
+          "story": "Young stone-carver apprentice Velan stopped at Twin-Bridge Crossroads to solve an old village riddle. Decades ago, two master builders—one strictly fair, one greedy—had each raised a riverside rest-house and a family, yet neither chiseled his name onto any pillar. Looking closer, Velan solved it in a heartbeat! On the north porch, the builder's grown children cheerfully poured cool clay-pot water equally for rich merchants and dusty potters alike, and passersby blessed their parent's memory. On the south porch, weeds tangled cracked steps where elders still remembered unpaid masons. No stone nameplate was needed—what each life left behind told everything.",
+          "kural_recitation": {
+            "tamil_text": "தக்கார் தகவிலர் என்பது அவரவர்\nஎச்சத்தாற் காணப் படும்.",
+            "native_pronunciation_guide": "THUK-kaar THUH-kuh-vi-lur EN-puh-dhu UH-vuh-ruh-vur / ECH-chuth-thaar KAA-nup PUH-dum"
+          },
+          "meaning": "Poet Thiruvalluvar explains how time reveals everyone's true character: whether a person lived fairly and uprightly ('Thakkaar') or unfairly ('Thakavilar') is clearly known by what remains after them—their upright children and the lasting good name they leave behind.",
+          "closing_line": "A fair life needs no carved nameplate; the good legacy and kind footsteps left behind tell the whole story.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Two unnamed stone rest-houses—how could you tell which builder was fair? 🔍"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One fair builder and one greedy builder left zero carved nameplates."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "North had kind children and gratitude; south had weeds and grumbles!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "No sign was needed—what each life left behind revealed the truth! 🌿"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தக்கார் தகவிலர் என்பது அவரவர் / எச்சத்தாற் காணப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Fair and unfair lives are known by the children and legacy left behind!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "A fair life needs no nameplate; the good legacy left behind tells all! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 115,
+      "chapter_number": 12,
+      "chapter_name_tamil": "நடுவு நிலைமை",
+      "chapter_name_english": "Impartiality",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Snapped Kite Sticks and the Twins Who Kept Their Price Fair!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Loss and gain visit every life, yet keeping one's heart unbent and strictly fair through both good times and hard times is the true ornament of wise people.",
+      "master_script": {
+        "hook_0_to_3s": "Anyone can play fair while winning; the real test arrives when a sudden gust snaps your kite frames.",
+        "story": "Twins Kavin and Nila ran a Saturday paper-kite table by the breezy park field. All morning, twenty bright kites sold in a flash! Then an afternoon gust knocked over their display rack and snapped half their bamboo sticks. Kavin uncapped a marker: \"Quick, let's double the price on our last four kites to recover our loss—nobody else has any left!\" Nila tapped their painted wooden sign: \"Hey, five coins was fair when we were booming at sunrise. If one bad wind makes us overcharge our friends, our hearts bend worse than those bamboo sticks!\" Kavin paused, grinned, and clicked the cap shut: \"You're right. Same fair five coins, calm breeze or wild gust.\"",
+        "kural_narration": {
+          "tamil_line1": "கேடும் பெருக்கமும் இல்லல்ல நெஞ்சத்துக்",
+          "tamil_line2": "கோடாமை சான்றோர்க் கணி.",
+          "pronunciation_syllables": "Ke-tum Pe-ruk-ka-mum Il-lal-la Nen-jath-thuk | Ko-taa-mai Saan-drork Ka-ni",
+          "iso_15919": "kēṭum perukkamum illalla neñcattuk / kōṭāmai cāṉṟōrk kaṇi.",
+          "recitation_cadence_note": "Balanced, noble, uplifting cadence (~88 BPM). Pair 'Ketum' (loss) and 'perukkamum' (abundance) like two waves rising and falling, hold steady through 'illalla nenjaththuk', and let 'kotaamai saandrork kani' shine like a crowning jewel."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar reminds us that losses and gains happen in everyone's life—neither is unusual! Because ups and downs come and go, refusing to let your heart tilt into unfairness during tough losses or big wins is the brightest jewel—'Ani'—that wise people wear!",
+        "memorable_closing_line": "Ups and downs visit everyone, yet an unbending, fair heart is the brightest jewel of the wise."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Breezy, vibrant 2.5D/3D outdoor festival animation with translucent tissue-paper kites glowing against coastal blue skies, dynamic wind ribbons, and warm sibling expressions.",
+          "color_palette": [
+            "#E63946 (Crimson Paper Kite)",
+            "#00B4D8 (Coastal Sky Breeze Cyan)",
+            "#FFD166 (Sunlit Jewel Gold)",
+            "#06D6A0 (Park Meadow Mint)",
+            "#1D3557 (Steady Compass Navy)"
+          ],
+          "character_design": "Twins Kavin and Nila (age 12): Kavin in a mint graphic tee holding a thick black marker and kite spool; Nila in a bright coral kurta-top over jeans pointing calmly at their hand-painted 'FAIR KITES — 5 COINS' wooden sign.",
+          "motion_graphics_and_icons": "Up-arrow ('Morning Boom!') and down-arrow ('Afternoon Gust!') waves rolling past an unmoving golden heart-compass, crossed-out '10 COINS' doodle reverting to glowing '5 COINS', and a radiant golden Olai Chuvadi scroll soaring amidst kites."
+        },
+        "audio_direction": {
+          "bgm": "Upbeat acoustic ukulele, bansuri flute, and hand-clap percussion (104 BPM) for the morning kite rush; brief dramatic wind-whoosh dip at 0:09; warm peer-banter guitar groove at 0:13; noble Tamil veena and santoor at 0:24; soaring joyful finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Fluttering kite paper in crisp wind + bamboo stick 'snap!'"
+            },
+            {
+              "time": "0:05",
+              "cue": "Cheerful coin jingle followed by sudden gusty wind whoosh + rack clatter"
+            },
+            {
+              "time": "0:12",
+              "cue": "Marker cap 'pop!' + Nila's gentle finger-tap 'tok-tok' on wooden price board"
+            },
+            {
+              "time": "0:19",
+              "cue": "Satisfying marker cap 'click-shut!' + twin fist-bump thud"
+            },
+            {
+              "time": "0:24",
+              "cue": "Sparkling jewel chime + golden palm-leaf scroll unfurl in the sky"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soaring kite whoosh + bright harmonic bell chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean bold rounded font with deep compass-navy outline, crisp white fill, and '#FFD166' / '#06D6A0' jewel-gold and meadow-mint karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Dynamic split-beat: colorful tissue kites soar effortlessly in bright sun, then a sudden wind-ribbon gusts across the twins' table, snapping three bamboo kite frames in half!",
+            "graphics_and_overlays": "Wind-meter gauge swinging from 'WINNING STREAK!' to 'SUDDEN LOSS!'",
+            "audio_and_sfx": "Kite paper flutter + sudden wind gust + crisp bamboo 'snap!'",
+            "on_screen_caption_en": "Playing fair while winning is easy—the real test comes when sticks snap! 🪁"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Looking at the broken bamboo sticks, twelve-year-old Kavin uncaps a marker and hovers it over their '5 COINS' wooden sign, eager to write '10 COINS' on the last four unbroken kites.",
+            "graphics_and_overlays": "Thought bubble above Kavin: 'Last 4 Kites ➔ Charge Double to Make Back Loss?'",
+            "audio_and_sfx": "Marker cap 'pop!' + tense pizzicato strings.",
+            "on_screen_caption_en": "\"Let's double the price on our last four kites to recover our loss!\""
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Twin sister Nila rests two fingers calmly on the painted '5 COINS' sign and points from the broken bamboo stick to her heart with a wry, friendly grin; Kavin stops mid-stroke and thinks.",
+            "graphics_and_overlays": "Visual contrast icon: 'Snapped Bamboo Stick ≠ Bent Unfair Heart!'",
+            "audio_and_sfx": "Gentle wooden board tap + warm acoustic guitar chord.",
+            "on_screen_caption_en": "\"If one rough wind makes us overcharge friends, our hearts bend too!\""
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin chuckles, clicks the marker cap firmly shut, and bumps fists with Nila as four younger kids happily buy the remaining kites at the same fair five-coin price, sending a golden heart-jewel floating skyward.",
+            "graphics_and_overlays": "Glowing crest: 'Unbent Heart (Kodaamai) = True Jewel of the Wise!'",
+            "audio_and_sfx": "Crisp marker 'click!' + cheerful kids' cheers + jewel chime.",
+            "on_screen_caption_en": "Kavin capped the marker—same fair price in boom or bust! 💎"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi scroll unfurls against the coastal blue sky framed by soaring colorful kites. Each Tamil seer glows in 4+3 cadence with a sparkling golden jewel marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden jewel highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and santoor accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கேடும் பெருக்கமும் இல்லல்ல நெஞ்சத்துக் / கோடாமை சான்றோர்க் கணி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Two ocean waves labeled 'Gains (Perukkam)' and 'Losses (Kedu)' rise and fall around a steady lighthouse whose beam shines straight and level like a glowing golden necklace jewel ('Ani').",
+            "graphics_and_overlays": "Icon equation: 'Ups & Downs Happen to All + Unbending Heart = Ornament of the Wise!'",
+            "audio_and_sfx": "Soaring orchestral strings and bansuri melody.",
+            "on_screen_caption_en": "Losses and gains visit everyone—staying fair in both adorns the wise!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavin and Nila launch a repaired patchwork kite high into the sunny breeze together, its tail ribbon curving across the sky to loop smoothly back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #115 · Chapter 12: Impartiality' + golden jewel emblem.",
+            "audio_and_sfx": "Joyful ukulele-flute crescendo + crisp kite-wind chime.",
+            "on_screen_caption_en": "An unbending, fair heart through ups and downs is the brightest jewel! 💎✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 115,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'கேடும் பெருக்கமும் இல்லல்ல' (வாழ்வில் இழப்பும் இலாபமும் இயல்பானவை), 'நெஞ்சத்துக் கோடாமை சான்றோர்க்கு அணி' (இரண்டிலும் மனம் கோணாமல் நிற்பதே சான்றோர்க்கு அழகு) என்ற கருத்தை இரட்டையர்களின் காற்றாடிக் கடை உரையாடல் மூலம் இயல்பாகப் புரிய வைக்கிறது.",
+          "hook_0_to_3s": "வெற்றி பெறும்போது நேர்மையாக இருப்பது எளிது; பலத்த காற்று காற்றாடிக் குச்சிகளை உடைக்கும்போதுதான் உண்மையான சோதனை!",
+          "story": "இரட்டையர்களான கவினும் நிலாவும் பூங்கா மைதானத்தில் காகிதக் காற்றாடிக் கடை போட்டனர். காலையில் இருபது காற்றாடிகள் விறுவிறுவென விற்றுத் தீர்ந்தன! மதியமோ திடீரென வீசிய சுழற்காற்றில் ஸ்டாண்டு சாய்ந்து பாதி மூங்கில் குச்சிகள் உடைந்தன. உடனே பேனாவை எடுத்த கவின், \"நஷ்டத்தை ஈடுகட்ட மீதியுள்ள நான்கு காற்றாடிகளின் விலையை இரட்டிப்பாக்கிடலாம்!\" என்றான். நிலா விலைப்பலகையைத் தட்டி, \"காலையில் இலாபம் வந்தபோது ஐந்து நாணயம் நியாயமாகத் தெரிந்ததுதானே? ஒரு பலத்த காற்றுக்கு நண்பர்களிடம் அதிக விலை கேட்டால், மூங்கில் குச்சியைவிட நம் மனமல்லவா வளைந்துபோகும்!\" என்றாள். புன்னகைத்த கவின் பேனாவை மூடினான்—\"சரிதான், இலாபமோ நஷ்டமோ அதே நேர்மையான விலை!\"",
+          "kural_recitation": {
+            "tamil_text": "கேடும் பெருக்கமும் இல்லல்ல நெஞ்சத்துக்\nகோடாமை சான்றோர்க் கணி.",
+            "native_pronunciation_guide": "கேடும் · பெருக்-கமு · மில்-லல்-ல · நெஞ்-சத்-துக் | கோடா-மை · சான்-றோர்க் · கணி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வாழ்க்கையில் இழப்பும் உயர்வும் எல்லோருக்கும் வரக்கூடிய இயற்கையான நிகழ்வுகளே; எனவே துன்பம் வரும்போதும் சரி, செல்வம் பெருகும்போதும் சரி, மனத்தில் சற்றும் நடுவுநிலைமை தவறாமல் உறுதியாக நிற்பதே அறிவுடைய சான்றோர்க்கு உண்மையான அணிகலனாகும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "தாழ்வும் உயர்வும் வாழ்வில் இயல்பே; இரண்டிலும் வளையாத நேர்மையான நெஞ்சமே சான்றோர்க்கு அழகிய அணிகலன்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "காற்று குச்சிகளை உடைக்கும்போதுதான் நேர்மைக்கு உண்மையான சோதனை! 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"நஷ்டத்தை ஈடுகட்ட மீதி காற்றாடிகளுக்கு இரட்டிப்பு விலை வைக்கலாமா?\""
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"நஷ்டத்திற்காக அதிக விலை கேட்டால் நம் மனமும் வளைந்துபோகுமே!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பேனாவை மூடிய கவின்—இலாபமோ நஷ்டமோ அதே நேர்மையான விலை! 💎"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கேடும் பெருக்கமும் இல்லல்ல நெஞ்சத்துக் / கோடாமை சான்றோர்க் கணி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தாழ்விலும் உயர்விலும் மனம் கோணாமல் இருப்பதே சான்றோர்க்கு அழகு!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "எந்நிலையிலும் வளையாத நேர்மையான நெஞ்சமே உயர்ந்த அணிகலன்! 💎✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 115,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Thiruvalluvar's 'கேடும் பெருக்கமும் இல்லல்ல' (loss and gain are natural to all) and 'நெஞ்சத்துக் கோடாமை சான்றோர்க்கு அணி' (an unswerving heart is the ornament of the wise) through relatable twin banter at a windy Saturday kite stall.",
+          "hook_0_to_3s": "Anyone can play fair while winning; the real test arrives when a sudden gust snaps your kite frames.",
+          "story": "Twins Kavin and Nila ran a Saturday paper-kite table by the breezy park field. All morning, twenty bright kites sold in a flash! Then an afternoon gust knocked over their display rack and snapped half their bamboo sticks. Kavin uncapped a marker: \"Quick, let's double the price on our last four kites to recover our loss—nobody else has any left!\" Nila tapped their painted wooden sign: \"Hey, five coins was fair when we were booming at sunrise. If one bad wind makes us overcharge our friends, our hearts bend worse than those bamboo sticks!\" Kavin paused, grinned, and clicked the cap shut: \"You're right. Same fair five coins, calm breeze or wild gust.\"",
+          "kural_recitation": {
+            "tamil_text": "கேடும் பெருக்கமும் இல்லல்ல நெஞ்சத்துக்\nகோடாமை சான்றோர்க் கணி.",
+            "native_pronunciation_guide": "KAY-dum PEH-ruk-kuh-mum IL-lul-luh NEN-juth-thuk / KOH-daa-mai SAAN-drork KUH-ni"
+          },
+          "meaning": "Poet Thiruvalluvar reminds us that losses and gains visit everyone's life—neither is unusual! Because ups and downs happen to all, keeping your heart straight and unbending in fairness during both hard losses and big wins is the brightest jewel that adorns the wise.",
+          "closing_line": "Ups and downs visit everyone, yet an unbending, fair heart is the brightest jewel of the wise.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Playing fair while winning is easy—the test comes when sticks snap! 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"Let's double the price on our last four kites to recover our loss!\""
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"If one rough wind makes us overcharge friends, our hearts bend too!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Kavin capped the marker—same fair price in boom or bust! 💎"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கேடும் பெருக்கமும் இல்லல்ல நெஞ்சத்துக் / கோடாமை சான்றோர்க் கணி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Losses and gains visit all—staying fair in both adorns the wise!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "An unbending, fair heart is the brightest jewel of the wise! 💎✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 116,
+      "chapter_number": 12,
+      "chapter_name_tamil": "நடுவு நிலைமை",
+      "chapter_name_english": "Impartiality",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Sneaky Chalk-Line Slip-Up!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "The moment our own heart starts leaning away from fairness toward a dishonest shortcut, we should recognize that thought itself as an early warning sign of trouble ahead.",
+      "master_script": {
+        "hook_0_to_3s": "SPLASH-CLATTER! Ten shiny glass marbles skidded straight under the prickly rosebush.",
+        "story": "Chosen as referee for the courtyard marble championship, eleven-year-old Kavin promised to judge every shot fairly. When his best buddy's blue striker stopped two inches short of the chalk ring, a sneaky idea flickered in Kavin's head: he could subtly scuff a new chalk line closer with his sandal while the others tied their shoelaces! Mid-scoot, Kavin's heel landed squarely on a stray marble—sending his feet flying, flipping his tin scoreboard into a full watering can, and soaking his shorts! Wringing out his hem with a sheepish laugh, Kavin realized trouble didn't wait for the match to end; it started the very second his heart stepped off the fair line.",
+        "kural_narration": {
+          "tamil_line1": "கெடுவல்யான் என்பது அறிகதன் நெஞ்சம்",
+          "tamil_line2": "நடுவொரீஇ அல்ல செயின்.",
+          "pronunciation_syllables": "Ke-tu-val-yaan En-pa-dhu A-ri-ka-dhan Nen-jam | Na-tu-vo-ree-i Al-la Se-yin",
+          "iso_15919": "keṭuvalyāṉ eṉpatu aṟikataṉ neñcam / naṭuvorīi alla ceyiṉ.",
+          "recitation_cadence_note": "Clear, alert, reflective cadence (~88 BPM). Articulate 'Ketuvalyaan · enpadhu · arikadhan · nenjam' with steady rhythmic weight, pause briefly after 'nenjam', draw out the classical vowel cluster in 'நடுவொரீஇ' ('natu-vo-ree-i') smoothly, and close crisply on 'alla seyin'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that fairness begins inside our own thoughts. If our heart even thinks about leaving impartiality behind to do something unfair, we should treat that very thought like a loud warning bell telling us, 'Careful, I am heading toward a fall!'",
+        "memorable_closing_line": "The moment your heart leans away from fairness, consider it a loud warning bell to turn right back."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, expressive 3D cartoon animation with slapstick squash-and-stretch timing, warm afternoon courtyard sunlight, chalk-dust textures, and jewel-toned glass marbles.",
+          "color_palette": [
+            "#FFB703 (Courtyard Afternoon Gold)",
+            "#219EBC (Swirl-Glass Marble Blue)",
+            "#FB8500 (Terracotta Tin Orange)",
+            "#8ECAE6 (Splash Water Sky)",
+            "#2A9D8F (Veranda Leaf Teal)"
+          ],
+          "character_design": "Kavin (age 11): energetic build, tousled black hair, referee whistle on a red lanyard, rolled-up denim shorts, rubber flip-flops, holding chalk and a small tin scoreboard; three neighborhood kids gathered around a swept courtyard marble circle.",
+          "motion_graphics_and_icons": "Dotted comic trajectory arrows on Kavin's sneaky toe-scoot, cartoon warning-bell icon ('DING-DING!') popping over his chest, splash droplets freezing mid-air, and a golden Olai Chuvadi scroll leveling out like a straight chalk line."
+        },
+        "audio_direction": {
+          "bgm": "Opens with bouncy marimba and comic tuba plucks (112 BPM) for the courtyard match; sneaks into tiptoe pizzicato strings at 0:08; erupts with a slapstick slide-whistle and splash rimshot at 0:13; settles into dignified Tamil veena and mridangam at 0:24; finishes with an upbeat acoustic guitar groove at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Clattering glass marbles + comic watering-can splash"
+            },
+            {
+              "time": "0:05",
+              "cue": "Referee whistle chirp + chalk drawing on courtyard stone"
+            },
+            {
+              "time": "0:09",
+              "cue": "Sneaky tiptoe pluck + tiny red warning-bell 'ting!'"
+            },
+            {
+              "time": "0:13",
+              "cue": "Cartoon marble-roll 'zip-whoosh!' + tin scoreboard clatter + water splash"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crisp chalk-line snap + cheerful marble 'clink!'"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Bold rounded sans-serif font with deep navy outline, crisp white fill, and '#FFB703' / '#219EBC' amber-to-marble-blue active word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze-frame mid-chaos: colorful glass marbles scatter beneath a rosebush while water arcs out of a tipped green watering can toward soaking-wet Kavin!",
+            "graphics_and_overlays": "Comic burst tag: 'HOW DID THE REFEREE END UP SOAKED?!'",
+            "audio_and_sfx": "Sharp marble clatter + splash impact + record-scratch rewind.",
+            "on_screen_caption_en": "SPLASH-CLATTER! Marbles skidded straight under the rosebush! 🫧"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rewind ten seconds: referee Kavin eyes his best buddy's blue marble resting two inches short of the chalk circle and slyly stretches his sandal out to smudge the line closer.",
+            "graphics_and_overlays": "Glowing inner-heart gauge tilting off-center with a tiny flashing alarm bell.",
+            "audio_and_sfx": "Tiptoe pizzicato strings + mischievous woodblock ticks.",
+            "on_screen_caption_en": "Referee Kavin tried to nudge the chalk line for his buddy..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin's sandal steps right onto a stray green marble! His legs windmill comically, launching his tin scoreboard straight into the watering can and drenching his shorts.",
+            "graphics_and_overlays": "Slapstick motion lines + popping water-splash stars.",
+            "audio_and_sfx": "Slide-whistle whoosh + tin clank + comical splash + friendly giggles.",
+            "on_screen_caption_en": "WHOOSH! One stray marble sent Kavin splashing into the watering can!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Laughing at himself, soggy Kavin redraws the true chalk line cleanly and taps his chest, realizing the trouble started the moment his heart leaned toward cheating.",
+            "graphics_and_overlays": "Heart compass snapping back to center 'FAIR', transforming into a golden scroll.",
+            "audio_and_sfx": "Warm bamboo flute transition + gentle chime.",
+            "on_screen_caption_en": "Trouble begins the very second our heart steps away from fairness! 🔔"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi scroll unfurls above the sunlit courtyard marble ring. Each Tamil seer lights up in 4+3 cadence with a bouncing blue-gold glass marble marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable karaoke glow + transliteration strip.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கெடுவல்யான் என்பது அறிகதன் நெஞ்சம் / நடுவொரீஇ அல்ல செயின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-screen diagram: on one side, a tilted heart triggers a red warning bell above a bumpy path; on the other, a centered heart shines steady green along a clear, sunny road.",
+            "graphics_and_overlays": "Clean icon equation: 'Unfair Thought ➔ Inner Warning Bell ➔ Choose the Fair Path!'",
+            "audio_and_sfx": "Bright acoustic strings + crisp bell ding.",
+            "on_screen_caption_en": "An unfair thought in your heart is an alarm bell warning of trouble ahead!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Still damp but grinning, Kavin blows his referee whistle fairly for the next round as marbles roll cleanly across the chalk ring, looping smoothly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #116 · Chapter 12: Impartiality'.",
+            "audio_and_sfx": "Cheerful whistle trill + upbeat marimba finale.",
+            "on_screen_caption_en": "When your heart leans off course, treat it as a bell to turn right back! ⚖️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 116,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "முற்றத்து கோலிக்குண்டு ஆட்டத்தில் நடுவராக நிற்கும் சிறுவனின் நகைச்சுவையான சறுக்கல் வழியே, 'நடுவுநிலை தவறி நினைத்தாலே அது கேட்டிற்கான அறிகுறி' என்ற பரிமேலழகர் மற்றும் மு.வ. கருத்தைக் குழந்தைகளுக்கு எளிமையாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "படார்-தொப்! பத்து பளபளக்கும் கோலிக்குண்டுகள் நேராக முள் ரோஜாச் செடிக்குள் உருண்டோடின.",
+          "story": "முற்றத்துக் கோலிக்குண்டுப் போட்டிக்கு நடுவராக நின்ற பதினொரு வயது கவின், பாரபட்சம் இல்லாமல் தீர்ப்பு சொல்வதாக வாக்குக் கொடுத்திருந்தான். ஆனால் அவன் உயிர் நண்பன் அடித்த நீலக் கோலி சுண்ணாம்பு வட்டத்திற்கு இரண்டு விரற்கடை வெளியே நின்றதும், கவின் மனதில் ஒரு குறுக்குப் புத்தி எட்டிப் பார்த்தது—மற்றவர்கள் பார்க்காதபோது செருப்பால் கோட்டைக் கொஞ்சம் தள்ளி வரைந்துவிட்டால் என்ன என்று காலை நீட்டினான்! அவ்வளவுதான், தரையில் கிடந்த இன்னொரு கோலி மேல் கால் வழுக்கி, கையிலிருந்த தகரப் பலகை பறந்து போய்த் தண்ணீர் வாளியைக் கவிழ்க்க, கவின் தொப்பலாக நனைந்து போனான்! ஈரக் கால்சட்டையைப் பிழிந்தபடி சிரித்த கவினுக்குப் புரிந்தது, மனம் நேர்மையை விட்டு விலக நினைத்த அந்த நொடியே சறுக்கல் தொடங்கிவிட்டது என்று.",
+          "kural_recitation": {
+            "tamil_text": "கெடுவல்யான் என்பது அறிகதன் நெஞ்சம்\nநடுவொரீஇ அல்ல செயின்.",
+            "native_pronunciation_guide": "கெடு-வல்-யான் · என்-பது · அறி-க-தன் · நெஞ்-சம் | நடு-வொரீ-இ · அல்-ல · செயின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நம் நெஞ்சம் நடுவுநிலைமையை விட்டு விலகி ஒரு சின்னத் தவறு செய்ய நினைத்தாலே, 'நான் சறுக்கி விழப் போகிறேன்' என்று நம்மை நாமே எச்சரிக்கும் மணியோசையாக அதைப் புரிந்துகொள்ள வேண்டும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "மனம் நியாயத்தை விட்டுச் சாய நினைக்கும் முதல் நொடியே உடனே திருந்தச் சொல்லும் எச்சரிக்கை மணி.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்-தொப்! கோலிக்குண்டுகள் ரோஜாச் செடிக்குள் உருண்டோடின! 🫧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நண்பனுக்காகச் சுண்ணாம்புக் கோட்டை நகர்த்த நினைத்தான் நடுவர் கவின்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சர்ர்ர்! கோலியில் கால் வழுக்கித் தண்ணீர் வாளி கவிழ்ந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மனம் நேர்மையை விட்டு விலகிய நொடியே சறுக்கல் தொடங்கிவிடும்! 🔔"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கெடுவல்யான் என்பது அறிகதன் நெஞ்சம் / நடுவொரீஇ அல்ல செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தவறான எண்ணம் தோன்றுவதே கேட்டிற்கான முதல் எச்சரிக்கை அறிகுறி!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "மனம் சாய நினைக்கும்போதே விழித்துக்கொண்டு நேர்மைப் பாதைக்குத் திரும்புவோம்! ⚖️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 116,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Parimelazhagar's classic insight—that even entertaining an unfair thought in one's heart is an early omen of self-undoing—to life through a relatable, slapstick backyard marble-referee mishap.",
+          "hook_0_to_3s": "SPLASH-CLATTER! Ten shiny glass marbles skidded straight under the prickly rosebush.",
+          "story": "Chosen as referee for the courtyard marble championship, eleven-year-old Kavin promised to judge every shot fairly. When his best buddy's blue striker stopped two inches short of the chalk ring, a sneaky idea flickered in Kavin's head: he could subtly scuff a new chalk line closer with his sandal while the others tied their shoelaces! Mid-scoot, Kavin's heel landed squarely on a stray marble—sending his feet flying, flipping his tin scoreboard into a full watering can, and soaking his shorts! Wringing out his hem with a sheepish laugh, Kavin realized trouble didn't wait for the match to end; it started the very second his heart stepped off the fair line.",
+          "kural_recitation": {
+            "tamil_text": "கெடுவல்யான் என்பது அறிகதன் நெஞ்சம்\nநடுவொரீஇ அல்ல செயின்.",
+            "native_pronunciation_guide": "KE-tu-val-yaan EN-puh-dhu UH-ri-kuh-dhan NEN-jum / NUH-tu-vo-ree-ee UL-luh SE-yin"
+          },
+          "meaning": "Thiruvalluvar teaches that fairness starts right inside our own thoughts. If our heart even thinks about leaving fairness behind to do something wrong, we should treat that thought like a loud warning bell saying, 'Watch out, trouble is right ahead!'",
+          "closing_line": "The moment your heart leans away from fairness, consider it a loud warning bell to turn right back.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SPLASH-CLATTER! Marbles skidded under the rosebush! 🫧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Referee Kavin tried to nudge the chalk line for his buddy..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "WHOOSH! A stray marble sent Kavin into the watering can!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Trouble starts the second our heart steps off the fair line! 🔔"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கெடுவல்யான் என்பது அறிகதன் நெஞ்சம் / நடுவொரீஇ அல்ல செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "An unfair thought in your heart is an early warning bell!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "When your heart leans off course, turn right back to fairness! ⚖️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 117,
+      "chapter_number": 12,
+      "chapter_name_tamil": "நடுவு நிலைமை",
+      "chapter_name_english": "Impartiality",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Richest Repair Stall on the Rainy Street",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even if a person who stands unshakably in fairness and goodness lives with very little money, wise people never view that simplicity as failure—they honor it as true dignity.",
+      "master_script": {
+        "hook_0_to_3s": "Rain drummed on the patched tin roof of Master Selvam's tiny bicycle repair stall.",
+        "story": "Waiting for her school van under the bus-stop shelter, nine-year-old Meera noticed Master Selvam's worn sandals stitched together with twine and his small dented lunch box. Just then, a hurried scooter rider sped off, dropping a folded bank note right beside Selvam's wrench tray. Without hesitating a second, Selvam splashed down the wet lane, flagged the rider at the corner, and handed every rupee back—even refusing an extra tip for a loose brake cable he had promised to tighten for free. As Selvam walked back, the tea-seller, the postman, and the fruit vendor each greeted him with deep respect. Meera realized nobody on that street saw Selvam's patched stall as poor; his rock-steady honesty made him tower like a king.",
+        "kural_narration": {
+          "tamil_line1": "கெடுவாக வையாது உலகம் நடுவாக",
+          "tamil_line2": "நன்றிக்கண் தங்கியான் தாழ்வு.",
+          "pronunciation_syllables": "Ke-tu-vaa-ka Vai-yaa-dhu U-la-kam Na-tu-vaa-ka | Nan-drik-kan Than-gi-yaan Thaazh-vu",
+          "iso_15919": "keṭuvāka vaiyātu ulakam naṭuvāka / naṉṟikkaṇ taṅkiyāṉ tāḻvu.",
+          "recitation_cadence_note": "Warm, dignified, reassuring tempo (~86 BPM). Flow evenly across 'Ketuvaaka · vaiyaadhu · ulakam · natuvaaka' with calm poise, breathe softly after 'natuvaaka', emphasize 'நன்றிக்கண் தங்கியான்' ('nandrikkan thangiyaan') with heartfelt respect, and land gently on 'thaazhvu'."
+        },
+        "kid_friendly_meaning": "Sometimes choosing strict fairness and honesty means turning down easy shortcuts, leaving a person with humble pockets. Thiruvalluvar promises that wise people across the world never look down on such poverty as ruin—they admire a steadfast, upright life as real greatness!",
+        "memorable_closing_line": "Empty pockets never make an honest heart poor in the eyes of the wise."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D storybook animation with atmospheric monsoon street reflections, glowing tea-stall lanterns, rain-slicked cobblestones, and gentle human expressions.",
+          "color_palette": [
+            "#3D5A80 (Monsoon Slate Blue)",
+            "#EE6C4D (Warm Tea-Lantern Rust)",
+            "#F4A261 (Amber Streetlight Glow)",
+            "#E0FBFC (Raindrop Mist Silver)",
+            "#293241 (Wet Cobblestone Charcoal)"
+          ],
+          "character_design": "Meera (age 9): braided hair with navy ribbons, yellow school backpack under a bus-stop awning; Master Selvam (mid-40s): kindly eyes, salt-and-pepper mustache, grease-smudged khaki apron, twine-mended sandals, holding an iron spanner beside a neat wooden bicycle-repair crate.",
+          "motion_graphics_and_icons": "Subtle golden aura radiating around Selvam's humble wooden stall as neighbors tip their hats, rain ripples forming a crown reflection in a street puddle, and a golden Olai Chuvadi scroll glowing softly against the rainy sky."
+        },
+        "audio_direction": {
+          "bgm": "Begins with gentle rain ambience, soft acoustic guitar harmonics, and warm cello notes (84 BPM); lifts into hopeful piano and flute at 0:11 as Selvam jogs through the rain; transitions at 0:24 to soulful Tamil veena and soft tabla; swells into a serene, dignified string chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady rain drumming on tin roof + soft bicycle bell 'tring-tring'"
+            },
+            {
+              "time": "0:06",
+              "cue": "Scooter engine pull-away + wet paper flutter landing by wrench tray"
+            },
+            {
+              "time": "0:12",
+              "cue": "Quick footsteps splashing through shallow rain puddles"
+            },
+            {
+              "time": "0:18",
+              "cue": "Porcelain tea-glass clink + warm murmur of neighbors' greetings"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle brass chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft sunbeam harp arpeggio breaking through rain clouds"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean humanist rounded font with charcoal-blue outline, warm cream fill, and '#F4A261' lantern-gold word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of silver raindrops tapping a patched tin awning over Master Selvam's tiny roadside bicycle stall while Meera watches quietly from the nearby bus shelter.",
+            "graphics_and_overlays": "Soft glowing caption card: 'TINY STALL. BIGGEST RESPECT ON THE STREET.'",
+            "audio_and_sfx": "Rhythmic rain on tin + gentle bicycle-wheel spin.",
+            "on_screen_caption_en": "Rain drummed on the patched roof of Master Selvam's tiny bike stall. 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Meera notices Selvam's twine-stitched sandals just as a departing scooter rider unknowingly drops a folded bank note beside Selvam's worn toolbox.",
+            "graphics_and_overlays": "Subtle spotlight ring around the fallen note on the wet pavement.",
+            "audio_and_sfx": "Soft cello pulse + scooter putter fading down the lane.",
+            "on_screen_caption_en": "A hurried rider dropped money right beside Selvam's worn toolbox..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Selvam jogs through the rain to return the note at the corner and waves off a reward, keeping his word on a free brake check.",
+            "graphics_and_overlays": "Warm amber heart-ripple expanding as the grateful rider clasps hands in thanks.",
+            "audio_and_sfx": "Puddle splashes + uplifting flute phrase.",
+            "on_screen_caption_en": "Selvam ran through the rain to return every rupee—and refused any tip!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Neighbors along the lane offer Selvam hot tea and respectful nods; in a puddle beneath his patched stall, Meera sees a golden crown shimmer in the water's reflection.",
+            "graphics_and_overlays": "Puddle ripple rising upward to unfurl the golden palm-leaf scroll.",
+            "audio_and_sfx": "Gentle tea-cup clink + warm string swell.",
+            "on_screen_caption_en": "Nobody saw his humble stall as poor—honesty earned him true honor! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls above the rain-washed street illuminated by warm lanterns. Each Tamil seer glows in 4+3 cadence with a steady lantern-flame karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing lantern-gold marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft tabla accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கெடுவாக வையாது உலகம் நடுவாக / நன்றிக்கண் தங்கியான் தாழ்வு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook illustration of an upright person standing steady on a stone pillar of 'Fairness & Virtue' while wise elders and community members look up with admiration.",
+            "graphics_and_overlays": "Visual equation: 'Steadfast Fairness + Humble Means = True Dignity (Never Failure!)'",
+            "audio_and_sfx": "Serene orchestral strings + soft bell harmonic.",
+            "on_screen_caption_en": "The wise never view an upright person's humble life as failure!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "As a sunbeam breaks through the drizzle, Meera waves goodbye from her arriving school van while Selvam tunes a bicycle wheel under his patched tin roof, looping to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #117 · Chapter 12: Impartiality'.",
+            "audio_and_sfx": "Warm acoustic guitar chord + crisp bicycle bell chime.",
+            "on_screen_caption_en": "Empty pockets never make an honest heart poor to the wise! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 117,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மழை நாளில் தெருவோர சைக்கிள் கடை நடத்தும் எளிய மனிதரின் நேர்மையை ஒரு சிறுமி கவனிக்கும் அமைதியான காட்சி வழியே, 'அறவழியில் நிற்பவரின் வறுமையை உயர்ந்தோர் ஒருபோதும் தாழ்வாகக் கருத மாட்டார்கள்' என்ற குறள் கருத்தைப் பதிய வைக்கிறது.",
+          "hook_0_to_3s": "செல்வம் மாமாவின் சின்ன சைக்கிள் கடையின் ஒட்டுப்போட்ட தகரக் கூரை மேல் மழை தாளம் போட்டது.",
+          "story": "பேருந்து நிறுத்தக் கூரையின் கீழே பள்ளி வேனுக்காகக் காத்திருந்த ஒன்பது வயது மீரா, செல்வம் மாமாவின் கயிறு தைத்த பழைய செருப்பையும் நசுங்கிய சிறிய சாப்பாட்டுப் பாத்திரத்தையும் கவனித்தாள். அப்போது அவசரமாகப் புறப்பட்ட ஸ்கூட்டர்க்காரர் ஒருவர் மடித்து வைத்த பணத்தாளைக் கருவிப் பெட்டி அருகே தவறவிட்டுச் சென்றார். ஒரு நொடி கூடத் தயங்காமல் மழையில் ஓடிப்போய் அந்தப் பணத்தைத் திருப்பிக் கொடுத்த செல்வம் மாமா, இலவசமாகச் சரிபார்ப்பதாகச் சொன்ன பிரேக் கம்பிக்குக் கொடுத்த அன்பளிப்பையும் அன்போடு மறுத்துவிட்டார். அவர் திரும்பி நடந்தபோது தேநீர்க் கடைக்காரரும் தபால்காரரும் எழுந்து நின்று வணக்கம் சொன்னார்கள். நேர்மையில் உறுதியாக நின்ற செல்வம் மாமாவின் எளிமையை அந்தத் தெருவில் யாருமே வறுமையாகப் பார்க்கவில்லை என்பதை மீரா புரிந்துகொண்டாள்.",
+          "kural_recitation": {
+            "tamil_text": "கெடுவாக வையாது உலகம் நடுவாக\nநன்றிக்கண் தங்கியான் தாழ்வு.",
+            "native_pronunciation_guide": "கெடு-வாக · வை-யாது · உல-கம் · நடு-வாக | நன்-றிக்-கண் · தங்-கி-யான் · தாழ்-வு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நடுவுநிலைமை தவறாமல் அறவழியில் உறுதியாக வாழும் ஒருவருக்குப் பணக் குறைவோ எளிய நிலையோ ஏற்பட்டாலும், சான்றோர் நிறைந்த இவ்வுலகம் அதை ஒருபோதும் தாழ்வாக எண்ணாது; உயர்ந்த செல்வமாகவே போற்றும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "நேர்மையான நெஞ்சம் கொண்டவரின் எளிய பையைச் சான்றோர் உலகம் ஒருபோதும் வறுமையென எண்ணாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "செல்வம் மாமாவின் சின்ன சைக்கிள் கூரை மேல் மழை தாளம் போட்டது. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஸ்கூட்டர்க்காரர் தவறவிட்ட பணம் கருவிப் பெட்டி அருகே விழுந்தது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மழையில் ஓடிப்போய் முழுப் பணத்தையும் திருப்பிக் கொடுத்தார் செல்வம்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அவரது எளிமையை யாரும் தாழ்வாகப் பார்க்கவில்லை; ஊரே மதித்தது! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கெடுவாக வையாது உலகம் நடுவாக / நன்றிக்கண் தங்கியான் தாழ்வு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அறவழியில் நிற்பவரின் வறுமையை உலகம் ஒருபோதும் கேடாகக் கருதாது!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நேர்மையான நெஞ்சத்தின் எளிமை சான்றோர் கண்ணில் உயர்ந்த செல்வமே! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 117,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Thiruvalluvar's teaching—that material modesty born of unswerving fairness is honored rather than pitied by the wise—through a quiet everyday observation at a neighborhood bicycle repair stall.",
+          "hook_0_to_3s": "Rain drummed on the patched tin roof of Master Selvam's tiny bicycle repair stall.",
+          "story": "Waiting for her school van under the bus-stop shelter, nine-year-old Meera noticed Master Selvam's worn sandals stitched together with twine and his small dented lunch box. Just then, a hurried scooter rider sped off, dropping a folded bank note right beside Selvam's wrench tray. Without hesitating a second, Selvam splashed down the wet lane, flagged the rider at the corner, and handed every rupee back—even refusing an extra tip for a loose brake cable he had promised to tighten for free. As Selvam walked back, the tea-seller, the postman, and the fruit vendor each greeted him with deep respect. Meera realized nobody on that street saw Selvam's patched stall as poor; his rock-steady honesty made him tower like a king.",
+          "kural_recitation": {
+            "tamil_text": "கெடுவாக வையாது உலகம் நடுவாக\nநன்றிக்கண் தங்கியான் தாழ்வு.",
+            "native_pronunciation_guide": "KE-tu-vaa-kuh VAI-yaa-dhu OO-luh-kum NUH-tu-vaa-kuh / NUN-drik-kun THUN-gi-yaan THAAZH-vu"
+          },
+          "meaning": "Sometimes choosing strict fairness and honesty means skipping easy shortcuts, leaving someone with very simple pockets. Thiruvalluvar assures us that wise people never look down on an upright person's humble life as failure—they respect that steadfast goodness as true wealth!",
+          "closing_line": "Empty pockets never make an honest heart poor in the eyes of the wise.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rain drummed on Master Selvam's tiny bicycle stall. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A hurried rider dropped money beside Selvam's worn toolbox..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Selvam ran through the rain to return every rupee!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Nobody saw his tiny stall as poor—honesty brought true honor! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கெடுவாக வையாது உலகம் நடுவாக / நன்றிக்கண் தங்கியான் தாழ்வு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "The wise never look down on an honest person's humble means!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Empty pockets never make an honest heart poor to the wise! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 118,
+      "chapter_number": 12,
+      "chapter_name_tamil": "நடுவு நிலைமை",
+      "chapter_name_english": "Impartiality",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Secret of the Golden Balance Scale",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Just like a balance scale that rests completely level before weighing honestly without leaning to either side, staying calm and unbiased is the true jewel of wise people.",
+      "master_script": {
+        "hook_0_to_3s": "What jewel shines brighter on a wise judge than a crown of pure gold?",
+        "story": "In an old stone pavilion beside a bustling Tamil market, brass-smith apprentice Ilan watched two flutists—one his own cousin, the other a traveling bard—argue over who owned a carved bamboo flute. Village arbiter Aruloli didn't rush to favor her neighbor. First, she steadied the empty brass weighing beam on her desk until its pointer stood dead-center and still. Then she asked each player to perform the three hidden tuning notes etched inside the flute's rim; the traveling bard played them cleanly on the first breath while Ilan's cousin fumbled. Awarding the flute to the traveler, Aruloli tapped the level brass beam—showing Ilan that settling your own mind to center before weighing facts fairly is wisdom's finest ornament.",
+        "kural_narration": {
+          "tamil_line1": "சமன்செய்து சீர்தூக்குங் கோல்போல் அமைந்தொருபால்",
+          "tamil_line2": "கோடாமை சான்றோர்க் கணி.",
+          "pronunciation_syllables": "Sa-man-sey-dhu Seer-dhook-kung Kol-pol A-main-dho-ru-paal | Ko-taa-mai Saan-drork Ka-ni",
+          "iso_15919": "camaṉceytu cīrtūkkuṅ kōlpōl amaintorupāl / kōṭāmai cāṉṟōrk kaṇi.",
+          "recitation_cadence_note": "Poised, classical, resonant tempo (~88 BPM). Deliver 'Samanseydhu · seerdhookkung · kolpol · amaindhorupaal' with balanced symmetry like an even weighing beam, pause cleanly after 'amaindhorupaal', and give bright, noble clarity to 'கோடாமை சான்றோர்க் கணி' ('kotaamai saandrork kani')."
+        },
+        "kid_friendly_meaning": "Look at a traditional weighing scale: first it hangs completely level on its own, and then it measures whatever is placed on it without cheating toward either side! Thiruvalluvar says keeping a calm, unbiased mind—whether judging a close friend, a stranger, or a rival—is the brightest jewel a wise person can wear.",
+        "memorable_closing_line": "A calm mind that weighs truth like a level scale is the brightest jewel anyone can wear."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich classical-folktale 2.5D animation inspired by Chola-era stone pavilions, gleaming hand-crafted brass balance scales, carved bamboo textures, and warm golden-hour market light.",
+          "color_palette": [
+            "#D4AF37 (Polished Brass Scale Gold)",
+            "#1D3557 (Deep Indigo Pavilion)",
+            "#E76F51 (Sandstone Terracotta)",
+            "#2A9D8F (Jade Silk Sash)",
+            "#FAF3E0 (Palm-Leaf Parchment Cream)"
+          ],
+          "character_design": "Ilan (age 12 apprentice): leather tool-belt, copper armband, curious dark eyes; Arbiter Aruloli: silver-streaked bun, simple cream cotton sari with jade border, seated behind a carved teak desk holding a gleaming brass balance scale ('Thulaakkol'); two distinct flutists holding woven satchels.",
+          "motion_graphics_and_icons": "Precision center-line alignment glow on the brass balance pointer, floating musical note glyphs matching etched markings inside the bamboo flute, and a shimmering jewel emblem morphing from the level scale beam."
+        },
+        "audio_direction": {
+          "bgm": "Opens with intriguing santoor and soft mridangam pulse (94 BPM); adds mysterious bamboo flute phrases during the test at 0:11; transitions at 0:24 into majestic classical Tamil veena and tanpura drone; concludes with a radiant harp-and-flute flourish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Pure crystalline brass scale 'ting!' echoing softly"
+            },
+            {
+              "time": "0:06",
+              "cue": "Gentle metallic settle as the brass balance pointer locks dead-center"
+            },
+            {
+              "time": "0:12",
+              "cue": "Uncertain squeaky flute puff followed by a clear, soaring three-note bamboo melody"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm approving murmur from the market crowd + soft chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Regal temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Sparkling jewel-gleam chime + balanced brass resonance"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Crisp serif-accented kid-friendly font with deep indigo outline, parchment-white fill, and '#D4AF37' polished-gold syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a glowing golden crown dissolving into a gleaming brass balance scale resting dead-center on Arbiter Aruloli's desk while apprentice Ilan leans in curiously.",
+            "graphics_and_overlays": "Shimmering riddle banner: 'BRIGHTER THAN A GOLD CROWN?'",
+            "audio_and_sfx": "Crystalline brass chime + santoor glissando.",
+            "on_screen_caption_en": "What jewel shines brighter on a wise judge than a gold crown? ⚖️✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "In the stone pavilion, Ilan's cousin and a traveling bard both claim a carved bamboo flute. Before listening, Aruloli calmly taps her empty brass scale until its needle rests perfectly upright.",
+            "graphics_and_overlays": "Glowing green level-line locking across the balanced brass beam.",
+            "audio_and_sfx": "Rhythmic mridangam pulse + soft metallic pointer click.",
+            "on_screen_caption_en": "Two musicians claimed one flute—first, Aruloli leveled her brass scale."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Asked to play the secret tuning notes carved inside the rim, Ilan's cousin misses the melody, while the traveling bard plays three pure, soaring notes effortlessly!",
+            "graphics_and_overlays": "Golden musical note icons floating out of the flute and matching the carved symbols.",
+            "audio_and_sfx": "Off-key puff vs. crystal-clear bamboo flute phrase.",
+            "on_screen_caption_en": "Only the traveling bard knew the secret tuning melody inside the flute!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Aruloli hands the flute to the traveler without favoring her neighbor's cousin, tapping the level brass beam as it glows like a jewel and rises into the golden scroll.",
+            "graphics_and_overlays": "Brass scale morphing into a radiant jewel emblem: 'TRUE ORNAMENT OF THE WISE'.",
+            "audio_and_sfx": "Warm crowd appreciation + soaring flute bridge.",
+            "on_screen_caption_en": "Weighing truth without tilting toward family or stranger is true wisdom! 💎"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi unfurls beneath the carved pavilion pillars, flanked by a perfectly balanced brass Thulaakkol. Each Tamil seer glows in 4+3 rhythm.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + golden balance-pointer karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and tanpura accompanying poised Kural recitation.",
+            "on_screen_caption_en": "சமன்செய்து சீர்தூக்குங் கோல்போல் அமைந்தொருபால் / கோடாமை சான்றோர்க் கணி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated close-up of a traditional balance scale: Step 1 shows it resting completely level at zero; Step 2 shows equal pans weighing Friend, Stranger, and Rival with identical fairness.",
+            "graphics_and_overlays": "Two-step visual diagram: '1. Calm & Level Inside ➔ 2. Weigh Without Tilting = Jewel of the Wise!'",
+            "audio_and_sfx": "Rich orchestral strings + gentle brass bell harmonic.",
+            "on_screen_caption_en": "Like a level scale that never tilts unfairly, an unbiased mind adorns the wise!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Apprentice Ilan balances a tiny brass scale of his own in the sunlit pavilion as the bard's joyful flute melody drifts across the square, looping cleanly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #118 · Chapter 12: Impartiality'.",
+            "audio_and_sfx": "Radiant flute-and-harp cadence + crisp brass ring.",
+            "on_screen_caption_en": "A calm mind that weighs truth fairly is the brightest jewel you can wear! ⚖️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 118,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பழந்தமிழ் ஊர் மன்றத்தில் மூங்கில் புல்லாங்குழல் யாருடையது எனத் தீர்ப்பு வழங்கும் சிறு புதிர்க் கதை வழியே, 'முதலில் தான் சமமாக நின்று பின் எடையைச் சீர்தூக்கும் துலாக்கோல் போல ஒருபக்கம் சாயாதிருப்பதே சான்றோர்க்கு அழகு' என்ற புகழ்பெற்ற உவமையை விளக்குகிறது.",
+          "hook_0_to_3s": "தங்கக் கிரீடத்தை விடவும் சான்றோருக்கு அதிகமாக ஜொலிக்கும் அணிகலன் எது தெரியுமா?",
+          "story": "பழங்காலச் சந்தை மண்டபத்தில் செப்புப் பட்டறைச் சிறுவன் இளன் ஒரு வழக்கைக் கவனித்தான். வேலைப்பாடு கொண்ட மூங்கில் புல்லாங்குழல் தன்னுடையது என்று இளனின் உறவினர் ஒருவரும், வெளியூர்ப் பாணர் ஒருவரும் வாதாடினார்கள். ஊர்ப் பெரியவர் அருளொளி அவசரப்படவே இல்லை; முதலில் தன் மேசையில் தொங்கிய வெறும் பித்தளைத் தராசின் முள் நடுவில் அசையாமல் சமமாக நிற்கும்படி நிறுத்தினார். பிறகு குழலின் உள்விளிம்பில் செதுக்கியிருந்த ரகசிய ஸ்வரக் குறிப்பை வாசிக்கச் சொன்னார்; வெளியூர்ப் பாணர் முதல் மூச்சிலேயே துல்லியமாக வாசிக்க, உறவினர் தடுமாறினார்! உள்ளூர் உறவுக்காக ஒருபக்கம் சாயாமல் பாணரிடமே குழலை ஒப்படைத்த அருளொளி, முதலில் மனதைச் சமனாக வைத்து உண்மையைச் சீர்தூக்குவதே உயர்ந்த அணிகலன் என்று இளனுக்குக் காட்டினார்.",
+          "kural_recitation": {
+            "tamil_text": "சமன்செய்து சீர்தூக்குங் கோல்போல் அமைந்தொருபால்\nகோடாமை சான்றோர்க் கணி.",
+            "native_pronunciation_guide": "சமன்-செய்-து · சீர்-தூக்-குங் · கோல்-போல் · அமைந்-தொரு-பால் | கோடா-மை · சான்-றோர்க் · கணி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தராசுக்கோல் முதலில் தான் சமமாக நின்று, பிறகு தன் மீது வைக்கப்படும் பொருளை ஒருபக்கம் சாயாமல் சரியாக நிறுத்துக் காட்டும்! அதுபோல நட்பு, உறவு, அயலார் என யாரிடமும் பாரபட்சம் காட்டாமல் நடுநிலையோடு நிற்பதே சான்றோருக்கு உண்மையான அணிகலன் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "தராசு முள் போலச் சமமாக நின்று உண்மையை எடைபோடும் தெளிந்த மனமே மிகச்சிறந்த அணிகலன்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தங்கக் கிரீடத்தை விடச் சிறந்த சான்றோரின் அணிகலன் எது? ⚖️✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "புல்லாங்குழல் வழக்கின் முன் அருளொளி தராசு முள்ளைச் சமன் செய்தார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வெளியூர்ப் பாணர் மட்டுமே குழலின் ரகசிய ஸ்வரத்தைச் சரியாக வாசித்தார்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உறவுக்காகச் சாயாமல் உண்மையைப் போற்றுவதே உயர்ந்த நீதி! 💎"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சமன்செய்து சீர்தூக்குங் கோல்போல் அமைந்தொருபால் / கோடாமை சான்றோர்க் கணி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "துலாக்கோல் போல ஒருபக்கம் சாயாத நடுவுநிலைமையே சான்றோர்க்கு அழகு!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "சமமாக நின்று உண்மையை எடைபோடும் மனமே மிகச்சிறந்த அணிகலன்! ⚖️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 118,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Dramatizes one of Thirukkural's most celebrated similes—the Thulaakkol (balance scale) that first settles level before weighing without bias—through an engaging village mystery about a carved bamboo flute.",
+          "hook_0_to_3s": "What jewel shines brighter on a wise judge than a crown of pure gold?",
+          "story": "In an old stone pavilion beside a bustling Tamil market, brass-smith apprentice Ilan watched two flutists—one his own cousin, the other a traveling bard—argue over who owned a carved bamboo flute. Village arbiter Aruloli didn't rush to favor her neighbor. First, she steadied the empty brass weighing beam on her desk until its pointer stood dead-center and still. Then she asked each player to perform the three hidden tuning notes etched inside the flute's rim; the traveling bard played them cleanly on the first breath while Ilan's cousin fumbled. Awarding the flute to the traveler, Aruloli tapped the level brass beam—showing Ilan that settling your own mind to center before weighing facts fairly is wisdom's finest ornament.",
+          "kural_recitation": {
+            "tamil_text": "சமன்செய்து சீர்தூக்குங் கோல்போல் அமைந்தொருபால்\nகோடாமை சான்றோர்க் கணி.",
+            "native_pronunciation_guide": "SUH-mun-sey-dhu SEER-dhook-kung KOAL-poal UH-main-dho-ru-paal / KOA-taa-mai SAAN-droark KUH-ni"
+          },
+          "meaning": "Watch how a traditional balance scale works: first it hangs completely level on its own, and then it weighs whatever rests on it without leaning unfairly to either side! Thiruvalluvar says keeping a calm, unbiased mind—toward friends, strangers, or rivals alike—is the true jewel of wise people.",
+          "closing_line": "A calm mind that weighs truth like a level scale is the brightest jewel anyone can wear.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What jewel shines brighter than a crown of pure gold? ⚖️✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Two players claimed one flute—first, Aruloli leveled her brass scale."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Only the traveling bard played the secret tuning melody!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Judging fairly without favoring kin is true wisdom! 💎"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சமன்செய்து சீர்தூக்குங் கோல்போல் அமைந்தொருபால் / கோடாமை சான்றோர்க் கணி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Like a level scale that never tilts, an unbiased mind adorns the wise!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "A calm, fair mind is the brightest jewel anyone can wear! ⚖️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 119,
+      "chapter_number": 12,
+      "chapter_name_tamil": "நடுவு நிலைமை",
+      "chapter_name_english": "Impartiality",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Crooked 'Half-and-Half' Mango Toast!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Speaking fair, uncrooked words counts as true impartiality only when the heart inside is completely free of hidden bias or sneaky agendas.",
+      "master_script": {
+        "hook_0_to_3s": "\"Technically, I cut the mango toast straight down the middle!\" Tariq declared, hiding a grin.",
+        "story": "At Saturday breakfast, ten-year-old twins Tariq and Nila had one warm mango flatbread left to share. Tariq measured the bread with a ruler and announced an exact fifty-fifty split—until Nila rotated the plate! While the bread halves matched in length, Tariq had carefully nudged all eight juicy mango cubes onto his half before slicing, leaving Nila mostly bare crust. Laughing out loud, Nila tapped his nose: \"Your ruler talk sounds straight, brother, but your plan inside did a U-turn!\" Caught red-handed, Tariq chuckled, slid four golden mango cubes onto Nila's half, and discovered how much better fairness feels when inside thoughts and outside words line up straight.",
+        "kural_narration": {
+          "tamil_line1": "சொற்கோட்டம் இல்லது செப்பம் ஒருதலையா",
+          "tamil_line2": "உட்கோட்டம் இன்மை பெறின்.",
+          "pronunciation_syllables": "Sor-kot-tam Il-la-dhu Sep-pam O-ru-dha-lai-yaa | Ut-kot-tam In-mai Pe-rin",
+          "iso_15919": "coṟkōṭṭam illatu ceppam orutalaiyā / uṭkōṭṭam iṉmai peṟiṉ.",
+          "recitation_cadence_note": "Crisp, rhythmic, conversational clarity (~90 BPM). Pair the rhyming contrast between 'சொற்கோட்டம்' ('sor-kottam' — crookedness in words) in Line 1 and 'உட்கோட்டம்' ('ut-kottam' — crookedness in mind) in Line 2 with clean emphasis, pausing lightly after 'orudhalaiyaa' before landing firmly on 'inmai perin'."
+        },
+        "kid_friendly_meaning": "Anyone can use clever words that sound fair on the outside while hiding a sneaky tilt on the inside! Thiruvalluvar explains that true fairness—called 'Seppam'—happens when our words have zero crookedness because our heart inside is genuinely, rock-solidly free of bias.",
+        "memorable_closing_line": "Straight words only ring true when the heart behind them stands straight too."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright, cozy 3D family-kitchen animation with sunny morning window beams, appetizing golden mango cubes, expressive twin sibling banter, and crisp geometric alignment overlays.",
+          "color_palette": [
+            "#FCA311 (Ripe Alphonso Mango Gold)",
+            "#E63946 (Playful Strawberry Jam Red)",
+            "#457B9D (Morning Ceramic Plate Blue)",
+            "#F1FAEE (Fresh Kitchen Linen Cream)",
+            "#2B2D42 (Crisp Slate Outline)"
+          ],
+          "character_design": "Tariq and Nila (10-year-old twins): matching expressive dark-brown eyes and dimples; Tariq in a striped teal tee holding a plastic school ruler and butter knife; Nila in an orange polka-dot tee with two short pigtails, rotating a blue ceramic breakfast plate.",
+          "motion_graphics_and_icons": "Dotted ruler line across the toast vs. a squiggly cartoon arrow exposing all mango cubes piled on one side, two alignment bars ('INSIDE HEART' + 'OUTSIDE WORDS') clicking into one straight glowing line, and a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with cheeky woodwinds and plucked acoustic bass (108 BPM) for the breakfast table trick; pops with a playful bongo roll at 0:11 when Nila spins the plate; shifts at 0:24 into clear classical Tamil veena and bamboo flute; wraps with a sunny ukulele-and-marimba chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp toast slice 'crunch!' + plastic ruler tap on ceramic plate"
+            },
+            {
+              "time": "0:07",
+              "cue": "Lazy-Susan plate spin 'whirrr-click!' revealing all mangoes on one side"
+            },
+            {
+              "time": "0:12",
+              "cue": "Comical 'boing!' wobble sound + sibling giggles"
+            },
+            {
+              "time": "0:18",
+              "cue": "Four soft 'plop-plop!' mango cube slides + satisfying alignment chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Bright bell tone + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Happy toast-clink cheers + sunny acoustic strum"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Playful bold rounded font with slate-navy outline, linen-white fill, and '#FCA311' mango-gold word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Tariq proudly holds up a plastic school ruler over a sliced flatbread at the sunny kitchen table, trying hard not to giggle as twin sister Nila narrows her eyes playfully.",
+            "graphics_and_overlays": "Pop-up speech tag: '\"50-50 FAIR SPLIT!\" ...OR IS IT?'",
+            "audio_and_sfx": "Toast crunch + cheeky clarinet staccato.",
+            "on_screen_caption_en": "\"Technically, I cut the mango toast right down the middle!\" 🥭"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nila spins the blue breakfast plate around—revealing eight glossy mango cubes stacked neatly on Tariq's half and zero on hers!",
+            "graphics_and_overlays": "Funny counter pop-up: 'Tariq's Half: 8 Mangoes · Nila's Half: 0 Mangoes!'",
+            "audio_and_sfx": "Plate spin whir + comic trombone slide.",
+            "on_screen_caption_en": "Nila spun the plate: every single mango cube sat on Tariq's half!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Both twins crack up laughing as Nila points out that ruler-straight words don't count when the plan inside did a sneaky U-turn; Tariq slides four mango cubes onto Nila's slice.",
+            "graphics_and_overlays": "Crooked thought-bubble straightening out to match the ruler line.",
+            "audio_and_sfx": "Cheerful bongo rhythm + four soft mango-slide pops.",
+            "on_screen_caption_en": "\"Straight talk doesn't count when your plan inside did a U-turn!\""
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The twins clink their equally topped mango toasts together; two glowing bars labeled 'Pure Heart' and 'Honest Words' lock together and rise into the golden scroll.",
+            "graphics_and_overlays": "Aligned glowing beam: 'Uncrooked Heart + Uncrooked Speech = True Seppam!'",
+            "audio_and_sfx": "Satisfying lock chime + warm bamboo flute rise.",
+            "on_screen_caption_en": "True fairness happens when honest words match an unbiased heart! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls across the sunlit kitchen window. Each Tamil seer lights up in 4+3 cadence with a bouncing golden mango-star karaoke marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + highlighted rhyme 'சொற்கோட்டம் / உட்கோட்டம்' + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "சொற்கோட்டம் இல்லது செப்பம் ஒருதலையா / உட்கோட்டம் இன்மை பெறின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated visual comparing two speakers: one says 'Fair!' with a twisted arrow inside their chest (X), while the second has a straight glowing heart arrow matching straight spoken words (Check!).",
+            "graphics_and_overlays": "Diagram: 'No Crookedness Inside Heart ➔ No Crookedness in Words = True Impartiality!'",
+            "audio_and_sfx": "Uplifting acoustic guitar and light percussion.",
+            "on_screen_caption_en": "Uncrooked words become real fairness only when the heart has zero bias!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Tariq and Nila happily take synchronized bites of their fair mango toast halves while the plastic ruler gleams on the table, looping cleanly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #119 · Chapter 12: Impartiality'.",
+            "audio_and_sfx": "Sunny ukulele strum + cheerful crunch chime.",
+            "on_screen_caption_en": "Straight words only ring true when the heart behind them stands straight! ⚖️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 119,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மாம்பழ ரொட்டியைப் பகிர்ந்துகொள்ளும் இரட்டைச் சகோதரர்களின் கலகலப்பான உரையாடல் வழியே, 'உள்ளத்தில் கோணல் இல்லாமல் உறுதியாக இருந்தால் மட்டுமே சொல்லில் கோணல் இல்லாதிருப்பது உண்மையான நடுவுநிலைமை ஆகும்' என்ற பரிமேலழகர் உரையைச் சுவையாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "\"பார்த்தியா நிலா, மாம்பழ டோஸ்ட்டை நான் அளவுகோல் வைத்துச் சரியாகப் பாதியாக வெட்டியிருக்கேன்!\" என்றான் தாரிக் குறும்புச் சிரிப்போடு.",
+          "story": "சனிக்கிழமை காலை உணவில் கடைசியாக இருந்த ஒரு மாம்பழ ரொட்டியைப் பத்து வயது இரட்டையர்களான தாரிக்கும் நிலாவும் பகிர்ந்துகொள்ள வேண்டியிருந்தது. தாரிக் அளவுகோலால் அளந்து 'சரிபாதி!' என்று பெருமையாகச் சொன்னான்; ஆனால் நிலா தட்டைச் சுற்றிப் பார்த்ததும் சிரித்துவிட்டாள்! ரொட்டியின் அளவு சமமாக இருந்தாலும், வெட்டுவதற்கு முன்பே இனிப்பான எட்டு மாம்பழத் துண்டுகளையும் தன் பக்கமாகத் தள்ளி வைத்துவிட்டு நிலா பக்கம் வெறும் ஓரத்தை மட்டும் விட்டிருந்தான் தாரிக்! \"உன் பேச்சு நேராக இருக்கு தாரிக், ஆனா உள்ளுக்குள்ள போட்ட திட்டம் வளைஞ்சு போச்சே!\" என்று நிலா கிண்டல் செய்ய, தாரிக்கும் சிரித்துக்கொண்டே நான்கு மாம்பழத் துண்டுகளை நிலாவின் பாதியில் அடுக்கினான். உள்ளமும் சொல்லும் ஒரே நேர்க்கோட்டில் நின்றபோதுதான் அந்தப் பகிர்வு உண்மையான நியாயமாக மாறியது.",
+          "kural_recitation": {
+            "tamil_text": "சொற்கோட்டம் இல்லது செப்பம் ஒருதலையா\nஉட்கோட்டம் இன்மை பெறின்.",
+            "native_pronunciation_guide": "சொற்-கோட்-டம் · இல்-லது · செப்-பம் · ஒரு-தலை-யா | உட்-கோட்-டம் · இன்-மை · பெறின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வெளியே பேசும் சொல் மட்டும் நியாயமாக ஒலித்தால் போதாது; உள்ளுக்குள் மனத்தில் துளியும் கோணலோ பாரபட்சமோ இல்லாமல் உறுதியாக இருந்தால் மட்டுமே, கோணாத சொல் உண்மையான நடுவுநிலைமை—அதாவது 'செப்பம்' ஆகும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "உள்ளம் நேராக நிற்கும்போது மட்டுமே வாயிலிருந்து வரும் நேர்மையான சொல்லும் உண்மையாய் ஒலிக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"மாம்பழ டோஸ்ட்டை அளவுகோல் வைத்துச் சரிபாதியா வெட்டிட்டேன்!\" 🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நிலா தட்டைச் சுற்றினால்—எல்லா மாம்பழமும் தாரிக் பக்கமே இருந்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"பேச்சு நேரா இருக்கு, ஆனா உள்ளே திட்டம் வளைஞ்சு போச்சே!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உள்ளமும் சொல்லும் நேராக இணைவதே உண்மையான நடுவுநிலைமை! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சொற்கோட்டம் இல்லது செப்பம் ஒருதலையா / உட்கோட்டம் இன்மை பெறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உள்ளத்தில் கோணல் இல்லாதபோதே கோணாத சொல்லும் நீதியாகும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உள்ளம் நேராக நின்றால்தான் நேர்மையான சொல்லும் உண்மையாய் ஒலிக்கும்! ⚖️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 119,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's sharp distinction between 'Sorkottam' (crooked speech) and 'Utkottam' (crookedness inside the mind) through lively twin-sibling banter over a 'technically equal' slice of mango toast.",
+          "hook_0_to_3s": "\"Technically, I cut the mango toast straight down the middle!\" Tariq declared, hiding a grin.",
+          "story": "At Saturday breakfast, ten-year-old twins Tariq and Nila had one warm mango flatbread left to share. Tariq measured the bread with a ruler and announced an exact fifty-fifty split—until Nila rotated the plate! While the bread halves matched in length, Tariq had carefully nudged all eight juicy mango cubes onto his half before slicing, leaving Nila mostly bare crust. Laughing out loud, Nila tapped his nose: \"Your ruler talk sounds straight, brother, but your plan inside did a U-turn!\" Caught red-handed, Tariq chuckled, slid four golden mango cubes onto Nila's half, and discovered how much better fairness feels when inside thoughts and outside words line up straight.",
+          "kural_recitation": {
+            "tamil_text": "சொற்கோட்டம் இல்லது செப்பம் ஒருதலையா\nஉட்கோட்டம் இன்மை பெறின்.",
+            "native_pronunciation_guide": "SOR-koat-tum IL-luh-dhu SEP-pum O-ru-dhuh-lai-yaa / UT-koat-tum IN-mai PE-rin"
+          },
+          "meaning": "Anyone can use clever words that sound fair on the outside while hiding a sneaky tilt on the inside! Thiruvalluvar teaches that real fairness—called 'Seppam'—is uncrooked speech backed by a heart that is genuinely, completely free of hidden bias.",
+          "closing_line": "Straight words only ring true when the heart behind them stands straight too.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Technically, I cut the mango toast right down the middle!\" 🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Nila spun the plate: all eight mango cubes sat on Tariq's half!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"Straight talk doesn't count when your plan did a U-turn!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Real fairness aligns honest words with an unbiased heart! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சொற்கோட்டம் இல்லது செப்பம் ஒருதலையா / உட்கோட்டம் இன்மை பெறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Fair speech is true impartiality only when the heart has no bias!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Straight words ring true when the heart stands straight too! ⚖️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 120,
+      "chapter_number": 12,
+      "chapter_name_tamil": "நடுவு நிலைமை",
+      "chapter_name_english": "Impartiality",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Pippin the River Otter's Floating Berry Boat!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "True, thriving trade happens when you care for other people's goods and interests just as carefully as you guard your own.",
+      "master_script": {
+        "hook_0_to_3s": "Every squirrel in the mango grove lined up at Pippin the River Otter's floating berry boat.",
+        "story": "Along the sparkling riverbank, two woodland traders opened shop every sunrise. Up on a crooked branch, Grizzle the Crow secretly stuffed dry twigs beneath his berries so buyers got half-empty leaf cups for their acorns—and by Wednesday, not a single bird or squirrel stopped at his perch. Down by the reeds, Pippin the River Otter inspected every plum and jamun berry she traded away just as picky-carefully as the ones she packed for her own supper, tossing out bruised fruit and measuring every acorn swap evenly. Soon parakeets, tortoises, and squirrels flocked to Pippin's reed boat every morning, proving that guarding your neighbor's basket like your own makes every trade flourish.",
+        "kural_narration": {
+          "tamil_line1": "வாணிகம் செய்வார்க்கு வாணிகம் பேணிப்",
+          "tamil_line2": "பிறவும் தமபோல் செயின்.",
+          "pronunciation_syllables": "Vaa-ni-kam Sey-vaark-ku Vaa-ni-kam Pe-nip | Pi-ra-vum Tha-ma-pol Se-yin",
+          "iso_15919": "vāṇikam ceyvārkku vāṇikam pēṇip / piṟavum tamapōl ceyiṉ.",
+          "recitation_cadence_note": "Upbeat, warm, trustworthy tempo (~90 BPM). Let the echoing repetition of 'வாணிகம் செய்வார்க்கு · வாணிகம்' ('vaanikam seyvaarkku · vaanikam') ring with clear purpose, pause lightly after 'penip', and give warm, generous emphasis to 'பிறவும் தமபோல் செயின்' ('piravum thamapol seyin')."
+        },
+        "kid_friendly_meaning": "What makes someone great at trading, sharing, or running a business? Thiruvalluvar shares a timeless secret: never try to take extra or give short measure! When you protect and value the other person's share just as lovingly as your own, your work earns lasting trust and thrives.",
+        "memorable_closing_line": "Guard every person's share as carefully as your own, and trust will grow on both sides."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush storybook 3D woodland-riverbank animation with sunlit emerald ripples, woven reed boats, glossy deep-purple jamun berries, and expressive animal characters.",
+          "color_palette": [
+            "#2A9D8F (Sunlit Riverbank Emerald)",
+            "#7209B7 (Glossy Jamun Berry Purple)",
+            "#F4A261 (Woven Reed Boat Honey)",
+            "#E9C46A (Morning Mango-Grove Sun)",
+            "#264653 (Deep River Pebble Slate)"
+          ],
+          "character_design": "Pippin the River Otter: sleek chestnut fur, cream whiskers, wearing a woven grass apron over a floating reed-and-lotus-leaf berry boat; Grizzle the Crow: ruffled charcoal feathers perched beside twig-stuffed leaf cones; cheerful palm squirrels, green parakeets, and a river tortoise carrying acorns.",
+          "motion_graphics_and_icons": "X-ray peek showing hidden twigs inside Grizzle's cup vs. plump glowing berries filling Pippin's leaf cup top-to-bottom, twin heart-shield icons ('MY BASKET = YOUR BASKET'), and a golden Olai Chuvadi scroll floating over the shimmering stream."
+        },
+        "audio_direction": {
+          "bgm": "Begins with cheerful wooden marimba, bubbling river harp, and light hand-percussion (104 BPM); dips into a comical bassoon sigh for Grizzle's empty branch at 0:08; brightens with lively flute and acoustic strings at 0:12; shifts at 0:24 to classical Tamil veena and soft mridangam; finishes with a joyous woodland ensemble at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Gentle river-water lap + excited squirrel chatter + wooden boat creak"
+            },
+            {
+              "time": "0:06",
+              "cue": "Dry twig crunch + disappointed crow 'caw...' on an empty branch"
+            },
+            {
+              "time": "0:12",
+              "cue": "Plump berry 'plop-sparkle!' into lotus-leaf cup + happy parakeet trill"
+            },
+            {
+              "time": "0:19",
+              "cue": "Balanced acorn-and-berry swap chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Silvery stream chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Playful otter water-splash + bright celebratory flute flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Friendly rounded storybook font with deep river-slate outline, cream-white fill, and '#E9C46A' / '#2A9D8F' sun-gold to emerald active word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Striped palm squirrels and green parakeets form an eager line along a mossy dock beside Pippin the River Otter's colorful floating reed berry boat!",
+            "graphics_and_overlays": "Floating wooden sign icon: 'PIPPIN'S BERRY BOAT — #1 ON THE RIVER!'",
+            "audio_and_sfx": "Bubbling river splash + cheerful marimba melody + squirrel chirps.",
+            "on_screen_caption_en": "Every squirrel in the grove lined up at Pippin Otter's berry boat! 🦦🫐"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Up above, Grizzle the Crow sits all alone on his branch—an X-ray zoom reveals dry twigs hidden under three lonely berries in his trick leaf cones.",
+            "graphics_and_overlays": "Comic X-ray bubble: 'Hidden Twigs = Zero Repeat Customers!'",
+            "audio_and_sfx": "Dry twig rustle + comical bassoon downward slide.",
+            "on_screen_caption_en": "Grizzle Crow hid dry twigs under his berries—and lost every buyer!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Down on her reed boat, Pippin carefully checks every berry she packs for a tiny squirrel's cup with the exact same care as her own lunch basket, setting bruised ones aside.",
+            "graphics_and_overlays": "Twin glowing shields over both baskets: 'Care for Yours = Care for Mine!'",
+            "audio_and_sfx": "Crisp berry plops + bright flute melody + happy squirrel squeak.",
+            "on_screen_caption_en": "Pippin checked every customer's berry as carefully as her own supper!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Happy woodland creatures trade acorns for full berry cups while even Grizzle peeks down to take notes; golden river ripples rise into the palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing banner: 'Fair Trade Thrives on Mutual Care!' swirling into the scroll.",
+            "audio_and_sfx": "Warm acoustic guitar swell + silvery river chime.",
+            "on_screen_caption_en": "Guarding another's share like your own makes good business bloom! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi unfurls above the sunlit river bend framed by mango blossoms. Each Tamil seer glows in 4+3 cadence with a bouncing purple-gold berry marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வாணிகம் செய்வார்க்கு வாணிகம் பேணிப் / பிறவும் தமபோல் செயின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Charming storybook split view of two balanced woven baskets—'My Goods' and 'Others' Goods'—protected under one shared golden umbrella as a thriving market bustles happily.",
+            "graphics_and_overlays": "Clean icon flow: 'Value Others' Goods Like Your Own ➔ Lasting Trust ➔ True Trade!'",
+            "audio_and_sfx": "Uplifting strings and gentle bell chimes.",
+            "on_screen_caption_en": "True trade thrives when you protect others' goods just like your own!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Pippin tips her woven grass hat from her floating berry boat as morning sun sparkles across the river and fresh squirrels scamper onto the dock, looping to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #120 · Chapter 12: Impartiality'.",
+            "audio_and_sfx": "Joyful woodland flute-and-marimba finish + playful otter splash.",
+            "on_screen_caption_en": "Guard every person's share like your own, and trust grows on both sides! 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 120,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆற்றங்கரை மாந்தோப்பில் நாவற்பழம் விற்கும் நீர்நாய் மற்றும் காகத்தின் விலங்கு நீதிக்கதை வழியே, 'கொள்வது மிகையும் கொடுப்பது குறையும் ஆகாமல் பிறர் பொருளையும் தம் பொருள் போல் பேணிச் செய்வதே சிறந்த வாணிகம்' என்ற பரிமேலழகர் மற்றும் மு.வ. கருத்தை இனிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "மாந்தோப்பில் இருந்த எல்லா அணில்களும் நீர்நாய் பிப்பினின் மிதக்கும் நாவற்பழப் படகு முன்னால் வரிசையில் நின்றன.",
+          "story": "சலசலக்கும் ஆற்றங்கரையில் தினமும் காலையில் இரண்டு பழக் கடைகள் திறக்கும். வளைந்த மரக்கிளையில் கடை போட்ட கிரிஸில் காகம், இலைத் தொன்னையின் அடியில் காய்ந்த குச்சிகளை மறைத்து வைத்து மேலே மட்டும் சில பழங்களை அடுக்கி ஏமாற்றியது; மூன்றே நாளில் ஒரு குருவி கூட அதன் பக்கம் திரும்பவில்லை! ஆனால் நாணல் படகில் கடை வைத்த நீர்நாய் பிப்பின், தன் இரவு உணவுக்குப் பழங்களை எப்படிக் கவனமாகத் தேர்ந்தெடுக்குமோ அதே அக்கறையோடு வாடிக்கையாளர் கூடையிலும் நசுங்காத கனிந்த நாவற்பழங்களை மட்டுமே அளவு குறையாமல் நிரப்பியது. கிளிகளும் ஆமைகளும் அணில்களும் தினமும் பிப்பினின் படகைத் தேடி வந்தன; அடுத்தவர் பங்கையும் நம் பங்கைப் போலவே போற்றிக் காத்தால் வணிகமும் நம்பிக்கையும் செழித்து வளரும் என்பது அங்கே அழகாகத் தெரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "வாணிகம் செய்வார்க்கு வாணிகம் பேணிப்\nபிறவும் தமபோல் செயின்.",
+            "native_pronunciation_guide": "வாணி-கம் · செய்-வார்க்-கு · வாணி-கம் · பேணிப் | பிற-வும் · தம-போல் · செயின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வாங்கும்போது கூடுதலாகவும் கொடுக்கும்போது குறைவாகவும் கொடுக்காமல், பிறருடைய பொருளையும் நன்மையையும் தம் பொருளைப் போலவே போற்றி நேர்மையாகச் செயல்படுவதே வாணிகம் செய்வோர்க்குச் சிறந்த வாணிக முறையாகும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "மற்றவர் பங்கையும் நம் பொருளைப் போலவே அக்கறையோடு காத்தால் இரு பக்கமும் நம்பிக்கை செழிக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மாந்தோப்பு அணில்கள் எல்லாம் பிப்பின் நீர்நாயின் படகு முன் நின்றன! 🦦🫐"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தொன்னைக்குள் குச்சிகளை மறைத்து விற்ற காகத்தின் கடை வெறிச்சோடியது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பிப்பின் தன் உணவைப் போலவே மற்றவர் பழங்களையும் கவனமாய்த் தேர்ந்தெடுத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பிறர் பொருளைத் தம் பொருள் போல் காத்தால் வணிகம் செழிக்கும்! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வாணிகம் செய்வார்க்கு வாணிகம் பேணிப் / பிறவும் தமபோல் செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிறர் நலனையும் தம் நலன் போல் போற்றுவதே சிறந்த வாணிக நெறி!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "மற்றவர் பங்கையும் நம் பொருள் போல் காத்தால் நம்பிக்கை வளரும்! 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 120,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's timeless principle of ethical commerce—guarding the customer's goods and interests as one's own—into a charming riverside animal fable with an otter berry-trader.",
+          "hook_0_to_3s": "Every squirrel in the mango grove lined up at Pippin the River Otter's floating berry boat.",
+          "story": "Along the sparkling riverbank, two woodland traders opened shop every sunrise. Up on a crooked branch, Grizzle the Crow secretly stuffed dry twigs beneath his berries so buyers got half-empty leaf cups for their acorns—and by Wednesday, not a single bird or squirrel stopped at his perch. Down by the reeds, Pippin the River Otter inspected every plum and jamun berry she traded away just as picky-carefully as the ones she packed for her own supper, tossing out bruised fruit and measuring every acorn swap evenly. Soon parakeets, tortoises, and squirrels flocked to Pippin's reed boat every morning, proving that guarding your neighbor's basket like your own makes every trade flourish.",
+          "kural_recitation": {
+            "tamil_text": "வாணிகம் செய்வார்க்கு வாணிகம் பேணிப்\nபிறவும் தமபோல் செயின்.",
+            "native_pronunciation_guide": "VAA-ni-kum SEY-vaark-ku VAA-ni-kum PAY-nip / PI-ruh-vum THUH-muh-poal SE-yin"
+          },
+          "meaning": "What is the real secret to fair trading, sharing, or running a great business? Thiruvalluvar says never take too much or give short measure—when you care for the other person's share just as carefully as your own, trust blossoms and your work truly thrives!",
+          "closing_line": "Guard every person's share as carefully as your own, and trust will grow on both sides.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Every squirrel lined up at Pippin Otter's floating berry boat! 🦦🫐"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Grizzle Crow hid twigs under his berries—and lost every buyer!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Pippin checked every buyer's berry as carefully as her own!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Caring for another's basket like your own makes trade bloom! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வாணிகம் செய்வார்க்கு வாணிகம் பேணிப் / பிறவும் தமபோல் செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "True trade thrives when you guard others' goods like your own!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Guard every share like your own, and trust grows on both sides! 🌿"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
