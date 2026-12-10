@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 42,
+  "kural_range": [
+    411,
+    420
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 411,
+      "chapter_number": 42,
+      "chapter_name_tamil": "கேள்வி",
+      "chapter_name_english": "Hearing",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Treasure Chest That Never Sinks!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Material riches can be lost in a moment, whereas the wisdom gained through attentive listening stays with you forever as the supreme crown of all wealth.",
+      "master_script": {
+        "hook_0_to_3s": "Gold coins can sink to the bottom of a river, yet one treasure floats right inside your head.",
+        "story": "Long ago at a bustling Kaveri river crossing, a proud trader guarded a heavy brass coin-chest while young apprentice Velan sat quietly beside an old boatbuilder, soaking up every word about timber seams and river currents. Halfway across, a sudden gust rocked the ferry! The trader's unlocked chest slid overboard into deep mud, and water hissed through a cracked hull plank. Calmly recalling the three spoken lessons he had just heard, Velan wedged twisted coir fiber into the seam, shifted weight toward the stern, and steered everyone safely ashore, where grateful boatmen hired him on the spot.",
+        "kural_narration": {
+          "tamil_line1": "செல்வத்துட் செல்வஞ் செவிச்செல்வம் அச்செல்வம்",
+          "tamil_line2": "செல்வத்து ளெல்லாந் தலை.",
+          "pronunciation_syllables": "Sel-vath-thut Sel-vanj Che-vich-chel-vam Ach-chel-vam | Sel-vath-thu Lel-laan Tha-lai",
+          "iso_15919": "celvattuṭ celvañ ceviccelvam accelvam / celvattu ḷellān talai.",
+          "recitation_cadence_note": "Regal, resonant, and rhythmic tempo (~88 BPM). Relish the musical alliteration of 'செல்வத்துட் · செல்வஞ் · செவிச்செல்வம் · அச்செல்வம்' across the four opening seers, pause briefly, and lift 'செல்வத்து ளெல்லாந் தலை' like placing a golden crown."
+        },
+        "kid_friendly_meaning": "Opening his famous chapter on attentive listening, Thiruvalluvar declares that the treasure of the ear, wisdom gathered by listening well, is the richest treasure of all. Coins and jewels can slip away, yet what your attentive ears store inside your mind stands above every other kind of wealth.",
+        "memorable_closing_line": "Coins can vanish overnight, while wisdom you truly listen to crowns you rich for life."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich 2.5D/3D South Indian folktale illustration with sunlit river reflections, carved teakwood boats, warm brass highlights, and glowing golden sound-wave ribbons.",
+          "color_palette": [
+            "#FFB703 (Crown Amber Gold)",
+            "#023047 (Deep Kaveri Indigo)",
+            "#219EBC (River Current Teal)",
+            "#8D5524 (Carved Teakwood Brown)",
+            "#FFF8E7 (Sunlit Sail Cream)"
+          ],
+          "character_design": "Velan (age 11, river-carpenter apprentice): observant dark eyes, woven cotton headband, rolled-up earthy vest, nimble hands carrying a small coil of coir rope. Contrast with a flashy merchant clutching an oversized brass chest aboard a wooden Kaveri ferry.",
+          "motion_graphics_and_icons": "Luminous golden sound-scroll ribbons spiraling gently from the old boatwright's words into Velan's ear, contrasting with sinking copper-coin bubbles and a radiant crown icon rising above an ear emblem."
+        },
+        "audio_direction": {
+          "bgm": "Starts with warm folk lute and gentle river-lapping percussion (96 BPM); surges into brisk tabla tension during the river gust at 0:11; transitions at 0:24 into noble classical veena and mridangam; concludes with a bright, triumphant flute fanfare at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Metallic coin clink followed by a warm golden bell shimmer"
+            },
+            {
+              "time": "0:05",
+              "cue": "Creaking wooden ferry + shimmering chime as spoken wisdom enters Velan's ear"
+            },
+            {
+              "time": "0:12",
+              "cue": "Sudden river-wind gust + heavy splash of brass chest + hissing hull leak"
+            },
+            {
+              "time": "0:18",
+              "cue": "Snug coir-caulk thud + steady wooden oar sweep through calm water"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Sparkling crown chime + cheerful riverbank applause"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep river-indigo outline, crisp cream fill, and '#FFB703' crown-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Split visual over sparkling river water: a heavy brass coin-box sinks beneath ripples on the left, while glowing golden sound-waves swirl happily around apprentice Velan's attentive ear on the right.",
+            "graphics_and_overlays": "Crisp icon comparison: 'Sinking Coins vs. Unsinkable Ear-Treasure!'",
+            "audio_and_sfx": "Heavy water plop contrasted with a bright golden harp chime.",
+            "on_screen_caption_en": "Coins can sink in a river, yet one treasure floats inside your head! ✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Aboard a wooden Kaveri ferry, a boastful trader hugs his brass chest while 11-year-old Velan leans in attentively as an elderly boatbuilder demonstrates plank joints and river eddies.",
+            "graphics_and_overlays": "Golden voice-ribbons showing tiny icons of coir fiber, plank seam, and rudder angle entering Velan's memory.",
+            "audio_and_sfx": "Gentle river slosh + warm rhythmic folk strings.",
+            "on_screen_caption_en": "Velan listened closely to every boatbuilding secret on the ferry."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A gust tilts the ferry! The trader's coin-chest splashes overboard and water sprays through a split hull seam; without panic, Velan recalls the spoken lesson, twists coir fiber tight into the crack, and balances the rudder.",
+            "graphics_and_overlays": "Thought-glow above Velan lighting up the 3 steps he listened to moments ago.",
+            "audio_and_sfx": "Wind whoosh + splash + brisk tabla pulse resolving into steady rowing.",
+            "on_screen_caption_en": "When a squall struck, the wisdom Velan heard saved the whole boat!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Safe on the sunny dock, grateful boatmen welcome Velan as their junior master; a golden ripple rises from his ear and transforms into a luminous floating Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Shimmering emblem: 'Sevichchelvam = The Supreme Wealth of Listening'.",
+            "audio_and_sfx": "Warm bamboo flute phrase lifting into classical strings.",
+            "on_screen_caption_en": "The treasure gathered by attentive ears outlasts every coin chest!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A majestic golden palm-leaf scroll unfurls above the sunlit Kaveri riverbank. Each Tamil seer lights up in 4+3 cadence with a bouncing golden crown marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing crown-gold highlight + syllable guide underneath.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "செல்வத்துட் செல்வஞ் செவிச்செல்வம் அச்செல்வம் / செல்வத்து ளெல்லாந் தலை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful balance-scale animation: stacks of gold coins, gems, and silk on one side tip upward as a single glowing ear-and-mind emblem crowned in light outweighs them all.",
+            "graphics_and_overlays": "Diagram flow: 'Attentive Ear ➔ Lasting Wisdom ➔ Crown of All Treasures!'",
+            "audio_and_sfx": "Warm orchestral strings + bright chime accents.",
+            "on_screen_caption_en": "Wisdom gained through listening is the crown of every kind of wealth!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Velan stands at the prow of a newly repaired boat with a confident nod as golden river-light ripples smoothly back toward the opening water reflection.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #411 · Chapter 42: Hearing (கேள்வி)'.",
+            "audio_and_sfx": "Uplifting flute-and-veena cadence + crisp golden bell.",
+            "on_screen_caption_en": "Wisdom you truly listen to crowns you rich for life! 👑"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 411,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "காவிரி ஆற்றுப் படகுக் கதையின் வழியாக, அழியக்கூடிய பொருட்செல்வத்தை விடச் செவியால் கேட்டுப் பெறும் அறிவுச்செல்வமே தலையாயது என்ற பரிமேலழகர் மற்றும் மு. வரதராசனார் உரைக் கருத்தைக் குழந்தைகளுக்கு எளிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "தங்கக் காசுகள் ஆற்றுக்குள் மூழ்கிப் போகலாம், ஆனால் உங்கள் தலையில் தங்கும் ஒரு செல்வம் ஒருபோதும் மூழ்காது!",
+          "story": "முன்னொரு காலத்தில் காவிரி ஆற்றுப் படகில் ஒரு வணிகர் தன் கனமான காசுப் பெட்டியை இறுக்கிப் பிடித்துக் கொண்டிருந்தார். அருகில் இருந்த இளம் தச்சுப் பழகுநர் வேலனோ முதிய படகு ஆசாரியார் சொன்ன பலகை இணைப்பு நுணுக்கங்களையும் நீரோட்ட இரகசியங்களையும் கவனமாகக் கேட்டுக் கொண்டான். ஆற்றின் நடுவே திடீரெனச் சுழற்காற்று வீசியதில் காசுப் பெட்டி தண்ணீரில் நழுவி விழுந்தது; படகுப் பலகையிலும் சிறிய விரிசல் ஏற்பட்டது! பதறாமல் தான் சற்று முன் கேட்ட மூன்று நுணுக்கங்களை நினைவுகூர்ந்த வேலன், தேங்காய் நாரை விரிசலில் திணித்து, சுக்கானை நேராக்கி அனைவரையும் பத்திரமாகக் கரை சேர்த்தான். கரையில் இருந்த படகோட்டிகள் உடனே அவனுக்குச் சிறந்த பணி வழங்கினர்!",
+          "kural_recitation": {
+            "tamil_text": "செல்வத்துட் செல்வஞ் செவிச்செல்வம் அச்செல்வம்\nசெல்வத்து ளெல்லாந் தலை.",
+            "native_pronunciation_guide": "செல்-வத்-துட் · செல்-வஞ் · செவிச்-செல்-வம் · அச்-செல்-வம் | செல்-வத்-து · ளெல்-லாந் · தலை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'கேள்வி' அதிகாரத்தின் முதல் குறளில் திருவள்ளுவர் செவிச்செல்வத்தைப் போற்றுகிறார்! காதால் நல்ல கருத்துகளைக் கேட்டுப் பெறும் அறிவுச்செல்வமே செல்வங்களுள் எல்லாம் மிகச் சிறந்த செல்வம். பொன்னும் பொருளும் கரைந்து போகலாம்; ஆனால் கேட்டுப் பெற்ற அறிவோ எல்லாச் செல்வங்களுக்கும் மகுடமாக நிலைத்து நிற்கும்!",
+          "closing_line": "காசு பணம் கரைந்து போகலாம், கவனமாகக் கேட்டுப் பெறும் அறிவே வாழ்நாள் மகுடம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "காசு ஆற்றில் மூழ்கலாம், ஆனால் ஒரு செல்வம் மூழ்கவே மூழ்காது! ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "படகில் முதிய ஆசாரியார் சொன்ன நுணுக்கங்களை வேலன் கூர்ந்து கேட்டான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சுழற்காற்று வீசியபோது வேலன் கேட்டறிந்த நுணுக்கமே படகைக் காத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "காசுப் பெட்டியை விடச் செவியால் கேட்ட அறிவே நிலையான செல்வம்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செல்வத்துட் செல்வஞ் செவிச்செல்வம் அச்செல்வம் / செல்வத்து ளெல்லாந் தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "செவியால் கேட்டுப் பெறும் அறிவே எல்லாச் செல்வங்களிலும் முதன்மையானது!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "கவனமாகக் கேட்டுப் பெறும் அறிவே வாழ்நாள் முழுவதும் ஒளிரும் மகுடம்! 👑"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 411,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's celebrated phrase 'Sevichchelvam' (wealth of the ear) to life through a classic Kaveri river-ferry folktale contrasting sinkable coins with practical wisdom gained by attentive listening.",
+          "hook_0_to_3s": "Gold coins can sink to the bottom of a river, yet one treasure floats right inside your head.",
+          "story": "Long ago at a bustling Kaveri river crossing, a proud trader guarded a heavy brass coin-chest while young apprentice Velan sat quietly beside an old boatbuilder, soaking up every word about timber seams and river currents. Halfway across, a sudden gust rocked the ferry! The trader's unlocked chest slid overboard into deep mud, and water hissed through a cracked hull plank. Calmly recalling the three spoken lessons he had just heard, Velan wedged twisted coir fiber into the seam, shifted weight toward the stern, and steered everyone safely ashore, where grateful boatmen hired him on the spot.",
+          "kural_recitation": {
+            "tamil_text": "செல்வத்துட் செல்வஞ் செவிச்செல்வம் அச்செல்வம்\nசெல்வத்து ளெல்லாந் தலை.",
+            "native_pronunciation_guide": "SEL-vath-thut SEL-vanj CHE-vich-chel-vam ACH-chel-vam / SEL-vath-thu LEL-laan THA-lai"
+          },
+          "meaning": "Opening his famous chapter on attentive listening, Thiruvalluvar declares that the treasure of the ear, wisdom gathered by listening well, is the richest treasure of all. Coins and jewels can slip away, yet what your attentive ears store inside your mind stands above every other kind of wealth.",
+          "closing_line": "Coins can vanish overnight, while wisdom you truly listen to crowns you rich for life.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Coins can sink in a river, yet one treasure floats inside your head! ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Velan listened closely to every boatbuilding secret on the ferry."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "When a squall struck, the wisdom Velan heard saved the whole boat!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The treasure gathered by attentive ears outlasts every coin chest!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செல்வத்துட் செல்வஞ் செவிச்செல்வம் அச்செல்வம் / செல்வத்து ளெல்லாந் தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Wisdom gained through listening is the crown of every kind of wealth!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Wisdom you truly listen to crowns you rich for life! 👑"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 412,
+      "chapter_number": 42,
+      "chapter_name_tamil": "கேள்வி",
+      "chapter_name_english": "Hearing",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "When Your Ears Eat Dinner Before Your Tummy!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Nourishing the mind by listening to fascinating wisdom is our richest feast; food for the stomach comes second, simply keeping the body strong so our ears can keep learning.",
+      "master_script": {
+        "hook_0_to_3s": "GRRRUMBLE! Karthik's tummy roared like a hungry tiger, right beside a warm stack of crispy vadai.",
+        "story": "Nine-year-old Karthik plopped down on the courtyard bench ready to gobble three golden medhu vadai in record time. Just as vadai number one reached his chin, the visiting sky-watcher next door began explaining how ancient sailors steered by vanishing stars and why octopuses carry three beating hearts! Karthik froze like a statue, vadai hovering midair while both ears leaned toward the wall. A bold palm-squirrel tiptoed right onto the bench, twitching its whiskers at his forgotten snack, until the speaker paused for water. Only then did Karthik take a sensible bite, chuckling that his ears had feasted first!",
+        "kural_narration": {
+          "tamil_line1": "செவிக்குண வில்லாத போழ்து சிறிது",
+          "tamil_line2": "வயிற்றுக்கும் ஈயப் படும்.",
+          "pronunciation_syllables": "Se-vik-ku-na Vil-laa-dha Pozh-dhu Si-ri-dhu | Va-yit-ruk-kum Ee-yap Pa-tum",
+          "iso_15919": "cevikkuṇa villāta pōḻtu ciṟitu / vayiṟṟukkum īyap paṭum.",
+          "recitation_cadence_note": "Lighthearted, twinkling, gently witty cadence (~92 BPM). Deliver 'செவிக்குண · வில்லாத · போழ்து' smoothly, give a playful, knowing inflection to 'சிறிது' ('just a little!'), and finish warmly on 'வயிற்றுக்கும் ஈயப் படும்'."
+        },
+        "kid_friendly_meaning": "With gentle humor, Thiruvalluvar calls wise and interesting ideas 'food for the ear.' When our ears are busy feasting on wonderful things to learn, we hardly think about snacks; only during a pause in ear-food do we give a modest meal to the stomach so our body stays active to listen some more!",
+        "memorable_closing_line": "Feed your curious ears a feast of ideas first, and save a sensible snack for your tummy!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, expressive 3D cartoon animation with slapstick freeze-frame timing, cozy banana-leaf courtyard warmth, and starry daydream swirls.",
+          "color_palette": [
+            "#FB8500 (Crispy Vadai Gold)",
+            "#2A9D8F (Banana Leaf Green)",
+            "#3A0CA3 (Starry Story Indigo)",
+            "#FFD166 (Sparkling Idea Butter)",
+            "#F7EDE2 (Courtyard Lime-Wash Cream)"
+          ],
+          "character_design": "Karthik (age 9): mischievous grin, tousled hair, bright teal t-shirt, frozen in comic mid-bite holding a crispy donut-shaped medhu vadai while a striped three-lined South Indian palm-squirrel tilts its head at him.",
+          "motion_graphics_and_icons": "Comic tummy-rumble zigzag lines replaced by glowing constellations and three-hearted octopus doodles floating into Karthik's ear like gourmet treats."
+        },
+        "audio_direction": {
+          "bgm": "Opens with bouncy comedic bassoon and woodblock plucks (108 BPM); shifts at 0:08 into twinkling marimba and celesta wonder as the story captivates Karthik; moves into classical Tamil flute and veena at 0:24; wraps with an upbeat lighthearted acoustic finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comedic cartoon tummy rumble + sizzling crispy vadai crunch"
+            },
+            {
+              "time": "0:07",
+              "cue": "Record-scratch freeze chime + magical constellation twinkle"
+            },
+            {
+              "time": "0:14",
+              "cue": "Tiny squirrel footsteps + curious squeak-sniff"
+            },
+            {
+              "time": "0:20",
+              "cue": "Water-cup clink + cheerful bite crunch + lighthearted chuckle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Playful marimba flourish + squirrel chirp"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bouncy bold rounded font with deep indigo outline, warm cream fill, and '#FB8500' golden-orange karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of 9-year-old Karthik clutching his rumbling stomach with comical wide eyes beside a banana leaf piled with steaming golden medhu vadai.",
+            "graphics_and_overlays": "Wiggly comic sound-burst: 'GRRRUMBLE!!'",
+            "audio_and_sfx": "Funny bassoon tummy-growl + warm kitchen courtyard ambience.",
+            "on_screen_caption_en": "GRRRUMBLE! Karthik's tummy roared beside a warm stack of vadai! 😋"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Karthik lifts a vadai an inch from his open mouth—then freezes completely as fascinating tales of star-navigation and three-hearted octopuses drift over the garden wall.",
+            "graphics_and_overlays": "Glowing star-ships and smiling octopus icons floating right into Karthik's perked ear like delicious snacks.",
+            "audio_and_sfx": "Comedic pause 'boing!' into shimmering marimba wonder.",
+            "on_screen_caption_en": "Mid-bite, an amazing talk next door made Karthik freeze like a statue!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Still frozen in fascination, Karthik doesn't even notice a striped palm-squirrel hopping onto the bench and waving a paw in front of the hovering vadai until the speaker pauses for a sip of water.",
+            "graphics_and_overlays": "Playful meter above Karthik: 'Ear Tummy: 100% FULL! · Belly: Waiting...'",
+            "audio_and_sfx": "Tiny squirrel squeaks + twinkling celesta melody.",
+            "on_screen_caption_en": "Even a curious squirrel couldn't break his focus while his ears feasted!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "During the break, Karthik laughs, shares a tiny crumb on the wall for the squirrel, and takes one neat bite while golden sound-notes swirl upward into the Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Sparkling label: 'Sevi-Unavu = Food for the Ear First!'",
+            "audio_and_sfx": "Happy crunch + warm flute bridge into classical strings.",
+            "on_screen_caption_en": "When ear-food pauses, the tummy finally gets its little snack! 🌟"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A glowing golden palm-leaf scroll unfurls over the starry twilight courtyard. Each Tamil seer illuminates in 4+3 rhythm with a bouncing golden musical-note marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing gold highlight + phonetic syllable line.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "செவிக்குண வில்லாத போழ்து சிறிது / வயிற்றுக்கும் ஈயப் படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Cheerful visual metaphor: a glowing brain-and-ear platter brimming with books, stars, and music takes center stage, while a neat, balanced lunchbowl beside it fuels the body to keep exploring.",
+            "graphics_and_overlays": "Icon equation: '1st: Feast of Wise Listening ➔ 2nd: Modest Fuel for the Body!'",
+            "audio_and_sfx": "Warm rhythmic pizzicato strings + cheerful glockenspiel.",
+            "on_screen_caption_en": "Thiruvalluvar jokes warmly: feed your ears wisdom first, tummy second!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "The speaker's voice starts up again next door, and Karthik instantly perks his ears with the squirrel perched beside him, looping smoothly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #412 · Chapter 42: Hearing (கேள்வி)'.",
+            "audio_and_sfx": "Bright acoustic guitar + playful marimba button.",
+            "on_screen_caption_en": "Feed your curious ears a feast of ideas first! 🎧✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 412,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மெதுவடையும் அணிலும் இடம்பெறும் நகைச்சுவையான முற்றத்துக் காட்சியின் வழியாக, 'செவிக்கு உணவு இல்லாதபோதுதான் வயிற்றுக்குச் சிறிது உணவு' என்ற வள்ளுவரின் நயமான நகைச்சுவை உவமையைச் சிறுவர்களுக்குக் கொண்டு சேர்க்கிறது.",
+          "hook_0_to_3s": "கடமுட! சுடச்சுட மொறுமொறு வடை தட்டுக்குப் பக்கத்திலேயே கார்த்திக்கின் வயிறு பசியால் உறுமியது!",
+          "story": "ஒன்பது வயது கார்த்திக் முற்றத்துப் பலகையில் அமர்ந்து மூன்று சூடான மெதுவடைகளை உடனே சாப்பிடத் தயாரானான். முதல் வடையை வாயருகே கொண்டு சென்ற நொடியில், பக்கத்து வீட்டுத் திண்ணையில் வந்திருந்த வானியல் அறிஞர் கடலோடிகளுக்கு வழிகாட்டும் நட்சத்திரங்களைப் பற்றியும் மூன்று இதயங்கள் கொண்ட ஆக்டோபஸ் பற்றியும் சுவாரசியமாகப் பேசத் தொடங்கினார்! வடையைக் கையில் பிடித்தபடி கார்த்திக் சிலையாக உறைந்து காதைத் தீட்டிக் கேட்டான். ஒரு சுட்டி அணில் பலகை மேல் ஏறி வடையை முகர்ந்து பார்த்ததைக்கூட அவன் கவனிக்கவில்லை! அறிஞர் தண்ணீர் குடிக்க நிறுத்தியபோதுதான் கார்த்திக் சிரித்துக்கொண்டே ஒரு வாய் கடித்தான்; இன்று முதலில் விருந்து சாப்பிட்டது அவன் காதுகள்தான்!",
+          "kural_recitation": {
+            "tamil_text": "செவிக்குண வில்லாத போழ்து சிறிது\nவயிற்றுக்கும் ஈயப் படும்.",
+            "native_pronunciation_guide": "செவிக்-குண · வில்-லாத · போழ்-து · சிறி-து | வயிற்-றுக்-கும் · ஈயப் · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "திருவள்ளுவர் மிக அழகான நகைச்சுவையோடு சொல்கிறார்: காதால் கேட்கும் நல்ல அறிவுரைகளே நம் செவிக்குச் சுவையான உணவு! செவிக்கு அந்த அறிவு விருந்து கிடைக்காத இடைவேளையில்தான், உடல் சோர்வடையாமல் தொடர்ந்து கேட்பதற்காக வயிற்றுக்கும் கொஞ்சம் உணவு தரப்படுமாம்!",
+          "closing_line": "முதலில் ஆர்வமுள்ள செவிகளுக்கு அறிவு விருந்து கொடுப்போம், பிறகு வயிற்றுக்கு அளவான உணவு தருவோம்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கடமுட! சுடச்சுட வடைக்குப் பக்கத்தில் கார்த்திக்கின் வயிறு உறுமியது! 😋"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பக்கத்துத் திண்ணையில் கேட்ட அதிசயத் தகவலால் கார்த்திக் உறைந்து நின்றான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சுட்டி அணில் அருகே வந்தும் அவன் காதுகள் அறிவு விருந்தில் மூழ்கின!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பேச்சு நின்ற இடைவேளையில்தான் வயிற்றுக்குச் சிறிய வடை கிடைத்தது! 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செவிக்குண வில்லாத போழ்து சிறிது / வயிற்றுக்கும் ஈயப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "செவிக்கு அறிவு உணவு இல்லாதபோதே வயிற்றுக்குச் சிறிது உணவு என்கிறார் வள்ளுவர்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "ஆர்வமுள்ள செவிகளுக்கு முதலில் நல்ல அறிவு விருந்து படைப்போம்! 🎧✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 412,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's famous gentle wit in Kural 412—calling wise listening 'ear-food' (Sevi-unavu) that is far tastier than regular meals—through a relatable courtyard vadai-and-squirrel comedy.",
+          "hook_0_to_3s": "GRRRUMBLE! Karthik's tummy roared like a hungry tiger, right beside a warm stack of crispy vadai.",
+          "story": "Nine-year-old Karthik plopped down on the courtyard bench ready to gobble three golden medhu vadai in record time. Just as vadai number one reached his chin, the visiting sky-watcher next door began explaining how ancient sailors steered by vanishing stars and why octopuses carry three beating hearts! Karthik froze like a statue, vadai hovering midair while both ears leaned toward the wall. A bold palm-squirrel tiptoed right onto the bench, twitching its whiskers at his forgotten snack, until the speaker paused for water. Only then did Karthik take a sensible bite, chuckling that his ears had feasted first!",
+          "kural_recitation": {
+            "tamil_text": "செவிக்குண வில்லாத போழ்து சிறிது\nவயிற்றுக்கும் ஈயப் படும்.",
+            "native_pronunciation_guide": "SE-vik-ku-na VIL-laa-dha POZH-dhu SI-ri-dhu / VA-yit-ruk-kum EE-yap PA-tum"
+          },
+          "meaning": "With gentle humor, Thiruvalluvar calls wise and interesting ideas 'food for the ear.' When our ears are busy feasting on wonderful things to learn, we hardly think about snacks; only during a pause in ear-food do we give a modest meal to the stomach so our body stays active to listen some more!",
+          "closing_line": "Feed your curious ears a feast of ideas first, and save a sensible snack for your tummy!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "GRRRUMBLE! Karthik's tummy roared beside a warm stack of vadai! 😋"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Mid-bite, an amazing talk next door made Karthik freeze like a statue!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Even a curious squirrel couldn't break his focus while his ears feasted!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "When ear-food pauses, the tummy finally gets its little snack! 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செவிக்குண வில்லாத போழ்து சிறிது / வயிற்றுக்கும் ஈயப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Thiruvalluvar jokes warmly: feed your ears wisdom first, tummy second!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Feed your curious ears a feast of ideas first! 🎧✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 413,
+      "chapter_number": 42,
+      "chapter_name_tamil": "கேள்வி",
+      "chapter_name_english": "Hearing",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Calm Brightness on a Stormy Street!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "People who nourish their minds by listening deeply to wise teachings live right here on Earth with unshakable serenity, clarity, and radiant joy.",
+      "master_script": {
+        "hook_0_to_3s": "\"Ugh, we're stuck here forever!\" groaned everyone at the rainy bus shelter, except one calm man in muddy sandals.",
+        "story": "During a sudden evening cloudburst, streetlights blinked out and soaked commuters paced the stone shelter complaining loudly. Eleven-year-old Meena noticed potter Murugan sitting peacefully on the dry step, unbothered by the gloom. Over years of attentive listening to farmers, doctors, and Tamil scholars, his mind held a quiet library! He pointed out the shifting breeze he had heard fishermen describe, predicting the rain would clear in five minutes, taught fidgety kids a soothing breath-count from a hill healer, and shared a clever Sangam riddle. Soon the whole shelter was laughing, calm and bright right on wet Earth.",
+        "kural_narration": {
+          "tamil_line1": "செவியுணவிற் கேள்வி யுடையார் அவியுணவின்",
+          "tamil_line2": "ஆன்றாரோ டொப்பர் நிலத்து.",
+          "pronunciation_syllables": "Se-vi-yu-na-vir Kel-vi Yu-tai-yaar A-vi-yu-na-vin | Aan-draa-ro Top-par Ni-lath-thu",
+          "iso_15919": "ceviyuṇaviṟ kēḷvi yuṭaiyār aviyuṇaviṉ / āṉṟārō ṭoppar nilattu.",
+          "recitation_cadence_note": "Serene, luminous, and dignified tempo (~86 BPM). Let 'செவியுணவிற் · கேள்வி · யுடையார்' unfold warmly, poise gently on 'அவியுணவின்', and bring out the grounded majesty of 'ஆன்றாரோ · டொப்பர் · நிலத்து'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar paints a vivid poetic picture: people who regularly feed their ears with wise teachings walk right here on solid Earth, yet in fullness of knowledge and freedom from needless worry, they shine just like celestial beings nourished on sacred nectar!",
+        "memorable_closing_line": "People who feast on wise listening walk this everyday Earth with heavenly calm and clarity."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric 2.5D/3D slice-of-life animation contrasting cool blue monsoon twilight outside a stone pavilion with a warm golden lantern aura growing as calm wisdom spreads.",
+          "color_palette": [
+            "#457B9D (Monsoon Twilight Slate)",
+            "#F4A261 (Warm Lantern Amber)",
+            "#FFD166 (Serene Wisdom Halo)",
+            "#2A9D8F (Rain-Washed Banyan Teal)",
+            "#F1FAEE (Soft Raindrop Mist)"
+          ],
+          "character_design": "Meena (age 11, school backpack, curious observant eyes) and Murugan (kind middle-aged village potter in simple cotton shirt and muddy sandals, serene posture) surrounded by frazzled commuters under a carved stone bus pavilion.",
+          "motion_graphics_and_icons": "Grumbling gray storm-scribbles above commuters dissolving into warm golden concentric ripples of calm as Murugan's remembered lessons light up like soft stars."
+        },
+        "audio_direction": {
+          "bgm": "Begins with restless rain-patter and muted minor-key pizzicato (92 BPM); warms at 0:11 into tranquil acoustic harp and bansuri flute; elevates at 0:24 into classical Tamil veena and soft tambura drone; ends with an airy, peaceful orchestral glow at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Heavy rain downpour + collective commuter sigh + distant thunder"
+            },
+            {
+              "time": "0:08",
+              "cue": "Soft calming chime as Meena notices Murugan's steady smile"
+            },
+            {
+              "time": "0:15",
+              "cue": "Gentle breeze chime + warm shared laughter under the shelter roof"
+            },
+            {
+              "time": "0:21",
+              "cue": "Rain easing into silver drips + parting cloud shimmer"
+            },
+            {
+              "time": "0:24",
+              "cue": "Sacred bell tone + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Clear night-sky twinkle + peaceful flute harmonic"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded font with deep twilight-blue outline, soft mist-white fill, and '#FFD166' warm golden-light karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Under a dark, rain-lashed stone bus shelter, impatient commuters groan beneath gray scribble clouds—except potter Murugan sitting peacefully on the step in muddy sandals.",
+            "graphics_and_overlays": "Contrast arrow pointing to Murugan's warm golden calm: 'Zero Panic!'",
+            "audio_and_sfx": "Pouring rain + grumpy sighs + one gentle serene bell chime.",
+            "on_screen_caption_en": "Everyone groaned in the storm, except one calm man in muddy sandals! 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Eleven-year-old Meena edges closer, wondering why Murugan looks so content when the lights are out. Around him, gentle memory vignettes show him listening intently to fishermen, healers, and elders.",
+            "graphics_and_overlays": "Floating golden ear-food sparkles swirling softly into a glowing inner library.",
+            "audio_and_sfx": "Steady rain softening over warm harp arpeggios.",
+            "on_screen_caption_en": "Years of attentive listening had filled Murugan's mind with quiet wisdom."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Murugan reads the shifting wind just as fishermen taught him, leads the restless kids in a calming breath game, and shares a playful Tamil riddle that turns frowns into bright laughter right on cue as the rain clears!",
+            "graphics_and_overlays": "Gray worry clouds above the crowd popping into warm amber star-sparks.",
+            "audio_and_sfx": "Gentle breeze sweep + cheerful laughter + parting rain.",
+            "on_screen_caption_en": "What he had heard and learned turned a gloomy wait into calm joy!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Meena steps onto the gleaming wet street beside Murugan; golden puddles reflect starry light around their everyday sandals and rise to form the glowing Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Luminous caption badge: 'Nourished by Ear-Food = Heavenly Calm on Earth'.",
+            "audio_and_sfx": "Tranquil bamboo flute rising smoothly.",
+            "on_screen_caption_en": "Wise listeners shine with serene clarity right here on solid ground! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden palm-leaf scroll unfurls against the clearing indigo sky above the banyan shelter. Each Tamil seer glows in 4+3 meter with a bouncing starlight pearl.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing starlight-gold marker + pronunciation guide.",
+            "audio_and_sfx": "Classical Tamil veena and tambura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "செவியுணவிற் கேள்வி யுடையார் அவியுணவின் / ஆன்றாரோ டொப்பர் நிலத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle storybook illustration showing ordinary people—students, artisans, elders—listening with open hearts on green Earth while glowing with the same peaceful, worry-free radiance as celestial sages in the clouds.",
+            "graphics_and_overlays": "Visual bridge: 'Ear-Food of Wisdom on Earth = Celestial Peace & Fullness!'",
+            "audio_and_sfx": "Luminous string ensemble + delicate chime harmonics.",
+            "on_screen_caption_en": "Those fed on wise listening walk Earth with heavenly peace and wisdom!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Meena cups a hand gently near her ear as fresh evening stars twinkle in a puddle beside the bus shelter, looping cleanly into the rainy twilight palette of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #413 · Chapter 42: Hearing (கேள்வி)'.",
+            "audio_and_sfx": "Peaceful flute-and-harp resolution + soft chime.",
+            "on_screen_caption_en": "Feast on wise listening and walk this Earth with calm clarity! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 413,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மழைக்காலப் பேருந்து நிழற்குடைக் காட்சியின் வழியாக, செவியுணவாகிய கேள்வி அறிவுடையோர் இப்பூமியில் வாழ்ந்தாலும் நிறைந்த அறிவாலும் அமைதியாலும் விண்ணுலகத் தேவர்க்கு ஒப்பாவர் என்ற பரிமேலழகர் மற்றும் சாலமன் பாப்பையா உரை நயத்தை விளக்குகிறது.",
+          "hook_0_to_3s": "\"அச்சச்சோ, மழையில மாட்டிக்கிட்டோமே!\" என்று நிழற்குடையில் எல்லோரும் சலித்துக்கொண்டபோது, சேற்றுச் செருப்பணிந்த ஒருவர் மட்டும் அமைதியாக அமர்ந்திருந்தார்.",
+          "story": "மாலை நேரத்துத் திடீர் பெருமழையில் தெருவிளக்குகள் அணைந்துவிட, கல் மண்டபத்தில் ஒதுங்கியவர்கள் சலிப்போடு குறுக்கும் நெடுக்கும் நடந்தார்கள். பதினொரு வயது மீனா கவனித்தபோது, மண்பாண்டக் கலைஞர் முருகன் மட்டும் படியில் சலனமே இல்லாமல் அமர்ந்திருந்தார். பல ஆண்டுகளாக உழவர்கள், மருத்துவர்கள், தமிழறிஞர்கள் சொன்னவற்றைக் கூர்ந்து கேட்டதால் அவர் மனமே ஓர் அறிவுக் களஞ்சியமாக இருந்தது! மீனவர்களிடம் கேட்ட காற்றின் திசையை வைத்து இன்னும் ஐந்தே நிமிடத்தில் மழை நிற்கும் என்றார்; குழந்தைகளுக்கு அமைதியான மூச்சுப் பயிற்சியும் ஒரு சுவையான சங்கத் தமிழ் விடுகதையும் சொன்னார். நொடியில் மண்டபமே சிரிப்பும் அமைதியுமாக ஒளிர்ந்தது!",
+          "kural_recitation": {
+            "tamil_text": "செவியுணவிற் கேள்வி யுடையார் அவியுணவின்\nஆன்றாரோ டொப்பர் நிலத்து.",
+            "native_pronunciation_guide": "செவி-யுண-விற் · கேள்-வி · யுடை-யார் · அவி-யுண-வின் | ஆன்-றாரோ · டொப்-பர் · நிலத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "செவிக்கு உணவாகிய சிறந்த கேள்வி அறிவைப் பெற்றவர்கள் இந்த மண்ணுலகில் சாதாரண மனிதர்களாக வாழ்ந்தாலும், நிறைந்த அறிவிலும் கலங்காத மன அமைதியிலும் அவி உணவைப் பெறும் விண்ணுலகத் தேவர்களுக்குச் சமமாக மதிக்கப்படுவார்கள் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "செவியால் நல்லறிவைப் பருகுவோர் வாழும் இடமே அமைதியும் தெளிவும் நிறைந்த வானமாகும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழையில் எல்லோரும் சலித்தபோது ஒருவர் மட்டும் அமைதியாக இருந்தார்! 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பலரிடம் கூர்ந்து கேட்ட அறிவு முருகனின் மனதில் நிறைந்திருந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அவர் பகிர்ந்த கேள்வி அறிவு சலிப்பான நேரத்தை மகிழ்ச்சியாக மாற்றியது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கேள்விச் செல்வம் உடையோர் மண்ணிலேயே வானத்து அமைதியோடு திகழ்வர்! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செவியுணவிற் கேள்வி யுடையார் அவியுணவின் / ஆன்றாரோ டொப்பர் நிலத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "செவியுணவாகிய கேள்வி உடையவர் பூமியில் வாழ்ந்தாலும் தேவர்க்கு ஒப்பாவர்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "நல்லறிவைக் கேட்டு வளர்வோர் எங்கும் தெளிவோடும் அமைதியோடும் ஒளிர்வர்! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 413,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Parimelazhagar's classical commentary—that listeners filled with wisdom ('ஆன்றார்') mirror celestial beings in their fullness of knowledge and freedom from distress—into a warm, everyday rainy-evening observation.",
+          "hook_0_to_3s": "\"Ugh, we're stuck here forever!\" groaned everyone at the rainy bus shelter, except one calm man in muddy sandals.",
+          "story": "During a sudden evening cloudburst, streetlights blinked out and soaked commuters paced the stone shelter complaining loudly. Eleven-year-old Meena noticed potter Murugan sitting peacefully on the dry step, unbothered by the gloom. Over years of attentive listening to farmers, doctors, and Tamil scholars, his mind held a quiet library! He pointed out the shifting breeze he had heard fishermen describe, predicting the rain would clear in five minutes, taught fidgety kids a soothing breath-count from a hill healer, and shared a clever Sangam riddle. Soon the whole shelter was laughing, calm and bright right on wet Earth.",
+          "kural_recitation": {
+            "tamil_text": "செவியுணவிற் கேள்வி யுடையார் அவியுணவின்\nஆன்றாரோ டொப்பர் நிலத்து.",
+            "native_pronunciation_guide": "SE-vi-yu-na-vir KEL-vi YU-tai-yaar A-vi-yu-na-vin / AAN-draa-ro TOP-par NI-lath-thu"
+          },
+          "meaning": "Thiruvalluvar paints a vivid poetic picture: people who regularly feed their ears with wise teachings walk right here on solid Earth, yet in fullness of knowledge and freedom from needless worry, they shine just like celestial beings nourished on sacred nectar!",
+          "closing_line": "People who feast on wise listening walk this everyday Earth with heavenly calm and clarity.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Everyone groaned in the storm, except one calm man in muddy sandals! 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Years of attentive listening had filled Murugan's mind with quiet wisdom."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "What he had heard and learned turned a gloomy wait into calm joy!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Wise listeners shine with serene clarity right here on solid ground! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செவியுணவிற் கேள்வி யுடையார் அவியுணவின் / ஆன்றாரோ டொப்பர் நிலத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Those fed on wise listening walk Earth with heavenly peace and wisdom!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Feast on wise listening and walk this Earth with calm clarity! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 414,
+      "chapter_number": 42,
+      "chapter_name_tamil": "கேள்வி",
+      "chapter_name_english": "Hearing",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Little Goat Kavi's Invisible Walking-Stick!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even when someone has not yet mastered formal books or lessons, listening attentively to the wise becomes a sturdy walking-staff during moments of difficulty or doubt.",
+      "master_script": {
+        "hook_0_to_3s": "Thick white mountain mist swallowed the trail before little goat Kavi had learned to read the sky.",
+        "story": "High on the misty Nilgiri crags, young mountain-goat kid Kavi hadn't yet learned the herd's big ridge maps or cloud signals. One afternoon, a sudden silver fog rolled across the slope, hiding every hoofprint! Kavi's knees wobbled on the narrow rock. Then his ears twitched, recalling one quiet tip he had listened to an elder doe mention at dawn: whenever fog hides the stones, listen for moss-water trickling over flat slate, because that stream leads straight to the shelter cave. Perking both ears, Kavi followed the gentle trickle step by step until warm herd bells welcomed him home.",
+        "kural_narration": {
+          "tamil_line1": "கற்றில னாயினுங் கேட்க அஃதொருவற்கு",
+          "tamil_line2": "ஒற்கத்தின் ஊற்றாந் துணை.",
+          "pronunciation_syllables": "Kat-ri-la Naa-yi-nung Ket-ka Aq-dho-ru-var-ku | Or-kath-thin Oot-raan Thu-nai",
+          "iso_15919": "kaṟṟila ṉāyiṉuṅ kēṭka aḵtoruvaṟku / oṟkattiṉ ūṟṟān tuṇai.",
+          "recitation_cadence_note": "Encouraging, steady, and supportive tempo (~88 BPM). Articulate the subtle āytam letter in 'அஃதொருவற்கு' cleanly, pause after 'கேட்க' with warm conviction, and ground 'ஒற்கத்தின் · ஊற்றாந் · துணை' with sturdy reassurance."
+        },
+        "kid_friendly_meaning": "Of course studying books is wonderful, says Thiruvalluvar, yet even if someone hasn't been able to study much yet, they should always listen closely to wise people! When a tough or confusing moment arrives, that remembered advice acts like a strong walking-staff keeping you steady.",
+        "memorable_closing_line": "Even before you know every book, good listening gives you a sturdy staff when the path gets tough."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush painterly 3D nature-fable animation inspired by the misty Blue Mountains (Nilgiris), blending soft silver fog, emerald shola moss, slate rocks, and glowing golden sound-trails.",
+          "color_palette": [
+            "#52B788 (Nilgiri Moss Emerald)",
+            "#8ECAE6 (Silver Mountain Mist)",
+            "#FFB703 (Warm Guidance Gold)",
+            "#4A4E69 (Highland Slate Gray)",
+            "#FAF3DD (Soft Fleece Cream)"
+          ],
+          "character_design": "Kavi (young Nilgiri tahr / mountain goat kid): soft russet-brown coat, tiny budding horns, oversized expressive ears that perk and swivel, nimble little hooves on misty mossy ledges; zero human characters.",
+          "motion_graphics_and_icons": "Delicate silver-gold sound ripples rising from trickling moss-water and forming the glowing outline of a sturdy shepherd's staff ('ஊற்றுக்கோல்') beside Kavi's hooves."
+        },
+        "audio_direction": {
+          "bgm": "Starts with airy highland bamboo flute and hushed strings in the fog (88 BPM); introduces crystalline water-drop harp plucks at 0:11 as Kavi listens; transitions into warm classical veena and mridangam at 0:24; finishes with a cozy, uplifting folk-orchestral cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft mountain wind whoosh + pebble skitter on cliff edge"
+            },
+            {
+              "time": "0:08",
+              "cue": "Cute goat-ear twitch + warm memory chime"
+            },
+            {
+              "time": "0:13",
+              "cue": "Clear, musical trickle of moss-water over slate stones"
+            },
+            {
+              "time": "0:20",
+              "cue": "Confident little hoof taps + welcoming distant herd bells"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Sturdy wooden staff tap + bright mountain bird trill"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Friendly bold rounded font with deep slate-gray outline, soft cream fill, and '#FFB703' golden karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "On a high Nilgiri rock ledge, thick white mist swirls past tiny mountain-goat kid Kavi, hiding the rocky trail ahead as his big ears perk alertly.",
+            "graphics_and_overlays": "Soft glowing text ribbon in the mist: 'Lost in the Fog... Without a Map!'",
+            "audio_and_sfx": "Hushed mountain breeze + gentle suspenseful string pluck.",
+            "on_screen_caption_en": "Thick mist hid the mountain trail before little goat Kavi knew the maps! 🌫️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavi's little hooves hesitate on the damp stone; a warm golden flashback bubble shows him sitting attentively at dawn while an elder mountain doe describes the moss-water stream.",
+            "graphics_and_overlays": "Memory icon: 'Elder's Tip ➔ Follow the Trickling Slate Stream!'",
+            "audio_and_sfx": "Soft ear-perk sound + warm harp memory shimmer.",
+            "on_screen_caption_en": "Kavi hadn't learned cloud maps yet, except one wise tip he had heard!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Closing his eyes to listen closely, Kavi swivels his ears toward a delicate silver trickle of moss-water and trots steadily alongside the wet slate shelf straight out of the fog.",
+            "graphics_and_overlays": "Golden sound-waves linking the water trickle to Kavi's ears like a guiding handrail.",
+            "audio_and_sfx": "Musical water-drop plucks + steady rhythmic hoofbeats.",
+            "on_screen_caption_en": "Listening closely, he followed the trickling stream right through the mist!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Reaching the sunlit shelter ledge where his herd waits happily, the golden sound-trail beside Kavi shimmers into the silhouette of a sturdy walking-staff and unfurls the Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Glowing badge: 'Ootraan Thunai = A Sturdy Staff in Hard Times'.",
+            "audio_and_sfx": "Warm herd bells + gentle bamboo flute flourish.",
+            "on_screen_caption_en": "What Kavi listened to became his sturdy staff when the trail got tough! 🦯✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden palm-leaf scroll unfurls above the emerald Nilgiri peaks as mist parts to reveal golden sunlight. Each Tamil seer lights up in 4+3 rhythm.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing amber highlight + syllable guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கற்றில னாயினுங் கேட்க அஃதொருவற்கு / ஒற்கத்தின் ஊற்றாந் துணை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook split visual: even when a backpack of books isn't full yet, listening attentively to wise mentors weaves a glowing golden walking-stick that steadies any steep climb.",
+            "graphics_and_overlays": "Simple visual flow: 'Listen to the Wise ➔ Gain a Strong Staff When Trouble Strikes!'",
+            "audio_and_sfx": "Encouraging string melody + warm woodwind harmony.",
+            "on_screen_caption_en": "Even before mastering books, wise listening supports you in hard times!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Little Kavi hops confidently onto a sunlit rock peak and perks his ears toward a drifting silver mist wisp, looping seamlessly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #414 · Chapter 42: Hearing (கேள்வி)'.",
+            "audio_and_sfx": "Cheerful highland flute finish + crisp chime.",
+            "on_screen_caption_en": "Good listening gives you a sturdy staff whenever the path gets tough! 🏔️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 414,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "நீலகிரி வரையாட்டுக் குட்டியின் மலைப்பனிப் பயணக் கதையின் வழியாக, நூல்களை முழுமையாகக் கற்காவிட்டாலும் பெரியோர் சொல்லைக் கேட்டு வைத்தால் தளர்ச்சி வரும்போது அது ஊன்றுகோலாய்த் துணை நிற்கும் என்ற குறள் கருத்தை உயிர்ப்பிக்கிறது.",
+          "hook_0_to_3s": "வானத்தின் அடையாளங்களைக் கற்றுக்கொள்ளும் முன்பே, சின்ன வரையாட்டுக் குட்டி கவியின் பாதையை அடர்ந்த வெண்பனி மூடிக்கொண்டது!",
+          "story": "நீலகிரி மலை உச்சியில் வாழ்ந்த சின்ன வரையாட்டுக் குட்டி கவிக்கு இன்னும் பெரிய மலைப் பாதைகளோ மேகக் குறிப்புகளோ முழுமையாகத் தெரியாது. ஒரு மதிய வேளையில் திடீரென அடர்ந்த வெண்பனி பாறைகளை மூடியதும் பாதையே மாயமானது! குறுகிய பாறையில் கவியின் கால்கள் நடுங்கின. அப்போதுதான் காலையில் மூத்த வரையாடு சொன்ன ஒரு சிறு குறிப்பைத் தன் காதால் கவனமாகக் கேட்டது நினைவுக்கு வந்தது: பனி மூடினால் பாசிப் பாறையில் கசியும் நீரோசையைக் கேட்டுக்கொண்டே நடந்தால் பாதுகாப்பான குகைக்குச் சென்றுவிடலாம்! காதுகளைத் தீட்டி அந்த மெல்லிய நீரோசையைப் பின்தொடர்ந்த கவி, பத்திரமாகத் தன் மந்தையைச் சென்றடைந்தது.",
+          "kural_recitation": {
+            "tamil_text": "கற்றில னாயினுங் கேட்க அஃதொருவற்கு\nஒற்கத்தின் ஊற்றாந் துணை.",
+            "native_pronunciation_guide": "கற்-றில · னாயி-னுங் · கேட்-க · அஃ-தொரு-வற்கு | ஒற்-கத்-தின் · ஊற்-றாந் · துணை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நூல்களைக் கற்பது சிறப்புதான்; ஆனால் ஒருவரால் பல நூல்களைக் கற்க முடியாமல் போனாலும்கூட, அறிவுடையோர் சொல்லும் நல்ல செய்திகளைக் கவனமாகக் கேட்க வேண்டும்! வாழ்வில் தளர்ச்சியோ குழப்பமோ ஏற்படும் நேரத்தில், அப்படிக் கேட்டறிந்த அறிவே உறுதியான ஊன்றுகோல் போலத் தாங்கிப் பிடிக்கும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நூல்கள் பல கற்கும் முன்பே, கவனமாகக் கேட்கும் நல்லறிவு கடினமான பாதையில் உறுதியான ஊன்றுகோலாகும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பாதைகளைக் கற்கும் முன்பே சின்ன வரையாடு கவியை வெண்பனி சூழ்ந்தது! 🌫️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "காலையில் மூத்த வரையாடு சொன்ன ஒரு குறிப்பைக் கவி கவனமாகக் கேட்டிருந்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பாசிப் பாறை நீரோசையைக் கூர்ந்து கேட்டே பனியைக் கடந்து நடந்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தடுமாறிய நேரத்தில் கேட்டறிந்த சொல்லே ஊன்றுகோலாய்த் துணை நின்றது! 🦯✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கற்றில னாயினுங் கேட்க அஃதொருவற்கு / ஒற்கத்தின் ஊற்றாந் துணை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நூல்களைக் கற்காவிட்டாலும் கற்றோர் சொல்லைக் கேட்டால் தளர்ச்சியில் துணையாகும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "கவனமாகக் கேட்கும் நல்லறிவு கடினமான பாதையில் உறுதியான ஊன்றுகோல்! 🏔️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 414,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a gentle Nilgiri mountain-goat fable to illustrate Thiruvalluvar's comforting assurance that even for someone still young or unlearned ('கற்றிலன் ஆயினும்'), attentive listening provides a firm staff ('ஊற்றாம் துணை') in moments of weakness or difficulty.",
+          "hook_0_to_3s": "Thick white mountain mist swallowed the trail before little goat Kavi had learned to read the sky.",
+          "story": "High on the misty Nilgiri crags, young mountain-goat kid Kavi hadn't yet learned the herd's big ridge maps or cloud signals. One afternoon, a sudden silver fog rolled across the slope, hiding every hoofprint! Kavi's knees wobbled on the narrow rock. Then his ears twitched, recalling one quiet tip he had listened to an elder doe mention at dawn: whenever fog hides the stones, listen for moss-water trickling over flat slate, because that stream leads straight to the shelter cave. Perking both ears, Kavi followed the gentle trickle step by step until warm herd bells welcomed him home.",
+          "kural_recitation": {
+            "tamil_text": "கற்றில னாயினுங் கேட்க அஃதொருவற்கு\nஒற்கத்தின் ஊற்றாந் துணை.",
+            "native_pronunciation_guide": "KAT-ri-la NAA-yi-nung KET-ka AQ-dho-ru-var-ku / OR-kath-thin OOT-raan THU-nai"
+          },
+          "meaning": "Of course studying books is wonderful, says Thiruvalluvar, yet even if someone hasn't been able to study much yet, they should always listen closely to wise people! When a tough or confusing moment arrives, that remembered advice acts like a strong walking-staff keeping you steady.",
+          "closing_line": "Even before you know every book, good listening gives you a sturdy staff when the path gets tough.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Thick mist hid the mountain trail before little goat Kavi knew the maps! 🌫️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavi hadn't learned cloud maps yet, except one wise tip he had heard!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Listening closely, he followed the trickling stream right through the mist!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "What Kavi listened to became his sturdy staff when the trail got tough! 🦯✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கற்றில னாயினுங் கேட்க அஃதொருவற்கு / ஒற்கத்தின் ஊற்றாந் துணை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even before mastering books, wise listening supports you in hard times!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Good listening gives you a sturdy staff whenever the path gets tough! 🏔️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 415,
+      "chapter_number": 42,
+      "chapter_name_tamil": "கேள்வி",
+      "chapter_name_english": "Hearing",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Bamboo Staff on Slippery Mud!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Words spoken by people who truly live with honesty and good character keep us from slipping during tricky choices, just like a strong walking-staff on muddy ground.",
+      "master_script": {
+        "hook_0_to_3s": "Which advice do you trust when the ground beneath your sneakers turns into slippery mud?",
+        "story": "Carrying their clay volcano model toward school after morning rain, ten-year-old Surya skidded half an inch on the muddy creek bank. \"Let's do what Rakesh said,\" Surya panted to his twelve-year-old sister Nila. \"Cut across the slick drainpipe and hide this cracked corner with borrowed labels!\" Nila steadied herself with a stout bamboo stick beside the trail, while poking a hollow dry reed that snapped instantly. \"Look,\" she told Surya, \"Rakesh brags and cuts corners every week. Remember team-captain Ananya? She always plays fair, and she told us to take the gravel path and explain our repair honestly.\" Surya nodded, gripped the bamboo stick, and together they reached the science fair upright and proud.",
+        "kural_narration": {
+          "tamil_line1": "இழுக்கல் உடையுழி ஊற்றுக்கோல் அற்றே",
+          "tamil_line2": "ஒழுக்க முடையார்வாய்ச் சொல்.",
+          "pronunciation_syllables": "I-zhuk-kal U-tai-yu-zhi Oot-ruk-kol At-re | O-zhuk-ka Mu-tai-yaar-vaaich Chol",
+          "iso_15919": "iḻukkal uṭaiyuḻi ūṟṟukkōl aṟṟē / oḻukka muṭaiyārvāyc col.",
+          "recitation_cadence_note": "Crisp, rhythmic, and grounded tempo (~90 BPM). Highlight the vivid rhyme between 'இழுக்கல்' (slippery ground) and 'ஒழுக்க' (upright conduct), letting 'ஊற்றுக்கோல் அற்றே' ring firm before landing decisively on 'முடையார்வாய்ச் சொல்'."
+        },
+        "kid_friendly_meaning": "Clever talk without good character can easily mislead us, warns Thiruvalluvar. In contrast, advice from people who actually practice honesty and upright behavior works just like a firm walking-stick on a muddy, slippery path, keeping both our feet and our choices steady!",
+        "memorable_closing_line": "Honest advice from people who live right steadies your feet whenever life turns slippery."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 3D buddy-adventure animation contrasting glossy rain-slicked mud trails with sturdy golden-green bamboo, crisp gravel stones, and bright schoolyard morning sunshine.",
+          "color_palette": [
+            "#606C38 (Sturdy Bamboo Olive)",
+            "#BC6C25 (Rain-Slicked Clay Sienna)",
+            "#DDA15E (Warm Morning Trail Ochre)",
+            "#219EBC (Clear Creek Sky Blue)",
+            "#FEFAE0 (Crisp Notebook Cream)"
+          ],
+          "character_design": "Nila (age 12, braided hair, rolled-up denim jacket, holding a sturdy bamboo walking-stick in one hand) and younger brother Surya (age 10, muddy sneakers, cradling a handmade clay volcano project box together).",
+          "motion_graphics_and_icons": "Split thought-comparison above the siblings: a flimsy reed snapping ('Flashy Shortcut Advice') versus a glowing golden bamboo staff planted firmly in mud ('Honest Role-Model's Words')."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a playful sliding trombone-and-pizzicato slip cue (102 BPM); settles into steady, confident acoustic guitar and light percussion as Nila tests the bamboo staff at 0:11; shifts at 0:24 into classical Tamil veena and mridangam; concludes with a bright, upbeat march finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comedic sneaker-squelch slide on wet mud"
+            },
+            {
+              "time": "0:09",
+              "cue": "Dry hollow reed 'snap!' followed by solid bamboo 'thud!' into earth"
+            },
+            {
+              "time": "0:15",
+              "cue": "Crisp footsteps crunching safely onto firm gravel"
+            },
+            {
+              "time": "0:21",
+              "cue": "Cheerful sibling high-five + warm chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple bell shimmer + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Firm staff tap + bright triumphant acoustic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded kid-friendly font with deep earth-brown outline, crisp cream fill, and '#DDA15E' / '#FFD166' warm gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of 10-year-old Surya's sneaker skidding across slick, shiny mud while he and 12-year-old sister Nila balance their clay volcano project box!",
+            "graphics_and_overlays": "Wobbly balance gauge: 'SLIPPERY MUD + TRICKY CHOICE!'",
+            "audio_and_sfx": "Muddy shoe squelch-slide + quick pizzicato pluck.",
+            "on_screen_caption_en": "Which advice do you trust when the path turns into slippery mud? 👟"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Surya points toward a slick drainpipe shortcut and suggests hiding their project's cracked corner, repeating boastful classmate Rakesh's idea; Nila taps a hollow dry reed beside the mud and it snaps in two.",
+            "graphics_and_overlays": "Thought bubble: 'Shortcut + Hide the Crack?' snapping like a weak reed.",
+            "audio_and_sfx": "Crisp dry-reed snap + thoughtful woodblock rhythm.",
+            "on_screen_caption_en": "Surya remembered a flashy shortcut tip, while Nila tested a firmer stick."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Planting a strong bamboo staff firmly into the bank, Nila reminds Surya of fair-minded captain Ananya's words: take the gravel path and explain their repair honestly. Surya nods and grips the bamboo with her!",
+            "graphics_and_overlays": "Golden glow wrapping the bamboo staff: 'Ananya Lives Fair ➔ Words Hold Firm!'",
+            "audio_and_sfx": "Solid bamboo plant thud + confident acoustic guitar groove.",
+            "on_screen_caption_en": "They chose the honest teammate's advice and walked the firm gravel trail!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Arriving mud-free at the sunny school courtyard with their project safe, the bamboo walking-stick shimmers with golden light that rises into the Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Glowing comparison: 'Izhukkal (Slippery Ground) ↔ Ozhukkam (Upright Character)'.",
+            "audio_and_sfx": "Warm bamboo flute melody bridging into classical strings.",
+            "on_screen_caption_en": "Words from people of good character steady you like a strong staff! 🎋"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden palm-leaf scroll unfurls above the sunlit bamboo grove beside the school trail. Each Tamil seer illuminates in 4+3 cadence with a bouncing golden staff emblem.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing gold highlight + phonetic syllable guide.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இழுக்கல் உடையுழி ஊற்றுக்கோல் அற்றே / ஒழுக்க முடையார்வாய்ச் சொல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Clear visual metaphor: a traveler crossing a slick clay riverbank plants a sturdy wooden walking-staff with every step, mirroring kids making honest everyday decisions guided by trustworthy mentors and peers.",
+            "graphics_and_overlays": "Flow diagram: 'People Who Live Right ➔ Trustworthy Words ➔ Zero Slipping!'",
+            "audio_and_sfx": "Uplifting string and flute interplay + gentle bell accents.",
+            "on_screen_caption_en": "Words of upright, honest people keep us from slipping in tricky moments!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Nila and Surya proudly display their repaired volcano model at the table while leaning the trusty bamboo stick beside the doorway, framing a smooth visual loop back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #415 · Chapter 42: Hearing (கேள்வி)'.",
+            "audio_and_sfx": "Bright acoustic-orchestral finish + crisp staff tap.",
+            "on_screen_caption_en": "Honest advice from people who live right steadies every step! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 415,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அக்கா நிலாவும் தம்பி சூர்யாவும் சேற்றுப் பாதையில் சரியான ஆலோசனையைத் தேர்ந்தெடுக்கும் உரையாடல் வழியாக, 'இழுக்கல்' (வழுக்கும் சேறு) மற்றும் 'ஒழுக்கம்' (நல்ல நடத்தை) ஆகிய சொல் நயத்தையும் பரிமேலழகரின் உரை நுட்பத்தையும் விளக்குகிறது.",
+          "hook_0_to_3s": "காலுக்குக் கீழே பாதை வழுக்கும் சேறாக மாறும்போது, யாருடைய ஆலோசனையை நம்பி அடி எடுத்து வைப்பீர்கள்?",
+          "story": "காலை மழைக்குப் பிறகு களிமண் எரிமலை மாதிரியைப் பள்ளிக்குத் தூக்கிச் சென்றபோது, பத்து வயது சூர்யாவின் கால் சேற்றில் லேசாக வழுக்கியது. பன்னிரண்டு வயது அக்கா நிலாவிடம் அவன், \"ராகேஷ் சொன்னபடி அந்த வழுக்கும் குழாய்ப் பாதையில் குறுக்கே போய், உடைந்த மூலையைப் பழைய அட்டையால் மறைத்துவிடலாமா?\" என்று கேட்டான். நிலா அருகே கிடந்த உலர்ந்த நாணலைத் தொட்டதும் அது பட்டென்று முறிந்தது; ஆனால் உறுதியான மூங்கில் கம்போ சேற்றில் அசையாமல் ஊன்றி நின்றது! \"பார்த்தாயா சூர்யா, ராகேஷ் எப்போதும் குறுக்குவழி தேடுபவன். ஆனால் நேர்மையாக நடக்கும் நம் குழுத் தலைவி அனன்யா, சரளைக்கல் பாதையில் சென்று உண்மையைச் சொல்லச் சொன்னாள்\" என்றாள் நிலா. இருவரும் மூங்கில் கம்பைப் பிடித்து நிமிர்ந்த நடையோடு அறிவியல் கண்காட்சியை அடைந்தனர்!",
+          "kural_recitation": {
+            "tamil_text": "இழுக்கல் உடையுழி ஊற்றுக்கோல் அற்றே\nஒழுக்க முடையார்வாய்ச் சொல்.",
+            "native_pronunciation_guide": "இழுக்-கல் · உடை-யுழி · ஊற்-றுக்-கோல் · அற்-றே | ஒழுக்-க · முடை-யார்-வாய்ச் · சொல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வெறும் பேச்சுத் திறமை மட்டும் இருந்து ஒழுக்கம் இல்லாதவர்களின் சொற்கள் நம்மைத் தவறான வழியில் தள்ளிவிடலாம். ஆனால் தாங்கள் சொல்வது போலவே நேர்மையோடும் நல்ல ஒழுக்கத்தோடும் வாழ்பவர்களின் வாய்ச்சொற்கள், வழுக்கும் சேற்று நிலத்தில் ஊன்றுகோல் உதவுவது போல வாழ்வில் நாம் வழுக்கி விழாமல் தாங்கிப் பிடிக்கும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "நல்லொழுக்கத்தோடு வாழ்பவர்களின் நேர்மையான சொற்களே வழுக்கும் நேரத்தில் நம்மைத் தாங்கும் ஊன்றுகோல்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பாதை வழுக்கும் சேறாக மாறும்போது யாருடைய சொல்லை நம்புவீர்கள்? 👟"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "குறுக்குவழி ஆலோசனை உலர்ந்த நாணல் போல உடனே முறிந்து போகும்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நேர்மையான தலைவியின் சொல்லை ஏற்று உறுதியான பாதையில் நடந்தார்கள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஒழுக்கம் உடையவரின் சொல் வழுக்கும் நிலத்தில் உறுதியான ஊன்றுகோல்! 🎋"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இழுக்கல் உடையுழி ஊற்றுக்கோல் அற்றே / ஒழுக்க முடையார்வாய்ச் சொல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நல்லொழுக்கம் உடையோர் வாய்ச்சொல் வாழ்வில் வழுக்காமல் நம்மைக் காக்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நேர்மையாக வாழ்வோரின் நல்லுரையே ஒவ்வொரு அடியிலும் உறுதியான துணை! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 415,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights both Thiruvalluvar's memorable Tamil wordplay ('இழுக்கல்' slippery mud vs. 'ஒழுக்கம்' upright character) and Parimelazhagar's insight that we must weigh a speaker's real-life integrity, shown through two siblings choosing honest peer advice on a muddy school walk.",
+          "hook_0_to_3s": "Which advice do you trust when the ground beneath your sneakers turns into slippery mud?",
+          "story": "Carrying their clay volcano model toward school after morning rain, ten-year-old Surya skidded half an inch on the muddy creek bank. \"Let's do what Rakesh said,\" Surya panted to his twelve-year-old sister Nila. \"Cut across the slick drainpipe and hide this cracked corner with borrowed labels!\" Nila steadied herself with a stout bamboo stick beside the trail, while poking a hollow dry reed that snapped instantly. \"Look,\" she told Surya, \"Rakesh brags and cuts corners every week. Remember team-captain Ananya? She always plays fair, and she told us to take the gravel path and explain our repair honestly.\" Surya nodded, gripped the bamboo stick, and together they reached the science fair upright and proud.",
+          "kural_recitation": {
+            "tamil_text": "இழுக்கல் உடையுழி ஊற்றுக்கோல் அற்றே\nஒழுக்க முடையார்வாய்ச் சொல்.",
+            "native_pronunciation_guide": "I-zhuk-kal U-tai-yu-zhi OOT-ruk-kol AT-re / O-zhuk-ka MU-tai-yaar-vaaich CHOL"
+          },
+          "meaning": "Clever talk without good character can easily mislead us, warns Thiruvalluvar. In contrast, advice from people who actually practice honesty and upright behavior works just like a firm walking-stick on a muddy, slippery path, keeping both our feet and our choices steady!",
+          "closing_line": "Honest advice from people who live right steadies your feet whenever life turns slippery.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Which advice do you trust when the path turns into slippery mud? 👟"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Surya remembered a flashy shortcut tip, while Nila tested a firmer stick."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "They chose the honest teammate's advice and walked the firm gravel trail!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Words from people of good character steady you like a strong staff! 🎋"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இழுக்கல் உடையுழி ஊற்றுக்கோல் அற்றே / ஒழுக்க முடையார்வாய்ச் சொல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Words of upright, honest people keep us from slipping in tricky moments!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Honest advice from people who live right steadies every step! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 416,
+      "chapter_number": 42,
+      "chapter_name_tamil": "கேள்வி",
+      "chapter_name_english": "Hearing",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Two Rainy Minutes That Saved the Windmill!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even a tiny moment spent listening to wise, helpful words brings abundant dignity and lasting value, just like single raindrops gathering into a full pond.",
+      "master_script": {
+        "hook_0_to_3s": "Two minutes at a rainy bus stop sounds way too short to change your whole afternoon.",
+        "story": "Waiting out a sudden drizzle under an old clockmaker's awning, ten-year-old Kavin almost pulled his hood tight to tune out the world. Inside the doorway, Mr. Mani tapped a tiny brass washer and remarked quietly, 'When a big wheel wobbles, don't force the blades. Steady the little collar right at its center.' Two minutes later, Kavin's bus arrived. That afternoon at school science club, his team's tall cardboard windmill shook wildly on its axle! Remembering those twenty seconds of advice, Kavin slipped a snug paper ring around the hub. The blades spun whisper-smooth, earning quiet respect from the whole room.",
+        "kural_narration": {
+          "tamil_line1": "எனைத்தானும் நல்லவை கேட்க அனைத்தானும்",
+          "tamil_line2": "ஆன்ற பெருமை தரும்.",
+          "pronunciation_syllables": "E-naith-thaa-num Nal-la-vai Ket-ka A-naith-thaa-num | Aan-dra Pe-ru-mai Tha-rum",
+          "iso_15919": "eṉaittāṉum nallavai kēṭka aṉaittāṉum / āṉṟa perumai tarum.",
+          "recitation_cadence_note": "Warm, steady, reassuring cadence (~88 BPM). Articulate the echoing pair 'எனைத்தானும்' ('e-naith-thaa-num') and 'அனைத்தானும்' ('a-naith-thaa-num') with clear symmetry across the first four seers, breathe lightly, and give dignified fullness to 'ஆன்ற பெருமை தரும்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that we should never brush off good advice just because it seems brief or small. Like single raindrops filling a reservoir, even a few wise words we truly listen to will bring us rich knowledge and genuine respect!",
+        "memorable_closing_line": "Even a single drop of wise advice can fill your cup with lasting dignity."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm slice-of-life 2.5D illustrated animation blending misty monsoon street textures, gleaming brass clockwork details, and crisp sunlit classroom paper-craft.",
+          "color_palette": [
+            "#D4A373 (Polished Brass Gold)",
+            "#457B9D (Rainy Awning Slate Blue)",
+            "#F4A261 (Warm Worklamp Amber)",
+            "#2A9D8F (Science Club Teal)",
+            "#FAF3DD (Craft Paper Cream)"
+          ],
+          "character_design": "Kavin (age 10): observant dark eyes, neat side-parted hair, teal school backpack with a folded paper-windmill pin, rolled-up slate-blue jacket sleeves. Mr. Mani: calm elderly clockmaker with brass loupe pushed onto his forehead and nimble ink-stained fingers.",
+          "motion_graphics_and_icons": "Tiny glowing brass-washer ripple diagram showing wobble turning into smooth concentric circles, raindrop-to-reservoir visual metaphor, and golden Olai Chuvadi scroll framed by gentle gear-and-raindrop motifs."
+        },
+        "audio_direction": {
+          "bgm": "Opens with gentle lo-fi rain patter and delicate clock-tick marimba (96 BPM); shifts at 0:11 into an upbeat, curious acoustic guitar and woodblock workshop rhythm; transitions at 0:24 to serene Tamil veena and bamboo flute; resolves at 0:43 with warm strings and glockenspiel.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft street rain drizzle + crisp pocket-watch tick"
+            },
+            {
+              "time": "0:05",
+              "cue": "Delicate brass chime as clockmaker taps a small balance collar"
+            },
+            {
+              "time": "0:12",
+              "cue": "Rattling cardboard wobble sound at the science table"
+            },
+            {
+              "time": "0:17",
+              "cue": "Snug paper-collar 'click' followed by a smooth, airy windmill hum"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Single water-drop ripple blooming into a warm orchestral chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Clean rounded sans-serif with deep slate-blue stroke, cream-white fill, and '#F4A261' / '#D4A373' warm brass karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Ten-year-old Kavin stands beneath a tin clock-shop awning watching rain trickle down, glancing at a ticking wall clock showing just two minutes before his bus arrives.",
+            "graphics_and_overlays": "Minimalist stopwatch badge counting '02:00' with raindrop ripples.",
+            "audio_and_sfx": "Light rain drizzle + crisp rhythmic clock ticks.",
+            "on_screen_caption_en": "Two minutes in the rain feels too short to learn much. 🌧️⏱️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Instead of pulling his hood over his ears, Kavin leans curiously toward the open shop window where Mr. Mani steadies a spinning brass wheel with one tiny center collar.",
+            "graphics_and_overlays": "Glowing golden zoom-circle around the tiny brass collar holding the axle steady.",
+            "audio_and_sfx": "Gentle marimba pulse + delicate brass tap chime.",
+            "on_screen_caption_en": "Kavin paused to listen to one small tip from a clockmaker."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "At afternoon science club, a tall cardboard windmill wobbles dangerously on its skewer! Kavin calmly folds a snug paper ring onto the center hub, and the blades glide into a smooth spin.",
+            "graphics_and_overlays": "Wobbly zig-zag lines transforming into sleek teal concentric spin rings.",
+            "audio_and_sfx": "Cardboard rattle shifting into a clean, breezy whoosh.",
+            "on_screen_caption_en": "That twenty-second tip steadied his team's wobbling windmill!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin's teammates nod with genuine admiration while the spinning paper blades cast warm golden light that unfurls into an ancient palm-leaf scroll.",
+            "graphics_and_overlays": "Icon equation: 'Small Good Words ➔ Lasting Respect'.",
+            "audio_and_sfx": "Warm acoustic guitar harmonic leading into soft bamboo flute.",
+            "on_screen_caption_en": "Even a small piece of good advice brings real dignity. ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi rests above a quiet brass sundial and rain-kissed courtyard. Each Tamil seer lights up in 4+3 cadence with a golden raindrop marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + golden karaoke syllable highlight + transliteration below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam pulse accompanying Kural recitation.",
+            "on_screen_caption_en": "எனைத்தானும் நல்லவை கேட்க அனைத்தானும் / ஆன்ற பெருமை தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split visual metaphor: single silver raindrops trickle one by one into a stone basin until it brims like a shining mirror, while Kavin jots helpful notes in a pocket notebook.",
+            "graphics_and_overlays": "Animated drops labeled 'One Good Tip + One Wise Thought = Deep Wisdom'.",
+            "audio_and_sfx": "Gentle water chimes + uplifting string ensemble.",
+            "on_screen_caption_en": "Like raindrops filling a pond, every good word builds true greatness!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Walking past the clock shop after school, Kavin waves a quiet thank-you to Mr. Mani as a tiny brass windmill pin spins smoothly on his backpack strap, looping seamlessly to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #416 · Chapter 42: Hearing (கேள்வி)'.",
+            "audio_and_sfx": "Warm glockenspiel cadence + gentle pocket-watch chime.",
+            "on_screen_caption_en": "Even one drop of wise advice fills your cup with dignity! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 416,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் உவமையாகக் கூறும் 'மழைத்துளிபோல வந்து ஈண்டி' என்ற நுட்பத்தையும் மு. வரதராசனாரின் எளிய உரையையும் இணைத்து, பேருந்து நிறுத்தத்தில் கேட்ட ஒரு சிறிய அறிவுரை பள்ளி அறிவியல் மன்றத்தில் பெருமை தேடித்தரும் இயல்பான நிகழ்வாகச் சித்தரிக்கப்பட்டுள்ளது.",
+          "hook_0_to_3s": "மழைக்கு ஒதுங்கி நிற்கிற அந்த இரண்டு நிமிடம், ஒரு நாளையே மாற்ற போதாதுன்னு தோணலாம்.",
+          "story": "திடீர் தூறலுக்குப் பழைய கடிகாரக் கடை வாசலில் ஒதுங்கி நின்ற பத்து வயது கவின், காதை மூடிக்கொண்டு வேடிக்கை பார்க்க நினைத்தான். உள்ளே பெரியவர் மணி ஒரு சின்னப் பித்தளை வளையத்தைப் பொருத்திக்கொண்டே, 'பெரிய சக்கரம் ஆடினால் இறக்கையை அழுத்தக் கூடாது; நடு அச்சை இறுக்கிப் பிடித்தால் போதும்' என்று அமைதியாகச் சொன்னார். இரண்டே நிமிடத்தில் பேருந்து வந்துவிட்டது. அன்று மாலை பள்ளி அறிவியல் மன்றத்தில் கவின் குழுவின் காற்றாலை மாதிரி தள்ளாடியபோது, அந்த இருபது நொடி அறிவுரை நினைவுக்கு வந்தது! அச்சின் நடுவே காகித வளையத்தைக் கச்சிதமாகச் செருகியதும் காற்றாலை சீராகச் சுழன்றது; வகுப்பே அவனை மதிப்புடன் பார்த்தது.",
+          "kural_recitation": {
+            "tamil_text": "எனைத்தானும் நல்லவை கேட்க அனைத்தானும்\nஆன்ற பெருமை தரும்.",
+            "native_pronunciation_guide": "எனைத்-தா-னும் · நல்-ல-வை · கேட்-க · அனைத்-தா-னு | மான்-ற · பெரு-மை · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "எவ்வளவு சிறிதளவாக இருந்தாலும், சிறிது நேரமே என்றாலும் நல்ல கருத்துகளைக் கேட்டு அறிய வேண்டும். மழைத்துளிகள் ஒன்று சேர்ந்து குளம் நிறைவது போல, நாம் கேட்ட அந்தச் சிறிய அளவிற்கே அது நிறைந்த பெருமையைத் தரும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "சிறு துளியாய்க் கேட்கும் நல்லுரையும் நம் வாழ்வில் நிறைந்த பெருமையைச் சேர்க்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழைக்கு ஒதுங்கும் இரண்டு நிமிடம் மிகச் சிறியதாகத் தோன்றலாம். 🌧️⏱️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கடிகாரக் கடைக்காரர் சொன்ன ஒரு சிறிய நுட்பத்தைக் கவின் கவனித்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அந்தச் சிறிய யோசனை தள்ளாடிய காற்றாலையைச் சீராகச் சுழல வைத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சிறிதளவு கேட்ட நல்ல கருத்தும் உயர்ந்த மதிப்பைத் தந்தது. ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எனைத்தானும் நல்லவை கேட்க அனைத்தானும் / ஆன்ற பெருமை தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சிறிதாயினும் நல்லவற்றைக் கேட்டால் அது நிறைந்த பெருமை தரும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "சிறு துளி நல்லுரையும் வாழ்வில் நிறைந்த பெருமை சேர்க்கும்! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 416,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Parimelazhagar's raindrop-gathering commentary and Thiruvalluvar's teaching on brief good counsel to life through an everyday rainy bus-stop observation and a school science project.",
+          "hook_0_to_3s": "Two minutes at a rainy bus stop sounds way too short to change your whole afternoon.",
+          "story": "Waiting out a sudden drizzle under an old clockmaker's awning, ten-year-old Kavin almost pulled his hood tight to tune out the world. Inside the doorway, Mr. Mani tapped a tiny brass washer and remarked quietly, 'When a big wheel wobbles, don't force the blades. Steady the little collar right at its center.' Two minutes later, Kavin's bus arrived. That afternoon at school science club, his team's tall cardboard windmill shook wildly on its axle! Remembering those twenty seconds of advice, Kavin slipped a snug paper ring around the hub. The blades spun whisper-smooth, earning quiet respect from the whole room.",
+          "kural_recitation": {
+            "tamil_text": "எனைத்தானும் நல்லவை கேட்க அனைத்தானும்\nஆன்ற பெருமை தரும்.",
+            "native_pronunciation_guide": "EH-naith-thaa-num NUL-la-vai KET-ka UH-naith-thaa-num / AAN-dra PEH-ru-mai THUH-rum"
+          },
+          "meaning": "Thiruvalluvar teaches that we should listen to good, wise words even if only a little at a time. Just like small raindrops gathering to fill a pond, even a few good lessons will bring us abundant dignity and greatness!",
+          "closing_line": "Even a single drop of wise advice can fill your cup with lasting dignity.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Two minutes in the rain feels too short to learn much. 🌧️⏱️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin paused to listen to one small tip from a clockmaker."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "That twenty-second tip steadied his team's wobbling windmill!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Even a small piece of good advice brings real dignity. ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எனைத்தானும் நல்லவை கேட்க அனைத்தானும் / ஆன்ற பெருமை தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Like raindrops filling a pond, every good word builds greatness!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Even one drop of wise advice fills your cup with dignity! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 417,
+      "chapter_number": 42,
+      "chapter_name_tamil": "கேள்வி",
+      "chapter_name_english": "Hearing",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Mystery of the Smudged Star Chart",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "People who combine careful personal study with a rich store of wisdom gained from listening will never speak foolish nonsense—even on the rare occasion they misread something.",
+      "master_script": {
+        "hook_0_to_3s": "One tiny speck of lamp-soot on a star chart fooled two apprentices at once.",
+        "story": "In an ancient Chola observatory courtyard, eleven-year-old Meenakshi and her fellow apprentice Velan unrolled a palm-leaf sky map and spotted a dark mark beside the Pleiades. Both mistakenly thought it was a brand-new comet! Velan, who always skipped the master astronomers' evening talks, dashed toward the town bell shouting that a rogue star was crashing into the harvest fields! Meenakshi, trained through careful study and hours of attentive listening, spoke with calm precision instead: 'An unrecorded light appears near Krittika; let us sight the brass ring against the eastern sky to confirm its path.' One look through the ring proved the sky was clear—and only lamp-soot sat on the leaf. Even while mistaken, Meenakshi never uttered a foolish word.",
+        "kural_narration": {
+          "tamil_line1": "பிழைத்துணர்ந்தும் பேதைமை சொல்லா ரிழைத்துணர்ந்",
+          "tamil_line2": "தீண்டிய கேள்வி யவர்.",
+          "pronunciation_syllables": "Pi-zhaith-thu-narn-dhum Pe-dhai-mai Sol-laa Ri-zhaith-thu-narn | Theen-di-ya Kel-vi Ya-var",
+          "iso_15919": "piḻaittuṇarntum pētaimai collā riḻaittuṇarn / tīṇṭiya kēḷvi yavar.",
+          "recitation_cadence_note": "Measured, scholarly, poised cadence (~86 BPM). Note the classical sandhi split across lines ('சொல்லா ரிழைத்துணர்ந் / தீண்டிய'): flow smoothly from 'ri-zhaith-thu-narn' into 'theen-di-ya' with clear retroflex 'ழ' ('zh') and 'ண' ('n'), conveying calm discernment."
+        },
+        "kid_friendly_meaning": "Everyone misreads a clue once in a while! Yet Thiruvalluvar points out that people who think things through carefully and store up deep wisdom from listening to knowledgeable teachers never blurt out wild, foolish talk—even when they misunderstand something at first.",
+        "memorable_closing_line": "Deep listening and careful thought keep your words sensible even when you make a mistake."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich historical-vignette 2.5D animation set in a twilight South Indian stone astronomy courtyard lit by brass oil lamps, indigo starfields, and engraved armillary spheres.",
+          "color_palette": [
+            "#1D3557 (Night Observatory Indigo)",
+            "#E9C46A (Starlight Brass Gold)",
+            "#E76F51 (Oil Lamp Terracotta)",
+            "#2A9D8F (Veranda Courtyard Jade)",
+            "#F1FAEE (Moonlit Chalk White)"
+          ],
+          "character_design": "Meenakshi (age 11): calm, observant eyes, braided hair tied with a cotton cord,jade-and-cream apprentice tunic, carrying a small brass sighting ring. Velan (age 12): flustered posture, crooked headband, waving a smudged palm-leaf chart dramatically.",
+          "motion_graphics_and_icons": "Glowing constellation lines connecting the Pleiades, magnifying circle revealing a tiny speck of black lamp-soot vs. a fiery cartoon comet bubble popping harmlessly, and a star-bordered Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with mysterious plucked harp, soft tanpura drone, and night-cricket ambience (92 BPM); adds comical scurrying tabla taps for Velan's panic at 0:08 before settling into poised flute and strings as Meenakshi sights the sky; flows into classical veena at 0:24 and a noble finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Dry palm-leaf chart unrolling + intriguing harp harmonic"
+            },
+            {
+              "time": "0:07",
+              "cue": "Comical hurried footsteps + popping cartoon panic-bubble"
+            },
+            {
+              "time": "0:14",
+              "cue": "Smooth brass armillary ring rotating into place with a clear metallic click"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft puff of air brushing away the tiny speck of lamp-soot"
+            },
+            {
+              "time": "0:24",
+              "cue": "Serene bell chime + golden palm-leaf scroll unfurl under starlight"
+            },
+            {
+              "time": "0:43",
+              "cue": "Twinkling constellation chime + warm string resolution"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Crisp storybook serif-sans hybrid with midnight-indigo border, moonlit-white text, and '#E9C46A' starlight-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of an ancient palm-leaf star map beside a flickering oil lamp: a tiny black fleck of soot lands right next to a cluster of drawn stars as two apprentices lean in.",
+            "graphics_and_overlays": "Glowing magnifying ring pointing to the tiny dark dot: 'COMET OR CLUE?'",
+            "audio_and_sfx": "Mysterious harp pluck + soft oil-lamp crackle.",
+            "on_screen_caption_en": "One tiny speck of soot on a star chart fooled two apprentices. 🔭✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Misreading the smudge, Velan sprints toward the courtyard bell waving his arms wildly, shouting that the sky is falling, while Meenakshi holds up a calm hand beside the sighting ring.",
+            "graphics_and_overlays": "Split thought bubbles: Velan's wild 'SKY FALLING!' vs. Meenakshi's neat 'Verify Horizon First'.",
+            "audio_and_sfx": "Hurried tabla taps contrasting with a steady, calm flute note.",
+            "on_screen_caption_en": "Velan panicked with wild rumors, while Meenakshi stayed measured."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Speaking respectfully, Meenakshi aligns the brass sighting ring toward the clear eastern stars—then gently brushes the palm leaf with her fingertip, lifting off the speck of soot!",
+            "graphics_and_overlays": "Clear starlight beam through the brass ring + tiny soot fleck drifting away.",
+            "audio_and_sfx": "Smooth brass click + light breeze puff + relieved woodwind chord.",
+            "on_screen_caption_en": "She suggested checking the sky first and found the lamp-soot smudge!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Velan sheepishly lowers the bell rope while Meenakshi's calm notebook notes shimmer into starlight ribbons that weave into the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Callout badge: 'Careful Study + Deep Listening = Sensible Speech'.",
+            "audio_and_sfx": "Warm tanpura and bamboo flute transition.",
+            "on_screen_caption_en": "Even while mistaken, her trained mind never spoke foolishly. 🌟"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi hovers beneath the starry Chola observatory arch. Each Tamil seer illuminates in 4+3 meter with a guiding golden star-marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + starlight karaoke marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft temple-chime pulse accompanying Kural recitation.",
+            "on_screen_caption_en": "பிழைத்துணர்ந்தும் பேதைமை சொல்லா ரிழைத்துணர்ந் / தீண்டிய கேள்வி யவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated storybook diagram: an anchor of 'Careful Thinking' and a treasure chest of 'Wise Listening' keep a ship of words steady even when a sudden wave of misunderstanding hits.",
+            "graphics_and_overlays": "Clean visual triad: 'Study Deeply + Listen Well ➔ No Foolish Words'.",
+            "audio_and_sfx": "Poised orchestral strings + bright harp arpeggio.",
+            "on_screen_caption_en": "Deep learners don't blurt out nonsense even if they misread a clue!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Velan sits attentively beside Meenakshi at the evening astronomy circle, listening closely as starlight reflects in the brass oil lamp, looping smoothly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #417 · Chapter 42: Hearing (கேள்வி)'.",
+            "audio_and_sfx": "Twinkling starlight chime + warm symphonic close.",
+            "on_screen_caption_en": "Deep listening keeps your words sensible even when mistakes happen! 🌌"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 417,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் மற்றும் சாலமன் பாப்பையா உரைகளின்படி 'இழைத்துணர்ந்து ஈண்டிய கேள்வியவர்' (தாமாகவும் நுட்பமாக ஆராய்ந்து, பெரியோர் உரைகளையும் கேட்டு நிறைந்தவர்) தவறாக ஒன்றைப் புரிந்துகொண்ட தருணத்திலும் அறிவற்ற சொற்களைப் பேசமாட்டார் என்பதைப் பழந்தமிழ் வானியல் கூடம் வழியே விளக்குகிறது.",
+          "hook_0_to_3s": "ஓலை நட்சத்திர வரைபடத்தில் விழுந்த ஒரே ஒரு விளக்குக்கரிப் புள்ளி, இரண்டு மாணவர்களையும் ஒரே நேரத்தில் ஏமாற்றியது.",
+          "story": "பழங்கால வானியல் முற்றத்தில் பதினொரு வயது மீனாட்சியும் வேலனும் ஓலை வரைபடத்தை விரித்தபோது, கார்த்திகை விண்மீன் அருகே ஒரு கரும்புள்ளியைப் பார்த்தார்கள். இருவருமே அதைப் புதிய வால்மீன் என்று தவறாக நினைத்துவிட்டார்கள்! அறிஞர்களின் உரையைக் கேட்காமல் தவிர்க்கும் வேலன், 'வயல்மேல் விண்மீன் விழப்போகிறது!' என்று ஊர் மணியை அடிக்க ஓடினான். ஆனால் நுட்பமாக ஆராய்ந்து கேள்வி ஞானம் பெற்ற மீனாட்சியோ நிதானமாக, 'புதிய ஒளி போலத் தெரிகிறது; முதலில் பித்தளை வளையம் வழியே கிழக்கு வானத்தைச் சரிபார்ப்போம்' என்றாள். வானத்தைப் பார்த்ததும் வானம் தெளிவாக இருப்பதும், ஓலையில் ஒட்டியது வெறும் விளக்குக்கரி என்பதும் தெரிந்தது. தவறாக உணர்ந்த நொடியிலும் மீனாட்சி அறியாமையால் ஒரு சொல்லும் பேசவில்லை.",
+          "kural_recitation": {
+            "tamil_text": "பிழைத்துணர்ந்தும் பேதைமை சொல்லா ரிழைத்துணர்ந்\nதீண்டிய கேள்வி யவர்.",
+            "native_pronunciation_guide": "பிழைத்-துணர்ந்-தும் · பேதை-மை · சொல்-லா · ரிழைத்-துணர்ந் | தீண்-டிய · கேள்-வி · யவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "எதையும் நுட்பமாக ஆராய்ந்து அறிவதுடன், அறிஞர்களிடம் கேட்டுப் பெற்ற நிறைந்த கேள்வி அறிவும் உடையவர்கள், எப்போதாவது ஒரு செய்தியைத் தவறாகப் புரிந்துகொண்டாலும் கூட, அறிவற்ற முட்டாள்தனமான சொற்களை ஒருபோதும் பேசமாட்டார்கள் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "ஆழ்ந்த கேள்வி அறிவும் ஆராயும் தெளிவும் தவறு நேர்ந்தபோதும் நம் சொற்களைக் காக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "வரைபடத்தில் இருந்த சிறு கரிப்புள்ளி இருவரையும் ஏமாற்றியது. 🔭✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வேலன் பதறிப் புரளி கிளப்பினான்; மீனாட்சி நிதானமாகப் பேசினாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வானத்தைச் சரிபார்க்கச் சொன்னவள், அது விளக்குக்கரி எனக் கண்டறிந்தாள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தவறாக உணர்ந்தபோதும் அவள் அறிவற்ற சொல்லைச் சொல்லவில்லை. 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிழைத்துணர்ந்தும் பேதைமை சொல்லா ரிழைத்துணர்ந் / தீண்டிய கேள்வி யவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நுட்பமும் கேள்வி அறிவும் உடையோர் பிழை நேர்ந்தாலும் பேதைமை பேசார்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நிறைந்த கேள்வி அறிவு எப்போதும் நம் சொற்களுக்கு நிதானம் தரும்! 🌌"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 417,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Thiruvalluvar's pairing of personal discernment ('இழைத்துணர்ந்து') and accumulated listening ('ஈண்டிய கேள்வி') through a historical South Indian stargazing mystery where two apprentices misread the same smudge in opposite ways.",
+          "hook_0_to_3s": "One tiny speck of lamp-soot on a star chart fooled two apprentices at once.",
+          "story": "In an ancient Chola observatory courtyard, eleven-year-old Meenakshi and her fellow apprentice Velan unrolled a palm-leaf sky map and spotted a dark mark beside the Pleiades. Both mistakenly thought it was a brand-new comet! Velan, who always skipped the master astronomers' evening talks, dashed toward the town bell shouting that a rogue star was crashing into the harvest fields! Meenakshi, trained through careful study and hours of attentive listening, spoke with calm precision instead: 'An unrecorded light appears near Krittika; let us sight the brass ring against the eastern sky to confirm its path.' One look through the ring proved the sky was clear—and only lamp-soot sat on the leaf. Even while mistaken, Meenakshi never uttered a foolish word.",
+          "kural_recitation": {
+            "tamil_text": "பிழைத்துணர்ந்தும் பேதைமை சொல்லா ரிழைத்துணர்ந்\nதீண்டிய கேள்வி யவர்.",
+            "native_pronunciation_guide": "PI-zhaith-thu-narn-dhum PAY-dhai-mai SOL-laa RI-zhaith-thu-narn / THEEN-di-ya KEL-vi YUH-var"
+          },
+          "meaning": "Everyone misreads a clue once in a while! Yet Thiruvalluvar points out that people who investigate things carefully and build a rich store of wisdom by listening to the wise will never speak foolish nonsense—even when they misunderstand something at first.",
+          "closing_line": "Deep listening and careful thought keep your words sensible even when you make a mistake.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "One tiny speck of soot on a star chart fooled two apprentices. 🔭✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Velan panicked with wild rumors, while Meenakshi stayed measured."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "She suggested checking the sky first and found the lamp-soot smudge!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Even while mistaken, her trained mind never spoke foolishly. 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிழைத்துணர்ந்தும் பேதைமை சொல்லா ரிழைத்துணர்ந் / தீண்டிய கேள்வி யவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Deep learners don't blurt out nonsense even if they misread a clue!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Deep listening keeps your words sensible even when mistakes happen! 🌌"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 418,
+      "chapter_number": 42,
+      "chapter_name_tamil": "கேள்வி",
+      "chapter_name_english": "Hearing",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Squirrel with Super Ears Who Missed the Biggest Clue!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Simply catching physical noises is not real hearing; ears become truly open only when they listen to and absorb wise teachings.",
+      "master_script": {
+        "hook_0_to_3s": "\"I can hear a ripe mango drop three hills away!\" bragged Pip the Malabar squirrel.",
+        "story": "High in a Western Ghats bamboo grove, Pip twitched his tufted maroon ears at every cricket chirp and falling leaf. Whenever Old Tortoise gathered the forest creatures to share river wisdom, though, Pip cracked wild nuts and tuned right out. One sultry afternoon, the riverbank frogs abruptly stopped croaking. Pip heard the breeze, a woodpecker's tap, and rushing water upstream—yet had no idea what the sudden hush meant! Down below, two young river otters who had listened closely to Old Tortoise recognized the flash-flood sign at once and scampered onto high boulder ledges, tossing a vine to pull drenched, wide-eyed Pip to safety. Catching noises was easy; learning what mattered took listening to wisdom.",
+        "kural_narration": {
+          "tamil_line1": "கேட்பினுங் கேளாத் தகையவே கேள்வியால்",
+          "tamil_line2": "தோட்கப் படாத செவி.",
+          "pronunciation_syllables": "Ket-pi-nung Ke-laath Tha-kai-ya-ve Kel-vi-yaal | Thot-kap Pa-daa-dha Se-vi",
+          "iso_15919": "kēṭpiṉuṅ kēḷāt takaiyavē kēḷviyāl / tōṭkap paṭāta cevi.",
+          "recitation_cadence_note": "Crisp, expressive, rhythmic cadence (~90 BPM). Highlight the striking alliteration of 'கேட்பினுங் · கேளாத் · தகையவே · கேள்வியால்' across line 1, pause briefly, and deliver 'தோட்கப் படாத செவி' with clear, resonant emphasis."
+        },
+        "kid_friendly_meaning": "Our ears naturally pick up all kinds of everyday sounds—rustling leaves, traffic, and chatter. Yet Thiruvalluvar says an ear that has never been opened by wise teachings is like a closed doorway: even when sound goes in, true understanding hasn't entered yet!",
+        "memorable_closing_line": "Ears may catch every sound in the world, yet only wisdom teaches them how to truly hear."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 3D nature-fable animation inspired by the misty Western Ghats rainforest, with lush emerald bamboo canopies, mossy river boulders, and expressive wildlife.",
+          "color_palette": [
+            "#8D2B3A (Malabar Squirrel Maroon)",
+            "#2D6A4F (Bamboo Canopy Forest Green)",
+            "#FFB703 (Sunbeam Amber Gold)",
+            "#219EBC (Mountain Stream Turquoise)",
+            "#EDE0D4 (River Boulder Sandstone)"
+          ],
+          "character_design": "Pip: energetic Malabar giant squirrel with fluffy maroon-and-cream coat and oversized tufted ears that perk up like radar dishes. Old Tortoise: weathered mossy shell, gentle wise eyes. Two sleek brown river otters with quick, cooperative movements. Zero human characters.",
+          "motion_graphics_and_icons": "Playful sound-wave rings ('chirp!', 'plop!', 'tap!') bouncing off Pip's ears without entering, contrasted with glowing golden wisdom-key waves unlocking a pathway to a bright mind-lantern; palm-leaf Olai Chuvadi framed by bamboo leaves."
+        },
+        "audio_direction": {
+          "bgm": "Starts with bouncy jungle percussion, bamboo xylophone, and playful pizzicato strings (106 BPM); drops to an eerie hush when the frogs fall silent at 0:11 before rushing river drums kick in; settles into serene Tamil flute and veena at 0:24; finishes with uplifting woodland strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Distant mango 'thump!' + Pip's comical radar-ear twitch"
+            },
+            {
+              "time": "0:06",
+              "cue": "Loud walnut crunch drowning out Old Tortoise's calm voice"
+            },
+            {
+              "time": "0:11",
+              "cue": "Chorus of river frogs abruptly cutting to dramatic silence + distant water rumble"
+            },
+            {
+              "time": "0:16",
+              "cue": "Splashy stream surge + vine whoosh pulling Pip onto high rock"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear bamboo chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Happy squirrel chatter + bright forest harp flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep forest-green outline, warm cream fill, and '#FFB703' sunbeam-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Pip the colorful Malabar giant squirrel balances proudly on a bamboo branch, cupping one fluffy tufted ear toward distant hills as colorful sound-wave rings ripple past.",
+            "graphics_and_overlays": "Playful radar-ring graphic around Pip's ear: 'SUPER EARS: 100%!'",
+            "audio_and_sfx": "Bouncy bamboo xylophone + distant fruit drop 'plop!'",
+            "on_screen_caption_en": "\"I can hear a mango drop three hills away!\" bragged Pip. 🐿️🔊"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Below on a mossy rock, Old Tortoise traces river signs for two attentive young otters, while Pip lounges upside down munching nuts, letting the wise words bounce right past his ears.",
+            "graphics_and_overlays": "Golden speech icons bouncing harmlessly off Pip's nut-crunching zone.",
+            "audio_and_sfx": "Crunchy nut-cracking sound + playful woodwind sigh.",
+            "on_screen_caption_en": "Pip caught every jungle noise, yet tuned out Old Tortoise's lessons."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The river frogs suddenly hush! Pip freezes on a low reed, puzzled despite hearing every breeze, as rising stream water swirls in—until the alert otters toss a vine from a high boulder to haul him up!",
+            "graphics_and_overlays": "Alert badge over the otters: 'Frogs Silent = Climb High Fast!'",
+            "audio_and_sfx": "Sudden frog-silence cut + rushing water surge + quick vine-rescue zip.",
+            "on_screen_caption_en": "When the frogs hushed before a flood, only the listening otters knew why!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Shaking water off his tail on the safe boulder, Pip lowers his tufted ears toward Old Tortoise with newfound respect as a golden sunbeam unfurls the palm-leaf scroll.",
+            "graphics_and_overlays": "Visual contrast: 'Hearing Noises ≠ Listening to Wisdom'.",
+            "audio_and_sfx": "Gentle bamboo flute rising over calming stream trickle.",
+            "on_screen_caption_en": "Catching raw sounds isn't enough until wisdom opens our ears. ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A glowing Olai Chuvadi floats amid sunlit bamboo stalks and misty forest falls. Each Tamil seer lights up in 4+3 rhythm with a golden leaf-bud marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + golden karaoke marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying Kural recitation.",
+            "on_screen_caption_en": "கேட்பினுங் கேளாத் தகையவே கேள்வியால் / தோட்கப் படாத செவி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Charming animated cutaway: ordinary grey noise waves bounce off a locked door, while golden waves of 'Wise Teaching' turn like a gentle key, opening a bright pathway straight into a glowing lantern-mind.",
+            "graphics_and_overlays": "Icon flow: 'Wise Words = Key That Truly Opens the Ear'.",
+            "audio_and_sfx": "Sparkling chime unlock sound + warm string swell.",
+            "on_screen_caption_en": "Without wise learning, even sharp ears act as if they cannot hear!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Pip sits front-and-center beside the otters at Old Tortoise's next gathering, ears perked attentively toward the lesson before leaping up a bamboo branch to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #418 · Chapter 42: Hearing (கேள்வி)'.",
+            "audio_and_sfx": "Cheerful woodland harp + crisp bamboo xylophone button.",
+            "on_screen_caption_en": "Only wisdom teaches our ears how to truly hear! 🌿🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 418,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "இயற்கையான காதுகள் வெறும் ஓசையை மட்டுமே கேட்கும்; நல்லோர் உரைகளால் பண்படுத்தப்படாத செவி கேட்டும் கேளாததே என்ற பரிமேலழகர் மற்றும் மு.வ. விளக்கத்தை மேற்குத் தொடர்ச்சி மலை செந்நிற அணில் நீதிக்கதை வழியே குழந்தைகளுக்கு எளிமையாக்குகிறது.",
+          "hook_0_to_3s": "\"மூன்று மலைக்கு அப்பால் மாம்பழம் விழுந்தால்கூட என் காதுக்குக் கேட்கும்!\" என்று பெருமை பேசியது செவ்வணில்.",
+          "story": "மூங்கில் காட்டில் வாழ்ந்த செவ்வணில், சருகு அசைந்தாலும் வண்டு ரீங்காரமிட்டாலும் உடனே காதைத் தீட்டிக்கொள்ளும். ஆனால் மூத்த ஆமை காட்டு உயிர்களுக்கு இயற்கை அறிவைச் சொல்லும்போதெல்லாம், அணில் கொட்டைகளைக் கொறித்துக்கொண்டு கவனிக்காமல் தாவியது. ஒரு மதிய வேளையில் ஆற்றங்கரைத் தவளைகள் திடீரெனத் தம் குரலை நிறுத்தின. அணிலுக்குக் காற்றின் ஓசையும் மரங்கொத்தியின் தட்டும் கேட்டதே தவிர, அந்த அமைதியின் அர்த்தம் புரியவில்லை! ஆமையின் உரையைக் கேட்டு வளர்ந்த நீர்நாய்க் குட்டிகளோ காட்டாற்று வெள்ளம் வரப்போவதை உடனே உணர்ந்து உயரமான பாறைக்குத் தாவி, கொடியை வீசி நனைந்த அணிலையும் காப்பாற்றின. வெறும் ஓசையைக் கேட்பது பெரிதல்ல; அறிவுரையைக் கேட்பதே உண்மையான செவித்திறன் என்று அணில் உணர்ந்தது.",
+          "kural_recitation": {
+            "tamil_text": "கேட்பினுங் கேளாத் தகையவே கேள்வியால்\nதோட்கப் படாத செவி.",
+            "native_pronunciation_guide": "கேட்-பினுங் · கேளாத் · தகை-யவே · கேள்-வியால் | தோட்-கப் · படா-த · செவி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நம் காதுகள் இயற்கையாகவே எல்லா ஓசைகளையும் கேட்டாலும், நல்ல அறிஞர்களின் கேள்வி அறிவால் துளைத்துத் திறக்கப்படாத செவிகள், கேட்டும் கேளாதத் தன்மை கொண்டவையே என்று திருவள்ளுவர் அறிவுறுத்துகிறார்!",
+          "closing_line": "உலகின் எல்லா ஓசைகளையும் காது பிடிக்கலாம்; ஆனால் அறிவுரையே செவியை உண்மையாய்த் திறக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"மூன்று மலை தாண்டிப் பழம் விழுந்தாலும் கேட்கும்!\" என்றது அணில். 🐿️🔊"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "காட்டு ஓசைகளைக் கேட்ட அணில், மூத்த ஆமையின் அறிவுரையைக் கேட்கவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வெள்ளத்தின் முன் தவளைகள் அடங்கியதை அறிவுரை கேட்ட நீர்நாய்களே உணர்ந்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வெறும் ஓசை போதாது; நல்லறிவே செவியை உண்மையாய்த் திறக்கும். ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கேட்பினுங் கேளாத் தகையவே கேள்வியால் / தோட்கப் படாத செவி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கேள்வி அறிவு இல்லாத செவி, ஓசையைக் கேட்டாலும் கேளாததற்குச் சமம்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நல்லறிவு கேட்பதே நம் செவிக்கு உண்மையான திறன்! 🌿🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 418,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a Western Ghats Malabar giant squirrel fable to bring Parimelazhagar's distinction between hearing mere physical sound ('ஓசை மாத்திரம்') and having one's ears opened to wisdom ('கேள்வியால் தோட்கப்படாத செவி') vividly to life for kids.",
+          "hook_0_to_3s": "\"I can hear a ripe mango drop three hills away!\" bragged Pip the Malabar squirrel.",
+          "story": "High in a Western Ghats bamboo grove, Pip twitched his tufted maroon ears at every cricket chirp and falling leaf. Whenever Old Tortoise gathered the forest creatures to share river wisdom, though, Pip cracked wild nuts and tuned right out. One sultry afternoon, the riverbank frogs abruptly stopped croaking. Pip heard the breeze, a woodpecker's tap, and rushing water upstream—yet had no idea what the sudden hush meant! Down below, two young river otters who had listened closely to Old Tortoise recognized the flash-flood sign at once and scampered onto high boulder ledges, tossing a vine to pull drenched, wide-eyed Pip to safety. Catching noises was easy; learning what mattered took listening to wisdom.",
+          "kural_recitation": {
+            "tamil_text": "கேட்பினுங் கேளாத் தகையவே கேள்வியால்\nதோட்கப் படாத செவி.",
+            "native_pronunciation_guide": "KET-pi-nung KAY-laath THUH-kai-ya-vay KEL-vi-yaal / THOT-kap PUH-daa-dha SEH-vi"
+          },
+          "meaning": "Our ears naturally pick up all kinds of everyday noises. Yet Thiruvalluvar says an ear that has never been opened by wise instruction is as good as closed: even though sounds enter it, true understanding has not woken up inside!",
+          "closing_line": "Ears may catch every sound in the world, yet only wisdom teaches them how to truly hear.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"I can hear a mango drop three hills away!\" bragged Pip. 🐿️🔊"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Pip caught every jungle noise, yet tuned out Old Tortoise's lessons."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "When the frogs hushed before a flood, only the listening otters knew why!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Catching raw sounds isn't enough until wisdom opens our ears. ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கேட்பினுங் கேளாத் தகையவே கேள்வியால் / தோட்கப் படாத செவி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Without wise learning, even sharp ears act as if they cannot hear!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Only wisdom teaches our ears how to truly hear! 🌿🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 419,
+      "chapter_number": 42,
+      "chapter_name_tamil": "கேள்வி",
+      "chapter_name_english": "Hearing",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why the Best Kite-Flyer on the Terrace Never Bragged",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Listening deeply to subtle, refined wisdom naturally shapes a person's speech to be gentle, modest, and respectful rather than boastful.",
+      "master_script": {
+        "hook_0_to_3s": "\"Step back, amateurs, my kite practically flies itself!\" Tarun announced to the whole terrace.",
+        "story": "Twelve-year-old Tarun waved his oversized foil kite while bragging louder than the coastal breeze, brushing off his cousin Nila whenever she tried to speak. Nila didn't argue back. She had spent Saturday mornings quietly listening to seasoned marina kite-makers explain bamboo flex and crosswind balance. The moment Tarun launched, his kite nose-dived in dizzying loops and landed flat on a drying mat! Expecting Nila to tease him, Tarun stiffened. Instead, Nila knelt beside the frame and asked softly, 'The sea wind shifts sharp at four o'clock. Want to tie two cotton tail-loops on together and test the balance?' Tarun's loud voice quieted at once. The person who had actually listened and learned the deepest craft had zero need to boast.",
+        "kural_narration": {
+          "tamil_line1": "நுணங்கிய கேள்விய ரல்லார் வணங்கிய",
+          "tamil_line2": "வாயின ராதல் அரிது.",
+          "pronunciation_syllables": "Nu-nan-gi-ya Kel-vi-ya Ral-laar Va-nan-gi-ya | Vaa-yi-na Raa-dhal A-ri-dhu",
+          "iso_15919": "nuṇaṅkiya kēḷviya rallār vaṇaṅkiya / vāyiṉa rātal aritu.",
+          "recitation_cadence_note": "Gentle, melodic, poised cadence (~86 BPM). Bring out the musical internal rhyme between 'நுணங்கிய' ('nu-nan-gi-ya' — subtle/refined) and 'வணங்கிய' ('va-nan-gi-ya' — humble/gentle), landing softly and clearly on 'வாயின ராதல் அரிது'."
+        },
+        "kid_friendly_meaning": "Have you noticed how people who truly understand a subject rarely brag loudly? Thiruvalluvar explains that unless we listen carefully to deep, thoughtful wisdom, it is very hard to develop gentle, humble speech—because true listening teaches us how much there is to respect in others!",
+        "memorable_closing_line": "The deeper the wisdom your ears take in, the gentler and humbler your voice becomes."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Breezy sunlit coastal-terrace 2.5D animation with billowing colorful paper kites, terracotta roof tiles, fluttering cotton ribbons, and shimmering afternoon sea-light.",
+          "color_palette": [
+            "#0077B6 (Coastal Sky Cerulean)",
+            "#FB8500 (Tangerine Paper Kite)",
+            "#FFD166 (Afternoon Sunlit Gold)",
+            "#2A9D8F (Sea-Breeze Mint)",
+            "#F8EDEB (Terrace Limewash White)"
+          ],
+          "character_design": "Tarun (age 12): sporty sleeveless jersey, confident chin-up stance that softens into genuine humility, holding a flashy silver-orange diamond kite. Nila (age 11): calm attentive posture, cotton kurta with spools of kite-twine and colorful cloth tail-bows tucked neatly in a pouch. No adults on the terrace.",
+          "motion_graphics_and_icons": "Jagged megaphonic boast-lines around Tarun's unsteady kite vs. smooth, graceful wind-stream ribbons around Nila's balanced cotton tail-bows; golden Olai Chuvadi scroll floating against a serene sky of soaring kites."
+        },
+        "audio_direction": {
+          "bgm": "Starts with brassy, over-confident snare-and-horn fanfare (104 BPM) that comically deflates with a slide-whistle wobble when the kite spins down; shifts at 0:12 to warm acoustic guitar and airy bansuri flute as Nila offers help; transitions to classical veena at 0:24 and uplifting strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp kite-paper snap in the wind + confident brass flourish"
+            },
+            {
+              "time": "0:08",
+              "cue": "Fluttering spiral whoosh + soft 'plop' onto a woven terrace mat"
+            },
+            {
+              "time": "0:14",
+              "cue": "Gentle rustle of cotton ribbons being tied onto the kite tail"
+            },
+            {
+              "time": "0:19",
+              "cue": "Smooth, soaring wind-hum as both kites rise steadily together"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple chime + golden palm-leaf scroll unfurl in the sky"
+            },
+            {
+              "time": "0:43",
+              "cue": "Breezy wind-chime sparkle + warm acoustic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Clean rounded display font with deep cerulean outline, bright white fill, and '#FFD166' / '#FB8500' kite-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "On a sunny rooftop terrace overlooking the sea, twelve-year-old Tarun holds his shiny diamond kite overhead with a theatrical pose while cousin Nila quietly checks the wind direction.",
+            "graphics_and_overlays": "Comic loud-speaker doodles radiating from Tarun: 'UNBEATABLE KITE!'",
+            "audio_and_sfx": "Brassy horn fanfare + brisk terrace breeze.",
+            "on_screen_caption_en": "\"Step back, my kite practically flies itself!\" Tarun bragged. 🪁💨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ignoring Nila's quiet offer of tail ribbons, Tarun tosses his kite up—only for a sharp crosswind to spin it like a pinwheel straight down onto a terrace mat!",
+            "graphics_and_overlays": "Dizzy spiral dotted-line tracing the tail-less kite's tumble.",
+            "audio_and_sfx": "Fluttering pinwheel spin + comical soft thud.",
+            "on_screen_caption_en": "Without listening to wind tips, Tarun's kite spun straight down."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Instead of gloating, Nila kneels calmly with two cloth bows she learned to space from veteran kite-makers, inviting Tarun with a gentle voice to tie them on together.",
+            "graphics_and_overlays": "Soft mint wind-balance diagram showing the two cloth bows steadying the frame.",
+            "audio_and_sfx": "Warm acoustic guitar plucks + soft cloth-knot rustle.",
+            "on_screen_caption_en": "Nila didn't tease him. She gently shared the balance trick she'd learned."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "As Tarun's kite climbs smoothly beside hers, he speaks quietly and respectfully, noticing how deep listening gave Nila both skill and natural humility as golden sky-ribbons form the scroll.",
+            "graphics_and_overlays": "Paired words glowing: 'Subtle Listening (நுணங்கிய கேள்வி) ➔ Humble Speech (வணங்கிய வாய்)'.",
+            "audio_and_sfx": "Soaring breeze + serene bamboo flute transition.",
+            "on_screen_caption_en": "True listeners never need to brag. Deep wisdom brings gentle speech! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi floats peacefully against the cerulean coastal sky with two balanced kites gliding softly in the background. Each Tamil seer glows in 4+3 cadence.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + golden kite-tail karaoke highlight + transliteration below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying Kural recitation.",
+            "on_screen_caption_en": "நுணங்கிய கேள்விய ரல்லார் வணங்கிய / வாயின ராதல் அரிது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook illustration of a rice stalk bending gracefully as it fills with golden grain, paired with Nila and Tarun respectfully trading kite-building tips on the terrace.",
+            "graphics_and_overlays": "Visual metaphor: 'Full Grain Bends Gracefully · Deep Wisdom Speaks Humbly'.",
+            "audio_and_sfx": "Warm orchestral strings + delicate wind chimes.",
+            "on_screen_caption_en": "Without listening to deep wisdom, humble and gentle words rarely grow!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Tarun politely asks Nila about bamboo-frame curve while handing her the twine spool, as their kites soar into the bright sky to loop cleanly back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #419 · Chapter 42: Hearing (கேள்வி)'.",
+            "audio_and_sfx": "Uplifting acoustic-flute finish + breezy chime.",
+            "on_screen_caption_en": "The deeper the wisdom you hear, the gentler your voice becomes! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 419,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "கேள்வி அறிவு இல்லாதவர் தம்மைத் தாமே வியந்து தற்பெருமை பேசுவர் என்பதையும், நுட்பமான கேள்வி ஞானம் உடையோரே பணிவான சொற்களைப் பேசுவர் என்ற பரிமேலழகர் கருத்தையும் மொட்டைமாடிப் பட்டமில்ல விளையாட்டு உரையாடல் வழி உணர்த்துகிறது.",
+          "hook_0_to_3s": "\"தள்ளி நில்லுங்க, என் பட்டம் தானாவே வானத்தைத் தொடும்!\" என்று மொட்டைமாடியில் முழங்கினான் தருண்.",
+          "story": "பன்னிரண்டு வயது தருண் தன் பளபளப்பான பெரிய பட்டத்தைக் காட்டி கடற்கரைக் காற்றைவிடச் சத்தமாகப் பெருமை பேசினான்; தங்கை நிலா எது சொல்ல வந்தாலும் காதில் வாங்கவே இல்லை. நிலா பதிலுக்கு வாக்குவாதம் செய்யவில்லை. அனுபவமிக்க பட்டம் செய்பவர்களிடம் மூங்கில் வளைவும் வால் சமநிலையும் பற்றி அவள் பொறுமையாகக் கேட்டு அறிந்திருந்தாள். தருண் பட்டத்தை ஏற்றிய அடுத்த நொடியே அது தலைகுப்புறச் சுழன்று பாயில் விழுந்தது! நிலா கேலி செய்வாள் என்று தருண் தயங்கினான். ஆனால் நிலாவோ அருகில் அமர்ந்து மென்மையாக, 'நான்கு மணிக்குக் கடற்காற்று திரும்பும்; இரண்டு துணி வால் முடிச்சுகளைச் சேர்ந்து கட்டிப் பார்ப்போமா?' என்றாள். தருணின் குரல் உடனே பணிந்தது; ஆழ்ந்து கற்றவர்களுக்குத் தற்பெருமை தேவையே இல்லை என்பது அவனுக்குப் புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "நுணங்கிய கேள்விய ரல்லார் வணங்கிய\nவாயின ராதல் அரிது.",
+            "native_pronunciation_guide": "நுணங்-கிய · கேள்-விய · ரல்-லார் · வணங்-கிய | வாயி-ன · ராத · லரி-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நுட்பமான நல்ல கருத்துகளைப் பெரியோரிடம் கேட்டு அறிந்தவர்கள் அல்லாமல் மற்றவர்கள், பணிவும் அடக்கமும் நிறைந்த இனிய சொற்களைப் பேசுபவராக மாறுவது மிகவும் கடினம் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "செவியில் நுட்பமான அறிவு நிறைய நிறைய, நம் நாவில் பணிவும் மென்மையும் தானாக மலரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"என் பட்டம் தானாவே பறக்கும்!\" என்று தற்பெருமை பேசினான் தருண். 🪁💨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "காற்றின் நுட்பம் கேட்காததால் தருணின் பட்டம் சுழன்று கீழே விழுந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நிலா கேலி செய்யாமல், தான் கேட்டறிந்த வால் சமநிலை நுட்பத்தைப் பகிர்ந்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நுட்பமாய்க் கேட்டறிந்தோர் தற்பெருமை பேசாமல் பணிவாகப் பேசுவர்! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நுணங்கிய கேள்விய ரல்லார் வணங்கிய / வாயின ராதல் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நுண்ணிய கேள்வி அறிவு இல்லாதவர் பணிவான சொல் பேசுவது அரிது!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "ஆழ்ந்த கேள்வி அறிவே நம் சொல்லுக்குப் பணிவும் அழகும் தரும்! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 419,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Parimelazhagar's insight—that those lacking subtle instruction boast of themselves out of ignorance whereas deep listeners speak with natural humility ('வணங்கிய வாயினர்')—through relatable cousin banter on a kite-flying terrace.",
+          "hook_0_to_3s": "\"Step back, amateurs, my kite practically flies itself!\" Tarun announced to the whole terrace.",
+          "story": "Twelve-year-old Tarun waved his oversized foil kite while bragging louder than the coastal breeze, brushing off his cousin Nila whenever she tried to speak. Nila didn't argue back. She had spent Saturday mornings quietly listening to seasoned marina kite-makers explain bamboo flex and crosswind balance. The moment Tarun launched, his kite nose-dived in dizzying loops and landed flat on a drying mat! Expecting Nila to tease him, Tarun stiffened. Instead, Nila knelt beside the frame and asked softly, 'The sea wind shifts sharp at four o'clock. Want to tie two cotton tail-loops on together and test the balance?' Tarun's loud voice quieted at once. The person who had actually listened and learned the deepest craft had zero need to boast.",
+          "kural_recitation": {
+            "tamil_text": "நுணங்கிய கேள்விய ரல்லார் வணங்கிய\nவாயின ராதல் அரிது.",
+            "native_pronunciation_guide": "NU-nan-gi-ya KEL-vi-ya RUL-laar VUH-nan-gi-ya / VAA-yi-na RAA-dhal UH-ri-dhu"
+          },
+          "meaning": "Have you noticed how people who truly understand a craft rarely boast loudly? Thiruvalluvar teaches that it is hard for anyone who has not listened to deep, thoughtful wisdom to speak with genuine humility and grace!",
+          "closing_line": "The deeper the wisdom your ears take in, the gentler and humbler your voice becomes.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Step back, my kite practically flies itself!\" Tarun bragged. 🪁💨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Without listening to wind tips, Tarun's kite spun straight down."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Nila didn't tease him. She gently shared the balance trick she'd learned."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "True listeners never need to brag. Deep wisdom brings gentle speech! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நுணங்கிய கேள்விய ரல்லார் வணங்கிய / வாயின ராதல் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Without listening to deep wisdom, humble and gentle words rarely grow!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "The deeper the wisdom you hear, the gentler your voice becomes! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 420,
+      "chapter_number": 42,
+      "chapter_name_tamil": "கேள்வி",
+      "chapter_name_english": "Hearing",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Boy Who Chased a Laddu and Missed the Grand Treasure!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Living only for the flavors on our tongue while ignoring the rich feast of wisdom, stories, and ideas for our ears keeps us from adding real value to the world around us.",
+      "master_script": {
+        "hook_0_to_3s": "Can your ears taste something even sweeter than a warm, crunchy murukku?",
+        "story": "At the town book-and-harvest fair, nine-year-old Boopathi marched straight past the storytelling tent and the riddle-poet's stage, balancing a wobbling tower of murukku, sweet kozhukattai, and jaggery laddu in both hands! Just as the poet announced the secret clue to unlock the fair's giant star-lantern for the village library, Boopathi's top laddu bounced off his plate! Diving under a tablecloth to rescue his snack, he emerged with sugar on his nose—just in time to find every listening kid cheering and fitting glowing puzzle panels together to light up the night sky! Sitting with sticky fingers and nothing to contribute, Boopathi chuckled at his own one-track tummy, shared his snack basket, and sat front-row to finally savor the feast meant for his ears.",
+        "kural_narration": {
+          "tamil_line1": "செவியிற் சுவையுணரா வாயுணர்வின் மாக்கள்",
+          "tamil_line2": "அவியினும் வாழினும் என்.",
+          "pronunciation_syllables": "Se-vi-yir Su-vai-yu-na-raa Vaa-yu-nar-vin Maak-kal | A-vi-yi-num Vaa-zhi-num En",
+          "iso_15919": "ceviyiṟ cuvaiyuṇarā vāyuṇarviṉ mākkaḷ / aviyiṉum vāḻiṉum eṉ.",
+          "recitation_cadence_note": "Vivid, expressive, thought-provoking cadence (~88 BPM). Contrast 'செவியிற் சுவையுணரா' ('se-vi-yir su-vai-yu-na-raa' — taste of the ear) against 'வாயுணர்வின் மாக்கள்' ('vaa-yu-nar-vin maak-kal' — taste of the mouth alone), pausing slightly before the rhetorical close 'அவியினும் வாழினும் என்'."
+        },
+        "kid_friendly_meaning": "Delicious food delights our tongue for a few minutes, while wise stories, poetry, and helpful ideas are a delicious feast for our ears! Thiruvalluvar asks a bold wake-up question: if someone cares only about feeding their mouth and never tastes wisdom through their ears to grow and help others, what difference are they making to the world?",
+        "memorable_closing_line": "Treats feed your tummy for an hour, while wisdom for your ears lets your life brighten the whole world!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lively, colorful slapstick 2.5D festival animation filled with warm paper-lantern garlands, festive South Indian book-and-harvest stalls, comical snack physics, and a glowing community star-lantern centerpiece.",
+          "color_palette": [
+            "#F77F00 (Golden Laddu Saffron)",
+            "#D62828 (Festival Banner Crimson)",
+            "#FCBF49 (Lantern Glow Honey)",
+            "#2A9D8F (Story Tent Peacock Teal)",
+            "#EAE2B7 (Warm Parchment Cream)"
+          ],
+          "character_design": "Boopathi (age 9): cheerful round cheeks with a tiny smudge of powdered jaggery on his nose, festive mustard kurta, carrying a comically tall stack of banana-leaf snack cones before happily sharing them. Diverse crowd of fair-going kids fitting glowing star-lantern panels together.",
+          "motion_graphics_and_icons": "Playful side-by-side meter: 'Tongue Taste (6 Flavors: Sweet, Salty, Spicy...)' vs. 'Ear Feast (Stories, Science, Kindness, Poetry!)', bouncing laddu dotted trail, and a radiant festival-lit Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Kicks off with bouncy, comedic nadaswaram-meets-pizzicato festival groove (110 BPM) with playful timpani bounces as Boopathi juggles snacks; bursts into a magical choir-and-bell chord when the kids light the giant lantern at 0:15; transitions to classical veena at 0:24 and a joyous celebratory finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crispy murukku crunch + cheerful festival bell jingle"
+            },
+            {
+              "time": "0:08",
+              "cue": "Comical 'boing-boing-roll!' as a round laddu hops off the stack"
+            },
+            {
+              "time": "0:13",
+              "cue": "Tablecloth rustle + crowd of kids cheering 'Aha!' in the background"
+            },
+            {
+              "time": "0:17",
+              "cue": "Magical lantern ignition whoosh lighting up the festival square"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm laughter + sparkling festival chime crescendo"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Playful bold rounded font with deep crimson-brown outline, warm cream fill, and '#FCBF49' honey-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Nine-year-old Boopathi balances a sky-high stack of crunchy murukku and golden laddus at a vibrant book-and-harvest fair while musical story-notes float past his ears.",
+            "graphics_and_overlays": "Floating musical-book notes shaped like sparkling sweets: 'TASTE WITH YOUR EARS?!'",
+            "audio_and_sfx": "Crispy snack crunch + playful pizzicato wink.",
+            "on_screen_caption_en": "Can your ears taste something sweeter than crunchy murukku? 🥨🎶"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Boopathi wobbles past the lively riddle-poet's pavilion without listening at all—until his top laddu bounces like a rubber ball right under a cloth-draped table!",
+            "graphics_and_overlays": "Dotted bounce-arc labeled 'SNACK EMERGENCY!' bypassing 'GRAND RIDDLE CLUE'.",
+            "audio_and_sfx": "Comical boing-boing percussion + bustling fair ambience.",
+            "on_screen_caption_en": "Chasing snacks, Boopathi dove after a rolling laddu and tuned out the stage!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Popping out from under the tablecloth with sugar on his nose, Boopathi watches in awe as the kids who listened to the poet's clue snap the final panels together to light a giant library star-lantern!",
+            "graphics_and_overlays": "Radiant golden star-lantern rays illuminating smiling young problem-solvers.",
+            "audio_and_sfx": "Magical chime swell + joyful crowd cheer.",
+            "on_screen_caption_en": "Meanwhile, the listening kids solved the riddle and lit the giant lantern!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Laughing good-naturedly at his sticky fingers, Boopathi passes his snack tray around and pulls up a woven mat by the storyteller's stage as lantern light forms the golden scroll.",
+            "graphics_and_overlays": "Comparison badge: 'Mouth Taste = Feeds Belly · Ear Taste = Brightens the World!'",
+            "audio_and_sfx": "Warm flute melody rising over gentle festival bells.",
+            "on_screen_caption_en": "He shared his treats and sat down to taste the feast for his ears! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls beneath glowing festival garlands and the star-lantern sky. Each Tamil seer lights up in 4+3 meter with a golden lantern-spark marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + golden karaoke highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and festive mridangam pulse accompanying Kural recitation.",
+            "on_screen_caption_en": "செவியிற் சுவையுணரா வாயுணர்வின் மாக்கள் / அவியினும் வாழினும் என்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated split screen: a plate of snacks vanishes in seconds, while 'Ear-Feast' ribbons of poetry, science, and kind advice bloom into inventions, songs, and helping hands across a neighborhood.",
+            "graphics_and_overlays": "Icon flow: 'Savoring Wise Words ➔ Helping & Lighting Up Our World'.",
+            "audio_and_sfx": "Uplifting orchestral strings + sparkling marimba run.",
+            "on_screen_caption_en": "Don't live only for tongue-treats. Savor wisdom so your life helps the world!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Boopathi solves the next poet's riddle with a proud grin while munching a single murukku beside his new friends under the glowing lantern, looping smoothly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #420 · Chapter 42: Hearing (கேள்வி) — Finale!'",
+            "audio_and_sfx": "Joyful festival orchestra finish + bright bell chime.",
+            "on_screen_caption_en": "Savor wisdom with your ears so your life brightens the whole world! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 420,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் விளக்கும் சொற்சுவை-பொருட்சுவை ஆகிய 'செவிச்சுவை'யையும் அறுசுவை 'வாயுணர்வை'யும் ஒப்பிட்டு, வெறும் நாவின் சுவைக்காக மட்டும் வாழாமல் அறிவுச் சுவையை நுகர்ந்து உலகிற்குப் பயனுள்ளவராக வாழ வேண்டும் என்ற திருவள்ளுவரின் கருத்தை நகைச்சுவையான திருவிழாக் காட்சியாகப் படைக்கிறது.",
+          "hook_0_to_3s": "மொறுமொறு முறுக்கைவிட இனிமையான ஒரு சுவையை நம் காதுகளால் ருசிக்க முடியுமா?",
+          "story": "ஊர்ப் புத்தகத் திருவிழாவில் ஒன்பது வயது பூபதி கதைமேடையையும் புதிர்ப் புலவர் அரங்கையும் திரும்பிக்கூடப் பார்க்காமல், இரண்டு கைகளிலும் முறுக்கு, கொழுக்கட்டை, லட்டு எனப் பலகாரக் கோபுரத்தைச் சுமந்து நடந்தான்! ஊர் நூலகத்தின் பிரம்மாண்ட நட்சத்திர விளக்கை ஒளிரச் செய்யும் இரகசியப் புதிரைப் புலவர் மேடையில் சொன்ன அதே நொடி, பூபதியின் தட்டிலிருந்து ஒரு லட்டு துள்ளி உருண்டது! மேசைத் துணிக்கு அடியில் பாய்ந்து லட்டைப் பிடித்துக்கொண்டு மூக்கில் சர்க்கரைப் பொடியோடு அவன் வெளியே வந்தபோது, புதிரைக் கவனித்துக் கேட்ட மற்ற குழந்தைகள் விடையைக் கண்டுபிடித்துப் பெரிய நட்சத்திர விளக்கையே பிரகாசமாக ஏற்றிவிட்டார்கள்! பிசுபிசுப்பான கையோடு நின்ற பூபதி தன் தின்பண்ட ஆசையை நினைத்துச் சிரித்துக்கொண்டே, பலகாரங்களை எல்லோருக்கும் பகிர்ந்து கொடுத்துவிட்டு, செவிக்கு விருந்தாகும் கதைகளைச் சுவைக்க முதல் வரிசையில் அமர்ந்தான்.",
+          "kural_recitation": {
+            "tamil_text": "செவியிற் சுவையுணரா வாயுணர்வின் மாக்கள்\nஅவியினும் வாழினும் என்.",
+            "native_pronunciation_guide": "செவி-யிற் · சுவை-யுண-ரா · வாயு-ணர்-வின் · மாக்-க | ளவி-யினும் · வாழி-னு · மென் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உணவின் சுவை நாவிற்குச் சில நிமிடங்களே இன்பம் தரும்; ஆனால் நல்ல கதைகளும் கருத்துகளும் செவியால் நுகரும் அறிவு விருந்து! செவிச்சுவையை உணராமல் வாயின் சுவையை மட்டுமே அறிந்து வாழ்பவர்களால் இந்த உலகத்திற்கு என்ன பயன் விளைந்துவிடப் போகிறது என்று விழிப்புணர்வு ஊட்டுகிறார் திருவள்ளுவர்!",
+          "closing_line": "நாவின் சுவை வயிற்றை மட்டுமே நிரப்பும்; செவியின் அறிவுச் சுவையோ நம் வாழ்வால் உலகையே ஒளிரச் செய்யும்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "முறுக்கைவிட இனிய சுவையை நம் காதுகளால் ருசிக்க முடியுமா? 🥨🎶"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "உருண்ட லட்டைத் துரத்திய பூபதி, மேடைப் புதிரைக் கவனிக்கவே இல்லை!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கூர்ந்து கேட்ட குழந்தைகள் புதிரை விடுவித்து நட்சத்திர விளக்கை ஏற்றினார்கள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பலகாரத்தைப் பகிர்ந்த பூபதி, செவிச்சுவை நுகர மேடை முன் அமர்ந்தான்! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செவியிற் சுவையுணரா வாயுணர்வின் மாக்கள் / அவியினும் வாழினும் என்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வாயின் சுவை மட்டும் போதாது; செவிச்சுவை உணர்ந்தே உலகுக்குப் பயன்படுவோம்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "செவியால் அறிவுச் சுவையை நுகர்ந்தால் நம் வாழ்வு உலகையே ஒளிரச் செய்யும்! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 420,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's famous Chapter 42 finale contrasting 'செவியிற் சுவை' (the literary and intellectual feast of the ear, explained by Parimelazhagar as சொற்சுவை and பொருட்சுவை) with 'வாயுணர்வு' (mere taste of the mouth) through a playful village-fair slapstick story encouraging kids to nourish their minds and contribute to their community.",
+          "hook_0_to_3s": "Can your ears taste something even sweeter than a warm, crunchy murukku?",
+          "story": "At the town book-and-harvest fair, nine-year-old Boopathi marched straight past the storytelling tent and the riddle-poet's stage, balancing a wobbling tower of murukku, sweet kozhukattai, and jaggery laddu in both hands! Just as the poet announced the secret clue to unlock the fair's giant star-lantern for the village library, Boopathi's top laddu bounced off his plate! Diving under a tablecloth to rescue his snack, he emerged with sugar on his nose—just in time to find every listening kid cheering and fitting glowing puzzle panels together to light up the night sky! Sitting with sticky fingers and nothing to contribute, Boopathi chuckled at his own one-track tummy, shared his snack basket, and sat front-row to finally savor the feast meant for his ears.",
+          "kural_recitation": {
+            "tamil_text": "செவியிற் சுவையுணரா வாயுணர்வின் மாக்கள்\nஅவியினும் வாழினும் என்.",
+            "native_pronunciation_guide": "SEH-vi-yir SU-vai-yu-na-raa VAA-yu-nar-vin MAAK-kal / UH-vi-yi-num VAA-zhi-num EN"
+          },
+          "meaning": "Yummy snacks delight our tongue for a few minutes, while wise stories, songs, and great ideas are a rich feast for our ears! Thiruvalluvar gives us a bold wake-up call: if people care only about tasting food and never savor wisdom through their ears, what real difference can they make in the world?",
+          "closing_line": "Treats feed your tummy for an hour, while wisdom for your ears lets your life brighten the whole world!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Can your ears taste something sweeter than crunchy murukku? 🥨🎶"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Chasing snacks, Boopathi dove after a rolling laddu and tuned out the stage!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Meanwhile, the listening kids solved the riddle and lit the giant lantern!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "He shared his treats and sat down to taste the feast for his ears! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செவியிற் சுவையுணரா வாயுணர்வின் மாக்கள் / அவியினும் வாழினும் என்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Don't live only for tongue-treats. Savor wisdom so your life helps the world!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Savor wisdom with your ears so your life brightens the whole world! 🌟"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
