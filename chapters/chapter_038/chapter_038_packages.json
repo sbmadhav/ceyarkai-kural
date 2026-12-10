@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 38,
+  "kural_range": [
+    371,
+    380
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 371,
+      "chapter_number": 38,
+      "chapter_name_tamil": "ஊழ்",
+      "chapter_name_english": "Fate",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Two Weaverbirds Before the Monsoon Wind",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When thriving fortune approaches, tireless energy and steady effort awaken within us; when losing fortune creeps in, sluggishness and excuses take over.",
+      "master_script": {
+        "hook_0_to_3s": "Crack-tap-tap! Before sunrise, Pip the weaverbird had already knotted forty blades of grass.",
+        "story": "High on a riverside banyan branch, two baya weaverbirds felt the turning season before the monsoon clouds arrived. Bright-eyed Pip buzzed with unstoppable energy, shuttling back and forth to weave golden reed strips into a tight, storm-proof hanging nest. Two branches over, Sombu yawned, tucked his beak beneath one wing, and left his half-looped grass dangling loose. When the evening river gust swept through, Pip rested warm inside his sturdy woven home while Sombu watched his unknotted strands drift away downstream.",
+        "kural_narration": {
+          "tamil_line1": "ஆகூழால் தோன்றும் அசைவின்மை கைப்பொருள்",
+          "tamil_line2": "போகூழால் தோன்றும் மடி.",
+          "pronunciation_syllables": "Aa-koo-zhaal Thon-drum A-sai-vin-mai Kaip-po-rul | Po-koo-zhaal Thon-drum Ma-ti",
+          "iso_15919": "ākūḻāl tōṉṟum acaiviṉmai kaipporuḷ / pōkūḻāl tōṉṟum maṭi.",
+          "recitation_cadence_note": "Crisp, rhythmic storytelling cadence (~90 BPM). Give bright momentum to 'Aakoozhaal · thondrum · asaivinmai · kaipporul', pause cleanly after 'kaipporul', then contrast with a heavier, measured tone on 'Pokoozhaal · thondrum · mati'."
+        },
+        "kid_friendly_meaning": "Opening Chapter Thirty-Eight on Fate, poet Thiruvalluvar points out a fascinating pattern in life: when rising fortune comes to build our success, tireless determination naturally springs up inside us; when losing fortune sets in, laziness and delay creep in first.",
+        "memorable_closing_line": "Rising fortune wakes up tireless hands, while fading fortune whispers excuses to snooze."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D nature-fable animation with woven reed textures, dappled golden banyan light, and sweeping monsoon-breeze particle trails.",
+          "color_palette": [
+            "#F4A261 (Woven Reed Gold)",
+            "#2A9D8F (River Banyan Teal)",
+            "#E9C46A (Sunrise Canopy Amber)",
+            "#457B9D (Evening Gust Slate)",
+            "#FAF3E0 (Soft Feather Cream)"
+          ],
+          "character_design": "Pip: lively golden-crowned baya weaverbird with alert dark eyes and a blade of fresh grass in his beak. Sombu: rumpled, sleepy weaverbird perched beside a loose, half-finished reed hoop over a shimmering river.",
+          "motion_graphics_and_icons": "Crisp knot-counter sparkles around Pip's nest, sleepy 'zzz' cloud puffs drifting off Sombu's branch, contrasting wind-ribbons, and a radiant golden Olai Chuvadi palm-leaf scroll suspended above the river canopy."
+        },
+        "audio_direction": {
+          "bgm": "Opens with brisk marimba and light tabla taps (106 BPM) matching Pip's weaving; slows playfully with a sleepy bassoon slide for Sombu at 0:11; transitions at 0:24 to classical Tamil veena and bamboo flute; finishes on an uplifting acoustic-orchestral swell at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp grass-blade zip + rapid beak-weaving taps"
+            },
+            {
+              "time": "0:06",
+              "cue": "Fluttering wings + tight reed-knot cinch"
+            },
+            {
+              "time": "0:12",
+              "cue": "Sleepy bird yawn + loose straw rustle"
+            },
+            {
+              "time": "0:18",
+              "cue": "Whooshing river breeze + sturdy nest gentle sway"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm temple bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful weaverbird chirp + bright sunrise chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded kid-friendly font with deep river-slate outline, cream-white fill, and '#E9C46A' golden reed karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Extreme close-up on golden-crowned Pip deftly looping and knotting a fresh green reed strand onto his hanging nest as dawn light breaks over a wide river.",
+            "graphics_and_overlays": "Playful counter badge ticking up rapidly: 'Grass Knots: 38... 39... 40!'",
+            "audio_and_sfx": "Brisk marimba riff + zippy grass-weaving taps.",
+            "on_screen_caption_en": "Before sunrise, Pip had already knotted forty blades of grass! 🐦🌿"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Split-branch view on the banyan tree: Pip darts energetically with fresh reeds, while two branches over, sleepy Sombu yawns and tucks his head under his wing beside a sagging half-loop.",
+            "graphics_and_overlays": "Side-by-side icons: 'Tireless Energy ⚡' over Pip vs. 'Later... 💤' over Sombu.",
+            "audio_and_sfx": "Lively wing flutters contrasting with a comical sleepy bassoon slide.",
+            "on_screen_caption_en": "Pip wove nonstop, while sleepy Sombu left his nest half-done."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A cool pre-monsoon gust sweeps across the banyan canopy; Pip's tightly braided golden nest sways safely like a lantern, while Sombu's unknotted strands slip loose and swirl toward the river.",
+            "graphics_and_overlays": "Swirling teal wind-lines showing tight knots holding firm vs. loose reeds drifting off.",
+            "audio_and_sfx": "Brisk wind whoosh + rustling banyan leaves.",
+            "on_screen_caption_en": "When the gust blew, Pip's snug nest held fast as loose reeds drifted off!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Pip peeks cozily from his finished nest entrance as golden sunlight catches a floating reed that transforms into a radiant Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Warm glowing banner: 'Good Fortune Sparks Tireless Effort!'",
+            "audio_and_sfx": "Gentle bamboo flute bridge leading into a resonant bell chime.",
+            "on_screen_caption_en": "Thriving fortune sparks steady effort; losing fortune brings sloth."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden palm-leaf scroll unfurls above the shimmering river banyan. Each Tamil seer lights up in 4+3 meter with a glowing weaver-knot karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + syllable-by-syllable golden highlight + transliteration below.",
+            "audio_and_sfx": "Classical veena and soft mridangam pulse accompanying clear Tamil recitation.",
+            "on_screen_caption_en": "ஆகூழால் தோன்றும் அசைவின்மை கைப்பொருள் / போகூழால் தோன்றும் மடி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook diptych animation: on the sunny side, a glowing wheel of rising fortune powers busy hands planting and building; on the shaded side, fading fortune dims into a yawning hammock.",
+            "graphics_and_overlays": "Clear visual flow: 'Rising Fortune (ஆகூழ்) ➔ Tireless Effort' vs. 'Losing Fortune (போகூழ்) ➔ Laziness'.",
+            "audio_and_sfx": "Warm strings and harp arpeggios underscoring the narration.",
+            "on_screen_caption_en": "Rising fortune awakens tireless drive; losing fortune brings laziness."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Pip tosses a fresh blade of golden grass to an inspired, newly wide-awake Sombu as dawn light gleams, framing cleanly to loop back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #371 · Chapter 38: Fate (ஊழ்)' + golden leaf sparkle.",
+            "audio_and_sfx": "Cheerful weaverbird duet chirp + bright acoustic finale chord.",
+            "on_screen_caption_en": "Rising fortune wakes tireless hands; fading fortune whispers snooze! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 371,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆற்றங்கரை ஆலமரத்தில் கூடு கட்டும் தூக்கணாங்குருவிகளின் உழைப்பையும் சோம்பலையும் கொண்டு, 'ஆகூழ்' சோர்வில்லா முயற்சியையும் 'போகூழ்' மடியையும் தரும் என்ற வள்ளுவரின் கருத்தைக் குழந்தைகளுக்கு எளிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "சடசட-டக்! விடியும் முன்பே சுறுசுறுப்பான சிட்டு நாற்பது புல் இழைகளைப் பின்னி முடித்துவிட்டது!",
+          "story": "ஆற்றங்கரை ஆலமரக் கிளையில் பருவக்காற்று தொடங்குவதற்கு முன் இரண்டு தூக்கணாங்குருவிகள் கூடு கட்டத் தொடங்கின. சுறுசுறுப்பான சிட்டு சோர்வே இல்லாமல் பறந்து சென்று பொன்னிற நாணல் இழைகளை இறுக்கமாகப் பின்னி அழகான கூட்டை உருவாக்கியது. பக்கத்துக் கிளையில் இருந்த சோம்பன் கொட்டாவி விட்டுச் சிறகுக்குள் தலையைப் புதைத்துக்கொண்டு, பாதி பின்னிய புல்லை அப்படியே தொங்கவிட்டான். மாலைக் காற்று வீசியபோது சிட்டின் உறுதியான கூடு பத்திரமாக ஆடியது; சோம்பன் சேர்த்த தளர்வான புற்களோ ஆற்று நீரில் அடித்துச் செல்லப்பட்டன.",
+          "kural_recitation": {
+            "tamil_text": "ஆகூழால் தோன்றும் அசைவின்மை கைப்பொருள்\nபோகூழால் தோன்றும் மடி.",
+            "native_pronunciation_guide": "ஆகூ-ழால் · தோன்-றும் · அசை-வின்-மை · கைப்-பொ-ருள் | போகூ-ழால் · தோன்-றும் · மடி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஊழ் என்ற முப்பத்தெட்டாம் அதிகாரத்தின் முதல் குறளில் திருவள்ளுவர் ஒரு நுட்பமான உண்மையைச் சொல்கிறார்: நமக்குச் செல்வமும் உயர்வும் சேர்வதற்கான நல்விதி வரும்போது சோர்வில்லாத விடாமுயற்சி தானாகவே பிறக்கும்; உள்ளதை இழப்பதற்கான விதி வரும்போது சோம்பல் வந்து ஒட்டிக்கொள்ளும்!",
+          "closing_line": "ஆக்கம் தரும் நல்விதி சோர்வில்லா உழைப்பைத் தூண்டும்; இழப்பு தரும் விதியோ சோம்பலை வரவழைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "விடியும் முன்பே சிட்டு நாற்பது புல் இழைகளைப் பின்னிவிட்டது! 🐦🌿"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "சிட்டு ஓயாமல் கூடு பின்னியது; சோம்பனோ பாதியில் தூங்கிவிட்டான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "காற்று வீசியதும் சிட்டின் கூடு நிலைத்தது; தளர்ந்த புற்கள் பறந்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஆக்கும் ஊழ் விடாமுயற்சி தரும்; போக்கும் ஊழ் சோம்பல் தரும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஆகூழால் தோன்றும் அசைவின்மை கைப்பொருள் / போகூழால் தோன்றும் மடி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நல்விதி சோர்வில்லா முயற்சியையும், தீய விதி மடியையும் உண்டாக்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உயர்த்தும் நல்விதி உழைப்பைத் தூண்டும்; சோம்பலை விரட்டுவோம்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 371,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Thiruvalluvar's insight on 'Aakoozh' (prosperous fortune sparking perseverance) and 'Pokoozh' (losing fortune bringing sloth) through South Asian baya weaverbirds building hanging nests before the monsoon.",
+          "hook_0_to_3s": "Crack-tap-tap! Before sunrise, Pip the weaverbird had already knotted forty blades of grass.",
+          "story": "High on a riverside banyan branch, two baya weaverbirds felt the turning season before the monsoon clouds arrived. Bright-eyed Pip buzzed with unstoppable energy, shuttling back and forth to weave golden reed strips into a tight, storm-proof hanging nest. Two branches over, Sombu yawned, tucked his beak beneath one wing, and left his half-looped grass dangling loose. When the evening river gust swept through, Pip rested warm inside his sturdy woven home while Sombu watched his unknotted strands drift away downstream.",
+          "kural_recitation": {
+            "tamil_text": "ஆகூழால் தோன்றும் அசைவின்மை கைப்பொருள்\nபோகூழால் தோன்றும் மடி.",
+            "native_pronunciation_guide": "AA-koo-zhaal THON-drum UH-sai-vin-mai KAIP-po-rul / PO-koo-zhaal THON-drum MUH-di"
+          },
+          "meaning": "Opening Chapter Thirty-Eight on Fate, poet Thiruvalluvar points out a fascinating pattern in life: when rising fortune comes to build our success, tireless determination naturally springs up inside us; when losing fortune sets in, laziness and delay creep in first.",
+          "closing_line": "Rising fortune wakes up tireless hands, while fading fortune whispers excuses to snooze.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Before sunrise, Pip had already knotted forty blades of grass! 🐦🌿"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Pip wove nonstop, while sleepy Sombu left his nest half-done."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "When the gust blew, Pip's snug nest held fast as loose reeds drifted off!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Thriving fortune sparks steady effort; losing fortune brings sloth."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஆகூழால் தோன்றும் அசைவின்மை கைப்பொருள் / போகூழால் தோன்றும் மடி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Rising fortune awakens tireless drive; losing fortune brings laziness."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Rising fortune wakes tireless hands; fading fortune whispers snooze! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 372,
+      "chapter_number": 38,
+      "chapter_name_tamil": "ஊழ்",
+      "chapter_name_english": "Fate",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Mani, the Hungry Goat, and the Upside-Down Cart!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Adverse fortune can cloud even a sharp mind into silly blunders, while arriving good fortune clears and widens our intelligence.",
+      "master_script": {
+        "hook_0_to_3s": "Put the mango basket ON the cart rack, Mani, not under the goat's nose!",
+        "story": "Ten-year-old potter's apprentice Mani usually solved every market puzzle in seconds, yet this morning his brain felt completely upside-down. First he set his ripe mango basket right beside a hungry goat, then chased the chewing goat backward into a stack of straw hats, tumbling headfirst into a haypile while every mango rolled away! Brushing hay off his ears, Mani chuckled and paused as the noon market bell rang. Suddenly a bright idea clicked: he wove a snug bamboo latch and rigged a high rear shelf, turning his afternoon pottery delivery into his smartest trip all month.",
+        "kural_narration": {
+          "tamil_line1": "பேதைப் படுக்கும் இழவூழ் அறிவகற்றும்",
+          "tamil_line2": "ஆகலூழ் உற்றக் கடை.",
+          "pronunciation_syllables": "Pe-dhaip Pa-tuk-kum I-zha-voozh A-ri-va-kat-rum | Aa-ka-loozh Ut-rak Ka-tai",
+          "iso_15919": "pētaip paṭukkum iḻavūḻ aṟivakaṟṟum / ākalūḻ uṟṟak kaṭai.",
+          "recitation_cadence_note": "Expressive, contrasting rhythm (~90 BPM). Deliver 'Pedhaip · patukkum · izhavoozh' with playful cautionary weight, then lift brightly on 'arivakatrum | Aakaloozh · utrak · katai' to evoke clear, expanding wisdom."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar explains why even smart people sometimes make baffling mistakes: when a wave of losing fortune hits, it clouds clear thinking into folly; yet when thriving fortune arrives, it opens and expands the mind with fresh, sharp insight!",
+        "memorable_closing_line": "Unlucky winds can fog the sharpest compass, while a turn of good fortune clears the whole sky."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bouncy, expressive 3D slapstick village-market animation with sunny terracotta pottery tones, dusty hay puffs, and crisp golden-blue clarity sparkles.",
+          "color_palette": [
+            "#E76F51 (Terracotta Clay Orange)",
+            "#F4A261 (Ripe Mango Amber)",
+            "#2A9D8F (Clear Mind Turquoise)",
+            "#264653 (Market Cart Charcoal)",
+            "#FFF3B0 (Noon Sunbeam Cream)"
+          ],
+          "character_design": "Mani (age 10): cheerful potter's apprentice in a rolled-sleeve khadi kurta with clay smudges on his cheek and straw sticking out of his hair. Cheeky white market goat happily munching a golden mango beside a wooden handcart.",
+          "motion_graphics_and_icons": "Spinning dizzy-spiral cloud icons during the morning domino mishap, snapping into a glowing turquoise lightbulbblueprint grid when Mani invents the high bamboo latch shelf, plus a floating golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with quirky, bouncy clarinet and pizzicato slapstick beats (112 BPM) for the goat chase; shifts at 0:14 with a bright glockenspiel 'idea!' chord; flows into serene Tamil veena and flute at 0:24; ends with a cheerful folk-orchestral bounce at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical goat bleat + basket thud"
+            },
+            {
+              "time": "0:06",
+              "cue": "Cartoon scramble footsteps + rolling mangoes + soft hay-poof tumble"
+            },
+            {
+              "time": "0:14",
+              "cue": "Clear bronze market bell + crisp 'ting!' idea chime"
+            },
+            {
+              "time": "0:19",
+              "cue": "Snappy bamboo latch click + sturdy cart roll"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Friendly goat bleat + bright brass-and-woodwind stinger"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Playful bold rounded font with deep charcoal outline, warm white fill, and '#2A9D8F' / '#F4A261' karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "10-year-old Mani absently sets a basket of juicy yellow mangoes right on a low stool in front of a wide-eyed, grinning market goat.",
+            "graphics_and_overlays": "Comic warning arrow blinking: 'GOAT ZONE -> MANGO DANGER!'",
+            "audio_and_sfx": "Quirky clarinet squeak + delighted goat 'baa!'",
+            "on_screen_caption_en": "Put the mango basket ON the rack, not under the goat's nose! 🐐🥭"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Slapstick domino chain: the goat grabs a mango, Mani lunges backward into a tower of woven straw hats, and lands feet-up in a fluffy haystack as mangoes roll away.",
+            "graphics_and_overlays": "Swirling doodle cloud over Mani's hay-covered hair: 'Brain Fog Mode!'",
+            "audio_and_sfx": "Bouncy tabla-pizzicato chase + comical hay 'poof!'",
+            "on_screen_caption_en": "One foggy blunder turned into a flying-hat haystack tumble!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Mani plucks a straw from his ear and chuckles as the noon bell rings; his eyes light up and he weaves a clever bamboo latch onto a raised shelf at the back of his pottery cart.",
+            "graphics_and_overlays": "Glowing turquoise blueprint lines snapping cleanly around the raised cart rack.",
+            "audio_and_sfx": "Clear noon bell chime + bright glockenspiel sparkle + snappy bamboo click.",
+            "on_screen_caption_en": "Then clarity clicked: Mani built a high latched rack for his cart!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Mani rolls his neatly stacked pottery cart smoothly past the curious goat while sunlight gleams off a clay pot and unfurls into the golden scroll.",
+            "graphics_and_overlays": "Split badge: 'Losing Tide = Clouded Mind · Rising Tide = Expanded Wit!'",
+            "audio_and_sfx": "Smooth wooden wheel hum fading into warm bamboo flute.",
+            "on_screen_caption_en": "Losing fortune clouds the mind; rising fortune widens wisdom!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi palm-leaf scroll opens above the sunlit village square. Each Tamil seer glows in 4+3 meter with a bouncing golden lantern marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + synchronized golden syllable highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft percussion supporting clear recitation.",
+            "on_screen_caption_en": "பேதைப் படுக்கும் இழவூழ் அறிவகற்றும் / ஆகலூழ் உற்றக் கடை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated visual metaphor: dark storm-fog shrinks a glowing lantern beam ('இழவூழ்' — losing fate), then a warm golden breeze clears the fog and expands the beam across a wide horizon ('ஆகலூழ்' — thriving fate).",
+            "graphics_and_overlays": "Clean icon diagram: 'இழவூழ் (Loss-Fate) ➔ Folly | ஆகலூழ் (Gain-Fate) ➔ Expanded Mind'.",
+            "audio_and_sfx": "Expansive strings and bright santoor notes.",
+            "on_screen_caption_en": "Adverse fate dulls sharp judgment, while good fortune expands our wit!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Mani taps his temple with a grin from his high-latched cart while tossing the friendly goat a single mango peel, matching the cart angle to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #372 · Chapter 38: Fate (ஊழ்)' + turquoise sparkle.",
+            "audio_and_sfx": "Cheerful woodwind flourish + playful goat bleat.",
+            "on_screen_caption_en": "Unlucky winds fog the compass; good fortune clears the whole sky! 🧭✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 372,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "சந்தை வண்டியில் மாம்பழக் கூடையை வைத்த பத்து வயது மணியின் நகைச்சுவையான குளறுபடியும், பின்னர் பளிச்செனத் தோன்றிய புத்திசாலித்தனமான யோசனையும் 'இழவூழ்' மற்றும் 'ஆகலூழ்' ஆகியவற்றின் விளைவைக் குழந்தைகளுக்கு நகைச்சுவையோடு உணர்த்துகின்றன.",
+          "hook_0_to_3s": "மாம்பழக் கூடையை வண்டி மேலே வைடா மணின்னா, வெள்ளாட்டு மூக்கு முன்னாடியா வைப்பாய்!",
+          "story": "பத்து வயது மண்பாண்டப் பழகுநர் மணி எப்போதும் படுசுட்டி; ஆனால் அன்று காலையில் அவன் மூளை தலைகீழாக வேலை செய்தது! பசியோடு நின்ற ஆட்டின் முன்னால் மாம்பழக் கூடையை வைத்தான்; ஆட்டைத் துரத்தப் போய்த் தொப்பிக் குவியல் மேல் இடித்து, வைக்கோல் போருக்குள் தலைகுப்புற விழுந்தான்—மாம்பழம் எல்லாம் உருண்டோடிப் போனது! காதில் ஒட்டிய வைக்கோலைத் தட்டிவிட்டுச் சிரித்த மணிக்கு, மதியச் சந்தை மணி அடித்ததும் பளிச்சென ஒரு யோசனை தோன்றியது. வண்டியின் பின்புறம் உயரமான மூங்கில் கொக்கித் தட்டைக் கட்டி, மதியப் பானைகளை மிகப் பத்திரமாகக் கொண்டு சேர்த்தான்!",
+          "kural_recitation": {
+            "tamil_text": "பேதைப் படுக்கும் இழவூழ் அறிவகற்றும்\nஆகலூழ் உற்றக் கடை.",
+            "native_pronunciation_guide": "பே-தைப் · படுக்-கும் · இழ-வூழ் · அறி-வகற்-றும் | ஆக-லூழ் · உற்-றக் · கடை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "கெட்ட காலம் எனப்படும் இழவூழ் வந்து சேரும்போது, நல்ல அறிவுள்ளவர்கள்கூட அறியாமையால் தவறு செய்வார்கள்; ஆனால் ஆக்கம் தரும் நல்விதியாகிய ஆகலூழ் வரும்போதோ, சுருங்கிய அறிவும்கூடத் தெளிவாக விரிவடையும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "இழப்பு தரும் காற்று திசைகாட்டியை மறைக்கும்; ஆக்கம் தரும் நல்விதியோ அறிவு வானத்தைத் தெளிய வைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மாம்பழக் கூடையை ஆட்டுக்கு முன்னாடியா வைப்பாய் மணி! 🐐🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆட்டைத் துரத்தி வைக்கோல் போருக்குள் தலைகுப்புற விழுந்தான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பின்னர் மூளை பளிச்சிட்டது: உயரமான மூங்கில் தட்டைக் கட்டினான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "இழவூழ் அறிவை மயக்கும்; ஆகலூழ் அறிவை விரிவாக்கும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பேதைப் படுக்கும் இழவூழ் அறிவகற்றும் / ஆகலூழ் உற்றக் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தீய ஊழ் பேதையாக்கும்; ஆக்கம் தரும் நல்விதியோ அறிவைப் பெருக்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நல்விதி வந்தால் மயக்கம் நீங்கி அறிவு வானம் தெளிவாகும்! 🧭✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 372,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a lighthearted village market-cart comedy to make Thiruvalluvar's contrast between 'Izhavoozh' (adverse fortune dulling wit) and 'Aakaloozh' (prosperous fortune expanding intelligence) relatable and memorable for kids.",
+          "hook_0_to_3s": "Put the mango basket ON the cart rack, Mani, not under the goat's nose!",
+          "story": "Ten-year-old potter's apprentice Mani usually solved every market puzzle in seconds, yet this morning his brain felt completely upside-down. First he set his ripe mango basket right beside a hungry goat, then chased the chewing goat backward into a stack of straw hats, tumbling headfirst into a haypile while every mango rolled away! Brushing hay off his ears, Mani chuckled and paused as the noon market bell rang. Suddenly a bright idea clicked: he wove a snug bamboo latch and rigged a high rear shelf, turning his afternoon pottery delivery into his smartest trip all month.",
+          "kural_recitation": {
+            "tamil_text": "பேதைப் படுக்கும் இழவூழ் அறிவகற்றும்\nஆகலூழ் உற்றக் கடை.",
+            "native_pronunciation_guide": "PAY-dhaip PUH-duk-kum EE-zha-voozh UH-ri-vuh-kat-rum / AA-kuh-loozh OOT-rak KUH-dai"
+          },
+          "meaning": "Thiruvalluvar explains why even smart people sometimes make baffling mistakes: when a wave of losing fortune hits, it clouds clear thinking into folly; yet when thriving fortune arrives, it opens and expands the mind with fresh, sharp insight!",
+          "closing_line": "Unlucky winds can fog the sharpest compass, while a turn of good fortune clears the whole sky.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Put the mango basket ON the rack, not under the goat's nose! 🐐🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One foggy blunder turned into a flying-hat haystack tumble!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then clarity clicked: Mani built a high latched rack for his cart!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Losing fortune clouds the mind; rising fortune widens wisdom!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பேதைப் படுக்கும் இழவூழ் அறிவகற்றும் / ஆகலூழ் உற்றக் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Adverse fate dulls sharp judgment, while good fortune expands our wit!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Unlucky winds fog the compass; good fortune clears the whole sky! 🧭✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 373,
+      "chapter_number": 38,
+      "chapter_name_tamil": "ஊழ்",
+      "chapter_name_english": "Fate",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Three Hundred Scroll Books in a Leaking Ferryboat",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even after studying shelves of subtle, scholarly books, a person's innate nature and true inner sense prevail in real-life moments.",
+      "master_script": {
+        "hook_0_to_3s": "Three hundred palm-leaf books sat in Scholar Sundar's trunk, yet one tiny drip tested them all.",
+        "story": "In an old Cauvery river town, young Scholar Sundar had memorized thick bundles of subtle treatises on currents, boatbuilding, and balance. Boarding a round woven coracle with boatman Velan, Sundar lectured proudly—until river water suddenly bubbled through a pinhole in the floor! Sundar froze, frantically reciting chapter titles aloud while waving his arms and rocking the boat. Quiet Velan didn't know a single textbook quote, yet his steady innate sense took over: he pressed beeswax and coconut fiber into the crack and paddled them safely to shore.",
+        "kural_narration": {
+          "tamil_line1": "நுண்ணிய நூல்பல கற்பினும் மற்றுந்தன்",
+          "tamil_line2": "உண்மை யறிவே மிகும்.",
+          "pronunciation_syllables": "Nun-ni-ya Nool-pa-la Kar-pi-num Mat-run-dhan | Un-mai Ya-ri-ve Mi-kum",
+          "iso_15919": "nuṇṇiya nūlpala kaṟpiṉum maṟṟuntaṉ / uṇmai yaṟivē mikum.",
+          "recitation_cadence_note": "Thoughtful, classic folktale cadence (~88 BPM). Articulate 'Nunniya · noolpala · karpinum' with crisp scholarly precision, pause gently after 'matrundhan', and let 'unmai · yarive · mikum' resonate with grounded, unmistakable certainty."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar observes that someone may read and memorize dozens of clever, detailed books—yet when a real test arrives, the natural inner character and innate sense shaped within them will still rise to the surface and lead their actions!",
+        "memorable_closing_line": "Tall stacks of books can fill the head, yet in a pinch our true inner sense takes the helm."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich South Indian folktale 2.5D illustration with warm sandalwood scroll tones, shimmering emerald river ripples, and expressive storybook character acting.",
+          "color_palette": [
+            "#1D6F72 (Cauvery River Emerald)",
+            "#D4A373 (Palm-Leaf Scroll Ochre)",
+            "#E9C46A (Beeswax Amber Glow)",
+            "#3D405B (Scholar Ink Indigo)",
+            "#F4F1DE (River Mist Ivory)"
+          ],
+          "character_design": "Scholar Sundar: young traveler in a crisp indigo-bordered angavastram hugging an oversized wooden trunk of palm-leaf manuscripts. Boatman Velan: calm, observant ferryman in a simple cotton wrap carrying a woven pouch of beeswax and coir.",
+          "motion_graphics_and_icons": "Floating speech-bubble scroll formulas tangling around flustered Sundar, contrasting with a clean golden ripple around Velan's two-second beeswax patch, opening into the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with stately harpsichord-veena plucks and gentle river lapping (96 BPM); turns comically frantic with fluttering flute runs at 0:11 when water drips in; settles into grounded mridangam and classical Tamil veena at 0:24; closes with warm folk strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Heavy wooden book-trunk thump + tiny water 'bloop!'"
+            },
+            {
+              "time": "0:07",
+              "cue": "Gentle wooden oar paddle + rustling palm-leaf bundles"
+            },
+            {
+              "time": "0:12",
+              "cue": "Tiny fountain fizz-bubble + wobbling coracle splash"
+            },
+            {
+              "time": "0:17",
+              "cue": "Snug beeswax 'squish-seal!' + calm river glide"
+            },
+            {
+              "time": "0:24",
+              "cue": "Bronze temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Coracle touching sandy riverbank + warm flute cadence"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Crisp rounded storybook font with deep indigo outline, ivory fill, and '#E9C46A' amber-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of Scholar Sundar patting a towering trunk of 300 palm-leaf manuscripts inside a round woven river coracle—while one tiny silver water drop bubbles up beside his sandal.",
+            "graphics_and_overlays": "Counter tag: '300 Subtle Books vs. 1 Tiny Leak!'",
+            "audio_and_sfx": "Stately veena pluck + comic high-pitched water 'bloop!'",
+            "on_screen_caption_en": "300 scroll books sat in Sundar's trunk—then one tiny drip appeared! 📚💧"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Out on the glistening Cauvery river, Sundar waves a treatise on hydrodynamics, lecturing proudly until the pinhole trickle wets his toe and sends him into a flustered spin.",
+            "graphics_and_overlays": "Tangled floating diagram bubbles: 'Chapter 14? Volume 9? Wait!'",
+            "audio_and_sfx": "Fluttering woodwinds + sloshing boat wobble.",
+            "on_screen_caption_en": "Sundar knew every boat manual, yet panicked when water bubbled in!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "While Sundar recites book titles into the air, calm boatman Velan kneels, presses a thumb-sized ball of golden beeswax and coir fiber cleanly into the crack, and resumes paddling.",
+            "graphics_and_overlays": "Warm amber seal-ring glowing around the patched floor: 'Sealed in 2 Seconds!'",
+            "audio_and_sfx": "Satisfying beeswax seal sound + steady rhythmic oar stroke.",
+            "on_screen_caption_en": "Calm Velan sealed the leak in two seconds with beeswax and coir!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Humbled Sundar closes his heavy trunk and nods respectfully to Velan as the river's golden reflection rises into a glowing Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Calligraphy ribbon: 'Book Learning vs. True Innate Sense (உண்மை அறிவு)'",
+            "audio_and_sfx": "Gentle river breeze blending into serene bamboo flute.",
+            "on_screen_caption_en": "Beyond piles of books, our true innate sense leads in a pinch!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden palm-leaf scroll unfurls above the tranquil emerald river. Each Tamil seer illuminates in 4+3 meter with a drifting golden oil-lamp karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden seer highlight + transliteration guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நுண்ணிய நூல்பல கற்பினும் மற்றுந்தன் / உண்மை யறிவே மிகும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook cutaway: towers of intricate scroll books stack high around a silhouette, yet a steady inner compass glowing at the heart steers the hands when real action begins.",
+            "graphics_and_overlays": "Visual equation: 'Many Subtle Books (நுண்ணிய நூல்பல) + Real Moment ➔ True Inner Sense Prevails!'",
+            "audio_and_sfx": "Warm orchestral strings and gentle santoor chimes.",
+            "on_screen_caption_en": "Even after studying many subtle books, one's true inner nature prevails!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "On the riverbank, Velan hands Sundar a tiny ball of beeswax to tuck beside his 300 books, framing the wooden trunk cleanly to loop back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #373 · Chapter 38: Fate (ஊழ்)' + golden oar icon.",
+            "audio_and_sfx": "Warm folk flute finish + crisp chime.",
+            "on_screen_caption_en": "Books can fill the head, yet in a pinch true inner sense takes the helm! 🛶"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 373,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "காவிரி ஆற்றுப் பரிசலில் ஏட்டுக் கல்வி கற்ற இளைஞர் சுந்தரமும் இயல்பான நுண்ணுணர்வு கொண்ட பரிசல்காரர் வேலனும் சந்திக்கும் நாட்டுப்புறக் கதை வழியே, 'நுண்ணிய நூல்பல கற்பினும் தன் உண்மை அறிவே மிகும்' என்ற குறளின் பொருளை எளிமையாக்குகிறது.",
+          "hook_0_to_3s": "புலவர் சுந்தரத்தின் பெட்டியில் முந்நூறு ஓலைச்சுவடிகள் இருந்தன; ஆனால் ஒரே ஒரு நீர்த்துளி எல்லாவற்றையும் சோதித்தது!",
+          "story": "காவிரிக் கரை ஊரில் இளம் புலவர் சுந்தரம் நீரோட்டம், படகுக் கலை பற்றிய நுட்பமான நூல்களை எல்லாம் மனப்பாடம் செய்திருந்தார். பரிசல்காரர் வேலனின் வட்டப் பரிசலில் ஏறிய சுந்தரம் பெருமையாகப் பேசிக்கொண்டே வந்தார். திடீரெனப் பரிசலின் அடியில் சிறிய துளை வழியே நீர் கசிந்தது! சுந்தரம் பதற்றத்தில் கைகளை ஆட்டிப் பரிசலை ஆடியபடி பாடத் தலைப்புகளை ஒப்பிக்கத் தொடங்கினார். ஆனால் நூல் மேற்கோள் அறியாத வேலனோ தன் இயல்பான நிதான அறிவால் தேன்மெழுகையும் தேங்காய் நாரையும் வைத்துத் துளையை இரண்டே நொடியில் அடைத்துக் கரை சேர்த்தார்!",
+          "kural_recitation": {
+            "tamil_text": "நுண்ணிய நூல்பல கற்பினும் மற்றுந்தன்\nஉண்மை யறிவே மிகும்.",
+            "native_pronunciation_guide": "நுண்-ணிய · நூல்-பல · கற்-பினும் · மற்-றுந்-தன் | உண்-மை · யறி-வே · மிகும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவர் எவ்வளவுதான் நுட்பமான கருத்துகளைக் கொண்ட பல நூல்களைக் கற்றிருந்தாலும், தக்க தருணம் வரும்போது ஊழினால் அமைந்த அவருடைய இயல்பான உண்மை அறிவே மேலோங்கி நிற்கும் என்று திருவள்ளுவர் விளக்குகிறார்!",
+          "closing_line": "நூல் மூட்டைகள் தலையை நிரப்பலாம்; ஆனால் நெருக்கடியான நேரத்தில் இயல்பான உள்ளறிவே கரை சேர்க்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "முந்நூறு சுவடிகள் இருந்தன; ஒரே ஒரு நீர்த்துளி சோதித்தது! 📚💧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "படகு நூல்கள் கற்ற சுந்தரம் நீர் கசிந்ததும் பதறிப்போனார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வேலனோ தேன்மெழுகால் இரண்டே நொடியில் துளையை அடைத்தார்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பல நூல்கள் கற்றாலும் நெருக்கடியில் இயல்பான அறிவே முந்தும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நுண்ணிய நூல்பல கற்பினும் மற்றுந்தன் / உண்மை யறிவே மிகும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நுட்பமான நூல் பல கற்றாலும் தன் இயல்பான உண்மை அறிவே மிகும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "ஏட்டுக் கல்வியை விட இயல்பான உள்ளறிவே செயலில் வழிநடத்தும்! 🛶"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 373,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts the traditional Tamil river-ferryman folktale motif (coracle on the Cauvery) to vividly show Thiruvalluvar's distinction between memorized subtle treatises ('Nunniya Noolpala') and innate, fate-rooted practical nature ('Unmai Arivu').",
+          "hook_0_to_3s": "Three hundred palm-leaf books sat in Scholar Sundar's trunk, yet one tiny drip tested them all.",
+          "story": "In an old Cauvery river town, young Scholar Sundar had memorized thick bundles of subtle treatises on currents, boatbuilding, and balance. Boarding a round woven coracle with boatman Velan, Sundar lectured proudly—until river water suddenly bubbled through a pinhole in the floor! Sundar froze, frantically reciting chapter titles aloud while waving his arms and rocking the boat. Quiet Velan didn't know a single textbook quote, yet his steady innate sense took over: he pressed beeswax and coconut fiber into the crack and paddled them safely to shore.",
+          "kural_recitation": {
+            "tamil_text": "நுண்ணிய நூல்பல கற்பினும் மற்றுந்தன்\nஉண்மை யறிவே மிகும்.",
+            "native_pronunciation_guide": "NOON-ni-ya NOOL-puh-la KAR-pi-num MAT-run-dhan / OON-mai YUH-ri-vay MEE-gum"
+          },
+          "meaning": "Thiruvalluvar observes that someone may read and memorize dozens of clever, detailed books—yet when a real test arrives, the natural inner character and innate sense shaped within them will still rise to the surface and lead their actions!",
+          "closing_line": "Tall stacks of books can fill the head, yet in a pinch our true inner sense takes the helm.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "300 scroll books sat in Sundar's trunk—then one tiny drip appeared! 📚💧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Sundar knew every boat manual, yet panicked when water bubbled in!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Calm Velan sealed the leak in two seconds with beeswax and coir!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Beyond piles of books, our true innate sense leads in a pinch!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நுண்ணிய நூல்பல கற்பினும் மற்றுந்தன் / உண்மை யறிவே மிகும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even after studying many subtle books, one's true inner nature prevails!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Books can fill the head, yet in a pinch true inner sense takes the helm! 🛶"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 374,
+      "chapter_number": 38,
+      "chapter_name_tamil": "ஊழ்",
+      "chapter_name_english": "Fate",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Two Windows Glowing Across One Quiet Lane",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Two distinct currents shape human fortune in this world: possessing great material wealth is one thing, and possessing crystal-clear wisdom is quite another.",
+      "master_script": {
+        "hook_0_to_3s": "Across one narrow cobblestone lane stood a gilded mansion and a tiny lamp-lit bookshop porch.",
+        "story": "Carrying her stitched school notebook home at dusk, eleven-year-old Meena paused in the quiet lane between two open windows. Behind tall brass gates on her left, a rich merchant surrounded by silver chests argued loudly over a scratch on a platter, missing the cool evening breeze completely. Directly opposite on a simple lime-washed stoop, elderly astronomer Teacher Selvam owned only two clay lamps and a worn brass star-ring, yet mapped constellations for neighborhood kids with radiant, crystal-clear calm. Watching both windows glow, Meena saw how differently fortune deals out gold and clear wisdom.",
+        "kural_narration": {
+          "tamil_line1": "இருவேறு உலகத்து இயற்கை திருவேறு",
+          "tamil_line2": "தெள்ளிய ராதலும் வேறு.",
+          "pronunciation_syllables": "I-ru-ve-ru U-la-kath-thu I-yar-kai Thi-ru-ve-ru | Thel-li-ya Raa-dha-lum Ve-ru",
+          "iso_15919": "iruvēṟu ulakattu iyaṟkai tiruvēṟu / teḷḷiya rātalum vēṟu.",
+          "recitation_cadence_note": "Reflective, balanced, musical cadence (~88 BPM). Highlight the recurring symmetry of 'veru' ('Iruveru · ulakaththu · iyarkai · thiruveru'), pause gently, and let 'Thelliya · raadhalum · veru' ring with serene clarity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar points out a timeless truth we can spot all around the world: nature runs along two very different tracks! Gathering heaps of wealth belongs to one kind of fortune, while growing clear-minded and deeply wise belongs to an altogether different gift!",
+        "memorable_closing_line": "Pockets full of gold and a mind full of clear light travel on two completely different roads."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Poetic twilight 2.5D slice-of-life animation contrasting warm clay-lamp starlight indigo against ornate, cluttered brass-gold mansion interiors across a cobblestone street.",
+          "color_palette": [
+            "#1D3557 (Twilight Starlight Indigo)",
+            "#FFB703 (Gilded Brass Gold)",
+            "#8ECAE6 (Clear Wisdom Sky-Blue)",
+            "#E07A5F (Clay Oil-Lamp Terracotta)",
+            "#F8F9FA (Lime-Washed Porch White)"
+          ],
+          "character_design": "Meena (age 11): observant girl in a neat maroon school pinafore hugging a cloth-bound notebook with a quiet, thoughtful expression. Left window: flustered merchant surrounded by ornate brass trunks. Right stoop: serene Teacher Selvam pointing a simple brass star-ring toward evening stars.",
+          "motion_graphics_and_icons": "Split-screen window glow comparing tangled golden coin-stacks on the left with luminous constellation lines on the right, merging gently into a golden Olai Chuvadi scroll in the night sky."
+        },
+        "audio_direction": {
+          "bgm": "Opens with soft evening santoor and twilight cricket ambience (86 BPM); adds cluttered metallic clinks faintly on the left channel at 0:06 before opening into airy, crystalline flute and harp notes at 0:12; classical Tamil veena at 0:24; peaceful nocturnal strings finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft footsteps on cobblestones + gentle evening cricket chirp"
+            },
+            {
+              "time": "0:06",
+              "cue": "Clattering silver tray + fussy grumble from mansion window"
+            },
+            {
+              "time": "0:12",
+              "cue": "Flickering clay oil-lamp warmth + delicate star-chime twinkle"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft evening breeze rustling notebook pages"
+            },
+            {
+              "time": "0:24",
+              "cue": "Pure bronze bell + golden palm-leaf scroll unfurl under starlight"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crystalline harp harmonic + gentle twilight chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded font with deep twilight-indigo outline, soft white fill, and '#8ECAE6' / '#FFB703' dual-tone karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Wide symmetrical dusk shot down a cobblestone lane as 11-year-old Meena pauses between a towering gilded mansion on the left and a tiny clay-lamp bookshop stoop on the right.",
+            "graphics_and_overlays": "Subtle glowing labels above each roof: 'Chests of Gold' vs. 'Lamps of Wisdom'.",
+            "audio_and_sfx": "Soft santoor arpeggio + footsteps on evening stones.",
+            "on_screen_caption_en": "Across one narrow lane stood a gilded mansion and a tiny bookshop porch. 🌆"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Meena glances left through ornate iron bars: a wealthy merchant surrounded by towering silver chests frowns and fusses over a tiny scuff on a golden tray.",
+            "graphics_and_overlays": "Cluttered coin-icons swirling around a knotted frown cloud.",
+            "audio_and_sfx": "Faint metallic tray clatter + restless pizzicato notes.",
+            "on_screen_caption_en": "Inside the mansion, a rich merchant fretted beside chests of silver."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Meena turns right toward the modest stoop: by a single clay lamp, elderly Teacher Selvam holds a simple brass star-ring, tracing bright constellations for three attentive neighborhood children.",
+            "graphics_and_overlays": "Delicate sky-blue constellation lines twinkling cleanly above the porch.",
+            "audio_and_sfx": "Airy bamboo flute + crystalline star-chime.",
+            "on_screen_caption_en": "Across the lane, a humble teacher shared crystal-clear starlight wisdom!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Meena looks thoughtfully from the golden gate to the starlit porch as two distinct ribbons—one amber-gold, one sky-blue—rise without mixing and frame the golden scroll.",
+            "graphics_and_overlays": "Two parallel light trails: 'திரு (Wealth) ≠ தெள்ளியராதல் (Clear Wisdom)'.",
+            "audio_and_sfx": "Peaceful santoor chord swelling into a temple bell chime.",
+            "on_screen_caption_en": "Fortune sends wealth down one path and clear wisdom down another!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi palm-leaf scroll unfurls against the indigo evening sky above the two rooftops. Each Tamil seer glows in 4+3 meter with a guiding starlight marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + synchronized starlight syllable highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft tampura drone accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இருவேறு உலகத்து இயற்கை திருவேறு / தெள்ளிய ராதலும் வேறு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle storybook balance scale: instead of weighing against each other, the two pans lift into two separate roads—one lined with treasure chests, the other lit by clear lanterns of insight.",
+            "graphics_and_overlays": "Clear diagram: 'Two Natures of the World: Having Riches (திரு) | Being Wise (தெள்ளியர்)'.",
+            "audio_and_sfx": "Warm nocturnal strings and gentle harp glissando.",
+            "on_screen_caption_en": "Two distinct paths run through life: gaining riches and gaining wisdom!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Meena sits happily on the bookshop step sketching stars in her notebook as evening lamps flicker down the cobblestone lane, matching Scene 1's symmetrical dusk framing.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #374 · Chapter 38: Fate (ஊழ்)' + twin starlight badge.",
+            "audio_and_sfx": "Serene flute-and-harp cadence + soft twilight chime.",
+            "on_screen_caption_en": "Pockets of gold and a mind of clear light travel on two different roads! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 374,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அந்தி வேளையில் ஒரே தெருவின் இரு பக்கங்களில் இருக்கும் செல்வந்தர் மாளிகையையும் எளிய வானியல் ஆசிரியர் திண்ணையையும் பதினொரு வயது மீனா கவனிக்கும் அமைதியான காட்சி வழியே, 'திரு வேறு தெள்ளியராதலும் வேறு' என்ற உலக இயல்பை விளக்குகிறது.",
+          "hook_0_to_3s": "ஒரே குறுகலான கல் தெருவின் இரு பக்கமும்—தங்க மாளிகை ஒன்றும் அகல்விளக்குத் திண்ணை ஒன்றும் எதிர் எதிரே நின்றன.",
+          "story": "மாலை நேரத்தில் தைத்த நோட்டுப்புத்தகத்தோடு வீடு திரும்பிய பதினொரு வயது மீனா தெருவின் நடுவே சற்று நின்றாள். இடது பக்கம் உயர்ந்த பித்தளைக் கதவுக்குள் வெள்ளிப் பெட்டிகளுக்கு நடுவே ஒரு செல்வந்தர் தட்டில் விழுந்த சிறிய கீறலுக்காகக் கோபமாகக் கத்திக்கொண்டிருந்தார். நேர் எதிரே சுண்ணாம்பு அடித்த சிறிய திண்ணையில் இரண்டு அகல்விளக்கும் பழைய வான்வளையமும் மட்டுமே வைத்திருந்த ஆசிரியர் செல்வம், தெருக் குழந்தைகளுக்கு விண்மீன்களைத் தெளிந்த அமைதியோடு விளக்கிக்கொண்டிருந்தார். இரு சாளர ஒளியையும் பார்த்த மீனாவுக்குச் செல்வமும் தெளிந்த அறிவும் வெவ்வேறு பாதைகள் என்பது புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "இருவேறு உலகத்து இயற்கை திருவேறு\nதெள்ளிய ராதலும் வேறு.",
+            "native_pronunciation_guide": "இரு-வேறு · உல-கத்து · இயற்-கை · திரு-வேறு | தெள்-ளிய · ராத-லும் · வேறு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஊழின் காரணமாக இந்த உலகத்தின் இயற்கை இரு வேறு வகைப்படும் என்று திருவள்ளுவர் காட்டுகிறார்: நிறையச் செல்வம் உடையவராக இருப்பது ஒரு தனி வழி; தெளிந்த பேரறிவு உடையவராகத் திகழ்வது முற்றிலும் வேறொரு தனிச் சிறப்பு!",
+          "closing_line": "பெட்டி நிறையப் பொன்னும் உள்ளம் நிறையத் தெளிந்த அறிவும் முற்றிலும் வெவ்வேறு பாதைகளில் பயணிக்கின்றன.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரே தெருவில் தங்க மாளிகையும் சிறிய அகல்விளக்குத் திண்ணையும்! 🌆"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மாளிகைக்குள் வெள்ளிப் பெட்டிகள் நடுவே செல்வந்தர் சண்டையிட்டார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "எதிர் திண்ணையில் எளிய ஆசிரியர் விண்மீன் அறிவைத் தெளிவாகப் பகிர்ந்தார்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "செல்வம் சேரும் வழியும் தெளிந்த அறிவின் வழியும் வேறு வேறு!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இருவேறு உலகத்து இயற்கை திருவேறு / தெள்ளிய ராதலும் வேறு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உலக இயற்கை இருவகை: செல்வம் வேறு, தெளிந்த அறிவுடையராதலும் வேறு!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நிறைந்த செல்வமும் தெளிந்த உள்ளமும் வெவ்வேறு பாதைகள்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 374,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's famous observation ('Thiru veru, thelliya raadhalum veru' — wealth is one thing, clear wisdom is quite another) through a quiet evening walk past two contrasting windows on a South Indian lane.",
+          "hook_0_to_3s": "Across one narrow cobblestone lane stood a gilded mansion and a tiny lamp-lit bookshop porch.",
+          "story": "Carrying her stitched school notebook home at dusk, eleven-year-old Meena paused in the quiet lane between two open windows. Behind tall brass gates on her left, a rich merchant surrounded by silver chests argued loudly over a scratch on a platter, missing the cool evening breeze completely. Directly opposite on a simple lime-washed stoop, elderly astronomer Teacher Selvam owned only two clay lamps and a worn brass star-ring, yet mapped constellations for neighborhood kids with radiant, crystal-clear calm. Watching both windows glow, Meena saw how differently fortune deals out gold and clear wisdom.",
+          "kural_recitation": {
+            "tamil_text": "இருவேறு உலகத்து இயற்கை திருவேறு\nதெள்ளிய ராதலும் வேறு.",
+            "native_pronunciation_guide": "EE-ru-vay-ru OO-la-gath-thu EE-yar-kai THEE-ru-vay-ru / THEL-li-ya RAA-dha-lum VAY-ru"
+          },
+          "meaning": "Thiruvalluvar points out a timeless truth we can spot all around the world: nature runs along two very different tracks! Gathering heaps of wealth belongs to one kind of fortune, while growing clear-minded and deeply wise belongs to an altogether different gift!",
+          "closing_line": "Pockets full of gold and a mind full of clear light travel on two completely different roads.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Across one narrow lane stood a gilded mansion and a tiny bookshop porch. 🌆"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Inside the mansion, a rich merchant fretted beside chests of silver."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Across the lane, a humble teacher shared crystal-clear starlight wisdom!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Fortune sends wealth down one path and clear wisdom down another!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இருவேறு உலகத்து இயற்கை திருவேறு / தெள்ளிய ராதலும் வேறு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Two distinct paths run through life: gaining riches and gaining wisdom!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Pockets of gold and a mind of clear light travel on two different roads! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 375,
+      "chapter_number": 38,
+      "chapter_name_tamil": "ஊழ்",
+      "chapter_name_english": "Fate",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "How a Snapped Signboard Saved the Twins' Fair Stall!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "In our efforts toward prosperity, shifts of fortune can turn every seeming advantage into a setback and transform unexpected setbacks into blessings.",
+      "master_script": {
+        "hook_0_to_3s": "How could a snapped wooden signboard turn a losing stall into the hit of the fair?",
+        "story": "Twelve-year-old twins Kavin and Nila claimed the sunniest front corner of the village fair for their lemon-sherbet table. Within twenty minutes, their 'perfect' spot turned sour: blazing sun melted their ice blocks, and a passing bullock wheel snapped their painted signboard clean in two! 'Our lucky corner ruined everything!' groaned Kavin. 'Quit sulking and help me move to that shady back gate!' shot back Nila, propping the broken half-board like a pointy arrow. Five minutes later, drumbeats echoed as the festival parade rerouted straight through that quiet back gate, bringing every thirsty drummer right to their cool table!",
+        "kural_narration": {
+          "tamil_line1": "நல்லவை எல்லாஅந் தீயவாம் தீயவும்",
+          "tamil_line2": "நல்லவாம் செல்வம் செயற்கு.",
+          "pronunciation_syllables": "Nal-la-vai El-laa-an Thee-ya-vaam Thee-ya-vum | Nal-la-vaam Sel-vam Se-yar-ku",
+          "iso_15919": "nallavai ellāan tīyavām tīyavum / nallavām celvam ceyaṟku.",
+          "recitation_cadence_note": "Dynamic, turning-tide cadence (~90 BPM). Sustain the classical vowel elongation (alapedai) gracefully on 'ellaa-an', contrast 'nallavai... theeyavaam' with 'theeyavum | nallavaam', and close firmly on 'selvam seyarku'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar describes the surprising twists of fortune when people work toward success: when the tide turns against us, even ideal plans and advantages can go wrong; yet when good fortune smiles, even frustrating setbacks flip right around into lucky breakthroughs!",
+        "memorable_closing_line": "When the tide turns, smooth plans can stumble and sudden setbacks can open the luckiest door."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 3D festival-fair storybook animation with colorful buntings, sparkling citrus-yellow pitchers, dappled tamarind shade, and lively twin banter expressions.",
+          "color_palette": [
+            "#FFD166 (Zesty Lemon Sherbet Yellow)",
+            "#06D6A0 (Cool Tamarind Shade Mint)",
+            "#EF476F (Festival Bunting Coral)",
+            "#118AB2 (Chilled Ice-Pitcher Blue)",
+            "#FFFDF7 (Fairground Tent Canvas)"
+          ],
+          "character_design": "Kavin and Nila (age 12 twins): Kavin in a coral cotton vest throwing his hands up dramatically over a dripping ice bucket; Nila in a mint-green tunic cleverly nailing a jagged half-signboard into an arrow pointer under a leafy tamarind tree.",
+          "motion_graphics_and_icons": "Flipping 'PLUS -> MINUS' and 'MINUS -> PLUS' reversible wooden tokens spinning in the air as the broken sign becomes a parade-pointing arrow, opening into a radiant Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with festive fairground folk guitar and light dholak (108 BPM); dips into a comical drooping trombone slide at 0:08 as ice melts; bounces back at 0:14 with upbeat festival drums; transitions to classical Tamil veena and flute at 0:24; ends on a celebratory fairground flourish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp wood 'crack!' + curious marimba flourish"
+            },
+            {
+              "time": "0:07",
+              "cue": "Sizzling noon heat shimmer + melting ice drip + cart wheel rattle"
+            },
+            {
+              "time": "0:13",
+              "cue": "Table slide into cool leafy breeze + tap-tap hammering arrow sign"
+            },
+            {
+              "time": "0:18",
+              "cue": "Joyful festival parai/dholak drum march + clinking lemon glasses"
+            },
+            {
+              "time": "0:24",
+              "cue": "Bright temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Twin high-five slap + sparkling citrus fizz chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded festival font with deep ocean-blue outline, crisp white fill, and '#FFD166' / '#06D6A0' karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "12-year-old Nila holds up a jagged, snapped wooden signboard shaped accidentally like a giant arrow while twin brother Kavin stares at their empty lemon-sherbet stall.",
+            "graphics_and_overlays": "Pop-up puzzle badge: 'BROKEN SIGN = BIGGEST WIN?!'",
+            "audio_and_sfx": "Snappy wood crack + curious marimba riff.",
+            "on_screen_caption_en": "How could a snapped signboard make a losing stall the hit of the fair? 🍋🎪"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "At the sunny front corner, blazing rays melt the twins' ice block into a puddle while a passing cart wheel clips and snaps their freshly painted wooden sign.",
+            "graphics_and_overlays": "Flipping badge changing from 'Prime Spot (+)' to 'Melted & Broken (-)!'",
+            "audio_and_sfx": "Heat-shimmer sizzle + drooping trombone slide.",
+            "on_screen_caption_en": "Their 'perfect' sunny corner melted the ice and cost them their sign!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Bantering lively, Nila tugs Kavin to drag their table under a shady tamarind tree by the quiet back gate and props the jagged half-board as a funny arrow—just as the rerouted parade marches right in!",
+            "graphics_and_overlays": "Flipping badge spinning from 'Setback (-)' to 'Lucky Breakthrough (+)!'",
+            "audio_and_sfx": "Festive drum march arriving + cheerful clinking sherbet cups.",
+            "on_screen_caption_en": "Forced to the shady back gate, they met the rerouted parade head-on!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin and Nila trade grins while pouring frosty lemon sherbet; a golden citrus sparkle spirals upward into the glowing Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Spinning reversible coin icon: 'Good Turns Hard · Hard Turns Good!'",
+            "audio_and_sfx": "Refreshing pour fizz + warm bamboo flute transition.",
+            "on_screen_caption_en": "With shifting fortune, advantages can falter and setbacks turn lucky!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden palm-leaf scroll unfurls beneath fluttering festival buntings in the tamarind shade. Each Tamil seer glows in 4+3 meter with a bouncing golden coin marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + syllable karaoke highlight (honoring 'எல்லாஅந்') + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நல்லவை எல்லாஅந் தீயவாம் தீயவும் / நல்லவாம் செல்வம் செயற்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful animated tide-wheel: under an opposing tide, green checkmarks tumble into red X's; under a favorable tide, red X's flip into glowing golden stars leading to a thriving treasure chest.",
+            "graphics_and_overlays": "Diagram: 'Opposing Tide: Good ➔ Bad | Favorable Tide: Bad ➔ Good (செல்வம் செயற்கு)'.",
+            "audio_and_sfx": "Uplifting strings and rhythmic santoor chimes.",
+            "on_screen_caption_en": "By the turn of fortune, good plans can sour and setbacks can turn to gold!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Kavin and Nila high-five beside their famous arrow-shaped half-signboard under the tamarind tree, holding the jagged board up cleanly to loop back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #375 · Chapter 38: Fate (ஊழ்)' + citrus star burst.",
+            "audio_and_sfx": "Crisp twin high-five + joyful festival finale chord.",
+            "on_screen_caption_en": "Smooth plans can stumble, and sudden setbacks can open the luckiest door! 🚪✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 375,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திருவிழாச் சந்தையில் எலுமிச்சை சர்பத் கடை போட்ட இரட்டையர் கவின் மற்றும் நிலாவின் கலகலப்பான உரையாடல் வழியே, ஊழின் திருப்பத்தால் நல்லவை தீயதாகவும் தீயவை நல்லதாகவும் மாறும் என்ற வள்ளுவரின் கருத்தை உணர்த்துகிறது.",
+          "hook_0_to_3s": "பாதி உடைந்த மரப் பலகை எப்படித் தோற்றுக்கொண்டிருந்த கடையைத் திருவிழாவின் வெற்றிக் கடையாக மாற்றியது?",
+          "story": "பன்னிரண்டு வயது இரட்டையர்களான கவினும் நிலாவும் திருவிழாவின் முகப்பில் வெயில் படும் இடத்தில் எலுமிச்சை சர்பத் கடை போட்டார்கள். இருபதே நிமிடத்தில் அந்தச் சிறந்த இடம் சிக்கலானது: கடும் வெயிலில் பனிக்கட்டி கரைந்தது; போன மாட்டுவண்டி சக்கரம் பட்டுப் பெயர்ப்பலகை இரண்டாக உடைந்தது! 'நல்ல இடம்னு பார்த்தது எல்லாமே போச்சே!' என்று கவின் அலுத்துக்கொண்டான். 'புலம்பாமல் புளியமர நிழல் பின்வாசலுக்கு மேசையைத் தூக்கு!' என்ற நிலா, உடைந்த பலகையை அம்புக்குறி போல நிறுத்தினாள். ஐந்தே நிமிடத்தில் ஊர்வலம் பாதை மாறி அந்தப் பின்வாசல் வழியே வர, தாகத்தோடு வந்த மேளக்காரர்கள் அனைவரும் அவர்கள் கடைக்கே திரண்டார்கள்!",
+          "kural_recitation": {
+            "tamil_text": "நல்லவை எல்லாஅந் தீயவாம் தீயவும்\nநல்லவாம் செல்வம் செயற்கு.",
+            "native_pronunciation_guide": "நல்-லவை · எல்-லா-அந் · தீய-வாம் · தீய-வும் | நல்-லவாம் · செல்-வம் · செயற்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் முயற்சி செய்து முன்னேற முயலும்போது ஊழின் வலிமையால் சில சமயம் சாதகமான நல்ல சூழல்கள் எல்லாம் பாதகமாக மாறிவிடுவதும் உண்டு; நல்விதி திரும்பும்போது பாதகமாகத் தோன்றிய தடைகளே நன்மையாக மாறி வெற்றியைத் தருவதும் உண்டு என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "காலத்தின் திருப்பத்தால் சாதகங்கள் தடுமாறலாம்; எதிர்பாராத தடைகளே அதிர்ஷ்டக் கதவைத் திறக்கவும் செய்யலாம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "உடைந்த பலகை எப்படிக் கடையை வெற்றிக் கடையாக மாற்றியது? 🍋🎪"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "முகப்பு இடத்தில் பனிக்கட்டி கரைந்து பெயர்ப்பலகையும் உடைந்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "புளியமரப் பின்வாசலுக்கு மாறியதும் ஊர்வலமே அங்கே வந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஊழின் திருப்பத்தால் தடையும் நல்வாய்ப்பாக மாறும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நல்லவை எல்லாஅந் தீயவாம் தீயவும் / நல்லவாம் செல்வம் செயற்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "முயற்சியில் ஊழ்வகையால் நல்லவை தீயவும், தீயவை நல்லவும் ஆகும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "எதிர்பாராத தடைகளே புதிய வெற்றிக் கதவைத் திறக்கலாம்! 🚪✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 375,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's insight on how fortune flips favorable and unfavorable circumstances ('Nallavai ellaaan theeyavaam, theeyavum nallavaam') to life through upbeat twin banter at a village lemon-sherbet stall.",
+          "hook_0_to_3s": "How could a snapped wooden signboard turn a losing stall into the hit of the fair?",
+          "story": "Twelve-year-old twins Kavin and Nila claimed the sunniest front corner of the village fair for their lemon-sherbet table. Within twenty minutes, their 'perfect' spot turned sour: blazing sun melted their ice blocks, and a passing bullock wheel snapped their painted signboard clean in two! 'Our lucky corner ruined everything!' groaned Kavin. 'Quit sulking and help me move to that shady back gate!' shot back Nila, propping the broken half-board like a pointy arrow. Five minutes later, drumbeats echoed as the festival parade rerouted straight through that quiet back gate, bringing every thirsty drummer right to their cool table!",
+          "kural_recitation": {
+            "tamil_text": "நல்லவை எல்லாஅந் தீயவாம் தீயவும்\nநல்லவாம் செல்வம் செயற்கு.",
+            "native_pronunciation_guide": "NAL-la-vai EL-laa-un THEE-ya-vaam THEE-ya-vum / NAL-la-vaam SEL-vam SEH-yar-ku"
+          },
+          "meaning": "Thiruvalluvar describes the surprising twists of fortune when people work toward success: when the tide turns against us, even ideal plans and advantages can go wrong; yet when good fortune smiles, even frustrating setbacks flip right around into lucky breakthroughs!",
+          "closing_line": "When the tide turns, smooth plans can stumble and sudden setbacks can open the luckiest door.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How could a snapped signboard make a losing stall the hit of the fair? 🍋🎪"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Their 'perfect' sunny corner melted the ice and cost them their sign!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Forced to the shady back gate, they met the rerouted parade head-on!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "With shifting fortune, advantages can falter and setbacks turn lucky!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நல்லவை எல்லாஅந் தீயவாம் தீயவும் / நல்லவாம் செல்வம் செயற்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "By the turn of fortune, good plans can sour and setbacks can turn to gold!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Smooth plans can stumble, and sudden setbacks can open the luckiest door! 🚪✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 376,
+      "chapter_number": 38,
+      "chapter_name_tamil": "ஊழ்",
+      "chapter_name_english": "Fate",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Squirrel's Slippery Marble and the Mango Seed",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Things that are not meant to be ours slip away no matter how anxiously we guard them, while the gifts truly meant for our path stay and flourish even without anxious clinging.",
+      "master_script": {
+        "hook_0_to_3s": "Plink-plonk-splash! For the third time before breakfast, Muthu the squirrel's shiny glass marble bounced straight out of his tree hollow.",
+        "story": "High in a riverside mango tree, Muthu the striped palm squirrel found a lost blue marble and stuffed dry moss all around it so nobody could ever take it. Meanwhile, after nibbling a ripe mango, he carelessly flicked the wet seed over his shoulder into the mud below. That afternoon, a breeze shook the branch, the round marble popped right through a knot-hole into a passing fisherman's basket, and off it floated! Months rolled by, and right beneath Muthu's branch, that tossed-aside seed grew into a sturdy young mango sapling heavy with golden fruit just for his nest. Neelam the kingfisher chuckled from a reed: the shiny toy was never his to keep, while his real treasure stayed right under his paws!",
+        "kural_narration": {
+          "tamil_line1": "பரியினும் ஆகாவாம் பாலல்ல உய்த்துச்",
+          "tamil_line2": "சொரியினும் போகா தம.",
+          "pronunciation_syllables": "Pa-ri-yi-num Aa-kaa-vaam Paa-lal-la Uyth-thuch | Cho-ri-yi-num Po-kaa Tha-ma",
+          "iso_15919": "pariyiṉum ākāvām pālalla uyttuc / coriyiṉum pōkā tama.",
+          "recitation_cadence_note": "Warm, rhythmic storytelling cadence (~88 BPM). Articulate the first four seers ('Pariyinum · aakaavaam · paalalla · uyththuch') with crisp clarity, pause briefly after 'uyththuch', and land gently yet firmly on 'choriyinum · pokaa · thama' to highlight calm assurance."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that what does not belong to our destiny will not stay with us even if we guard it with endless worry. At the same time, the blessings truly meant for us will never desert us, even if they seem tossed out into the open.",
+        "memorable_closing_line": "What isn't meant for your branch will roll away, and what is truly yours will take root and stay."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm 2.5D illustrated nature-fable animation with dappled riverside sunlight, textured bark, translucent river ripples, and glowing golden mango leaves.",
+          "color_palette": [
+            "#2A9D8F (Riverbank Kingfisher Teal)",
+            "#E9C46A (Ripe Mango Gold)",
+            "#8D5B4C (Banyan & Mango Bark Brown)",
+            "#48CAE4 (Glass Marble Sky Blue)",
+            "#F4F1DE (Sunlit Reed Cream)"
+          ],
+          "character_design": "Muthu: lively South Indian three-striped palm squirrel (anil) with tufted ears, expressive dark eyes, and fluffy tail. Neelam: sleek turquoise-and-chestnut white-throated kingfisher perched calmly on a bamboo reed.",
+          "motion_graphics_and_icons": "Playful dotted bounce-trail following the runaway blue marble, time-lapse golden sprout swirl around the mango sapling, and a radiant Olai Chuvadi palm-leaf scroll floating over the gentle river."
+        },
+        "audio_direction": {
+          "bgm": "Playful plucked mandolin and woodblock percussion (102 BPM) during Muthu's frantic marble-guarding; shifts to gentle river harp and bamboo flute as the mango sapling grows; serene veena for Kural recitation at 0:24; sunny folk ensemble finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Hollow-wood 'plink-plonk!' followed by a tiny water splash"
+            },
+            {
+              "time": "0:05",
+              "cue": "Rustling dry moss + rapid squirrel chatter"
+            },
+            {
+              "time": "0:13",
+              "cue": "Breeze whoosh + marble popping neatly into a woven reed basket floating downstream"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm botanical chime as green leaves unfurl on the young mango tree"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful kingfisher trill + bright acoustic strum"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Rounded bold storybook font with deep bark-brown outline, cream-white fill, and '#E9C46A' mango-gold active word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of Muthu the striped squirrel diving paws-first as a glossy blue glass marble bounces 'plink-plonk' down gnarled mango branches toward the sparkling creek.",
+            "graphics_and_overlays": "Curved dotted bounce-arc with playful text tag: 'SLIPPERY TREASURE!'",
+            "audio_and_sfx": "Crisp woodblock 'plink-plonk!' + comedic slide whistle.",
+            "on_screen_caption_en": "Plink-plonk! Muthu's shiny marble bounced away AGAIN! 🐿️🔵"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Muthu packs cushions of moss tightly around the recaptured marble inside his tree hollow, then casually tosses a sticky mango seed over his shoulder onto the riverbank soil.",
+            "graphics_and_overlays": "Split mini-labels: 'Guarded Tight!' on the marble vs. 'Tossed Aside!' on the seed.",
+            "audio_and_sfx": "Busy moss-stuffing foley + soft 'plop' of the mango pit landing in mud.",
+            "on_screen_caption_en": "He guarded the glass marble tight, and tossed a mango seed aside."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A gust rocks the branch; the smooth marble slips out a back knot-hole right into a passing boatman's basket! Time-lapse sunbeams sweep across the bank as the forgotten seed sprouts into a fruity young mango tree.",
+            "graphics_and_overlays": "Swirling sun-and-rain seasonal icons speeding up the sapling's growth.",
+            "audio_and_sfx": "Gentle wind gust + sparkling growth harp glissando.",
+            "on_screen_caption_en": "The marble rolled away, while the tossed seed grew into a mango tree!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Muthu munches a sweet golden mango beside Neelam the kingfisher, relaxing his shoulders as golden leaves swirl upward into the glowing palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing leaf-ribbon transition into the golden Olai Chuvadi.",
+            "audio_and_sfx": "Friendly kingfisher chirp + warm bamboo flute phrase.",
+            "on_screen_caption_en": "His real gift stayed right under his branch all along! 🥭"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi unfurls above the sunlit mango riverbend. Each Tamil seer lights up in 4+3 rhythm as a glowing mango-leaf pointer glides across the couplet.",
+            "graphics_and_overlays": "Canonical Tamil text on scroll + bouncing golden leaf karaoke marker + phonetic syllables below.",
+            "audio_and_sfx": "Classical veena and soft mridangam pulse supporting clear Kural recitation.",
+            "on_screen_caption_en": "பரியினும் ஆகாவாம் பாலல்ல உய்த்துச் / சொரியினும் போகா தம."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook split-view: on one side, bubbles slip gently through tightly clenched paws; on the other, open, peaceful hands find rooted fruit trees blooming all around.",
+            "graphics_and_overlays": "Simple visual flow: 'Not Meant for Us ➔ Rolls On · Truly Ours ➔ Stays & Grows!'",
+            "audio_and_sfx": "Warm acoustic strings + soothing river chimes.",
+            "on_screen_caption_en": "What isn't meant for us slips by, while what is truly ours stays!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Muthu shares a ripe mango slice with Neelam on a sunny bough as a single dewdrop rolls down a leaf, framing neatly back to Scene 1's branch.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #376 · Chapter 38: Fate (ஊழ்)' + golden leaf shimmer.",
+            "audio_and_sfx": "Cheerful folk-flute cadence + crisp chime.",
+            "on_screen_caption_en": "What is truly yours will always take root and stay! 🌱✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 376,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆற்றங்கரை மாமரத்து அணில் முத்து மற்றும் மீன்கொத்தி நீலம் வழியாக, 'பாலல்ல' (நமக்கு உரியவை அல்லாதவை) மற்றும் 'தம' (நமக்கு உரியவை) என்ற திருவள்ளுவரின் ஆழமான கருத்தைக் குழந்தைகளுக்கு எளிய இயற்கை உவமையோடு விளக்குகிறது.",
+          "hook_0_to_3s": "டொக்-டொக்-சளப்! காலையிலேயே மூன்றாவது தடவையாக முத்து அணிலின் பளபளப்பு கோலிக்குண்டு மரப்பொந்திலிருந்து நழுவி வெளியே குதித்தது!",
+          "story": "ஆற்றங்கரை மாமரத்தில் வசித்த முத்து அணிலுக்கு ஒரு நீலக் கோலிக்குண்டு கிடைத்தது. அது தொலையவே கூடாது என்று சுற்றிலும் காய்ந்த பாசியை அடைத்துப் பத்திரமாகக் காவல் காத்தது. அதே சமயம், தான் தின்ற மாம்பழக் கொட்டையை அலட்சியமாகத் தோளுக்குப் பின்னால் சேற்றில் வீசியது. மதியம் வீசிய காற்றில் மரக்கிளை ஆட, அந்தக் கோலிக்குண்டு பின்பக்க ஓட்டை வழியே நழுவி ஆற்றில் சென்ற படகுக் கூடையில் விழுந்து போயே போய்விட்டது! ஆனால் மாதங்கள் கடந்ததும், முத்து வீசி எறிந்த மாங்கொட்டை அதே கிளைக்குக் கீழே செழித்து வளர்ந்து இனிப்பான மாம்பழங்களைத் தந்தது! நாணலில் அமர்ந்திருந்த நீலம் மீன்கொத்தி சிரித்துக்கொண்டே சொன்னது, நமக்கு இல்லாதது எவ்வளவு பொத்தி வைத்தாலும் தங்காது; நமக்கு உரியது எங்கே போட்டாலும் நம்மை விட்டுப் போகாது!",
+          "kural_recitation": {
+            "tamil_text": "பரியினும் ஆகாவாம் பாலல்ல உய்த்துச்\nசொரியினும் போகா தம.",
+            "native_pronunciation_guide": "பரி-யி-னும் · ஆகா-வாம் · பாலல்-ல · உய்த்-துச் | சொரி-யி-னும் · போ-கா · த-ம (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஊழின்படி நமக்கு உரியவை அல்லாத பொருள்களை எவ்வளவுதான் வருந்திக் காப்பாற்றினாலும் அவை நம்மிடம் தங்காது; ஆனால் நமக்கு உரியவை என வகுக்கப்பட்ட நன்மைகளை வெளியே கொண்டு போய்க் கொட்டினாலும் அவை நம்மை விட்டுப் போகாது என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நமக்கு உரியதல்லாதது உருண்டு ஓடிவிடும்; உண்மையில் நமக்கானது வேரூன்றி நம்முடனே நிலைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டொக்-டொக்! முத்து அணிலின் கோலிக்குண்டு மறுபடியும் நழுவியது! 🐿️🔵"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கோலியைப் பொத்தி வைத்துவிட்டு, மாங்கொட்டையை வெளியே வீசியது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கோலி உருண்டு போனது; வீசிய கொட்டை மாமரமாய் வளர்ந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உண்மையான செல்வம் அதன் கிளைக்கடியிலேயே நிலைத்து நின்றது! 🥭"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பரியினும் ஆகாவாம் பாலல்ல உய்த்துச் / சொரியினும் போகா தம."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உரியதல்லாதது காத்தாலும் தங்காது; நமக்குரியது என்றும் போகாது!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உண்மையில் நமக்கானது வேரூன்றி நம்முடனே நிலைக்கும்! 🌱✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 376,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's teaching on destiny and stewardship to life through a South Indian palm squirrel (anil) and a riverside mango seed—showing kids Ages 5–12 how letting go of anxious hoarding brings calm confidence.",
+          "hook_0_to_3s": "Plink-plonk-splash! For the third time before breakfast, Muthu the squirrel's shiny glass marble bounced straight out of his tree hollow.",
+          "story": "High in a riverside mango tree, Muthu the striped squirrel found a lost blue marble and stuffed dry moss all around it so nobody could ever take it. Meanwhile, after nibbling a ripe mango, he carelessly flicked the wet seed over his shoulder into the mud below. That afternoon, a breeze shook the branch, the round marble popped through a knot-hole into a passing boatman's basket, and off it floated! Months rolled by, and right beneath Muthu's branch, that tossed-aside seed grew into a sturdy young mango tree heavy with golden fruit just for his nest. Neelam the kingfisher chuckled from a reed: the shiny toy was never his to keep, while his real treasure stayed right under his paws!",
+          "kural_recitation": {
+            "tamil_text": "பரியினும் ஆகாவாம் பாலல்ல உய்த்துச்\nசொரியினும் போகா தம.",
+            "native_pronunciation_guide": "PUH-ri-yi-num AA-kaa-vaam PAA-lal-la OOYTH-thuch / CHO-ri-yi-num POH-kaa THUH-ma"
+          },
+          "meaning": "Thiruvalluvar teaches that things not meant for our path won't stay with us, no matter how anxiously we guard them. And the blessings that truly belong to us won't leave us, even if they seem scattered out in the open.",
+          "closing_line": "What isn't meant for your branch will roll away, and what is truly yours will take root and stay.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Plink-plonk! Muthu's shiny marble bounced away AGAIN! 🐿️🔵"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "He guarded the marble tight, and tossed a mango seed aside."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The marble rolled away, while the tossed seed grew into a tree!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "His real treasure stayed right under his branch all along! 🥭"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பரியினும் ஆகாவாம் பாலல்ல உய்த்துச் / சொரியினும் போகா தம."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "What isn't meant for us slips by; what is truly ours stays!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "What is truly yours will always take root and stay! 🌱✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 377,
+      "chapter_number": 38,
+      "chapter_name_tamil": "ஊழ்",
+      "chapter_name_english": "Fate",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Twelve Cones of Cotton Candy and One Small Tummy",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even if someone gathers millions of treasures, a person can truly enjoy only the portion allotted by life's larger design.",
+      "master_script": {
+        "hook_0_to_3s": "Twelve towering cones of pink cotton candy balanced on two skinny arms is a recipe for sticky disaster.",
+        "story": "At the bustling village harvest fair, ten-year-old Harish hit a lucky streak at the ring-toss stall and redeemed every single ticket at once for twelve giant clouds of spun sugar! Determined to eat the whole mountain himself, he waddled past his friends without offering a crumb. Two steps later, a curious goat bumped his hip, launching three fluffy cones right onto a bullock's horns like pink party hats! Before Harish could turn around, warm afternoon humidity shrank four cones into sticky ribbons on his elbows, a gust sent four more landing neatly into the hands of cheering toddlers nearby, and after finishing just one cone, Harish rubbed his full belly with a sheepish grin. Collecting twelve treats was one thing, but enjoying all twelve alone was never on the menu!",
+        "kural_narration": {
+          "tamil_line1": "வகுத்தான் வகுத்த வகையல்லால் கோடி",
+          "tamil_line2": "தொகுத்தார்க்கும் துய்த்தல் அரிது.",
+          "pronunciation_syllables": "Va-kuth-thaan Va-kuth-tha Va-kai-yal-laal Ko-ti | Tho-kuth-thaark-kum Thuyth-thal A-ri-dhu",
+          "iso_15919": "vakuttāṉ vakutta vakaiyallāl kōṭi / tokuttārkkum tuyttal aritu.",
+          "recitation_cadence_note": "Clear, buoyant, measured cadence (~90 BPM). Bring out the musical alliteration in 'Vakuththaan · vakuththa · vakaiyallaal', give poised emphasis to 'koti · thokuththaarkkum', and close cleanly on 'thuyththal aridhu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar explains that piling up treasure and actually enjoying it are two very different things! Even someone who gathers ten million riches can savor only the fair portion that life's great order allots to them.",
+        "memorable_closing_line": "Piling up a mountain of treats never makes your tummy any bigger than your fair share."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 3D comedic storybook animation set at a festive Tamil village thiruvizha fairground with colorful bunting, wooden ring-toss stalls, and fluffy spun-sugar textures.",
+          "color_palette": [
+            "#FF6B9D (Panju Mittai Cotton-Candy Pink)",
+            "#FFB703 (Festival Marigold Amber)",
+            "#219EBC (Fairground Tent Cerulean)",
+            "#8ECAE6 (Afternoon Breeze Sky)",
+            "#FFF8F0 (Spun Sugar Cream)"
+          ],
+          "character_design": "Harish (age 10): lanky, energetic boy in a turquoise plaid shirt and rolled-up trousers, peering blindly around an absurd skyscraper of twelve pink cotton-candy cones; accompanied by a cheeky brown fairground goat and a gentle white bullock.",
+          "motion_graphics_and_icons": "Wobbly balance meter (`12 CONES?!`), slapstick dotted flight paths onto the bullock's horns, shrinking sugar-cloud puffs, and a luminous golden Olai Chuvadi scroll rising above fairground lanterns."
+        },
+        "audio_direction": {
+          "bgm": "Bouncy circus-folk nadaswaram, pizzicato strings, and light thavil rhythm (112 BPM) for the slapstick fairground domino chain; transitions at 0:24 to graceful classical veena and flute; wraps at 0:43 with a cheerful festival brass-and-percussion cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comedic wobbly tower creak + carnival bell ding-ding!"
+            },
+            {
+              "time": "0:06",
+              "cue": "Playful goat 'maa!' + gentle hip-boop"
+            },
+            {
+              "time": "0:12",
+              "cue": "Three soft 'poof-plop!' landings onto bullock horns + happy calf munch"
+            },
+            {
+              "time": "0:17",
+              "cue": "Deflating sugar-fizzle sound + cheerful toddler giggles catching floating cones"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Satisfied tummy pat + joyful festival whistle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded fairground display font with deep indigo outline, crisp white fill, and '#FF6B9D' / '#FFB703' pink-to-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Ten-year-old Harish staggers down a colorful village fair lane with twelve giant pink cotton-candy cones stacked higher than his head, swaying left and right.",
+            "graphics_and_overlays": "Teetering counter badge: '12 GIANT CONES · 1 BOY!'",
+            "audio_and_sfx": "Wobbly xylophone run + carnival ring-toss bell.",
+            "on_screen_caption_en": "Twelve giant cotton-candy cones on two skinny arms?! 🍭😅"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Harish hugs all twelve cones closer, turning sideways to edge past his waving friends without sharing, just as a curious little goat trots up beside his knee.",
+            "graphics_and_overlays": "Speech-thought bubble over Harish: 'All twelve for ME!'",
+            "audio_and_sfx": "Tip-toe pizzicato plucks + cheeky goat 'maa!'",
+            "on_screen_caption_en": "Harish won twelve cones at the fair and refused to share a bite!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Comedic domino chain: the goat nudges Harish, three cones crown a smiling bullock's horns, four melt into sticky pink threads on his sleeves, and a breeze delivers four cones to delighted toddlers.",
+            "graphics_and_overlays": "Rapid countdown pop-ups: '12 ➔ 9 ➔ 5 ➔ 1 CONE LEFT!'",
+            "audio_and_sfx": "Bouncy slapstick boings + sugar-fizzle + happy kids cheering.",
+            "on_screen_caption_en": "Bump! Melt! Whoosh! Eleven cones vanished in ten seconds!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Finishing the single remaining cone, Harish pats his completely full tummy and laughs at the pink-hatted bullock as golden fairground confetti swirls into the palm-leaf scroll.",
+            "graphics_and_overlays": "Playful meter on his shirt: 'TUMMY CAPACITY: 100% FULL!'",
+            "audio_and_sfx": "Chuckling acoustic guitar chord + gentle flute rise.",
+            "on_screen_caption_en": "After just ONE cone, his tummy couldn't hold another bite! 😋"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi unfurls above glowing festival lanterns. Each Tamil seer illuminates in 4+3 cadence with a bouncing golden spark.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable-synced golden glow + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வகுத்தான் வகுத்த வகையல்லால் கோடி / தொகுத்தார்க்கும் துய்த்தல் அரிது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook illustration of a giant treasure chest of ten million coins shrinking gracefully into one warm, shared bowl of festive sweets enjoyed around a circle of friends.",
+            "graphics_and_overlays": "Clean icon equation: 'Amassing Millions ≠ Enjoying All · True Joy = Our Fair Share!'",
+            "audio_and_sfx": "Warm uplifting strings + bright santoor chimes.",
+            "on_screen_caption_en": "Even if you gather millions, you can only enjoy your true portion!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Harish happily hands his next prize ticket to his friends at the ring-toss stall while the bullock munches the last pink puff behind them.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #377 · Chapter 38: Fate (ஊழ்)' + festive sparkle.",
+            "audio_and_sfx": "Upbeat festival percussion finish + cheerful chime.",
+            "on_screen_caption_en": "A mountain of treats never makes your tummy bigger than your share! 🎉"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 377,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திருவிழாக் கடையில் பன்னிரண்டு பெரிய பஞ்சு மிட்டாய்களைச் சேர்த்துத் தானே சாப்பிட முயலும் சிறுவன் ஹரீஷின் நகைச்சுவை நிகழ்வின் மூலம், 'கோடி தொகுத்தார்க்கும் துய்த்தல் அரிது' என்ற குறளின் உண்மையைச் சிறுவர்களுக்கு உணர்த்துகிறது.",
+          "hook_0_to_3s": "இரண்டு ஒல்லியான கைகளில் பன்னிரண்டு ராட்சதப் பஞ்சு மிட்டாய்களை அடுக்கிச் சுமப்பது நிச்சயம் பிசுபிசுப்புக் கலாட்டாவில்தான் முடியும்!",
+          "story": "ஊர்த் திருவிழாவில் பத்து வயது ஹரீஷ் வளையம் வீசும் போட்டியில் வென்ற எல்லாச் சீட்டுகளையும் கொடுத்து, ஒரே நேரத்தில் பன்னிரண்டு பெரிய பஞ்சு மிட்டாய்களை வாங்கிக்கொண்டான்! யாருக்கும் ஒரு துண்டுகூடக் கொடுக்காமல் அத்தனையையும் தானே சாப்பிடப் போவதாக நினைத்து நண்பர்களைத் தாண்டி நடந்தான். அடுத்த இரண்டாவது அடியில் ஒரு குறும்புக்கார ஆடு அவன் இடுப்பில் முட்ட, மூன்று மிட்டாய்கள் பறந்து போய் மாட்டின் கொம்புகளில் தொப்பி போல மாட்டிக்கொண்டன! வெயிலின் புழுக்கத்தில் நான்கு மிட்டாய்கள் உருகி முழங்கையில் ஒட்டிக்கொள்ள, வீசிய காற்றில் இன்னும் நான்கு பறந்து பக்கத்திலிருந்த சுட்டிகளின் கைகளில் போய் விழுந்தன! மீதமிருந்த ஒரே ஒரு பஞ்சு மிட்டாயைச் சாப்பிட்டதுமே ஹரீஷுக்கு வயிறு திம்மென்று நிறைந்துவிட்டது. பன்னிரண்டைச் சேர்ப்பது சுலபம், ஆனால் நமக்கு வகுத்த அளவுக்கு மேல் அனுபவிக்க முடியாதே!",
+          "kural_recitation": {
+            "tamil_text": "வகுத்தான் வகுத்த வகையல்லால் கோடி\nதொகுத்தார்க்கும் துய்த்தல் அரிது.",
+            "native_pronunciation_guide": "வகுத்-தான் · வகுத்-த · வகை-யல்-லால் · கோ-டி | தொகுத்-தார்க்-கும் · துய்த்-தல் · அரி-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பொருள்களைக் குவித்து வைப்பதும் அவற்றை அனுபவிப்பதும் வெவ்வேறானவை. கோடிக்கணக்கான செல்வத்தை முயன்று சேர்த்தவர்களும், இயற்கையும் ஊழும் வகுத்த அளவின்படியே தவிர எல்லாவற்றையும் தம் விருப்பப்படி நுகர முடியாது என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "மலை போல இனிப்புகளைக் குவித்து வைத்தாலும் நமக்கான பங்கை விட நம் வயிறு பெரிதாகிவிடாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "இரண்டு கைகளில் பன்னிரண்டு ராட்சதப் பஞ்சு மிட்டாய்களா?! 🍭😅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "யாருக்கும் தராமல் பன்னிரண்டையும் தானே உண்ண நடந்தான் ஹரீஷ்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆடு முட்ட, காற்று வீச, பதினொரு மிட்டாய்கள் நொடியில் பறந்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஒரே ஒரு மிட்டாயிலேயே அவன் வயிறு முழுக்க நிறைந்துவிட்டது! 😋"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வகுத்தான் வகுத்த வகையல்லால் கோடி / தொகுத்தார்க்கும் துய்த்தல் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கோடியே சேர்த்தாலும் நமக்கு வகுத்த பங்கைத்தான் நுகர முடியும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "மலை போலச் சேர்த்தாலும் நமக்கான பங்கே நமக்குப் போதும்! 🎉"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 377,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's insight on amassing crores ('கோடி தொகுத்தார்க்கும்') versus actual enjoyment ('துய்த்தல்') into a slapstick harvest-fair comedy with twelve giant 'panju mittai' (cotton candy) cones.",
+          "hook_0_to_3s": "Twelve towering cones of pink cotton candy balanced on two skinny arms is a recipe for sticky disaster.",
+          "story": "At the bustling village harvest fair, ten-year-old Harish hit a lucky streak at the ring-toss stall and traded every ticket at once for twelve giant clouds of spun sugar! Determined to eat the whole mountain himself, he waddled past his friends without offering a crumb. Two steps later, a curious goat bumped his hip, launching three fluffy cones right onto a bullock's horns like pink party hats! Warm humidity shrank four cones into sticky ribbons on his elbows, a breeze floated four more into the hands of cheering toddlers nearby, and after eating just one cone, Harish rubbed his full belly with a sheepish grin. Collecting twelve treats was one thing, but eating all twelve alone was never on the menu!",
+          "kural_recitation": {
+            "tamil_text": "வகுத்தான் வகுத்த வகையல்லால் கோடி\nதொகுத்தார்க்கும் துய்த்தல் அரிது.",
+            "native_pronunciation_guide": "VUH-kuth-thaan VUH-kuth-tha VUH-gai-yal-laal KOH-di / THO-kuth-thaark-kum THOOYTH-thal UH-ri-dhu"
+          },
+          "meaning": "Thiruvalluvar reminds us that hoarding a giant pile and actually enjoying it are two very different things. Even someone who gathers ten million riches can only enjoy the fair portion allotted by life's great design.",
+          "closing_line": "Piling up a mountain of treats never makes your tummy any bigger than your fair share.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Twelve giant cotton-candy cones on two skinny arms?! 🍭😅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Harish won twelve cones and refused to share a single bite!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Bump! Melt! Whoosh! Eleven cones vanished in ten seconds!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "After just ONE cone, his tummy couldn't hold another bite! 😋"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வகுத்தான் வகுத்த வகையல்லால் கோடி / தொகுத்தார்க்கும் துய்த்தல் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even if you pile up millions, you only enjoy your true portion!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "A mountain of treats never makes your tummy bigger than your share! 🎉"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 378,
+      "chapter_number": 38,
+      "chapter_name_tamil": "ஊழ்",
+      "chapter_name_english": "Fate",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Empty Satchel at the Banyan Rest-House",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Simply owning nothing does not automatically bring carefree inner peace, because life's allotted trials still stir our thoughts unless we cultivate true steadiness.",
+      "master_script": {
+        "hook_0_to_3s": "\"Look at my empty reed satchel, Master Semban. With no riches to guard, staying calm as a mountain sage will be effortless!\"",
+        "story": "Long ago at a mossy stone rest-house beneath a village banyan, young basket-weaver Velan shook out his bare shoulder bag beside old lute-player Semban and declared himself free from every worldly worry. Five minutes down the dusty road, a sharp thorn snapped Velan's sandal strap, hot noon wind blew grit onto his cheeks, and the buttery aroma of roasting ghee pancakes drifted from a roadside stall. Within moments, Velan was stomping his foot, grumbling at the wind, and sighing loudly over his rumbling stomach! Semban plucked a gentle chord on his wooden yaazh harp and noted that empty pockets alone cannot quiet the heart while daily tests keep knocking; real inner freedom grows through patient practice, right in the middle of life's bumps.",
+        "kural_narration": {
+          "tamil_line1": "துறப்பார்மன் துப்புர வில்லார் உறற்பால",
+          "tamil_line2": "ஊட்டா கழியு மெனின்.",
+          "pronunciation_syllables": "Thu-rap-paar-man Thup-pu-ra Vil-laar U-rar-paa-la | Oot-taa Ka-zhi-yu Me-nin",
+          "iso_15919": "tuṟappārmaṉ tuppura villār uṟaṟpāla / ūṭṭā kaḻiyu meṉiṉ.",
+          "recitation_cadence_note": "Reflective, poised classical cadence (~84 BPM). Give gentle weight to the wistful particle 'man' in 'Thurappaarman', step smoothly through 'thuppura · villaar · urarpaala', and resolve thoughtfully on 'oottaa · kazhiyu · menin'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar observes that people who have no luxuries left to cling to could easily let go of desire and live like serene sages—if only the trials and hardships allotted by fate passed them by without stirring up trouble and worry.",
+        "memorable_closing_line": "Empty pockets do not automatically quiet a restless mind when life's daily tests come knocking."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Painterly 2.5D South Indian folktale vignette inspired by classical Chola-era village frescoes, warm sandstone pillars, dappled banyan shade, and golden dust motes.",
+          "color_palette": [
+            "#C86D51 (Terracotta Country Road)",
+            "#588157 (Ancient Banyan Canopy)",
+            "#DDA15E (Woven Reed & Yaazh Wood)",
+            "#6D597A (Shaded Mandapam Stone)",
+            "#FEFAE0 (Morning Sunlight Parchment)"
+          ],
+          "character_design": "Velan (age 12 apprentice): nimble village youth in a simple cotton dhoti with an empty woven reed satchel slung across his shoulder. Semban: serene traveling Tamil Paanar minstrel carrying a curved wooden yaazh harp.",
+          "motion_graphics_and_icons": "Playful swirling thought-clouds (snapped sandal, dust gust, sizzling pancake aroma) tangling over Velan's head, untangling into smooth golden harp-string waves that form the Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Ancient Tamil yaazh-harp plucks and soft bamboo flute (88 BPM) under the banyan shade; lively folk percussion sputters during Velan's three roadside annoyances; stately classical veena and tanpura drone for Kural recitation at 0:24; peaceful acoustic resolution at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft woven-reed shake + breezy banyan leaf rustle"
+            },
+            {
+              "time": "0:07",
+              "cue": "Sharp 'twang-snap!' of a sandal strap + dusty wind gust"
+            },
+            {
+              "time": "0:13",
+              "cue": "Distant sizzle of a roadside griddle + comical tummy rumble"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm, resonant yaazh harp chord calming the bustle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Bronze bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle wooden lute harmonic + peaceful bird call"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Warm storybook serif-rounded font with deep slate-plum outline, parchment-white fill, and '#DDA15E' golden-reed karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Beneath a mossy stone mandapam, young weaver Velan turns his empty woven satchel upside down with a confident grin beside lute-minstrel Semban.",
+            "graphics_and_overlays": "Floating badge over the empty bag: '0 COINS = 0 WORRIES?!'",
+            "audio_and_sfx": "Light reed-bag shake + bright harp pluck.",
+            "on_screen_caption_en": "\"My bag is empty—so staying calm as a sage will be easy!\" 🧺"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Striding out onto the sunny country path, Velan steps on a thorn that snaps his sandal strap while a gust of red dust swirls right across his face.",
+            "graphics_and_overlays": "Pop-up nuisance icons: 'Snapped Strap! · Dusty Wind!'",
+            "audio_and_sfx": "Comedic 'snap!' + dry wind whoosh.",
+            "on_screen_caption_en": "Minutes later, his sandal snapped and dusty wind stung his cheeks!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Golden aroma ribbons drift from a village griddle stall; Velan clutches his rumbling belly and stomps in frustration, a scribbled storm-cloud spinning above his head.",
+            "graphics_and_overlays": "Swirling aroma ribbon + tangled worry-scribble over Velan.",
+            "audio_and_sfx": "Griddle sizzle + tummy rumble + fussy drum roll.",
+            "on_screen_caption_en": "Hungry and frustrated, Velan grumbled louder than ever!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Sitting on a banyan root to mend the strap with reed twine, Semban plucks a soothing chord on his yaazh harp; the sound waves smooth Velan's worry-cloud into the golden scroll.",
+            "graphics_and_overlays": "Golden harp waves smoothing tangled lines into calm ripples.",
+            "audio_and_sfx": "Soothing yaazh arpeggio + soft sigh of relief.",
+            "on_screen_caption_en": "Empty pockets alone can't stop life's daily tests from tugging us! 🎶"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A glowing golden Olai Chuvadi unfurls beneath the ancient banyan canopy. Each Tamil seer lights up in 4+3 cadence with a drifting golden banyan-leaf marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable-timed golden glow + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "துறப்பார்மன் துப்புர வில்லார் உறற்பால / ஊட்டா கழியு மெனின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Illustrated balance: a traveler with an empty bag still buffeted by wind and rain learns to plant steady feet and mend his sandal with calm patience.",
+            "graphics_and_overlays": "Visual takeaway: 'Having Little ≠ Instant Calm · True Peace = Steady Heart Through Trials!'",
+            "audio_and_sfx": "Warm chamber strings + gentle mridangam pulse.",
+            "on_screen_caption_en": "Without fate's trials, letting go would be easy—so practice steady calm!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "With his sandal neatly retied, Velan walks calmly beside Semban down the banyan-shaded lane, carrying his light satchel with a steady, unhurried smile.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #378 · Chapter 38: Fate (ஊழ்)' + golden harp motif.",
+            "audio_and_sfx": "Serene harp-and-flute cadence + soft chime.",
+            "on_screen_caption_en": "True inner calm takes steady practice when daily tests knock! 🌿✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 378,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பழந்தமிழ்க் கிராமத்து ஆலமர மண்டபத்தில் கூடை முடையும் சிறுவன் வேலன் மற்றும் யாழ் மீட்டும் பாணர் செம்பன் உரையாடல் வழியாக, 'உறற்பால ஊட்டா கழியுமெனின்' என்ற குறளின் நுட்பமான பொருளை எளிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "\"என் வெறும் நாணல் பையைப் பாருங்கள் செம்பன் ஐயா! காப்பாற்றச் சொத்தே இல்லாததால் முனிவரைப் போல அமைதியாக இருப்பது எனக்கு ரொம்பச் சுலபம்!\"",
+          "story": "முன்னொரு காலத்தில் ஊர் ஆலமரத்துக் கல் மண்டபத்தில் கூடை முடையும் சிறுவன் வேலன் தன் வெறும் தோள்பையை உதறிக்காட்டி, தனக்கு எந்தக் கவலையும் ஆசையும் இல்லை என்று யாழ் பாணர் செம்பனிடம் பெருமையாகச் சொன்னான். மண் பாதையில் ஐந்து நிமிடம் நடந்ததும் ஒரு முள் குத்தி அவன் செருப்பு வார் அறுந்தது, சுடுங்காற்று முகத்தில் புழுதியை வாரி இறைத்தது, சாலையோரக் கடையிலிருந்து நெய் தோசை வாசம் வேறு மூக்கைத் துளைத்தது! உடனே வேலன் காலை உதைத்துக்கொண்டு காற்றைத் திட்டிப் பசியால் புலம்பத் தொடங்கிவிட்டான். செம்பன் தன் யாழை மென்மையாக மீட்டிச் சொன்னார், பை காலியாக இருந்தால் மட்டும் மனம் அமைதியாகிவிடாது தம்பி; ஊழால் வரும் சிறு சோதனைகள் நம்மைச் சீண்டும்போதும் நிதானம் பழகுவதுதான் உண்மையான மன உறுதி!",
+          "kural_recitation": {
+            "tamil_text": "துறப்பார்மன் துப்புர வில்லார் உறற்பால\nஊட்டா கழியு மெனின்.",
+            "native_pronunciation_guide": "துறப்-பார்-மன் · துப்-புர · வில்-லார் · உறற்-பால | ஊட்-டா · கழி-யு · மெனின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஊழின்படி வரவேண்டிய துன்பங்களும் சோதனைகளும் வந்து வருத்தாமல் அப்படியே விலகிப் போகுமானால், நுகரும் செல்வம் இல்லாத வறியவர்கள் மிக எளிதாக ஆசைகளை விட்டுத் துறவிகளைப் போல் அமைதி அடைந்திருப்பார்கள் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "வாழ்வின் அன்றாடச் சோதனைகள் கதவைத் தட்டும்போது வெறும் பை மட்டும் அலைபாயும் மனதை அமைதியாக்கிவிடாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"என் பை காலி—அதனால் முனிவர் போல் அமைதியாக இருப்பது சுலபம்!\" 🧺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "சில நிமிடங்களில் செருப்பு அறுந்து சுடுங்காற்று முகத்தில் அடித்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பசியும் எரிச்சலும் வர, வேலன் சத்தமாகப் புலம்பத் தொடங்கினான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வெறும் பை மட்டும் வாழ்வின் சோதனைகளைத் தடுத்து நிறுத்தாது! 🎶"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "துறப்பார்மன் துப்புர வில்லார் உறற்பால / ஊட்டா கழியு மெனின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வரவேண்டிய துன்பங்கள் விலகினாலன்றிப் பற்றற்று இருப்பது எளிதன்று!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "சோதனைகள் வரும்போதும் பழகும் நிதானமே உண்மையான மன அமைதி! 🌿✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 378,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's subtle reflection on poverty, destiny's trials ('உறற்பால'), and renunciation ('துறப்பார்மன்') into a classical Tamil folktale vignette featuring a young basket-weaver and a wandering 'Paanar' (yaazh lute minstrel).",
+          "hook_0_to_3s": "\"Look at my empty reed satchel, Master Semban. With no riches to guard, staying calm as a mountain sage will be effortless!\"",
+          "story": "Long ago at a mossy stone rest-house beneath a village banyan, young basket-weaver Velan shook out his bare shoulder bag beside old lute-player Semban and declared himself free from every worldly worry. Five minutes down the dusty road, a sharp thorn snapped Velan's sandal strap, hot noon wind blew grit onto his cheeks, and the buttery aroma of roasting pancakes drifted from a roadside stall. Within moments, Velan was stomping his foot, grumbling at the wind, and sighing over his rumbling stomach! Semban plucked a gentle chord on his wooden yaazh harp and noted that empty pockets alone cannot quiet the heart while daily tests keep knocking; real inner freedom grows through patient practice, right through life's bumps.",
+          "kural_recitation": {
+            "tamil_text": "துறப்பார்மன் துப்புர வில்லார் உறற்பால\nஊட்டா கழியு மெனின்.",
+            "native_pronunciation_guide": "THOO-rap-paar-man THOOP-pu-ra VIL-laar OO-rar-paa-la / OOT-taa KUH-zhi-yu MEH-nin"
+          },
+          "meaning": "Thiruvalluvar observes that those who own nothing at all would easily let go of craving and find peaceful detachment—if only life's allotted hardships passed by without testing and troubling their minds.",
+          "closing_line": "Empty pockets do not automatically quiet a restless mind when life's daily tests come knocking.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"My bag is empty—so staying calm as a sage will be easy!\" 🧺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Minutes later, his sandal snapped and dusty wind stung his face!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Hungry and frustrated, Velan grumbled louder than ever!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Empty pockets alone can't stop daily tests from tugging us! 🎶"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "துறப்பார்மன் துப்புர வில்லார் உறற்பால / ஊட்டா கழியு மெனின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Without fate's trials, letting go would be easy—so build steady calm!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "True inner calm takes steady practice when daily tests knock! 🌿✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 379,
+      "chapter_number": 38,
+      "chapter_name_tamil": "ஊழ்",
+      "chapter_name_english": "Fate",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Same Sky, Different Breeze: The Rooftop Kite",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Because both pleasant tailwinds and tricky headwinds are natural turns of life's course, welcoming good times gladly while falling into despair during hard moments makes no sense—meet both with steady balance.",
+      "master_script": {
+        "hook_0_to_3s": "Up on the breezy red-tile terrace, a handmade blue paper kite danced effortlessly above the swaying coconut palms.",
+        "story": "Eleven-year-old twins Kavin and Nila had glued bamboo splints all afternoon to launch their diamond kite into the evening breeze. As a strong tailwind lifted it higher and higher, Kavin pumped his fist and bragged that the sky loved his steering! Three minutes later, the wind shifted direction and dropped the kite nose-first into a soft pile of drying bedsheets. Kavin tossed his wooden spool aside and groaned that the whole evening was ruined. Nila peeled an orange, handed him half, and raised one eyebrow: \"Funny how you cheered when the breeze pushed us up, and now you're mad at the very same wind for turning around!\" Laughing at himself, Kavin picked up the spool, untangled the tail ribbon with his sister, and waited calmly for the next gust.",
+        "kural_narration": {
+          "tamil_line1": "நன்றாங்கால் நல்லவாக் காண்பவர் அன்றாங்கால்",
+          "tamil_line2": "அல்லற் படுவ தெவன்.",
+          "pronunciation_syllables": "Nan-draan-gaal Nal-la-vaak Kaan-pa-var An-draan-gaal | Al-lar Pa-tu-va The-van",
+          "iso_15919": "naṉṟāṅkāl nallavāk kāṇpavar aṉṟāṅkāl / allaṟ paṭuva tevaṉ.",
+          "recitation_cadence_note": "Balanced, conversational, gently questioning cadence (~90 BPM). Contrast the bright symmetry of 'Nandraangaal · nallavaak · kaanpavar' against 'andraangaal', and lift softly on 'allar · patuva · thevan' like a calm, wise question."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks a fair question: both sunny turns and bumpy turns come naturally along life's path. If we gladly accept good days when everything goes smoothly, why lose heart and fret when a tough moment takes its turn?",
+        "memorable_closing_line": "Welcome the tailwinds with gratitude and meet the headwinds without losing your calm."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp, sunlit 3D evening-terrace animation with warm terracotta roof tiles, fluttering white laundry sheets, swaying coconut fronds, and golden-hour sky gradients.",
+          "color_palette": [
+            "#0077B6 (Paper Kite Cobalt Blue)",
+            "#F4A261 (Golden-Hour Sunset Orange)",
+            "#BC4749 (Terracotta Terrace Tile)",
+            "#2A9D8F (Coconut Frond Green)",
+            "#F8F9FA (Breezy Cotton Sheet White)"
+          ],
+          "character_design": "Kavin and Nila (age 11 twins): Kavin in a striped yellow jersey holding a wooden thread spool (manja/nool கண்டு); Nila in comfortable denim overalls and braided hair, holding a freshly peeled mandarin orange with playful sibling wit.",
+          "motion_graphics_and_icons": "Visible swirling turquoise wind-ribbons showing tailwind ('UP!') vs. shifting gust ('DIP!'), split mood-gauge leveling into a calm balance scale, and a golden Olai Chuvadi scroll gliding across the sunset sky."
+        },
+        "audio_direction": {
+          "bgm": "Breezy acoustic guitar, cajón, and light bansuri flute (104 BPM) soaring during the kite climb; playful record-scratch dip when the kite lands in laundry; serene veena and santoor at 0:24; uplifting duo-melody finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp paper-kite flutter + warm evening breeze whoosh"
+            },
+            {
+              "time": "0:06",
+              "cue": "Spinning wooden spool clatter + Kavin's triumphant cheer"
+            },
+            {
+              "time": "0:12",
+              "cue": "Sudden wind-shift whistle + soft 'fwump!' into billowing cotton bedsheets"
+            },
+            {
+              "time": "0:17",
+              "cue": "Fresh citrus-peel pop + lighthearted sibling chuckle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Steady kite-string hum + bright harmonic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean bold rounded font with deep navy outline, crisp white fill, and '#F4A261' sunset-gold active syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A vibrant blue handmade diamond kite loops gracefully against a golden-orange evening sky above red terrace tiles and swaying coconut trees.",
+            "graphics_and_overlays": "Glowing wind-stream trail tracing a joyful loop around the kite.",
+            "audio_and_sfx": "Breezy kite-tail flutter + upbeat acoustic guitar strum.",
+            "on_screen_caption_en": "High above the terrace, a handmade blue kite danced in the breeze! 🪁"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Eleven-year-old Kavin cheers loudly as the tailwind lifts the kite—until the breeze reverses and plops the kite gently onto a clothesline of soft bedsheets, making him drop his spool in a huff.",
+            "graphics_and_overlays": "Quick flip badge: 'Tailwind = CHEERING! ➔ Wind Shift = POUTING?!'",
+            "audio_and_sfx": "Spool spin + sudden breeze dip + soft laundry 'fwump!'",
+            "on_screen_caption_en": "Kavin cheered the rising breeze, then sulked when the wind shifted!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "His twin sister Nila hands him half an orange with an amused grin, pointing from the fluttering sheets up to the moving clouds in the same sky.",
+            "graphics_and_overlays": "Speech callout icon: 'Same Sky · Two Turns of the Wind!'",
+            "audio_and_sfx": "Playful pizzicato plucks + friendly sibling banter cadence.",
+            "on_screen_caption_en": "\"You loved the wind going up—why get mad when it turns around?\""
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Chuckling, Kavin takes the orange slice and teams up with Nila to smooth the kite's paper tail as golden sunset ribbons curl upward into the palm-leaf scroll.",
+            "graphics_and_overlays": "Balanced seesaw icon leveling smoothly between sun and cloud.",
+            "audio_and_sfx": "Warm flute melody + harmonious guitar chord.",
+            "on_screen_caption_en": "Ups and downs both belong to the very same sky! 🌤️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi unfurls across the warm twilight sky above the terrace. Each Tamil seer glows in 4+3 rhythm with a gliding kite-shaped golden marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing kite-spark highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and santoor accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நன்றாங்கால் நல்லவாக் காண்பவர் அன்றாங்கால் / அல்லற் படுவ தெவன்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook panorama of children sailing paper boats and flying kites calmly through both sunny breezes and passing clouds without losing their smile.",
+            "graphics_and_overlays": "Clear visual contrast: 'Good Turn ➔ Glad Heart · Tough Turn ➔ Steady Heart!'",
+            "audio_and_sfx": "Uplifting string ensemble + gentle wind chimes.",
+            "on_screen_caption_en": "If we gladly welcome good days, why fall apart when tough turns come?"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "A fresh gust lifts Kavin and Nila's blue kite smoothly back above the coconut palms, framing directly into Scene 1's soaring sky.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #379 · Chapter 38: Fate (ஊழ்)' + kite-tail sparkle.",
+            "audio_and_sfx": "Bright acoustic-flute finale + crisp breeze chime.",
+            "on_screen_caption_en": "Welcome tailwinds gladly and meet headwinds with steady calm! 🪁✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 379,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மொட்டை மாடியில் காற்றாடி விடும் இரட்டையர்கள் கவின் மற்றும் நிலாவின் இயல்பான உரையாடல் மூலம், இன்பத்தையும் சவால்களையும் சமமனத்தோடு எதிர்கொள்ளச் சொல்லும் திருவள்ளுவரின் கேள்வியைச் சிறுவர்களுக்குப் புரியவைக்கிறது.",
+          "hook_0_to_3s": "காற்று வீசும் மாலை நேர மொட்டை மாடியில், தென்னை மரங்களுக்கு மேலே நீல நிறக் காகிதக் காற்றாடி அழகாக ஆடிப் பறந்தது.",
+          "story": "பதினொரு வயது இரட்டையர்களான கவினும் நிலாவும் மதியம் முழுவதும் மூங்கில் குச்சிகளை ஒட்டித் தயாரித்த காற்றாடியை வானில் பறக்க விட்டார்கள். சாதகமான காற்று காற்றாடியை உயரே தூக்கியபோது, கவின் கைதட்டிக் குதித்து வானமே தன் பேச்சைக் கேட்பதாகப் பெருமை அடித்தான்! மூன்றே நிமிடத்தில் காற்று திசை மாறி, காற்றாடியை அப்படியே காயப்போட்ட போர்வைகளுக்குள் இறக்கியது. உடனே கவின் நூல்கண்டை கீழே போட்டுவிட்டு மாலைப் பொழுதே வீணாகிவிட்டதாகச் சிணுங்கினான். ஆரஞ்சுப் பழத்தை உரித்துப் பாதியை அவனிடம் நீட்டிய நிலா கிண்டலாகக் கேட்டாள், \"காற்று மேலே தூக்கியபோது மட்டும் கொண்டாடிவிட்டு, அதே காற்று திசை மாறியதும் கோபப்பட்டால் எப்படிடா?\" தன் தவற்றை உணர்ந்து சிரித்த கவின், தங்கையோடு சேர்ந்து வால் நாடாவைச் சரிசெய்து அடுத்த காற்றுக்காக நிதானமாகக் காத்திருந்தான்.",
+          "kural_recitation": {
+            "tamil_text": "நன்றாங்கால் நல்லவாக் காண்பவர் அன்றாங்கால்\nஅல்லற் படுவ தெவன்.",
+            "native_pronunciation_guide": "நன்-றாங்-கால் · நல்-லவாக் · காண்-பவர் · அன்-றாங்-கால் | அல்-லற் · படு-வ · தெவன் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வாழ்க்கையில் நன்மையும் சிரமமும் மாறி மாறி வருவது இயல்பு. நல்லவை நடக்கும்போது மட்டும் அவற்றை மகிழ்ச்சியோடு ஏற்றுக்கொள்பவர்கள், சிரமமான நேரம் வரும்போது மட்டும் மனம் கலங்கித் துன்பப்படுவது ஏன் என்று கேட்கிறார் திருவள்ளுவர்.",
+          "closing_line": "உயர்த்தும் காற்றை நன்றியோடு வரவேற்போம்; எதிர்க்காற்று வீசும்போதும் நிதானம் இழக்காமல் நிற்போம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மொட்டை மாடிக்கு மேலே நீலக் காற்றாடி அழகாகப் பறந்தது! 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "காற்று தூக்கியதும் துள்ளிய கவின், காற்று மாறியதும் சிணுங்கினான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"மேலே போனபோது மகிழ்ந்துவிட்டு, காற்று மாறியதும் கோபமா?\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஏற்றமும் இறக்கமும் ஒரே வானத்தின் இரு பக்கங்கள்தானே! 🌤️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நன்றாங்கால் நல்லவாக் காண்பவர் அன்றாங்கால் / அல்லற் படுவ தெவன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நன்மை கண்டு மகிழ்பவர் சிரமம் வரும்போது மட்டும் கலங்குவது ஏன்?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "ஏற்றத்தையும் சவாலையும் எப்போதும் சமமான நிதானத்தோடு ஏற்போம்! 🪁✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 379,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's call for emotional equanimity ('நன்றாங்கால்' vs. 'அன்றாங்கால்') into relatable sibling banter between eleven-year-old twins flying a handmade paper kite on a South Indian rooftop terrace.",
+          "hook_0_to_3s": "Up on the breezy red-tile terrace, a handmade blue paper kite danced effortlessly above the swaying coconut palms.",
+          "story": "Eleven-year-old twins Kavin and Nila had glued bamboo splints all afternoon to launch their diamond kite into the evening breeze. As a strong tailwind lifted it higher and higher, Kavin pumped his fist and bragged that the sky loved his steering! Three minutes later, the wind shifted direction and dropped the kite nose-first into a soft pile of drying bedsheets. Kavin tossed his wooden spool aside and groaned that the whole evening was ruined. Nila peeled an orange, handed him half, and raised one eyebrow: \"Funny how you cheered when the breeze pushed us up, and now you're mad at the very same wind for turning around!\" Laughing at himself, Kavin picked up the spool, untangled the tail ribbon with his sister, and waited calmly for the next gust.",
+          "kural_recitation": {
+            "tamil_text": "நன்றாங்கால் நல்லவாக் காண்பவர் அன்றாங்கால்\nஅல்லற் படுவ தெவன்.",
+            "native_pronunciation_guide": "NUN-draan-gaal NUL-la-vaak KAAN-pa-var UN-draan-gaal / UL-lar PUH-du-va THEH-van"
+          },
+          "meaning": "Thiruvalluvar asks a wise question: both pleasant days and challenging moments arrive naturally along life's path. If we gladly enjoy good times when they come, why lose our calm and fret when tough times take their turn?",
+          "closing_line": "Welcome the tailwinds with gratitude and meet the headwinds without losing your calm.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "High above the terrace, a handmade blue kite danced in the breeze! 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin cheered the rising breeze, then sulked when the wind shifted!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"You loved the wind going up—why get mad when it turns around?\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Ups and downs both belong to the very same sky! 🌤️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நன்றாங்கால் நல்லவாக் காண்பவர் அன்றாங்கால் / அல்லற் படுவ தெவன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "If we welcome good turns gladly, why lose heart on tough turns?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Welcome tailwinds gladly and meet headwinds with steady calm! 🪁✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 380,
+      "chapter_number": 38,
+      "chapter_name_tamil": "ஊழ்",
+      "chapter_name_english": "Fate",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Three Clever Shortcuts and the Waiting Raincloud",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "No scheme can outrun the deeper order of destiny and nature; even when we plot a clever detour around what is meant to happen, it waits right ahead at the crossroads.",
+      "master_script": {
+        "hook_0_to_3s": "Have you ever taken a secret shortcut to outrun a raincloud, only to find the shower waiting right at your gate?",
+        "story": "Walking home from flute class on a muggy monsoon afternoon, nine-year-old Raghav spotted a plump grey raincloud drifting over Banyan Street. Determined not to get a single drop on his freshly ironed shirt, he mapped out three super-clever detours! He zig-zagged under the covered cloth bazaar awnings, slipped sideways down narrow Brass-Smith Alley, and trotted behind the dry stone wall of the town library. Certain he had outsmarted the sky, Raghav turned the final corner onto his own front step—just as a swift gust pushed that very cloud overhead and poured a cool curtain of rain straight onto his nose, watering the drooping marigold pots he had forgotten to water all morning! Tucking his canvas flute case safe under his arm, Raghav laughed in the rain: some appointments arrive right ahead of our cleverest plans.",
+        "kural_narration": {
+          "tamil_line1": "ஊழிற் பெருவலி யாவுள மற்றொன்று",
+          "tamil_line2": "சூழினுந் தான்முந் துறும்.",
+          "pronunciation_syllables": "Oo-zhir Pe-ru-va-li Yaa-vu-la Mat-ron-dru | Soo-zhi-nun Thaan-mun Thu-rum",
+          "iso_15919": "ūḻiṟ peruvali yāvuḷa maṟṟoṉṟu / cūḻiṉun tāṉmun tuṟum.",
+          "recitation_cadence_note": "Majestic, conclusive chapter-finale cadence (~86 BPM). Let 'Oozhir · peruvali · yaavula' ring out with awe and clarity, lean forward rhythmically on 'matrondru · soozhinun', and land decisively on 'thaanmun · thurum'."
+        },
+        "kid_friendly_meaning": "Closing Chapter 38, Thiruvalluvar asks what power could ever outmatch life's deep law of destiny! Even when we devise another clever plan to dodge or bypass it, that bigger design steps right out in front of us at the end of the road.",
+        "memorable_closing_line": "Even when we map out ten clever detours, life's bigger plan waits smiling at the next corner."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric 2.5D slice-of-life South Indian townscape animation with warm brass-alley reflections, striped bazaar awnings, slate-blue monsoon clouds, and glowing marigold pots.",
+          "color_palette": [
+            "#3D5A80 (Monsoon Cloud Slate Blue)",
+            "#FCA311 (Doorstep Marigold Gold)",
+            "#98C1D9 (Cool Raindrop Silver-Blue)",
+            "#E07A5F (Bazaar Awning Terracotta)",
+            "#F4F3EE (Warm Courtyard Lime-Wash)"
+          ],
+          "character_design": "Raghav (age 9): observant, quick-footed boy in a crisp cream cotton shirt and navy shorts with a waterproof canvas bamboo-flute case strapped diagonally across his back.",
+          "motion_graphics_and_icons": "Playful top-down dotted detour map (`Shortcut #1 ➔ #2 ➔ #3!`), a friendly drifting raincloud taking the direct route overhead, blooming marigold sparkles, and a radiant golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Nimble bamboo flute melody over tiptoe tabla and pizzicato strings (106 BPM) during Raghav's three alley detours; opens into refreshing monsoon rain-bells and warm acoustic chords at 0:18; stately classical veena and mridangam at 0:24; resonant chapter-finale cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Distant gentle thunder rumble + quick sneaker footsteps on cobblestones"
+            },
+            {
+              "time": "0:06",
+              "cue": "Flapping cloth-bazaar awning + faint brass-bell clink in the alley"
+            },
+            {
+              "time": "0:13",
+              "cue": "Sudden cool breeze swirl + refreshing monsoon shower splash at the gate"
+            },
+            {
+              "time": "0:18",
+              "cue": "Happy marigold leaves perking up + Raghav's warm laugh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Deep temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Graceful bamboo flute flourish + raindrop bell chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep slate-navy outline, crisp white fill, and '#FCA311' marigold-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Nine-year-old Raghav glances up at a plump monsoon cloud over Banyan Street, clutches his canvas flute case, and darts sideways down a covered alley.",
+            "graphics_and_overlays": "Pop-up mini-map arrow: 'SECRET RAIN-DODGE ROUTE!'",
+            "audio_and_sfx": "Soft thunder purr + playful flute staccato run.",
+            "on_screen_caption_en": "Ever taken a secret shortcut to outrun a raincloud? 🌧️🏃"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Overhead split-view: Raghav zig-zags dryly beneath striped cloth-bazaar awnings, through Brass-Smith Alley, and behind the library wall while the grey cloud drifts calmly across the rooftops.",
+            "graphics_and_overlays": "Checkmarks popping up: 'Detour 1 ✓ · Detour 2 ✓ · Detour 3 ✓'",
+            "audio_and_sfx": "Brisk tabla-pizzicato groove + bustling bazaar ambience.",
+            "on_screen_caption_en": "Raghav took three clever detours to keep his shirt bone-dry!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Rounding the final corner onto his own front gate with a victorious grin, Raghav walks straight into a sudden cool monsoon shower—which splashes right onto his thirsty, drooping doorstep marigold pots!",
+            "graphics_and_overlays": "Sparkling raindrops reviving the forgotten orange marigolds.",
+            "audio_and_sfx": "Whooshing rain curtain + refreshing water chime.",
+            "on_screen_caption_en": "Right at his front gate, the raincloud was already waiting! 🌼💧"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Standing on his porch watching his revived marigolds perk up, Raghav laughs and wipes raindrops off his nose as silver-gold rain ribbons rise into the glowing scroll.",
+            "graphics_and_overlays": "Converging arrows showing all detours meeting at the blooming gate.",
+            "audio_and_sfx": "Warm bamboo flute phrase + gentle rain ambience.",
+            "on_screen_caption_en": "No matter how cleverly he zig-zagged, the rain arrived first!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi unfurls beneath rainy silver clouds lit by a warm sunbeam. Each Tamil seer illuminates in 4+3 cadence with a golden raindrop-star marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing golden marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஊழிற் பெருவலி யாவுள மற்றொன்று / சூழினுந் தான்முந் துறும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook map of winding paths through hills and lanes all leading gently to the same bright lantern-lit crossroads ahead.",
+            "graphics_and_overlays": "Visual flow: 'Our Clever Detour ➔ Meets Life's Bigger Design Already Ahead!'",
+            "audio_and_sfx": "Noble orchestral strings + resonant santoor notes.",
+            "on_screen_caption_en": "What is mightier than destiny? Even if we plan around it, it arrives first!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "From his dry porch beside bright blooming marigolds, Raghav plays a cheerful note on his bamboo flute toward the clearing monsoon sky.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #380 · Chapter 38 Finale: Fate (ஊழ்)' + golden marigold glow.",
+            "audio_and_sfx": "Expressive flute-and-strings finale + bright chime.",
+            "on_screen_caption_en": "Even after ten clever detours, life's bigger plan waits ahead! 🌦️✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 380,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "புல்லாங்குழல் வகுப்பிலிருந்து திரும்பும் சிறுவன் ராகவ் மழைமேகத்தைத் தவிர்க்க மூன்று குறுக்குச் சந்துகளில் சுற்றி ஓடியும் வீட்டு வாசலிலேயே மழையைச் சந்திக்கும் அன்றாடக் காட்சியின் மூலம், 'ஊழிற் பெருவலி யாவுள' என்ற புகழ்பெற்ற குறளை உயிர்ப்பிக்கிறது.",
+          "hook_0_to_3s": "மழைமேகத்திடமிருந்து தப்பிக்க ரகசியக் குறுக்குவழியில் ஓடிப்போய், உங்கள் வீட்டு வாசலிலேயே அதே மழை காத்திருந்த அனுபவம் உங்களுக்கு உண்டா?",
+          "story": "புழுக்கமான மதிய வேளையில் புல்லாங்குழல் வகுப்பு முடிந்து திரும்பிய ஒன்பது வயது ராகவ், ஆலமரத் தெருவுக்கு மேலே திரண்ட கருமேகத்தைப் பார்த்தான். இஸ்திரி போட்ட தன் சட்டையில் ஒரு சொட்டு மழைகூடப் படக் கூடாது என்று மூன்று புத்திசாலித்தனமான குறுக்குவழிகளைத் திட்டமிட்டான்! துணிக்கடைத் தெருக் கூரைகளுக்கு அடியே வளைந்து ஓடி, குறுகலான பாத்திரக்காரச் சந்தில் நுழைந்து, நூலக மதில் சுவரை ஒட்டி வேகமாகத் திரும்பினான். வானத்தையே ஏமாற்றிவிட்டோம் என்ற பெருமையோடு தன் வீட்டு வாசல் வளைவில் காலடி எடுத்து வைத்த நொடியில், வேகக் காற்று அதே மேகத்தைத் தலைக்கு மேல் தள்ளி ஜில்லென்று மழையைப் பொழிந்தது! காலையில் அவன் தண்ணீர் ஊற்ற மறந்து வாடிக்கிடந்த வாசல் சாமந்திச் செடிகள் மழையில் துளிர்த்து ஆடின. குழல் பையை மார்போடு அணைத்துக்கொண்டு ராகவ் சிரித்தான்; நாம் எத்தனை மாற்று வழி போட்டாலும் நடக்க வேண்டிய நன்மை முன்னால் வந்து நின்றுவிடுகிறது!",
+          "kural_recitation": {
+            "tamil_text": "ஊழிற் பெருவலி யாவுள மற்றொன்று\nசூழினுந் தான்முந் துறும்.",
+            "native_pronunciation_guide": "ஊழிற் · பெரு-வலி · யா-வுள · மற்-றொன்-று | சூழி-னுந் · தான்-முந் · துறும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஊழ் அதிகாரத்தின் நிறைவாகத் திருவள்ளுவர் கேட்கிறார்: ஊழை விட மிக்க வலிமையுடையவை வேறு எவை உள்ளன? அதைத் தவிர்க்க நாம் வேறொரு தந்திரமான வழியை ஆராய்ந்து சென்றாலும், அந்த வழியிலும் அதுவே நமக்கு முன்னால் வந்து நிற்கும்!",
+          "closing_line": "நாம் பத்துப் புத்திசாலித்தனமான குறுக்குவழிகளைத் திட்டமிட்டாலும், வாழ்வின் பெரும் திட்டம் அடுத்த முனையிலேயே புன்னகையோடு காத்திருக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழைமேகத்தை முந்த ரகசியக் குறுக்குவழியில் ஓடியதுண்டா? 🌧️🏃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மழையில் நனையாமல் தப்பிக்க மூன்று குறுக்குச் சந்துகளில் ஓடினான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வீட்டு வாசலில் திரும்பியதும் அங்கே மழை முன்னாலேயே காத்திருந்தது! 🌼💧"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எவ்வளவு வளைந்து ஓடியும் மழை அவனுக்கு முன்பே வந்து நின்றது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊழிற் பெருவலி யாவுள மற்றொன்று / சூழினுந் தான்முந் துறும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஊழை வெல்ல வேறு வழி சூழ்ந்தாலும் அங்கும் அதுவே முன்வந்து நிற்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பத்துக் குறுக்குவழி போட்டாலும் வாழ்வின் திட்டம் முன்னே நிற்கும்! 🌦️✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 380,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Chapter 38's famous closing couplet ('ஊழிற் பெருவலி யாவுள') through an everyday monsoon slice-of-life moment—dodging a raincloud through three bazaar alleys only to meet the needed shower right at one's own front gate.",
+          "hook_0_to_3s": "Have you ever taken a secret shortcut to outrun a raincloud, only to find the shower waiting right at your gate?",
+          "story": "Walking home from flute class on a muggy monsoon afternoon, nine-year-old Raghav spotted a plump grey raincloud drifting over Banyan Street. Determined not to get a single drop on his freshly ironed shirt, he mapped out three super-clever detours! He zig-zagged under the covered cloth bazaar awnings, slipped sideways down narrow Brass-Smith Alley, and trotted behind the dry stone wall of the town library. Certain he had outsmarted the sky, Raghav turned the final corner onto his own front step—just as a swift gust pushed that very cloud overhead and poured a cool curtain of rain straight onto his nose, watering the drooping marigold pots he had forgotten to water all morning! Tucking his canvas flute case safe under his arm, Raghav laughed in the rain: some appointments arrive right ahead of our cleverest plans.",
+          "kural_recitation": {
+            "tamil_text": "ஊழிற் பெருவலி யாவுள மற்றொன்று\nசூழினுந் தான்முந் துறும்.",
+            "native_pronunciation_guide": "OO-zhir PEH-ru-va-li YAA-vu-la MUT-ron-dru / SOO-zhi-nun THAAN-mun THOO-rum"
+          },
+          "meaning": "Finishing Chapter 38, Thiruvalluvar asks what force could ever be stronger than life's deep law of destiny! Even when we think up another clever route to dodge it, it arrives right ahead of us at the next turn.",
+          "closing_line": "Even when we map out ten clever detours, life's bigger plan waits smiling at the next corner.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Ever taken a secret shortcut to outrun a raincloud? 🌧️🏃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Raghav took three clever detours to keep his shirt bone-dry!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Right at his front gate, the raincloud was already waiting! 🌼💧"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "No matter how cleverly he zig-zagged, the rain arrived first!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊழிற் பெருவலி யாவுள மற்றொன்று / சூழினுந் தான்முந் துறும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "What is stronger than destiny? Plan around it, and it still arrives first!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Even after ten clever detours, life's bigger plan waits ahead! 🌦️✨"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
