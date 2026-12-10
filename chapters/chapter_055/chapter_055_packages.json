@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 55,
+  "kural_range": [
+    541,
+    550
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 541,
+      "chapter_number": 55,
+      "chapter_name_tamil": "செங்கோன்மை",
+      "chapter_name_english": "The Right Sceptre",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Referee Who Wouldn't Pick Favorites!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "True justice means investigating the facts carefully, showing zero favoritism even to close friends or family, staying completely impartial, and deciding according to clear rules.",
+      "master_script": {
+        "hook_0_to_3s": "Come on, Kavin, I'm your cousin, so call that winning point for my kite!",
+        "story": "At the terrace kite-flying finals, Mukil's crimson kite and Priya's indigo kite tangled right above the boundary pole. Mukil nudged his ten-year-old cousin Kavin, the match referee, expecting an easy whistle in his favor. Instead of guessing or siding with family, Kavin knelt beside the chalk boundary line, checked the wind-streamer video on Priya's tablet, and opened the club rulebook with both flyers. The replay showed Mukil's string had crossed the white post first. Kavin calmly awarded Priya the point, and Mukil nodded in respect and shook her hand.",
+        "kural_narration": {
+          "tamil_line1": "ஓர்ந்துகண் ணோடாது இறைபுரிந்து யார்மாட்டும்",
+          "tamil_line2": "தேர்ந்துசெய் வஃதே முறை.",
+          "pronunciation_syllables": "Orn-dhu-kan No-daa-dhu I-rai-pu-rin-dhu Yaar-maat-tum | Thern-dhu-sey Vaq-dhe Mu-rai",
+          "iso_15919": "ōrntukaṇ ṇōṭātu iṟaipurintu yārmāṭṭum / tērntucey vaḵtē muṟai.",
+          "recitation_cadence_note": "Steady, dignified, clear tempo (~88 BPM). Articulate the four measured steps of justice cleanly across the first line ('Orndhukan · notaadhu · iraipurindhu · yaarmaattum'), pause briefly after 'yaarmaattum', and give crisp, resonant weight to the aytham sound in 'வஃதே முறை' ('vaqdhe murai')."
+        },
+        "kid_friendly_meaning": "Opening Chapter Fifty-Five on 'The Right Sceptre'—fair leadership—Thiruvalluvar explains the four steps of true justice: examine what really happened, never lean toward favorites no matter who they are, keep a balanced heart, and consult wise rules before acting.",
+        "memorable_closing_line": "True fairness checks the facts, follows the rules, and plays no favorites."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp 2.5D/3D sunlit rooftop-terrace animation with vibrant paper-kite textures, breezy sky gradients, and clean geometric referee chalk lines.",
+          "color_palette": [
+            "#E63946 (Crimson Paper Kite)",
+            "#1D3557 (Indigo Sky Flyer)",
+            "#FFB703 (Golden Balance Scale)",
+            "#F1FAEE (Chalk Line White)",
+            "#457B9D (Breezy Terrace Blue)"
+          ],
+          "character_design": "Kavin (age 10): observant dark eyes, navy referee cap, striped cotton tee, wooden whistle on a cord, carrying a small pocket rulebook. Mukil (age 11): energetic cousin in an orange jersey holding a wooden kite spool. Priya (age 10): focused flyer in a teal kurta with braided hair.",
+          "motion_graphics_and_icons": "Four-step golden justice checklist icons (Magnifying Glass -> Balanced Scale -> Equal Heart -> Open Rulebook), dotted replay trajectory arc around the chalk post, and radiant golden Olai Chuvadi scroll flanked by balanced brass scales."
+        },
+        "audio_direction": {
+          "bgm": "Starts with brisk rhythmic hand-percussion and plucked acoustic guitar (106 BPM) matching windy kite energy; settles into a thoughtful marimba and woodwind pulse during Kavin's inspection at 0:11; transitions at 0:24 to stately classical veena and mridangam; finishes at 0:43 with an upbeat brass-and-strings resolution.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Snappy paper-kite flutter in brisk wind + playful elbow-nudge 'boop'"
+            },
+            {
+              "time": "0:05",
+              "cue": "Twanging kite-string tangle + expectant crowd murmur"
+            },
+            {
+              "time": "0:12",
+              "cue": "Crisp tablet replay 'click-whir' + pocket rulebook pages ruffling"
+            },
+            {
+              "time": "0:19",
+              "cue": "Clear referee whistle 'tweet!' + friendly palm handshake clap"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant brass-bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Two kites soaring smoothly upward + bright celebratory chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif font with deep indigo outline, crisp white fill, and '#FFB703' golden-scale karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "On a breezy rooftop terrace, Mukil grins and nudges 10-year-old referee Kavin while pointing up at two tangled red and blue kites fluttering above a chalk-marked pole.",
+            "graphics_and_overlays": "Speech-bubble badge with a tilting scale icon: 'PICK FAMILY OR BE FAIR?'",
+            "audio_and_sfx": "Brisk kite-paper flutter + playful nudge sound.",
+            "on_screen_caption_en": "\"I'm your cousin, Kavin—call the point for my kite!\" 🪁"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Mukil holds his spool expectantly while Priya stands beside her blue kite string waiting for a fair call; Kavin holds up one calm palm instead of blowing his whistle right away.",
+            "graphics_and_overlays": "Split frame showing Crimson Kite vs. Indigo Kite tangled over the boundary flag.",
+            "audio_and_sfx": "Rhythmic guitar pulse + taut kite-string hum.",
+            "on_screen_caption_en": "Two kites tangled at the post, and Mukil expected a family favor."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin kneels by the chalk boundary, reviews the wind-marker clip with both flyers, and points to the diagram in the club rulebook showing Mukil's red line crossed out of bounds first.",
+            "graphics_and_overlays": "Glowing dotted replay line + 3 pop-up badges: '1. Check Facts · 2. No Favorites · 3. Check Rules'.",
+            "audio_and_sfx": "Thoughtful marimba notes + crisp page-turn and replay click.",
+            "on_screen_caption_en": "Kavin checked the chalk line, the replay, and the rulebook with both flyers."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin blows a clean whistle awarding Priya the point; Mukil nods at the fair proof and shakes Priya's hand as a golden balance scale icon transforms into the unfurling palm-leaf scroll.",
+            "graphics_and_overlays": "Balanced golden scale glowing steadily before morphing into the Olai Chuvadi.",
+            "audio_and_sfx": "Clean referee whistle + warm woodwind transition into veena.",
+            "on_screen_caption_en": "Fair proof beat favoritism, and both players trusted the call! ⚖️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi scroll hovers against the bright blue sky flanked by an ancient royal sceptre ('Sengol') and balanced scales. Each Tamil seer lights up in 4+3 rhythm.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden sceptre-tip karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஓர்ந்துகண் ணோடாது இறைபுரிந்து யார்மாட்டும் / தேர்ந்துசெய் வஃதே முறை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Four illustrated medallions light up in sequence above the cheering terrace kids: a magnifying glass, two equal hearts, a level scale, and a book of wise laws.",
+            "graphics_and_overlays": "4-step visual formula: 'Investigate ➔ No Favorites ➔ Stay Balanced ➔ Follow Wise Rules = Justice!'",
+            "audio_and_sfx": "Warm uplifting strings and gentle chime accents on each medallion.",
+            "on_screen_caption_en": "Examine facts, show zero bias, stay balanced, and follow wise rules."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Red and blue kites soar side by side into the clear sky as Kavin adjusts his referee cap with a quiet nod, framing smoothly back toward the terrace skyline of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #541 · Chapter 55: The Right Sceptre'.",
+            "audio_and_sfx": "Crisp acoustic-orchestral finish + breezy kite swoosh.",
+            "on_screen_caption_en": "True fairness checks the facts, follows the rules, and plays no favorites! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 541,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மொட்டைமாடிப் பட்டம் விடும் போட்டியில் நடுவராக நிற்கும் சிறுவன் உறவினருக்காகச் சாயாமல் விதிமுறைப்படி தீர்ப்பளிக்கும் காட்சியின் வழியே, 'ஓர்ந்து, கண்ணோடாது, இறைபுரிந்து, தேர்ந்து செய்தல்' என்ற செங்கோன்மையின் நான்கு படிகளைக் குழந்தைகளுக்குத் தெளிவாக்குகிறது.",
+          "hook_0_to_3s": "கவின், நான் உன் சொந்த அத்தை பையன் தானே, என் பட்டத்துக்கு வெற்றிப் புள்ளியைக் கொடுத்துடு!",
+          "story": "மொட்டைமாடிப் பட்டம் விடும் இறுதிப் போட்டியில் முகிலின் சிவப்புப் பட்டமும் பிரியாவின் நீலப் பட்டமும் எல்லைக் கம்பருகே சிக்கிக் கொண்டன. நடுவராக நின்ற பத்து வயது கவினைத் தன் பக்கம் சாயச் சொல்லி முகில் மெதுவாகத் தோளைத் தட்டினான். ஆனால் கவின் அவசரப்படவும் இல்லை, உறவுக்காகச் சாயவும் இல்லை. சுண்ணாம்பு எல்லையைப் பரிசோதித்து, காற்று நாடாப் பதிவையும் ஆட்ட விதிப் புத்தகத்தையும் இருவர் முன்னிலையிலும் ஆராய்ந்தான். முகிலின் நூல்தான் முதலில் எல்லையைத் தாண்டியது என்று தெரிந்ததும் பிரியாவுக்குப் புள்ளியை வழங்கினான்; முகிலும் மனதார ஏற்றுக் கொண்டு பிரியாவுக்குக் கை கொடுத்தான்.",
+          "kural_recitation": {
+            "tamil_text": "ஓர்ந்துகண் ணோடாது இறைபுரிந்து யார்மாட்டும்\nதேர்ந்துசெய் வஃதே முறை.",
+            "native_pronunciation_guide": "ஓர்ந்து-கண் · ணோடா-து · இறை-புரிந்-து · யார்-மாட்-டும் | தேர்ந்து-செய் · வஃ-தே · மு-றை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'செங்கோன்மை' அதிகாரத்தின் முதல் குறளில் திருவள்ளுவர் நீதியின் இலக்கணத்தைக் கூறுகிறார்: நடந்த உண்மையை நன்கு ஆராய்ந்து, எவரிடமும் பாரபட்சம் காட்டாமல், நடுநிலையோடு நின்று, விதிமுறைகளைத் தேர்ந்து முடிவெடுப்பதே நேர்மையான முறையாகும்.",
+          "closing_line": "உண்மையை ஆய்ந்து விதிப்படி நடப்பதே எந்நாளும் சிறந்த நீதி.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"கவின், நான் உன் உறவுக்காரன், எனக்கே புள்ளி கொடு!\" 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இரு பட்டங்கள் சிக்கியதும் முகில் சலுகையை எதிர்பார்த்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கவின் எல்லைக்கோட்டையும் ஆட்ட விதிப் புத்தகத்தையும் ஆராய்ந்தான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பாரபட்சமில்லாத தீர்ப்பை இருவருமே மகிழ்ச்சியோடு ஏற்றனர்! ⚖️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஓர்ந்துகண் ணோடாது இறைபுரிந்து யார்மாட்டும் / தேர்ந்துசெய் வஃதே முறை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஆராய்ந்து, சாயாமல், நடுநிலையோடு விதிப்படி செய்வதே நீதி!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உண்மையை ஆய்ந்து விதிப்படி நடப்பதே எந்நாளும் சிறந்த நீதி! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 541,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's four pillars of righteous judgment—ஓர்ந்து (investigating), கண்ணோடாது (without partiality), இறைபுரிந்து (upholding impartiality), and தேர்ந்து (consulting rules)—into a relatable peer-refereed rooftop kite match.",
+          "hook_0_to_3s": "Come on, Kavin, I'm your cousin, so call that winning point for my kite!",
+          "story": "At the terrace kite-flying finals, Mukil's crimson kite and Priya's indigo kite tangled right above the boundary pole. Mukil nudged his ten-year-old cousin Kavin, the match referee, expecting an easy whistle in his favor. Instead of guessing or siding with family, Kavin knelt beside the chalk boundary line, checked the wind-streamer replay with both flyers, and opened the club rulebook. The clip showed Mukil's string had crossed the white post first. Kavin calmly awarded Priya the point, and Mukil nodded in respect and shook her hand.",
+          "kural_recitation": {
+            "tamil_text": "ஓர்ந்துகண் ணோடாது இறைபுரிந்து யார்மாட்டும்\nதேர்ந்துசெய் வஃதே முறை.",
+            "native_pronunciation_guide": "ORN-dhu-kan NO-daa-dhu I-rai-pu-rin-dhu YAAR-maat-tum / THERN-dhu-sey VAQ-dhe MU-rai"
+          },
+          "meaning": "Opening Chapter Fifty-Five on 'The Right Sceptre,' poet Thiruvalluvar gives four clear steps for true fairness: investigate what really happened, show favoritism to nobody at all, keep an impartial heart, and consult wise rules before making your decision.",
+          "closing_line": "True fairness checks the facts, follows the rules, and plays no favorites.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"I'm your cousin, Kavin—call the point for my kite!\" 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Two kites tangled at the post, and Mukil expected a family favor."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Kavin checked the chalk line, the replay, and the rulebook."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Fair proof beat favoritism, and both flyers trusted the call! ⚖️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஓர்ந்துகண் ணோடாது இறைபுரிந்து யார்மாட்டும் / தேர்ந்துசெய் வஃதே முறை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Check facts, show zero bias, stay balanced, and follow wise rules!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "True fairness checks the facts, follows rules, and plays no favorites! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 542,
+      "chapter_number": 55,
+      "chapter_name_tamil": "செங்கோன்மை",
+      "chapter_name_english": "The Right Sceptre",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Cloud Above and the Elephant's Fair Staff!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Just as every living creature on Earth looks up to rain clouds for survival, citizens look to a leader's fair and protective governance to live safely and thrive.",
+      "master_script": {
+        "hook_0_to_3s": "Every frog, fern, and weaver-bird along the dry creek tilted its head toward one rumbling silver cloud.",
+        "story": "When the monsoon shower finally fell over Banyan Creek, fresh berries ripened and clear water filled the rocky pool! Yet the little creatures still went hungry, because a pack of pushy jackals blocked the bank and snapped at every squirrel and spotted fawn. Then old Tusker, the wise herd-leader elephant, marched down holding a straight bamboo branch like a guardian's staff. He nudged the bullies into a single polite line and kept steady watch so snail, sparrow, and deer could all drink safely side by side.",
+        "kural_narration": {
+          "tamil_line1": "வானோக்கி வாழும் உலகெல்லாம் மன்னவன்",
+          "tamil_line2": "கோல்நோக்கி வாழுங் குடி.",
+          "pronunciation_syllables": "Vaa-nok-ki Vaa-zhum U-la-kel-laam Man-na-van | Kol-nok-ki Vaa-zhung Ku-di",
+          "iso_15919": "vāṉōkki vāḻum ulakellām maṉṉavaṉ / kōlnōkki vāḻuṅ kuṭi.",
+          "recitation_cadence_note": "Flowing, poetic parallel cadence (~88 BPM). Mirror the musical symmetry between 'வானோக்கி வாழும்' ('Vaanokki vaazhum') in line 1 and 'கோல்நோக்கி வாழுங்' ('Kolnokki vaazhung') in line 2 so children hear the sky-to-sceptre comparison clearly."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar paints a vivid twin picture: every plant and creature on Earth depends on rain from the sky for food and water, and in the very same way, people in a community depend on a ruler's upright sceptre—fair, protective leadership—to live in peace.",
+        "memorable_closing_line": "Rain clouds feed the green earth, and fair leadership shelters everyone living upon it."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Painterly 2.5D/3D jungle-creek fable animation inspired by classic Panchatantra watercolors with lush rain-washed foliage, warm sunbeams, and expressive wildlife.",
+          "color_palette": [
+            "#4CC9F0 (Monsoon Cloud Silver-Blue)",
+            "#2D6A4F (Banyan Canopy Green)",
+            "#DDA15E (Tusker Sandstone Gold)",
+            "#BC6C25 (Bamboo Staff Ochre)",
+            "#FEFAE0 (Sunlit Creek Mist)"
+          ],
+          "character_design": "Pure wildlife cast (no humans): Old Tusker, a gentle dignified Asian elephant with wise amber eyes carrying a straight golden-green bamboo staff; bright yellow baya weaver-birds, a spotted chital fawn, tiny emerald tree-frogs, and three scruffy pushy jackals.",
+          "motion_graphics_and_icons": "Split-screen visual rhyme pairing a glowing Rain Cloud over sprouts with a glowing Golden Sceptre ('Sengol') over a peaceful community, shimmering water ripples, and palm-leaf scroll framed by banyan leaves."
+        },
+        "audio_direction": {
+          "bgm": "Opens with atmospheric bamboo marimba, rainstick, and gentle bansuri flute (96 BPM); shifts to sneaky low bassoon staccato when jackals crowd the pool; swells into warm horn and tabla dignity as Tusker steps in at 0:13; serene veena and flute at 0:24; lush nature-orchestra finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Low distant monsoon thunder roll + tree-frog 'ribbit' and weaver-bird chirp"
+            },
+            {
+              "time": "0:04",
+              "cue": "Refreshing rain shower splash filling rocky creek pool"
+            },
+            {
+              "time": "0:08",
+              "cue": "Yipping jackal scuffle + startled fawn hoof-tap"
+            },
+            {
+              "time": "0:13",
+              "cue": "Steady, resonant elephant footstep + bamboo staff tap on smooth stone"
+            },
+            {
+              "time": "0:24",
+              "cue": "Shimmering water-harp glissando + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle elephant trumpet of peace + joyful forest bird chorus"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Warm storybook serif-rounded font with forest-green outline, cream-white fill, and '#4CC9F0' / '#DDA15E' sky-to-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Along a parched forest creek beneath a giant banyan tree, tiny frogs, curling ferns, and yellow weaver-birds all tilt their heads upward at a rolling silver monsoon cloud.",
+            "graphics_and_overlays": "Upward dotted sightlines pointing to a glowing cloud icon.",
+            "audio_and_sfx": "Soft thunder rumble + expectant bird and frog calls.",
+            "on_screen_caption_en": "Every frog, fern, and bird looked up toward one silver rain cloud. 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Cool rain fills the creek pool and ripens figs, but three pushy jackals hog the water's edge, crowding out a thirsty spotted fawn and two squirrels.",
+            "graphics_and_overlays": "Contrast pop-up: 'Plenty of Rainwater... But No Fair Sharing!'",
+            "audio_and_sfx": "Rain splash followed by sneaky bassoon plucks and jackal yips.",
+            "on_screen_caption_en": "Rain filled the pool, yet pushy jackals blocked the smaller animals!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Old Tusker the herd-leader elephant arrives holding a straight bamboo staff in his trunk, calmly tapping a stone to line everyone up—including the sheepish jackals—for fair turns.",
+            "graphics_and_overlays": "Warm golden protective aura radiating from Tusker's upright bamboo staff.",
+            "audio_and_sfx": "Dignified horn motif + steady bamboo tap on creek stone.",
+            "on_screen_caption_en": "Wise Tusker raised his bamboo staff and set fair turns for everyone."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Snail, sparrow, fawn, and jackal drink peacefully together under Tusker's watchful eye as the bamboo staff shimmers into a royal golden sceptre and unfurls the Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Visual twin icons: 'Rain Cloud = Life' paired with 'Fair Sceptre = Safe Peace'.",
+            "audio_and_sfx": "Peaceful bansuri flute bridging into classical veena.",
+            "on_screen_caption_en": "Rain gave the forest water, and fair rule let every creature enjoy it! 🐘"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi scroll floats above the sparkling banyan creek beneath a sunlit rain cloud. Each Tamil seer illuminates in 4+3 rhythm.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing raindrop-and-sceptre karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வானோக்கி வாழும் உலகெல்லாம் மன்னவன் / கோல்நோக்கி வாழுங் குடி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side animated panorama: on the left, gentle rain nourishes forests and fields; on the right, a wise ruler's upright golden sceptre shelters bustling villages and playgrounds.",
+            "graphics_and_overlays": "Parallel diagram: 'Living World ➔ Looks to Rain | Citizens ➔ Look to Fair Leadership'.",
+            "audio_and_sfx": "Warm orchestral strings with gentle santoor ripples.",
+            "on_screen_caption_en": "All life looks to the sky for rain; people look to leaders for justice!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Weaver-birds perch happily along Tusker's raised bamboo staff as silver clouds drift overhead, seamlessly echoing the upward sky-gaze of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #542 · Chapter 55: The Right Sceptre'.",
+            "audio_and_sfx": "Uplifting nature-symphonic cadence + cheerful bird trill.",
+            "on_screen_caption_en": "Rain clouds feed the earth, and fair leadership shelters everyone on it! 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 542,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மழையால் உணவு கிடைத்தாலும் செங்கோல் என்னும் பாதுகாப்பு இருந்தால்தான் உயிர்கள் அமைதியாக வாழ முடியும் என்ற பரிமேலழகர் உரை நயத்தை, ஆலமர ஓடையின் விலங்குகள் கதையின் மூலம் குழந்தைகளுக்கு எளிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "வறண்ட ஓடைக்கரையில் இருந்த தவளை, செடி, தூக்கணாங்குருவி எல்லாம் உருளும் ஒரே ஒரு மழைமேகத்தை அண்ணாந்து பார்த்தன.",
+          "story": "ஆலமர ஓடையில் மழை கொட்டியதும் குளம் நிரம்பியது, பழங்களும் பழுத்தன! ஆனாலும் சிறிய உயிர்களால் தண்ணீர் குடிக்க முடியவில்லை; முரட்டு நரிகள் கரையை மறித்து அணிலையும் புள்ளிமானையும் விரட்டின. அப்போது கூட்டத்தின் மூத்த யானை தன் தும்பிக்கையில் நேர்த்தியான மூங்கில் தண்டைச் செங்கோல் போல ஏந்தி வந்தது. முந்தியடித்த நரிகளை வரிசையில் நிறுத்தி நீதியான காவல் காத்ததும், நத்தை முதல் மான் வரை எல்லா உயிர்களும் அச்சமின்றி அருகருகே நீர் அருந்தின.",
+          "kural_recitation": {
+            "tamil_text": "வானோக்கி வாழும் உலகெல்லாம் மன்னவன்\nகோல்நோக்கி வாழுங் குடி.",
+            "native_pronunciation_guide": "வா-னோக்-கி · வா-ழும் · உல-கெல்-லாம் · மன்-ன-வன் | கோல்-நோக்-கி · வா-ழுங் · கு-டி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உலகத்தில் உள்ள பயிர்களும் உயிர்களும் வானத்து மழையை நம்பியே உயிர் வாழ்கின்றன; அதுபோல ஒரு நாட்டின் குடிமக்கள் அனைவரும் ஆட்சியாளரின் நேர்மையான செங்கோலை—நல்லாட்சியை—நம்பியே பாதுகாப்பாக வாழ்கின்றனர் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "மழை மண்ணைச் செழிக்கச் செய்யும், நேர்மையான ஆட்சி மக்களைக் காத்து நிற்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தவளையும் குருவியும் செடியும் மழைமேகத்தை அண்ணாந்து பார்த்தன. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மழையால் குளம் நிரம்பியும் முரட்டு நரிகள் கரையை மறித்தன!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மூத்த யானை மூங்கில் கோலை உயர்த்தி அனைவருக்கும் சம வரிசை அமைத்தது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மழை நீரைத் தந்தது, நேர்மையான காவல் பாதுகாப்பைத் தந்தது! 🐘"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வானோக்கி வாழும் உலகெல்லாம் மன்னவன் / கோல்நோக்கி வாழுங் குடி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உயிர்கள் மழையை நம்பி வாழும்; மக்கள் நல்லாட்சியை நம்பி வாழ்வர்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "மழை மண்ணைச் செழிக்கச் செய்யும், நல்லாட்சி மக்களைக் காக்கும்! 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 542,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings out Parimelazhagar's classical insight—that rain creates food and water while the upright sceptre ('Sengol') provides the security needed to enjoy them—through a pure wildlife fable at Banyan Creek.",
+          "hook_0_to_3s": "Every frog, fern, and weaver-bird along the dry creek tilted its head toward one rumbling silver cloud.",
+          "story": "When the monsoon shower finally fell over Banyan Creek, fresh berries ripened and clear water filled the rocky pool! Yet the smaller creatures still went thirsty, because a pack of pushy jackals blocked the bank and snapped at every squirrel and spotted fawn. Then old Tusker, the wise herd-leader elephant, stepped forward holding a straight bamboo branch like a guardian's staff. He nudged the bullies into a single polite queue and stood watch so snail, sparrow, and deer could all drink safely side by side.",
+          "kural_recitation": {
+            "tamil_text": "வானோக்கி வாழும் உலகெல்லாம் மன்னவன்\nகோல்நோக்கி வாழுங் குடி.",
+            "native_pronunciation_guide": "VAA-nok-ki VAA-zhum OO-la-kel-laam MAN-na-van / KOL-nok-ki VAA-zhung KU-di"
+          },
+          "meaning": "Poet Thiruvalluvar pairs two great life-givers side by side: just as every living creature on Earth looks up to rain clouds to survive, people in a community look to a leader's upright sceptre—fair, protective governance—to live safely and thrive.",
+          "closing_line": "Rain clouds feed the green earth, and fair leadership shelters everyone living upon it.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Every frog, fern, and bird looked up at one silver rain cloud. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Rain filled the creek, yet pushy jackals blocked the smaller animals!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Wise Tusker raised his bamboo staff and set fair turns for all."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Rain brought water, and fair rule let every creature share it! 🐘"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வானோக்கி வாழும் உலகெல்லாம் மன்னவன் / கோல்நோக்கி வாழுங் குடி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "All life looks to the sky for rain; citizens look to leaders for fairness!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Rain clouds feed the earth, and fair leadership shelters everyone! 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 543,
+      "chapter_number": 55,
+      "chapter_name_tamil": "செங்கோன்மை",
+      "chapter_name_english": "The Right Sceptre",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Flying Tiffin Lid and the Rule-Free Hall!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Both books of wisdom and acts of kindness depend on fair, orderly governance as their steady foundation.",
+      "master_script": {
+        "hook_0_to_3s": "BONK! A flying tiffin lid bounced off a tuba and landed upside-down on a tower of library books.",
+        "story": "When eleven-year-old hall monitor Nila announced a 'Zero-Rules Saturday' at the neighborhood community center, everyone meant well! The reading club opened ancient science books while volunteers carried trays of free sprout salad for guests. Within thirty seconds, skateboarders zoomed through the aisle, the brass-band drummer backed straight into the bookshelf, and poor Arun wore a bowl of green gram sprouts like a curly hat! Laughing, Nila tapped her wooden marshal baton and marked neat lanes for quiet study and charity tables—and suddenly both learning and kindness ran smoothly!",
+        "kural_narration": {
+          "tamil_line1": "அந்தணர் நூற்கும் அறத்திற்கும் ஆதியாய்",
+          "tamil_line2": "நின்றது மன்னவன் கோல்.",
+          "pronunciation_syllables": "An-dha-nar Noor-kum A-rath-thir-kum Aa-dhi-yaai | Nin-dra-dhu Man-na-van Kol",
+          "iso_15919": "antaṇar nūṟkum aṟattiṟkum ātiyāy / niṉṟatu maṉṉavaṉ kōl.",
+          "recitation_cadence_note": "Clear, resonant, foundational cadence (~88 BPM). Give balanced weight to the twin pillars 'அந்தணர் நூற்கும்' ('Andhanar noorkum') and 'அறத்திற்கும்' ('araththirkum'), rise warmly on 'ஆதியாய்' ('aadhiyaai'), and land with steady authority on 'நின்றது மன்னவன் கோல்' ('nindradhu mannavan kol')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that wise books of learning and everyday acts of goodness both stand upon one sturdy base: fair, reliable order! Without an upright leader keeping peace and clear rules, neither quiet study nor helpful charity can thrive.",
+        "memorable_closing_line": "Wise books and kind deeds both stand tall on the foundation of fair order."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, expressive 2.5D/3D comic-storybook animation with lively slapstick squash-and-stretch motion, bright community-hall banners, and warm architectural symmetry.",
+          "color_palette": [
+            "#FB8500 (Tiffin Brass Orange)",
+            "#219EBC (Library Teal Blue)",
+            "#8ECAE6 (Chalk Lane Sky)",
+            "#FFB703 (Golden Foundation Pillar)",
+            "#3A5A40 (Sprout Salad Green)"
+          ],
+          "character_design": "Nila (age 11): quick-thinking hall captain in a mustard vest with a striped wooden marshal baton. Arun (age 9): good-natured volunteer carrying a stainless-steel sprout tray, wearing round glasses. Background cast of young tuba player, quiet readers, and lively scooter riders.",
+          "motion_graphics_and_icons": "Comic 'BONK!' starburst, domino-trail dotted arrows during the hall pileup, glowing floor-lane ribbons snapping into tidy order, and an architectural foundation stone supporting an Open Book icon and a Kind Heart icon."
+        },
+        "audio_direction": {
+          "bgm": "Starts with bouncy comedic tuba, xylophone, and pizzicato strings (114 BPM) for the chaotic hall mishap; snaps cleanly on a crisp baton tap at 0:13 into a tidy, cheerful acoustic-marimba groove; shifts to serene Tamil veena and flute at 0:24; ends with a bright orchestral chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Metallic tiffin-lid 'BONK!' + comical low tuba 'bwomp!'"
+            },
+            {
+              "time": "0:06",
+              "cue": "Rolling skateboard wheels + wobbling book-stack rattle"
+            },
+            {
+              "time": "0:10",
+              "cue": "Soft leafy 'plop!' as sprout salad lands on Arun's head + friendly giggles"
+            },
+            {
+              "time": "0:14",
+              "cue": "Two crisp wooden baton taps + tidy floor-tape 'zip!'"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple-bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Turning book page + clinking charity cups + cheerful final chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bouncy rounded bold font with deep navy outline, white fill, and '#FFB703' golden-pillar karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze-frame mid-air comedy: a shiny steel tiffin lid ricochets off a brass tuba bell and lands spinning atop a tall stack of encyclopedias while 11-year-old Nila watches wide-eyed.",
+            "graphics_and_overlays": "Comic sound badge: 'BONK! · ZERO-RULES SATURDAY?!'",
+            "audio_and_sfx": "Metallic tiffin 'bonk!' + comedic tuba honk.",
+            "on_screen_caption_en": "BONK! A flying tiffin lid bounced straight off a tuba! 🎺📚"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "In the crowded hall, readers try studying while scooter kids zig-zag past the drummer, bumping Arun's charity snack tray until green sprouts land comically like a wig on Arun's head!",
+            "graphics_and_overlays": "Wobbly domino arrows: 'Study Corner + Band + Scooters = Total Tangle!'",
+            "audio_and_sfx": "Fast xylophone scramble + book tumble + friendly giggles.",
+            "on_screen_caption_en": "Without hall rules, the band bumped the books and spilled the snacks!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Chuckling as she helps brush sprouts off Arun's glasses, Nila taps her wooden marshal baton twice and unrolls neat colored floor lanes separating the Quiet Library Zone, Music Stage, and Charity Table.",
+            "graphics_and_overlays": "Glowing tidy zone signs snapping into place: 'Quiet Books · Helping Hands · Music Lane'.",
+            "audio_and_sfx": "Two crisp baton taps + upbeat rhythmic marimba groove.",
+            "on_screen_caption_en": "Nila tapped her baton and organized clear, fair lanes for everyone."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Now readers turn pages in peace while Arun happily serves fresh sprout cups nearby; Nila's upright wooden baton glows gold and rises into the unfurling Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Golden foundation beam holding up 'Books of Wisdom' + 'Kind Deeds'.",
+            "audio_and_sfx": "Gentle flute melody bridging smoothly into classical veena.",
+            "on_screen_caption_en": "With fair order in place, both study and kindness flourished! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi scroll hovers over a carved stone pedestal where a golden sceptre supports a palm-leaf book and a lotus of virtue. Each Tamil seer glows in 4+3 rhythm.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden pillar-gem karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அந்தணர் நூற்கும் அறத்திற்கும் ஆதியாய் / நின்றது மன்னவன் கோல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "An animated cutaway temple-and-school archway shows a golden sceptre as the keystone base holding up two bright towers: one of scholarly books and one of neighbours helping neighbours.",
+            "graphics_and_overlays": "Visual diagram: 'Fair Governance (Base) ➔ Supports Wise Learning + Everyday Goodness!'",
+            "audio_and_sfx": "Warm orchestral strings with bright bell accents.",
+            "on_screen_caption_en": "Fair, steady leadership is the base that lets wisdom and goodness thrive!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Arun gives a cheerful thumbs-up holding a neat tiffin lid while Nila rests her marshal baton upright beside the thriving reading table, framing back neatly toward Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #543 · Chapter 55: The Right Sceptre'.",
+            "audio_and_sfx": "Playful brass-and-strings cadence + crisp chime.",
+            "on_screen_caption_en": "Wise books and kind deeds both stand tall on fair order! 🏛️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 543,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அறிவு நூல்களும் அறச்செயல்களும் தடையின்றி நடைபெற நேர்மையான ஒழுங்கும் ஆட்சியுமே அடிப்படை என்ற வள்ளுவரின் கருத்தை, சமுதாயக் கூடத்தில் நிகழும் நகைச்சுவைக் குழப்பத்தின் வழியே குழந்தைகளுக்கு உணர்த்துகிறது.",
+          "hook_0_to_3s": "படார்! பறந்து வந்த டிபன் மூடி பெரிய ஊதுகுழலில் பட்டு நேராகப் புத்தக அடுக்கின் மேல் கவிழ்ந்தது!",
+          "story": "பதினொரு வயது நிலா சனிக்கிழமை சமுதாயக் கூடத்தில் 'இன்று எந்த விதியும் வேண்டாம், எல்லோரும் நல்லதே செய்வோம்' என்று அறிவித்தாள்! ஒரு பக்கம் வாசகர் வட்டம் அறிவியல் நூல்களைப் பிரித்தது; மறுபக்கம் அருண் விருந்தினருக்குப் பாசிப்பயறு சுண்டல் தட்டை ஏந்தி வந்தான். அரை நிமிடத்தில் வண்டி ஓட்டிய சிறுவர்கள் குறுக்கே பாய, மேளக்காரர் பின்னோக்கி வந்து புத்தக அலமாரியில் மோத, சுண்டல் கிண்ணம் அருண் தலையில் தொப்பி போலக் கவிழ்ந்தது! சிரித்துக் கொண்டே நிலா தன் வழிகாட்டும் கோலால் அமைதி நூலகத்திற்கும் சேவை மேசைக்கும் தனித்தனி வழிகளை வகுத்ததும், கல்வியும் அறமும் அழகாக நடந்தன!",
+          "kural_recitation": {
+            "tamil_text": "அந்தணர் நூற்கும் அறத்திற்கும் ஆதியாய்\nநின்றது மன்னவன் கோல்.",
+            "native_pronunciation_guide": "அந்-தணர் · நூற்-கும் · அறத்-திற்-கும் · ஆதி-யாய் | நின்-றது · மன்-னவன் · கோல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அறிவோர் போற்றும் சிறந்த நூல்களுக்கும் மக்கள் செய்யும் அறச்செயல்களுக்கும் ஆணிவேராகவும் அடிப்படையாகவும் நின்று காப்பது ஆட்சியாளரின் நேர்மையான செங்கோலே என்று திருவள்ளுவர் விளக்குகிறார்.",
+          "closing_line": "நல்ல நூல்களும் நற்செயல்களும் நேர்மையான ஒழுங்கின் மீதே நிமிர்ந்து நிற்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்! டிபன் மூடி ஊதுகுழலில் பட்டுப் புத்தகத்தில் விழுந்தது! 🎺📚"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "விதிமுறை இல்லாததால் புத்தகங்களும் சுண்டல் தட்டும் சரிந்தன!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நிலா வழிகாட்டும் கோலால் எல்லாச் செயலுக்கும் தனி வழி வகுத்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நல்ல ஒழுங்கு வந்ததும் படிப்பும் உதவியும் சிறப்பாக நடந்தன! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அந்தணர் நூற்கும் அறத்திற்கும் ஆதியாய் / நின்றது மன்னவன் கோல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சிறந்த நூல்களுக்கும் அறத்திற்கும் அடிப்படை நேர்மையான ஆட்சியே!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நூல்களும் நற்செயல்களும் நேர்மையான ஒழுங்கின் மீதே நிற்கும்! 🏛️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 543,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Mu. Varadarajan, Solomon Pappaiya, and Parimelazhagar's teaching—that scriptures/books of wisdom and virtuous deeds cannot function without the bedrock of fair governance—through a lighthearted community-hall slapstick mishap.",
+          "hook_0_to_3s": "BONK! A flying tiffin lid bounced off a tuba and landed upside-down on a tower of library books.",
+          "story": "When eleven-year-old hall monitor Nila announced a 'Zero-Rules Saturday' at the neighborhood community center, everyone meant well! The reading club opened science books while volunteers carried trays of free sprout salad for guests. Within thirty seconds, scooters zoomed down the aisle, the brass-band drummer backed straight into the bookshelf, and poor Arun wore a bowl of green gram sprouts like a curly hat! Laughing, Nila tapped her wooden baton and marked clear lanes for quiet study and charity tables—and right away both learning and kindness ran smoothly!",
+          "kural_recitation": {
+            "tamil_text": "அந்தணர் நூற்கும் அறத்திற்கும் ஆதியாய்\nநின்றது மன்னவன் கோல்.",
+            "native_pronunciation_guide": "AN-dha-nar NOOR-kum UH-rath-thir-kum AA-dhi-yaai / NIN-dra-dhu MAN-na-van KOL"
+          },
+          "meaning": "Poet Thiruvalluvar reminds us that books of wisdom and acts of kindness both rest on one essential foundation: fair, orderly leadership! Without clear rules and steady protection, neither quiet learning nor everyday goodness can flourish.",
+          "closing_line": "Wise books and kind deeds both stand tall on the foundation of fair order.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "BONK! A flying tiffin lid bounced straight off a tuba! 🎺📚"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "With zero rules, the band bumped the books and spilled the snacks!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Nila tapped her baton and marked clear, fair lanes for everyone."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Once fair order returned, study and kindness both thrived! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அந்தணர் நூற்கும் அறத்திற்கும் ஆதியாய் / நின்றது மன்னவன் கோல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Fair leadership is the foundation for wise books and good deeds!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Wise books and kind deeds both stand tall on fair order! 🏛️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 544,
+      "chapter_number": 55,
+      "chapter_name_tamil": "செங்கோன்மை",
+      "chapter_name_english": "The Right Sceptre",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why the Whole Market Rushed to Shelter One Ledger!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "When a leader governs justly while embracing people with kindness and timely care, the entire community stands loyally beside that leader.",
+      "master_script": {
+        "hook_0_to_3s": "What makes an entire busy marketplace rush to help one leader without being asked a single word?",
+        "story": "From her mother's jasmine stall on a drizzly Tuesday morning, nine-year-old Selvi watched Market Master Velan walk the stone lane with his brass measuring rod. Velan checked every vendor's balance scale fairly so no buyer was cheated, yet he also paused to drape a dry tarpaulin over an elderly spinach-seller's cart and helped a young porter wedge a slipping wheel with kind words. Moments later, a sudden wind gust blew Velan's attendance ledger open across the wet courtyard. Instantly, six stallholders ran out with umbrellas and cloth wraps, returning every sheet clean and dry.",
+        "kural_narration": {
+          "tamil_line1": "குடிதழீஇக் கோலோச்சும் மாநில மன்னன்",
+          "tamil_line2": "அடிதழீஇ நிற்கும் உலகு.",
+          "pronunciation_syllables": "Ku-di-dha-zhee-ik Ko-loch-chum Maa-ni-la Man-nan | A-di-dha-zhee-i Nir-kum U-la-ku",
+          "iso_15919": "kuṭitaḻīik kōlōccum mānila maṉṉaṉ / aṭitaḻīi niṟkum ulaku.",
+          "recitation_cadence_note": "Warm, affectionate, lyrical tempo (~86 BPM). Glide smoothly through the classical alapedai elongation in both 'குடிதழீஇக்' ('Kudidhazhee-ik') and 'அடிதழீஇ' ('Adidhazhee-i'), highlighting the poetic echo between the ruler embracing the people and the world embracing his footsteps."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar shares a timeless secret of leadership: when a ruler combines fair rules with genuine warmth—speaking kindly and helping people whenever they struggle—everyone in the land gladly stands together in loyal support of that leader.",
+        "memorable_closing_line": "A leader who holds every person with care never walks alone."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm observational 2.5D/3D slice-of-life animation set in a rain-kissed South Indian morning flower-and-produce market with glistening cobblestones, woven baskets, and soft lantern glow.",
+          "color_palette": [
+            "#FFB703 (Marigold Garland Gold)",
+            "#588157 (Fresh Greens Leaf)",
+            "#457B9D (Morning Drizzle Slate-Blue)",
+            "#E76F51 (Terracotta Market Awning)",
+            "#FAF3DD (Jasmine & Ledger Cream)"
+          ],
+          "character_design": "Selvi (age 9): quiet observant girl stringing jasmine buds in a deep-blue pavadai skirt. Market Master Velan (40s): calm, upright supervisor in a neat khadi shirt carrying a polished brass measuring rod and cloth-bound ledger. Friendly diverse market vendors with colourful umbrellas.",
+          "motion_graphics_and_icons": "Gentle golden heart-and-scale ripples wherever Velan helps a stallholder, swirling wind ribbons lifting ledger pages caught under bright umbrellas, and a poetic visual echo linking 'Embracing Hands' ('குடிதழீஇ') to 'Loyal Circle' ('அடிதழீஇ')."
+        },
+        "audio_direction": {
+          "bgm": "Begins with gentle morning acoustic guitar, soft rain ambience, and light tabla pulse (92 BPM); adds a gusty flute swirl at 0:13 followed by warm cello and santoor camaraderie; transitions at 0:24 into expressive Tamil veena; concludes at 0:43 with a glowing heartfelt ensemble chord.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft morning drizzle + distant market bell and gentle bustle"
+            },
+            {
+              "time": "0:05",
+              "cue": "Clean brass scale 'ting' + rustle of waterproof tarpaulin sheet"
+            },
+            {
+              "time": "0:12",
+              "cue": "Sudden breezy wind whoosh + fluttering ledger pages"
+            },
+            {
+              "time": "0:16",
+              "cue": "Popping open of three cloth umbrellas + footsteps hurrying on wet stone"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm resonant tambura-and-bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Harmonious market chime + gentle uplifting string swell"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean humanist rounded font with warm slate-navy outline, soft cream-white fill, and '#FFB703' marigold-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "In a drizzly morning market courtyard, six flower and vegetable vendors suddenly dash forward with colourful umbrellas toward one man in the center lane while 9-year-old Selvi watches curiously.",
+            "graphics_and_overlays": "Subtle glowing riddle caption box: 'WHY DID EVERYONE RUSH TO HELP HIM?'",
+            "audio_and_sfx": "Umbrella pops + brisk footsteps on wet cobblestones.",
+            "on_screen_caption_en": "What makes a whole marketplace rush to help one leader? ☂️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Moments earlier, Selvi watches Market Master Velan inspect brass scales fairly, then kindly help an elderly greens-seller secure her rain tarp and steady a young porter's wobbling cartwheel.",
+            "graphics_and_overlays": "Twin warm badges beside Velan: 'Fair Rules' + 'Caring Hands'.",
+            "audio_and_sfx": "Gentle acoustic guitar + brass scale ding + soft drizzle.",
+            "on_screen_caption_en": "Velan checked every scale fairly, yet paused to help every struggling vendor."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A sudden gust blows Velan's ledger pages toward the puddles—and every vendor he cared for leaps out with umbrellas and dry cloths, catching and returning every page spotless.",
+            "graphics_and_overlays": "Golden circle of umbrellas forming a protective ring around Velan.",
+            "audio_and_sfx": "Wind whoosh followed by warm cello and santoor notes.",
+            "on_screen_caption_en": "When wind scattered his ledger, the whole market shielded every page!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Velan bows his head in quiet gratitude to the smiling circle of stallholders while Selvi ties a finished jasmine strand; Velan's brass measuring rod glows into the golden Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Circular arrow: 'Care for the People ➔ The People Stand Beside You'.",
+            "audio_and_sfx": "Warm flute phrase flowing seamlessly into classical veena.",
+            "on_screen_caption_en": "Because he held people with care, everyone stood loyally by him. 💛"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi scroll unfurls above the lantern-lit market archway, adorned with a royal sceptre wrapped gently in jasmine garland. Each Tamil seer glows in 4+3 rhythm.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing marigold-petal karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "குடிதழீஇக் கோலோச்சும் மாநில மன்னன் / அடிதழீஇ நிற்கும் உலகு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook illustration of a compassionate monarch walking among farmers, artisans, and children—listening kindly and ruling fairly—while the whole community walks joyfully beside him.",
+            "graphics_and_overlays": "Clean visual equation: 'Loving Care + Fair Rule = Lasting Trust of the World!'",
+            "audio_and_sfx": "Heartfelt orchestral strings and gentle bell chimes.",
+            "on_screen_caption_en": "Rule fairly and care warmly for people, and the whole world stands with you!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Rain clouds part into morning sun over the glistening market lane as Velan continues his peaceful walk surrounded by friendly waves, looping smoothly into the courtyard view of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #544 · Chapter 55: The Right Sceptre'.",
+            "audio_and_sfx": "Warm acoustic-orchestral resolution + soft morning bell.",
+            "on_screen_caption_en": "A leader who holds every person with care never walks alone. 🌼"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 544,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "இன்சொல் கூறியும் தளர்ந்தோருக்கு உதவியும் நேர்மையாக வழிநடத்துவதே 'குடிதழீஇக் கோலோச்சுதல்' என்ற பரிமேலழகர் விளக்கத்தை, தூறல் விழும் காலைச் சந்தையின் இயல்பான நிகழ்வின் மூலம் குழந்தைகளுக்குக் காட்டுகிறது.",
+          "hook_0_to_3s": "யாரும் ஒரு வார்த்தை கூடக் கேட்காமலே சந்தையே திரண்டு ஓடிவந்து ஒரு தலைவருக்கு உதவக் காரணம் என்ன?",
+          "story": "தூறல் விழுந்த செவ்வாய்க்கிழமை காலையில் தன் அம்மாவின் மல்லிகைக் கடையிலிருந்து ஒன்பது வயது செல்வி சந்தைக் கண்காணிப்பாளர் வேலனைக் கவனித்தாள். வேலன் ஒவ்வொரு தராசையும் நேர்மையாகச் சரிபார்த்தார்; அதே சமயம் முதிய கீரை பாட்டியின் வண்டிக்கு மழைப்பாயைப் போர்த்திவிட்டார், சக்கரம் சாய்ந்த இளைஞனின் வண்டியை இன்சொல் கூறித் தாங்கிப் பிடித்தார். சற்று நேரத்தில் பலத்த காற்று வீசி வேலனின் கணக்குப் பதிவேட்டுத் தாள்கள் ஈரத் தரையை நோக்கிப் பறந்தன. உடனே ஆறு கடைக்காரர்கள் குடைகளோடும் துணியோடும் ஓடிவந்து ஒரு தாள் கூட நனையாமல் எடுத்துக் கொடுத்தனர்.",
+          "kural_recitation": {
+            "tamil_text": "குடிதழீஇக் கோலோச்சும் மாநில மன்னன்\nஅடிதழீஇ நிற்கும் உலகு.",
+            "native_pronunciation_guide": "குடி-தழீஇக் · கோ-லோச்-சும் · மா-நில · மன்-னன் | அடி-தழீஇ · நிற்-கும் · உல-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மக்களை அன்போடு அரவணைத்து, அவர்களின் துயர் துடைத்து நேர்மையாக ஆட்சி நடத்தும் தலைவரின் அடிச்சுவட்டைப் போற்றி உலக மக்கள் அனைவரும் என்றும் பிரியாமல் துணை நிற்பார்கள் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "மக்களை அன்பால் அரவணைக்கும் தலைவருக்கு ஊரே என்றும் துணையாக நிற்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கேட்காமலே சந்தையே ஓடிவந்து ஒருவருக்கு உதவக் காரணம் என்ன? ☂️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வேலன் தராசை நேர்மையாக ஆய்ந்தார்; தளர்ந்தோருக்கு அன்போடு உதவினார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "காற்றில் தாள்கள் பறந்ததும் கடைக்காரர்கள் குடையோடு ஓடிவந்து காத்தனர்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மக்களை அரவணைத்ததால் சந்தையே அவருக்குத் துணையாக நின்றது. 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடிதழீஇக் கோலோச்சும் மாநில மன்னன் / அடிதழீஇ நிற்கும் உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்போடு அரவணைத்து நீதி செலுத்தினால் உலகமே போற்றித் துணை நிற்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "மக்களை அன்பால் அரவணைக்கும் தலைவருக்கு ஊரே துணை நிற்கும். 🌼"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 544,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Parimelazhagar's definition of 'குடிதழீஇ' (speaking kindly and giving timely support when people struggle, alongside impartial fairness) through a quiet morning slice-of-life scene in a South Asian produce-and-flower market.",
+          "hook_0_to_3s": "What makes an entire busy marketplace rush to help one leader without being asked a single word?",
+          "story": "From her mother's jasmine stall on a drizzly Tuesday morning, nine-year-old Selvi watched Market Master Velan walk the stone lane with his brass measuring rod. Velan checked every vendor's scale fairly so no buyer was short-changed, yet he also paused to drape a dry tarpaulin over an elderly spinach-seller's cart and helped a young porter steady a slipping wheel with kind words. Moments later, a sudden gust blew Velan's ledger pages loose across the wet courtyard. Instantly, six stallholders ran out with umbrellas and dry cloths, returning every page spotless.",
+          "kural_recitation": {
+            "tamil_text": "குடிதழீஇக் கோலோச்சும் மாநில மன்னன்\nஅடிதழீஇ நிற்கும் உலகு.",
+            "native_pronunciation_guide": "KU-di-dha-zhee-ik KO-loch-chum MAA-ni-la MAN-nan / UH-di-dha-zhee-i NIR-kum OO-la-ku"
+          },
+          "meaning": "Poet Thiruvalluvar reveals how true loyalty is earned: when a leader upholds fair rules while embracing people with genuine kindness and care, the whole community gladly stands beside that leader through thick and thin.",
+          "closing_line": "A leader who holds every person with care never walks alone.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What makes a whole marketplace rush to help one leader? ☂️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Velan checked scales fairly, yet stopped to help every struggling vendor."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "When wind scattered his ledger, the whole market shielded every page!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Because he cared for people, everyone stood loyally beside him. 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடிதழீஇக் கோலோச்சும் மாநில மன்னன் / அடிதழீஇ நிற்கும் உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Combine fair rules with loving care, and the world stands with you!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "A leader who holds every person with care never walks alone. 🌼"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 545,
+      "chapter_number": 55,
+      "chapter_name_tamil": "செங்கோன்மை",
+      "chapter_name_english": "The Right Sceptre",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Mystery of the Twin Monsoon Valleys!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "In a land governed according to wise, righteous laws and harmony with nature, timely rains and abundant harvests dwell together.",
+      "master_script": {
+        "hook_0_to_3s": "Two ancient valleys sat beneath the exact same rainclouds, yet only one kingdom harvested golden grain.",
+        "story": "Twelve-year-old apprentice mapmaker Ilan climbed Boundary Ridge to solve that puzzle. To the west, Baron Karumpan ignored the old land laws—chopping hillside groves, leaving lake sluices clogged with silt, and taxing farmers unfairly until fields turned barren. To the east, Queen Sendhamizh ruled strictly by wise royal statutes: her foresters guarded the green hill watersheds so cool rainclouds gathered, stone canals stayed clean before every season, and seed granaries stood open to every village. There on the map, Ilan saw timeless proof: righteous rule invited steady showers and brimming harvests side by side.",
+        "kural_narration": {
+          "tamil_line1": "இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட",
+          "tamil_line2": "பெயலும் விளையுளும் தொக்கு.",
+          "pronunciation_syllables": "I-yal-pu-lik Ko-loch-chum Man-na-van Naat-ta | Pe-ya-lum Vi-lai-yu-lum Thok-ku",
+          "iso_15919": "iyalpuḷik kōlōccum maṉṉavaṉ nāṭṭa / peyalum viḷaiyuḷum tokku.",
+          "recitation_cadence_note": "Majestic, pastoral, celebratory cadence (~88 BPM). Articulate 'இயல்புளிக் கோலோச்சும்' ('Iyalpulik kolochchum') with crisp scholarly clarity, pause gently after 'நாட்ட' ('naatta'), and let 'பெயலும் விளையுளும் தொக்கு' ('peyalum vilaiyulum thokku') ring out with abundant, joyful fullness."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says that when a leader governs faithfully by wise laws—caring for land, water, and people the right way—two great blessings live together in that country: timely seasonal rains and rich, overflowing harvests!",
+        "memorable_closing_line": "Where laws are wise and leadership is true, timely rain and rich harvests flourish side by side."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich 2.5D/3D historical Tamil folktale animation inspired by Chola-era murals and illustrated cartography scrolls, contrasting parched ochre slopes with emerald-and-gold terraced paddy fields.",
+          "color_palette": [
+            "#2A9D8F (Reservoir Canal Teal)",
+            "#E9C46A (Ripened Paddy Harvest Gold)",
+            "#264653 (Hillside Watershed Pine)",
+            "#CB997E (Dry Ridge Sandstone)",
+            "#F4A261 (Royal Chola Parchment)"
+          ],
+          "character_design": "Ilan (age 12): curious young mapmaker apprentice in classic cotton dhoti-tunic with a rolled parchment map tube and brass compass. Queen Sendhamizh: composed, wise Tamil monarch in maroon-and-gold silk inspecting stone sluice gates alongside smiling farmers, carrying an upright golden Sengol.",
+          "motion_graphics_and_icons": "Unrolling cartographer's split-valley map view, animated water-cycle arrows from forested hills to stone tank sluices to golden rice sheaves, and glowing twin emblems for 'Seasonal Rain' ('பெயல்') + 'Rich Harvest' ('விளையுள்')."
+        },
+        "audio_direction": {
+          "bgm": "Begins with intriguing bamboo flute, tanpura drone, and light frame-drum mystery pulse (94 BPM); opens into sweeping pastoral strings and rhythmic folk percussion as Queen Sendhamizh's lush valley appears at 0:11; classical veena and mridangam at 0:24; festive harvest-orchestra finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp parchment map unrolling + breezy ridge wind"
+            },
+            {
+              "time": "0:05",
+              "cue": "Dry cracked-earth crunch on the west slope"
+            },
+            {
+              "time": "0:11",
+              "cue": "Rushing stone-sluice canal water + gentle monsoon shower over green groves"
+            },
+            {
+              "time": "0:18",
+              "cue": "Rustling golden paddy stalks + brass compass click on Ilan's map"
+            },
+            {
+              "time": "0:24",
+              "cue": "Auspicious temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful harvest bell chime + flowing river-and-rain harmony"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic storybook bold font with deep forest-slate outline, warm ivory fill, and '#E9C46A' harvest-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Standing atop Boundary Ridge with an unrolled parchment map, 12-year-old mapmaker Ilan looks across two side-by-side valleys under the same silver clouds: one dusty brown, the other gleaming emerald and gold.",
+            "graphics_and_overlays": "Map puzzle banner: 'SAME CLOUDS... WHY ONLY ONE GOLDEN HARVEST?'",
+            "audio_and_sfx": "Parchment map whoosh + intriguing flute motif.",
+            "on_screen_caption_en": "Two valleys shared one sky, yet only one harvested golden grain! 🗺️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ilan sketches the neglected western valley where chopped-down hill trees, silt-clogged stone tanks, and unfair rules left rainwater running to waste.",
+            "graphics_and_overlays": "Red map ink notes: 'Broken Laws · Cut Groves · Clogged Tanks'.",
+            "audio_and_sfx": "Dry wind rustle + muted low percussion.",
+            "on_screen_caption_en": "One careless ruler broke land laws, letting hillsides and lakes dry up."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Turning east, Ilan watches Queen Sendhamizh govern by wise laws—protecting lush hill forests, opening clean stone canal sluices, and supporting farmers as gentle rain nourishes golden paddy fields.",
+            "graphics_and_overlays": "Glowing green-and-gold cycle: 'Wise Laws ➔ Protected Forests & Tanks ➔ Rain + Rich Crops!'",
+            "audio_and_sfx": "Flowing canal water + warm pastoral strings and gentle rain.",
+            "on_screen_caption_en": "Queen Sendhamizh ruled by wise laws, protecting forests, canals, and farmers."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ilan draws a raindrop and a golden rice sheaf linked together on his map; they lift off the parchment in golden light to unfurl the royal Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Twin golden seals: 'பெயல் (Timely Rain) + விளையுள் (Abundant Harvest)'.",
+            "audio_and_sfx": "Lyrical flute rising into stately classical veena.",
+            "on_screen_caption_en": "Righteous governance brought seasonal rain and rich harvests together! 🌾"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi scroll floats above terraced green-and-gold fields kissed by sunlit rain showers. Each Tamil seer lights up in 4+3 rhythm.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden grain-and-raindrop karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட / பெயலும் விளையுளும் தொக்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Wide storybook panorama of a flourishing land where wise rules protect nature and people alike, filling reservoirs with rain and granaries with grain.",
+            "graphics_and_overlays": "Clear icon equation: 'Rule by Wise Law ➔ Timely Rain + Plentiful Harvest Together!'",
+            "audio_and_sfx": "Rich uplifting strings + gentle santoor water-sparkles.",
+            "on_screen_caption_en": "In a land ruled by wise laws, timely rain and rich harvests live together!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Ilan rolls up his completed golden-inked valley map atop Boundary Ridge as silver clouds drift peacefully across the skyline, matching the opening ridge frame of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #545 · Chapter 55: The Right Sceptre'.",
+            "audio_and_sfx": "Festive pastoral-orchestral finish + crisp parchment roll.",
+            "on_screen_caption_en": "Where laws are wise, timely rain and rich harvests flourish side by side! 🌧️🌾"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 545,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "நீதிநூல் இயல்புப்படி ஆட்சி செய்யும் நாட்டில் வானும் நிலனும் இணைந்து பருவமழையும் நிறைந்த விளைச்சலும் ஒருசேரக் கொடுக்கும் என்ற பரிமேலழகர் மற்றும் மு.வ. உரைக் கருத்தை, தமிழ்நாட்டின் பாரம்பரியக் காடு மற்றும் ஏரிப் பாசன வரலாற்றுக் கதையோடு இணைத்துக் கூறுகிறது.",
+          "hook_0_to_3s": "ஒரே மழைமேகத்தின் கீழே இரண்டு பள்ளத்தாக்கு நாடுகள் இருந்தன; ஆனால் ஒன்றில் மட்டும் பொன்னிற நெற்கதிர்கள் செழித்தன.",
+          "story": "அந்தப் புதிரைத் தெரிந்துகொள்ளப் பன்னிரண்டு வயது நிலப்பட மாணவன் இளன் எல்லைக் குன்றின் மேல் ஏறினான். மேற்குப் பக்கம் ஆண்ட சிற்றரசன் நீதி விதிகளை மதிக்காமல் மலைக்காடுகளை வெட்டினான், ஏரி மதகுகளைத் தூர்வாராமல் விட்டான், உழவர்களிடம் கடும் வரி வசூலித்ததால் வயல்கள் வறண்டன. கிழக்குப் பக்கமோ அரசி செந்தமிழ் நீதிநூல் முறைப்படி ஆட்சி செய்தாள்: மழை ஈர்க்கும் மலைச்சோலைகளைக் காத்தாள், பருவத்திற்கு முன்பே கால்வாய்களைச் சீரமைத்தாள், உழவர்களுக்கு நேர்மையாகத் துணை நின்றாள். பருவமழையும் நிறைந்த விளைச்சலும் நல்லாட்சி நடக்கும் நாட்டில்தான் ஒன்றாய்ச் சேரும் என்பதை இளன் தன் வரைபடத்தில் குறித்துக் கொண்டான்.",
+          "kural_recitation": {
+            "tamil_text": "இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட\nபெயலும் விளையுளும் தொக்கு.",
+            "native_pronunciation_guide": "இயல்-புளிக் · கோ-லோச்-சும் · மன்-னவன் · நாட்-ட | பெய-லும் · விளை-யுளும் · தொக்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நீதிநூல்கள் வகுத்த நெறிமுறைப்படி நேர்மையாகச் செங்கோல் செலுத்தும் ஆட்சியாளரின் நாட்டில், பருவமழையும் குறையாத விளைச்சலும் எப்போதும் ஒருசேர நிலைத்திருக்கும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நெறிமுறை தவறாத நல்லாட்சி நடக்கும் நாட்டில் மழையும் வளமும் இணைந்தே செழிக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரே வானின் கீழ் இரு நாடுகள்; ஒன்றில் மட்டும் பொன்னிற விளைச்சல்! 🗺️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "விதிகளை மீறிய சிற்றரசன் காடுகளையும் ஏரிகளையும் பாழாக்கினான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அரசி செந்தமிழ் நீதிப்படி சோலைகளையும் கால்வாய்களையும் காத்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நல்லாட்சியால் பருவமழையும் நிறைந்த விளைச்சலும் ஒன்றாய்ச் சேர்ந்தன! 🌾"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட / பெயலும் விளையுளும் தொக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நெறிப்படி ஆளும் நாட்டில் பருவமழையும் விளைச்சலும் ஒருசேர நிற்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "நெறி தவறாத நல்லாட்சியில் மழையும் வளமும் இணைந்தே செழிக்கும்! 🌧️🌾"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 545,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds Thiruvalluvar's classical link between righteous law ('இயல்புளிக் கோலோச்சும்'), seasonal rain ('பெயல்'), and abundant yield ('விளையுள்') in historical Tamil watershed-and-tank stewardship ('ஏரி பாசனம்') so kids see both the poetic and practical wisdom.",
+          "hook_0_to_3s": "Two ancient valleys sat beneath the exact same rainclouds, yet only one kingdom harvested golden grain.",
+          "story": "Twelve-year-old apprentice mapmaker Ilan climbed Boundary Ridge to solve that puzzle. To the west, a careless lord ignored the old land laws—chopping hillside groves, leaving lake sluices clogged with silt, and taxing farmers unfairly until fields turned dry. To the east, Queen Sendhamizh ruled faithfully by wise statutes: her foresters guarded green hill watersheds so cool rainclouds gathered, stone canals stayed clean before every season, and village farmers thrived. Marking his map, Ilan saw the truth: righteous governance brought steady showers and brimming harvests side by side.",
+          "kural_recitation": {
+            "tamil_text": "இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட\nபெயலும் விளையுளும் தொக்கு.",
+            "native_pronunciation_guide": "I-yal-pu-lik KO-loch-chum MAN-na-van NAAT-ta / PE-ya-lum VI-lai-yu-lum THOK-ku"
+          },
+          "meaning": "Poet Thiruvalluvar celebrates the harmony between good leadership and a thriving land: where a ruler governs faithfully according to wise laws, timely seasonal rains and rich harvests dwell together!",
+          "closing_line": "Where laws are wise and leadership is true, timely rain and rich harvests flourish side by side.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Two valleys shared one sky, yet only one harvested golden grain! 🗺️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One careless lord broke land laws, leaving hills and lakes dry."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Queen Sendhamizh ruled by wise laws, guarding forests and canals."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Righteous rule brought seasonal rain and rich harvests together! 🌾"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இயல்புளிக் கோலோச்சும் மன்னவன் நாட்ட / பெயலும் விளையுளும் தொக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Where a ruler governs by wise laws, rain and rich crops dwell together!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Where laws are wise, timely rain and rich harvests flourish together! 🌧️🌾"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 546,
+      "chapter_number": 55,
+      "chapter_name_tamil": "செங்கோன்மை",
+      "chapter_name_english": "The Right Sceptre",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Foam Spear vs. The Straight Wooden Ruler!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "True victory never comes from weapons or force; it comes from fair, impartial leadership whose rule of justice never bends.",
+      "master_script": {
+        "hook_0_to_3s": "\"My giant silver spear wins every fort match!\" bragged Arjun, waving a foil-wrapped foam tube across the court.",
+        "story": "During Saturday fort-tag, ten-year-old Arjun thought carrying the flashiest foam spear and barking loud orders made him unbeatable. Yet when his best friend stepped way over the chalk line, Arjun pretended not to see, and soon half his annoyed teammates walked off the court! Across the yard, Meera carried only a plain straight wooden ruler as referee-captain, calling every single tag honestly even when her own side lost a point. Players flocked to join Meera's team, and Arjun lowered his shiny spear with a wry grin, realizing straight fairness wins hearts that force never can.",
+        "kural_narration": {
+          "tamil_line1": "வேலன்று வென்றி தருவது மன்னவன்",
+          "tamil_line2": "கோலதூஉங் கோடா தெனின்.",
+          "pronunciation_syllables": "Ve-lan-dru Ven-dri Tha-ru-va-dhu Man-na-van | Ko-la-dhoo-ung Ko-taa The-nin",
+          "iso_15919": "vēlaṉṟu veṉṟi taruvatu maṉṉavaṉ / kōlatūuṅ kōṭā teṉiṉ.",
+          "recitation_cadence_note": "Crisp, noble, confident tempo (~92 BPM). Contrast 'வேலன்று' (Velandru — 'not the spear!') with clear rhythmic resolve, pause lightly after 'மன்னவன்' (mannavan), elongate the classical alapedai vowel in 'கோலதூஉங்' (koladhoo-ung), and finish firmly on 'கோடா தெனின்' (kotaa thenin)."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar explains that what brings real victory to a ruler is not a sharp spear or mighty weapon! True triumph comes from the 'Sengol'—a leader's sceptre of fairness—and only when that sceptre stays completely straight without bending toward favoritism.",
+        "memorable_closing_line": "Sharp weapons never win lasting loyalty, only fair and unbending justice does."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 2.5D/3D stylized storybook animation set in a sunlit neighborhood playground chalk-fort court, blending playful kid textures with regal golden Tamil judicial motifs.",
+          "color_palette": [
+            "#E63946 (Playground Banner Crimson)",
+            "#FFB703 (Unbending Sengol Gold)",
+            "#1D3557 (Chalkboard Slate Navy)",
+            "#2A9D8F (Fair-Play Turf Teal)",
+            "#F1FAEE (Crisp Chalk-Line Ivory)"
+          ],
+          "character_design": "Arjun (age 10): sporty jersey, headband, holding an oversized foil-wrapped foam spear. Meera (age 10): braided hair, bright teal sneakers, holding a simple straight wooden ruler glowing softly like a fair referee's baton.",
+          "motion_graphics_and_icons": "Crooked dotted chalk-line alert vs. laser-straight golden ruler beam, cartoon foam spear drooping comically while the straight sceptre icon radiates golden stars, and glowing Olai Chuvadi palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with playful marching snare and brassy kazoo-horn fanfare (108 BPM) for Arjun's boast; dips into comedic muted trombone at 0:09 when teammates walk away; brightens into crisp acoustic guitar and marimba for Meera's fair calls; transitions at 0:24 to stately Tamil veena and mridangam; concludes with warm orchestral triumph at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comedic cardboard-spear 'whoosh!' + toy trumpet fanfare"
+            },
+            {
+              "time": "0:06",
+              "cue": "Sneaker scuff across chalk line + cartoon 'uh-oh' whistle"
+            },
+            {
+              "time": "0:13",
+              "cue": "Crisp referee whistle + straight wooden ruler 'tap-chime!'"
+            },
+            {
+              "time": "0:19",
+              "cue": "Cheerful kid applause + gentle realization 'ding!'"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Uplifting brass-and-string cadence + sparkle chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Bold rounded sans-serif font with deep slate-navy stroke, ivory fill, and '#FFB703' golden ruler karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Arjun strikes a heroic pose atop a chalk-drawn playground fort, waving a giant silver-foil foam spear toward the camera while kids behind him squint skeptically.",
+            "graphics_and_overlays": "Comic badge pop-up: 'BIGGEST SPEAR = AUTOMATIC WIN?!'",
+            "audio_and_sfx": "Playful snare roll + exaggerated foam-spear 'whoosh!'",
+            "on_screen_caption_en": "\"My giant silver spear wins every fort match!\" 🛡️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Arjun's best pal clearly steps outside the white chalk boundary, but Arjun winks and waves play on; frustrated teammates shrug, toss down their armbands, and walk away.",
+            "graphics_and_overlays": "Wobbly bent red arrow over the chalk line labeled 'BENT RULES!'",
+            "audio_and_sfx": "Sneaker squeak + sliding muted trombone.",
+            "on_screen_caption_en": "Arjun bent the rules for his pal—and his team walked out!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "On the neighboring court, Meera holds up a plain straight wooden ruler, calmly calling an out-of-bounds tag even on her own teammate; both sides high-five and cheer.",
+            "graphics_and_overlays": "Glowing straight golden guideline shooting along Meera's wooden ruler: '100% FAIR!'",
+            "audio_and_sfx": "Clean whistle chirp + upbeat marimba groove + kids cheering.",
+            "on_screen_caption_en": "Meera's straight, honest calls kept everyone cheering!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Arjun lowers his droopy foil spear with a sheepish grin and shakes Meera's hand; her straight wooden ruler shimmers into a classical golden Tamil Sengol (righteous sceptre).",
+            "graphics_and_overlays": "Icon transform: 'Spear ✖ ➔ Unbending Sceptre of Fairness ✔'",
+            "audio_and_sfx": "Warm harp glissando leading into gentle mridangam pulse.",
+            "on_screen_caption_en": "Real victory comes from unbending fairness, not force! ⚖️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi unfurls above the sunlit court beside an upright jewelled Sengol emblem. Each Tamil seer lights up in crisp 4+3 cadence.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + golden sceptre-tip karaoke marker + transliteration strip.",
+            "audio_and_sfx": "Regal Tamil veena and soft mridangam accompanying clear recitation.",
+            "on_screen_caption_en": "வேலன்று வென்றி தருவது மன்னவன் / கோலதூஉங் கோடா தெனின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-screen storybook illustration: a crossed-out spear fades beside an upright, unbending golden Sengol illuminating a joyful, united town and playground.",
+            "graphics_and_overlays": "Visual equation: 'Straight Sceptre (No Favoritism) = True Victory!'",
+            "audio_and_sfx": "Warm strings and bamboo flute counter-melody.",
+            "on_screen_caption_en": "Not weapons, but an unbending sceptre of fairness brings true victory!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Arjun and Meera redraw crisp straight chalk boundaries together as both teams rush happily back into play, framing cleanly to loop into Scene 1.",
+            "graphics_and_overlays": "End card badge: 'Thirukkural #546 · Chapter 55: The Right Sceptre'",
+            "audio_and_sfx": "Bright orchestral finale chord + cheerful bell chime.",
+            "on_screen_caption_en": "Sharp weapons never win lasting loyalty, only unbending justice does! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 546,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights Thiruvalluvar's classic Tamil rhyme between 'வேல்' (spear) and 'கோல்' (sceptre) through a lively neighborhood fort-tag match between two ten-year-old peers learning impartial refereeing.",
+          "hook_0_to_3s": "\"என் பளபளக்கும் பெரிய வேல்தான் எல்லாக் கோட்டை ஆட்டத்திலும் ஜெயிக்கும்!\" என்று அட்டை வேலைச் சுழற்றினான் அர்ஜுன்.",
+          "story": "சனிக்கிழமை கோட்டைப் பிடி ஆட்டத்தில், பத்து வயது அர்ஜுன் பெரிய அட்டை வேலைக் கையில் வைத்துக்கொண்டு அதிகாரமாகக் கத்தினாலே ஜெயித்துவிடலாம் என்று நினைத்தான். ஆனால் அவன் நண்பன் சுண்ணாம்புக் கோட்டைத் தாண்டியபோது மட்டும் அர்ஜுன் பார்க்காததுபோல் விதியை வளைத்தான்; உடனே சலிப்படைந்த பாதி வீரர்கள் ஆட்டத்தை விட்டே வெளியேறினார்கள்! எதிர்ப்புறம் மீரா ஒரு நேர்த்தியான மர அளவுகோலை மட்டும் வைத்துக்கொண்டு, தன் அணியே தவறு செய்தாலும் பாரபட்சமின்றி நடுவராகத் தீர்ப்பு சொன்னாள். எல்லோரும் மீராவின் அணிக்கே உற்சாகமாகச் சென்றதைப் பார்த்த அர்ஜுன், ஆயுதத்தைவிட வளையாத நேர்மையே உண்மையான வெற்றி தரும் என்பதைப் புரிந்துகொண்டு புன்னகையோடு வேலைக் கீழே வைத்தான்.",
+          "kural_recitation": {
+            "tamil_text": "வேலன்று வென்றி தருவது மன்னவன்\nகோலதூஉங் கோடா தெனின்.",
+            "native_pronunciation_guide": "வேலன்-று · வென்-றி · தரு-வது · மன்-னவன் | கோல-தூஉங் · கோடா · தெனின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஓர் அரசனுக்கு உண்மையான வெற்றியைத் தருவது அவன் கையில் ஏந்தும் கூர்மையான வேல் அன்று! பாரபட்சம் இல்லாமல் நேர்மையாக நடத்தும் செங்கோல் ஆட்சியே வெற்றியைத் தரும்; அந்தச் செங்கோலும் சற்றும் கோணாமல் நேராக இருந்தால் மட்டுமே வெற்றி நிலைக்கும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "கூர்மையான ஆயுதங்கள் தருவதல்ல வெற்றி, கோணாத நேர்மையே என்றும் நிலைக்கும் வெற்றி.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"என் பளபளக்கும் வேல்தான் எல்லா ஆட்டத்திலும் ஜெயிக்கும்!\" 🛡️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நண்பனுக்காக அர்ஜுன் விதியை வளைத்ததும் அணியினர் விலகினர்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மீராவின் பாரபட்சமற்ற நேர்மையான தீர்ப்பை எல்லோரும் பாராட்டினர்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அதிகாரத்தை விட வளையாத நேர்மையே உண்மையான வெற்றி! ⚖️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வேலன்று வென்றி தருவது மன்னவன் / கோலதூஉங் கோடா தெனின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வேல் வெற்றி தராது; கோணாத செங்கோல் ஆட்சியே வெற்றி தரும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "ஆயுதங்கள் தருவதல்ல வெற்றி, கோணாத நேர்மையே நிலைக்கும் வெற்றி! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 546,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Contrasts a child's flashy toy spear with a straight referee ruler during a playground fort-tag match to bring Thiruvalluvar's wordplay between 'Vel' (spear) and unbending 'Kol' (righteous sceptre) alive for ages 5–12.",
+          "hook_0_to_3s": "\"My giant silver spear wins every fort match!\" bragged Arjun, waving a foil-wrapped foam tube across the court.",
+          "story": "During Saturday fort-tag, ten-year-old Arjun thought carrying the flashiest foam spear and barking loud orders made him unbeatable. Yet when his best friend stepped way over the chalk line, Arjun pretended not to see, and soon half his annoyed teammates walked off the court! Across the yard, Meera carried only a plain straight wooden ruler as referee-captain, calling every single tag honestly even when her own side lost a point. Players flocked to join Meera's team, and Arjun lowered his shiny spear with a wry grin, realizing straight fairness wins hearts that force never can.",
+          "kural_recitation": {
+            "tamil_text": "வேலன்று வென்றி தருவது மன்னவன்\nகோலதூஉங் கோடா தெனின்.",
+            "native_pronunciation_guide": "VAY-lun-dru VEN-dri THUH-ru-vuh-dhu MUN-nuh-vun / KOH-luh-dhoo-ung KOH-daa THEH-nin"
+          },
+          "meaning": "Poet Thiruvalluvar teaches that sharp spears and weapons are not what bring real victory to a leader! True triumph comes from the 'Sengol'—a ruler's sceptre of justice—and only when that fairness stays completely straight without bending into favoritism.",
+          "closing_line": "Sharp weapons never win lasting loyalty, only fair and unbending justice does.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"My giant silver spear wins every fort match!\" 🛡️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Arjun bent the rules for his pal—and his team walked out!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Meera's straight, honest calls kept everyone cheering!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Real victory comes from unbending fairness, not force! ⚖️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வேலன்று வென்றி தருவது மன்னவன் / கோலதூஉங் கோடா தெனின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Not weapons, but a straight sceptre of fairness brings victory!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Sharp weapons never win loyalty, only unbending justice does! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 547,
+      "chapter_number": 55,
+      "chapter_name_tamil": "செங்கோன்மை",
+      "chapter_name_english": "The Right Sceptre",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "How Fair Rules Saved the Guardian Elephant!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "A caring leader protects everyone in the land, and when that leader upholds fairness without fail, justice itself protects the leader in return.",
+      "master_script": {
+        "hook_0_to_3s": "Deep in Bamboo Valley, Old Tusker stood guard over every creature through boulder slides and monsoon floods.",
+        "story": "Every animal in Bamboo Valley trusted Old Tusker, the herd chief who kept the riverbanks safe for spotted deer, weaverbirds, and tiny river tortoises. One scorching afternoon, Tusker's own impatient nephew—a young bull elephant—barged ahead to trample the tortoise path and gulp the coolest water first. Without hesitating, Old Tusker stepped between them and guided his nephew firmly to the back of the line so the valley's fair-turn rule stayed unbroken. That very dusk, when thorny creepers tangled Old Tusker's ankle near a muddy slope, tortoises, deer, and weaverbirds swarmed together to tug every vine free, proving that the unfailing fairness he protected now protected him!",
+        "kural_narration": {
+          "tamil_line1": "இறைகாக்கும் வையகம் எல்லாம் அவனை",
+          "tamil_line2": "முறைகாக்கும் முட்டாச் செயின்.",
+          "pronunciation_syllables": "I-rai-kaak-kum Vai-ya-kam El-laam A-va-nai | Mu-rai-kaak-kum Mut-taach Che-yin",
+          "iso_15919": "iṟaikākkum vaiyakam ellām avaṉai / muṟaikākkum muṭṭāc ceyiṉ.",
+          "recitation_cadence_note": "Warm, resonant, balanced cadence (~90 BPM). Bring out the musical internal rhyme between 'இறைகாக்கும்' (iraikaakkum — 'the ruler protects') and 'முறைகாக்கும்' (muraikaakkum — 'justice protects'), pausing gently after 'அவனை' (avanai) and finishing cleanly on 'முட்டாச் செயின்' (muttaach cheyin)."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar paints a wonderful circle of protection: a good ruler guards the whole world so everyone can live safely—and who guards the ruler? Unfailing justice! Whenever a leader practices fairness without excuses or favoritism, that very fairness shields the leader in return.",
+        "memorable_closing_line": "A fair leader shelters the whole land, and unfailing fairness becomes the leader's strongest shield."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush 2.5D/3D painterly nature-fable animation inspired by Western Ghats bamboo forests, golden river twilight, and glowing traditional Tamil kolam-circle motifs.",
+          "color_palette": [
+            "#2D6A4F (Bamboo Canopy Green)",
+            "#40916C (Riverbank Moss)",
+            "#F4A261 (Golden Dusk Amber)",
+            "#E9C46A (Sunlit Sandbar Gold)",
+            "#264653 (Gentle Tusker Slate)"
+          ],
+          "character_design": "Old Tusker: wise, gentle-eyed Indian elephant with a natural river-clay mark on his forehead. Supporting cast: tiny olive-shell river tortoises, bright yellow baya weaverbirds, spotted chital fawns, and a sheepish young bull elephant nephew.",
+          "motion_graphics_and_icons": "Interlocking golden shield-circle arrows ('Leader Guards All ⟳ Fairness Guards Leader'), glowing fair-turn stepping stones at the watering hole, and radiant Olai Chuvadi scroll suspended above the bamboo grove."
+        },
+        "audio_direction": {
+          "bgm": "Begins with warm bansuri bamboo flute, gentle tabla pulse, and forest stream ambience (98 BPM); adds tense low cello plucks at 0:08 as the young bull barges in; swells into nimble plucked strings and bird-chirp rhythms during the twilight rescue; transitions at 0:24 to classical veena and flute; closes with a lush, heartwarming symphonic glow at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Deep, friendly elephant rumble + rushing forest stream"
+            },
+            {
+              "time": "0:07",
+              "cue": "Heavy splashing thuds + startled tortoise shell 'clack!'"
+            },
+            {
+              "time": "0:12",
+              "cue": "Firm single foot-stomp + calm resonant chime of order"
+            },
+            {
+              "time": "0:18",
+              "cue": "Creaking thorny vines snapping loose + fluttering weaverbird wings"
+            },
+            {
+              "time": "0:24",
+              "cue": "Serene temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful gentle trumpet call + shimmering golden shield chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded storybook serif-sans hybrid with deep forest-slate outline, warm cream text, and '#E9C46A' golden karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Old Tusker braces his broad shoulder against a rolling boulder beside a sparkling forest river while tiny tortoises and deer scamper safely past beneath his trunk.",
+            "graphics_and_overlays": "Glowing forest emblem: 'GUARDIAN OF BAMBOO VALLEY'",
+            "audio_and_sfx": "Warm bamboo flute + steady elephant rumble + rushing water.",
+            "on_screen_caption_en": "Old Tusker guarded every creature in Bamboo Valley! 🐘🌿"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "At the sunlit watering hole, Tusker's impatient young nephew splashes ahead out of turn toward tiny tortoises—until Old Tusker calmly blocks him with his trunk and points him to the end of the line.",
+            "graphics_and_overlays": "Glowing stepping-stone queue markers: 'SAME FAIR RULE FOR FAMILY TOO!'",
+            "audio_and_sfx": "Splash thud + firm trunk tap + reassuring chime.",
+            "on_screen_caption_en": "Even when his own nephew cut the line, Tusker kept the rule fair!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "At twilight, thorny creepers snag Old Tusker's foot near a slippery bank; instantly weaverbirds peck the knots, tortoises nudge the stems, and deer pull vines free together!",
+            "graphics_and_overlays": "Sparkling golden teamwork ribbons wrapping safely around Tusker's leg.",
+            "audio_and_sfx": "Fluttering wings + snapping vines + uplifting string swell.",
+            "on_screen_caption_en": "When thorny vines trapped Tusker, the whole valley rescued him!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Freed and steady, Old Tusker touches his trunk gratefully to a tiny tortoise shell as a golden circle of light links all the animals around him.",
+            "graphics_and_overlays": "Animated golden loop: 'He Protected Justice ➔ Justice Protected Him!'",
+            "audio_and_sfx": "Gentle harp arpeggio into serene Tamil bamboo flute.",
+            "on_screen_caption_en": "The unfailing fairness he upheld came right back to guard him! 🛡️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi unfurls beneath firefly-lit bamboo arches over the calm river. Each Tamil seer glows in 4+3 rhythm with a bouncing golden lotus-bud marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + syllable karaoke glow + phonetic guide underneath.",
+            "audio_and_sfx": "Classical veena and bansuri flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இறைகாக்கும் வையகம் எல்லாம் அவனை / முறைகாக்கும் முட்டாச் செயின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook diagram animation: an umbrella of care opens from a fair leader over villages and forests, while a glowing golden shield of justice rises around the leader.",
+            "graphics_and_overlays": "Two-part circle diagram: 'Leader Guards the World ⟳ Unbroken Justice Guards the Leader'",
+            "audio_and_sfx": "Warm orchestral strings and soft mridangam cadence.",
+            "on_screen_caption_en": "A ruler protects the world—and unbroken justice protects the ruler!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Old Tusker walks peacefully along the moon-gold riverbank flanked by deer, tortoises, and his polite nephew, matching the riverbank framing to loop smoothly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #547 · Chapter 55: The Right Sceptre'",
+            "audio_and_sfx": "Heartwarming symphonic finish + soft twilight chime.",
+            "on_screen_caption_en": "Unfailing fairness becomes a fair leader's strongest shield! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 547,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Echoes Parimelazhagar's note on unfailing, impartial justice ('முட்டாச் செயின்' — upholding fairness even when personal ties test it) through a gentle Tamil forest fable of an elephant herd guardian and river creatures.",
+          "hook_0_to_3s": "மூங்கில் பள்ளத்தாக்கில் பாறை சரிந்தாலும் வெள்ளம் வந்தாலும், பெரிய கொம்பன் யானை எல்லா உயிர்களையும் பாதுகாத்து நின்றது.",
+          "story": "மூங்கில் பள்ளத்தாக்கிலிருந்த புள்ளிமான்கள், தூக்கணாங்குருவிகள், சிறிய ஆற்று ஆமைகள் என எல்லா உயிர்களும் தலைவன் கொம்பனை முழுமையாக நம்பின. ஒரு கடும் வெயில் மதியம், கொம்பனின் சொந்த மருமகனான இளம் யானை ஒன்று ஆமைகளின் பாதையை மிதித்துக்கொண்டு முந்தியடித்துத் தண்ணீர் குடிக்கப் பாய்ந்தது. கொம்பன் சற்றும் தயங்காமல் குறுக்கே நின்று, தன் மருமகனையும் வரிசையின் கடைசிக்கு அனுப்பி ஆற்றங்கரை நீதியை வழுவாமல் காத்தது. அன்று மாலையே சேற்றுச் சரிவில் முட்கொடிகள் கொம்பனின் காலைச் சுற்றிக்கொண்டபோது, ஆமைகளும் மான்களும் குருவிகளும் ஒன்றாக ஓடிவந்து கொடிகளை அவிழ்த்துக் காப்பாற்றின; தான் காத்த நீதியே தன்னைத் திருப்பிக் காக்கும் என்ற உண்மை அங்கே மிளிர்ந்தது!",
+          "kural_recitation": {
+            "tamil_text": "இறைகாக்கும் வையகம் எல்லாம் அவனை\nமுறைகாக்கும் முட்டாச் செயின்.",
+            "native_pronunciation_guide": "இறை-காக்-கும் · வை-யக · மெல்-லா · மவ-னை | முறை-காக்-கும் · முட்-டாச் · செயின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உலகத்து உயிர்களை எல்லாம் நல்ல அரசன் பாதுகாப்பான்; எந்தத் தடையும் பாரபட்சமும் இல்லாமல் நீதி வழுவாமல் அவன் ஆட்சி செய்தால், அந்த நேர்மையான நீதிமுறையே அவனைப் பாதுகாக்கும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நல்ல தலைவன் உலகைக் காப்பான், வழுவாத நீதி அந்தத் தலைவனையே கவசமாகக் காக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மூங்கில் பள்ளத்தாக்கின் எல்லா உயிர்களையும் காத்தது பெரிய கொம்பன்! 🐘🌿"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "சொந்த மருமகன் வரிசையை மீறியபோதும் கொம்பன் நீதியை விட்டுக்கொடுக்கவில்லை!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "முட்கொடியில் சிக்கிய கொம்பனைப் பள்ளத்தாக்கு உயிர்கள் ஒன்றாகக் காப்பாற்றின!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அவன் காத்த வழுவாத நீதியே அவனுக்குக் கவசமானது! 🛡️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இறைகாக்கும் வையகம் எல்லாம் அவனை / முறைகாக்கும் முட்டாச் செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அரசன் உலகைக் காப்பான்; குறைவற்ற நீதி அரசனையே காக்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "வழுவாத நேர்மையே நல்ல தலைவனுக்கு வலிமையான கவசம்! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 547,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a Western Ghats wildlife fable of an elephant herd guardian, river tortoises, and weaverbirds to illustrate Thiruvalluvar's reciprocal truth ('Irai kaakkum... Murai kaakkum') without lecturing.",
+          "hook_0_to_3s": "Deep in Bamboo Valley, Old Tusker stood guard over every creature through boulder slides and monsoon floods.",
+          "story": "Every animal in Bamboo Valley trusted Old Tusker, the herd chief who kept the riverbanks safe for spotted deer, weaverbirds, and tiny river tortoises. One scorching afternoon, Tusker's own impatient nephew—a young bull elephant—barged ahead to trample the tortoise path and gulp the coolest water first. Without hesitating, Old Tusker stepped between them and guided his nephew firmly to the back of the line so the valley's fair-turn rule stayed unbroken. That very dusk, when thorny creepers tangled Old Tusker's ankle near a muddy slope, tortoises, deer, and weaverbirds swarmed together to tug every vine free, proving that the unfailing fairness he protected now protected him!",
+          "kural_recitation": {
+            "tamil_text": "இறைகாக்கும் வையகம் எல்லாம் அவனை\nமுறைகாக்கும் முட்டாச் செயின்.",
+            "native_pronunciation_guide": "IH-rai-kaak-kum VAI-yuh-gum EL-laam UH-vuh-nai / MUH-rai-kaak-kum MUT-taach CHEH-yin"
+          },
+          "meaning": "Thiruvalluvar describes a wonderful circle of protection: a caring leader guards the whole world so everyone can live safely—and what guards the leader? Unfailing justice! When fairness is practiced without excuses or favoritism, justice itself shields the leader in return.",
+          "closing_line": "A fair leader shelters the whole land, and unfailing fairness becomes the leader's strongest shield.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Old Tusker guarded every creature in Bamboo Valley! 🐘🌿"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Even when his nephew cut the line, Tusker kept the rule fair!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "When thorny vines trapped Tusker, the whole valley rescued him!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The unfailing fairness he upheld came back to guard him! 🛡️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இறைகாக்கும் வையகம் எல்லாம் அவனை / முறைகாக்கும் முட்டாச் செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A ruler protects the world—and unbroken justice protects the ruler!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Unfailing fairness becomes a fair leader's strongest shield! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 548,
+      "chapter_number": 55,
+      "chapter_name_tamil": "செங்கோன்மை",
+      "chapter_name_english": "The Right Sceptre",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Sofa-Cushion Throne That Toppled All by Itself!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "A leader who shuts people out, refuses to examine problems carefully, and fails to judge fairly will fall from grace all on their own, even without an enemy.",
+      "master_script": {
+        "hook_0_to_3s": "Clank! Thud! Three sofa-cushion drawbridges slammed shut around Leo's living-room throne.",
+        "story": "Voted Saturday Board-Game Judge by his cousins, eleven-year-old Leo stacked pillows so high that nobody could reach him, pulled earmuffs over his head, and stamped 'CASE DISMISSED!' on every question without even looking! When Maya tried warning him that the game table's left leg was wobbling, Leo waved a royal oven-mitt scepter to shoo her away. Seconds later, a stray marble rolled down the tilted board, bumped a domino chain, nudged a cushion corner, and toppled Leo's entire pillow fortress in a harmless shower of pretzels and blankets! Nobody had attacked him at all; by refusing to listen or check the facts, his tall throne collapsed by itself.",
+        "kural_narration": {
+          "tamil_line1": "எண்பதத்தான் ஓரா முறைசெய்யா மன்னவன்",
+          "tamil_line2": "தண்பதத்தான் தானே கெடும்.",
+          "pronunciation_syllables": "En-pa-dhat-thaan O-raa Mu-rai-sey-yaa Man-na-van | Than-pa-dhat-thaan Thaa-ne Ke-tum",
+          "iso_15919": "eṇpatattāṉ ōrā muṟaiceyyā maṉṉavaṉ / taṇpatattāṉ tāṉē keṭum.",
+          "recitation_cadence_note": "Expressive, cautionary yet lyrical tempo (~88 BPM). Highlight the rhyming opening seers 'எண்பதத்தான்' (enpadhatthaan — accessible kindness) and 'தண்பதத்தான்' (thanpadhatthaan — lowly/fallen state), articulating 'ஓரா முறைசெய்யா' clearly and landing thoughtfully on 'தானே கெடும்' (thaane ketum — 'perishes all by himself')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns that a leader has three big jobs: be easy for people to approach, listen and check the facts carefully, and decide fairly! A ruler who shuts everyone out and skips fair judgment doesn't even need an outside enemy—their leadership will tumble down all on its own.",
+        "memorable_closing_line": "Shut your doors and skip fair listening, and even the tallest throne tumbles all by itself!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, squash-and-stretch 3D family-comedy animation inside a cozy sunlit living room filled with colorful board games, domino tracks, and towering velvet sofa cushions.",
+          "color_palette": [
+            "#6A4C93 (Velvet Cushion Purple)",
+            "#FFCA3A (Cardboard Crown Gold)",
+            "#FF595E (Rubber-Stamp Coral)",
+            "#1982C4 (Marble Track Cobalt)",
+            "#FFF8F0 (Cozy Living-Room Cream)"
+          ],
+          "character_design": "Leo (age 11): wearing a lopsided cardboard crown, fluffy earmuffs, and holding an oven-mitt sceptre atop a teetering tower of sofa pillows. Cousins Maya and Dev (ages 8 and 9): holding a crooked game board and pointing helpfully at a wobbly table leg.",
+          "motion_graphics_and_icons": "Comic 'NO ENTRY / CASE DISMISSED!' stamp pop-ups, Rube-Goldberg dotted trajectory arrow tracing the rolling marble to the pillow base, and glowing golden Olai Chuvadi scroll rising calmly above the tumbled cushions."
+        },
+        "audio_direction": {
+          "bgm": "Starts with pompous, comical tuba-and-harpsichord 'royal' march (112 BPM); shifts into sneaky xylophone tip-toes as the marble rolls at 0:11; hits a hilarious slapstick drum-fill cushion tumble at 0:16; settles at 0:24 into poised classical Tamil veena and mridangam; wraps up with cheerful acoustic-orchestral warmth at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Three rapid pillow-fort thuds + toy drawbridge chain rattle"
+            },
+            {
+              "time": "0:06",
+              "cue": "Muffled earmuff 'pop!' + loud rubber-stamp 'THWACK!'"
+            },
+            {
+              "time": "0:12",
+              "cue": "Wooden marble roll + rapid domino clatter-cascade"
+            },
+            {
+              "time": "0:16",
+              "cue": "Soft-pillow avalanche 'poof-tumble!' + pretzel bowl rattle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Friendly laughter chime + upbeat pizzicato button"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bouncy bold rounded font with deep plum-navy outline, crisp cream fill, and '#FFCA3A' crown-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Three oversized sofa cushions slam up like castle walls around eleven-year-old Leo, who peeks over the top in a crooked cardboard crown and giant earmuffs.",
+            "graphics_and_overlays": "Pop-up castle sign: 'JUDGE LEO: DO NOT DISTURB!'",
+            "audio_and_sfx": "Comedic tuba blasts + three rhythmic cushion thuds.",
+            "on_screen_caption_en": "Clank! Thud! Leo walled off his pillow throne! 🏰"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Maya points urgently at a wobbling board-game table leg, but Leo squeezes his eyes shut, taps his earmuffs, and waves her away with a royal oven-mitt.",
+            "graphics_and_overlays": "Three red X icons: 'Hard to Reach ✖ · Won't Check Facts ✖ · Unfair Calls ✖'",
+            "audio_and_sfx": "Rubber-stamp 'thwack!' + creaking table wobble.",
+            "on_screen_caption_en": "Earmuffs on, Leo refused to listen or check a single clue!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A blue marble rolls off the tilted game table, clicks a row of dominoes, nudges the bottom sofa cushion, and sends Leo tumbling harmlessly into a fluffy pile of pillows and pretzels!",
+            "graphics_and_overlays": "Dotted Rube-Goldberg arrow ending in a comic 'SELF-TOPPLE!' starburst.",
+            "audio_and_sfx": "Fast xylophone run + domino clatter + soft pillow-poof crash.",
+            "on_screen_caption_en": "One rolling marble toppled his whole pillow fortress!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Popping up with a pretzel stuck to his crooked crown, Leo laughs, takes off his earmuffs, and helps his cousins prop the wobbly table leg level.",
+            "graphics_and_overlays": "Glowing checklist flip: 'Open Ears + Careful Checks + Fair Rules = Steady Throne!'",
+            "audio_and_sfx": "Gentle chuckle + warm harp transition chime.",
+            "on_screen_caption_en": "No enemy attacked—ignoring people toppled his throne by itself! 🥨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls smoothly above the newly leveled game table. Each Tamil seer illuminates in 4+3 cadence with a bouncing golden balance-scale marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + golden syllable karaoke + phonetic subtitle.",
+            "audio_and_sfx": "Poised Tamil veena and soft mridangam accompanying clear recitation.",
+            "on_screen_caption_en": "எண்பதத்தான் ஓரா முறைசெய்யா மன்னவன் / தண்பதத்தான் தானே கெடும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook comparison: an isolated tower with locked doors crumbles on its own, while an open pavilion where a leader listens, investigates, and judges fairly stands bright and strong.",
+            "graphics_and_overlays": "Three-pillar graphic: 'Easy to Approach · Examine Carefully · Judge Fairly'",
+            "audio_and_sfx": "Warm strings and gentle woodwind melody.",
+            "on_screen_caption_en": "A ruler who shuts people out and skips fair checks falls on their own!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Sitting right on the rug at eye level with his cousins, Leo listens carefully to both sides of a dice roll before everyone cheers, framing cleanly back toward the sofa cushions of Scene 1.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #548 · Chapter 55: The Right Sceptre'",
+            "audio_and_sfx": "Cheerful acoustic-orchestral finish + crisp bell ding.",
+            "on_screen_caption_en": "Shut your doors and skip fair listening, and any throne tumbles by itself! ⚖️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 548,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Parimelazhagar's and Mu. Varadarajan's exact three-part breakdown—எளிய செவ்வி ('எண்பதத்தான்'), ஆராய்ந்து பார்த்தல் ('ஓரா'), நீதி வழங்குதல் ('முறைசெய்யா')—and self-caused downfall ('தானே கெடும்') through slapstick pillow-fort humor.",
+          "hook_0_to_3s": "படார்! தடால்! வரவேற்பறை சோபா தலையணைகளை அடுக்கித் தன் சிம்மாசனத்தைச் சுற்றிக் கோட்டை கட்டினான் லியோ!",
+          "story": "சனிக்கிழமை தாயம் மற்றும் பலகை ஆட்டங்களுக்கு நடுவராகத் தேர்வான பதினொரு வயது லியோ, யாரும் தன்னை நெருங்க முடியாதபடி உயரமாகத் தலையணைகளை அடுக்கி, காதை மூடிக்கொண்டு, யார் என்ன கேட்டாலும் விசாரிக்காமலே 'தள்ளுபடி!' என்று முத்திரை குத்தினான். ஆட்ட மேசையின் ஒரு கால் ஆடுகிறது என்று மாயா சொல்ல வந்தபோதுகூட, லியோ அவளைக் கையசைத்து விரட்டிவிட்டான்! அடுத்த நொடியே சாய்ந்த மேசையிலிருந்து உருண்ட ஒரு கோலிக்குண்டு டோமினோ கட்டைகளைத் தட்டி, அடியிலிருந்த தலையணையை நகர்த்த, லியோவின் தலையணைக் கோட்டை மொத்தமும் நொறுக்குத்தீனிகளோடு பொத்தென்று சரிந்தது! எதிரியே இல்லாமல், பிறர் சொல்வதைக் காது கொடுத்து ஆராயாததாலேயே அவன் சிம்மாசனம் தானாகவே விழுந்தது.",
+          "kural_recitation": {
+            "tamil_text": "எண்பதத்தான் ஓரா முறைசெய்யா மன்னவன்\nதண்பதத்தான் தானே கெடும்.",
+            "native_pronunciation_guide": "எண்-பதத்-தா · னோரா · முறை-செய்-யா · மன்-னவன் | தண்-பதத்-தான் · தானே · கெடும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மக்கள் எளிதில் நேரில் வந்து சந்திப்பவனாகவும், அவர்கள் சொல்வதைக் கவனமாக ஆராய்பவனாகவும், பாரபட்சமின்றி நீதி வழங்குபவனாகவும் ஒரு தலைவன் இருக்க வேண்டும். அப்படி இல்லாத அரசன், வெளியே பகைவரே இல்லாவிட்டாலும் தாழ்ந்த நிலைக்குச் சென்று தானாகவே அழிந்துபோவான் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "மக்களை அணுகவிடாமல் ஆராயாமல் தீர்ப்பளித்தால், எவ்வளவு உயர்ந்த சிம்மாசனமும் தானாகவே சரிந்துவிடும்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்! தடால்! தலையணைக் கோட்டைக்குள் ஒளிந்த நடுவர் லியோ! 🏰"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "காதை மூடிக்கொண்டு யார் குறையையும் லியோ ஆராயவே இல்லை!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "உருண்ட ஒற்றைக் கோலிக்குண்டால் தலையணைச் சிம்மாசனம் சரிந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பகைவரே வேண்டாம்—கேளாத தலைவன் கோட்டை தானே விழும்! 🥨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எண்பதத்தான் ஓரா முறைசெய்யா மன்னவன் / தண்பதத்தான் தானே கெடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "எளிதில் அணுக முடியாத, ஆராய்ந்து நீதி செய்யாத அரசன் தானே கெடுவான்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "குறை கேளாமல் கதவை மூடினால், உயர்ந்த பதவியும் தானே சரியும்! ⚖️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 548,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's three qualities of accessible justice—easy approach ('Enpadhatthaan'), careful inquiry ('Oraa'), and fair judgment ('Muraiseyyaa')—into a funny living-room pillow-throne domino mishap.",
+          "hook_0_to_3s": "Clank! Thud! Three sofa-cushion drawbridges slammed shut around Leo's living-room throne.",
+          "story": "Voted Saturday Board-Game Judge by his cousins, eleven-year-old Leo stacked pillows so high that nobody could reach him, pulled earmuffs over his head, and stamped 'CASE DISMISSED!' on every question without even looking! When Maya tried warning him that the game table's left leg was wobbling, Leo waved a royal oven-mitt scepter to shoo her away. Seconds later, a stray marble rolled down the tilted board, bumped a domino chain, nudged a cushion corner, and toppled Leo's entire pillow fortress in a harmless shower of pretzels and blankets! Nobody had attacked him at all; by refusing to listen or check the facts, his tall throne collapsed by itself.",
+          "kural_recitation": {
+            "tamil_text": "எண்பதத்தான் ஓரா முறைசெய்யா மன்னவன்\nதண்பதத்தான் தானே கெடும்.",
+            "native_pronunciation_guide": "EN-puh-dhuth-thaan OH-raa MUH-rai-sey-yaa MUN-nuh-vun / THUN-puh-dhuth-thaan THAA-nay KEH-doom"
+          },
+          "meaning": "Thiruvalluvar teaches that a good leader must be easy for people to approach, examine every problem carefully, and decide fairly! A ruler who locks people out and skips fair judgment doesn't even need an enemy—their position will crumble all by itself.",
+          "closing_line": "Shut your doors and skip fair listening, and even the tallest throne tumbles all by itself!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Clank! Thud! Leo walled off his pillow throne! 🏰"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Earmuffs on, Leo refused to listen or check a single clue!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One rolling marble toppled his whole pillow fortress!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "No enemy attacked—ignoring people toppled his throne! 🥨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எண்பதத்தான் ஓரா முறைசெய்யா மன்னவன் / தண்பதத்தான் தானே கெடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A ruler who shuts people out and skips fair checks falls alone!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Skip fair listening, and even the tallest throne tumbles by itself! ⚖️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 549,
+      "chapter_number": 55,
+      "chapter_name_tamil": "செங்கோன்மை",
+      "chapter_name_english": "The Right Sceptre",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why the Kindest Lighthouse Keeper Blew the Warning Horn!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Protecting people lovingly while firmly correcting harmful wrongdoing is never a blemish on a leader—it is their true duty.",
+      "master_script": {
+        "hook_0_to_3s": "Why would the kindest lighthouse keeper on Coral Coast blow his loudest warning horn at a boat from his own village?",
+        "story": "In a coastal fishing town, Harbor-Master Maran was famous for his kindness: he mended torn sails after storms, lit oil beacons on foggy nights, and ladled warm ginger soup for tired crews. Yet one morning, when two careless boatmen dumped tangled scrap-nets right inside the narrow harbor mouth, Maran sounded his brass horn, halted their boat at the pier, and required them to haul every single net out before going home. Twelve-year-old apprentice Kavin wondered aloud if being so strict would tarnish Maran's gentle name. At sunset, three small catamarans glided safely home through that cleared channel in gathering mist, and Kavin nodded quietly: sheltering everyone kindly and stopping harmful mistakes firmly was no stain at all, it was a guardian's rightful work.",
+        "kural_narration": {
+          "tamil_line1": "குடிபுறங் காத்தோம்பிக் குற்றம் கடிதல்",
+          "tamil_line2": "வடுவன்று வேந்தன் தொழில்.",
+          "pronunciation_syllables": "Ku-ti-pu-rang Kaat-thom-pik Kut-ram Ka-ti-dhal | Va-tu-van-dru Ven-dhan Tho-zhil",
+          "iso_15919": "kuṭipuṟaṅ kāttōmpik kuṟṟam kaṭital / vaṭuvaṉṟu vēntaṉ toḻil.",
+          "recitation_cadence_note": "Steady, dignified, reassuring cadence (~90 BPM). Give warm, protective fullness to 'குடிபுறங் காத்தோம்பிக்' (kutipurang kaatthompik), crisp clarity to 'குற்றம் கடிதல்' (kutram katidhal), and resolute, noble emphasis on 'வடுவன்று வேந்தன் தொழில்' (vatuvandru vendhan thozhil — 'not a blemish, it is the ruler's duty')."
+        },
+        "kid_friendly_meaning": "Some people wonder whether a kind leader looks mean when they enforce rules and correct bad behavior. Thiruvalluvar answers clearly: first guard people from outside harm and care for them kindly, and then firmly correct wrongdoing when it puts others at risk. That isn't a fault or blemish—it is a leader's true responsibility!",
+        "memorable_closing_line": "Caring kindly for everyone while firmly stopping harm is no flaw at all, it is a true leader's duty."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric 2.5D/3D coastal storybook animation inspired by historic Coromandel lighthouses, wooden catamarans, lantern-lit stone piers, and sea-breeze watercolor skies.",
+          "color_palette": [
+            "#005F73 (Deep Harbor Teal)",
+            "#EE9B00 (Lighthouse Beacon Amber)",
+            "#94D2BD (Seafoam Channel Mint)",
+            "#CA6702 (Weathered Brass & Terracotta)",
+            "#FAF3DD (Sailcloth Ivory)"
+          ],
+          "character_design": "Harbor-Master Maran: silver-streaked beard, rolled-up indigo cotton sleeves, carrying a polished brass harbor horn and lantern. Kavin (age 12): curious apprentice with a coiled rope over his shoulder and notebook tucked in his belt.",
+          "motion_graphics_and_icons": "Rippling amber warning-horn soundwaves revealing hidden underwater net hazards, sparkling green safe-passage lane through the harbor mouth, and glowing golden Olai Chuvadi scroll framed against the twilight beacon."
+        },
+        "audio_direction": {
+          "bgm": "Opens with intriguing maritime cello, ocean gulls, and a resonant brass horn call (96 BPM); moves into gentle acoustic guitar and light percussion during the pier scene; swells with warm strings and flute as catamarans glide home at dusk; shifts at 0:24 into classical Tamil veena and nadaswaram-soft woodwinds; finishes with an uplifting coastal orchestral cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Deep brass harbor-horn blast + ocean wave splash"
+            },
+            {
+              "time": "0:08",
+              "cue": "Splash of heavy tangled nets + pier mooring rope creak"
+            },
+            {
+              "time": "0:14",
+              "cue": "Wet nets hauled onto wooden planks + reassuring lantern click"
+            },
+            {
+              "time": "0:19",
+              "cue": "Smooth wooden catamaran hull gliding through calm evening water"
+            },
+            {
+              "time": "0:24",
+              "cue": "Serene temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm lighthouse chime + gentle harbor bell"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Clean rounded maritime-storybook font with deep harbor-teal outline, warm ivory text, and '#EE9B00' beacon-amber karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Atop a sunlit stone pier beneath a red-and-white coastal lighthouse, gentle Harbor-Master Maran raises a gleaming brass horn and blasts a halt signal toward a local fishing boat.",
+            "graphics_and_overlays": "Mystery caption badge: 'KINDEST KEEPER... STRICT WARNING?!'",
+            "audio_and_sfx": "Resonant brass horn blast + seagull cry + harbor waves.",
+            "on_screen_caption_en": "Why did the kindest lighthouse keeper halt his own village boat? 📯🌊"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick warm flashback of Maran mending sails, followed by Maran pointing firmly at tangled scrap-nets blocking the narrow harbor channel while apprentice Kavin watches with a puzzled frown.",
+            "graphics_and_overlays": "Underwater cutaway highlight: 'DANGER: HIDDEN NETS IN CHANNEL!'",
+            "audio_and_sfx": "Creaking dock timber + low cautionary strings.",
+            "on_screen_caption_en": "Careless boatmen dumped tangled nets—and Maran made them clear every bit!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "As misty twilight falls, the golden lighthouse beam sweeps across the freshly cleared harbor mouth while three small catamarans glide home smoothly without snagging.",
+            "graphics_and_overlays": "Glowing emerald safe-channel path guiding all three boats home.",
+            "audio_and_sfx": "Gentle water lap + soaring flute and warm strings.",
+            "on_screen_caption_en": "At dusk, returning boats glided home safely through the cleared path!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Even the two corrected boatmen wave gratefully as Kavin nods beside Maran, seeing how kind protection and firm correction work hand in hand.",
+            "graphics_and_overlays": "Balanced emblem: 'Kind Care + Firm Correction = True Guardian's Duty!'",
+            "audio_and_sfx": "Warm lantern chime melting into classical veena pluck.",
+            "on_screen_caption_en": "Stopping harmful mistakes isn't harshness—it protects everyone! 🏮"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls beside the revolving amber lighthouse beam over the starry sea. Each Tamil seer glows in 4+3 meter with a golden lantern karaoke marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable karaoke glow + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear recitation.",
+            "on_screen_caption_en": "குடிபுறங் காத்தோம்பிக் குற்றம் கடிதல் / வடுவன்று வேந்தன் தொழில்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Two-panel storybook illustration: a leader shielding a community from storms and nurturing families, while calmly correcting rule-breakers so peace stays intact.",
+            "graphics_and_overlays": "Flow banner: '1. Guard From Harm · 2. Nurture Kindly · 3. Correct Wrongdoing = Duty, Not Fault!'",
+            "audio_and_sfx": "Uplifting strings and steady mridangam pulse.",
+            "on_screen_caption_en": "Guarding people kindly and correcting wrongs is no fault—it's duty!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Maran hands the polished brass horn to apprentice Kavin on the sunlit morning pier as boats set sail smoothly, matching the pier composition to loop into Scene 1.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #549 · Chapter 55: The Right Sceptre'",
+            "audio_and_sfx": "Bright coastal symphonic chord + gentle harbor bell.",
+            "on_screen_caption_en": "Caring kindly while firmly stopping harm is a true leader's duty! ⚓"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 549,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings out Parimelazhagar's dual nuance in 'குடிபுறங் காத்தோம்பி' (shielding citizens from external harm while nurturing them gently oneself) and 'குற்றம் கடிதல் வடுவன்று' (correcting wrongdoing is not a blemish, but rightful duty) via a Tamil coastal lighthouse tale.",
+          "hook_0_to_3s": "பவளக் கடற்கரையின் மிகவும் அன்பான கலங்கரைக் காவலர் மாறன், தன் சொந்த ஊர்ப் படகை நோக்கியே ஏன் எச்சரிக்கை ஊதுகுழலை ஊதினார்?",
+          "story": "அந்தக் கடலோரக் கிராமத்தில் துறைமுகக் காவலர் மாறன் தன் அன்பிற்குப் பெயர்போனவர்; புயலுக்குப் பின் கிழிந்த பாய்களைத் தைத்துக் கொடுப்பார், பனி இரவில் விளக்கேற்றுவார், களைத்து வரும் மீனவர்களுக்குச் சுக்குக் கஞ்சி பரிமாறுவார். ஆனால் ஒரு நாள் காலை, இரண்டு படகோட்டிகள் உடைந்த பழைய வலைகளைக் குறுகலான துறைமுக வாயிலிலேயே வீசிவிட்டுச் சென்றபோது, மாறன் பித்தளை ஊதுகுழலை ஊதிப் படகை நிறுத்தி, அந்த வலைகளை முழுவதுமாக வெளியே எடுத்த பிறகே கரைக்கு வர வேண்டும் என்று கண்டிப்புடன் உத்தரவிட்டார். இப்படித் தண்டிப்பது மாறனின் நல்ல பெயருக்குக் களங்கம் ஆகாதா என்று பன்னிரண்டு வயது சீடன் கவின் யோசித்தான். அன்று மாலை மூடுபனியில் மூன்று சிறிய கட்டுமரங்கள் எந்தச் சிக்கலும் இல்லாமல் அந்தத் தூய்மையான பாதை வழியே பத்திரமாகக் கரை சேர்ந்தபோது கவின் அமைதியாகத் தலையசைத்தான்; மக்களை அன்போடு காத்து, தீங்கான தவறுகளைக் கண்டித்துத் திருத்துவது பழியல்ல, அதுவே காவலனின் கடமை!",
+          "kural_recitation": {
+            "tamil_text": "குடிபுறங் காத்தோம்பிக் குற்றம் கடிதல்\nவடுவன்று வேந்தன் தொழில்.",
+            "native_pronunciation_guide": "குடி-புறங் · காத்-தோம்-பிக் · குற்-றம் · கடி-தல் | வடு-வன்-று · வேந்-தன் · தொழில் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "குடிமக்களைப் பிறர் துன்புறுத்தாமல் பாதுகாத்து, தானும் அன்போடு பேணி வளர்த்து, அதேசமயம் அவர்களிடம் தவறு நிகழ்ந்தால் தக்க முறையில் கண்டித்துத் திருத்துவது ஓர் அரசனுக்குப் பழி அன்று; அதுவே அவனுடைய முக்கியக் கடமை என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "எல்லோரையும் அன்போடு பேணிக் காத்துத் தவறுகளை உறுதியாகத் திருத்துவது குறையல்ல, அதுவே சிறந்த தலைவனின் கடமை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அன்பான காவலர் மாறன் சொந்த ஊர்ப் படகை ஏன் தடுத்து நிறுத்தினார்? 📯🌊"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கடல் பாதையில் வீசிய பழைய வலைகளை உடனே அகற்ற உத்தரவிட்டார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மாலை மூடுபனியில் கட்டுமரங்கள் பாதுகாப்பாகக் கரை சேர்ந்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தீங்கான தவறைக் கண்டிப்பது கொடுமையல்ல—எல்லோருக்குமான பாதுகாப்பு! 🏮"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடிபுறங் காத்தோம்பிக் குற்றம் கடிதல் / வடுவன்று வேந்தன் தொழில்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மக்களைக் காத்துத் தவறுகளைத் திருத்துவது அரசனுக்குப் பழியன்று, கடமை!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "அன்போடு காப்பதும் தவறைத் திருத்துவதுமே சிறந்த தலைவனின் கடமை! ⚓"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 549,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's teaching on protective care ('Kudipuram kaatthombi') paired with corrective discipline ('Kutram kadidhal') through a maritime coastal vignette of a beloved harbor-master and his young apprentice.",
+          "hook_0_to_3s": "Why would the kindest lighthouse keeper on Coral Coast blow his loudest warning horn at a boat from his own village?",
+          "story": "In a coastal fishing town, Harbor-Master Maran was famous for his kindness: he mended torn sails after storms, lit oil beacons on foggy nights, and ladled warm ginger soup for tired crews. Yet one morning, when two careless boatmen dumped tangled scrap-nets right inside the narrow harbor mouth, Maran sounded his brass horn, halted their boat at the pier, and required them to haul every single net out before going home. Twelve-year-old apprentice Kavin wondered aloud if being so strict would tarnish Maran's gentle name. At sunset, three small catamarans glided safely home through that cleared channel in gathering mist, and Kavin nodded quietly: sheltering everyone kindly and stopping harmful mistakes firmly was no stain at all, it was a guardian's rightful work.",
+          "kural_recitation": {
+            "tamil_text": "குடிபுறங் காத்தோம்பிக் குற்றம் கடிதல்\nவடுவன்று வேந்தன் தொழில்.",
+            "native_pronunciation_guide": "KOO-dee-poo-rung KAAT-thom-pik KOOT-rum KUH-dee-dhul / VUH-doo-vun-dru VAYN-dhun THOH-zhil"
+          },
+          "meaning": "Sometimes people wonder if a gentle leader seems harsh when enforcing rules. Thiruvalluvar makes it clear: guarding people from outside danger, caring for their well-being, and firmly correcting harmful wrongdoing is never a blemish—it is a true leader's responsibility!",
+          "closing_line": "Caring kindly for everyone while firmly stopping harm is no flaw at all, it is a true leader's duty.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Why did the kindest keeper halt his own village boat? 📯🌊"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Maran made careless boatmen clear tangled nets from the channel!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "At dusk, returning boats glided home safely through the clear path!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Stopping harmful mistakes isn't harshness—it protects everyone! 🏮"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடிபுறங் காத்தோம்பிக் குற்றம் கடிதல் / வடுவன்று வேந்தன் தொழில்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Guarding people kindly and correcting wrongs is duty, not a fault!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Caring kindly while firmly stopping harm is a leader's true duty! ⚓"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 550,
+      "chapter_number": 55,
+      "chapter_name_tamil": "செங்கோன்மை",
+      "chapter_name_english": "The Right Sceptre",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why Farmers Pull Weeds So Young Rice Sprouts Can Grow!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "When righteous justice firmly stops and punishes the most dangerous, cruel wrongdoers to keep innocent people safe, it is just like a farmer pulling choking weeds to protect tender green crops.",
+      "master_script": {
+        "hook_0_to_3s": "Morning dew still clung to the emerald rice sprouts along the quiet bund path.",
+        "story": "Nine-year-old Nila crouched beside her aunt Ponni at the edge of their wet paddy field, watching Ponni's muddy hands pull spiky wild weeds up by the roots. At first Nila felt a tug of pity for the tall weeds tossed into the basket, since their leaves were green too! Aunt Ponni gently parted the stalks underneath: those aggressive weeds were drinking up the water and blocking the sun, leaving an entire row of tender young rice shoots pale and bent. Three mornings after the choking weeds were cleared, the young paddy stood upright and bright golden-green in the breeze, showing Nila why caring for gentle lives requires firmly removing what seeks to destroy them.",
+        "kural_narration": {
+          "tamil_line1": "கொலையிற் கொடியாரை வேந்தொறுத்தல் பைங்கூழ்",
+          "tamil_line2": "களைகட் டதனொடு நேர்.",
+          "pronunciation_syllables": "Ko-lai-yir Ko-ti-yaa-rai Ven-dho-ruth-thal Pain-goozh | Ka-lai-kat Ta-dha-no-tu Ner",
+          "iso_15919": "kolaiyiṟ koṭiyārai vēntoṟuttal paiṅkūḻ / kaḷaikaṭ ṭataṉoṭu nēr.",
+          "recitation_cadence_note": "Calm,measured, classical farming-simile cadence (~88 BPM). Articulate the first three seers with steady judicial gravity, lift warmly on the vivid agricultural image 'பைங்கூழ்' (paingoozh — tender green crop) at the end of line 1, and resolve cleanly on 'களைகட் டதனொடு நேர்' (kalaikat tadhanotu ner)."
+        },
+        "kid_friendly_meaning": "Using a classic farming picture, Thiruvalluvar explains why even a compassionate kingdom must enforce strict justice against the cruellest, most dangerous criminals. When a ruler firmly punishes ruthless wrongdoers—even with the severest lawful penalty in ancient times—it is not out of cruelty; it is just like a farmer pulling out choking weeds so the tender green crop can survive and thrive!",
+        "memorable_closing_line": "Stopping cruel harm so peaceful lives can flourish is just like weeding a tender green field."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Serene, sun-drenched 2.5D/3D South Indian rural slice-of-life animation featuring glistening morning paddy terraces, silver dewdrops, palm silhouettes, and soft watercolor sunlight.",
+          "color_palette": [
+            "#52B788 (Tender Paddy Emerald)",
+            "#95D5B2 (Morning Dew Mint)",
+            "#6C584C (Rich Alluvial Loam)",
+            "#FFB703 (Sunrise Harvest Gold)",
+            "#E0FBFC (Clear Morning Sky)"
+          ],
+          "character_design": "Nila (age 9): cotton skirt and tunic, neat braided pigtails with red ribbons, observant dark eyes, crouching carefully on the earthen bund. Aunt Ponni: warm, capable farmer in a tucked mustard cotton sari with mud-dappled hands and a woven reed basket.",
+          "motion_graphics_and_icons": "Subtle root-nutrient cutaway showing spiky dark weeds stealing water drops vs. freed golden sunlight beams reaching young rice shoots, plus radiant golden Olai Chuvadi scroll hovering above the sunlit paddy field."
+        },
+        "audio_direction": {
+          "bgm": "Begins with tranquil morning tanpura drone, soft bamboo flute, and distant koel birdcall (88 BPM); adds gentle plucked acoustic strings at 0:10 as Aunt Ponni reveals the shaded sprouts; blooms into bright, hopeful pastoral strings at 0:16 as the green shoots rise tall; transitions at 0:24 to classical Tamil veena; concludes with peaceful symphonic warmth at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft morning breeze rustling paddy leaves + dewdrop chime"
+            },
+            {
+              "time": "0:06",
+              "cue": "Damp soil root-pull 'squelch-pop!' + woven basket rustle"
+            },
+            {
+              "time": "0:12",
+              "cue": "Gentle leaf-parting rustle + soft minor-to-major harp chord"
+            },
+            {
+              "time": "0:18",
+              "cue": "Warm sunbeam shimmer as green rice stalks straighten upright"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Peaceful pastoral flute flourish + golden harvest chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Softly rounded readable sans-serif font with deep loam-brown/forest outline, ivory fill, and '#FFB703' sunrise-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro morning shot of a crystal dewdrop trembling on a tender bright-green rice blade before widening to nine-year-old Nila crouching quietly along the paddy bund.",
+            "graphics_and_overlays": "Soft golden morning title whisper: 'DAWN IN THE PADDY FIELD'",
+            "audio_and_sfx": "Gentle koel call + delicate water-drop chime + soft flute.",
+            "on_screen_caption_en": "Morning dew shimmered on the tender green rice sprouts. 🌱💧"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Aunt Ponni tugs spiky wild weeds from the wet soil and drops them into her reed basket while Nila tilts her head curiously, wondering why those tall green weeds can't stay.",
+            "graphics_and_overlays": "Thought bubble icon over Nila: 'Why pull out the tall weeds?'",
+            "audio_and_sfx": "Soft mud-root tug + rustling reed basket.",
+            "on_screen_caption_en": "Nila wondered why Aunt Ponni pulled every wild weed out..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ponni parts the leaves to show pale, bent rice shoots choked underneath; once cleared, golden sunlight pours in and time-lapse shows the young paddy rising tall and vibrant!",
+            "graphics_and_overlays": "Cutaway glow: 'Weeds Out ➔ Sunlight & Water Reach Tender Sprouts!'",
+            "audio_and_sfx": "Warm rising string swell + shimmering sunbeam chime.",
+            "on_screen_caption_en": "Cleared of choking weeds, the tender rice shoots stood tall and bright!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nila gently brushes a healthy upright rice blade with her fingertip and looks across the thriving emerald field with quiet understanding.",
+            "graphics_and_overlays": "Visual simile bridge: 'Weeding the Field = Protecting Peaceful Lives from Cruel Harm'",
+            "audio_and_sfx": "Serene bamboo flute phrase leading into veena resonance.",
+            "on_screen_caption_en": "Protecting gentle lives means firmly removing what harms them! 🌾"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi unfurls over the sunlit green paddy terraces. Each Tamil seer glows in 4+3 cadence guided by a golden paddy-grain marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + golden grain karaoke highlight + phonetic strip.",
+            "audio_and_sfx": "Classical Tamil veena and soft bansuri flute accompanying clear recitation.",
+            "on_screen_caption_en": "கொலையிற் கொடியாரை வேந்தொறுத்தல் பைங்கூழ் / களைகட் டதனொடு நேர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side storybook tapestry: on one side, a farmer clears weeds so young grain flourishes; on the other, righteous law restrains cruel wrongdoers so peaceful families thrive in safety.",
+            "graphics_and_overlays": "Parallel simile card: 'Restraining the Cruel : Safe Citizens :: Pulling Weeds : Thriving Crop'",
+            "audio_and_sfx": "Dignified orchestral strings and gentle mridangam pulse.",
+            "on_screen_caption_en": "Firmly punishing the cruel to guard the innocent is like weeding young crops!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Nila and Aunt Ponni walk peacefully along the sunlit bund beside swaying emerald rice sprouts sparkling with morning light, framing smoothly to loop back to Scene 1.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #550 · Chapter 55: The Right Sceptre'",
+            "audio_and_sfx": "Peaceful pastoral symphonic finish + soft golden chime.",
+            "on_screen_caption_en": "Stopping cruel harm so peaceful lives flourish is like weeding a green field! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 550,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Directly dramatizes Thiruvalluvar's celebrated agricultural imagery—'பைங்கூழ் களைகட்டதனொடு நேர்' (weeding a tender green paddy field)—through a serene Tamil village morning between a nine-year-old girl and her farming aunt, while faithfully explaining the classical commentary in child-appropriate terms.",
+          "hook_0_to_3s": "அமைதியான வரப்புப் பாதையோரம் இளம்பச்சை நெற்பயிர்களின் மேல் காலைப் பனித்துளிகள் மின்னிக்கொண்டிருந்தன.",
+          "story": "ஒன்பது வயது நிலா ஈரமான வயலோரம் தன் அத்தை பொன்னியின் அருகே அமர்ந்து, அத்தை முள்ளுள்ள காட்டுக் களைகளை வேரோடு பிடுங்கிப் போடுவதை உற்றுப் பார்த்தாள். அந்தக் களைகளும் பச்சையாகத்தானே இருக்கின்றன, அவற்றை ஏன் பிடுங்க வேண்டும் என்று முதலில் நிலாவுக்குப் பாவமாக இருந்தது! பொன்னி அத்தை பயிர்களை மெல்ல விலக்கிக் காட்டினாள்; அந்தக் களைகள் தண்ணீரையும் வெயிலையும் உறிஞ்சிக்கொண்டதால் அடியிலிருந்த இளம் நெற்பயிர்கள் வெளிறிப்போய்ச் சாய்ந்து கிடந்தன. களைகளை அகற்றிய மூன்றே நாட்களில் இளம்பயிர்கள் காற்றில் நிமிர்ந்து செழிப்பாக ஆடியதைப் பார்த்த நிலாவுக்கு, மென்மையான உயிர்களைக் காக்க வேண்டுமானால் அவற்றை அழிக்கும் தீமையை உறுதியாக அகற்றத்தான் வேண்டும் என்பது தெளிவாகப் புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "கொலையிற் கொடியாரை வேந்தொறுத்தல் பைங்கூழ்\nகளைகட் டதனொடு நேர்.",
+            "native_pronunciation_guide": "கொலை-யிற் · கொடி-யாரை · வேந்-தொறுத்-தல் · பைங்-கூழ் | களை-கட் · டத-னொடு · நேர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இளம்பயிர்கள் செழித்து வளர உழவன் களைகளைப் பிடுங்கி அகற்றுவது போல, அப்பாவி மக்களுக்குக் கொடிய தீங்கு விளைவிக்கும் கொடியவர்களை அரசன் கடுமையான சட்டத் தண்டனையால்—பண்டைய காலத்தில் மரண தண்டனையால்கூட—கட்டுப்படுத்தி நல்லவர்களைக் காப்பது செங்கோல் ஆட்சியின் கடமையாகும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நல்லவர்கள் அமைதியாக வாழக் கொடிய தீமைகளைக் களைவது, இளம்பயிரைக் காக்கக் களை எடுப்பதற்குச் சமம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "இளம்பச்சை நெற்பயிர்களின் மேல் காலைப் பனித்துளிகள் மின்னின. 🌱💧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பொன்னி அத்தை ஏன் காட்டுக் களைகளைப் பிடுங்குகிறார் என நிலா யோசித்தாள்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "களைகள் நீங்கியதும் இளம் நெற்பயிர்கள் வெயிலில் நிமிர்ந்து செழித்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நல்ல உயிர்களைக் காக்கத் தீங்கு செய்வதை உறுதியாக அகற்ற வேண்டும்! 🌾"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொலையிற் கொடியாரை வேந்தொறுத்தல் பைங்கூழ் / களைகட் டதனொடு நேர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கொடியவரைத் தண்டித்து நல்லவரைக் காப்பது பயிருக்குக் களை எடுப்பது போன்றது!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "நல்லவர் செழிக்கக் கொடிய தீமையை அகற்றுவது பயிரைக் காக்கும் களையெடுப்பே! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 550,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Honors Thiruvalluvar's exact classical simile ('Paingoozh kalaikattadhanodu ner' — weeding tender green crops) faithfully while presenting it through an age-appropriate morning observation at a family paddy plot.",
+          "hook_0_to_3s": "Morning dew still clung to the emerald rice sprouts along the quiet bund path.",
+          "story": "Nine-year-old Nila crouched beside her aunt Ponni at the edge of their wet paddy field, watching Ponni's muddy hands pull spiky wild weeds up by the roots. At first Nila felt a tug of pity for the tall weeds tossed into the basket, since their leaves were green too! Aunt Ponni gently parted the stalks underneath: those aggressive weeds were drinking up the water and blocking the sun, leaving an entire row of tender young rice shoots pale and bent. Three mornings after the choking weeds were cleared, the young paddy stood upright and bright golden-green in the breeze, showing Nila why caring for gentle lives requires firmly removing what seeks to destroy them.",
+          "kural_recitation": {
+            "tamil_text": "கொலையிற் கொடியாரை வேந்தொறுத்தல் பைங்கூழ்\nகளைகட் டதனொடு நேர்.",
+            "native_pronunciation_guide": "KOH-lai-yir KOH-dee-yaa-rai VAYN-dhoh-rooth-thul PAING-goozh / KUH-lai-kut TUH-dhuh-noh-doo NAYR"
+          },
+          "meaning": "Using a vivid farming simile, Thiruvalluvar explains why righteous rule must strictly stop the cruellest, most dangerous wrongdoers. When a ruler firmly punishes ruthless criminals—even with the severest lawful penalty in ancient kingdoms—it is done to protect innocent people, just like a farmer pulling choking weeds so tender green crops can thrive!",
+          "closing_line": "Stopping cruel harm so peaceful lives can flourish is just like weeding a tender green field.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Morning dew shimmered on the tender green rice sprouts. 🌱💧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Nila wondered why Aunt Ponni pulled every wild weed out..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Cleared of choking weeds, the tender rice shoots stood tall!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Protecting gentle lives means removing what harms them! 🌾"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொலையிற் கொடியாரை வேந்தொறுத்தல் பைங்கூழ் / களைகட் டதனொடு நேர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Punishing the cruel to guard the innocent is like weeding crops!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Stopping cruel harm so peaceful lives flourish is like weeding a field! ✨"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
