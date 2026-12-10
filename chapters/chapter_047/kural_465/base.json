@@ -1,0 +1,133 @@
+{
+  "kural_number": 465,
+  "chapter_number": 47,
+  "chapter_name_tamil": "தெரிந்துசெயல்வகை",
+  "chapter_name_english": "Acting after due Consideration",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Royal Gardener's Chessboard Riddle",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "Charging into a contest or challenge without planning every detail beforehand only hands your opponent fertile ground to grow stronger.",
+  "master_script": {
+    "hook_0_to_3s": "Why would anyone dig and water a rich garden bed for their rival?",
+    "story": "In an old Madurai stone courtyard, young board-game challenger Ilan charged his wooden chariots straight down the Chaturanga squares on move three, without checking his side lanes or backup pieces. Beside the pillar, royal gardener Ponni was shaping a neat, watered paaththi, a fertile seedbed where marigold shoots take deep root. Watching Ilan's unguarded rush leave four middle squares wide open for his opponent's horse to camp and control the entire board, Ponni tapped her spade with a quiet chuckle. By leaping in with half a plan, Ilan had prepared a cozy garden bed right where his rival could flourish! In Round Two, Ilan mapped every lane, block, and counter-move first, leaving zero room for his opponent to take root.",
+    "kural_narration": {
+      "tamil_line1": "வகையறச் சூழா தெழுதல் பகைவரைப்",
+      "tamil_line2": "பாத்திப் படுப்பதோ ராறு.",
+      "pronunciation_syllables": "Va-kai-ya-rach Choo-zhaa The-zhu-dhal Pa-kai-va-raip | Paath-thip Pa-tup-pa-dho Raa-ru",
+      "iso_15919": "vakaiyaṟac cūḻā teḻutal pakaivaraip / pāttip paṭuppatō rāṟu.",
+      "recitation_cadence_note": "Vivid, strategic, storytelling tempo (~88 BPM). Emphasize 'வகையறச் சூழாதெழுதல்' (setting out without thinking through every single angle), pause sharply after 'பகைவரைப்', and bring out the classic agricultural metaphor in 'பாத்திப் படுப்பதோர் ஆறு'."
+    },
+    "kid_friendly_meaning": "In Tamil farming, a 'paaththi' is a carefully prepared, watered garden bed that helps young plants grow strong roots. Thiruvalluvar uses this unforgettable image to warn us: jumping into a tough match or problem without planning every detail, obstacle, and backup move is just like planting your rival in rich soil where they can easily win!",
+    "memorable_closing_line": "Rushing in without a full plan only gives your toughest problem fertile ground to grow."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Rich historical South Indian courtyard animation in 2.5D watercolor-and-woodgrain style, blending carved sandstone pillars, hand-turned rosewood Chaturanga pieces, and lush marigold garden beds.",
+      "color_palette": [
+        "#BC6C25 (Carved Rosewood Sienna)",
+        "#DDA15E (Madurai Sandstone Gold)",
+        "#386641 (Marigold Seedbed Green)",
+        "#F4A261 (Temple Marigold Saffron)",
+        "#283618 (Rich Garden Loam)"
+      ],
+      "character_design": "Ilan (age 10): focused young Chaturanga player in traditional cotton dhoti and saffron angavastram, leaning over a stone-inlaid game board. Ponni: observant royal gardener with silver-rimmed smile lines, woven palm basket, and iron garden trowel beside neat rectangular watered seedbeds ('paaththi').",
+      "motion_graphics_and_icons": "Visual morph linking the unguarded center squares of the game board to a watered green seedbed where the rival horse piece sprouts roots, followed by mapped strategy arrows in Round Two and a glowing Olai Chuvadi."
+    },
+    "audio_direction": {
+      "bgm": "Begins with intriguing plucked gottuvadhyam/lute and light tabla ticks (94 BPM); drops a wry wooden-clack sting when the rival horse takes the center at 0:12; blossoms into regal Tamil veena and bamboo flute at 0:24; concludes at 0:43 with poised, victorious strings and mridangam.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Soft garden spade patting damp soil + gentle water trickle into a seedbed"
+        },
+        {
+          "time": "0:05",
+          "cue": "Three hasty wooden board-piece clacks across stone squares"
+        },
+        {
+          "time": "0:13",
+          "cue": "Solid 'thump!' of rival's carved horse claiming the center + leafy sprout 'whoosh'"
+        },
+        {
+          "time": "0:20",
+          "cue": "Measured, crisp placement of interlocking defensive pieces"
+        },
+        {
+          "time": "0:24",
+          "cue": "Warm temple bronze chime + golden palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Clean checkmate piece click + triumphant veena harmonic"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic storybook serif-rounded hybrid font with deep loam-green outline, warm sandstone-cream fill, and '#F4A261' marigold-gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Top-down visual riddle: a gardener's trowel pats rich, watered soil inside a stone Chaturanga square right where an opponent's carved wooden horse stands tall.",
+        "graphics_and_overlays": "Glowing riddle prompt: 'PLANTING YOUR RIVAL IN RICH SOIL?!'",
+        "audio_and_sfx": "Damp soil pat + intriguing plucked lute chord.",
+        "on_screen_caption_en": "Why would anyone dig and water a garden bed for their rival? 🌱♟️"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "In a sunlit Madurai courtyard, ten-year-old Ilan hastily shoves his wooden chariots forward without checking his flanks, while royal gardener Ponni shapes neat marigold seedbeds ('paaththi') nearby.",
+        "graphics_and_overlays": "Red warning squares blinking behind Ilan's unguarded center.",
+        "audio_and_sfx": "Three rapid wooden piece clacks + light tabla rhythm.",
+        "on_screen_caption_en": "Ilan charged across the board without checking his open side lanes!"
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "His rival's horse leaps into the unguarded center squares and visually sprouts imaginary green roots like Ponni's watered seedbed, locking down Ilan's whole side as Ponni chuckles over her spade.",
+        "graphics_and_overlays": "Visual metaphor overlay: 'Half-Baked Rush = A Paaththi (Seedbed) for Your Rival!'",
+        "audio_and_sfx": "Heavy wooden horse thump + playful botanical root-sprout sound.",
+        "on_screen_caption_en": "Ponni chuckled: rushing in just planted his rival in rich soil!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "In Round Two, Ilan pauses to trace every lane, obstacle, and backup square before moving a single chariot, smoothly blocking the center as marigold petals swirl into the golden scroll.",
+        "graphics_and_overlays": "Golden strategy grid locking every square: 'Every Angle Planned!'",
+        "audio_and_sfx": "Calm, deliberate piece tap + rising bamboo flute melody.",
+        "on_screen_caption_en": "Mapping every detail first left zero room for his rival to take root."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A radiant Olai Chuvadi unfurls between the stone Chaturanga board and blooming marigold beds. Each Tamil seer glows in 4+3 cadence with a bouncing saffron marigold blossom.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing marigold marker + phonetic guide.",
+        "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+        "on_screen_caption_en": "வகையறச் சூழா தெழுதல் பகைவரைப் / பாத்திப் படுப்பதோ ராறு."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Clear split-screen: a soccer team sprinting forward leaving their goal wide open versus a team checking positions, timing, and defense so opponents find no easy opening.",
+        "graphics_and_overlays": "Diagram: 'Thorough Plan (Vakaiyara Soozhdhal) = No Free Seedbed for Problems!'",
+        "audio_and_sfx": "Poised orchestral strings with steady Tamil percussion.",
+        "on_screen_caption_en": "Acting without full planning only helps your opponent grow stronger!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "Ilan places a winning chariot cleanly on the stone board and shares a respectful nod with gardener Ponni beside her blooming marigolds, framing a seamless loop to Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #465 · Ch. 47: Acting after Consideration'.",
+        "audio_and_sfx": "Crisp wooden checkmate click + warm veena and string cadence.",
+        "on_screen_caption_en": "Rushing in without a full plan gives problems fertile ground to grow! 🌼"
+      }
+    ]
+  }
+}

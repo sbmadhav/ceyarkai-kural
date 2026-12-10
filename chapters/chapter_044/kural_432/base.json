@@ -1,0 +1,133 @@
+{
+  "kural_number": 432,
+  "chapter_number": 44,
+  "chapter_name_tamil": "குற்றங்கடிதல்",
+  "chapter_name_english": "The Correction of Faults",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "Three Leaks in the Robotics Captain's Boat",
+  "target_duration_seconds": 49,
+  "target_age_group": "5–12 years",
+  "core_moral": "Hoarding resources when they are rightly needed, refusing to show respect out of false pride, and delighting in unworthy antics are three faults that ruin any leader.",
+  "master_script": {
+    "hook_0_to_3s": "Put that spare battery back in my locked tin, nobody touches the captain's stash!",
+    "story": "Half an hour before the inter-school robotics trial, eleven-year-old team captain Navin guarded his metal supply box like a dragon. His teammate Meera crossed her arms across the workbench. First, our rover wheel has zero power because you refuse to hand out needed batteries. Second, our sensor code is drifting, yet your stubborn pride stops you from walking three steps to greet the senior mentor and ask one polite question. And third, you're snickering over a prank buzzer taped under Table Four instead of testing our ramp! Navin's ears turned pink as the truth sank in. Without an excuse, he clicked open the battery tin, tossed the silly buzzer into the scrap bin, and walked straight over to thank and consult the mentor.",
+    "kural_narration": {
+      "tamil_line1": "இவறலும் மாண்பிறந்த மானமும் மாணா",
+      "tamil_line2": "உவகையும் ஏதம் இறைக்கு.",
+      "pronunciation_syllables": "I-va-ra-lum Maan-pi-ran-dha Maa-na-mum Maa-naa | U-va-kai-yum E-dham I-raik-ku",
+      "iso_15919": "ivaṟalum māṇpiṟanta māṉamum māṇā / uvakaiyum ētam iṟaikku.",
+      "recitation_cadence_note": "Clear, measured, instructive cadence (~88 BPM). Give distinct rhythmic weight to each of the three leadership flaws ('Ivaralum · maanpirandha maanamum · maanaa uvakaiyum') before landing firmly on the warning 'edham iraikku'."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar names three more habits that trip up anyone leading a group: being stingy when your team truly needs supplies, holding onto stubborn false pride that refuses to respect elders or admit mistakes, and laughing at cheap, unworthy mischief.",
+    "memorable_closing_line": "A stingy fist, a stubborn ego, and silly mean jokes are three leaks in any leader's boat."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Crisp, vibrant 3D/2.5D modern school maker-lab animation with warm sunlit gymnasium windows, glowing LED circuit accents, colorful robotics kits, and expressive peer banter.",
+      "color_palette": [
+        "#264653 (Maker-Bench Slate Blue)",
+        "#2A9D8F (Circuit Board Teal)",
+        "#E9C46A (Battery Spark Gold)",
+        "#F4A261 (Rover Chassis Orange)",
+        "#E76F51 (Warning LED Coral)"
+      ],
+      "character_design": "Navin (age 11): messy dark hair, orange 'Team Captain' lanyard over a teal polo, initially clutching a silver tin box with stubbornly raised chin. Meera (age 11): braided hair with yellow clips, denim maker-apron with screwdrivers, candid and level-headed best friend.",
+      "motion_graphics_and_icons": "Three animated warning-LED icons hovering above the workbench (Padlocked Tin = Stinginess, Stiff Nose-Up Crown = False Pride, Joker Buzzer = Unworthy Glee) flipping to green checkmarks as Navin corrects all three."
+    },
+    "audio_direction": {
+      "bgm": "Starts with quirky staccato synth-marimba and plucked strings (106 BPM) matching snappy friend banter; softens into thoughtful piano and acoustic guitar at 0:16 as Navin reflects; transitions at 0:24 to classical Tamil flute and veena; ends at 0:43 with an energetic, triumphant maker-fair fanfare.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Metallic tin latch 'CLACK!' + dramatic record-scratch pluck"
+        },
+        {
+          "time": "0:06",
+          "cue": "Power-down 'whirrr-drop' of unpowered rover wheel + three crisp finger-count pops"
+        },
+        {
+          "time": "0:15",
+          "cue": "Tin padlock clicking open + prank buzzer dropping into recycle bin 'clunk!'"
+        },
+        {
+          "time": "0:20",
+          "cue": "Cheerful rover boot-up chime + smooth wheel hum"
+        },
+        {
+          "time": "0:24",
+          "cue": "Warm chime + golden palm-leaf scroll unfurling above the robotics ramp"
+        },
+        {
+          "time": "0:43",
+          "cue": "Celebratory finish-line bell + crisp high-five clap"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean bold geometric sans-serif with slate-blue outline, pure white fill, and '#E9C46A' spark-gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "11-year-old captain Navin slams a small padlock on his silver battery tin at the robotics table while their half-wired rover sits blinking a red low-power light.",
+        "graphics_and_overlays": "Pop-up tag on tin: 'CAPTAIN'S STASH — DO NOT TOUCH!'",
+        "audio_and_sfx": "Sharp tin 'CLACK!' + quirky pizzicato sting.",
+        "on_screen_caption_en": "\"Put that battery back! Nobody touches the captain's stash!\" 🔋"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Meera sets down her wrench and ticks off three fingers right across the bench: pointing at the locked tin, the senior mentor waiting nearby, and a silly prank buzzer Navin's buddy hid.",
+        "graphics_and_overlays": "Three red status badges: '1. Hoarding Gear · 2. Stubborn Ego · 3. Cheap Pranks'.",
+        "audio_and_sfx": "Three crisp UI pop-clicks over rhythmic marimba banter.",
+        "on_screen_caption_en": "Meera called out all three: hoarding gear, stubborn ego, and silly pranks!"
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Navin pauses, ears turning pink as he realizes Meera is right. He unlocks the tin, hands fresh batteries to his crew, and drops the prank buzzer straight into the scrap box.",
+        "graphics_and_overlays": "Red warning badges flipping one by one into glowing teal checkmarks.",
+        "audio_and_sfx": "Padlock click + scrap-bin clunk + warm acoustic guitar chord.",
+        "on_screen_caption_en": "Navin unlocked the batteries and tossed the mean prank right in the bin."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Navin respectfully greets the senior club mentor for a quick sensor tip; seconds later, their orange rover zooms cleanly up the test ramp while Meera gives him a nod.",
+        "graphics_and_overlays": "Rover trail of golden sparks rising to unfurl the golden Olai Chuvadi scroll.",
+        "audio_and_sfx": "Happy rover power-up chime + rising bamboo flute.",
+        "on_screen_caption_en": "With respect and teamwork, their rover climbed the ramp cleanly! 🤖"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A radiant Olai Chuvadi scroll hovers above the sunlit science hall. Each Tamil seer illuminates in 4+3 rhythm with a bouncing golden gear-star marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden marker + transliteration guide.",
+        "audio_and_sfx": "Classical Tamil veena and soft tabla/mridangam accompanying Kural recitation.",
+        "on_screen_caption_en": "இவறலும் மாண்பிறந்த மானமும் மாணா / உவகையும் ஏதம் இறைக்கு."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Storybook diagram of a wooden sailboat labeled 'Leadership': three little leaks—Stinginess, False Pride, and Unseemly Mischief—get patched tight with golden planks so it sails smoothly.",
+        "graphics_and_overlays": "Icon Trio crossed out: 'Stingy Fist · Stubborn Ego · Mean Glee = Leader's Faults'.",
+        "audio_and_sfx": "Bright orchestral strings + reassuring bell chimes.",
+        "on_screen_caption_en": "Stinginess, false pride, and cheap mischief weaken anyone leading a team!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:49",
+        "visual_action": "Navin and Meera slap a crisp high-five beside their smoothly rolling rover, holding the open battery tin ready to share as the shot frames cleanly toward Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #432 · Chapter 44: The Correction of Faults'.",
+        "audio_and_sfx": "Upbeat maker-fair brass & guitar finish + high-five clap.",
+        "on_screen_caption_en": "Keep stinginess, stubborn ego, and mean jokes out of your leadership boat! ⛵"
+      }
+    ]
+  }
+}
