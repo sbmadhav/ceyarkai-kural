@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 111,
+  "kural_range": [
+    1101,
+    1110
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 1101,
+      "chapter_number": 111,
+      "chapter_name_tamil": "புணர்ச்சிமகிழ்தல்",
+      "chapter_name_english": "Rejoicing in the Embrace",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "When All Five Senses Wake Up at Once",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "True affection brings together every kind of joy—sight, sound, smell, taste, and touch—making a beloved person's presence feel richer than anything else in the world.",
+      "master_script": {
+        "hook_0_to_3s": "Glass bangles chimed softly at the garden gate, and the whole evening changed.",
+        "story": "Ten-year-old Kavin sat on the veranda steps after a long week while his mother, a handloom weaver, was away at a craft fair. Earlier, he had tried cheering himself up one sense at a time: watching bright paper kites, listening to a tabla recording, tasting sweet mango slices, smelling jasmine petals, and curling under a soft quilt. Each felt pleasant, yet curiously incomplete. Then his mother stepped through the wooden gate, her shining bangles catching the sunset. Seeing her familiar smile, hearing her cheerful laugh, smelling cardamom on her woven shawl, feeling her warm hug, and sharing the sesame laddu she brought woke up all five of Kavin's senses together.",
+        "kural_narration": {
+          "tamil_line1": "கண்டுகேட்டு உண்டுயிர்த்து உற்றறியும் ஐம்புலனும்",
+          "tamil_line2": "ஒண்தொடி கண்ணே உள.",
+          "pronunciation_syllables": "Kan-du-ket-tu Un-du-yirth-thu Ut-ra-ri-yum Aim-pu-la-num | On-dho-di Kan-ne U-la",
+          "iso_15919": "kaṇṭukēṭṭu uṇṭuyirttu uṟṟaṟiyum aimpulaṉum / oṇtoṭi kaṇṇē uḷa.",
+          "recitation_cadence_note": "Warm, glowing, rhythmic tempo (~88 BPM). Let the five sensory verbs in line 1 ('kandukettu · unduyirththu · utrariyum') flow briskly like counting treasures on your fingers, pause cleanly after 'aimpulanum', and deliver 'ondhodi kanne ula' with gentle, heartfelt wonder."
+        },
+        "kid_friendly_meaning": "In Book Three of the Thirukkural, poet Thiruvalluvar celebrates deep love and companionship. He says that all five joys we usually collect one by one—seeing, hearing, tasting, smelling, and touching—come together in one shining, cherished presence when we are reunited with someone we deeply love.",
+        "memorable_closing_line": "One beloved presence can awaken all five senses at once."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, painterly 2.5D storybook animation bathed in golden-hour twilight, featuring hand-textured South Indian courtyard tiles, glowing brass accents, and delicate floating sensory ribbons.",
+          "color_palette": [
+            "#E07A5F (Sunset Terracotta)",
+            "#F2CC8F (Shining Bangle Gold)",
+            "#3D405B (Evening Courtyard Indigo)",
+            "#81B29A (Cardamom Leaf Sage)",
+            "#F4F1DE (Jasmine Cream)"
+          ],
+          "character_design": "Kavin (age 10): tousled dark hair, olive cotton kurta, observant dark eyes, sitting with his chin resting on his knees on a red-oxide veranda step. His mother: woven mustard-and-indigo handloom saree, shimmering gold-and-glass bangles, carrying a cloth craft satchel.",
+          "motion_graphics_and_icons": "Five small translucent sensory emblems (eye, musical note, jasmine blossom, mango-laddu swirl, warm handprint) that float dimly apart at first, then orbit together into one golden ring around the clinking bangles."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a quiet, wistful solo acoustic guitar and soft tanpura drone (84 BPM); warms at 0:11 with delicate glass-bangle percussion and melodic violin; shifts at 0:24 to classical veena and bamboo flute for the Kural; blooms into a cozy, joyful ensemble at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Delicate glass-and-gold bangle chime + wooden garden latch clicking open"
+            },
+            {
+              "time": "0:05",
+              "cue": "Soft paper kite flutter + distant tabla tap + rustle of quilt"
+            },
+            {
+              "time": "0:12",
+              "cue": "Footsteps on stone courtyard + bright, musical bangle clink"
+            },
+            {
+              "time": "0:19",
+              "cue": "Five ascending celesta notes merging into one warm harp chord"
+            },
+            {
+              "time": "0:24",
+              "cue": "Silk scroll unfurling + resonant veena pluck"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm laughter + gentle twilight wind chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded sans-serif with deep indigo outline, warm cream fill, and '#F2CC8F' golden-bangle syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a wooden garden gate swinging open at sunset as sunlight flashes across a wrist of shimmering glass and gold bangles.",
+            "graphics_and_overlays": "Soft golden sound-ripples radiating from the bangles with text: 'A familiar chime...'",
+            "audio_and_sfx": "Crisp bangle chime + gentle gate creak.",
+            "on_screen_caption_en": "Glass bangles chimed at the gate, and the evening changed. ✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick, gentle montage of ten-year-old Kavin sitting on the veranda trying five things alone—watching a kite, playing tabla audio, slicing mango, sniffing jasmine, pulling a quilt—each glowing faintly and fading.",
+            "graphics_and_overlays": "Five dim little icons hovering separately: Sight · Sound · Taste · Smell · Touch.",
+            "audio_and_sfx": "Wistful acoustic guitar + soft everyday foley sounds.",
+            "on_screen_caption_en": "Kavin tried five separate joys while waiting for his mom..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin's mother walks in from the craft fair, laughing warmly as she hugs him and opens a small box of sesame laddus; swirling golden cardamom mist and bangle sparkles light up the porch.",
+            "graphics_and_overlays": "All five sensory icons brighten and swirl together into a single glowing halo.",
+            "audio_and_sfx": "Joyful bangle clink + warm violin swell + five sparkling celesta chimes.",
+            "on_screen_caption_en": "Her smile, laugh, hug, scent, and sweet treat lit up all five senses!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The five glowing icons weave into a luminous golden thread that sweeps upward to unroll an Olai Chuvadi scroll under the evening stars.",
+            "graphics_and_overlays": "Floating label: '5 Senses · 1 Beloved Presence'",
+            "audio_and_sfx": "Warm bamboo flute leading smoothly into the scroll chime.",
+            "on_screen_caption_en": "Love gathers every joy into one cherished moment."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An ornate golden Olai Chuvadi scroll unfurls across the twilight sky as each Tamil seer illuminates in 4+3 cadence with a glowing bangle-ring marker.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + golden karaoke highlight + readable phonetic guide.",
+            "audio_and_sfx": "Serene veena and soft flute accompanying clear Tamil Kural recitation.",
+            "on_screen_caption_en": "கண்டுகேட்டு உண்டுயிர்த்து உற்றறியும் ஐம்புலனும் / ஒண்தொடி கண்ணே உள."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Illustrated split-wreath showing children hugging returning parents, grandparents, and dear friends as sight, sound, smell, taste, and touch icons bloom around them.",
+            "graphics_and_overlays": "Clean visual equation: 'Sight + Sound + Taste + Smell + Touch = Found in Love!'",
+            "audio_and_sfx": "Uplifting string melody with warm acoustic rhythm.",
+            "on_screen_caption_en": "All five senses' delights meet in the presence of someone we love!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kavin and his mother sit happily on the lit veranda sharing sesame laddus as the camera drifts back toward the sunlit garden gate to loop seamlessly.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1101 · Chapter 111: Rejoicing in the Embrace'",
+            "audio_and_sfx": "Gentle ensemble cadence + soft final bangle chime.",
+            "on_screen_caption_en": "One beloved presence can awaken all five senses at once. 💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1101,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights the Tamil sensory rhythm of ஐம்புலன் (five senses) and ஒண்தொடி (shining bangles) through familiar home imagery—கைத்தறி நெசவு (handloom weaving), ஏலக்காய் மணம் (cardamom scent), and எள்ளுருண்டை (sesame laddu).",
+          "hook_0_to_3s": "தோட்டத்துக் கதவருகே கண்ணாடி வளையல்கள் மெல்ல ஒலித்தன; அந்த மாலைப்பொழுதே மாறிவிட்டது.",
+          "story": "கைத்தறி நெசவாளரான அம்மா கண்காட்சிக்குப் போயிருந்த ஒரு வாரம், பத்து வயது கவின் திண்ணையில் அமைதியாக உட்கார்ந்திருந்தான். காற்றாடி பார்த்தான், தபேலா இசை கேட்டான், மாம்பழம் சாப்பிட்டான், மல்லிகை முகர்ந்தான், மென்மையான போர்வையைப் போர்த்திக்கொண்டான். ஆனாலும் ஒவ்வொன்றும் ஏதோ குறைந்த மாதிரியே இருந்தது. மாலை வெயிலில் ஒளி வீசும் வளையல்களோடு அம்மா உள்ளே வந்ததும், அவளுடைய புன்னகை, கலகல சிரிப்பு, சேலையின் ஏலக்காய் வாசம், அன்பான அணைப்பு, கையில் கொண்டு வந்த எள்ளுருண்டை எனக் கவினின் ஐந்து புலன்களும் ஒரே நொடியில் மகிழ்ந்தன.",
+          "kural_recitation": {
+            "tamil_text": "கண்டுகேட்டு உண்டுயிர்த்து உற்றறியும் ஐம்புலனும்\nஒண்தொடி கண்ணே உள.",
+            "native_pronunciation_guide": "கண்டு-கேட்-டு · உண்டு-யிர்த்-து · உற்-ற-றி-யும் · ஐம்-பு-ல-னும் | ஒண்-தொ-டி · கண்-ணே · உ-ள (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "காமத்துப்பாலில் திருவள்ளுவர் ஆழமான அன்பின் இனிமையைப் போற்றுகிறார். கண்ணால் பார்த்தல், காதால் கேட்டல், நாவால் சுவைத்தல், மூக்கால் முகர்தல், உடலால் தொடுதல் ஆகிய ஐந்து புலன்களின் இன்பங்களும், நாம் பெரிதும் நேசிக்கும் அன்புக்குரியவரின் அருகாமையில் ஒன்றாகவே நிறைகின்றன என்பது இக்குறளின் பொருள்.",
+          "closing_line": "நெஞ்சம் நேசிக்கும் ஓர் அன்புக்குரியவரின் வருகை, ஐந்து புலன்களையும் ஒரே நேரத்தில் மலரச் செய்யும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கதவருகே வளையல் ஒலித்ததும் மாலைப்பொழுதே மாறியது. ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அம்மாவுக்காகக் காத்திருந்த கவின் ஐந்து இன்பங்களைத் தனித்தனியே தேடினான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அம்மாவின் வருகையில் கவினின் ஐந்து புலன்களும் ஒன்றாக மகிழ்ந்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஆழமான அன்பு எல்லா இன்பங்களையும் ஒரே இடத்தில் சேர்க்கும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கண்டுகேட்டு உண்டுயிர்த்து உற்றறியும் ஐம்புலனும் / ஒண்தொடி கண்ணே உள."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஐந்து புலன்களின் இன்பமும் அன்புக்குரியவரிடமே முழுமையாகக் கிடைக்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "அன்புக்குரியவரின் அருகாமை ஐந்து புலன்களையும் மலரச் செய்யும். 💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1101,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's classical portrait of the five senses uniting in a beloved wearing bright bangles ('ondhodi') into a warm, kid-friendly reunion between a ten-year-old boy and his returning handloom-weaver mother.",
+          "hook_0_to_3s": "Glass bangles chimed softly at the garden gate, and the whole evening changed.",
+          "story": "Ten-year-old Kavin sat on the porch steps after a long week while his mother, a handloom weaver, was away at a craft fair. Earlier, he had tried cheering himself up one sense at a time: watching bright kites, playing a tabla recording, eating sweet mango, smelling jasmine, and wrapping up in a soft quilt. Each felt nice, yet somehow half-empty. Then his mother walked through the gate, her shining bangles catching the sunset. Her warm smile, cheerful laugh, cardamom-scented shawl, tight hug, and the sesame laddu she shared woke up all five of Kavin's senses at once.",
+          "kural_recitation": {
+            "tamil_text": "கண்டுகேட்டு உண்டுயிர்த்து உற்றறியும் ஐம்புலனும்\nஒண்தொடி கண்ணே உள.",
+            "native_pronunciation_guide": "KAN-du-ket-tu UN-du-yirth-thu UT-ra-ri-yum AIM-pu-la-num / ON-dho-di KAN-ne OO-la"
+          },
+          "meaning": "In Book Three of the Thirukkural, poet Thiruvalluvar celebrates deep love and companionship. He says that all five delights we usually find separately—sight, sound, taste, smell, and touch—come together completely in the presence of someone we deeply cherish.",
+          "closing_line": "One beloved presence can awaken all five senses at once.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Glass bangles chimed at the gate, and the evening changed. ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin tried five separate joys while waiting for his mom..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Her smile, laugh, hug, scent, and sweet treat lit up all five senses!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Love gathers every joy into one cherished moment."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கண்டுகேட்டு உண்டுயிர்த்து உற்றறியும் ஐம்புலனும் / ஒண்தொடி கண்ணே உள."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "All five senses' delights meet in the presence of someone we love!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "One beloved presence can awaken all five senses at once. 💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1102,
+      "chapter_number": 111,
+      "chapter_name_tamil": "புணர்ச்சிமகிழ்தல்",
+      "chapter_name_english": "Rejoicing in the Embrace",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Ache Only One Friend Could Cure",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Ordinary illnesses are cured by outside medicines, but the ache of missing someone you deeply care about can only be healed by being with that very person again.",
+      "master_script": {
+        "hook_0_to_3s": "A little hill-myna pushed away figs, berries, and honey-drops without taking a single bite.",
+        "story": "High in a misty Nilgiri forest, a glossy hill-myna named Chittu sat drooping on a mossy branch. His closest friend, a jewel-feathered sunbird, had flown across the valley for three days to gather soft nest-down. Hoping to cure Chittu's slump, a pond frog brought cool water-lily dew, a striped squirrel rolled over crunchy roasted seeds, and even a bright blue butterfly performed loop-the-loops overhead. Every ordinary tummy ache or scraped wing has a separate remedy from the forest—yet none of those treats touched Chittu's missing-you ache. Only when his jeweled sunbird swooped back onto the twig did Chittu's feathers puff right up in cheerful song.",
+        "kural_narration": {
+          "tamil_line1": "பிணிக்கு மருந்து பிறமன் அணியிழை",
+          "tamil_line2": "தன்நோய்க்குத் தானே மருந்து.",
+          "pronunciation_syllables": "Pi-nik-ku Ma-run-dhu Pi-ra-man A-ni-yi-zhai | Than-noyk-kuth Thaa-ne Ma-run-dhu",
+          "iso_15919": "piṇikku maruntu piṟamaṉ aṇiyiḻai / taṉnōykkut tāṉē maruntu.",
+          "recitation_cadence_note": "Gentle, storytelling fable cadence (~86 BPM). Emphasize the contrast between 'piraman' (something else) in line 1 and 'thaane marundhu' (she herself is the medicine) in line 2 with a warm, knowing smile in the voice."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar notices a clever truth about the heart! For any regular illness, the medicine is always something different from the problem. But when your heart aches from missing a dear loved one, no other cure works—only the return of that very person heals it.",
+        "memorable_closing_line": "Only the friend who leaves a heart-shaped ache holds the key to heal it."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush storybook nature-fable animation inspired by misty Western Ghats watercolor landscapes, with expressive woodland birds, glistening dew pearls, and soft dappled sunbeams.",
+          "color_palette": [
+            "#264653 (Nilgiri Mist Teal)",
+            "#2A9D8F (Mossy Canopy Green)",
+            "#E9C46A (Sunbird Crest Gold)",
+            "#F4A261 (Wild Fig Amber)",
+            "#E76F51 (Blossom Berry Coral)"
+          ],
+          "character_design": "Chittu the hill-myna: plump midnight-blue feathers, bright yellow cheek patch, expressive tilted head. His friend the sunbird: shimmering emerald-and-gold plumage that sparkles like tiny ornaments ('aniyizhai'). Supporting pals: a round green pond frog, a brisk striped squirrel, and a sapphire butterfly.",
+          "motion_graphics_and_icons": "Playful woodland 'remedy bubbles' showing figs, dew, and seeds popping away with gentle Xs, replaced by a glowing golden feather-heart when the sunbird returns."
+        },
+        "audio_direction": {
+          "bgm": "Starts with gentle forest marimba and soft flute melody (88 BPM); turns lightly playful at 0:06 with bouncy pizzicato as woodland friends offer snacks; slows at 0:24 into serene Tamil veena and bamboo flute for the Kural; lifts into a bright bird-duet finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft beak nudge + berry rolling down mossy bark"
+            },
+            {
+              "time": "0:06",
+              "cue": "Frog splash + squirrel chatter + light butterfly wing-flutter"
+            },
+            {
+              "time": "0:14",
+              "cue": "Shimmering wing-swoosh + cheerful sunbird trill"
+            },
+            {
+              "time": "0:19",
+              "cue": "Joyful two-bird melody harmonizing together"
+            },
+            {
+              "time": "0:24",
+              "cue": "Forest breeze + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:44",
+              "cue": "Playful branch hop + bright morning chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded fable font with deep teal outline, crisp white fill, and '#E9C46A' sunbird-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Chittu the hill-myna perches on a mossy branch and gently nudges away a leaf plate piled with figs, berries, and golden honey-drops.",
+            "graphics_and_overlays": "Tiny floating leaf-tags beside the treats: 'Figs? No. · Berries? No.'",
+            "audio_and_sfx": "Soft marimba plucks + gentle berry roll.",
+            "on_screen_caption_en": "Chittu pushed away figs, berries, and honey without a bite. 🐦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A pond frog offers a lily-dew cup, a squirrel presents crunchy seeds, and a blue butterfly loops in the mist, while a faint thought-cloud shows Chittu missing his bright sunbird friend.",
+            "graphics_and_overlays": "Animated forest remedy icons floating up and fading softly.",
+            "audio_and_sfx": "Playful pizzicato + friendly frog ribbit and squirrel squeak.",
+            "on_screen_caption_en": "Forest friends brought every cure, yet Chittu still missed his pal..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A flash of emerald and gold swoops through the mist—the jewel-feathered sunbird lands right beside Chittu! Instantly, Chittu fluffs up and sings a joyful duet.",
+            "graphics_and_overlays": "Warm golden sunbeam breaks through the canopy around both birds.",
+            "audio_and_sfx": "Wing-whoosh + sparkling sunbird trill + uplifting harp chord.",
+            "on_screen_caption_en": "The moment the jeweled sunbird returned, Chittu's droop vanished!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A glowing emerald-gold feather floats up from the branch, transforming into a golden scroll ribbon curling across the misty treetops.",
+            "graphics_and_overlays": "Clean split label: 'Other aches ➔ Outside cure · Missing-you ache ➔ Your friend!'",
+            "audio_and_sfx": "Warm bamboo flute bridging into the recitation.",
+            "on_screen_caption_en": "Only the friend you miss can cure a missing-you ache. 💛"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls amidst glowing Nilgiri leaves as each Tamil seer illuminates in 4+3 rhythm with a bouncing dewdrop-gold marker.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + golden karaoke highlight + readable phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft forest flute accompanying Kural recitation.",
+            "on_screen_caption_en": "பிணிக்கு மருந்து பிறமன் அணியிழை / தன்நோய்க்குத் தானே மருந்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side storybook vignettes: a scraped knee gets a bandage and herbal balm, while a longing heart lights up only when two dear friends reunite.",
+            "graphics_and_overlays": "Simple icon comparison: 'Regular Ill ➔ Another Remedy | Heart's Longing ➔ Same Beloved!'",
+            "audio_and_sfx": "Warm acoustic strings + soft woodland chime.",
+            "on_screen_caption_en": "Other ills take outside cures, but love's ache is healed by the loved one!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Chittu and the sunbird happily share the figs and berries together on the sunlit branch as the frog and squirrel cheer below.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1102 · Chapter 111: Rejoicing in the Embrace'",
+            "audio_and_sfx": "Cheerful bird duet + bright final marimba chord.",
+            "on_screen_caption_en": "Only the friend who leaves a heart-shaped ache can heal it. 🌿✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1102,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a Nilgiri woodland fable (மலைமைனா and தேன்சிட்டு) to make the classical contrast between 'பிணிக்கு மருந்து பிற' (other medicines for ordinary illnesses) and 'தன்நோய்க்குத் தானே மருந்து' (self-remedy of love's longing) vivid for young Tamil listeners.",
+          "hook_0_to_3s": "ஒரு சின்ன மலைமைனா அத்திப்பழத்தையும் தேன்துளிகளையும் ஒரு வாய் கூடத் தொடாமல் தள்ளிவிட்டது.",
+          "story": "பனி சூழ்ந்த நீலகிரிக் காட்டில் சிட்டு என்ற மலைமைனா சோர்வாகக் கிளையில் உட்கார்ந்திருந்தது. அதன் உயிர் நண்பனான பொன்நிறத் தேன்சிட்டு, கூடு கட்டப் பஞ்சு தேடி மூன்று நாட்களாகப் பள்ளத்தாக்குக்குப் பறந்து போயிருந்தது. சிட்டுவின் சோர்வைப் போக்கக் குளத்துத் தவளை அல்லிப்பனி கொண்டு வந்தது; அணில் மொறுமொறு விதைகளைக் கொடுத்தது; நீல வண்ணத்துப்பூச்சி நடனமாடியது. சாதாரண உடம்பு வலிக்கு வேறொரு மருந்து உதவும்; ஆனால் நண்பனைப் பிரிந்த ஏக்கத்திற்கு எதுவுமே உதவவில்லை. அணிகலன் போல் மின்னும் தேன்சிட்டு திரும்பி வந்து கிளையில் அமர்ந்த நொடியில், சிட்டு உற்சாகமாகப் பாடத் தொடங்கியது.",
+          "kural_recitation": {
+            "tamil_text": "பிணிக்கு மருந்து பிறமன் அணியிழை\nதன்நோய்க்குத் தானே மருந்து.",
+            "native_pronunciation_guide": "பி-ணிக்-கு · மருந்-து · பிற-மன் · அணி-யி-ழை | தன்-நோய்க்-குத் · தா-னே · மருந்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உலகில் உள்ள மற்ற நோய்களைத் தீர்க்க வேறு வேறு மருந்துகள் இருக்கும். ஆனால் அன்புக்குரியவரைப் பிரிவதால் மனத்தில் ஏற்படும் ஏக்க நோய்க்கு வேறு எதுவும் மருந்தாகாது; அந்த அன்புக்குரியவரின் வருகையே அதற்கு ஒரே மருந்து என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நெஞ்சில் ஏக்கத்தைத் தரும் அன்பு நண்பனிடமே அதை ஆற்றும் மருந்தும் இருக்கிறது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மலைமைனா பழத்தையும் தேனையும் தொடாமல் தள்ளிவிட்டது. 🐦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "காட்டு நண்பர்கள் எத்தனை விருந்து தந்தும் சிட்டுவின் சோர்வு போகவில்லை..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பொன்நிறத் தேன்சிட்டு திரும்பி வந்ததும் சிட்டு துள்ளிப் பாடியது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பிரிவின் ஏக்கத்தை ஆற்றும் மருந்து அந்த நண்பனின் வருகையே. 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிணிக்கு மருந்து பிறமன் அணியிழை / தன்நோய்க்குத் தானே மருந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மற்ற நோய்க்கு வேறு மருந்து; அன்பின் ஏக்கத்திற்கு அன்புக்குரியவரே மருந்து!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நெஞ்சில் ஏக்கத்தைத் தரும் நண்பனிடமே அதை ஆற்றும் மருந்தும் உண்டு. 🌿✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1102,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's poetic paradox—that ordinary ailments require external remedies while love's longing is cured only by the jewel-adorned beloved ('aniyizhai')—into a Nilgiri forest fable about a hill-myna and his jewel-feathered sunbird friend.",
+          "hook_0_to_3s": "A little hill-myna pushed away figs, berries, and honey-drops without taking a single bite.",
+          "story": "High in a misty Nilgiri forest, a hill-myna named Chittu sat drooping on a mossy branch. His closest friend, a jewel-feathered sunbird, had flown across the valley for three days to gather soft nest-down. Hoping to cure Chittu's slump, a pond frog brought cool lily dew, a squirrel rolled over crunchy seeds, and a blue butterfly danced loop-the-loops overhead. Every regular ache has some outside remedy—yet none of those treats touched Chittu's missing-you ache. Only when his jeweled sunbird swooped back onto the twig did Chittu fluff right up and burst into song.",
+          "kural_recitation": {
+            "tamil_text": "பிணிக்கு மருந்து பிறமன் அணியிழை\nதன்நோய்க்குத் தானே மருந்து.",
+            "native_pronunciation_guide": "PI-nik-ku MA-run-dhu PI-ra-man A-ni-yi-zhai / THAN-noyk-kuth THAA-ne MA-run-dhu"
+          },
+          "meaning": "Thiruvalluvar notices a clever truth about the heart! For any ordinary illness, the medicine is always something different from what caused it. But when your heart aches from missing someone you love, no other remedy works—only that very person can heal it.",
+          "closing_line": "Only the friend who leaves a heart-shaped ache holds the key to heal it.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Chittu pushed away figs, berries, and honey without a bite. 🐦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Forest friends brought every cure, yet Chittu still missed his pal..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The moment the jeweled sunbird returned, Chittu's droop vanished!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Only the friend you miss can cure a missing-you ache. 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிணிக்கு மருந்து பிறமன் அணியிழை / தன்நோய்க்குத் தானே மருந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Other ills take outside cures, but love's ache is healed by the loved one!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Only the friend who leaves a heart-shaped ache can heal it. 🌿✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1103,
+      "chapter_number": 111,
+      "chapter_name_tamil": "புணர்ச்சிமகிழ்தல்",
+      "chapter_name_english": "Rejoicing in the Embrace",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "Sweeter Than a Palace in the Stars",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Peaceful rest in the gentle care of someone you deeply love feels even sweeter than the grandest heavenly paradise imagined in legends.",
+      "master_script": {
+        "hook_0_to_3s": "What place could possibly feel sweeter than a palace built of clouds and starlight?",
+        "story": "Long ago in a riverside Tamil village, a traveling storyteller sat beneath an ancient banyan tree describing the celestial realm of the lotus-eyed Lord—shimmering lotus ponds, silver chimes on the breeze, and golden halls above the clouds. Eight-year-old Ilan listened with sleepy fascination, then trudged home through the lantern-lit lane. Inside, his grandmother was humming an old folk tune while threading fresh jasmine buds. The moment Ilan rested his heavy head on her soft cotton shoulder, his eyelids drifted shut in total safety and calm. Not even the most dazzling starlight heaven in the storyteller's tale could beat that quiet peace.",
+        "kural_narration": {
+          "tamil_line1": "தாம்வீழ்வார் மென்றோள் துயிலின் இனிதுகொல்",
+          "tamil_line2": "தாமரைக் கண்ணான் உலகு.",
+          "pronunciation_syllables": "Thaam-veezh-vaar Men-drol Thu-yi-lin I-ni-dhu-kol | Thaa-ma-raik Kan-naan U-la-ku",
+          "iso_15919": "tāmvīḻvār meṉṟōḷ tuyiliṉ iṉitukol / tāmaraik kaṇṇāṉ ulaku.",
+          "recitation_cadence_note": "Dreamy, lullaby-like classical tempo (~82 BPM). Let 'thaamveezhvaar mendrol thuyilin' sound soft and tender, lift gently on the rhetorical wonder of 'inidhukol?', and land peacefully on 'thaamaraik kannaan ulaku'."
+        },
+        "kid_friendly_meaning": "With playful poetic wonder, Thiruvalluvar asks: could even the famed heaven of the lotus-eyed Lord truly be sweeter than falling asleep peacefully on the gentle shoulder of someone you deeply love? Real warmth and affection turn ordinary moments into paradise.",
+        "memorable_closing_line": "True heaven is often just a gentle shoulder and a loving heart."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Dreamy, luminous folktale-illustration 2.5D animation blending deep starry indigo skies, glowing lotus-cloud castles, and warm brass oil-lamp light inside a cozy village home.",
+          "color_palette": [
+            "#1D3557 (Starlight Midnight Blue)",
+            "#F48C06 (Oil-Lamp Amber)",
+            "#FFCAD4 (Lotus Petal Blush)",
+            "#FFD166 (Celestial Gold)",
+            "#F1FAEE (Jasmine Moon White)"
+          ],
+          "character_design": "Ilan (age 8): sleepy dark eyes, simple cotton shirt, cradling a tiny carved wooden top. Traveling storyteller: draped saffron shawl, expressive gesturing hands under a sprawling banyan tree. Ilan's grandmother: soft ivory-and-maroon cotton saree, silver bun with a sprig of jasmine, sitting by a brass vilakku lamp.",
+          "motion_graphics_and_icons": "Translucent storybook cloud-palaces and floating lotus blossoms dissolving gently into warm golden lamp-glow ripples around Ilan's resting head."
+        },
+        "audio_direction": {
+          "bgm": "Opens with ethereal celesta and soft harp arpeggios evoking starry skies (80 BPM); transitions at 0:11 to warm village crickets and gentle humming over tanpura; shifts at 0:24 to serene Tamil bamboo flute and veena for the Kural; closes at 0:43 with a tender lullaby-string cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Shimmering starlight bell chime + soft cloud-whoosh"
+            },
+            {
+              "time": "0:06",
+              "cue": "Banyan leaves rustling + warm storyteller cadence murmur"
+            },
+            {
+              "time": "0:12",
+              "cue": "Gentle wooden door latch + soft village evening crickets"
+            },
+            {
+              "time": "0:18",
+              "cue": "Soft sigh of comfort + warm lamp-glow chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Lotus-petal sparkle + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Tender harp harmonic + peaceful night breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft storybook serif-sans blend with deep midnight-blue outline, moon-white fill, and '#FFD166' starlight-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A glowing, dreamy palace of golden clouds and floating pink lotuses drifts across a starry twilight sky as tiny sparkles cascade downward.",
+            "graphics_and_overlays": "Soft glowing question arc across the stars: 'Sweeter than a starlight palace?'",
+            "audio_and_sfx": "Ethereal celesta glissando + gentle twilight chime.",
+            "on_screen_caption_en": "What could feel sweeter than a palace of clouds and starlight? ✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Under a village banyan tree, a traveling storyteller paints shimmering lotus-world visions in the air while eight-year-old Ilan yawns and listens beside flickering lanterns.",
+            "graphics_and_overlays": "Storybook cloud-illustrations of lotus lakes floating above the storyteller's hands.",
+            "audio_and_sfx": "Gentle harp + rustling banyan leaves.",
+            "on_screen_caption_en": "A village storyteller described a dazzling lotus heaven above the stars..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "At home beside a warm brass oil lamp, Ilan leans his drowsy head onto his grandmother's soft cotton shoulder as she hums and threads jasmine; his eyes close peacefully.",
+            "graphics_and_overlays": "The starry lotus-palace vision gently fades into a warm golden aura around them.",
+            "audio_and_sfx": "Soft humming + cozy indoor silence + tender flute swell.",
+            "on_screen_caption_en": "Resting on his grandmother's soft shoulder felt even more peaceful!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A single pink lotus petal drifts from the window and transforms into a luminous golden ribbon that opens an Olai Chuvadi scroll under the night sky.",
+            "graphics_and_overlays": "Gentle glowing text: 'Loving Rest > Even Starlight Palaces'",
+            "audio_and_sfx": "Bamboo flute melody rising into the scroll chime.",
+            "on_screen_caption_en": "Safe, loving rest turns an ordinary home into paradise. 🌸"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls amidst drifting lotus petals and starlight as each Tamil seer glows in 4+3 rhythm with a warm lantern-gold marker.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + golden karaoke highlight + readable phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying serene Kural recitation.",
+            "on_screen_caption_en": "தாம்வீழ்வார் மென்றோள் துயிலின் இனிதுகொல் / தாமரைக் கண்ணான் உலகு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle panoramic drift past cozy homes—a child dozing on a parent's shoulder on a night train, a puppy curled beside its owner—glowing warmer than distant starry clouds.",
+            "graphics_and_overlays": "Clean storybook comparison: 'Distant Lotus Heaven? vs. Gentle Loved One's Care!'",
+            "audio_and_sfx": "Warm lullaby strings + delicate temple-bell resonance.",
+            "on_screen_caption_en": "Could even the lotus-eyed Lord's heaven beat resting beside someone you love?"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ilan sleeps peacefully on his grandmother's shoulder as the camera rises out the window back toward the starry lotus-colored clouds to loop seamlessly.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1103 · Chapter 111: Rejoicing in the Embrace'",
+            "audio_and_sfx": "Soft harp chord + fading night-sky sparkle.",
+            "on_screen_caption_en": "True heaven is often just a gentle shoulder and a loving heart. 🌙"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1103,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures the lyrical Tamil folk mood of ஆலமரத்தடி கதை (banyan-tree storytelling), தாமரைக் கண்ணான் உலகு (the lotus-eyed Lord's celestial realm), and மென்றோள் துயில் (gentle, peaceful rest beside a beloved elder).",
+          "hook_0_to_3s": "மேகமும் நட்சத்திரமும் நிறைந்த மாளிகையைவிட இனிமையான இடம் எதுவாக இருக்கும்?",
+          "story": "முன்னொரு காலத்தில் ஆற்றங்கரைக் கிராமத்து ஆலமரத்தடியில் ஒரு கதைசொல்லி அமர்ந்திருந்தார். தாமரைக் கண்ணனின் விண்ணுலகம் எவ்வளவு அழகானது—பொன் தாமரைக் குளங்கள், தென்றலில் தவழும் இசை என்று வர்ணித்தார். எட்டு வயது இளன் தூக்கக் கலக்கத்தோடு அதைக் கேட்டுவிட்டு, அகல்விளக்கு ஒளிரும் தெருவழியாக வீடு திரும்பினான். உள்ளே மல்லிகை தொடுத்துக்கொண்டே மெல்லப் பாடிக்கொண்டிருந்த பாட்டியின் மென்மையான தோளில் தலை சாய்த்த நொடியில், இளனுக்கு அமைதியான தூக்கம் வந்தது. கதையில் கேட்ட விண்ணுலகத்தைவிட அந்த அன்பான அணைப்பே அவனுக்குப் பேரின்பமாக இருந்தது.",
+          "kural_recitation": {
+            "tamil_text": "தாம்வீழ்வார் மென்றோள் துயிலின் இனிதுகொல்\nதாமரைக் கண்ணான் உலகு.",
+            "native_pronunciation_guide": "தாம்-வீழ்-வார் · மென்-றோள் · துயி-லின் · இனி-து-கொல் | தாம-ரைக் · கண்-ணான் · உல-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தாம் பெரிதும் விரும்பும் அன்புக்குரியவரின் மென்மையான தோளில் சாய்ந்து பெறும் நிம்மதியான தூக்கத்தைவிட, தாமரைக் கண்ணனின் விண்ணுலகம் கூட அதிக இனிமையானதாக இருக்குமோ என்று திருவள்ளுவர் வியந்து கேட்கிறார். அன்பும் பாதுகாப்பும் நிறைந்த இடமே உண்மையான சொர்க்கம்.",
+          "closing_line": "அன்பான நெஞ்சமும் மென்மையான தோளுமே இந்த உலகின் உண்மையான விண்ணுலகம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "நட்சத்திர மாளிகையைவிட இனிமையான இடம் எதுவாக இருக்கும்? ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆலமரத்தடி கதைசொல்லி தாமரை விண்ணுலகத்தைப் பற்றிச் சொன்னார்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பாட்டியின் மென்மையான தோளில் சாய்ந்ததும் இளனுக்கு நிம்மதி கிடைத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பாதுகாப்பான அன்பான தூக்கமே பேரின்பம். 🌸"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தாம்வீழ்வார் மென்றோள் துயிலின் இனிதுகொல் / தாமரைக் கண்ணான் உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்புக்குரியவரின் தோளில் துயில்வதைவிட விண்ணுலகம் இனிமையோ?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "அன்பான நெஞ்சமும் மென்மையான தோளுமே உண்மையான விண்ணுலகம். 🌙"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1103,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Presents Thiruvalluvar's famous poetic comparison between the lotus-eyed Lord's celestial realm ('thaamaraik kannaan ulaku') and peaceful slumber on a beloved's gentle shoulder through a timeless village storytelling vignette suitable for ages 5–12.",
+          "hook_0_to_3s": "What place could possibly feel sweeter than a palace built of clouds and starlight?",
+          "story": "Long ago in a riverside Tamil village, a traveling storyteller sat beneath a banyan tree describing the celestial realm of the lotus-eyed Lord—shimmering lotus ponds, silver chimes on the breeze, and golden halls above the clouds. Eight-year-old Ilan listened with sleepy wonder, then walked home through the lantern-lit lane. Inside, his grandmother was humming an old folk tune while threading fresh jasmine. The moment Ilan rested his drowsy head on her soft cotton shoulder, his eyelids fluttered shut in complete peace. Not even the grandest starlight heaven in the storyteller's tale could beat that quiet warmth.",
+          "kural_recitation": {
+            "tamil_text": "தாம்வீழ்வார் மென்றோள் துயிலின் இனிதுகொல்\nதாமரைக் கண்ணான் உலகு.",
+            "native_pronunciation_guide": "THAAM-veezh-vaar MEN-drol THU-yi-lin I-ni-dhu-kol / THAA-ma-raik KAN-naan OO-la-ku"
+          },
+          "meaning": "With playful poetic wonder, Thiruvalluvar asks: could even the famed heaven of the lotus-eyed Lord truly be sweeter than falling asleep peacefully on the gentle shoulder of someone you deeply love? Real warmth and affection turn ordinary moments into paradise.",
+          "closing_line": "True heaven is often just a gentle shoulder and a loving heart.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What could feel sweeter than a palace of clouds and starlight? ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A village storyteller described a dazzling lotus heaven above the stars..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Resting on his grandmother's soft shoulder felt even more peaceful!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Safe, loving rest turns an ordinary home into paradise. 🌸"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தாம்வீழ்வார் மென்றோள் துயிலின் இனிதுகொல் / தாமரைக் கண்ணான் உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Could even the lotus-eyed Lord's heaven beat resting beside someone you love?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "True heaven is often just a gentle shoulder and a loving heart. 🌙"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1104,
+      "chapter_number": 111,
+      "chapter_name_tamil": "புணர்ச்சிமகிழ்தல்",
+      "chapter_name_english": "Rejoicing in the Embrace",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Strange Fire That Works Backward",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Unlike ordinary fire that heats up when you get close, deep affection burns with restless longing when you are apart and feels refreshingly cool and calming when you are near.",
+      "master_script": {
+        "hook_0_to_3s": "\"That's impossible—fire only gets hotter when you move closer!\"",
+        "story": "During an evening power cut, twelve-year-old Ananya and her younger brother Dev sat debating beside a brass courtyard lantern. Dev had just read an old Tamil riddle about a mysterious fire that scorches when you step away, yet turns cool and soothing when you come near. Ananya folded her arms and tested the lantern by holding her palm closer—definitely hotter! Then Dev grinned and reminded her of last summer, when she left for science camp for two whole weeks. Being far apart had made both of them restless, prickly, and burning with homesick longing—yet the second she stepped off the train and hugged him, all that heat vanished into cool relief. Ananya laughed and tapped the lantern: affection really is the one gentle fire that works backward.",
+        "kural_narration": {
+          "tamil_line1": "நீங்கின் தெறூஉம் குறுகுங்கால் தண்ணென்னும்",
+          "tamil_line2": "தீயாண்டுப் பெற்றாள் இவள்.",
+          "pronunciation_syllables": "Neen-gin The-roo-um Ku-ru-gun-gaal Than-nen-num | Thee-yaan-dup Pet-raal I-val",
+          "iso_15919": "nīṅkiṉ teṟūum kuṟukuṅkāl taṇṇeṉṉum / tīyāṇṭup peṟṟāḷ ivaḷ.",
+          "recitation_cadence_note": "Crisp, witty, amazed tempo (~90 BPM). Give a slight drawn-out poetic swell on 'therooum' (burns when apart), shift to a breezy, cool tone on 'thannennum' (turns refreshingly cool), and end with playful curiosity on 'theeyaandup petraal ival'."
+        },
+        "kid_friendly_meaning": "Ordinary fire burns when you move close and cools down when you step away. Thiruvalluvar marvels that love does the exact opposite! When we are separated from someone dear, missing them feels like a warm ache; the moment we reunite, their closeness cools our heart with pure comfort.",
+        "memorable_closing_line": "Distance turns love into a restless spark, while closeness cools it into calm."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive 2.5D modern storybook animation with dramatic warm-versus-cool lighting—glowing amber lantern light contrasting against breezy mint-and-sky-blue evening air.",
+          "color_palette": [
+            "#FF6B35 (Lantern Flame Orange)",
+            "#F7C59F (Warm Glow Peach)",
+            "#00A896 (Cooling Breeze Teal)",
+            "#A8DADC (Refreshing Mist Blue)",
+            "#1D3557 (Power-Cut Courtyard Navy)"
+          ],
+          "character_design": "Ananya (age 12): braided dark hair, science-club t-shirt, sharp skeptical eyebrows, gesturing playfully. Dev (age 9): curly hair, oversized striped hoodie, holding a dog-eared Tamil riddle notebook beside a glowing brass hurricane lantern on a woven courtyard mat.",
+          "motion_graphics_and_icons": "Clever animated thermometer/flame graphic that flips backward—showing glowing orange 'far away' sparks morphing into crisp mint-blue 'up close' cool breezes."
+        },
+        "audio_direction": {
+          "bgm": "Starts with witty plucked pizzicato strings and light percussion (102 BPM) during the sibling debate; swells warmly with acoustic guitar at 0:13 during the train-reunion flashback; transitions at 0:24 to classical Tamil veena and bamboo flute; finishes at 0:43 with a bright, breezy melody.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Lantern flame whoosh + playful debate pop"
+            },
+            {
+              "time": "0:07",
+              "cue": "Soft paper notebook flip + crackling flame warmth"
+            },
+            {
+              "time": "0:13",
+              "cue": "Distant train whistle + refreshing cool wind chime"
+            },
+            {
+              "time": "0:20",
+              "cue": "Light sibling chuckle + soft brass lantern tap"
+            },
+            {
+              "time": "0:24",
+              "cue": "Shimmering cool-flame sparkle + golden scroll unfurl"
+            },
+            {
+              "time": "0:44",
+              "cue": "Breezy wind-chime flourish + cheerful final chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Crisp bold rounded font with deep navy outline, white fill, shifting between '#FF6B35' warm flame and '#00A896' cool-breeze karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "During a power cut, twelve-year-old Ananya leans toward a glowing brass lantern with skeptical eyes, pointing at the flame while her younger brother Dev holds up a riddle book.",
+            "graphics_and_overlays": "Comic speech-pop: 'Fire that COOLS up close?!'",
+            "audio_and_sfx": "Lantern flicker + crisp pizzicato pluck.",
+            "on_screen_caption_en": "\"Impossible—fire only gets hotter up close!\" 🔥"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ananya cautiously edges her palm near the lantern and pulls back with a 'See?! Hot!' smirk, while Dev flips his notebook to a poetic riddle about a backward flame.",
+            "graphics_and_overlays": "Animated mini-diagram: 'Real Fire: Near = Hot · Far = Cool'",
+            "audio_and_sfx": "Playful sibling banter rhythm + soft crackling lantern.",
+            "on_screen_caption_en": "Ananya tested the lantern—real fire definitely burned up close!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Soft flashback panel: Ananya away at summer camp looking restless in warm orange tones, then stepping off a train into Dev's hug as a cool mint-blue wave of relief washes over them.",
+            "graphics_and_overlays": "Flipped diagram glowing brightly: 'Love's Fire: Far = Burns · Near = Cools!'",
+            "audio_and_sfx": "Distant train chime + refreshing breeze whoosh + warm guitar chord.",
+            "on_screen_caption_en": "Missing each other burned—but reuniting felt refreshingly cool!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Back on the courtyard mat, Ananya laughs and taps the lantern as a tiny golden-and-aqua spark floats upward to unroll the Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Glowing twin icons: 🔥 Apart vs. ❄️ Together.",
+            "audio_and_sfx": "Warm bamboo flute bridging into the recitation.",
+            "on_screen_caption_en": "Affection is the one wondrous fire that works backward."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls between warm amber fireflies and cool evening stars as each Tamil seer glows in 4+3 cadence.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + orange-to-aqua karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நீங்கின் தெறூஉம் குறுகுங்கால் தண்ணென்னும் / தீயாண்டுப் பெற்றாள் இவள்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side animated contrast: a campfire warms only when near, whereas two separated friends feel a warm ache from afar that cools into calm joy the moment they meet.",
+            "graphics_and_overlays": "Clean split graphic: 'Campfire: Near = Warm | Love: Near = Cool Calm!'",
+            "audio_and_sfx": "Breezy acoustic strings + gentle bell sparkle.",
+            "on_screen_caption_en": "Thiruvalluvar marvels at love's strange fire—hot apart, cool when near!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "The house lights flicker back on, yet Ananya and Dev stay chatting happily beside the lantern as Dev flips to the next riddle page, looping smoothly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1104 · Chapter 111: Rejoicing in the Embrace'",
+            "audio_and_sfx": "Cheerful string finish + crisp wind-chime ring.",
+            "on_screen_caption_en": "Distance sparks longing, while closeness cools it into calm. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1104,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings out Thiruvalluvar's witty Tamil wordplay between நீங்கின் தெறூஉம் (scorching when apart) and குறுகுங்கால் தண்ணென்னும் (cooling when near) through natural sibling banter beside a lantern during a power cut.",
+          "hook_0_to_3s": "\"அது நடக்கவே நடக்காது! நெருப்பு கிட்டே போனாத்தானே சுடும்!\"",
+          "story": "மின்சாரம் போன ஒரு மாலையில், பன்னிரண்டு வயது அனன்யாவும் அவள் தம்பி தேவும் லாந்தர் விளக்கின் முன் விவாதம் செய்துகொண்டிருந்தார்கள். விலகிப் போனால் சுடும், நெருங்கி வந்தால் குளிரும் ஒரு விசித்திர நெருப்பைப் பற்றிய பழைய புதிரைத் தேவ் படித்தான். அனன்யா விளக்கின் அருகே கையை நீட்டிப் பார்த்து, 'இதோ, கிட்டே போனா சுடுதே!' என்று சிரித்தாள். உடனே தேவ் போன கோடையில் அவள் இரண்டு வாரம் அறிவியல் முகாமுக்குப் போனதை நினைவூட்டினான்: பிரிந்திருந்தபோது இருவருக்கும் உள்ளுக்குள் ஏக்கத் தீ எரிந்தது; ரயிலிலிருந்து இறங்கி அணைத்த நொடியில் அந்த வெப்பம் குளிர்ச்சியாக மாறிவிட்டது! அன்பின் நெருப்பு மட்டும் தலைகீழாக வேலை செய்யும் என்று அனன்யா ஒப்புக்கொண்டாள்.",
+          "kural_recitation": {
+            "tamil_text": "நீங்கின் தெறூஉம் குறுகுங்கால் தண்ணென்னும்\nதீயாண்டுப் பெற்றாள் இவள்.",
+            "native_pronunciation_guide": "நீங்-கின் · தெறூ-உம் · குறு-குங்-கால் · தண்-ணென்-னும் | தீ-யாண்-டுப் · பெற்-றாள் · இவள் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "சாதாரண நெருப்பு நெருங்கினால் சுடும், விலகினால் குளிரும். ஆனால் அன்பின் நெருப்போ நேர்மாறானது! பிரிந்திருக்கும்போது மனத்தைச் சுடும் ஏக்கமாகவும், நெருங்கி இணையும்போது குளிர்ச்சியான ஆறுதலாகவும் மாறும் இந்தப் புதுமையான தீயை இவள் எங்கிருந்து பெற்றாள் எனத் திருவள்ளுவர் வியக்கிறார்.",
+          "closing_line": "பிரிவில் சுடும் அன்பின் ஏக்கம், நெருங்கி வரும்போது குளிர்ந்த நிம்மதியாக மாறும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"நடக்காது! நெருப்பு கிட்டே போனாத்தானே சுடும்!\" 🔥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "லாந்தர் விளக்கைச் சோதித்த அனன்யாவுக்கு நெருப்பு சுட்டது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பிரிந்திருந்தபோது சுட்ட ஏக்கம், சந்தித்ததும் குளிர்ந்து போனது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அன்பு மட்டுமே தலைகீழாகச் செயல்படும் விசித்திர நெருப்பு."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நீங்கின் தெறூஉம் குறுகுங்கால் தண்ணென்னும் / தீயாண்டுப் பெற்றாள் இவள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "விலகினால் சுட்டு, நெருங்கினால் குளிரும் அன்பின் புதுமை!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பிரிவில் சுடும் ஏக்கம், நெருங்கும்போது குளிர்ந்த நிம்மதியாகும். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1104,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's playful paradox of a fire that burns at a distance and cools when near into a lively power-cut debate between a science-minded sister and her riddle-loving brother.",
+          "hook_0_to_3s": "\"That's impossible—fire only gets hotter when you move closer!\"",
+          "story": "During a power cut, twelve-year-old Ananya and her younger brother Dev sat debating beside a brass lantern. Dev had just read an old Tamil riddle about a strange fire that scorches when you step away, yet turns cool and soothing up close. Ananya tested the lantern by holding her hand closer—definitely hotter! Then Dev grinned and reminded her of last summer, when she left for science camp for two weeks. Being far apart had left both of them restless and burning with homesick longing—yet the second she stepped off the train and hugged him, all that heat melted into cool relief. Ananya laughed: affection really is the one fire that works backward.",
+          "kural_recitation": {
+            "tamil_text": "நீங்கின் தெறூஉம் குறுகுங்கால் தண்ணென்னும்\nதீயாண்டுப் பெற்றாள் இவள்.",
+            "native_pronunciation_guide": "NEEN-gin THE-roo-um KU-ru-gun-gaal THAN-nen-num / THEE-yaan-dup PET-raal I-val"
+          },
+          "meaning": "Ordinary fire burns when you move close and cools down when you step away. Thiruvalluvar marvels that love does the exact opposite! When we are apart from someone dear, missing them feels like a warm ache; the moment we reunite, their closeness cools our heart with comfort.",
+          "closing_line": "Distance turns love into a restless spark, while closeness cools it into calm.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Impossible—fire only gets hotter up close!\" 🔥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ananya tested the lantern—real fire definitely burned up close!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Missing each other burned—but reuniting felt refreshingly cool!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Affection is the one wondrous fire that works backward."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நீங்கின் தெறூஉம் குறுகுங்கால் தண்ணென்னும் / தீயாண்டுப் பெற்றாள் இவள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Thiruvalluvar marvels at love's strange fire—hot apart, cool when near!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Distance sparks longing, while closeness cools it into calm. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1105,
+      "chapter_number": 111,
+      "chapter_name_tamil": "புணர்ச்சிமகிழ்தல்",
+      "chapter_name_english": "Rejoicing in the Embrace",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Towering Mood-Kit Tumble",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Whenever your heart wishes for comfort, fun, or cheer, being close to someone you deeply love feels like every delightful thing you wished for all rolled into one.",
+      "master_script": {
+        "hook_0_to_3s": "A towering armful of snacks, comics, and marigolds just launched straight across the hallway.",
+        "story": "Nine-year-old Karthik wanted to build the ultimate 'Best Mood Kit' for his cousin Tara's rainy-day visit. Trying to carry everything in one dramatic trip, he stacked a comic book, a tin of crunchy murukku, a bamboo flute, a cozy scarf, and a bright marigold garland right up to his eyebrows. One accidental step on a stray glass marble sent the flute rolling, the murukku tin spinning, and golden marigold petals snowing right onto his head! Tara burst out laughing from the doorway, tucked a fallen marigold behind her ear, and pulled him into a giant cheerful hug. Suddenly Karthik realized he didn't need a mountain of props at all—being with someone you truly cherish already feels like every good thing you wished for.",
+        "kural_narration": {
+          "tamil_line1": "வேட்ட பொழுதின் அவையவை போலுமே",
+          "tamil_line2": "தோட்டார் கதுப்பினாள் தோள்.",
+          "pronunciation_syllables": "Vet-ta Po-zhu-dhin A-vai-ya-vai Po-lu-me | Thot-taar Ka-dhup-pi-naal Thol",
+          "iso_15919": "vēṭṭa poḻutiṉ avaiyavai pōlumē / tōṭṭār katuppiṉāḷ tōḷ.",
+          "recitation_cadence_note": "Cheerful, buoyant, lyrical tempo (~92 BPM). Give bright playful lift to the echoing syllables 'avaiyavai polume' (just like those very wished-for things!), pause cleanly, and finish warmly on 'thottaar kadhuppinaal thol'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar paints a joyful picture of deep love! Whatever delightful thing our heart wishes for at any moment, the warm embrace of a flower-adorned beloved feels just like that very joy—always fresh, comforting, and complete.",
+        "memorable_closing_line": "With someone you truly cherish, every wish you carry is already right beside you."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant, bouncy 2.5D slapstick-meets-storybook animation with lively cartoon squash-and-stretch physics, cascading marigold petals, and sunny rainy-day veranda charm.",
+          "color_palette": [
+            "#FFB703 (Festival Marigold Gold)",
+            "#FB8500 (Tangerine Petal Pop)",
+            "#219EBC (Rainy-Day Sky Blue)",
+            "#8ECAE6 (Window-Mist Aqua)",
+            "#023047 (Storybook Ink Navy)"
+          ],
+          "character_design": "Karthik (age 9): energetic grin, slightly crooked glasses, striped t-shirt, precariously balancing a comical tower of items. Tara (age 10): twin braids adorned with fresh marigold blossoms ('thottaar kadhuppinaal'), bright teal raincoat, laughing warmly at the front door.",
+          "motion_graphics_and_icons": "Playful comic-style motion lines during the marble slip, floating wish-bubbles (music, snacks, stories, warmth) that pop into swirling marigold petals around a warm hug."
+        },
+        "audio_direction": {
+          "bgm": "Opens with bouncy marimba, snare-brush groove, and comic slide-whistle accents (108 BPM) for the slapstick stack; shifts at 0:15 to warm acoustic guitar and cheerful strings; transitions at 0:24 into classic Tamil veena and bamboo flute; bounces back into a joyful finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Wobbly stack rattle + quick comic slide-whistle"
+            },
+            {
+              "time": "0:08",
+              "cue": "Glass marble roll + tin clatter + playful bamboo flute toot"
+            },
+            {
+              "time": "0:12",
+              "cue": "Soft flurry of marigold petals raining down + bright laughter"
+            },
+            {
+              "time": "0:18",
+              "cue": "Warm hug swoosh + sparkling wish-chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Marigold swirl + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:44",
+              "cue": "Playful murukku crunch + upbeat marimba finale"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Energetic rounded bold font with deep ink-navy outline, crisp white fill, and '#FFB703' marigold-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze-frame mid-air chaos in a bright hallway: a comic book, murukku tin, bamboo flute, scarf, and marigold petals fly upward while nine-year-old Karthik windmills his arms.",
+            "graphics_and_overlays": "Comic starburst pop-up: 'OPERATION MOOD-KIT: ABORT!'",
+            "audio_and_sfx": "Bouncy slide-whistle + playful tin wobble.",
+            "on_screen_caption_en": "Snacks, comics, and marigolds just launched across the hallway! 🌸"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick rewind to Karthik stacking every fun thing he owns up to his eyebrows for cousin Tara's rainy-day visit—until his sock lands squarely on a shiny glass marble!",
+            "graphics_and_overlays": "Checkmarks piling up: 'Comics ✓ · Murukku ✓ · Flute ✓ · Scarf ✓ · Marble—OOPS!'",
+            "audio_and_sfx": "Bouncy marimba + marble zip + comical clatter-toot.",
+            "on_screen_caption_en": "Karthik piled up a 'Best Mood Kit'—then stepped on a stray marble!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Marigold petals rain gently onto Karthik's hair; Tara laughs at the doorway, tucks a bright flower into her braid, and wraps him in a big cheerful hug.",
+            "graphics_and_overlays": "Floating wish-bubbles swirl around them and dissolve into golden marigold light.",
+            "audio_and_sfx": "Cheerful laughter + warm acoustic guitar chord + petal shimmer.",
+            "on_screen_caption_en": "Tara's laugh and hug beat the whole mountain of gadgets!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A single spinning marigold blossom lifts from the floor, trailing golden sparkles that unroll an Olai Chuvadi scroll beside the rain-streaked window.",
+            "graphics_and_overlays": "Warm banner: 'Every Wish Rolled Into One Beloved Presence!'",
+            "audio_and_sfx": "Gentle bamboo flute leading smoothly into the scroll chime.",
+            "on_screen_caption_en": "Someone you cherish feels like every wish come true at once. 💛"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi scroll unfurls framed by fresh marigold garlands as each Tamil seer illuminates in 4+3 cadence with a bouncing golden-petal marker.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + marigold-gold karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வேட்ட பொழுதின் அவையவை போலுமே / தோட்டார் கதுப்பினாள் தோள்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Delightful storybook wheel showing different wishes—comfort, laughter, music, warmth—all lighting up whenever two cherished loved ones share a warm embrace.",
+            "graphics_and_overlays": "Clean icon flow: 'Whatever Your Heart Wishes ➔ Found in a Beloved's Embrace!'",
+            "audio_and_sfx": "Uplifting acoustic strings + cheerful bell chimes.",
+            "on_screen_caption_en": "Whatever joy the heart wishes for, a loved one's embrace feels just like it!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Karthik and Tara sit cross-legged on the hallway rug munching murukku with marigold petals still tucked behind their ears, laughing as Karthik pockets the stray marble.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1105 · Chapter 111: Rejoicing in the Embrace'",
+            "audio_and_sfx": "Playful murukku crunch + joyful marimba-string finish.",
+            "on_screen_caption_en": "With someone you truly cherish, every wish is already beside you. 🌼✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1105,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Pairs lively Tamil household slapstick (முறுக்கு டப்பா, கோலிக்குண்டு, சாமந்தி மாலை) with Thiruvalluvar's graceful image of பூச்சூடிய கூந்தல் (flower-adorned tresses) and வேட்ட பொழுதின் அவையவை (every wished-for delight).",
+          "hook_0_to_3s": "முறுக்கு டப்பா, காமிக்ஸ் புத்தகம், சாமந்தி மாலை என ஒரு மலை போன்ற குவியல் நடைபாதையில் பறந்தது!",
+          "story": "மழை நாளில் வீட்டுக்கு வரும் அத்தை மகள் தாராவை மகிழ்விக்க, ஒன்பது வயது கார்த்திக் ஒரு 'சிறப்பு மகிழ்ச்சிப் பெட்டி' தயார் செய்தான். காமிக்ஸ் புத்தகம், முறுக்கு டப்பா, புல்லாங்குழல், சால்வை, சாமந்திப் பூமாலை எல்லாவற்றையும் கண் மறையும் அளவுக்கு அடுக்கிக்கொண்டு நடந்தான். கீழே கிடந்த ஒரு கோலிக்குண்டில் கால் வழுக்கியதும் புல்லாங்குழல் உருண்டது, முறுக்கு டப்பா தாளம் போட்டது, சாமந்தி இதழ்கள் மழை போல் அவன் தலையில் கொட்டின! வாசலில் நின்ற தாரா கலகலவெனச் சிரித்து, ஒரு பூவைக் கூந்தலில் சூடி அவனை அன்பாக அணைத்தாள். விரும்பிய எல்லா மகிழ்ச்சியும் அன்புக்குரியவரின் அருகாமையிலேயே இருக்கிறது என்பதை கார்த்திக் உணர்ந்தான்.",
+          "kural_recitation": {
+            "tamil_text": "வேட்ட பொழுதின் அவையவை போலுமே\nதோட்டார் கதுப்பினாள் தோள்.",
+            "native_pronunciation_guide": "வேட்-ட · பொழு-தின் · அவை-ய-வை · போலு-மே | தோட்-டார் · கதுப்-பி-னாள் · தோள் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் எந்தெந்தப் பொருளை விரும்பி நினைக்கிறோமோ, அந்தந்தப் பொருள் தரும் இன்பத்தைப் போலவே, மலர் சூடிய கூந்தலையுடைய அன்புக்குரியவரின் அணைப்பும் எப்போதும் புதுப்புது மகிழ்ச்சியைத் தரும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நெஞ்சம் நேசிக்கும் அன்புக்குரியவர் அருகில் இருந்தால், விரும்பிய எல்லா மகிழ்ச்சியும் நம் கைக்கெட்டும் தூரத்தில் இருக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "முறுக்கு, காமிக்ஸ், சாமந்தி மாலை எல்லாம் நடைபாதையில் பறந்தன! 🌸"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கார்த்திக் அடுக்கிய மகிழ்ச்சிப் பெட்டி ஒரு கோலிக்குண்டில் சறுக்கியது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தாராவின் சிரிப்பும் அணைப்பும் எல்லாப் பொருட்களையும் மிஞ்சின!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அன்புக்குரியவரின் அருகாமையே விரும்பிய எல்லா மகிழ்ச்சியும். 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வேட்ட பொழுதின் அவையவை போலுமே / தோட்டார் கதுப்பினாள் தோள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "விரும்பிய போதெல்லாம் அந்தந்த இன்பத்தைத் தருவது அன்பின் அணைப்பு!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "அன்புக்குரியவர் அருகில் இருந்தால் விரும்பிய மகிழ்ச்சி எல்லாம் உடனிருக்கும். 🌼✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1105,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's vivid simile—that the embrace of a flower-tressed beloved ('thottaar kadhuppinaal') feels like whatever delightful thing one wishes for—into a playful comic mishap with marigold petals and a rainy-day cousin visit.",
+          "hook_0_to_3s": "A towering armful of snacks, comics, and marigolds just launched straight across the hallway.",
+          "story": "Nine-year-old Karthik wanted to build the ultimate 'Best Mood Kit' for his cousin Tara's rainy-day visit. Trying to carry everything in one trip, he stacked a comic book, a tin of crunchy murukku, a bamboo flute, a cozy scarf, and a bright marigold garland right up to his eyebrows. One slip on a stray marble sent the flute rolling, the murukku rattling, and golden marigold petals snowing right onto his head! Tara burst out laughing, tucked a marigold behind her ear, and gave him a huge cheerful hug. Karthik realized he didn't need a pile of props at all—being close to someone you cherish already feels like every good thing you wished for.",
+          "kural_recitation": {
+            "tamil_text": "வேட்ட பொழுதின் அவையவை போலுமே\nதோட்டார் கதுப்பினாள் தோள்.",
+            "native_pronunciation_guide": "VET-ta PO-zhu-dhin A-vai-ya-vai PO-lu-me / THOT-taar KA-dhup-pi-naal THOL"
+          },
+          "meaning": "Thiruvalluvar paints a joyful picture of deep love! Whatever delightful thing our heart wishes for at any moment, the warm embrace of a flower-adorned beloved feels just like that very joy—always fresh, comforting, and complete.",
+          "closing_line": "With someone you truly cherish, every wish you carry is already right beside you.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Snacks, comics, and marigolds just launched across the hallway! 🌸"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Karthik piled up a 'Best Mood Kit'—then stepped on a stray marble!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Tara's laugh and hug beat the whole mountain of gadgets!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Someone you cherish feels like every wish come true at once. 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வேட்ட பொழுதின் அவையவை போலுமே / தோட்டார் கதுப்பினாள் தோள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Whatever joy the heart wishes for, a loved one's embrace feels just like it!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "With someone you truly cherish, every wish is already beside you. 🌼✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1106,
+      "chapter_number": 111,
+      "chapter_name_tamil": "புணர்ச்சிமகிழ்தல்",
+      "chapter_name_english": "Rejoicing in the Embrace",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Otter Hug Made of Pure Nectar!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "The gentle embrace of someone who truly loves you revives a tired spirit just like life-giving nectar makes a wilted plant sprout fresh green shoots.",
+      "master_script": {
+        "hook_0_to_3s": "Thump-thump—little Pip the river otter dragged his tired paws onto the mossy bank after swimming upstream all afternoon.",
+        "story": "Pip's whiskers drooped and his fur felt heavy as wet river stones after battling the chilly rapids. He curled into a soggy ball on a flat boulder, sure he could not paddle another inch. Then his mother, Mara, glided quietly out of the reeds and wrapped her warm, velvety forepaws around his shivering shoulders. The instant her paws touched him, Pip's droopy ears perked right up, his tail gave a lively flick, and fresh energy rushed through him like young green leaves sprouting after dry heat! Pip realized some hugs are not made of fur at all—they are made of pure, life-giving nectar.",
+        "kural_narration": {
+          "tamil_line1": "உறுதோறு உயிர்தளிர்ப்பத் தீண்டலால் பேதைக்கு",
+          "tamil_line2": "அமிழ்தின் இயன்றன தோள்.",
+          "pronunciation_syllables": "U-ru-dho-ru U-yir-tha-lir-path Theen-da-laal Pe-dhai-kku | A-mizh-dhin I-yan-dra-na Thol",
+          "iso_15919": "uṟutōṟu uyirtaḷirppat tīṇṭalāl pētaikku / amiḻtiṉ iyaṉṟaṉa tōḷ.",
+          "recitation_cadence_note": "Tender, flowing riverside tempo (~88 BPM). Glide smoothly through 'Urudhoru uyirthalirppath theendalaal pedhaikku', pause softly at the breath after line 1, then lift warmly on 'Amizhdhin' before resting gently on 'iyandrana thol'."
+        },
+        "kid_friendly_meaning": "In Chapter 111 on the joy of loving closeness, Thiruvalluvar paints a magical picture: every time a loved one's gentle embrace touches a weary heart, life sprouts fresh new buds again—as if those caring arms were crafted out of 'Amizhtham,' the sweet nectar of life!",
+        "memorable_closing_line": "A truly loving hug works like pure nectar, waking a tired heart right back into bloom."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush storybook watercolor-meets-3D animation set along a sunlit tropical riverbend, with shimmering water caustics, soft mossy boulders, and glowing emerald leaf-sprout accents.",
+          "color_palette": [
+            "#2A9D8F (Riverbend Teal)",
+            "#74C69D (Fresh Sprout Green)",
+            "#F4A261 (Warm Otter Amber)",
+            "#FFD166 (Ambrosia Nectar Gold)",
+            "#264653 (Deep Moss Slate)"
+          ],
+          "character_design": "Pip: small cinnamon-brown river otter cub with oversized expressive paws, damp tufted whiskers, and a tiny floating lotus leaf on his tail. Mara: sleek, warm-amber mother otter with gentle eyes and soft cream cheeks. Lush riverbanks lined with ferns, river pebbles, and glowing golden dragonflies.",
+          "motion_graphics_and_icons": "Drooping battery-bar leaf icon beside tired Pip that bursts into glowing emerald sprouts upon Mara's hug, golden nectar sparkles swirling around the embrace, and a floating Olai Chuvadi scroll framed by river ripples."
+        },
+        "audio_direction": {
+          "bgm": "Opens with gentle rippling harp and soft marimba (92 BPM) echoing the rushing river; slows into a tender solo cello and bamboo flute melody at 0:11 for the embrace; shifts at 0:24 to serene classical Tamil veena and soft bansuri; brightens into a warm acoustic finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft river splash + tired wet paw thumps on mossy rock"
+            },
+            {
+              "time": "0:06",
+              "cue": "Gentle stream murmur + tiny otter sigh"
+            },
+            {
+              "time": "0:12",
+              "cue": "Quiet water glide + cozy rustle of velvety paws wrapping around"
+            },
+            {
+              "time": "0:17",
+              "cue": "Crystalline leaf-sprout chime + warm golden shimmer"
+            },
+            {
+              "time": "0:24",
+              "cue": "Silky palm-leaf scroll unfurl + gentle temple bell ping"
+            },
+            {
+              "time": "0:43",
+              "cue": "Playful twin otter splashes + bright harp glissando"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded bold font with deep river-slate outline, crisp cream fill, and '#74C69D' to '#FFD166' sprout-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Little river otter Pip heaves himself onto a smooth mossy boulder, shaking chilly river drops off his drooping whiskers while the rushing stream sparkles behind him.",
+            "graphics_and_overlays": "Playful floating caption tag: 'SO TIRED...' with a tiny drooping green leaf icon.",
+            "audio_and_sfx": "Soft river splash + tired paw thumps + gentle harp pluck.",
+            "on_screen_caption_en": "Little Pip dragged his tired paws onto the mossy riverbank... 🦦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Pip curls into a damp, shivering ball on the rock, ears flat and eyes heavy, watching the swift current swirl past as he sighs softly.",
+            "graphics_and_overlays": "Subtle chilly blue wind ribbons drifting across the boulder.",
+            "audio_and_sfx": "Gentle river rushing + quiet otter sigh + tender cello note.",
+            "on_screen_caption_en": "After swimming upstream, he couldn't paddle another inch."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Mother otter Mara glides smoothly onto the boulder and wraps her warm forepaws around Pip's shoulders; instantly Pip's ears perk up and tiny golden-green leaf sparkles bloom around them.",
+            "graphics_and_overlays": "Luminous emerald sprouts and warm amber nectar ripples radiating from their hug.",
+            "audio_and_sfx": "Soft water glide + crystalline botanical chime + warm flute swell.",
+            "on_screen_caption_en": "One warm hug from Mara woke his whole spirit right back up! 🌿"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Pip nuzzles Mara's cheek with bright, lively eyes as a single golden droplet of nectar light floats upward from their hug to unfurl the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing label: 'Amizhtham = Life-Giving Nectar!' swirling into the scroll.",
+            "audio_and_sfx": "Warm bamboo flute ascending into a soft bell chime.",
+            "on_screen_caption_en": "Some hugs feel like they're made of pure, life-giving nectar! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll floats above the sunlit riverbend, surrounded by drifting emerald leaves. Each Tamil seer lights up in 4+3 rhythm with a glowing nectar-drop marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden drop highlight + syllable guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft bansuri accompanying clear Kural recitation.",
+            "on_screen_caption_en": "உறுதோறு உயிர்தளிர்ப்பத் தீண்டலால் பேதைக்கு / அமிழ்தின் இயன்றன தோள்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Soft split-vignettes show a wilted fern springing into fresh green buds beside a child receiving a reassuring hug after a long day, connected by warm golden light.",
+            "graphics_and_overlays": "Clean icon flow: 'Gentle Embrace ➔ Weary Heart Sprouts Anew ➔ Like Pure Nectar!'",
+            "audio_and_sfx": "Uplifting acoustic strings + soft woodland chimes.",
+            "on_screen_caption_en": "A loving touch revives a weary heart just like life-giving nectar!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Pip and Mara dive playfully side-by-side back into the sunlit river, sending sparkling water droplets upward that dissolve cleanly toward the mossy bank of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1106 · Chapter 111: Rejoicing in the Embrace'.",
+            "audio_and_sfx": "Playful twin splash + bright harp glissando finish.",
+            "on_screen_caption_en": "A loving hug wakes a tired heart right back into bloom! 💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1106,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Preserves Thiruvalluvar's vivid Tamil imagery of 'உயிர்தளிர்ப்ப' (weary life sprouting tender green shoots) and 'அமிழ்து' (life-giving nectar) through a gentle river-otter story (நீர்நாய் குட்டி) tailored for children.",
+          "hook_0_to_3s": "தப்-தப்னு சத்தத்தோட குட்டி நீர்நாய் பிப், ஆற்று நீரை எதிர்த்து நீந்தி களைத்துப்போய் பாசிப் பாறையில் ஏறியது.",
+          "story": "மதியம் முழுக்க ஓடிய அலைகளால் பிப்பின் மீசை சோர்ந்து, உடல் ஈரக் கல் போல கனமாக இருந்தது. இனி ஒரு அடிகூட நீந்த முடியாதுனு அது பாறையில் சுருண்டு படுத்துக்கொண்டது. அப்போது அதன் அம்மா மாரா அமைதியாக நாணல்களுக்கு நடுவே வந்து, தன் கதகதப்பான மென்மையான கைகளால் பிப்பின் குளிரும் தோள்களை அணைத்துக் கொண்டாள். அவள் தொட்ட அடுத்த நொடியே பிப்பின் சோர்ந்த காதுகள் நிமிர்ந்தன, வால் துள்ளியது, வெயிலில் வாடிய செடிக்குப் புதுத் தளிர் வருவது போல உயிரெல்லாம் புத்துணர்ச்சி பொங்கியது! அன்பான அணைப்பு வெறும் தொடுதல் இல்லை, அது உயிர் கொடுக்கும் அமிழ்தம் என்று பிப் உணர்ந்தது.",
+          "kural_recitation": {
+            "tamil_text": "உறுதோறு உயிர்தளிர்ப்பத் தீண்டலால் பேதைக்கு\nஅமிழ்தின் இயன்றன தோள்.",
+            "native_pronunciation_guide": "உறு-தோறு · உயிர்-தளிர்ப்-பத் · தீண்-ட-லால் · பே-தைக்-கு | அமிழ்-தின் · இயன்-ற-ன · தோள் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "புணர்ச்சிமகிழ்தல் அதிகாரத்தில் திருவள்ளுவர் அழகாகச் சொல்கிறார்: அன்பானவர்கள் அருகில் வந்து மென்மையாகத் தழுவும் போதெல்லாம், வாடியிருந்த உயிர் மீண்டும் புதுத் தளிர் போலச் செழித்து விடுகிறது; அதனால் அந்த அன்பான தோள்கள் உயிர் காக்கும் அமிழ்தத்தாலேயே செய்யப்பட்டவை போலத் தோன்றுகின்றன!",
+          "closing_line": "உண்மையான அன்பான அணைப்பு அமிழ்தம் போலச் செயல்பட்டு, சோர்ந்த மனதை மீண்டும் தளிர்க்க வைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "களைத்துப்போன குட்டி நீர்நாய் பிப் பாறையில் ஏறியது... 🦦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆற்றில் நீந்திய களைப்பில் அதனால் நகரவே முடியவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அம்மா மாராவின் கதகதப்பான அணைப்பில் பிப் துள்ளி எழுந்தது! 🌿"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சில அணைப்புகள் உயிர் கொடுக்கும் அமிழ்தம் போல இருக்கும்! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உறுதோறு உயிர்தளிர்ப்பத் தீண்டலால் பேதைக்கு / அமிழ்தின் இயன்றன தோள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்பான தொடுதல் வாடிய உயிரை அமிழ்தம் போலத் தளிர்க்க வைக்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "அன்பான அணைப்பு சோர்ந்த மனதை மீண்டும் தளிர்க்க வைக்கும்! 💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1106,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's classical image of 'uyirthalirppa' (life sprouting fresh buds) and 'amizhthin iyandrana' (formed of ambrosia) through an affectionate river-otter fable suitable for ages 5–12.",
+          "hook_0_to_3s": "Thump-thump—little Pip the river otter dragged his tired paws onto the mossy bank after swimming upstream all afternoon.",
+          "story": "Pip's whiskers drooped and his fur felt heavy as wet stones after battling the chilly river rapids. He curled into a soggy ball on a flat boulder, sure he could not paddle another inch. Then his mother, Mara, glided quietly out of the reeds and wrapped her warm, velvety paws around his shivering shoulders. The instant she held him, Pip's droopy ears perked up, his tail flicked, and fresh strength rushed through him like young green leaves sprouting after dry heat! Pip realized some hugs are not made of fur at all—they are made of pure, life-giving nectar.",
+          "kural_recitation": {
+            "tamil_text": "உறுதோறு உயிர்தளிர்ப்பத் தீண்டலால் பேதைக்கு\nஅமிழ்தின் இயன்றன தோள்.",
+            "native_pronunciation_guide": "OO-ru-dho-ru OO-yir-tha-lir-path THEEN-da-laal PE-dhai-kku / UH-mizh-dhin EE-yan-dra-na THOL"
+          },
+          "meaning": "In Chapter 111 on the joy of loving closeness, poet Thiruvalluvar shares a tender simile: every time a loved one's gentle embrace touches a weary heart, life sprouts fresh green buds again—as if those caring arms were made of 'Amizhtham,' the sweet nectar of life!",
+          "closing_line": "A truly loving hug works like pure nectar, waking a tired heart right back into bloom.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Little Pip dragged his tired paws onto the mossy bank... 🦦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "After swimming upstream, he couldn't paddle another inch."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One warm hug from Mara woke his whole spirit right back up! 🌿"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Some hugs feel like they're made of pure, life-giving nectar! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உறுதோறு உயிர்தளிர்ப்பத் தீண்டலால் பேதைக்கு / அமிழ்தின் இயன்றன தோள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A loving touch revives a weary heart just like life-giving nectar!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A loving hug wakes a tired heart right back into bloom! 💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1107,
+      "chapter_number": 111,
+      "chapter_name_tamil": "புணர்ச்சிமகிழ்தல்",
+      "chapter_name_english": "Rejoicing in the Embrace",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Warmest Meal on the Rainy Verandah",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "The quiet joy of a loving embrace feels just like the peaceful happiness of living in your own home and sharing what you have honestly earned with others before eating.",
+      "master_script": {
+        "hook_0_to_3s": "Steam curled off the brass pot of sambar while rain tapped softly on the terracotta courtyard tiles.",
+        "story": "After a busy week at his woodcarving bench, Mani laid out five fresh banana leaves along the verandah floor. He welcomed the postman who had ducked in from the rain, packed two warm bowls for the neighbors' children, and served steaming rice beside his wife, Kala, and their son, Velan. Only after everyone else had taken their first bite did Mani sit down to eat, resting his shoulder against Kala's in a quiet, contented side-hug. Watching them, Velan noticed that the happiest warmth in their home was not just the hot lunch—it was the deep peace of sharing what you earned with the people you love.",
+        "kural_narration": {
+          "tamil_line1": "தம்மில் இருந்து தமதுபாத்து உண்டற்றால்",
+          "tamil_line2": "அம்மா அரிவை முயக்கு.",
+          "pronunciation_syllables": "Tham-mil I-run-dhu Tha-ma-dhu-paath-thu Un-dat-raal | Am-maa A-ri-vai Mu-yak-ku",
+          "iso_15919": "tammil iruntu tamatupāttu uṇṭaṟṟāl / ammā arivai muyakku.",
+          "recitation_cadence_note": "Warm, unhurried, hearth-side tempo (~86 BPM). Let 'Thammil irundhu thamadhupaaththu undatraal' roll with calm domestic rhythm, take a cozy breath, and voice 'Ammaa arivai muyakku' with gentle affection."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar compares the sweetness of a loving embrace to one of life's purest joys: sitting comfortably in your own home, generously sharing your honestly earned meal with guests and loved ones, and then enjoying your own portion in peace!",
+        "memorable_closing_line": "True affection feels just like a shared meal at home: generous, peaceful, and full of warmth."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Cozy golden-hour South Indian architectural illustration in soft 2.5D storybook animation, contrasting cool monsoon courtyard rain against warm brass-lamp kitchen glow.",
+          "color_palette": [
+            "#D97706 (Brass Pot Amber)",
+            "#386641 (Banana Leaf Green)",
+            "#BC4749 (Terracotta Roof Red)",
+            "#F4E4C1 (Steaming Rice Cream)",
+            "#335C67 (Monsoon Courtyard Slate)"
+          ],
+          "character_design": "Mani: gentle woodcarver with sawdust brushed from his cotton shirt and rolled sleeves. Kala: warm-eyed mother in a muted turmeric-and-maroon cotton sari with a jasmine strand. Velan (age 9): observant boy in a striped tee sitting cross-legged by the verandah pillar. Traditional Tamil thinnai verandah with carved wooden columns and brass vessels.",
+          "motion_graphics_and_icons": "Curling ribbons of aromatic steam that gently sketch small heart and leaf shapes, soft raindrop ripples in the open courtyard, and a warm golden Olai Chuvadi scroll floating over the verandah."
+        },
+        "audio_direction": {
+          "bgm": "Starts with soft acoustic guitar and gentle monsoon rain ambience (88 BPM); weaves in warm tabla brushes and humming tanpura at 0:11; transitions at 0:24 to classical Tamil veena and serene flute; settles into a comforting hearth-side acoustic outro at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Gentle sambar ladle steam hiss + soft rain on clay tiles"
+            },
+            {
+              "time": "0:06",
+              "cue": "Crisp rustle of banana leaves being laid out + friendly doorbell/umbrella shake"
+            },
+            {
+              "time": "0:12",
+              "cue": "Warm clink of brass serving bowls + soft laughter"
+            },
+            {
+              "time": "0:18",
+              "cue": "Peaceful sigh + gentle wooden-pillar rain chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + mellow veena strum"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cozy hearth bell + gentle rain fade-in"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded serif-friendly sans font with warm espresso outline, cream fill, and '#D97706' / '#386641' brass-and-leaf highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of fragrant steam curling upward from a gleaming brass sambar pot on a wooden verandah while cool silver raindrops tap the terracotta courtyard tiles beyond.",
+            "graphics_and_overlays": "Soft golden steam swirls framing the title banner: 'HOME & WARMTH'.",
+            "audio_and_sfx": "Gentle steam hiss + rhythmic monsoon rain + soft acoustic guitar chord.",
+            "on_screen_caption_en": "Steam curled off the brass pot as rain tapped the courtyard tiles. 🌧️🍲"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Mani lays out five glossy green banana leaves on the verandah floor, welcoming a rain-damp postman with a towel and handing two warm tiffin bowls for the neighbors' kids.",
+            "graphics_and_overlays": "Small warm serving icons popping gently: 'Postman ✓ · Neighbors ✓ · Family ✓'.",
+            "audio_and_sfx": "Banana-leaf rustle + cheerful brass bowl clinks + soft acoustic rhythm.",
+            "on_screen_caption_en": "Mani shared his home-cooked meal with guests and neighbors first."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Only after everyone starts eating does Mani sit beside Kala, leaning his shoulder gently against hers in a warm, unhurried side-hug as they share their meal.",
+            "graphics_and_overlays": "Soft amber lantern glow expanding warmly around Mani and Kala.",
+            "audio_and_sfx": "Gentle flute melody + peaceful hum of rain outside.",
+            "on_screen_caption_en": "Then he sat beside Kala with a quiet, contented side-hug. 💛"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nine-year-old Velan watches from across the banana leaf, noticing how the warm steam and gentle hug fill the whole verandah with calm joy as a golden curl of steam becomes the palm-leaf scroll.",
+            "graphics_and_overlays": "Warm calligraphy banner: 'Sharing Honestly + Loving Closeness = Deep Peace'.",
+            "audio_and_sfx": "Warm tanpura drone + soft bamboo flute ascent.",
+            "on_screen_caption_en": "Sharing what you earned with people you love brings the deepest peace."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An Olai Chuvadi scroll unfurls gently above the rainy courtyard. Each Tamil seer glows in 4+3 rhythm with a tiny brass-lamp flame karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + warm flame-dot highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and mellow flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "தம்மில் இருந்து தமதுபாத்து உண்டற்றால் / அம்மா அரிவை முயக்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A cozy split-frame compares a sunlit home where food is generously shared from a kitchen table with a warm family embrace, both glowing with the same peaceful golden aura.",
+            "graphics_and_overlays": "Clean icon flow: 'Own Home ➔ Share with Kindness ➔ Same Joy as a Loving Embrace!'",
+            "audio_and_sfx": "Warm acoustic strings + soft melodic chime.",
+            "on_screen_caption_en": "A loving embrace feels as sweet as sharing your honest meal at home!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The camera pulls gently back to the warm, glowing verandah framed by silver courtyard rain, panning back toward the steaming brass pot to loop seamlessly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1107 · Chapter 111: Rejoicing in the Embrace'.",
+            "audio_and_sfx": "Comforting acoustic guitar cadence + soft rain fade.",
+            "on_screen_caption_en": "True affection is like a shared meal at home: generous and warm. 🏡"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1107,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights the cherished Tamil household ideal of 'பகுத்துண்டு பல்லுயிர் ஓம்புதல்' echoed in 'தம்மில் இருந்து தமதுபாத்து உண்டற்றால்', using familiar Tamil imagery of வாழை இலை, முற்றம், and திண்ணை.",
+          "hook_0_to_3s": "முற்றத்து ஓடுகளில் மெல்லிய மழை தாளம் போட, பித்தளைப் பானையில் இருந்து சாம்பார் ஆவி கமகமவெனப் பறந்தது.",
+          "story": "வாரம் முழுக்க மரவேலை செய்து உழைத்த மணி, திண்ணையில் ஐந்து பச்சை வாழை இலைகளை விரித்தார். மழைக்கு ஒதுங்கிய தபால்காரரை உள்ளே அழைத்து, பக்கத்து வீட்டுக் குழந்தைகளுக்கும் இரண்டு கிண்ணம் உணவு எடுத்து வைத்து, தன் மனைவி கலாவுக்கும் மகன் வேலனுக்கும் சுடச்சுடச் சோறு பரிமாறினார். எல்லாரும் சாப்பிடத் தொடங்கிய பிறகே மணி அமர்ந்து, கலாவின் தோளோடு தோள் சாய்ந்து அமைதியாக அணைத்துக்கொண்டே சாப்பிட்டார். அதைப் பார்த்த வேலனுக்குப் புரிந்தது—அந்த வீட்டின் மிகப்பெரிய கதகதப்பு சூடான உணவில் மட்டும் இல்லை; உழைத்துச் சேர்த்ததைப் பகிர்ந்து உண்ணும் நிம்மதியான அன்பில்தான் இருக்கிறது.",
+          "kural_recitation": {
+            "tamil_text": "தம்மில் இருந்து தமதுபாத்து உண்டற்றால்\nஅம்மா அரிவை முயக்கு.",
+            "native_pronunciation_guide": "தம்-மில் · இருந்-து · தம-து-பாத்-து · உண்-டற்-றால் | அம்-மா · அரி-வை · முயக்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தன் சொந்த வீட்டில் இருந்துகொண்டு, தன் நேர்மையான உழைப்பில் வந்த உணவை விருந்தினருக்கும் உரியவர்களுக்கும் பகிர்ந்து கொடுத்துவிட்டுத் தான் உண்பதில் எவ்வளவு நிறைவான இன்பம் கிடைக்குமோ, அன்பான துணையைத் தழுவி மகிழ்வதும் அத்தனை இனிமையானது என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "உண்மையான அன்பு சொந்த வீட்டில் பகிர்ந்து உண்ணும் விருந்து போல நிறைவும் கதகதப்பும் தரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழைத் தாளத்தோடு பித்தளைப் பானையில் சாம்பார் ஆவி பறந்தது. 🌧️🍲"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மணி முதலில் தபால்காரருக்கும் பக்கத்து வீட்டாருக்கும் பகிர்ந்தார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பின்னர் கலாவின் தோள் சாய்ந்து அமைதியாக அமர்ந்து உண்டார். 💛"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உழைத்துப் பகிர்ந்து உண்ணும் அன்பே வீட்டின் பெரிய நிம்மதி."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தம்மில் இருந்து தமதுபாத்து உண்டற்றால் / அம்மா அரிவை முயக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உழைத்துப் பகிர்ந்து உண்பது போல இனிமையானது அன்பான அணைப்பு!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "உண்மையான அன்பு பகிர்ந்து உண்ணும் விருந்து போலக் கதகதப்பானது. 🏡"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1107,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's beloved household simile ('thammil irundhu thamadhupaaththu undatraal'—living in one's own home and sharing one's honest earnings before eating) through a quiet South Indian rainy-day family meal.",
+          "hook_0_to_3s": "Steam curled off the brass pot of sambar while rain tapped softly on the terracotta courtyard tiles.",
+          "story": "After a busy week at his woodcarving bench, Mani laid out five fresh banana leaves along the porch floor. He welcomed the postman who had ducked in from the rain, packed two warm bowls for the neighbors' kids, and served steaming rice beside his wife, Kala, and their son, Velan. Only after everyone else had taken their first bite did Mani sit down to eat, resting his shoulder against Kala's in a quiet, contented side-hug. Watching them, Velan noticed that the happiest warmth in their home was not just the hot lunch—it was the deep peace of sharing what you earned with the people you love.",
+          "kural_recitation": {
+            "tamil_text": "தம்மில் இருந்து தமதுபாத்து உண்டற்றால்\nஅம்மா அரிவை முயக்கு.",
+            "native_pronunciation_guide": "THUM-mil EE-run-dhu THUH-muh-dhu-paath-thu OON-dat-raal / UM-maa UH-ri-vai MOO-yak-ku"
+          },
+          "meaning": "Thiruvalluvar compares the sweetness of a loving embrace to one of life's purest joys: sitting comfortably in your own home, generously sharing your honestly earned meal with guests and loved ones, and then enjoying your own portion in peace!",
+          "closing_line": "True affection feels just like a shared meal at home: generous, peaceful, and full of warmth.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Steam curled off the brass pot as rain tapped the courtyard tiles. 🌧️🍲"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Mani shared his home-cooked meal with guests and neighbors first."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then he sat beside Kala with a quiet, contented side-hug. 💛"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Sharing what you earned with people you love brings deep peace."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தம்மில் இருந்து தமதுபாத்து உண்டற்றால் / அம்மா அரிவை முயக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A loving embrace feels as sweet as sharing your honest meal at home!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "True affection is like a shared meal at home: generous and warm. 🏡"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1108,
+      "chapter_number": 111,
+      "chapter_name_tamil": "புணர்ச்சிமகிழ்தல்",
+      "chapter_name_english": "Rejoicing in the Embrace",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Kite-Day Hug No Breeze Could Break!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When two people truly care for each other, holding close together brings a joyful warmth so tight that not even a puff of wind can slip between them.",
+      "master_script": {
+        "hook_0_to_3s": "WHOOSH—a sneaky gust of wind swept right down the hallway and sent twelve paper kites fluttering toward the ceiling!",
+        "story": "Ten-year-old Kavin was trying to haul his giant diamond festival kite and his little sister Nila's paper star up to the terrace at the same time. Every time they walked apart, a cheeky breeze squeezed straight between them—bonk went the kite tail into a potted fern, plop went the spool into the mop bucket, and flutter went Nila's star right onto the family puppy's nose! Laughing until their ribs hurt, Kavin and Nila finally pressed shoulder-to-shoulder, wrapping their arms tightly around each other and their rescued kites so not even a whisper of air could sneak through. Standing that close, nothing blew away—and the squeeze felt sweeter than winning any kite race!",
+        "kural_narration": {
+          "tamil_line1": "வீழும் இருவர்க்கு இனிதே வளியிடை",
+          "tamil_line2": "போழப் படாஅ முயக்கு.",
+          "pronunciation_syllables": "Vee-zhum I-ru-vark-ku I-ni-dhe Va-li-yi-dai | Po-zhap Pa-daa-a Mu-yak-ku",
+          "iso_15919": "vīḻum iruvarkku iṉitē vaḷiyiṭai / pōḻap paṭāa muyakku.",
+          "recitation_cadence_note": "Breezy, joyful, buoyant tempo (~92 BPM). Give crisp warmth to 'Veezhum iruvarkku inidhe valiyidai', pause lightly, and stretch the classical Tamil alapedai vowel in 'படாஅ' ('pa-daa-a') gently before landing snugly on 'muyakku'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar paints one of the sweetest pictures in Tamil poetry: for two people who truly love each other, the happiest embrace is one so close and loyal that not even a tiny breath of wind can slip in between!",
+        "memorable_closing_line": "When two hearts hold close, not even a mischievous gust of wind can squeeze between them!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bouncy, expressive 3D cartoon animation with breezy sunlit terrace skies, fluttering colorful kite paper, and dynamic comedic wind-ribbon trails.",
+          "color_palette": [
+            "#38BDF8 (Breezy Terrace Sky)",
+            "#FB7185 (Festival Kite Coral)",
+            "#FACC15 (Paper Star Yellow)",
+            "#34D399 (Potted Fern Green)",
+            "#1E293B (Crisp Ink Navy)"
+          ],
+          "character_design": "Kavin (age 10): lanky boy with windswept hair, bright coral t-shirt, and a wooden kite spool tucked under his chin. Nila (age 6): energetic little sister with two braided pigtails and yellow sneakers. A goofy brown puppy with a paper star stuck on its snout. Bright tiled hallway leading to a breezy rooftop terrace.",
+          "motion_graphics_and_icons": "Animated swirling cyan wind-ribbons with cheeky little eyes trying to wiggle between Kavin and Nila and bouncing comically off their tight hug, plus a breezy golden Olai Chuvadi scroll tethered like a kite."
+        },
+        "audio_direction": {
+          "bgm": "Kickstarts with playful xylophone, upright bass, and bouncy clarinet (112 BPM) for the slapstick wind chaos; melts into a bright, cheerful ukulele-and-flute groove at 0:16; transitions at 0:24 to melodic Tamil veena and soft bansuri; finishes with a joyful upbeat chime at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comedic whoosh of wind + papery flutter of kites"
+            },
+            {
+              "time": "0:06",
+              "cue": "Cartoon fern rustle 'bonk!' + water bucket 'plop!' + happy puppy 'arf!'"
+            },
+            {
+              "time": "0:13",
+              "cue": "Giggling kids + cozy arm-wrap squeak + wind-gust bouncing off with a 'boing!'"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm heart-pop chime as breeze swirls harmlessly around them"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl with gentle kite-string zip"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful rooftop breeze + bright celebratory chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold bouncy cartoon sans font with deep navy outline, white fill, and '#FB7185' / '#FACC15' festival-kite karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A cheeky swirl of cyan hallway wind blasts past the open terrace door, sending colorful paper kites tumbling into the air while Kavin and Nila scramble to catch them.",
+            "graphics_and_overlays": "Comic action swoosh text: 'WHOOOOSH!!' with swirling paper stars.",
+            "audio_and_sfx": "Big playful wind gust + papery flutter + bouncy xylophone run.",
+            "on_screen_caption_en": "WHOOSH—a sneaky gust sent twelve kites flying everywhere! 🪁💨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Slapstick domino chain: Kavin and Nila walk two feet apart; the breeze darts right between them—bonking the kite tail into a fern, dunking the spool into a mop bucket, and sticking Nila's paper star onto the puppy's nose!",
+            "graphics_and_overlays": "Pop-art comic bubbles: 'BONK!', 'PLOP!', 'ARF!'",
+            "audio_and_sfx": "Cartoon fern rustle + bucket plop + playful puppy bark + clarinet riff.",
+            "on_screen_caption_en": "Every gap between them let the cheeky wind cause chaos!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Giggling hard, Kavin and Nila huddle shoulder-to-shoulder in a tight brother-sister hug with their rescued kites tucked safely between them; the sneaky wind-ribbon tries to poke through and bounces off with a goofy boing!",
+            "graphics_and_overlays": "Bouncing wind-gust icon with a cheerful 'NO AIR ALLOWED!' stamp.",
+            "audio_and_sfx": "Happy sibling laughter + cartoon 'boing!' + warm ukulele chord.",
+            "on_screen_caption_en": "They hugged so tightly not even a whisper of wind could sneak through! 🤗"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Stepping onto the sunny terrace arm-in-arm, Kavin and Nila launch their kite together as the kite string gleams golden and unrolls into the palm-leaf scroll.",
+            "graphics_and_overlays": "Golden breeze-ribbon forming the phrase: 'Closeness Nothing Can Divide'.",
+            "audio_and_sfx": "Bright bamboo flute rising over gentle terrace wind.",
+            "on_screen_caption_en": "Holding close felt sweeter than winning any kite race!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A sunlit Olai Chuvadi scroll floats against the breezy blue sky beside dancing kites. Each Tamil seer lights up in 4+3 rhythm with a tiny golden kite karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden kite highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வீழும் இருவர்க்கு இனிதே வளியிடை / போழப் படாஅ முயக்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Charming animated illustration shows two caring friends and two family members hugging warmly while a playful breeze curls harmlessly around the outside of their golden heart-bubble.",
+            "graphics_and_overlays": "Clean icon flow: 'Two Loving Hearts + Tight Embrace = Not Even Air Can Slip Between!'",
+            "audio_and_sfx": "Cheerful strings + sparkling wind-chime accent.",
+            "on_screen_caption_en": "A loyal embrace is so close that not even a breeze can come between!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kavin, Nila, and their puppy cheer on the rooftop as their giant diamond kite swoops down across the frame, carrying a swirl of wind smoothly back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1108 · Chapter 111: Rejoicing in the Embrace'.",
+            "audio_and_sfx": "Upbeat ukulele-flute finish + bright wind chime.",
+            "on_screen_caption_en": "When two hearts hold close, no mischievous gust can slip between! 🪁"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1108,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's playful poetic image 'வளியிடை போழப் படாஅ முயக்கு' (an embrace impenetrable even to a gust of wind) to life through a lively Tamil rooftop kite-flying (காற்றாடி) comedy between siblings.",
+          "hook_0_to_3s": "சர்ர்ர்—குறும்புக் காற்று வீட்டு நடைபாதைக்குள் புகுந்து, பன்னிரண்டு காகிதக் காற்றாடிகளையும் கூரை வரை தூக்கிப் பறக்கவிட்டது!",
+          "story": "பத்து வயது கவின் தன் பெரிய திருவிழாக் காற்றாடியையும், தங்கை நிலாவின் குட்டி நட்சத்திரக் காற்றாடியையும் மொட்டை மாடிக்கு எடுத்துப் போக முயன்றான். இருவரும் சற்றுத் தள்ளி நடந்த போதெல்லாம், குறும்புக் காற்று நடுவே புகுந்துகொண்டது—டங் என்று காற்றாடி வால் பூந்தொட்டியில் மோதியது, டப் என்று நூல் கண்டு தண்ணீர் வாளியில் விழுந்தது, நிலாவின் நட்சத்திரம் வீட்டு நாய்க்குட்டியின் மூக்கில் ஒட்டிக்கொண்டது! வயிறு வலிக்கச் சிரித்தபடியே கவின்னும் நிலாவும் தோளோடு தோள் ஒட்டி, ஒரு துளி காற்றுகூட உள்ளே நுழையாதபடி இறுக்கமாக அணைத்துக் கொண்டார்கள். அப்படி நெருக்கமாக நின்றதும் எதுவுமே பறந்து போகவில்லை—அந்த அணைப்பு எந்தக் காற்றாடிப் போட்டியையும் விட இனிமையாக இருந்தது!",
+          "kural_recitation": {
+            "tamil_text": "வீழும் இருவர்க்கு இனிதே வளியிடை\nபோழப் படாஅ முயக்கு.",
+            "native_pronunciation_guide": "வீ-ழும் · இரு-வர்க்-கு · இனி-தே · வளி-யி-டை | போ-ழப் · படா-அ · முயக்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவரை ஒருவர் மனதார விரும்பி நேசிக்கும் இருவருக்கு, நடுவில் ஒரு மெல்லிய காற்றுகூடப் புகுந்து பிரிக்க முடியாத அளவுக்கு நெருக்கமாக அணைத்துக் கொள்ளும் அன்பே மிக மிக இனிமையானது என்று அழகாகச் சொல்கிறார் திருவள்ளுவர்!",
+          "closing_line": "இரு மனங்கள் நெருக்கமாக இணைந்திருந்தால், குறும்புக் காற்றுகூட நடுவே நுழைய முடியாது!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சர்ர்ர்—குறும்புக் காற்று பன்னிரண்டு காற்றாடிகளையும் பறக்கவிட்டது! 🪁💨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இருவரும் தள்ளி நடந்ததும் நடுவே காற்று புகுந்து கலாட்டா செய்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஒரு துளி காற்றுகூட நுழையாதபடி இருவரும் இறுக்கமாக அணைத்தனர்! 🤗"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அந்த நெருக்கமான அணைப்பு எந்தப் போட்டியையும் விட இனிமை!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வீழும் இருவர்க்கு இனிதே வளியிடை / போழப் படாஅ முயக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "காற்றுகூட நடுவே நுழையாத நெருக்கமான அணைப்பே அன்பின் இனிமை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "இரு மனங்கள் இணைந்திருந்தால் குறும்புக் காற்றுகூடப் பிரிக்காது! 🪁"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1108,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's charming classical hyperbole ('valiyidai pozhap padaaa muyakku'—an embrace so close not even a breeze can slice between them) into a slapstick sibling kite-day mishap for ages 5–12.",
+          "hook_0_to_3s": "WHOOSH—a sneaky gust of wind swept right down the hallway and sent twelve paper kites fluttering toward the ceiling!",
+          "story": "Ten-year-old Kavin was trying to haul his giant festival kite and his little sister Nila's paper star up to the roof at the same time. Every time they walked apart, a cheeky breeze squeezed straight between them—bonk went the kite tail into a potted fern, plop went the spool into the mop bucket, and flutter went Nila's star right onto the family puppy's nose! Laughing until their ribs hurt, Kavin and Nila finally pressed shoulder-to-shoulder, wrapping their arms tightly around each other and their rescued kites so not even a whisper of air could sneak through. Standing that close, nothing blew away—and the squeeze felt sweeter than winning any kite race!",
+          "kural_recitation": {
+            "tamil_text": "வீழும் இருவர்க்கு இனிதே வளியிடை\nபோழப் படாஅ முயக்கு.",
+            "native_pronunciation_guide": "VEE-zhum EE-ru-vark-ku EE-ni-dhe VUH-li-yi-dai / PO-zhap PUH-daa-ah MOO-yak-ku"
+          },
+          "meaning": "Thiruvalluvar paints one of the sweetest pictures in Tamil poetry: for two people who truly care for each other, the happiest embrace is one so close and loyal that not even a tiny breath of wind can slip in between!",
+          "closing_line": "When two hearts hold close, not even a mischievous gust of wind can squeeze between them!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "WHOOSH—a sneaky gust sent twelve kites flying everywhere! 🪁💨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Every gap between them let the cheeky wind cause chaos!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "They hugged so tightly not even a whisper of wind could sneak through! 🤗"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Holding close felt sweeter than winning any kite race!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வீழும் இருவர்க்கு இனிதே வளியிடை / போழப் படாஅ முயக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A loyal embrace is so close that not even a breeze can come between!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "When two hearts hold close, no mischievous gust can slip between! 🪁"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1109,
+      "chapter_number": 111,
+      "chapter_name_tamil": "புணர்ச்சிமகிழ்தல்",
+      "chapter_name_english": "Rejoicing in the Embrace",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Mango-Star Tiff That Made Friendship Sweeter",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "A small playful tiff, genuinely understanding each other's feelings, and warmly making up again are the three sweet steps that deepen lasting affection.",
+      "master_script": {
+        "hook_0_to_3s": "'You took the last mango slice without asking!' puffed Ananya, crossing her arms and turning toward the window.",
+        "story": "Her best friend, Tarun, blinked at the empty plate, then held up half a ripe golden mango he had been hiding behind his back. 'I was carving it into star shapes for you,' he muttered, looking sheepish. Ananya peeked over her shoulder, tried to keep her serious frown, and failed as a giggle slipped right out. Tarun slid the mango stars across the table, Ananya bumped his fist with a playful grin, and within ten seconds they were side-by-side finishing their board game closer than before. Nobody needed to lecture them—the tiny pout, the honest understanding, and the happy makeup actually made their bond feel richer.",
+        "kural_narration": {
+          "tamil_line1": "ஊடல் உணர்தல் புணர்தல் இவைகாமம்",
+          "tamil_line2": "கூடியார் பெற்ற பயன்.",
+          "pronunciation_syllables": "Oo-dal U-nar-dhal Pu-nar-dhal I-vai-kaa-mam | Koo-di-yaar Pet-ra Pa-yan",
+          "iso_15919": "ūṭal uṇartal puṇartal ivaikāmam / kūṭiyār peṟṟa payaṉ.",
+          "recitation_cadence_note": "Rhythmic, playful three-beat storytelling tempo (~90 BPM). Give each of the three opening nouns—'Oodal · Unardhal · Punardhal'—a distinct, gentle musical step like 1-2-3, pause after 'ivaikaamam', and conclude warmly on 'kootiyaar petra payan'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar notices three charming steps in deep affection: a tiny playful pout ('Oodal'), gently understanding each other's heart ('Unardhal'), and coming back together even closer than before ('Punardhal'). Together, they are the sweet rewards of true love!",
+        "memorable_closing_line": "A tiny tiff, a kind understanding, and a warm makeup are the three sweet steps of lasting friendship."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, vibrant 2D-3D hybrid storybook animation set in a sunlit afternoon study nook, rich with ripe mango yellows, soft coral cheeks, and playful hand-drawn emotion doodles.",
+          "color_palette": [
+            "#FFB703 (Ripe Mango Gold)",
+            "#FB8500 (Tangerine Sunset)",
+            "#E63946 (Playful Pout Coral)",
+            "#2A9D8F (Board Game Teal)",
+            "#FFF8E7 (Afternoon Sun Cream)"
+          ],
+          "character_design": "Ananya (age 11): expressive girl with a high ponytail, round glasses, and a mustard kurta-top, wearing a dramatic mock-grumpy frown. Tarun (age 11): thoughtful boy with messy dark curls and a teal hoodie, holding a wooden plate of star-cut mango pieces. Cozy window table with a colorful Ludo/Pallanguzhi board game.",
+          "motion_graphics_and_icons": "Three cute numbered badge bubbles popping in sequence—'1. Tiny Pout 😤' ➔ '2. Kind Understanding 💡' ➔ '3. Happy Makeup 🤝'—plus golden mango-star sparkles morphing into the Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with cheeky staccato pizzicato strings (100 BPM) matching Ananya's pout; softens into warm acoustic piano and light kalimba at 0:11 when the mango stars appear; shifts at 0:24 into melodic Tamil veena and soft flute; closes with a cheerful, friendly acoustic groove at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comedic arm-cross 'hmph!' + playful pizzicato pluck"
+            },
+            {
+              "time": "0:06",
+              "cue": "Gentle wooden plate slide + sparkly chime as mango stars are revealed"
+            },
+            {
+              "time": "0:13",
+              "cue": "Suppressed giggle pop + friendly fist-bump thump"
+            },
+            {
+              "time": "0:19",
+              "cue": "Three-note ascending kalimba chime (1-2-3)"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + mellow veena note"
+            },
+            {
+              "time": "0:43",
+              "cue": "Dice roll clatter + warm triumphant chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Friendly rounded bold sans font with deep cocoa outline, warm white fill, and '#FFB703' / '#E63946' mango-coral karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Ananya crosses her arms with a dramatic puffed-cheek pout beside an empty snack plate, turning dramatically toward the sunny window while Tarun blinks in surprise.",
+            "graphics_and_overlays": "Playful comic cloud doodle above Ananya: 'LAST MANGO SLICE?! 😤'",
+            "audio_and_sfx": "Playful 'hmph!' + cheeky pizzicato double-pluck.",
+            "on_screen_caption_en": "'You took the last mango slice without asking!' puffed Ananya. 🥭"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Tarun sheepishly brings his hands out from behind his back, revealing a small wooden plate filled with neatly carved star-shaped golden mango pieces.",
+            "graphics_and_overlays": "Sparkling star doodles popping around the mango plate: 'SURPRISE STARS! ⭐'",
+            "audio_and_sfx": "Soft plate slide + bright kalimba sparkle + gentle piano chord.",
+            "on_screen_caption_en": "Tarun revealed the mango—carved into little stars just for her!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ananya tries to keep her grumpy face, fails with a bright giggle, and bumps Tarun's fist across the board game as they share the mango stars side-by-side.",
+            "graphics_and_overlays": "Grumpy cloud popping into sunny golden confetti and a fist-bump star.",
+            "audio_and_sfx": "Warm giggle + crisp fist-bump + upbeat acoustic piano swell.",
+            "on_screen_caption_en": "Her frown melted into a giggle—and a happy fist-bump makeup! 🤝"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Three glowing stepping-stone badges appear above the friends playing happily—'Pout · Understand · Reunite'—and swirl into a golden palm-leaf scroll.",
+            "graphics_and_overlays": "Three crisp stepping icons: '1. Oodal ➔ 2. Unardhal ➔ 3. Punardhal'.",
+            "audio_and_sfx": "Three-step ascending kalimba chime + warm flute transition.",
+            "on_screen_caption_en": "A tiny tiff, understanding, and making up made their bond richer!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A sunlit Olai Chuvadi scroll unfurls above the cozy table with floating mango-star accents. Each Tamil seer glows in 4+3 rhythm with a bouncing golden star marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing star highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஊடல் உணர்தல் புணர்தல் இவைகாமம் / கூடியார் பெற்ற பயன்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A playful three-panel comic strip animates across the screen: two friends pouting gently, listening to each other's side, and sharing a joyful high-five hug.",
+            "graphics_and_overlays": "Clean icon flow: 'Small Pout ➔ Softened Heart ➔ Closer Together = Sweet Fruit of Love!'",
+            "audio_and_sfx": "Warm acoustic strings + cheerful bell arpeggio.",
+            "on_screen_caption_en": "Pouting, understanding, and making up are the sweet steps of true love!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Ananya and Tarun laugh over their board game, both reaching for the very last mango star at the exact same moment and freezing with playful grins to loop cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1109 · Chapter 111: Rejoicing in the Embrace'.",
+            "audio_and_sfx": "Playful dice clatter + bright acoustic finale chime.",
+            "on_screen_caption_en": "A tiny tiff, kind understanding, and a warm makeup deepen friendship! ⭐"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1109,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Keeps the beloved Tamil literary concept of 'ஊடல், உணர்தல், புணர்தல்' (playful sulk, gentle understanding, joyful reunion) warm and natural through an everyday friendship scene between two 11-year-olds.",
+          "hook_0_to_3s": "'என்னைக் கேட்காம கடைசி மாம்பழத் துண்டை எடுத்துட்ட!' என்று கைகளைக் கட்டிக்கொண்டு ஜன்னல் பக்கம் திரும்பினாள் அனன்யா.",
+          "story": "அவளுடைய நெருங்கிய நண்பன் தருண் காலித் தட்டைப் பார்த்துக் கண் சிமிட்டிவிட்டு, முதுகுக்குப் பின்னால் ஒளித்து வைத்திருந்த பாதி மாம்பழத்தைக் காட்டினான். 'உனக்காக நட்சத்திர வடிவத்துல வெட்டிக்கிட்டிருந்தேன்' என்று மெதுவாகச் சொன்னான். தோள் வழியே எட்டிப் பார்த்த அனன்யா, கோப முகத்தைக் காட்ட முயன்று தோற்றுப்போய் கலகலவெனச் சிரித்துவிட்டாள்! தருண் மாம்பழ நட்சத்திரங்களை நகர்த்தி வைக்க, அனன்யா செல்லமாகக் கைதட்டி சமாதானம் ஆக, பத்து நொடிகளில் இருவரும் இன்னும் நெருக்கமாக விளையாட்டைத் தொடர்ந்தார்கள். யார் அறிவுரையும் இல்லாமலேயே அந்தச் செல்லக் கோபமும் புரிதலும் சமாதானமும் அவர்களின் நடப்பை இன்னும் இனிமையாக்கியது.",
+          "kural_recitation": {
+            "tamil_text": "ஊடல் உணர்தல் புணர்தல் இவைகாமம்\nகூடியார் பெற்ற பயன்.",
+            "native_pronunciation_guide": "ஊ-டல் · உணர்-தல் · புணர்-தல் · இவை-கா-மம் | கூ-டி-யார் · பெற்-ற · பயன் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஆழமான அன்பில் மூன்று இனிய படிகள் உண்டு என்கிறார் திருவள்ளுவர்: சின்னச் செல்லக் கோபம் கொள்ளுதல் (ஊடல்), உண்மையைப் புரிந்து மனம் இளகுதல் (உணர்தல்), பின்னர் முன்பை விட நெருக்கமாக இணைந்து மகிழ்தல் (புணர்தல்)—இவை மூன்றும் அன்பு கூடியவர்கள் பெறும் இனிய பயன்களாகும்!",
+          "closing_line": "சின்ன ஊடல், அன்பான புரிதல், இனிய சமாதானம் ஆகிய மூன்றும் நீடித்த நட்பின் அழகிய படிகள்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'கேட்காம கடைசி மாம்பழத்தை எடுத்துட்ட!' எனப் பொய்க்கோபம் கொண்டாள் அனன்யா. 🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அவளுக்காக நட்சத்திர வடிவில் வெட்டிய மாம்பழத்தைத் தருண் காட்டினான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அவள் கோபம் சிரிப்பாக மாறி உடனே சமாதானம் ஆனார்கள்! 🤝"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "செல்ல ஊடல், புரிதல், சமாதானம் நட்பை இன்னும் இனிமையாக்கியது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊடல் உணர்தல் புணர்தல் இவைகாமம் / கூடியார் பெற்ற பயன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஊடல், உணர்தல், கூடுதல் ஆகிய மூன்றும் அன்பின் இனிய பயன்கள்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "சின்ன ஊடல், புரிதல், சமாதானம் நட்பின் அழகிய படிகள்! ⭐"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1109,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's classic trio of 'oodal' (playful sulk/tiff), 'unardhal' (softening & understanding), and 'punardhal' (reunion) into a relatable peer-to-peer friendship moment resolved without adult lecturing.",
+          "hook_0_to_3s": "'You took the last mango slice without asking!' puffed Ananya, crossing her arms and turning toward the window.",
+          "story": "Her best friend, Tarun, blinked at the empty plate, then held up half a ripe golden mango he had been hiding behind his back. 'I was carving it into star shapes for you,' he muttered, looking sheepish. Ananya peeked over her shoulder, tried to keep her serious frown, and failed as a giggle slipped right out. Tarun slid the mango stars across the table, Ananya bumped his fist with a playful grin, and within ten seconds they were side-by-side finishing their board game closer than before. Nobody needed to lecture them—the tiny pout, the honest understanding, and the happy makeup actually made their bond feel richer.",
+          "kural_recitation": {
+            "tamil_text": "ஊடல் உணர்தல் புணர்தல் இவைகாமம்\nகூடியார் பெற்ற பயன்.",
+            "native_pronunciation_guide": "OO-dal OO-nar-dhal POO-nar-dhal EE-vai-kaa-mam / KOO-di-yaar PET-ra PUH-yan"
+          },
+          "meaning": "Thiruvalluvar notices three charming steps in deep affection: a tiny playful pout ('Oodal'), gently understanding each other's heart ('Unardhal'), and coming back together even closer than before ('Punardhal'). Together, they are the sweet rewards of true love!",
+          "closing_line": "A tiny tiff, a kind understanding, and a warm makeup are the three sweet steps of lasting friendship.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'You took the last mango slice without asking!' puffed Ananya. 🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Tarun revealed the mango—carved into little stars just for her!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Her frown melted into a giggle—and a happy fist-bump makeup! 🤝"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "A tiny tiff, understanding, and making up made their bond richer!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊடல் உணர்தல் புணர்தல் இவைகாமம் / கூடியார் பெற்ற பயன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Pouting, understanding, and making up are the sweet steps of true love!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "A tiny tiff, kind understanding, and a warm makeup deepen friendship! ⭐"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1110,
+      "chapter_number": 111,
+      "chapter_name_tamil": "புணர்ச்சிமகிழ்தல்",
+      "chapter_name_english": "Rejoicing in the Embrace",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Stargazer's Endless Sky of Wonder",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Just as learning more reveals how much endless wonder is still waiting to be discovered, true affection grows fresher and deeper every time we are close to those we love.",
+      "master_script": {
+        "hook_0_to_3s": "What grows bigger the more of it you discover—just like the night sky through a brass telescope?",
+        "story": "Long ago in a hillside Tamil village, twelve-year-old stargazer Ilanko polished the lens of his teacher's brass telescope, proud that he had charted every bright star above the valley. That night, he aimed the glass at a misty white ribbon of sky and spotted hundreds of faint, sparkling stars hiding right behind the ones he already knew! The more he learned, the more wonder he realized he had yet to explore. Listening to his mother hum an old lullaby on the terrace below, Ilanko noticed love works the very same way: every day you spend with someone dear reveals brand-new kindnesses and joys you never noticed before.",
+        "kural_narration": {
+          "tamil_line1": "அறிதோறு அறியாமை கண்டற்றால் காமம்",
+          "tamil_line2": "செறிதோறும் சேயிழை மாட்டு.",
+          "pronunciation_syllables": "A-ri-dho-ru A-ri-yaa-mai Kan-dat-raal Kaa-mam | Se-ri-dho-rum Se-yi-zhai Maat-tu",
+          "iso_15919": "aṟitōṟu aṟiyāmai kaṇṭaṟṟāl kāmam / ceṟitōṟum cēyiḻai māṭṭu.",
+          "recitation_cadence_note": "Starry, contemplative, awe-filled tempo (~86 BPM). Emphasize the crisp parallel rhythm of 'Aridhoru ariyaamai' and 'Seridhorum seyizhai', leaving a thoughtful hush between lines so the poetic comparison shines."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar shares one of his most famous similes: the more you study and learn, the more you realize how vast and exciting the unknown still is! In the very same way, true love never gets old—every moment spent close to someone dear reveals fresh, brand-new joy!",
+        "memorable_closing_line": "Just like learning under an endless sky, true love discovers new wonder every single day."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Luminous nocturnal storybook animation set on an ancient hillside Tamil stone observatory terrace, blending deep indigo starfields, warm antique brass reflections, and shimmering silver-gold constellations.",
+          "color_palette": [
+            "#1D3557 (Hillside Night Indigo)",
+            "#E9C46A (Antique Brass Gold)",
+            "#F4A261 (Terrace Oil-Lamp Amber)",
+            "#A8DADC (Milky Way Mist Cyan)",
+            "#FFFDF7 (Starlight Ivory)"
+          ],
+          "character_design": "Ilanko (age 12): curious village astronomer's apprentice in a woven ivory cotton angavastram and dhoti, holding a small palm-leaf star chart beside a gleaming tripod brass telescope. Below on the lantern-lit terrace, his mother sits weaving jasmine garlands while softly humming.",
+          "motion_graphics_and_icons": "Expanding concentric star-map rings that bloom from 5 bright stars into a shimmering galaxy of hundreds, twinkling constellation lines forming a gentle heart, and a star-dusted Olai Chuvadi scroll unfurling across the Milky Way."
+        },
+        "audio_direction": {
+          "bgm": "Opens with shimmering celesta and soft santoor arpeggios (86 BPM) evoking twinkling stars; deepens into warm strings and gentle night-cricket ambience at 0:11; transitions at 0:24 to resonant classical Tamil veena and serene flute; swells into an inspiring, starry orchestral cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft celesta riddle chime + gentle cloth polish on brass lens"
+            },
+            {
+              "time": "0:06",
+              "cue": "Telescope brass focus click + subtle night breeze"
+            },
+            {
+              "time": "0:12",
+              "cue": "Cascading crystalline star-bloom shimmer as hidden constellations appear"
+            },
+            {
+              "time": "0:18",
+              "cue": "Warm distant humming lullaby + gentle terrace oil-lamp crackle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl with soft stardust swoosh"
+            },
+            {
+              "time": "0:43",
+              "cue": "Radiant constellation chime + warm string harmonic resolve"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Graceful rounded bold font with deep midnight-indigo outline, starlight ivory fill, and '#E9C46A' / '#A8DADC' brass-to-stardust karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Through the circular brass rim of a vintage telescope, a single bright star zooms outward to reveal a swirling silver ribbon of countless twinkling stars across the hillside sky.",
+            "graphics_and_overlays": "Glowing brass-ring frame with starry riddle caption: 'WHAT GROWS BIGGER THE MORE YOU LEARN?'",
+            "audio_and_sfx": "Sparkling celesta chime + gentle brass focus click.",
+            "on_screen_caption_en": "What grows bigger the more of it you discover? 🔭✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Twelve-year-old Ilanko proudly checks off the last bright star on his palm-leaf sky map on a stone village terrace, thinking he has memorized the whole night sky.",
+            "graphics_and_overlays": "Hand-drawn constellation checklist ticking off: 'Star Map Complete! ✓'",
+            "audio_and_sfx": "Soft reed-pen scratch + quiet hillside night breeze + santoor pluck.",
+            "on_screen_caption_en": "Young stargazer Ilanko thought he knew every star above his village."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ilanko aims the brass telescope at a misty band of sky; his eyes widen in quiet awe as hundreds of tiny hidden stars shimmer into view behind the bright ones he already charted.",
+            "graphics_and_overlays": "Expanding rings of glowing stardust: 'More Knowledge ➔ Even More Wonder!'",
+            "audio_and_sfx": "Crystalline star-bloom chime + sweeping warm strings.",
+            "on_screen_caption_en": "Through the lens, hundreds of brand-new stars sparkled into view! 🌌"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Glancing down at his lantern-lit terrace where his mother softly hums an old melody, Ilanko realizes true love has that same endless freshness, as a ribbon of starlight weaves into a golden scroll.",
+            "graphics_and_overlays": "Soft golden shimmer connecting the galaxy above to the warm terrace below.",
+            "audio_and_sfx": "Gentle lullaby hum + warm bamboo flute melody.",
+            "on_screen_caption_en": "Love works the same way—revealing fresh joy every single day! 💛"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A star-dusted Olai Chuvadi scroll unfurls gently across the deep indigo Milky Way. Each Tamil seer glows in 4+3 rhythm with a gliding golden shooting-star karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gliding star highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and serene flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அறிதோறு அறியாமை கண்டற்றால் காமம் / செறிதோறும் சேயிழை மாட்டு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "An enchanting split visual shows an open storybook whose pages bloom into galaxies beside two loved ones walking together under lantern light, discovering new smiles every day.",
+            "graphics_and_overlays": "Clean icon flow: 'More Learning ➔ Deeper Wonder  ||  More Closeness ➔ Fresher Love!'",
+            "audio_and_sfx": "Inspiring orchestral strings + sparkling celesta bells.",
+            "on_screen_caption_en": "Like learning reveals endless wonder, true love feels fresh every day!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Ilanko invites his mother up to look through the brass telescope together; the camera glides cleanly into the circular brass lens to loop back to the starry view of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1110 · Chapter 111: Rejoicing in the Embrace'.",
+            "audio_and_sfx": "Radiant constellation chime + warm acoustic-orchestral finish.",
+            "on_screen_caption_en": "Like learning under an endless sky, true love finds new wonder daily. 🌠"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1110,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights Thiruvalluvar's renowned proverb-like simile 'அறிதோறு அறியாமை கண்டற்றால்' (the more one learns, the more one sees how much wonder remains unknown) through a classical hillside Tamil stargazer folktale.",
+          "hook_0_to_3s": "பித்தளைத் தொலைநோக்கி வழியே பார்க்கும் இரவு வானம் போல, நாம் தெரிந்துகொள்ளத் தெரிந்துகொள்ள இன்னும் பெரிதாகிக் கொண்டே போவது எது?",
+          "story": "முன்னொரு காலத்தில் மலைச்சாரல் தமிழ் ஊரில் வாழ்ந்த பன்னிரண்டு வயது வானவியல் மாணவன் இளங்கோ, ஊருக்கு மேலே இருந்த எல்லாப் பிரகாசமான விண்மீன்களையும் வரைபடத்தில் குறித்துவிட்டதாகப் பெருமைப்பட்டான். அன்று இரவு ஆசிரியரின் பித்தளைத் தொலைநோக்கியை வானத்தின் வெண்மையான பால்வெளிப் பக்கம் திருப்பியபோது, அவன் அறிந்த விண்மீன்களுக்குப் பின்னால் நூற்றுக்கணக்கான புதிய நட்சத்திரங்கள் மின்னுவதைக் கண்டான்! கற்கக் கற்க இன்னும் எவ்வளவு அதிசயம் இருக்கிறது என்பது அவனுக்குப் புரிந்தது. கீழே முற்றத்தில் அம்மா மென்மையாகப் பாடிய தாலாட்டைக் கேட்டபடி, அன்பும் இப்படித்தான் என்று இளங்கோ உணர்ந்தான்: அன்பானவர்களோடு பழகப் பழக நாள்தோறும் புதிய இனிமையும் வியப்பும் தோன்றிக் கொண்டே இருக்கும்.",
+          "kural_recitation": {
+            "tamil_text": "அறிதோறு அறியாமை கண்டற்றால் காமம்\nசெறிதோறும் சேயிழை மாட்டு.",
+            "native_pronunciation_guide": "அறி-தோறு · அறி-யா-மை · கண்-டற்-றால் · கா-மம் | செறி-தோ-றும் · சே-யி-ழை · மாட்-டு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நூல்களைக் கற்று அறிவு வளர வளர, நாம் இன்னும் அறிய வேண்டியவை எவ்வளவு இருக்கின்றன என்ற வியப்பு தோன்றுவது போலவே, அன்பானவர்களோடு நெருங்கிப் பழகப் பழக அந்த அன்பின் சுவையும் நாள்தோறும் புதிது புதிதாகத் தோன்றும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "முடிவில்லா வானத்தின் கீழ் கற்பது போல, உண்மையான அன்பு நாள்தோறும் புதிய வியப்பைக் கண்டறியும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தெரிந்துகொள்ளத் தெரிந்துகொள்ள இன்னும் பெரிதாகப் போவது எது? 🔭✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "எல்லா விண்மீன்களையும் அறிந்துவிட்டதாக இளங்கோ நினைத்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தொலைநோக்கியில் நூற்றுக்கணக்கான புதிய நட்சத்திரங்கள் மின்னின! 🌌"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அன்பும் இப்படித்தான்—நாள்தோறும் புதிய இனிமையைக் காட்டும்! 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிதோறு அறியாமை கண்டற்றால் காமம் / செறிதோறும் சேயிழை மாட்டு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கற்கக் கற்க வியப்பு வளர்வது போல, பழகப் பழக அன்பும் புதிதாகும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "முடிவில்லா வானம் போல உண்மையான அன்பு நாள்தோறும் புதிய வியப்பு தரும். 🌠"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1110,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Pairs Thiruvalluvar's celebrated intellectual simile ('aridhoru ariyaamai kandatraal'—the more one learns, the more one discovers how much remains to know) with a timeless Tamil village stargazer vignette for ages 5–12.",
+          "hook_0_to_3s": "What grows bigger the more of it you discover—just like the night sky through a brass telescope?",
+          "story": "Long ago in a hillside Tamil village, twelve-year-old stargazer Ilanko polished the lens of his teacher's brass telescope, proud that he had charted every bright star above the valley. That night, he aimed the glass at a misty white ribbon of sky and spotted hundreds of faint, sparkling stars hiding right behind the ones he already knew! The more he learned, the more wonder he realized he had yet to explore. Listening to his mother hum an old lullaby on the terrace below, Ilanko noticed love works the very same way: every day you spend with someone dear reveals brand-new kindnesses and joys you never noticed before.",
+          "kural_recitation": {
+            "tamil_text": "அறிதோறு அறியாமை கண்டற்றால் காமம்\nசெறிதோறும் சேயிழை மாட்டு.",
+            "native_pronunciation_guide": "UH-ri-dho-ru UH-ri-yaa-mai KUN-dat-raal KAA-mam / SE-ri-dho-rum SE-yi-zhai MAAT-tu"
+          },
+          "meaning": "Thiruvalluvar shares one of his most famous similes: the more you study and learn, the more you realize how vast and exciting the unknown still is! In the very same way, true love never gets old—every moment spent close to someone dear reveals fresh, brand-new joy!",
+          "closing_line": "Just like learning under an endless sky, true love discovers new wonder every single day.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What grows bigger the more of it you discover? 🔭✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Young stargazer Ilanko thought he knew every star above his village."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Through the lens, hundreds of brand-new stars sparkled into view! 🌌"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Love works the same way—revealing fresh joy every single day! 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிதோறு அறியாமை கண்டற்றால் காமம் / செறிதோறும் சேயிழை மாட்டு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Like learning reveals endless wonder, true love feels fresh every day!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Like learning under an endless sky, true love finds new wonder daily. 🌠"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

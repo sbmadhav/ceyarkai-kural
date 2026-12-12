@@ -1,0 +1,133 @@
+{
+  "kural_number": 1076,
+  "chapter_number": 108,
+  "chapter_name_tamil": "கயமை",
+  "chapter_name_english": "Baseness",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Forest Bird Who Acted Like a Loud Drum!",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "People who cannot keep a secret entrusted to them are just like a beaten drum—one tap, and they broadcast it to everyone around.",
+  "master_script": {
+    "hook_0_to_3s": "DUM-DA-DUM! Every squirrel in the banyan grove froze as a loud chatterbox echoed from branch to branch.",
+    "story": "Shy little Pangolin trusted Myna with one quiet secret: the hidden mango spring where the spotted deer drank safely at dusk. The secret felt so heavy on Myna's beak that she couldn't sit still for two minutes! Hopping from twig to twig, she announced it to the crows, the monkeys, and even the passing jackals—booming it out like a festival drum! Perched above, a wise spotted owl shook his feathers: tap a drum once and the whole village hears, and a loose tongue works the exact same way.",
+    "kural_narration": {
+      "tamil_line1": "அறைபறை அன்னர் கயவர்தாம் கேட்ட",
+      "tamil_line2": "மறைபிறர்க்கு உய்த்துரைக்க லான்.",
+      "pronunciation_syllables": "A-rai-pa-rai An-nar Ka-ya-var-dhaam Ket-ta | Ma-rai-pi-rark-ku Uy-ththu-raik-ka Laan",
+      "iso_15919": "aṟaipaṟai aṉṉar kayavartām kēṭṭa / maṟaipiṟarkku uytturaikka lāṉ.",
+      "recitation_cadence_note": "Rhythmic, percussive clarity (~92 BPM). Give the opening 'அறைபறை' ('a-rai-pa-rai') a crisp, drum-like double beat, pause cleanly after 'கேட்ட', and articulate 'மறைபிறர்க்கு உய்த்துரைக்க லான்' with steady, measured emphasis."
+    },
+    "kid_friendly_meaning": "Poet Thiruvalluvar compares untrustworthy people to a loud drum beaten in the town square! When someone trusts them with a secret, they treat it like a heavy load they must rush off and announce to everybody else.",
+    "memorable_closing_line": "A true friend guards a secret like a sealed treasure box, never booming it like a drum."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Warm, tactile 2.5D woodland fable illustration with dappled sunlit banyan leaves, expressive forest animals, and comic sound-wave ripples.",
+      "color_palette": [
+        "#2D6A4F (Banyan Canopy Green)",
+        "#E76F51 (Festival Parai Terracotta)",
+        "#F4A261 (Golden Dusk Amber)",
+        "#264653 (Twilight Owl Indigo)",
+        "#FAF3DD (Palm-Leaf Cream)"
+      ],
+      "character_design": "Pangolin: shy, curling golden-brown scales with gentle dark eyes; Myna: sleek chestnut-and-black bird with bright yellow eye-patches and puffed-up chatterbox cheeks; Owl: calm, round-eyed watcher perched on an ancient gnarled branch.",
+      "motion_graphics_and_icons": "Expanding concentric sound-rings shaped like traditional Parai drum beats radiating from Myna's beak, dotted secret-map trails turning into megaphone doodles, and a golden Olai Chuvadi unfurling amid drifting banyan leaves."
+    },
+    "audio_direction": {
+      "bgm": "Starts with brisk, playful Parai folk-drum taps and marimba (108 BPM) during Myna's gossip spree; softens at 0:24 into classical Tamil bamboo flute and veena for the Kural; resolves into a warm, grounded acoustic finale at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Crisp 'DUM-DA-DUM!' Parai drum roll + rustling leaves"
+        },
+        {
+          "time": "0:04",
+          "cue": "Soft whispered breeze + tiny pangolin footsteps"
+        },
+        {
+          "time": "0:12",
+          "cue": "Rapid bird chatter + comical booming drum echo on each branch hop"
+        },
+        {
+          "time": "0:19",
+          "cue": "Gentle owl hoot + fading drum resonance"
+        },
+        {
+          "time": "0:24",
+          "cue": "Golden palm-leaf scroll unfurl + soft temple bell"
+        },
+        {
+          "time": "0:43",
+          "cue": "Warm wooden treasure-box latch click + bright chime"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep indigo outline, crisp cream fill, and '#E76F51' to '#F4A261' drumbeat karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Three squirrels freeze mid-acorn on a banyan branch as giant animated terracotta sound-waves boom across the canopy from an excited Myna bird.",
+        "graphics_and_overlays": "Bouncing kinetic text: 'DUM-DA-DUM!' with a tiny Parai drum icon.",
+        "audio_and_sfx": "Crisp Parai drum triple-beat + leaf rustle.",
+        "on_screen_caption_en": "DUM-DA-DUM! Every squirrel in the banyan grove froze! 🥁🌳"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Down by the roots, shy Pangolin cups a paw and whispers softly to Myna about the secret mango spring where spotted deer drink safely.",
+        "graphics_and_overlays": "Soft glowing speech bubble with a tiny padlock icon: 'Shhh... secret spring!'",
+        "audio_and_sfx": "Gentle woodland flute + quiet whisper shimmer.",
+        "on_screen_caption_en": "Pangolin trusted Myna with one quiet secret about the hidden spring."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Myna fidgets, puffs her feathers, and zips from branch to branch broadcasting the secret to crows, monkeys, and jackals while her beak morphs playfully into a booming Parai drum!",
+        "graphics_and_overlays": "Padlock pops open into radiating drum-wave rings labeled 'TELL EVERYONE!'",
+        "audio_and_sfx": "Rapid chirping layered with rhythmic Parai drum booms.",
+        "on_screen_caption_en": "Within minutes, Myna boomed the secret across the whole forest!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "High on a branch, the calm spotted owl watches the echoing ripples fade as the golden palm-leaf scroll glides out from the sunlit leaves.",
+        "graphics_and_overlays": "Split icon comparison: 'Beaten Drum = Loose Tongue'.",
+        "audio_and_sfx": "Soft owl hoot + warm veena transition chord.",
+        "on_screen_caption_en": "Tap a drum once and everyone hears—a loose tongue works the same way."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A sunlit Olai Chuvadi unrolls across the quiet forest canopy. Each Tamil seer lights up in 4+3 rhythm with a warm golden drum-spark karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + syllable highlight + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+        "on_screen_caption_en": "அறைபறை அன்னர் கயவர்தாம் கேட்ட / மறைபிறர்க்கு உய்த்துரைக்க லான்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Side-by-side animated panel: on the left, a beaten town drum spreads rumors through a crowd; on the right, a loyal friend locks a whispered secret safely inside a glowing wooden box.",
+        "graphics_and_overlays": "Clean icon flow: 'Entrusted Secret ➔ Broadcast to All = Like a Beaten Drum'.",
+        "audio_and_sfx": "Warm orchestral strings + gentle wooden click.",
+        "on_screen_caption_en": "People who spill secrets act just like a loud drum beaten for all to hear!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "Pangolin and a quiet, trustworthy squirrel sit peacefully beside the hidden mango spring as the camera pans back up to the banyan canopy to loop smoothly into Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1076 · Chapter 108: Baseness' + golden lock sparkle.",
+        "audio_and_sfx": "Warm acoustic guitar resolve + crisp chime.",
+        "on_screen_caption_en": "Guard a secret like a sealed treasure box, never booming it like a drum. 🔒"
+      }
+    ]
+  }
+}
