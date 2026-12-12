@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 62,
+  "kural_range": [
+    611,
+    620
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 611,
+      "chapter_number": 62,
+      "chapter_name_tamil": "ஆள்வினையுடைமை",
+      "chapter_name_english": "Manly Effort",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Ants Who Moved a Mountain-Seed",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Never give up by saying 'this is too hard'; steady effort itself grows the strength you need to finish the job.",
+      "master_script": {
+        "hook_0_to_3s": "Thud. A mango seed as big as a boulder rolled right over the ant tunnel.",
+        "story": "Inside, the ants of the banyan root went quiet. 'Too big,' muttered old Karumbu. 'We'll have to dig a whole new home.' But tiny Sirumbu was already tugging at one hairy fibre of the seed. Nothing moved. She called a friend, then ten, then a hundred. Pull, rest, pull again. By sunset the giant seed had crept one leaf-length aside, and the tunnel door was open. The ants had not grown bigger. Their trying had made them strong.",
+        "kural_narration": {
+          "tamil_line1": "அருமை உடைத்தென்று அசாவாமை வேண்டும்",
+          "tamil_line2": "பெருமை முயற்சி தரும்.",
+          "pronunciation_syllables": "A-ru-mai U-dait-then-dru A-saa-vaa-mai Vaen-dum | Pe-ru-mai Mu-yar-chi Tha-rum",
+          "iso_15919": "arumai uṭaitteṉṟu acāvāmai vēṇṭum / perumai muyaṟci tarum.",
+          "recitation_cadence_note": "Steady, encouraging marching tempo (~92 BPM). Let 'அருமை உடைத்தென்று' sound heavy and doubtful, lift brightly on 'அசாவாமை வேண்டும்', pause, then land 'பெருமை முயற்சி தரும்' firmly like a final heave that moves the load."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: don't lose heart thinking a job is too hard for you. Keep at it, and your effort will give you the greatness and strength to get it done.",
+        "memorable_closing_line": "Hard jobs shrink when busy hands keep pulling."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm 2.5D macro-nature storybook animation at ant's-eye level: giant glowing grass blades, sun-dappled banyan roots, dew drops like crystal domes.",
+          "color_palette": [
+            "#6B4226 (Banyan Root Brown)",
+            "#F4A300 (Mango Seed Amber)",
+            "#7CB342 (Grass Blade Green)",
+            "#FFE8A3 (Dawn Dew Gold)",
+            "#2E2E3A (Ant Shell Charcoal)"
+          ],
+          "character_design": "Sirumbu: a tiny red ant with big round eyes, one bent antenna, and a leaf-scrap scarf. Karumbu: an old, slow black ant with grey eyebrows and a twig cane. The colony: a hundred bobbing ants with tiny expressive faces. Setting: tunnel mouth among banyan roots in a village yard.",
+          "motion_graphics_and_icons": "Effort meter shaped like a leaf that fills with every tug, rope-like seed fibres, dotted 'pull' arrows multiplying across the screen, golden Olai Chuvadi scroll carried in by a line of ants."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a low, heavy cello thud; 0:03 playful marimba as the ants grumble; 0:11 builds a rhythmic tavil-and-handclap 'pull' groove; 0:24 calm veena and flute for the Kural; 0:43 bright brass-and-marimba finish.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Deep earthy THUD + dust puff"
+            },
+            {
+              "time": "0:05",
+              "cue": "Grumbly ant murmurs + tiny cane taps"
+            },
+            {
+              "time": "0:12",
+              "cue": "Squeaky fibre stretch + 'heave' chant"
+            },
+            {
+              "time": "0:17",
+              "cue": "Gravel crunch as seed slides one step"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft palm-leaf scroll unfurl + bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful ant chorus 'hooray' + chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid font, white fill with deep brown outline, karaoke highlight sweeping from '#F4A300' amber to '#7CB342' green.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Extreme ant's-eye close-up: a massive mango seed slams down in front of the tunnel door, dust rising like clouds.",
+            "graphics_and_overlays": "Bold doodle: 'TOO BIG?!' wobbling over the seed.",
+            "audio_and_sfx": "Heavy thud + low cello note.",
+            "on_screen_caption_en": "A boulder-sized mango seed blocks the ant door! 🥭🐜"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Inside the tunnel the ants freeze; old Karumbu shakes his head and points his cane toward a far-off patch of dirt.",
+            "graphics_and_overlays": "Thought bubble: 'Give up. Dig a new home.'",
+            "audio_and_sfx": "Marimba plinks + grumbling murmurs.",
+            "on_screen_caption_en": "'Too big,' sighed old Karumbu. 'Let's give up.'"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Sirumbu grips one fibre and strains; her friends join one by one until a long, swaying line of ants pulls together.",
+            "graphics_and_overlays": "Counter ticking up: 1 ant... 10 ants... 100 ants!",
+            "audio_and_sfx": "Tavil beat + 'heave-ho' chant.",
+            "on_screen_caption_en": "Tiny Sirumbu pulled... then ten friends, then a hundred!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Sunset: the seed has shifted one leaf-length; light pours through the reopened doorway onto the cheering ants.",
+            "graphics_and_overlays": "Label: 'Effort = Strength'.",
+            "audio_and_sfx": "Warm flute swell.",
+            "on_screen_caption_en": "They didn't grow bigger. Trying made them stronger. 💪"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls across a banyan root; each Tamil seer glows in 4+3 rhythm with a bouncing ant karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide below.",
+            "audio_and_sfx": "Veena with clear Kural recitation.",
+            "on_screen_caption_en": "அருமை உடைத்தென்று அசாவாமை வேண்டும் / பெருமை முயற்சி தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-screen: a tiny ant beside a huge task, then many tugs adding up; an effort arrow grows into a strong arm icon.",
+            "graphics_and_overlays": "Icon flow: 'Too hard? ➔ Keep trying ➔ Strength grows ➔ Done!'",
+            "audio_and_sfx": "Uplifting strings + soft claps.",
+            "on_screen_caption_en": "Don't say 'too hard!' Effort grows the strength to finish."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Sirumbu waves from atop the mango seed as the camera pulls back to the seed thudding down again, ready to loop.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #611 · Chapter 62: Manly Effort'.",
+            "audio_and_sfx": "Bright brass finish + ant cheer.",
+            "on_screen_caption_en": "Hard jobs shrink when busy hands keep pulling. 🐜✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 611,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆலமர வேர், எறும்புப் புற்று, மாங்கொட்டை போன்ற தமிழ்க் கிராமக் காட்சிகளின் வழியாக 'அசாவாமை' (மனம் தளராமை), 'முயற்சி தரும் பெருமை' என்ற கருத்தைக் குழந்தைகளுக்கு எளிமையாக்குகிறது.",
+          "hook_0_to_3s": "டொப்! பாறை அளவு பெரிய மாங்கொட்டை ஒன்று எறும்புப் புற்றின் வாசலில் வந்து விழுந்தது.",
+          "story": "ஆலமர வேருக்கு அடியில் இருந்த எறும்புகள் எல்லாம் அமைதியாகிவிட்டன. 'ரொம்பப் பெருசு, முடியாது. வேற வீடுதான் தோண்டணும்,' என்றது கிழட்டு எறும்பு கருப்பு. ஆனால் குட்டி எறும்பு சிறும்பு, கொட்டையின் ஒரு நாரைப் பிடித்து இழுக்கத் தொடங்கியது. அசையவில்லை. ஒரு தோழியைக் கூப்பிட்டது, பிறகு பத்து, பிறகு நூறு! இழு, ஓய்வு, மீண்டும் இழு. மாலைக்குள் அந்தப் பெரிய கொட்டை ஓர் இலை தூரம் நகர்ந்து வாசல் திறந்தது. எறும்புகள் பெரிதாகவில்லை; அவற்றின் முயற்சிதான் அவற்றுக்கு வலிமை தந்தது.",
+          "kural_recitation": {
+            "tamil_text": "அருமை உடைத்தென்று அசாவாமை வேண்டும்\nபெருமை முயற்சி தரும்.",
+            "native_pronunciation_guide": "அரு-மை · உடைத்-தென்-று · அசா-வா-மை · வேண்-டும் | பெரு-மை · முயற்-சி · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இந்த வேலை நம்மால் முடியாத அளவுக்குக் கடினம் என்று மனம் தளரக் கூடாது. விடாமல் முயன்றால், அதைச் செய்து முடிக்கும் பெருமையையும் வலிமையையும் முயற்சியே நமக்குத் தரும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "இழுக்கும் கைகள் ஓயாவிட்டால், பெரிய வேலையும் சிறியதாகும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "எறும்பு வாசலை அடைத்தது ஒரு பெரிய மாங்கொட்டை! 🥭🐜"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'ரொம்பப் பெருசு, முடியாது,' என்றது கருப்பு."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சிறும்பு இழுத்தது... பிறகு பத்து, பிறகு நூறு எறும்புகள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "முயற்சியே அவற்றுக்கு வலிமை தந்தது! 💪"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அருமை உடைத்தென்று அசாவாமை வேண்டும் / பெருமை முயற்சி தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "'முடியாது' என்று தளராதே; முயற்சி பெருமை தரும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "ஓயாத கைகளுக்குப் பெரிய வேலையும் சிறியதுதான்! 🐜✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 611,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic Tamil-garden image, an ant colony beneath a banyan tree, so children see Valluvar's idea that effort (முயற்சி) itself creates strength (பெருமை), without needing a human hero.",
+          "hook_0_to_3s": "Thud. A mango seed as big as a boulder rolled right over the ant tunnel.",
+          "story": "Inside, the ants of the banyan root went quiet. 'Too big,' muttered old Karumbu. 'We'll have to dig a whole new home.' But tiny Sirumbu was already tugging at one hairy fibre of the seed. Nothing moved. She called a friend, then ten, then a hundred. Pull, rest, pull again. By sunset the giant seed had crept one leaf-length aside, and the tunnel door was open. The ants had not grown bigger. Their trying had made them strong.",
+          "kural_recitation": {
+            "tamil_text": "அருமை உடைத்தென்று அசாவாமை வேண்டும்\nபெருமை முயற்சி தரும்.",
+            "native_pronunciation_guide": "uh-ROO-my oo-DITE-then-droo uh-SAA-vaa-my VAYN-doom / peh-ROO-my moo-YAR-chee thuh-ROOM"
+          },
+          "meaning": "Thiruvalluvar says: don't lose heart thinking a job is too hard for you. Keep at it, and your effort will give you the greatness and strength to get it done.",
+          "closing_line": "Hard jobs shrink when busy hands keep pulling.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A boulder-sized mango seed blocks the ant door! 🥭🐜"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'Too big,' sighed old Karumbu. 'Let's give up.'"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Tiny Sirumbu pulled... then ten friends, then a hundred!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "They didn't grow bigger. Trying made them stronger. 💪"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அருமை உடைத்தென்று அசாவாமை வேண்டும் / பெருமை முயற்சி தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Don't say 'too hard!' Effort grows the strength to finish."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Hard jobs shrink when busy hands keep pulling. 🐜✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 612,
+      "chapter_number": 62,
+      "chapter_name_tamil": "ஆள்வினையுடைமை",
+      "chapter_name_english": "Manly Effort",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Half-Blue Gate Disaster",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Once you start a job, finish it; people stop counting on those who leave their work half-done.",
+      "master_script": {
+        "hook_0_to_3s": "\"Don't lean on that gate — the paint's still wet!\"",
+        "story": "Too late. Arul had painted exactly half the gate blue when the cricket match started, and he dropped the brush mid-stroke. The goat rubbed against the wet half and became a blue goat. The blue goat bumped the milk can. The milk can rolled into the kolam. By evening the street was giggling, and when the festival team needed someone to paint the stage, nobody knocked on Arul's door. Next morning he picked up the brush, finished the gate, and even scrubbed the goat.",
+        "kural_narration": {
+          "tamil_line1": "வினைக்கண் வினைகெடல் ஓம்பல் வினைக்குறை",
+          "tamil_line2": "தீர்ந்தாரின் தீர்ந்தன்று உலகு.",
+          "pronunciation_syllables": "Vi-naik-kan Vi-nai-ke-dal Om-bal Vi-naik-ku-rai | Theern-dhaa-rin Theern-dhan-dru U-la-gu",
+          "iso_15919": "viṉaikkaṇ viṉaikeṭal ōmpal viṉaikkuṟai / tīrntāriṉ tīrntaṉṟu ulaku.",
+          "recitation_cadence_note": "Bouncy, playful tempo (~96 BPM). Tap out the repeated 'வினை' sounds like paint-brush strokes, slow down slightly on 'வினைக்குறை', then make 'தீர்ந்தாரின் தீர்ந்தன்று' echo like a gentle warning before finishing softly on 'உலகு'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns: never give up on a job in the middle. The world leaves behind those who leave their work unfinished, so guard your task until it is complete.",
+        "memorable_closing_line": "A half-done job always finds a goat to tell on you."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bouncy squash-and-stretch 2D cartoon with thick ink outlines, exaggerated physical comedy, and a sunny Tamil village street with whitewashed walls.",
+          "color_palette": [
+            "#1E6FD9 (Wet Paint Blue)",
+            "#FFFFFF (Whitewash White)",
+            "#F2C14E (Afternoon Sun Yellow)",
+            "#E85D75 (Kolam Pink)",
+            "#8D6E63 (Dusty Street Brown)"
+          ],
+          "character_design": "Arul (age 10): lanky, messy fringe, paint-splattered shorts, cricket bat always within reach. The goat: round-bellied, deadpan expression, slowly turning blue. Neighbour Paati with a milk can, and a group of giggling street kids. Setting: narrow lane with a wooden gate, kolam at every doorstep.",
+          "motion_graphics_and_icons": "Domino-chain arrows linking goat ➔ can ➔ kolam, 'SPLAT!' and 'BONK!' comic onomatopoeia bursts, a paint-progress bar stuck at 50%, golden Olai Chuvadi scroll with blue paint-drop karaoke marker."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a comic tuba honk; 0:03 jaunty nadaswaram-and-clarinet street tune; 0:11 slapstick xylophone runs and drum hits on every collision; 0:24 gentle veena for the Kural; 0:43 cheeky whistle-and-brass finish.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Shouted warning + creaky gate"
+            },
+            {
+              "time": "0:06",
+              "cue": "Cricket bat crack + brush clatter"
+            },
+            {
+              "time": "0:12",
+              "cue": "Goat 'meh' + wet squish"
+            },
+            {
+              "time": "0:15",
+              "cue": "Milk can BONK + rolling clang + splash"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + soft bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Goat bleat + cartoon 'ding!'"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Chunky comic-book font with black outline, white fill, and '#1E6FD9' blue paint-drip karaoke highlight on each word.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a half-blue, half-bare wooden gate as a neighbour's hand shoots into frame, warning someone not to lean on it.",
+            "graphics_and_overlays": "Speech bubble: 'WET PAINT!'",
+            "audio_and_sfx": "Tuba honk + gate creak.",
+            "on_screen_caption_en": "'Don't lean on that gate!' 🎨🐐"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flashback: Arul paints with big strokes, hears 'Cricket!', and drops the brush mid-stroke, paint dripping.",
+            "graphics_and_overlays": "Progress bar frozen at 50%.",
+            "audio_and_sfx": "Jaunty street tune + bat crack.",
+            "on_screen_caption_en": "Arul painted half the gate, then ran off to play cricket."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The goat rubs the wet half and turns blue, bumps Paati's milk can, which rolls across a perfect kolam. Total chaos.",
+            "graphics_and_overlays": "Domino arrows + 'SPLAT!' 'BONK!'",
+            "audio_and_sfx": "Xylophone runs + crash cymbals.",
+            "on_screen_caption_en": "Blue goat ➔ spilled milk ➔ smudged kolam! 😂"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Evening: festival organisers walk past Arul's door to a neighbour's house; Arul watches from the window, chin on hands.",
+            "graphics_and_overlays": "Door icon with a tiny 'No knock' sign.",
+            "audio_and_sfx": "Soft, wistful clarinet.",
+            "on_screen_caption_en": "Nobody asked Arul to paint the festival stage..."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls over the gate; each Tamil seer lights up in 4+3 rhythm with a bouncing blue paint-drop.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide.",
+            "audio_and_sfx": "Veena with clear Kural recitation.",
+            "on_screen_caption_en": "வினைக்கண் வினைகெடல் ஓம்பல் வினைக்குறை / தீர்ந்தாரின் தீர்ந்தன்று உலகு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Simple diagram: a half-filled progress bar crumbling vs a full bar glowing, with friends gathering around the finished one.",
+            "graphics_and_overlays": "Icon flow: 'Start ➔ Stop halfway ✗ | Start ➔ Finish ✓'",
+            "audio_and_sfx": "Light strings + tick-tick progress sound.",
+            "on_screen_caption_en": "Finish what you start, or the world stops counting on you."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Arul, freshly finished gate behind him, scrubs a sudsy blue goat who looks unimpressed; the shout of the hook loops back.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #612 · Chapter 62: Manly Effort'.",
+            "audio_and_sfx": "Whistle finish + goat bleat.",
+            "on_screen_caption_en": "A half-done job always finds a goat to tell on you! 🐐💙"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 612,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தெரு, கோலம், பால் கேன், திருவிழா மேடை என்ற தமிழ்க் கிராம வாழ்க்கைச் சூழலில் வேடிக்கையான தொடர் விபத்தின் மூலம் 'வினைக்குறை தீர்ந்தாரின் தீர்ந்தன்று உலகு' என்ற எச்சரிக்கையை நினைவில் நிற்கச் செய்கிறது.",
+          "hook_0_to_3s": "\"அந்தக் கேட்டு மேல சாயாதே — பெயிண்ட் இன்னும் காயலை!\"",
+          "story": "ஆனால் தாமதமாகிவிட்டது. அருள் கேட்டில் சரியாகப் பாதிக்கு மட்டும் நீல பெயிண்ட் அடித்திருந்தான்; கிரிக்கெட் ஆட்டம் தொடங்கியதும் பிரஷ்ஷைப் பாதியில் போட்டுவிட்டு ஓடினான். ஆடு வந்து ஈரப் பாதியில் உரசி நீல ஆடாக மாறியது! நீல ஆடு பால் கேனை முட்டியது. பால் கேன் உருண்டு கோலத்தில் கொட்டியது. மாலைக்குள் தெரு முழுக்கச் சிரிப்பு. திருவிழா மேடைக்கு பெயிண்ட் அடிக்க ஆள் தேடியபோது, யாரும் அருள் வீட்டுக் கதவைத் தட்டவில்லை. மறுநாள் காலை அவன் பிரஷ்ஷை எடுத்து கேட்டை முழுசாக முடித்தான்; ஆட்டையும் தேய்த்துக் குளிப்பாட்டினான்.",
+          "kural_recitation": {
+            "tamil_text": "வினைக்கண் வினைகெடல் ஓம்பல் வினைக்குறை\nதீர்ந்தாரின் தீர்ந்தன்று உலகு.",
+            "native_pronunciation_guide": "வினைக்-கண் · வினை-கெடல் · ஓம்-பல் · வினைக்-குறை | தீர்ந்-தா-ரின் · தீர்ந்-தன்-று · உல-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரு செயலைத் தொடங்கிய பின் பாதியில் கைவிடாமல் கவனமாகக் காக்க வேண்டும். செய்ய வேண்டிய வேலையை முடிக்காமல் விட்டவர்களை இந்த உலகமும் கைவிட்டுவிடும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "பாதியில் விட்ட வேலை, ஊருக்கே ஓர் ஆடு மூலம் செய்தி சொல்லும்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'அந்தக் கேட்டு மேல சாயாதே!' 🎨🐐"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அருள் பாதி கேட்டுக்கு பெயிண்ட் அடித்துவிட்டு கிரிக்கெட்டுக்கு ஓடினான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நீல ஆடு ➔ கொட்டிய பால் ➔ கலைந்த கோலம்! 😂"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "திருவிழா மேடை வேலைக்கு யாரும் அருளைக் கூப்பிடவில்லை..."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வினைக்கண் வினைகெடல் ஓம்பல் வினைக்குறை / தீர்ந்தாரின் தீர்ந்தன்று உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தொடங்கிய வேலையை முடி; பாதியில் விட்டவரை உலகம் விடும்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பாதி வேலை, ஊருக்கே ஆடு மூலம் செய்தி சொல்லும்! 🐐💙"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 612,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "A slapstick village-street chain reaction (goat, milk can, kolam, festival stage) makes Valluvar's warning about abandoned work funny and memorable instead of preachy.",
+          "hook_0_to_3s": "\"Don't lean on that gate — the paint's still wet!\"",
+          "story": "Too late. Arul had painted exactly half the gate blue when the cricket match started, and he dropped the brush mid-stroke. The goat rubbed against the wet half and became a blue goat. The blue goat bumped the milk can. The milk can rolled into the kolam. By evening the street was giggling, and when the festival team needed someone to paint the stage, nobody knocked on Arul's door. Next morning he picked up the brush, finished the gate, and even scrubbed the goat.",
+          "kural_recitation": {
+            "tamil_text": "வினைக்கண் வினைகெடல் ஓம்பல் வினைக்குறை\nதீர்ந்தாரின் தீர்ந்தன்று உலகு.",
+            "native_pronunciation_guide": "vi-NAIK-kun vi-NAI-keh-dull OHM-bull vi-NAIK-koo-rai / THEERN-dhaa-rin THEERN-dhun-droo OO-luh-goo"
+          },
+          "meaning": "Thiruvalluvar warns: never give up on a job in the middle. The world leaves behind those who leave their work unfinished, so guard your task until it is complete.",
+          "closing_line": "A half-done job always finds a goat to tell on you.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'Don't lean on that gate!' 🎨🐐"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Arul painted half the gate, then ran off to play cricket."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Blue goat ➔ spilled milk ➔ smudged kolam! 😂"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Nobody asked Arul to paint the festival stage..."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வினைக்கண் வினைகெடல் ஓம்பல் வினைக்குறை / தீர்ந்தாரின் தீர்ந்தன்று உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Finish what you start, or the world stops counting on you."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "A half-done job always finds a goat to tell on you! 🐐💙"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 613,
+      "chapter_number": 62,
+      "chapter_name_tamil": "ஆள்வினையுடைமை",
+      "chapter_name_english": "Manly Effort",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why the Tailor Sews Before Sunrise",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "The joy of being able to help others belongs to those who work hard; generosity grows out of effort.",
+      "master_script": {
+        "hook_0_to_3s": "Tak-tak-tak-tak. The sewing machine was humming long before the rooster.",
+        "story": "Kumaran, nine, sat on the workshop step with his cocoa, watching his aunt Selvi feed blue cloth under the needle. Every day she stitched shop orders from dawn till dusk. But on the shelf sat a separate pile: small uniforms with no price tags. When the school term began, children from the riverside houses came shyly to the door, and each one left with a crisp new shirt. Kumaran looked at her tired fingers and the bright shirts, and understood. Her early mornings were what made her kindness possible.",
+        "kural_narration": {
+          "tamil_line1": "தாளாண்மை என்னும் தகைமைக்கண் தங்கிற்றே",
+          "tamil_line2": "வேளாண்மை என்னுஞ் செருக்கு.",
+          "pronunciation_syllables": "Thaa-laan-mai En-num Tha-gai-maik-kan Thang-git-rae | Vae-laan-mai En-nunj Se-ruk-ku",
+          "iso_15919": "tāḷāṇmai eṉṉum takaimaikkaṇ taṅkiṟṟē / vēḷāṇmai eṉṉuñ cerukku.",
+          "recitation_cadence_note": "Calm, warm, unhurried tempo (~84 BPM), like a sewing machine humming at dawn. Glide over the soft 'ள' and 'ண' sounds in 'தாளாண்மை', hold a gentle pause after 'தங்கிற்றே', then let 'செருக்கு' close with quiet, proud dignity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says the proud joy of helping everyone lives only with the noble quality called hard work. Those who toil are the ones who have something to give.",
+        "memorable_closing_line": "Busy hands are the ones with something to share."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Soft, painterly 2D slice-of-life animation with gentle dawn light through a shutter, dust motes, fabric textures, and calm, lingering camera moves.",
+          "color_palette": [
+            "#24477A (Indigo Cloth Blue)",
+            "#F6C177 (Dawn Window Glow)",
+            "#C8553D (Terracotta Step Red)",
+            "#EDE6D6 (Cotton Thread Cream)",
+            "#5B8E7D (Shutter Paint Teal)"
+          ],
+          "character_design": "Selvi (aunt, late 30s): hair in a neat bun, reading glasses on a cord, measuring tape around her neck, calm focused face. Kumaran (age 9): sleepy-eyed, oversized T-shirt, steel cocoa tumbler. Riverside children (ages 6–11) in worn clothes. Setting: tiny corner tailoring shop with a pedal sewing machine and wooden shelves.",
+          "motion_graphics_and_icons": "Thread lines that stitch captions onto the screen, a soft sunrise clock in the corner, price-tag icons fading off the free uniforms, golden Olai Chuvadi scroll stitched open by a glowing needle."
+        },
+        "audio_direction": {
+          "bgm": "Begins with the real rhythm of the sewing machine as percussion; 0:03 soft acoustic guitar and tanpura drone; 0:11 gentle strings enter; 0:24 tender veena and flute for the Kural; 0:43 warm, hopeful piano close.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Pedal sewing machine tak-tak rhythm"
+            },
+            {
+              "time": "0:04",
+              "cue": "Steel tumbler clink + distant rooster"
+            },
+            {
+              "time": "0:12",
+              "cue": "Paper tags rustle + shelf creak"
+            },
+            {
+              "time": "0:16",
+              "cue": "Shy footsteps + door bell tinkle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Final stitch snip + soft chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded medium-weight font, cream fill with indigo outline, and a '#F6C177' dawn-gold karaoke highlight that sweeps like running thread.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro shot of a needle racing through indigo cloth while dark-blue pre-dawn light glows behind the shop shutter.",
+            "graphics_and_overlays": "Soft text: 'Before sunrise...'",
+            "audio_and_sfx": "Sewing-machine rhythm + soft pad.",
+            "on_screen_caption_en": "Tak-tak-tak... humming before the rooster! 🧵🌅"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kumaran sips cocoa on the step; time-lapse of Selvi stitching shop orders as the sun crosses the doorway.",
+            "graphics_and_overlays": "Mini clock spinning from 5 AM to 9 PM.",
+            "audio_and_sfx": "Acoustic guitar + tanpura drone.",
+            "on_screen_caption_en": "Aunt Selvi stitched shop orders from dawn till dusk."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Camera drifts to a shelf: a neat pile of small uniforms with no price tags; Kumaran tilts his head.",
+            "graphics_and_overlays": "Price-tag icons fading to hearts.",
+            "audio_and_sfx": "Gentle strings + rustling paper.",
+            "on_screen_caption_en": "A secret pile on the shelf: uniforms with no price tags."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "School-opening morning: shy children receive crisp shirts; Kumaran glances from Selvi's tired fingers to their smiles.",
+            "graphics_and_overlays": "Label: 'Effort ➔ Kindness'.",
+            "audio_and_sfx": "Warm cello swell.",
+            "on_screen_caption_en": "Her hard work made her kindness possible. 💙"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls over the sewing table; each Tamil seer lights in 4+3 rhythm with a gliding needle marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide.",
+            "audio_and_sfx": "Veena with clear Kural recitation.",
+            "on_screen_caption_en": "தாளாண்மை என்னும் தகைமைக்கண் தங்கிற்றே / வேளாண்மை என்னுஞ் செருக்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Visual equation: hours of stitching (clock + thread) flowing into a basket of gifts handed to many hands.",
+            "graphics_and_overlays": "Icon flow: 'Work hard ➔ Have more ➔ Help many'",
+            "audio_and_sfx": "Hopeful strings + light chimes.",
+            "on_screen_caption_en": "The joy of helping others lives with those who work hard."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Kumaran quietly threads a needle beside Selvi as the shop shutter darkens to pre-dawn blue, looping to the opening shot.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #613 · Chapter 62: Manly Effort'.",
+            "audio_and_sfx": "Soft piano close + thread snip.",
+            "on_screen_caption_en": "Busy hands are the ones with something to share. 🤲✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 613,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளி திறக்கும் காலத்தில் தெருமுனைத் தையல் கடை என்ற பழக்கமான தமிழ்நாட்டுக் காட்சியின் மூலம் 'தாளாண்மை' (முயற்சி), 'வேளாண்மை' (பிறர்க்கு உதவுதல்) ஆகிய இரண்டின் தொடர்பை அமைதியாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "டக்-டக்-டக்-டக். சேவல் கூவும் முன்பே தையல் மெஷின் பாடிக்கொண்டிருந்தது.",
+          "story": "ஒன்பது வயசு குமரன் கையில் சூடான கோகோவுடன் கடைப் படியில் உட்கார்ந்து, சித்தி செல்வி நீலத் துணியை ஊசிக்குக் கீழே நகர்த்துவதைப் பார்த்தான். காலை முதல் இரவு வரை அவள் கடை ஆர்டர்களைத் தைப்பாள். ஆனால் அலமாரியில் தனியாக ஒரு குவியல்: விலைச்சீட்டே இல்லாத சின்னச் சின்னச் சீருடைகள். பள்ளி திறந்ததும் ஆற்றங்கரை வீடுகளிலிருந்து குழந்தைகள் தயக்கத்துடன் வாசலுக்கு வந்தார்கள்; ஒவ்வொருவரும் புதுச் சட்டையுடன் திரும்பினார்கள். சித்தியின் களைத்த விரல்களையும் பளபளக்கும் சட்டைகளையும் பார்த்த குமரனுக்குப் புரிந்தது: அவளின் அதிகாலை உழைப்புதான் அவளின் கருணைக்கு வழி செய்தது.",
+          "kural_recitation": {
+            "tamil_text": "தாளாண்மை என்னும் தகைமைக்கண் தங்கிற்றே\nவேளாண்மை என்னுஞ் செருக்கு.",
+            "native_pronunciation_guide": "தா-ளாண்-மை · என்-னும் · தகை-மைக்-கண் · தங்-கிற்-றே | வே-ளாண்-மை · என்-னுஞ் · செருக்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறருக்கு உதவி செய்யும் பெருமிதம், 'முயற்சி' என்னும் உயர்ந்த பண்பில்தான் நிலைத்திருக்கிறது. உழைப்பவர்களிடம்தான் பிறருக்குக் கொடுக்க ஏதாவது இருக்கும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "உழைக்கும் கைகளிடம்தான் பகிர்ந்து கொடுக்க ஏதாவது இருக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டக்-டக்-டக்... சேவலுக்கு முன்பே மெஷின் சத்தம்! 🧵🌅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "சித்தி செல்வி காலை முதல் இரவு வரை தைத்தாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அலமாரியில் விலைச்சீட்டு இல்லாத சீருடைக் குவியல்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அவளின் உழைப்புதான் அவளின் கருணைக்கு வழி! 💙"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தாளாண்மை என்னும் தகைமைக்கண் தங்கிற்றே / வேளாண்மை என்னுஞ் செருக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உதவி செய்யும் பெருமை, உழைப்பவரிடமே தங்கும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "உழைக்கும் கைகளிடமே பகிர ஏதாவது இருக்கும்! 🤲✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 613,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Set in a small neighbourhood tailoring shop at school-reopening time, a familiar Tamil Nadu scene, to show Valluvar's link between தாளாண்மை (effort) and வேளாண்மை (generous help) through quiet observation, not a lecture.",
+          "hook_0_to_3s": "Tak-tak-tak-tak. The sewing machine was humming long before the rooster.",
+          "story": "Kumaran, nine, sat on the workshop step with his cocoa, watching his aunt Selvi feed blue cloth under the needle. Every day she stitched shop orders from dawn till dusk. But on the shelf sat a separate pile: small uniforms with no price tags. When the school term began, children from the riverside houses came shyly to the door, and each one left with a crisp new shirt. Kumaran looked at her tired fingers and the bright shirts, and understood. Her early mornings were what made her kindness possible.",
+          "kural_recitation": {
+            "tamil_text": "தாளாண்மை என்னும் தகைமைக்கண் தங்கிற்றே\nவேளாண்மை என்னுஞ் செருக்கு.",
+            "native_pronunciation_guide": "THAA-laan-my EN-noom thuh-GUY-mike-kun THUNG-git-ray / VAY-laan-my EN-noonj seh-ROOK-koo"
+          },
+          "meaning": "Thiruvalluvar says the proud joy of helping everyone lives only with the noble quality called hard work. Those who toil are the ones who have something to give.",
+          "closing_line": "Busy hands are the ones with something to share.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Tak-tak-tak... humming before the rooster! 🧵🌅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Aunt Selvi stitched shop orders from dawn till dusk."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "A secret pile on the shelf: uniforms with no price tags."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Her hard work made her kindness possible. 💙"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தாளாண்மை என்னும் தகைமைக்கண் தங்கிற்றே / வேளாண்மை என்னுஞ் செருக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "The joy of helping others lives with those who work hard."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Busy hands are the ones with something to share. 🤲✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 614,
+      "chapter_number": 62,
+      "chapter_name_tamil": "ஆள்வினையுடைமை",
+      "chapter_name_english": "Manly Effort",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Sword That Never Swung",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Wanting to be generous isn't enough; without hard work, big promises to help fall apart.",
+      "master_script": {
+        "hook_0_to_3s": "Riddle: I'm shiny and sharp, yet I've never won a single battle.",
+        "story": "\"A sword nobody dares to swing!\" said Meena, eleven, tossing the answer at her brother. Vetri, eight, wasn't listening. \"When our mango tree fruits, I'll give a mango to every kid on the street!\" \"You haven't watered it once,\" Meena said. \"It'll rain.\" \"It hasn't rained in a month.\" \"Then I'll just promise really hard.\" Meena pointed at the drooping leaves. \"That's your sword nobody swings.\" Vetri looked at the tree for a long moment, then went to get the bucket.",
+        "kural_narration": {
+          "tamil_line1": "தாளாண்மை இல்லாதான் வேளாண்மை பேடிகை",
+          "tamil_line2": "வாளாண்மை போலக் கெடும்.",
+          "pronunciation_syllables": "Thaa-laan-mai Il-laa-dhaan Vae-laan-mai Pae-di-gai | Vaa-laan-mai Po-lak Ke-dum",
+          "iso_15919": "tāḷāṇmai illātāṉ vēḷāṇmai pēṭikai / vāḷāṇmai pōlak keṭum.",
+          "recitation_cadence_note": "Light, teasing back-and-forth tempo (~94 BPM), like a friendly argument. Balance the rhyming 'தாளாண்மை · வேளாண்மை · வாளாண்மை' so children hear the word-play, then let 'போலக் கெடும்' fall short and flat, like a promise that fizzles."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says the generosity of someone who will not work is like a sword in the hand of one too afraid to use it in battle. The wish to help may be real, but without effort it comes to nothing.",
+        "memorable_closing_line": "A promise without a bucket is just a dry tree."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright, flat-colour 2D sitcom-style animation with snappy reaction cuts, a sunlit backyard, and an occasional storybook-style 'imagination' panel for the sword image.",
+          "color_palette": [
+            "#FFB627 (Ripe Mango Orange)",
+            "#3A7D44 (Mango Leaf Green)",
+            "#B0BEC5 (Sword Steel Silver)",
+            "#F25F5C (Backyard Wall Coral)",
+            "#4D9DE0 (Water Bucket Blue)"
+          ],
+          "character_design": "Meena (age 11): two braids, sharp eyebrows, folded arms, a book always under one arm. Vetri (age 8): spiky hair, gap-toothed grin, cape made from a towel, big dramatic gestures. Setting: a small backyard with a young, thirsty mango tree, a water tap, and a dented blue bucket.",
+          "motion_graphics_and_icons": "Imagination bubbles showing a cartoon knight trembling behind a giant sword, promise speech-bubbles that wilt like leaves, a water-drop meter, golden Olai Chuvadi scroll with a bouncing mango karaoke marker."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a mysterious riddle 'ting'; 0:03 quirky pizzicato and kanjira for the banter; 0:11 comic stop-start rhythm on each line of argument; 0:24 warm veena and flute for the Kural; 0:43 upbeat ukulele-and-mridangam finish.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Mysterious riddle chime + sword shing"
+            },
+            {
+              "time": "0:05",
+              "cue": "Towel-cape whoosh"
+            },
+            {
+              "time": "0:12",
+              "cue": "Dry leaf crackle"
+            },
+            {
+              "time": "0:18",
+              "cue": "Wilting 'bwoop' sound"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bucket clank + water splash"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Playful rounded font, white fill with dark green outline, and '#FFB627' mango-orange karaoke highlight bouncing word by word.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A gleaming toy sword spins slowly against a black background, a riddle question mark glinting on its blade.",
+            "graphics_and_overlays": "Text: 'RIDDLE TIME!'",
+            "audio_and_sfx": "Riddle chime + soft shing.",
+            "on_screen_caption_en": "Riddle: shiny, sharp, never won a battle. ⚔️🤔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Backyard: Meena answers the riddle; Vetri, in a towel cape, makes a grand speech under the scrawny mango tree.",
+            "graphics_and_overlays": "Speech bubble stuffed with mango emojis.",
+            "audio_and_sfx": "Pizzicato + kanjira taps.",
+            "on_screen_caption_en": "'I'll give EVERY kid a mango!' boasted Vetri."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Quick-cut banter: Meena points at the dry soil, Vetri points at the sky, Meena points at the calendar.",
+            "graphics_and_overlays": "Comic 'ping-pong' arrows between siblings.",
+            "audio_and_sfx": "Stop-start comic rhythm.",
+            "on_screen_caption_en": "'You haven't watered the tree once,' said Meena."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Imagination bubble: a trembling cartoon knight holding a sword he never swings; it dissolves into the wilting mango leaves.",
+            "graphics_and_overlays": "Label: 'Wish ≠ Work'.",
+            "audio_and_sfx": "Slow, deflating trombone note.",
+            "on_screen_caption_en": "Big promises without work are a sword nobody swings."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls over the backyard wall; each Tamil seer glows in 4+3 rhythm with a bouncing mango marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide.",
+            "audio_and_sfx": "Veena with clear Kural recitation.",
+            "on_screen_caption_en": "தாளாண்மை இல்லாதான் வேளாண்மை பேடிகை / வாளாண்மை போலக் கெடும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Two paths: 'Promise only' leads to a dry tree; 'Promise + work' leads to a fruit-laden tree with many kids smiling.",
+            "graphics_and_overlays": "Icon flow: 'Want to help + Work = Help happens!'",
+            "audio_and_sfx": "Light strings + rising marimba.",
+            "on_screen_caption_en": "Generosity without effort fails, like a sword held by a frightened hand."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Vetri staggers in with a full bucket and splashes the roots; the camera tilts up to the sun glinting like the riddle sword.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #614 · Chapter 62: Manly Effort'.",
+            "audio_and_sfx": "Ukulele finish + water splash.",
+            "on_screen_caption_en": "A promise without a bucket is just a dry tree. 🪣🥭"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 614,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "வீட்டுக் கொல்லை மாமரம், அக்கா-தம்பி செல்லச் சண்டை என்ற தமிழ்க் குடும்பச் சூழலில், பரிமேலழகர் விளக்கும் 'படை கண்டு அஞ்சுபவன் கை வாள்' உவமையைக் குழந்தைகளுக்கு ஏற்ற மென்மையான மொழியில் தருகிறது.",
+          "hook_0_to_3s": "விடுகதை: நான் பளபளப்பேன், கூர்மையாக இருப்பேன்; ஆனால் ஒரு போரிலும் வென்றதில்லை.",
+          "story": "\"பயந்தவன் கையில இருக்குற வாள்!\" என்று பதிலைத் தம்பியிடம் வீசினாள் பதினொரு வயசு மீனா. எட்டு வயசு வெற்றி கவனிக்கவே இல்லை. \"நம்ம மாமரம் காய்ச்சதும், தெருவுல இருக்குற எல்லாப் பசங்களுக்கும் ஆளுக்கு ஒரு மாம்பழம் தருவேன்!\" \"நீ ஒரு நாள்கூடத் தண்ணி ஊத்தலையே,\" என்றாள் மீனா. \"மழை பெய்யும்.\" \"ஒரு மாசமா மழையே இல்லை.\" \"அப்போ நான் ரொம்ப உறுதியா வாக்குக் கொடுப்பேன்.\" மீனா வாடிய இலைகளைக் காட்டினாள். \"அதுதான் உன் சுழற்றாத வாள்.\" வெற்றி கொஞ்ச நேரம் மரத்தையே பார்த்தான்; பிறகு வாளியை எடுக்கப் போனான்.",
+          "kural_recitation": {
+            "tamil_text": "தாளாண்மை இல்லாதான் வேளாண்மை பேடிகை\nவாளாண்மை போலக் கெடும்.",
+            "native_pronunciation_guide": "தா-ளாண்-மை · இல்-லா-தான் · வே-ளாண்-மை · பே-டி-கை | வா-ளாண்-மை · போ-லக் · கெடும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "முயற்சி இல்லாதவன் பிறருக்கு உதவுவேன் என்று நினைப்பது, போருக்கு அஞ்சும் ஒருவன் கையில் வாள் வைத்திருப்பது போலப் பயனில்லாமல் போகும். உதவும் எண்ணம் இருந்தாலும் உழைப்பு இல்லையென்றால் அது நிறைவேறாது என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "வாளி தூக்காத வாக்குறுதி, காய்ந்த மரம்தான்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "விடுகதை: பளபளக்கும், கூர்மை, ஆனால் வென்றதே இல்லை! ⚔️🤔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'எல்லாருக்கும் மாம்பழம் தருவேன்!' என்றான் வெற்றி."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "'ஒரு நாள்கூடத் தண்ணி ஊத்தலையே!' என்றாள் மீனா."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உழைப்பில்லாத வாக்குறுதி, சுழற்றாத வாள் போல!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தாளாண்மை இல்லாதான் வேளாண்மை பேடிகை / வாளாண்மை போலக் கெடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "முயற்சி இல்லாதவன் உதவி, அஞ்சுபவன் கை வாள் போலக் கெடும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "வாளி தூக்காத வாக்குறுதி, காய்ந்த மரம்தான்! 🪣🥭"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 614,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Two siblings argue it out among themselves over a backyard mango tree, keeping Valluvar's sword simile (a weapon held by one too afraid to fight) but phrasing it gently for ages 5–12.",
+          "hook_0_to_3s": "Riddle: I'm shiny and sharp, yet I've never won a single battle.",
+          "story": "\"A sword nobody dares to swing!\" said Meena, eleven, tossing the answer at her brother. Vetri, eight, wasn't listening. \"When our mango tree fruits, I'll give a mango to every kid on the street!\" \"You haven't watered it once,\" Meena said. \"It'll rain.\" \"It hasn't rained in a month.\" \"Then I'll just promise really hard.\" Meena pointed at the drooping leaves. \"That's your sword nobody swings.\" Vetri looked at the tree for a long moment, then went to get the bucket.",
+          "kural_recitation": {
+            "tamil_text": "தாளாண்மை இல்லாதான் வேளாண்மை பேடிகை\nவாளாண்மை போலக் கெடும்.",
+            "native_pronunciation_guide": "THAA-laan-my il-LAA-dhaan VAY-laan-my PAY-di-guy / VAA-laan-my POH-luck KEH-doom"
+          },
+          "meaning": "Thiruvalluvar says the generosity of someone who will not work is like a sword in the hand of one too afraid to use it in battle. The wish to help may be real, but without effort it comes to nothing.",
+          "closing_line": "A promise without a bucket is just a dry tree.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Riddle: shiny, sharp, never won a battle. ⚔️🤔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'I'll give EVERY kid a mango!' boasted Vetri."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "'You haven't watered the tree once,' said Meena."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Big promises without work are a sword nobody swings."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தாளாண்மை இல்லாதான் வேளாண்மை பேடிகை / வாளாண்மை போலக் கெடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Generosity without effort fails, like a sword held by a frightened hand."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A promise without a bucket is just a dry tree. 🪣🥭"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 615,
+      "chapter_number": 62,
+      "chapter_name_tamil": "ஆள்வினையுடைமை",
+      "chapter_name_english": "Manly Effort",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Midnight Mender of Thamarai Pond",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Someone who loves useful work more than easy pleasure becomes a pillar who wipes away the troubles of family and friends.",
+      "master_script": {
+        "hook_0_to_3s": "Clink. Clink. Clink. Every night, from the dark edge of Thamarai pond.",
+        "story": "Long ago, the village pond's stone steps had cracked in a flood, and grandmothers slipped fetching water. Then, mysteriously, one step was mended each morning. The villagers whispered about ghosts and helpful spirits. On festival night, while everyone crowded around the swings and sweet stalls, the potter's son Ilango crept out with a lantern. He found his sister Valli, sixteen, fitting a stone into place, mud to her elbows. \"You're missing the festival,\" he whispered. \"The steps matter more,\" she said, and handed him a stone.",
+        "kural_narration": {
+          "tamil_line1": "இன்பம் விழையான் வினைவிழைவான் தன்கேளிர்",
+          "tamil_line2": "துன்பம் துடைத்தூன்றும் தூண்.",
+          "pronunciation_syllables": "In-bam Vi-zhai-yaan Vi-nai-vi-zhai-vaan Than-kae-lir | Thun-bam Thu-dait-thoon-drum Thoon",
+          "iso_15919": "iṉpam viḻaiyāṉ viṉaiviḻaivāṉ taṉkēḷir / tuṉpam tuṭaittūṉṟum tūṇ.",
+          "recitation_cadence_note": "Hushed, mysterious opening tempo (~86 BPM) that grows steady and strong. Contrast soft 'இன்பம் விழையான்' with firm 'வினைவிழைவான்', then build 'துன்பம் துடைத்தூன்றும்' and land on 'தூண்' with one solid, pillar-like beat."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says a person who doesn't chase their own pleasure but loves to get the work done becomes a pillar for their family and friends, wiping away their troubles and holding them up.",
+        "memorable_closing_line": "Be the pillar, and the whole house stands a little steadier."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Moody-to-warm 2D folktale animation with lantern-lit night scenes, deep blue shadows, glowing festival lights in the distance, and textured stone and clay surfaces.",
+          "color_palette": [
+            "#1B2A49 (Midnight Pond Blue)",
+            "#FFB347 (Lantern Flame Orange)",
+            "#9E9E9E (Pond Step Granite)",
+            "#E07A9B (Lotus Pink)",
+            "#C9A227 (Pillar Gold)"
+          ],
+          "character_design": "Valli (age 16): long single braid tied up, rolled-up sleeves, mud-streaked arms, quiet determined face. Ilango (age 10): wide curious eyes, oversized festival shirt, clay oil lamp. Village grandmothers with brass water pots. Setting: an old temple pond with lotus leaves, cracked granite steps, and a carved stone pillar at the entrance.",
+          "motion_graphics_and_icons": "Glowing footprints and sound-wave 'clink' rings across the dark water, a step-counter that fills night by night, festival lights blurred in the background, golden Olai Chuvadi scroll rising like a pillar from the pond."
+        },
+        "audio_direction": {
+          "bgm": "Opens with sparse, echoing stone clinks and a low drone; 0:03 mysterious flute and soft frame drum; 0:11 distant festival nadaswaram fading in and out; 0:24 serene veena for the Kural; 0:43 full, warm strings with a steady pillar-like drum.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Echoing stone clink x3 + frogs"
+            },
+            {
+              "time": "0:06",
+              "cue": "Brass pot slip + splash"
+            },
+            {
+              "time": "0:12",
+              "cue": "Distant festival crowd + swing creak"
+            },
+            {
+              "time": "0:16",
+              "cue": "Footsteps on wet stone + lantern hiss"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Solid stone thunk + temple bell"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Elegant rounded font, cream fill with midnight-blue outline, and '#FFB347' lantern-orange karaoke highlight glowing across each word.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Night: ripples spread across a dark lotus pond as three clinks echo; a faint lantern glow flickers at the far steps.",
+            "graphics_and_overlays": "Sound rings: 'CLINK... CLINK...'",
+            "audio_and_sfx": "Echoing clinks + frog chorus.",
+            "on_screen_caption_en": "Clink... clink... a mystery at Thamarai pond! 🏮"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Day: a grandmother slips on a cracked step, her brass pot clattering; next morning one step is mysteriously whole.",
+            "graphics_and_overlays": "Step-counter: 1 fixed... 2 fixed... 3 fixed!",
+            "audio_and_sfx": "Soft flute + pot clatter.",
+            "on_screen_caption_en": "Cracked steps. Grandmothers slipping. Then, one step fixed each night..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Festival night: swings and sweet stalls glow far away while Ilango slips off with a clay lamp, following the clinks.",
+            "graphics_and_overlays": "Text: 'Who is the midnight mender?'",
+            "audio_and_sfx": "Distant nadaswaram + crowd murmur.",
+            "on_screen_caption_en": "On festival night, Ilango followed the clinks..."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Lantern reveal: Valli fitting a granite stone, mud to her elbows; she hands Ilango a stone without a word.",
+            "graphics_and_overlays": "Label: 'Work > Easy fun'.",
+            "audio_and_sfx": "Lantern hiss + gentle cello.",
+            "on_screen_caption_en": "It was Valli, choosing work over the fun fair."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi rises beside the carved pond pillar; each Tamil seer lights in 4+3 rhythm with a lantern-flame marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide.",
+            "audio_and_sfx": "Veena with clear Kural recitation.",
+            "on_screen_caption_en": "இன்பம் விழையான் வினைவிழைவான் தன்கேளிர் / துன்பம் துடைத்தூன்றும் தூண்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Valli's silhouette morphs into a stone pillar holding up a roof under which family and neighbours stand safe and dry.",
+            "graphics_and_overlays": "Icon flow: 'Love the work ➔ Wipe others' troubles ➔ Become a pillar'",
+            "audio_and_sfx": "Warm strings + steady drum.",
+            "on_screen_caption_en": "Love the work, not just the fun, and you become a pillar for your people."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Dawn: grandmothers walk the mended steps safely; the pond ripples and a single clink echoes, looping to the opening.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #615 · Chapter 62: Manly Effort'.",
+            "audio_and_sfx": "Temple bell + full warm close.",
+            "on_screen_caption_en": "Be the pillar, and the whole house stands steadier. 🏛️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 615,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "கோயில் குளம், கல் படிகள், திருவிழா ராட்டினம், குயவர் குடும்பம் என்ற தமிழ்க் கிராமப் பின்னணியில், பரிமேலழகர் கூறும் 'சுற்றமாகிய பாரத்தைத் தாங்கும் தூண்' என்ற உருவகத்தை மர்மக் கதையாக்குகிறது.",
+          "hook_0_to_3s": "கிளிங். கிளிங். கிளிங். ஒவ்வொரு இரவும் தாமரைக் குளத்தின் இருண்ட கரையிலிருந்து.",
+          "story": "முன்பொரு காலத்தில், வெள்ளத்தில் ஊர்க் குளத்தின் கல் படிகள் உடைந்துவிட்டன; தண்ணீர் எடுக்க வந்த பாட்டிமார்கள் வழுக்கி விழுந்தார்கள். பிறகு ஒரு மர்மம்: ஒவ்வொரு காலையும் ஒரு படி சரியாகியிருந்தது! பேயா, தேவதையா என்று ஊரே கிசுகிசுத்தது. திருவிழா இரவில் எல்லாரும் ராட்டினத்தையும் மிட்டாய்க் கடைகளையும் சுற்றிக்கொண்டிருந்தபோது, குயவரின் மகன் இளங்கோ விளக்குடன் மெதுவாக வெளியே போனான். அங்கே பதினாறு வயது அக்கா வள்ளி, முழங்கை வரை சேற்றுடன் ஒரு கல்லைப் பொருத்திக்கொண்டிருந்தாள். \"திருவிழாவை விட்டுட்டியே,\" என்றான் அவன் மெதுவாக. \"படிகள்தான் முக்கியம்,\" என்று சொல்லி, அவனிடம் ஒரு கல்லை நீட்டினாள்.",
+          "kural_recitation": {
+            "tamil_text": "இன்பம் விழையான் வினைவிழைவான் தன்கேளிர்\nதுன்பம் துடைத்தூன்றும் தூண்.",
+            "native_pronunciation_guide": "இன்-பம் · விழை-யான் · வினை-விழை-வான் · தன்-கே-ளிர் | துன்-பம் · துடைத்-தூன்-றும் · தூண் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தன் இன்பத்தை விரும்பாமல், எடுத்த செயலை முடிப்பதையே விரும்புபவன், தன் சுற்றத்தாரின் துன்பத்தைத் துடைத்து அவர்களைத் தாங்கி நிற்கும் தூண் ஆவான் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நீ தூணாக நின்றால், வீடே இன்னும் உறுதியாக நிற்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கிளிங்... கிளிங்... தாமரைக் குளத்தில் ஒரு மர்மம்! 🏮"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "உடைந்த படிகள்; ஒவ்வொரு இரவும் ஒரு படி சரியானது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "திருவிழா இரவில் இளங்கோ அந்தச் சத்தத்தைத் தொடர்ந்தான்..."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அது வள்ளி! கொண்டாட்டத்தை விட வேலையைத் தேர்ந்தாள்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்பம் விழையான் வினைவிழைவான் தன்கேளிர் / துன்பம் துடைத்தூன்றும் தூண்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "இன்பத்தை விட வினையை விரும்புபவன், சுற்றத்தின் தூண்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நீ தூணாக நின்றால், வீடே உறுதியாக நிற்கும்! 🏛️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 615,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "A gentle village folktale mystery around a temple pond (குளம்) and festival night, so the image of the supporting pillar (தூண்) feels rooted in Tamil village life and kinship.",
+          "hook_0_to_3s": "Clink. Clink. Clink. Every night, from the dark edge of Thamarai pond.",
+          "story": "Long ago, the village pond's stone steps had cracked in a flood, and grandmothers slipped fetching water. Then, mysteriously, one step was mended each morning. The villagers whispered about ghosts and helpful spirits. On festival night, while everyone crowded around the swings and sweet stalls, the potter's son Ilango crept out with a lantern. He found his sister Valli, sixteen, fitting a stone into place, mud to her elbows. \"You're missing the festival,\" he whispered. \"The steps matter more,\" she said, and handed him a stone.",
+          "kural_recitation": {
+            "tamil_text": "இன்பம் விழையான் வினைவிழைவான் தன்கேளிர்\nதுன்பம் துடைத்தூன்றும் தூண்.",
+            "native_pronunciation_guide": "IN-bum vi-ZHAI-yaan vi-NAI-vi-zhai-vaan THUN-kay-lir / THOON-bum thoo-DITE-thoon-droom THOON"
+          },
+          "meaning": "Thiruvalluvar says a person who doesn't chase their own pleasure but loves to get the work done becomes a pillar for their family and friends, wiping away their troubles and holding them up.",
+          "closing_line": "Be the pillar, and the whole house stands a little steadier.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Clink... clink... a mystery at Thamarai pond! 🏮"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Cracked steps. Grandmothers slipping. Then, one step fixed each night..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "On festival night, Ilango followed the clinks..."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "It was Valli, choosing work over the fun fair."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்பம் விழையான் வினைவிழைவான் தன்கேளிர் / துன்பம் துடைத்தூன்றும் தூண்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Love the work, not just the fun, and you become a pillar for your people."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Be the pillar, and the whole house stands steadier. 🏛️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 616,
+      "chapter_number": 62,
+      "chapter_name_tamil": "ஆள்வினையுடைமை",
+      "chapter_name_english": "Manly Effort",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Weaver Bird Who Tied 400 Knots",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Steady effort makes good fortune grow strand by strand, while laziness quietly lets want and emptiness creep in.",
+      "master_script": {
+        "hook_0_to_3s": "I'm a weaver bird, and today my beak tied four hundred knots.",
+        "story": "Two weaver birds lived in a neem tree by the river. Chinnu flew back and forth from dawn to dusk, carrying blades of grass and weaving them, one strand at a time. Mannu lounged on a branch in the sun, chirping, 'Tomorrow is a fine day for building.' Then one night the monsoon wind came howling. Chinnu's nest swung like a cradle, warm and dry inside. Mannu huddled on a bare twig, feathers dripping. In the morning, Chinnu dropped a fresh bundle of grass beside him. 'Come on. Let's weave one for you too.'",
+        "kural_narration": {
+          "tamil_line1": "முயற்சி திருவினை ஆக்கும் முயற்றின்மை",
+          "tamil_line2": "இன்மை புகுத்தி விடும்.",
+          "pronunciation_syllables": "Mu-yar-chi Thi-ru-vi-nai Aak-kum Mu-yat-rin-mai | In-mai Pu-gut-thi Vi-dum",
+          "iso_15919": "muyaṟci tiruviṉai ākkum muyaṟṟiṉmai / iṉmai pukutti viṭum.",
+          "recitation_cadence_note": "Bright, bouncy weaving rhythm (~96 BPM). Tap each of the first four seers like a beak tying a knot ('Muyarchi · thiruvinai · aakkum · muyatrinmai'), breathe after 'muyatrinmai', then let 'Inmai pugutthi vidum' drop softer and slower to feel the emptiness laziness brings."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says steady effort (muyarchi) makes good fortune grow, just like a nest that gets stronger with every strand. But laziness, putting work off again and again, quietly brings emptiness and want. Effort fills; idleness empties.",
+        "memorable_closing_line": "Busy beaks build warm homes; idle beaks get wet feathers."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Hand-painted 2.5D nature-documentary storybook look: soft watercolor river backdrops, crisp textured feathers, and dramatic monsoon lighting contrasting with the cozy glow inside a woven nest.",
+          "color_palette": [
+            "#C9A227 (Dry Grass Gold)",
+            "#4F7942 (Neem Leaf Green)",
+            "#2E4A62 (Monsoon Night Blue)",
+            "#E8D5A9 (Woven Nest Straw)",
+            "#F28C28 (Weaver Breast Orange)"
+          ],
+          "character_design": "Chinnu: small, energetic male weaver bird with a bright yellow crown, tiny bead-black eyes, and grass strands always poking from its beak. Mannu: rounder, sleepier weaver with drooping eyelids and fluffed feathers, fond of sunbathing. Setting: a tall neem tree leaning over a slow brown river, hanging nests swaying like lanterns.",
+          "motion_graphics_and_icons": "Knot-counter ticker (1, 2, ... 400!) bursting near Chinnu's beak, grass strands that animate into woven patterns, swirling wind-lines and raindrop streaks, golden palm-leaf scroll stitched together with glowing grass thread."
+        },
+        "audio_direction": {
+          "bgm": "Light plucked nadaswaram-style melody over woodblock taps (100 BPM) for the busy weaving; slows to a lazy hammock-swing ukulele for Mannu; storm drums and rushing strings at 0:11; calm veena and flute for the scroll at 0:24; warm hopeful finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rapid beak-tapping knot sounds + tiny 'ding' counter"
+            },
+            {
+              "time": "0:05",
+              "cue": "Lazy yawn chirp + soft river ripples"
+            },
+            {
+              "time": "0:11",
+              "cue": "Howling monsoon wind + rain burst"
+            },
+            {
+              "time": "0:16",
+              "cue": "Creaking branch + shivering feather shake"
+            },
+            {
+              "time": "0:24",
+              "cue": "Grass-thread whoosh + golden scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Fresh morning birdsong + soft rustle of grass bundle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font, white fill with deep river-blue outline, and '#C9A227' grass-gold karaoke syllable highlight that 'weaves' across each word.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Extreme close-up: Chinnu the weaver bird looks straight at the camera, a grass blade in its beak, as a tiny counter beside it flips to 400.",
+            "graphics_and_overlays": "Pop-up counter '400 KNOTS!' with a sparkle.",
+            "audio_and_sfx": "Quick beak taps + playful pluck flourish.",
+            "on_screen_caption_en": "A weaver bird who tied 400 knots today! 🐦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Split view on the neem tree: Chinnu darts to and from the riverbank weaving strand after strand, while Mannu sprawls on a sunny branch, eyes half closed.",
+            "graphics_and_overlays": "Thought bubble over Mannu: 'Tomorrow!' with a lazy 'zzz'.",
+            "audio_and_sfx": "Busy woodblock rhythm vs. sleepy ukulele + yawn chirp.",
+            "on_screen_caption_en": "Chinnu weaves all day... Mannu says 'tomorrow'."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Night falls; the monsoon wind lashes the tree. Chinnu's finished nest swings safely while Mannu clings to a bare twig, soaked.",
+            "graphics_and_overlays": "Swirling wind-lines and slanting rain streaks; warm glow from inside the nest.",
+            "audio_and_sfx": "Howling wind + rain burst + creaking branch.",
+            "on_screen_caption_en": "The storm came. One nest held strong."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Dawn: Chinnu lands beside the dripping Mannu and drops a fresh bundle of grass. The two birds look at each other; Mannu picks up a strand.",
+            "graphics_and_overlays": "Grass strands rise and twist into the golden scroll's thread.",
+            "audio_and_sfx": "Gentle birdsong + rising flute.",
+            "on_screen_caption_en": "Effort built a home. Idleness left a wet twig."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls between two hanging nests, stitched with glowing grass thread. Each seer lights up in 4+3 rhythm as a tiny woven-knot marker hops along.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + knot-shaped karaoke highlight + phonetic guide below.",
+            "audio_and_sfx": "Veena and bamboo flute under clear Kural recitation.",
+            "on_screen_caption_en": "முயற்சி திருவினை ஆக்கும் முயற்றின்மை / இன்மை புகுத்தி விடும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Visual equation: a single grass strand multiplies into a full sturdy nest glowing gold, while a dozing branch slowly fades into gray emptiness.",
+            "graphics_and_overlays": "Icon flow: 'Effort ➔ Growing Fortune' vs. 'Idleness ➔ Emptiness'.",
+            "audio_and_sfx": "Uplifting strings + soft chime for each strand.",
+            "on_screen_caption_en": "Effort grows fortune; idleness brings emptiness."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Mannu and Chinnu weave side by side; the new nest swings next to the old one as the sun rises, then a beak tap loops back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #616 · Chapter 62: Manly Effort'.",
+            "audio_and_sfx": "Warm hopeful finale + double beak tap.",
+            "on_screen_caption_en": "Busy beaks build warm homes! 🪺"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 616,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தமிழ்நாட்டு ஆற்றங்கரை வேப்பமரங்களில் தொங்கும் தூக்கணாங்குருவிக் கூடுகள், 'நாளைக்குப் பார்க்கலாம்' என்ற பழக்கமான சோம்பல் பேச்சு, மழைக்காலக் காற்று ஆகியவற்றைக் கொண்டு முயற்சி/முயற்றின்மை வேறுபாட்டைக் குழந்தைகளுக்கு நேரடியாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "நான் ஒரு தூக்கணாங்குருவி. இன்னிக்கு மட்டும் என் அலகு நானூறு முடிச்சு போட்டிருக்கு!",
+          "story": "ஆற்றங்கரை வேப்பமரத்தில் இரண்டு தூக்கணாங்குருவிகள் வாழ்ந்தன. சின்னு விடியற்காலை முதல் அந்தி வரை புல் நார்களைக் கொண்டு வந்து, ஒவ்வொரு இழையாகப் பின்னிக்கொண்டே இருந்தது. மன்னுவோ வெயிலில் கிளையில் சாய்ந்து, 'நாளைக்குக் கட்டினால் போதும்' என்று கீச்சிட்டது. ஒரு நாள் இரவு மழைக்காற்று ஊஊ என்று வீசியது! சின்னுவின் கூடு தொட்டில் போல ஆடியது; உள்ளே சூடாக, உலர்ந்து இருந்தது. மன்னு வெறும் குச்சியில் நனைந்த இறகுகளோடு நடுங்கியது. காலையில் சின்னு ஒரு கொத்துப் புல்லை அதன் பக்கத்தில் வைத்தது: 'வா, உனக்கும் ஒரு கூடு பின்னலாம்.'",
+          "kural_recitation": {
+            "tamil_text": "முயற்சி திருவினை ஆக்கும் முயற்றின்மை\nஇன்மை புகுத்தி விடும்.",
+            "native_pronunciation_guide": "முய-ற்-சி · திரு-வினை · ஆக்-கும் · முயற்-றின்-மை | இன்-மை · புகுத்-தி · விடும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "முயற்சி ஒருவருக்குச் செல்வத்தைப் பெருகச் செய்யும் என்கிறார் திருவள்ளுவர்; ஒவ்வொரு இழையாலும் வலுவாகும் கூடு போல! ஆனால் 'நாளைக்குப் பார்க்கலாம்' என்று முயலாமல் இருப்பது, மெல்ல மெல்ல வறுமையைக் கொண்டு வந்து சேர்த்துவிடும்.",
+          "closing_line": "உழைக்கும் அலகு கூடு கட்டும்; சோம்பும் அலகு மழையில் நனையும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "இன்னிக்கு 400 முடிச்சு போட்ட குருவி! 🐦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "சின்னு நாளெல்லாம் பின்னுது... மன்னு 'நாளைக்கு' என்கிறது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "புயல் வந்தது. ஒரு கூடு உறுதியாக நின்றது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "முயற்சி வீடு கட்டியது. சோம்பல் நனைந்த குச்சியை விட்டது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "முயற்சி திருவினை ஆக்கும் முயற்றின்மை / இன்மை புகுத்தி விடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "முயற்சி செல்வம் தரும்; முயலாமை வறுமை தரும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உழைக்கும் அலகு கூடு கட்டும்! 🪺"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 616,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the weaver bird (thookanaanguruvi), famous across Tamil Nadu for its hanging grass nests, as a gentle animal fable so children see effort and idleness side by side without any human lecture.",
+          "hook_0_to_3s": "I'm a weaver bird, and today my beak tied four hundred knots.",
+          "story": "Two weaver birds lived in a neem tree by the river. Chinnu flew back and forth from dawn to dusk, carrying blades of grass and weaving them, one strand at a time. Mannu lounged on a branch in the sun, chirping, 'Tomorrow is a fine day for building.' Then one night the monsoon wind came howling. Chinnu's nest swung like a cradle, warm and dry inside. Mannu huddled on a bare twig, feathers dripping. In the morning, Chinnu dropped a fresh bundle of grass beside him. 'Come on. Let's weave one for you too.'",
+          "kural_recitation": {
+            "tamil_text": "முயற்சி திருவினை ஆக்கும் முயற்றின்மை\nஇன்மை புகுத்தி விடும்.",
+            "native_pronunciation_guide": "moo-YAR-chee thi-roo-VI-nai AAK-koom moo-YAT-rin-mai / IN-mai poo-GOOT-thee vi-DOOM"
+          },
+          "meaning": "Thiruvalluvar says steady effort (muyarchi) makes good fortune grow, just like a nest that gets stronger with every strand. But laziness, putting work off again and again, quietly lets emptiness and want creep in. Effort fills; idleness empties.",
+          "closing_line": "Busy beaks build warm homes; idle beaks get wet feathers.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A weaver bird who tied 400 knots today! 🐦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Chinnu weaves all day... Mannu says 'tomorrow'."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The storm came. One nest held strong."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Effort built a home. Idleness left a wet twig."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "முயற்சி திருவினை ஆக்கும் முயற்றின்மை / இன்மை புகுத்தி விடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Effort grows fortune; idleness brings emptiness."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Busy beaks build warm homes! 🪺"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 617,
+      "chapter_number": 62,
+      "chapter_name_tamil": "ஆள்வினையுடைமை",
+      "chapter_name_english": "Manly Effort",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Lotus Lady Who Looked for a Busy Door",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Misfortune settles in laziness, but good fortune, the lotus-seated Thirumagal, makes her home in the hands of those who work without sloth.",
+      "master_script": {
+        "hook_0_to_3s": "Good luck has a home address, and it isn't under a blanket.",
+        "story": "Long ago, storytellers in a village near Thanjavur spoke of two travelers who walked from house to house each dusk. One was Thirumagal, the Lotus Lady of good fortune, carrying a little lamp. The other was a gloomy gray guest the old tales call Mugadi, Misfortune. At the first house, a man snored past noon while his cow mooed for water. The gray guest yawned and settled right onto his sleeping mat. At the next house, a potter hummed as her wheel spun, clay up to her elbows. The Lotus Lady nodded, set her lamp on the potter's windowsill, and stayed.",
+        "kural_narration": {
+          "tamil_line1": "மடியுளாள் மாமுகடி என்ப மடியிலான்",
+          "tamil_line2": "தாளுளாள் தாமரையி னாள்.",
+          "pronunciation_syllables": "Ma-di-yu-laal Maa-mu-ga-di En-ba Ma-di-yi-laan | Thaa-lu-laal Thaa-ma-rai-yi Naal",
+          "iso_15919": "maṭiyuḷāḷ māmukaṭi eṉpa maṭiyilāṉ / tāḷuḷāḷ tāmaraiyi ṉāḷ.",
+          "recitation_cadence_note": "Storyteller's lilting folk cadence (~84 BPM). Let 'Madiyulaal maamugadi' sound heavy and drowsy, lift the voice brightly at 'madiyilaan', and bloom the second line ('Thaalulaal thaamaraiyi naal') like a lotus opening, ending on a gentle sustained 'naal'."
+        },
+        "kid_friendly_meaning": "The wise say that Misfortune makes her home in laziness, while Thirumagal, the lotus-seated goddess of prosperity, lives in the hard-working hands of someone who never gives in to sloth. Good things settle where effort lives.",
+        "memorable_closing_line": "Fortune follows footsteps, not snores."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Tanjore-painting-inspired 2D folk animation: gold-leaf borders, flat jewel-toned figures, and lamp-lit dusk village streets, with gentle parallax depth.",
+          "color_palette": [
+            "#D4AF37 (Tanjore Gold Leaf)",
+            "#E75480 (Lotus Petal Pink)",
+            "#7A7A7A (Gloomy Guest Gray)",
+            "#A0522D (Potter's Clay Brown)",
+            "#1B3A5C (Dusk Indigo)"
+          ],
+          "character_design": "Thirumagal: graceful lotus-pink figure with a gold-bordered sari, a small brass lamp, and a lotus behind her ear, drawn with kind almond eyes. Mugadi: a soft, round, gray cloud-like figure with heavy-lidded eyes and a perpetual yawn, comic rather than scary. Snoring villager with a blanket over his head; a cheerful potter woman with a spinning wheel and clay-streaked arms.",
+          "motion_graphics_and_icons": "Lamp-glow trails following Thirumagal's footsteps, drifting gray yawn-clouds around the snorer, clay pot rising on the wheel in time-lapse, lotus petals unfolding into the golden palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Village kathai-solli frame with soft mridangam and harmonium (88 BPM); a droopy bassoon motif for the snoring house; a bright veena and humming melody for the potter; serene flute for the scroll; glowing temple-bell finale.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Gentle temple bell + rustle of a blanket"
+            },
+            {
+              "time": "0:07",
+              "cue": "Loud comical snore + cow moo"
+            },
+            {
+              "time": "0:12",
+              "cue": "Spinning potter's wheel whirr + humming"
+            },
+            {
+              "time": "0:20",
+              "cue": "Brass lamp clink on windowsill"
+            },
+            {
+              "time": "0:24",
+              "cue": "Lotus bloom shimmer + golden scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft clay pot tap + warm bell chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold font with gold-leaf outline and indigo shadow, '#E75480' lotus-pink karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A folded gold-bordered map shows a village; a lamp-shaped pin drops onto one house while a lumpy blanket on another house snores.",
+            "graphics_and_overlays": "Doodle label 'Good Luck's Address?' with an arrow skipping the blanket.",
+            "audio_and_sfx": "Temple bell + comic snore.",
+            "on_screen_caption_en": "Good luck has a home address! 🏡✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Dusk: the Lotus Lady with her lamp and the gray yawning guest walk down a village lane, peeking into houses.",
+            "graphics_and_overlays": "Name tags float: 'Thirumagal (Good Fortune)' and 'Mugadi (Misfortune)'.",
+            "audio_and_sfx": "Soft mridangam walk-beat + crickets.",
+            "on_screen_caption_en": "Two travelers visited every house at dusk..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "At the first house a man snores at noon as his cow moos; the gray guest yawns and plops onto his mat. Next door, a potter's wheel spins and a pot rises in her clay-covered hands.",
+            "graphics_and_overlays": "Gray yawn-clouds on the left; warm golden sparkles on the right.",
+            "audio_and_sfx": "Snore + moo, then wheel whirr + humming.",
+            "on_screen_caption_en": "Misfortune sat with the snorer. The potter kept working."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The Lotus Lady nods and places her brass lamp on the potter's windowsill; its glow spreads across the finished pots.",
+            "graphics_and_overlays": "Lamp light morphing into lotus petals that drift up toward the scroll.",
+            "audio_and_sfx": "Lamp clink + rising flute.",
+            "on_screen_caption_en": "Good fortune chose the busy hands. 🪔"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls from an opening lotus framed in Tanjore gold leaf; each seer glows in 4+3 rhythm with a tiny lamp-flame karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + lamp-flame highlight + phonetic guide below.",
+            "audio_and_sfx": "Veena and flute under clear Kural recitation.",
+            "on_screen_caption_en": "மடியுளாள் மாமுகடி என்ப மடியிலான் / தாளுளாள் தாமரையி னாள்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Two side-by-side panels: a dusty, gray, silent house beside a bright courtyard full of pots, flowers, and laughing neighbors.",
+            "graphics_and_overlays": "Icon flow: 'Sloth ➔ Misfortune' vs. 'Effort ➔ Lotus Lady's Lamp'.",
+            "audio_and_sfx": "Gentle strings + bell chimes.",
+            "on_screen_caption_en": "Misfortune lives in laziness; good fortune lives in effort."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The snorer's blanket finally flips off; he stretches and grabs a water pot for his cow, and a faint lamp glow appears at his door before looping back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #617 · Chapter 62: Manly Effort'.",
+            "audio_and_sfx": "Warm temple-bell finale.",
+            "on_screen_caption_en": "Fortune follows footsteps, not snores! 👣"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 617,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தஞ்சாவூர்க் கிராமக் கதைசொல்லல் மரபு, குயவர் சக்கரம், திண்ணை விளக்கு, திருமகள்/மூதேவி என்ற பாரம்பரியக் குறியீடுகள் ஆகியவற்றைக் குழந்தைகளுக்கு அச்சமில்லாத மென்மையான நாட்டுப்புறக் கதையாக மாற்றுகிறது.",
+          "hook_0_to_3s": "அதிர்ஷ்டத்துக்கும் ஒரு வீட்டு முகவரி உண்டு; அது போர்வைக்கு அடியில் இல்லை!",
+          "story": "முன்னொரு காலத்தில், தஞ்சாவூர் அருகே ஒரு கிராமத்துக் கதைசொல்லிகள் ஒரு கதை சொல்வார்கள். ஒவ்வொரு அந்தியிலும் இரண்டு பயணிகள் வீடு வீடாக நடப்பார்களாம். ஒருத்தி கையில் சிறு விளக்கேந்திய தாமரைச் செல்வி, திருமகள். இன்னொருத்தி சாம்பல் நிறச் சோக விருந்தாளி, மூதேவி. முதல் வீட்டில் ஒருவன் மதியம் வரை குறட்டை விட்டுத் தூங்கினான்; அவன் பசு தண்ணீருக்காகக் கத்தியது. சாம்பல் விருந்தாளி கொட்டாவி விட்டு அவன் பாயிலேயே உட்கார்ந்துவிட்டாள். அடுத்த வீட்டில் ஒரு குயவர் பெண் பாட்டு முணுமுணுத்தபடி சக்கரத்தைச் சுழற்றினாள்; முழங்கை வரை களிமண். திருமகள் தலையசைத்து, தன் விளக்கை அவள் சன்னலில் வைத்து, அங்கேயே தங்கிவிட்டாள்.",
+          "kural_recitation": {
+            "tamil_text": "மடியுளாள் மாமுகடி என்ப மடியிலான்\nதாளுளாள் தாமரையி னாள்.",
+            "native_pronunciation_guide": "மடி-யு-ளாள் · மா-முக-டி · என்-ப · மடி-யி-லான் | தா-ளு-ளாள் · தா-மரை-யி · னாள் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "சோம்பலில் மூதேவி வாழ்கிறாள்; சோம்பல் இல்லாதவரின் முயற்சியில் தாமரையில் அமர்ந்த திருமகள் வாழ்கிறாள் என்று அறிந்தோர் சொல்வார்கள் என்கிறார் திருவள்ளுவர். அதாவது, உழைப்பு இருக்கும் இடத்தில்தான் நல்லவை தங்கும்!",
+          "closing_line": "அதிர்ஷ்டம் குறட்டைச் சத்தத்தைப் பின்தொடராது; உழைக்கும் காலடிகளைத்தான் பின்தொடரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அதிர்ஷ்டத்துக்கும் ஒரு வீட்டு முகவரி உண்டு! 🏡✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அந்தியில் இரண்டு பயணிகள் வீடு வீடாக வந்தனர்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தூங்குபவனிடம் மூதேவி உட்கார்ந்தாள். குயவர் பெண் உழைத்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "திருமகள் உழைக்கும் கைகளைத் தேர்ந்தெடுத்தாள். 🪔"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மடியுளாள் மாமுகடி என்ப மடியிலான் / தாளுளாள் தாமரையி னாள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சோம்பலில் மூதேவி; முயற்சியில் திருமகள்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "அதிர்ஷ்டம் உழைக்கும் காலடிகளைப் பின்தொடரும்! 👣"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 617,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Retells the classical images of Mugadi (Misfortune) and Thirumagal (the lotus goddess of prosperity) as a gentle Tamil village folktale with a potter's wheel and a thirsty cow, keeping the gods symbolic and kid-safe.",
+          "hook_0_to_3s": "Good luck has a home address, and it isn't under a blanket.",
+          "story": "Long ago, storytellers in a village near Thanjavur spoke of two travelers who walked from house to house each dusk. One was Thirumagal, the Lotus Lady of good fortune, carrying a little lamp. The other was a gloomy gray guest the old tales call Mugadi, Misfortune. At the first house, a man snored past noon while his cow mooed for water. The gray guest yawned and settled right onto his sleeping mat. At the next house, a potter hummed as her wheel spun, clay up to her elbows. The Lotus Lady nodded, set her lamp on the potter's windowsill, and stayed.",
+          "kural_recitation": {
+            "tamil_text": "மடியுளாள் மாமுகடி என்ப மடியிலான்\nதாளுளாள் தாமரையி னாள்.",
+            "native_pronunciation_guide": "MA-di-yoo-LAAL MAA-moo-ga-di EN-ba MA-di-yi-LAAN / THAA-loo-LAAL THAA-ma-rai-yi NAAL"
+          },
+          "meaning": "Wise people say that Misfortune makes her home in laziness, while Thirumagal, the lotus-seated goddess of prosperity, lives in the busy hands of someone who never gives in to sloth. In other words, good things settle where effort lives.",
+          "closing_line": "Fortune follows footsteps, not snores.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Good luck has a home address! 🏡✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Two travelers visited every house at dusk..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Misfortune sat with the snorer. The potter kept working."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Good fortune chose the busy hands. 🪔"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மடியுளாள் மாமுகடி என்ப மடியிலான் / தாளுளாள் தாமரையி னாள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Misfortune lives in laziness; good fortune lives in effort."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Fortune follows footsteps, not snores! 👣"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 618,
+      "chapter_number": 62,
+      "chapter_name_tamil": "ஆள்வினையுடைமை",
+      "chapter_name_english": "Manly Effort",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Volcano That Only Burped Once",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Bad luck is never shameful; the real shame is knowing what needs to be done and still not making the effort.",
+      "master_script": {
+        "hook_0_to_3s": "\"Roll up that poster. Nobody's seeing our volcano now!\"",
+        "story": "At the school science fair, Malar, ten, ducked behind the table. Their baking-soda volcano had let out one sad burp, because the shop had run out of vinegar that morning. Her twin, Kavin, shook his head. 'The shop running out isn't our fault, Malar. That's just bad luck.' 'It still looks embarrassing,' she muttered. 'You know what would be embarrassing? Knowing what to do and not doing it.' They flipped open their notebook: any sour acid works. Malar sprinted to the canteen for lemons. Five squeezes later, FWOOSH! Pink foam poured down the cardboard mountain, and the judges leaned in.",
+        "kural_narration": {
+          "tamil_line1": "பொறியின்மை யார்க்கும் பழியன்று அறிவறிந்து",
+          "tamil_line2": "ஆள்வினை இன்மை பழி.",
+          "pronunciation_syllables": "Po-ri-yin-mai Yaark-kum Pa-zhi-yan-dru A-ri-va-rin-dhu | Aal-vi-nai In-mai Pa-zhi",
+          "iso_15919": "poṟiyiṉmai yārkkum paḻiyaṉṟu aṟivaṟintu / āḷviṉai iṉmai paḻi.",
+          "recitation_cadence_note": "Clear, reassuring, conversational tempo (~92 BPM). Say the first three seers ('Poriyinmai · yaarkkum · pazhiyandru') gently and kindly, pause after 'arivarindhu' as if thinking, then deliver 'Aalvinai inmai pazhi' firmly, with a crisp stop on the final 'pazhi'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says having bad luck is never a shame for anyone. What IS shameful is knowing what needs to be learned and done, and still not putting in the effort. Luck is not in our hands; trying always is.",
+        "memorable_closing_line": "Bad luck is no blame. Not trying is."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright 3D school-day animation with chunky cardboard textures, poster-paint colors, and fizzy particle effects, framed like a lively vlog.",
+          "color_palette": [
+            "#FF6F61 (Volcano Coral)",
+            "#FFC93C (Lemon Squeeze Yellow)",
+            "#3D5A80 (Notebook Navy)",
+            "#F7A8C4 (Pink Foam)",
+            "#98C1D9 (Classroom Sky Blue)"
+          ],
+          "character_design": "Malar (10): long braid with a pencil tucked behind her ear, safety goggles pushed up on her forehead, quick to feel embarrassed but quicker to run. Kavin (10): her twin, round glasses, rolled-up sleeves, calm and logical, carrying a doodle-filled notebook. Setting: a busy school hall with rows of project tables and paper banners.",
+          "motion_graphics_and_icons": "Sad single 'burp' bubble with a tiny raincloud above it, notebook pages that flip and highlight 'any sour acid works!', lemon icons dropping in, an explosive pink foam burst, scroll edges drawn like notebook margins."
+        },
+        "audio_direction": {
+          "bgm": "Quirky bassoon-and-marimba school groove (108 BPM); deflated trombone 'wah-wah' for the fizzle; thoughtful piano when Kavin speaks; racing pizzicato for the lemon dash; calm veena for the scroll; triumphant brass-and-claps finale.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Poster crinkle + hurried whisper"
+            },
+            {
+              "time": "0:04",
+              "cue": "Tiny pathetic 'blorp' bubble + trombone wah-wah"
+            },
+            {
+              "time": "0:12",
+              "cue": "Notebook page flip + pencil tap"
+            },
+            {
+              "time": "0:16",
+              "cue": "Running sneakers squeak + lemon squeeze squirts"
+            },
+            {
+              "time": "0:24",
+              "cue": "Paper-to-palm-leaf rustle + scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Big FWOOSH foam burst + applause"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded marker-style font with navy outline, white fill, and '#FFC93C' lemon-yellow karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Malar yanks a 'Volcano!' poster off the table and starts rolling it up, whispering urgently at the camera.",
+            "graphics_and_overlays": "Speech bubble: 'Nobody's seeing this!' with a sweat-drop icon.",
+            "audio_and_sfx": "Poster crinkle + hurried whisper sting.",
+            "on_screen_caption_en": "\"Nobody's seeing our volcano now!\" 🌋"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Close-up of the cardboard volcano: one small bubble pops at the top. A flashback shows a shop sign: 'Vinegar: Sold Out'.",
+            "graphics_and_overlays": "Mini raincloud over the volcano + 'Sold Out' stamp.",
+            "audio_and_sfx": "Blorp bubble + trombone wah-wah.",
+            "on_screen_caption_en": "One sad burp... the shop had no vinegar."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin crouches behind the table next to Malar; they argue back and forth, then both stare at the open notebook as a line glows: 'Any sour acid works!'",
+            "graphics_and_overlays": "Glowing highlighter swipe over the notebook line.",
+            "audio_and_sfx": "Thoughtful piano + page flip.",
+            "on_screen_caption_en": "Bad luck isn't our fault. Not trying would be!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Malar dashes through the hall to the canteen and returns with an armful of lemons; the twins squeeze them into the volcano together.",
+            "graphics_and_overlays": "Lemon icons bouncing into the crater; a counter '1, 2, 3, 4, 5!'.",
+            "audio_and_sfx": "Sneaker squeaks + juicy squirts + rising strings.",
+            "on_screen_caption_en": "They knew what to do, so they did it. 🍋"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls from the twins' notebook with doodled margins; each seer lights up in 4+3 rhythm under a bouncing lemon-drop karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + lemon-drop highlight + phonetic guide below.",
+            "audio_and_sfx": "Calm veena under clear Kural recitation.",
+            "on_screen_caption_en": "பொறியின்மை யார்க்கும் பழியன்று அறிவறிந்து / ஆள்வினை இன்மை பழி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A balance scale: on one side a little gray cloud labeled 'Bad Luck', weightless; on the other, a folded-arms figure labeled 'Knew but Didn't Try', heavy and sinking.",
+            "graphics_and_overlays": "Icon flow: 'Bad Luck = No Blame' ✔ vs. 'Knowing + Not Trying = Blame' ✖.",
+            "audio_and_sfx": "Light marimba + soft chime.",
+            "on_screen_caption_en": "Bad luck is no shame; not trying is."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "FWOOSH! Pink foam pours down the volcano; judges lean in, the twins high-five with sticky lemon hands, then the poster unrolls again to loop to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #618 · Chapter 62: Manly Effort'.",
+            "audio_and_sfx": "Foam burst + applause + brass finish.",
+            "on_screen_caption_en": "Bad luck is no blame. Not trying is! 💪"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 618,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளி அறிவியல் கண்காட்சி, கேண்டீன் எலுமிச்சை, இரட்டையர்களின் இயல்பான பேச்சுவழக்கு மூலம் 'அறிவறிந்து ஆள்வினை' என்பதைப் பெரியவர் அறிவுரை இல்லாமல் குழந்தைகளே கண்டுபிடிப்பதாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "\"போஸ்டரைச் சுருட்டு. நம்ம எரிமலையை இனி யாரும் பார்க்க வேண்டாம்!\"",
+          "story": "பள்ளி அறிவியல் கண்காட்சியில் பத்து வயது மலர் மேசைக்குப் பின்னால் ஒளிந்தாள். அவர்கள் செய்த சோடா எரிமலை ஒரே ஒரு சின்ன ஏப்பம் விட்டு அடங்கிவிட்டது; அன்று காலை கடையில் வினிகர் தீர்ந்துபோயிருந்தது. இரட்டைச் சகோதரன் கவின் தலையை ஆட்டினான்: 'கடையில வினிகர் இல்லாதது நம்ம தப்பு இல்ல, மலர். அது வெறும் துரதிர்ஷ்டம்.' 'இருந்தாலும் வெட்கமா இருக்கு,' என்று முணுமுணுத்தாள் மலர். 'என்ன செய்யணும்னு தெரிஞ்சும் செய்யாம இருந்தாதான் வெட்கம்!' இருவரும் குறிப்பேட்டைப் புரட்டினார்கள்: புளிப்பான எந்த அமிலமும் வேலை செய்யும்! மலர் கேண்டீனுக்கு ஓடி எலுமிச்சை கொண்டுவந்தாள். ஐந்து பிழிவுக்குப் பிறகு, புஸ்ஸ்ஸ்! இளஞ்சிவப்பு நுரை அட்டை மலையில் வழிந்தது; நடுவர்கள் குனிந்து பார்த்தார்கள்.",
+          "kural_recitation": {
+            "tamil_text": "பொறியின்மை யார்க்கும் பழியன்று அறிவறிந்து\nஆள்வினை இன்மை பழி.",
+            "native_pronunciation_guide": "பொறி-யின்-மை · யார்க்-கும் · பழி-யன்-று · அறி-வறிந்-து | ஆள்-வினை · இன்-மை · பழி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நல்ல ஊழ் (அதிர்ஷ்டம்) இல்லாமல் போவது யாருக்கும் பழி இல்லை என்கிறார் திருவள்ளுவர். அறிய வேண்டியதை அறிந்து, முயற்சி செய்யாமல் இருப்பதுதான் உண்மையான பழி. அதிர்ஷ்டம் நம் கையில் இல்லை; முயற்சி எப்போதும் நம் கையில்தான்!",
+          "closing_line": "துரதிர்ஷ்டம் பழி அல்ல. முயலாமைதான் பழி.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"நம்ம எரிமலையை யாரும் பார்க்க வேண்டாம்!\" 🌋"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஒரே ஒரு ஏப்பம்... கடையில் வினிகர் இல்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "துரதிர்ஷ்டம் நம் தப்பு இல்ல. முயலாம இருந்தாதான் தப்பு!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "என்ன செய்யணும்னு தெரிஞ்சது; செஞ்சாங்க. 🍋"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பொறியின்மை யார்க்கும் பழியன்று அறிவறிந்து / ஆள்வினை இன்மை பழி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஊழ் இல்லாமை பழி அல்ல; முயலாமையே பழி."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "துரதிர்ஷ்டம் பழி அல்ல. முயலாமைதான் பழி! 💪"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 618,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the Kural in a familiar school science fair where twin siblings sort out embarrassment versus effort on their own, showing 'arivarindhu' (knowing what should be known) through a quick, real chemistry fix.",
+          "hook_0_to_3s": "\"Roll up that poster. Nobody's seeing our volcano now!\"",
+          "story": "At the school science fair, Malar, ten, ducked behind the table. Their baking-soda volcano had let out one sad burp, because the shop had run out of vinegar that morning. Her twin, Kavin, shook his head. 'The shop running out isn't our fault, Malar. That's just bad luck.' 'It still looks embarrassing,' she muttered. 'You know what would be embarrassing? Knowing what to do and not doing it.' They flipped open their notebook: any sour acid works. Malar sprinted to the canteen for lemons. Five squeezes later, FWOOSH! Pink foam poured down the cardboard mountain, and the judges leaned in.",
+          "kural_recitation": {
+            "tamil_text": "பொறியின்மை யார்க்கும் பழியன்று அறிவறிந்து\nஆள்வினை இன்மை பழி.",
+            "native_pronunciation_guide": "PO-ri-yin-mai YAARK-koom PA-zhi-yan-droo A-ri-va-rin-dhoo / AAL-vi-nai IN-mai PA-zhi"
+          },
+          "meaning": "Thiruvalluvar says bad luck is never something to be ashamed of, for anyone. What IS shameful is when we know what needs to be learned and done, and still don't put in the effort. Luck isn't in our hands; trying always is.",
+          "closing_line": "Bad luck is no blame. Not trying is.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Nobody's seeing our volcano now!\" 🌋"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One sad burp... the shop had no vinegar."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Bad luck isn't our fault. Not trying would be!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "They knew what to do, so they did it. 🍋"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பொறியின்மை யார்க்கும் பழியன்று அறிவறிந்து / ஆள்வினை இன்மை பழி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Bad luck is no shame; not trying is."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Bad luck is no blame. Not trying is! 💪"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 619,
+      "chapter_number": 62,
+      "chapter_name_tamil": "ஆள்வினையுடைமை",
+      "chapter_name_english": "Manly Effort",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Race Arul Lost and Won",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even when fate denies the result we hoped for, effort always pays the wages of our hard work.",
+      "master_script": {
+        "hook_0_to_3s": "Every morning at six, the bus stop smelled of jasmine and hot tea, and Arul ran right past it.",
+        "story": "For two months, Arul ran the same loop: past the flower seller, around the temple tank, back by the bus stop. On race day it drizzled, his shoelace snapped at the start, and he crossed the line fourth. No medal. Murugan Anna from the tea stall, who had timed him every morning, held out a scrap of paper. 'Last month, two minutes ten. Today, one fifty-two.' Arul looked down at his legs and the old lace he'd knotted tight, and quietly stretched his calves. The medal had missed him. The running hadn't.",
+        "kural_narration": {
+          "tamil_line1": "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன்",
+          "tamil_line2": "மெய்வருத்தக் கூலி தரும்.",
+          "pronunciation_syllables": "Dheiy-vath-thaan Aa-gaa The-ni-num Mu-yar-chi-dhan | Mey-va-rut-thak Koo-li Tha-rum",
+          "iso_15919": "teyvattāṉ ākā teṉiṉum muyaṟcitaṉ / meyvaruttak kūli tarum.",
+          "recitation_cadence_note": "Calm, steady, breath-like tempo (~80 BPM), like an even running stride. Keep the first line measured and slightly wistful ('Dheivatthaan · aagaa · theninum · muyarchidhan'), take a full breath, then give warm, grounded weight to 'Meyvarutthak kooli tharum', settling softly on 'tharum'."
+        },
+        "kid_friendly_meaning": "Even when fate or bad luck keeps us from the exact result we hoped for, Thiruvalluvar promises that effort never goes to waste. Hard work always pays its wages: a stronger body, sharper skills, and a braver heart.",
+        "memorable_closing_line": "The medal may skip you. Your effort never will."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Soft, cinematic 2D slice-of-life animation with gentle morning haze, painterly backgrounds, and lingering close-ups, in the spirit of quiet observational short films.",
+          "color_palette": [
+            "#F6E7C1 (Early Morning Haze)",
+            "#FFFFFF (Jasmine White)",
+            "#8B5A2B (Tea Stall Brown)",
+            "#5B8E7D (Temple Tank Green)",
+            "#E07A5F (Running Shirt Terracotta)"
+          ],
+          "character_design": "Arul (11): lanky, short-cropped hair, a faded terracotta running shirt, and worn canvas shoes with one mismatched knotted lace; quiet and determined. Murugan Anna: tea-stall owner in a checked lungi and towel over his shoulder, holding a battered stopwatch. Setting: a small Tamil town street with a bus shelter, a jasmine seller's basket, and a stepped temple tank.",
+          "motion_graphics_and_icons": "Faint dotted route line tracing Arul's loop each morning, a calendar flipping through two months, small stopwatch numbers floating like steam from tea, a gentle gold glow on his legs for 'wages', scroll unrolling like a running track."
+        },
+        "audio_direction": {
+          "bgm": "Minimal acoustic guitar and soft hand-drum heartbeat (84 BPM) for the morning runs; drizzle ambience and muted piano for the race; a warm swelling cello when the stopwatch numbers appear; serene flute for the scroll; quiet hopeful strings finale.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Morning street ambience: bus engine idle, tea glasses clinking, footsteps"
+            },
+            {
+              "time": "0:06",
+              "cue": "Calendar pages flicking + rhythmic breathing"
+            },
+            {
+              "time": "0:11",
+              "cue": "Drizzle + starting whistle + shoelace snap"
+            },
+            {
+              "time": "0:18",
+              "cue": "Paper scrap rustle + soft stopwatch click"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle wind chime + scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Footsteps resuming on wet pavement + bird call"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean, rounded understated font with soft brown outline and white fill, '#E07A5F' terracotta karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Quiet dawn at a bus stop: steam rises from tea glasses, a jasmine basket sits on a stool, and Arul jogs through the frame without slowing.",
+            "graphics_and_overlays": "Soft floating label '6:00 AM'.",
+            "audio_and_sfx": "Street ambience + tea glass clink + steady footsteps.",
+            "on_screen_caption_en": "Every morning at six, Arul ran past the bus stop. ☕"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Montage: Arul circles the temple tank, passes the flower seller, while Murugan Anna clicks his stopwatch each day; a calendar flips through two months.",
+            "graphics_and_overlays": "Dotted route line + flipping calendar pages.",
+            "audio_and_sfx": "Acoustic guitar + rhythmic breathing.",
+            "on_screen_caption_en": "Two months. Same loop. Every single day."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Race day in drizzle: the whistle blows, Arul's shoelace snaps, he stumbles, knots it, and runs; he crosses the line fourth as others lift medals.",
+            "graphics_and_overlays": "Small '4th' tag appears quietly, no fanfare.",
+            "audio_and_sfx": "Drizzle + whistle + lace snap + muted piano.",
+            "on_screen_caption_en": "Rain, a broken lace... fourth place. No medal."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Murugan Anna holds out a paper scrap: '2:10 ➔ 1:52'. Arul looks at his legs and his knotted lace, then stretches quietly.",
+            "graphics_and_overlays": "Numbers rising like tea steam and glowing gold.",
+            "audio_and_sfx": "Paper rustle + stopwatch click + warm cello.",
+            "on_screen_caption_en": "Last month 2:10. Today 1:52. ⏱️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls like a running track across the temple tank steps; each seer lights up in 4+3 rhythm as a tiny running-shoe karaoke marker strides along.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + shoe-print highlight + phonetic guide below.",
+            "audio_and_sfx": "Flute and veena under clear Kural recitation.",
+            "on_screen_caption_en": "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் / மெய்வருத்தக் கூலி தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A gray 'fate' cloud blocks a medal on a podium, but a golden stream of 'wages' still flows into Arul: stronger legs, faster time, a steady heart.",
+            "graphics_and_overlays": "Icon flow: 'Fate says no to the medal ➔ Effort still pays: 💪 ⏱️ ❤️'.",
+            "audio_and_sfx": "Gentle strings + soft coin-like chimes.",
+            "on_screen_caption_en": "Even if fate says no, effort still pays its wages."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Next dawn: Arul ties a brand-new lace and jogs past the bus stop again, Murugan Anna raising his stopwatch, looping softly to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #619 · Chapter 62: Manly Effort'.",
+            "audio_and_sfx": "Footsteps on wet pavement + hopeful strings.",
+            "on_screen_caption_en": "The medal may skip you. Your effort never will. 🏃"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 619,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "காலை மல்லிகை மணம், கோயில் குளம், டீக்கடை அண்ணன், ஸ்டாப்வாட்ச் சீட்டு போன்ற அன்றாடத் தமிழ் ஊர்க் காட்சிகளில் 'மெய்வருத்தக் கூலி' என்ற கருத்தை அமைதியாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "ஒவ்வொரு காலையும் ஆறு மணிக்கு, பஸ் நிறுத்தத்தில் மல்லிகையும் சூடான டீயும் மணக்கும்; அதைக் கடந்து அருள் ஓடுவான்.",
+          "story": "இரண்டு மாதமாக அருள் ஒரே பாதையில் ஓடினான்: பூக்காரம்மாவைத் தாண்டி, கோயில் குளத்தைச் சுற்றி, பஸ் நிறுத்தம் வழியாகத் திரும்பி. போட்டி அன்று தூறல் விழுந்தது; தொடக்கத்திலேயே அவன் ஷூ லேஸ் அறுந்தது; அவன் நான்காவதாக வந்தான். பதக்கம் இல்லை. தினமும் காலையில் அவனுக்கு நேரம் பார்த்த டீக்கடை முருகன் அண்ணன் ஒரு சின்னக் காகிதத்தை நீட்டினார்: 'போன மாசம் இரண்டு நிமிஷம் பத்து விநாடி. இன்னிக்கு ஒரு நிமிஷம் ஐம்பத்திரண்டு.' அருள் தன் கால்களையும், இறுக்கி முடிச்சுப் போட்ட பழைய லேஸையும் பார்த்தான்; அமைதியாகக் கால்களை நீட்டிக்கொண்டான். பதக்கம் அவனைத் தவறவிட்டது. ஓட்டம் தவறவிடவில்லை.",
+          "kural_recitation": {
+            "tamil_text": "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன்\nமெய்வருத்தக் கூலி தரும்.",
+            "native_pronunciation_guide": "தெய்-வத்-தான் · ஆகா · தெனி-னும் · முயற்-சி-தன் | மெய்-வருத்-தக் · கூலி · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "விதியின் காரணமாக நாம் நினைத்த பலன் கிடைக்காமல் போனாலும், முயற்சி நம் உடல் உழைப்புக்கு ஏற்ற கூலியை நிச்சயம் தரும் என்கிறார் திருவள்ளுவர். வலுவான உடல், கூர்மையான திறமை, தைரியமான மனம்; இவைதான் அந்தக் கூலி!",
+          "closing_line": "பதக்கம் உன்னைத் தவறவிடலாம். உன் உழைப்பு ஒருநாளும் தவறவிடாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தினமும் காலை ஆறு மணிக்கு அருள் ஓடுவான். ☕"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இரண்டு மாதம். அதே பாதை. ஒவ்வொரு நாளும்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மழை, அறுந்த லேஸ்... நான்காம் இடம். பதக்கம் இல்லை."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "போன மாசம் 2:10. இன்னிக்கு 1:52. ⏱️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் / மெய்வருத்தக் கூலி தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "விதி தடுத்தாலும், முயற்சி உழைப்பின் கூலியைத் தரும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பதக்கம் தவறலாம். உழைப்பு ஒருநாளும் தவறாது. 🏃"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 619,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds 'kooli' (wages for bodily toil) in a quiet Tamil town morning: a jasmine seller, a temple tank, and a tea-stall owner with a stopwatch, so children see effort's hidden reward without a lecture.",
+          "hook_0_to_3s": "Every morning at six, the bus stop smelled of jasmine and hot tea, and Arul ran right past it.",
+          "story": "For two months, Arul ran the same loop: past the flower seller, around the temple tank, back by the bus stop. On race day it drizzled, his shoelace snapped at the start, and he crossed the line fourth. No medal. Murugan Anna from the tea stall, who had timed him every morning, held out a scrap of paper. 'Last month, two minutes ten. Today, one fifty-two.' Arul looked down at his legs and the old lace he'd knotted tight, and quietly stretched his calves. The medal had missed him. The running hadn't.",
+          "kural_recitation": {
+            "tamil_text": "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன்\nமெய்வருத்தக் கூலி தரும்.",
+            "native_pronunciation_guide": "THEIY-vath-THAAN AA-gaa THE-ni-noom moo-YAR-chi-dhan / MEY-va-ROOT-thak KOO-li tha-ROOM"
+          },
+          "meaning": "Even when fate or bad luck stops us from getting the exact result we hoped for, Thiruvalluvar promises that effort never goes to waste. Hard work always pays its 'wages': a stronger body, sharper skills, and a braver heart.",
+          "closing_line": "The medal may skip you. Your effort never will.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Every morning at six, Arul ran past the bus stop. ☕"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Two months. Same loop. Every single day."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Rain, a broken lace... fourth place. No medal."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Last month 2:10. Today 1:52. ⏱️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தெய்வத்தான் ஆகா தெனினும் முயற்சிதன் / மெய்வருத்தக் கூலி தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even if fate says no, effort still pays its wages."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "The medal may skip you. Your effort never will. 🏃"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 620,
+      "chapter_number": 62,
+      "chapter_name_tamil": "ஆள்வினையுடைமை",
+      "chapter_name_english": "Manly Effort",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Dosa Number Nine Beat the Cursed Pan",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Those who keep working without losing heart or slacking off can make even fate turn back and retreat.",
+      "master_script": {
+        "hook_0_to_3s": "SPLAT! The first dosa landed on the ceiling fan.",
+        "story": "Pradeep, nine, wanted to make one perfect dosa for Amma's birthday. Dosa number one stuck to the fan. Number two flipped onto Pooni the cat, who wore it like a cape and fled. Number three folded itself into a crumpled hat. 'This pan is cursed!' Pradeep announced. His older cousin Revathi didn't argue; she just turned the flame down a little. Number four: too thick. Five: too pale. Six: almost! Pradeep kept wiping, oiling, pouring, swirling. Number nine slid off golden and paper-thin, crackling like dry leaves. The 'cursed' pan, it seemed, had simply given up.",
+        "kural_narration": {
+          "tamil_line1": "ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித்",
+          "tamil_line2": "தாழாது உஞற்று பவர்.",
+          "pronunciation_syllables": "Oo-zhai-yum Up-pak-kam Kaan-bar U-lai-vin-drith | Thaa-zhaa-dhu U-gnat-ru Pa-var",
+          "iso_15919": "ūḻaiyum uppakkam kāṇpar ulaiviṉṟit / tāḻātu uñaṟṟu pavar.",
+          "recitation_cadence_note": "Playful, determined, rolling tempo (~100 BPM), like flip after flip. Bounce through 'Oozhaiyum · uppakkam · kaanbar', lean into 'ulaivindrith' with grit, then drive the second line ('Thaazhaadhu ugnatru pavar') steadily and confidently, landing on a bright, firm 'pavar'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says people who keep working without losing heart and without slacking off can make even fate turn its back and retreat. Bad luck may win a round or two, but steady, unstoppable effort wins in the end.",
+        "memorable_closing_line": "Keep flipping. Even bad luck runs out of tricks."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Zippy, squash-and-stretch 3D cartoon slapstick with exaggerated motion, steam puffs, and bold comic-panel framing in a cozy Tamil home kitchen.",
+          "color_palette": [
+            "#E3A857 (Golden Dosa Crisp)",
+            "#2B2B2B (Cast Iron Tawa Black)",
+            "#FFF4E0 (Batter Cream)",
+            "#D7263D (Birthday Ribbon Red)",
+            "#4ECDC4 (Kitchen Tile Teal)"
+          ],
+          "character_design": "Pradeep (9): spiky hair dusted with rice flour, an oversized apron, a ladle held like a sword, very dramatic. Revathi (14): his calm cousin with a high ponytail, quietly adjusting the stove knob. Pooni: a fluffy orange kitten who ends up wearing a dosa as a superhero cape. Setting: a bright kitchen with teal tiles, a black dosa tawa, a ceiling fan, and a birthday ribbon on the fridge.",
+          "motion_graphics_and_icons": "Comic 'SPLAT!' and 'FLOP!' sound-word bursts, a dosa counter (#1 ... #9) ticking on screen, a cartoon storm cloud labeled 'Curse' hovering over the pan that shrinks and flees, swirling batter spirals, scroll unfolding like a crispy golden dosa."
+        },
+        "audio_direction": {
+          "bgm": "Bouncy tuba-and-xylophone slapstick theme (112 BPM) with comedic stingers for each flop; tense ticking percussion as tries continue; a triumphant drumroll for dosa nine; calm veena for the scroll; jubilant brass-band finale.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Loud SPLAT + ceiling fan whirr"
+            },
+            {
+              "time": "0:05",
+              "cue": "Cat yowl + scurrying paws"
+            },
+            {
+              "time": "0:09",
+              "cue": "Crumple-paper flop + grumpy 'hmph'"
+            },
+            {
+              "time": "0:14",
+              "cue": "Sizzle of batter on tawa, repeated rhythmically"
+            },
+            {
+              "time": "0:24",
+              "cue": "Crisp crackle + golden scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Perfect dosa slide + triumphant ta-da horn"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Chunky comic-book font with black outline and cream fill, '#E3A857' golden-dosa karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "SPLAT! A floppy dosa smacks onto the spinning ceiling fan and whirls around overhead while Pradeep stares up, ladle frozen mid-air.",
+            "graphics_and_overlays": "Comic burst 'SPLAT!' + counter 'Dosa #1'.",
+            "audio_and_sfx": "Splat + fan whirr + tuba stinger.",
+            "on_screen_caption_en": "SPLAT! Dosa #1 is on the fan! 🌀"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick-cut flops: dosa #2 lands on Pooni the kitten, who darts away wearing it like a cape; dosa #3 crumples into a hat on Pradeep's head.",
+            "graphics_and_overlays": "Counter ticks #2, #3 + 'FLOP!' bursts.",
+            "audio_and_sfx": "Cat yowl + scurrying paws + crumple flop.",
+            "on_screen_caption_en": "Dosa #2: cat cape. Dosa #3: a hat! 🐱"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Pradeep points his ladle at the pan: 'This pan is cursed!' A cartoon storm cloud labeled 'Curse' puffs above it. Revathi silently lowers the flame.",
+            "graphics_and_overlays": "Tiny 'Curse' cloud with grumpy eyes over the tawa.",
+            "audio_and_sfx": "Dramatic organ sting + soft stove knob click.",
+            "on_screen_caption_en": "\"This pan is cursed!\" 😤"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Rapid montage: Pradeep wipes, oils, pours, and swirls again and again; dosas #4, #5, #6 get better while the 'Curse' cloud shrinks smaller each time.",
+            "graphics_and_overlays": "Counter #4 ➔ #6 with labels 'too thick', 'too pale', 'almost!'.",
+            "audio_and_sfx": "Rhythmic sizzles + ticking percussion building up.",
+            "on_screen_caption_en": "Wipe, oil, pour, swirl... again and again!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfolds like a crispy dosa above the stove; each seer lights up in 4+3 rhythm as a bouncing ladle karaoke marker taps along.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + ladle-tap highlight + phonetic guide below.",
+            "audio_and_sfx": "Calm veena under clear Kural recitation.",
+            "on_screen_caption_en": "ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித் / தாழாது உஞற்று பவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "The tiny 'Curse' cloud turns around and runs off-screen in defeat as a line of determined figures (a farmer, a climber, a student, Pradeep) keep marching forward.",
+            "graphics_and_overlays": "Icon flow: 'Keep trying without giving up ➔ Even fate turns back!'.",
+            "audio_and_sfx": "Upbeat strings + comic cloud 'poof'.",
+            "on_screen_caption_en": "Unfaltering effort makes even fate turn back!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Dosa #9 slides onto a birthday plate, golden and paper-thin; Amma's ribbon flutters, Pooni peeks in still wearing dosa #2, and the fan spins to loop to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #620 · Chapter 62: Manly Effort'.",
+            "audio_and_sfx": "Perfect crackle + ta-da horn + brass finale.",
+            "on_screen_caption_en": "Keep flipping. Bad luck runs out of tricks! 🥞"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 620,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தமிழ் வீட்டுச் சமையலறை, தோசைக்கல், 'சாபம்' என்ற விளையாட்டுப் பேச்சு, பூனைக்குட்டி ஆகியவற்றைக் கொண்டு 'ஊழையும் உப்பக்கம் காண்பர்' என்பதைச் சிரிப்போடு குழந்தைகள் மனதில் பதிய வைக்கிறது.",
+          "hook_0_to_3s": "சொத்! முதல் தோசை நேராக மின்விசிறி மேல் போய் ஒட்டிக்கொண்டது.",
+          "story": "அம்மாவின் பிறந்தநாளுக்கு ஒரு அருமையான தோசை சுட வேண்டும் என்று ஒன்பது வயது பிரதீப் முடிவு செய்தான். முதல் தோசை மின்விசிறியில் ஒட்டியது. இரண்டாவது பூனைக்குட்டி பூனி மேல் விழுந்தது; அது அதைப் போர்வை போல் போர்த்திக்கொண்டு ஓடியது! மூன்றாவது சுருண்டு ஒரு கசங்கிய தொப்பி ஆனது. 'இந்தத் தோசைக்கல்லுக்கு சாபம்!' என்று அறிவித்தான் பிரதீப். அக்கா ரேவதி வாதாடவில்லை; அடுப்புத் தீயைக் கொஞ்சம் குறைத்தாள். நான்காவது: ரொம்பத் தடிமன். ஐந்தாவது: வெளுப்பு. ஆறாவது: கிட்டத்தட்ட! பிரதீப் துடைத்தான், எண்ணெய் தடவினான், மாவு ஊற்றினான், சுழற்றினான். ஒன்பதாவது தோசை பொன்னிறமாக, காகிதம் போல மெலிதாக, மொறுமொறுவென்று வழுக்கி வந்தது. 'சாபம்' பிடித்த கல், தோற்றுப்போய் விட்டது போலும்!",
+          "kural_recitation": {
+            "tamil_text": "ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித்\nதாழாது உஞற்று பவர்.",
+            "native_pronunciation_guide": "ஊழை-யும் · உப்-பக்-கம் · காண்-பர் · உலை-வின்-றித் | தாழா-து · உஞற்-று · பவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "சோர்வு இல்லாமல், தளராமல் தொடர்ந்து முயல்பவர்கள், ஊழ் (விதி) என்பதையும் புறமுதுகு காட்டி ஓடச் செய்வார்கள் என்கிறார் திருவள்ளுவர். துரதிர்ஷ்டம் ஒரு சுற்றோ இரண்டு சுற்றோ வெல்லலாம்; ஆனால் விடாமுயற்சிதான் இறுதியில் வெல்லும்!",
+          "closing_line": "தொடர்ந்து புரட்டு; துரதிர்ஷ்டத்துக்கும் தந்திரங்கள் தீர்ந்துவிடும்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சொத்! தோசை #1 மின்விசிறியில்! 🌀"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தோசை #2: பூனைப் போர்வை. #3: தொப்பி! 🐱"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"இந்தத் தோசைக்கல்லுக்கு சாபம்!\" 😤"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "துடை, எண்ணெய், ஊற்று, சுழற்று... மீண்டும் மீண்டும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித் / தாழாது உஞற்று பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தளராத முயற்சி விதியையும் புறமுதுகிடச் செய்யும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "தொடர்ந்து புரட்டு; துரதிர்ஷ்டம் தோற்றுவிடும்! 🥞"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 620,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns 'oozh' (fate) into a comically 'cursed' dosa pan in a Tamil home kitchen, using slapstick flops and a cat in a dosa cape to show that unfaltering effort makes even bad luck back down.",
+          "hook_0_to_3s": "SPLAT! The first dosa landed on the ceiling fan.",
+          "story": "Pradeep, nine, wanted to make one perfect dosa for Amma's birthday. Dosa number one stuck to the fan. Number two flipped onto Pooni the cat, who wore it like a cape and fled. Number three folded itself into a crumpled hat. 'This pan is cursed!' Pradeep announced. His older cousin Revathi didn't argue; she just turned the flame down a little. Number four: too thick. Five: too pale. Six: almost! Pradeep kept wiping, oiling, pouring, swirling. Number nine slid off golden and paper-thin, crackling like dry leaves. The 'cursed' pan, it seemed, had simply given up.",
+          "kural_recitation": {
+            "tamil_text": "ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித்\nதாழாது உஞற்று பவர்.",
+            "native_pronunciation_guide": "OO-zhai-yoom OOP-pak-kam KAAN-bar OO-lai-vin-drith / THAA-zhaa-dhoo OO-gnat-roo PA-var"
+          },
+          "meaning": "Thiruvalluvar says people who keep working without losing heart and without slacking off can make even fate itself turn its back and run. Bad luck may win a round or two, but steady, unstoppable effort wins in the end.",
+          "closing_line": "Keep flipping. Even bad luck runs out of tricks.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SPLAT! Dosa #1 is on the fan! 🌀"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Dosa #2: cat cape. Dosa #3: a hat! 🐱"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"This pan is cursed!\" 😤"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Wipe, oil, pour, swirl... again and again!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊழையும் உப்பக்கம் காண்பர் உலைவின்றித் / தாழாது உஞற்று பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Unfaltering effort makes even fate turn back!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Keep flipping. Bad luck runs out of tricks! 🥞"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

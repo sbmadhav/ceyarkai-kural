@@ -1,0 +1,133 @@
+{
+  "kural_number": 616,
+  "chapter_number": 62,
+  "chapter_name_tamil": "ஆள்வினையுடைமை",
+  "chapter_name_english": "Manly Effort",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Weaver Bird Who Tied 400 Knots",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "Steady effort makes good fortune grow strand by strand, while laziness quietly lets want and emptiness creep in.",
+  "master_script": {
+    "hook_0_to_3s": "I'm a weaver bird, and today my beak tied four hundred knots.",
+    "story": "Two weaver birds lived in a neem tree by the river. Chinnu flew back and forth from dawn to dusk, carrying blades of grass and weaving them, one strand at a time. Mannu lounged on a branch in the sun, chirping, 'Tomorrow is a fine day for building.' Then one night the monsoon wind came howling. Chinnu's nest swung like a cradle, warm and dry inside. Mannu huddled on a bare twig, feathers dripping. In the morning, Chinnu dropped a fresh bundle of grass beside him. 'Come on. Let's weave one for you too.'",
+    "kural_narration": {
+      "tamil_line1": "முயற்சி திருவினை ஆக்கும் முயற்றின்மை",
+      "tamil_line2": "இன்மை புகுத்தி விடும்.",
+      "pronunciation_syllables": "Mu-yar-chi Thi-ru-vi-nai Aak-kum Mu-yat-rin-mai | In-mai Pu-gut-thi Vi-dum",
+      "iso_15919": "muyaṟci tiruviṉai ākkum muyaṟṟiṉmai / iṉmai pukutti viṭum.",
+      "recitation_cadence_note": "Bright, bouncy weaving rhythm (~96 BPM). Tap each of the first four seers like a beak tying a knot ('Muyarchi · thiruvinai · aakkum · muyatrinmai'), breathe after 'muyatrinmai', then let 'Inmai pugutthi vidum' drop softer and slower to feel the emptiness laziness brings."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar says steady effort (muyarchi) makes good fortune grow, just like a nest that gets stronger with every strand. But laziness, putting work off again and again, quietly brings emptiness and want. Effort fills; idleness empties.",
+    "memorable_closing_line": "Busy beaks build warm homes; idle beaks get wet feathers."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Hand-painted 2.5D nature-documentary storybook look: soft watercolor river backdrops, crisp textured feathers, and dramatic monsoon lighting contrasting with the cozy glow inside a woven nest.",
+      "color_palette": [
+        "#C9A227 (Dry Grass Gold)",
+        "#4F7942 (Neem Leaf Green)",
+        "#2E4A62 (Monsoon Night Blue)",
+        "#E8D5A9 (Woven Nest Straw)",
+        "#F28C28 (Weaver Breast Orange)"
+      ],
+      "character_design": "Chinnu: small, energetic male weaver bird with a bright yellow crown, tiny bead-black eyes, and grass strands always poking from its beak. Mannu: rounder, sleepier weaver with drooping eyelids and fluffed feathers, fond of sunbathing. Setting: a tall neem tree leaning over a slow brown river, hanging nests swaying like lanterns.",
+      "motion_graphics_and_icons": "Knot-counter ticker (1, 2, ... 400!) bursting near Chinnu's beak, grass strands that animate into woven patterns, swirling wind-lines and raindrop streaks, golden palm-leaf scroll stitched together with glowing grass thread."
+    },
+    "audio_direction": {
+      "bgm": "Light plucked nadaswaram-style melody over woodblock taps (100 BPM) for the busy weaving; slows to a lazy hammock-swing ukulele for Mannu; storm drums and rushing strings at 0:11; calm veena and flute for the scroll at 0:24; warm hopeful finale at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Rapid beak-tapping knot sounds + tiny 'ding' counter"
+        },
+        {
+          "time": "0:05",
+          "cue": "Lazy yawn chirp + soft river ripples"
+        },
+        {
+          "time": "0:11",
+          "cue": "Howling monsoon wind + rain burst"
+        },
+        {
+          "time": "0:16",
+          "cue": "Creaking branch + shivering feather shake"
+        },
+        {
+          "time": "0:24",
+          "cue": "Grass-thread whoosh + golden scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Fresh morning birdsong + soft rustle of grass bundle"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font, white fill with deep river-blue outline, and '#C9A227' grass-gold karaoke syllable highlight that 'weaves' across each word.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Extreme close-up: Chinnu the weaver bird looks straight at the camera, a grass blade in its beak, as a tiny counter beside it flips to 400.",
+        "graphics_and_overlays": "Pop-up counter '400 KNOTS!' with a sparkle.",
+        "audio_and_sfx": "Quick beak taps + playful pluck flourish.",
+        "on_screen_caption_en": "A weaver bird who tied 400 knots today! 🐦"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Split view on the neem tree: Chinnu darts to and from the riverbank weaving strand after strand, while Mannu sprawls on a sunny branch, eyes half closed.",
+        "graphics_and_overlays": "Thought bubble over Mannu: 'Tomorrow!' with a lazy 'zzz'.",
+        "audio_and_sfx": "Busy woodblock rhythm vs. sleepy ukulele + yawn chirp.",
+        "on_screen_caption_en": "Chinnu weaves all day... Mannu says 'tomorrow'."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Night falls; the monsoon wind lashes the tree. Chinnu's finished nest swings safely while Mannu clings to a bare twig, soaked.",
+        "graphics_and_overlays": "Swirling wind-lines and slanting rain streaks; warm glow from inside the nest.",
+        "audio_and_sfx": "Howling wind + rain burst + creaking branch.",
+        "on_screen_caption_en": "The storm came. One nest held strong."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Dawn: Chinnu lands beside the dripping Mannu and drops a fresh bundle of grass. The two birds look at each other; Mannu picks up a strand.",
+        "graphics_and_overlays": "Grass strands rise and twist into the golden scroll's thread.",
+        "audio_and_sfx": "Gentle birdsong + rising flute.",
+        "on_screen_caption_en": "Effort built a home. Idleness left a wet twig."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi unfurls between two hanging nests, stitched with glowing grass thread. Each seer lights up in 4+3 rhythm as a tiny woven-knot marker hops along.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + knot-shaped karaoke highlight + phonetic guide below.",
+        "audio_and_sfx": "Veena and bamboo flute under clear Kural recitation.",
+        "on_screen_caption_en": "முயற்சி திருவினை ஆக்கும் முயற்றின்மை / இன்மை புகுத்தி விடும்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Visual equation: a single grass strand multiplies into a full sturdy nest glowing gold, while a dozing branch slowly fades into gray emptiness.",
+        "graphics_and_overlays": "Icon flow: 'Effort ➔ Growing Fortune' vs. 'Idleness ➔ Emptiness'.",
+        "audio_and_sfx": "Uplifting strings + soft chime for each strand.",
+        "on_screen_caption_en": "Effort grows fortune; idleness brings emptiness."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "Mannu and Chinnu weave side by side; the new nest swings next to the old one as the sun rises, then a beak tap loops back to Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #616 · Chapter 62: Manly Effort'.",
+        "audio_and_sfx": "Warm hopeful finale + double beak tap.",
+        "on_screen_caption_en": "Busy beaks build warm homes! 🪺"
+      }
+    ]
+  }
+}

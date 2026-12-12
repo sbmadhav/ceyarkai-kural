@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 61,
+  "kural_range": [
+    601,
+    610
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 601,
+      "chapter_number": 61,
+      "chapter_name_tamil": "மடியின்மை",
+      "chapter_name_english": "Unsluggishness",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Lamp That Was Slowly Going Dark",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "A family's good name shines like a lamp that never needs to go out, but laziness settles on it like soot and slowly smothers its light.",
+      "master_script": {
+        "hook_0_to_3s": "Every evening, the flame in the old brass lamp burned a little smaller.",
+        "story": "In the Sundaram house, a tall brass kuthuvilakku had glowed in the hallway for three generations. Lately, though, everyone walked right past it. 'Someone else will trim the wick,' thought Appa. 'Tomorrow,' yawned Kavya, the eldest daughter. Black soot crept up the wick, and the flame shrank to a sleepy blue bead. One rainy evening, Kavya noticed how dim and gloomy the hallway had become. She fetched scissors and a soft cloth, snipped the charred wick, rubbed the brass until it gleamed, and poured in fresh oil. The flame stood up tall again, and the whole hallway turned gold.",
+        "kural_narration": {
+          "tamil_line1": "குடியென்னும் குன்றா விளக்கம் மடியென்னும்",
+          "tamil_line2": "மாசூர மாய்ந்து கெடும்.",
+          "pronunciation_syllables": "Ku-di-yen-num Kun-draa Vi-lak-kam Ma-di-yen-num | Maa-soo-ra Maai-ndhu Ke-dum",
+          "iso_15919": "kuṭiyeṉṉum kuṉṟā viḷakkam maṭiyeṉṉum / mācūra māyntu keṭum.",
+          "recitation_cadence_note": "Gentle, glowing, reflective tempo (~84 BPM). Let 'Kudiyennum · kundraa · vilakkam' shine steadily like a calm flame, darken the voice slightly on 'madiyennum', pause, then let 'maasoora · maaindhu · kedum' fade softly, like a flame dimming under soot."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says a family's good name is like a lamp that can shine forever. But when laziness creeps in, it is like dark soot covering the flame. Little by little, the light fades until it goes out. Stay busy and caring, and your family's lamp stays bright!",
+        "memorable_closing_line": "Soot settles where hands stay still. Keep the wick trimmed."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm 2.5D storybook animation with candlelit chiaroscuro, glowing brass textures, and soft monsoon blues glimpsed through wooden window bars.",
+          "color_palette": [
+            "#E9A93B (Brass Lamp Gold)",
+            "#2B2D42 (Soot Shadow Charcoal)",
+            "#FF7B39 (Flame Heart Orange)",
+            "#4A6FA5 (Rainy Dusk Blue)",
+            "#FFF3D6 (Lamplight Cream)"
+          ],
+          "character_design": "Kavya (11): long braid with a red ribbon, round glasses, green cotton pavadai. Appa: kind, sleepy-eyed, in a veshti, always holding a newspaper. A traditional Tamil home hallway with red-oxide floor, a rice-flour kolam, and framed family photos spanning three generations.",
+          "motion_graphics_and_icons": "Soot puffs shaped like yawning clouds, a flame-height meter sliding down day by day, sparkle swipes on polished brass, and a flame that morphs into the golden palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a quiet music-box motif (80 BPM) that slows as the flame dims; brightens at 0:11 with plucked veena and soft tabla; turns reverent at 0:24 with bamboo flute and tanpura drone; resolves into a warm, glowing string finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Ticking clock + faint flickering flame hiss"
+            },
+            {
+              "time": "0:05",
+              "cue": "Long lazy yawn + soft soot whoosh"
+            },
+            {
+              "time": "0:12",
+              "cue": "Rain on clay roof tiles + crisp scissor snip"
+            },
+            {
+              "time": "0:19",
+              "cue": "Oil pour gurgle + bright flame 'whoomph'"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + small temple bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle bell + music-box resolve"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Rounded bold font, cream-white fill with charcoal outline, '#E9A93B' / '#FF7B39' flame-glow karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Extreme close-up of a tall brass kuthuvilakku in a dim hallway; a quick dusk-to-dusk time-lapse shows its tiny flame flickering smaller each evening.",
+            "graphics_and_overlays": "Subtle flame-height meter sliding downward: 'Day 1… Day 5… Day 9…'",
+            "audio_and_sfx": "Soft ticking clock + dwindling flame hiss.",
+            "on_screen_caption_en": "The lamp's flame got smaller every single evening... 🪔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Family members stroll past the lamp: Appa shrugs behind his newspaper, Kavya yawns and waves 'tomorrow', while a curl of black soot creeps up around the wick.",
+            "graphics_and_overlays": "Thought bubbles 'Someone else…' and 'Tomorrow…' dissolve into grey soot puffs.",
+            "audio_and_sfx": "Lazy bassoon notes + yawns + soft soot whoosh.",
+            "on_screen_caption_en": "'Someone else will do it.' 'Tomorrow.' And the soot crept up..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "On a rainy evening Kavya stops in the gloomy hallway, spots the weak blue flame, fetches scissors and a soft cloth, snips the charred wick, and polishes the brass.",
+            "graphics_and_overlays": "Sparkle swipes across the brass + a playful 'Snip!' doodle.",
+            "audio_and_sfx": "Rain on tiles + crisp scissor snip + cloth squeak.",
+            "on_screen_caption_en": "Kavya noticed the gloom and grabbed scissors and a cloth!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Fresh oil pours in a golden ribbon; the flame stands tall and the hallway, its kolam and family photos, glows warm gold as the family drifts in to sit near it.",
+            "graphics_and_overlays": "The flame becomes a glowing 'Family Lamp' emblem floating toward the golden scroll.",
+            "audio_and_sfx": "Warm bamboo-flute phrase rising over soft rain.",
+            "on_screen_caption_en": "Trimmed, polished, refilled: the flame stood tall again! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls beside the shining kuthuvilakku; each Tamil seer lights up in 4+3 rhythm with a tiny flame-tip karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on the scroll + flame-tip highlight + phonetic guide below.",
+            "audio_and_sfx": "Veena and gentle mridangam under clear Kural recitation.",
+            "on_screen_caption_en": "குடியென்னும் குன்றா விளக்கம் மடியென்னும் / மாசூர மாய்ந்து கெடும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split screen: on the left, grey soot labelled 'Sloth' smothers a lamp shaped like a family home; on the right, busy hands trim, polish, and refill, keeping the home-lamp blazing.",
+            "graphics_and_overlays": "Icon flow: 'Family = Lamp ➔ Sloth = Soot ➔ Effort = Bright Light'",
+            "audio_and_sfx": "Gentle strings + a soft chime when the light returns.",
+            "on_screen_caption_en": "Laziness is soot that slowly dims a family's bright lamp."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kavya sets the little scissors in a brass tray beside the lamp, ready for tomorrow; the camera drifts back to the steady flame to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #601 · Chapter 61: Unsluggishness' + warm glow.",
+            "audio_and_sfx": "Warm flute cadence + soft bell.",
+            "on_screen_caption_en": "Soot settles where hands stay still. Keep the wick trimmed! 🪔"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 601,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தமிழ் வீடுகளில் அந்தி நேரத்தில் ஏற்றப்படும் குத்துவிளக்கை வைத்து, திருவள்ளுவர் சொல்லும் 'குன்றா விளக்கம்' (அணையாத குடி விளக்கு) மற்றும் 'மடி என்னும் மாசு' (சோம்பல் என்னும் கரி) உவமையைக் குழந்தைகளுக்குக் கண்முன் காட்டுகிறது.",
+          "hook_0_to_3s": "ஒவ்வொரு சாயங்காலமும், அந்தப் பழைய பித்தளை விளக்கின் சுடர் கொஞ்சம் கொஞ்சமாகச் சிறியதானது.",
+          "story": "சுந்தரம் வீட்டு நடையில் இருந்த உயரமான குத்துவிளக்கு மூன்று தலைமுறையாக ஒளி வீசியது. ஆனால் இப்போது யாரும் அதைக் கவனிப்பதில்லை. 'யாராவது திரியைச் சரி பண்ணுவாங்க' என்று அப்பா நினைத்தார். 'நாளைக்குப் பார்க்கலாம்' என்று கொட்டாவி விட்டாள் மூத்த மகள் காவ்யா. திரியில் கரிய மாசு படிந்து, சுடர் ஒரு சின்ன நீலப் புள்ளியாகச் சுருங்கியது. ஒரு மழை மாலையில், நடையே இருண்டு கிடப்பதைக் காவ்யா கவனித்தாள். கத்தரிக்கோலும் மென்துணியும் எடுத்து, கருகிய திரியை வெட்டி, பித்தளையைப் பளபளவென்று துடைத்து, புது எண்ணெய் ஊற்றினாள். சுடர் மீண்டும் நிமிர்ந்து நின்றது; நடை முழுவதும் பொன்னிறமானது.",
+          "kural_recitation": {
+            "tamil_text": "குடியென்னும் குன்றா விளக்கம் மடியென்னும்\nமாசூர மாய்ந்து கெடும்.",
+            "native_pronunciation_guide": "குடி-யென்-னும் · குன்-றா · விளக்-கம் · மடி-யென்-னும் | மா-சூ-ர · மாய்ந்-து · கெ-டும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவன் பிறந்த குடியின் பெருமை என்றும் அணையாத விளக்கு போன்றது என்கிறார் திருவள்ளுவர். ஆனால் சோம்பல் என்னும் மாசு அதன் மேல் படியப் படிய, அந்த ஒளி மங்கி மங்கி அழிந்துவிடும். சுறுசுறுப்பாக இருந்தால், குடும்ப விளக்கு எப்போதும் ஒளிரும்!",
+          "closing_line": "கை ஓய்ந்த இடத்தில் கரி படியும்; திரியைத் தினமும் சீர் செய்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "நாளுக்கு நாள் சுருங்கும் விளக்குச் சுடர்... 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'யாராவது செய்வாங்க', 'நாளைக்குப் பார்க்கலாம்'... திரியில் கரி படிந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நடை இருண்டதைக் கவனித்த காவ்யா திரியைச் சீர் செய்தாள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சுடர் மீண்டும் நிமிர்ந்தது; வீடே பொன்னிறமானது! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடியென்னும் குன்றா விளக்கம் மடியென்னும் / மாசூர மாய்ந்து கெடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சோம்பல் என்னும் மாசு குடும்பப் பெருமையின் ஒளியை மங்கச் செய்யும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "கை ஓய்ந்த இடத்தில் கரி படியும்; திரியைத் தினமும் சீர் செய்! 🪔"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 601,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the beloved Tamil kuthuvilakku (brass oil lamp) lit at dusk in Tamil homes to make Thiruvalluvar's image of the family as a never-fading lamp, and sloth as the grime that smothers it, concrete for ages 5–12.",
+          "hook_0_to_3s": "Every evening, the flame in the old brass lamp burned a little smaller.",
+          "story": "In the Sundaram house, a tall brass kuthuvilakku had glowed in the hallway for three generations. Lately, though, everyone walked right past it. 'Someone else will trim the wick,' thought Appa. 'Tomorrow,' yawned Kavya, the eldest daughter. Black soot crept up the wick, and the flame shrank to a sleepy blue bead. One rainy evening, Kavya noticed how dim and gloomy the hallway had become. She fetched scissors and a soft cloth, snipped the charred wick, rubbed the brass until it gleamed, and poured in fresh oil. The flame stood up tall again, and the whole hallway turned gold.",
+          "kural_recitation": {
+            "tamil_text": "குடியென்னும் குன்றா விளக்கம் மடியென்னும்\nமாசூர மாய்ந்து கெடும்.",
+            "native_pronunciation_guide": "KU-di-YEN-num KUN-draa vi-LAK-kam MA-di-YEN-num / MAA-soo-ra MAAIN-dhu KE-dum"
+          },
+          "meaning": "Thiruvalluvar says a family's good name is like a lamp that can shine forever. But when laziness creeps in, it is like dark soot covering the flame. Little by little, the light fades until it goes out. Stay busy and caring, and your family's lamp stays bright!",
+          "closing_line": "Soot settles where hands stay still. Keep the wick trimmed.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "The lamp's flame got smaller every single evening... 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'Someone else will do it.' 'Tomorrow.' And the soot crept up..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Kavya noticed the gloom and grabbed scissors and a cloth!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Trimmed, polished, refilled: the flame stood tall again! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடியென்னும் குன்றா விளக்கம் மடியென்னும் / மாசூர மாய்ந்து கெடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Laziness is soot that slowly dims a family's bright lamp."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Soot settles where hands stay still. Keep the wick trimmed! 🪔"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 602,
+      "chapter_number": 61,
+      "chapter_name_tamil": "மடியின்மை",
+      "chapter_name_english": "Unsluggishness",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Don't Call It 'Resting'!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Anyone who wants their family to grow strong must call laziness by its true name and refuse to give it room.",
+      "master_script": {
+        "hook_0_to_3s": "\"That's not resting, Arjun. That's being lazy, and you know it!\"",
+        "story": "The tomato plants on the family's terrace were drooping, and it was Arjun's turn to water them. He was sprawled on the swing with a comic book. 'I'm recharging,' he said. His twin, Meera, folded her arms. 'Recharging since lunch? Amma is selling these tomatoes at the Sunday market. If they wilt, our whole family loses out.' Arjun opened his mouth to argue, then looked at the sad, curling leaves. 'Fine. It's laziness,' he muttered. Strangely, saying it out loud made it easier to get up. Together they hauled the watering can up and down the terrace, and by evening the plants stood tall again.",
+        "kural_narration": {
+          "tamil_line1": "மடியை மடியா ஒழுகல் குடியைக்",
+          "tamil_line2": "குடியாக வேண்டு பவர்.",
+          "pronunciation_syllables": "Ma-di-yai Ma-di-yaa O-zhu-gal Ku-di-yaik | Ku-di-yaa-ga Vayn-du Pa-var",
+          "iso_15919": "maṭiyai maṭiyā oḻukal kuṭiyaik / kuṭiyāka vēṇṭu pavar.",
+          "recitation_cadence_note": "Brisk, firm, conversational tempo (~96 BPM). Give a playful repeated stress on 'Madiyai · madiyaa' (naming sloth as sloth), keep 'ozhugal · kudiyaik' steady, pause, then rise with hopeful warmth on 'kudiyaaga · vendu · pavar'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: if you want your family to rise and do well, don't give laziness fancy names like 'just relaxing'. See it for what it really is, sloth, and push it out of your life with steady effort.",
+        "memorable_closing_line": "Name the laziness, and it loses its hiding place."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright, sunny 2D cel-shaded animation with bold outlines, expressive sibling faces, and leafy terrace-garden textures under a wide blue sky.",
+          "color_palette": [
+            "#E63946 (Ripe Tomato Red)",
+            "#52B788 (Terrace Leaf Green)",
+            "#FFB703 (Afternoon Sun Yellow)",
+            "#219EBC (Watering Can Blue)",
+            "#F1FAEE (Whitewashed Wall White)"
+          ],
+          "character_design": "Twins (9): Arjun with messy spiky hair, oversized striped T-shirt, comic book always in hand; Meera with a high ponytail, gardening gloves, and a no-nonsense eyebrow raise. A Chennai rooftop terrace with clay pots, a cane swing, a water tank, and neighbouring rooftops.",
+          "motion_graphics_and_icons": "Speech-bubble 'debate' graphics, a label sticker 'RESTING' peeling off to reveal 'LAZINESS', droop-meter icons on plants, and water arcs that sparkle into the golden scroll."
+        },
+        "audio_direction": {
+          "bgm": "Bouncy ukulele and handclaps (110 BPM) for the sibling banter; a comic tuba 'wah-wah' as plants droop; upbeat mandolin and tabla groove from 0:18 as they work; calm veena and flute at 0:24; cheerful full-band finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Swing creak + comic-book page flip"
+            },
+            {
+              "time": "0:06",
+              "cue": "Sad tuba slide as a leaf droops"
+            },
+            {
+              "time": "0:12",
+              "cue": "Sticker-peel 'rrrip!'"
+            },
+            {
+              "time": "0:18",
+              "cue": "Water splash + bucket clank"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + bright chime"
+            },
+            {
+              "time": "0:44",
+              "cue": "Sibling high-five clap + birdsong"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Chunky rounded comic font, white fill with tomato-red outline, '#52B788' / '#FFB703' leaf-to-sun karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Meera storms into frame, pointing at Arjun lounging on the cane swing with a comic book over his face.",
+            "graphics_and_overlays": "Bold speech bubble: 'That's NOT resting!'",
+            "audio_and_sfx": "Swing creak + comic page flip + playful ukulele sting.",
+            "on_screen_caption_en": "\"That's not resting. That's being lazy!\" 🍅"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Wide shot of the terrace: tomato plants droop, the watering can sits untouched, and Arjun says 'I'm recharging' while Meera explains the Sunday-market plan.",
+            "graphics_and_overlays": "Droop-meter over each plant + a tiny market-stall icon labelled 'Family Income'.",
+            "audio_and_sfx": "Sad tuba slide + bouncy banter rhythm.",
+            "on_screen_caption_en": "Arjun was 'recharging' on the swing instead of watering..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Arjun opens his mouth to argue, then glances at the curling leaves; the 'RESTING' sticker on his forehead peels off to show 'LAZINESS'.",
+            "graphics_and_overlays": "Sticker peel animation: 'RESTING' ➔ 'LAZINESS'",
+            "audio_and_sfx": "Sticker-peel 'rrrip!' + comic record-scratch.",
+            "on_screen_caption_en": "Meera: \"If the plants wilt, our whole family loses!\""
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The twins haul the blue watering can together; plants perk up in quick time-lapse as the sun sets over the rooftops.",
+            "graphics_and_overlays": "Water arcs sparkle; droop-meters flip to green thumbs-up icons.",
+            "audio_and_sfx": "Water splash + upbeat mandolin groove.",
+            "on_screen_caption_en": "\"Fine... it's laziness.\" Saying it made it easier to get up! 💧"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls above the terrace garden; each Tamil seer glows in 4+3 rhythm with a bouncing tomato karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on the scroll + tomato highlight + phonetic guide below.",
+            "audio_and_sfx": "Calm veena and flute under clear Kural recitation.",
+            "on_screen_caption_en": "மடியை மடியா ஒழுகல் குடியைக் / குடியாக வேண்டு பவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A tiny shadowy 'Sloth' creature wears a fancy name tag 'Just Relaxing'; a hand writes its real name 'SLOTH', and it shrinks away as a family house beside it grows a new floor.",
+            "graphics_and_overlays": "Icon flow: 'Name it ➔ Refuse it ➔ Family Rises'",
+            "audio_and_sfx": "Light strings + rising marimba scale.",
+            "on_screen_caption_en": "Want your family to rise? Call laziness by its real name and push it out!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Arjun tosses the comic onto the swing and high-fives Meera beside the glowing red tomatoes, then flops back to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #602 · Chapter 61: Unsluggishness'",
+            "audio_and_sfx": "High-five clap + cheerful full-band finish.",
+            "on_screen_caption_en": "Name the laziness, and it loses its hiding place! 🌱"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 602,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "குடும்பத்தின் மொட்டைமாடித் தோட்டத்தில் விளையும் தக்காளி ஞாயிற்றுக்கிழமை சந்தைக்குப் போகும் சூழலில், இரட்டையர்களின் இயல்பான வாக்குவாதம் மூலம் 'மடியை மடியா' (சோம்பலைச் சோம்பலாகவே காணுதல்) என்ற கருத்தைப் பெரியவர் அறிவுரை இல்லாமலே புரிய வைக்கிறது.",
+          "hook_0_to_3s": "\"அது ஓய்வு இல்ல அர்ஜுன், சோம்பல்! ஒத்துக்கோ!\"",
+          "story": "மொட்டைமாடியில் தக்காளிச் செடிகள் வாடிக் கிடந்தன. இன்னைக்குத் தண்ணீர் ஊற்ற வேண்டியது அர்ஜுனின் முறை. அவனோ ஊஞ்சலில் சாய்ந்து காமிக்ஸ் படித்துக்கொண்டிருந்தான். 'நான் சார்ஜ் ஏத்திக்கிட்டிருக்கேன்' என்றான். இரட்டைச் சகோதரி மீரா கை கட்டி நின்றாள். 'மதியத்திலிருந்தேவா? ஞாயிற்றுக்கிழமை சந்தையில அம்மா இந்தத் தக்காளியைத்தான் விக்கப் போறாங்க. செடி வாடினா நம்ம குடும்பத்துக்கே நஷ்டம்!' அர்ஜுன் வாதாட வாய் திறந்தான்; ஆனால் சுருண்ட இலைகளைப் பார்த்ததும், 'சரி, இது சோம்பல்தான்' என்று முணுமுணுத்தான். உண்மைப் பெயரைச் சொன்னதும் எழுந்திருப்பது சுலபமானது! இருவரும் சேர்ந்து தண்ணீர் ஊற்ற, மாலைக்குள் செடிகள் நிமிர்ந்து நின்றன.",
+          "kural_recitation": {
+            "tamil_text": "மடியை மடியா ஒழுகல் குடியைக்\nகுடியாக வேண்டு பவர்.",
+            "native_pronunciation_guide": "மடி-யை · மடி-யா · ஒழு-கல் · குடி-யைக் | குடி-யா-க · வேண்-டு · பவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தன் குடும்பம் உயர்ந்து சிறக்க வேண்டும் என்று விரும்புபவர்கள், சோம்பலுக்கு 'ஓய்வு', 'சும்மா ரிலாக்ஸ்' போன்ற அழகான பெயர்கள் வைக்கக் கூடாது. சோம்பலைச் சோம்பலாகவே கண்டு, அதை ஒதுக்கி, முயற்சியோடு நடக்க வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "பெயர் சொல்லி அழைத்தால், சோம்பலுக்கு ஒளிய இடமில்லை!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"அது ஓய்வு இல்ல, சோம்பல்!\" 🍅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தண்ணீர் ஊற்ற வேண்டிய அர்ஜுன் ஊஞ்சலில் 'சார்ஜ்' ஏத்தினான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மீரா: \"செடி வாடினா நம்ம குடும்பத்துக்கே நஷ்டம்!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"சரி... இது சோம்பல்தான்!\" பெயர் சொன்னதும் எழுந்தான்! 💧"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மடியை மடியா ஒழுகல் குடியைக் / குடியாக வேண்டு பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "குடும்பம் உயர, சோம்பலைச் சோம்பலாகவே கண்டு ஒதுக்கு!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பெயர் சொல்லி அழைத்தால், சோம்பலுக்கு ஒளிய இடமில்லை! 🌱"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 602,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the Kural on a Tamil family's rooftop vegetable garden whose produce goes to the Sunday market, using everyday sibling banter so children grasp 'calling sloth by its own name' without any adult lecture.",
+          "hook_0_to_3s": "\"That's not resting, Arjun. That's being lazy, and you know it!\"",
+          "story": "The tomato plants on the family's terrace were drooping, and it was Arjun's turn to water them. He was sprawled on the swing with a comic book. 'I'm recharging,' he said. His twin, Meera, folded her arms. 'Recharging since lunch? Amma is selling these tomatoes at the Sunday market. If they wilt, our whole family loses out.' Arjun opened his mouth to argue, then looked at the sad, curling leaves. 'Fine. It's laziness,' he muttered. Strangely, saying it out loud made it easier to get up. Together they hauled the watering can up and down the terrace, and by evening the plants stood tall again.",
+          "kural_recitation": {
+            "tamil_text": "மடியை மடியா ஒழுகல் குடியைக்\nகுடியாக வேண்டு பவர்.",
+            "native_pronunciation_guide": "MA-di-yai MA-di-yaa O-zhu-gal KU-di-yaik / KU-di-yaa-ga VAYN-du PA-var"
+          },
+          "meaning": "Thiruvalluvar says: if you want your family to rise and do well, don't give laziness fancy names like 'just relaxing'. See it for what it really is, sloth, and push it out of your life with steady effort.",
+          "closing_line": "Name the laziness, and it loses its hiding place.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"That's not resting. That's being lazy!\" 🍅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Arjun was 'recharging' on the swing instead of watering..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Meera: \"If the plants wilt, our whole family loses!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"Fine... it's laziness.\" Saying it made it easier to get up! 💧"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மடியை மடியா ஒழுகல் குடியைக் / குடியாக வேண்டு பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Want your family to rise? Call laziness by its real name and push it out!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Name the laziness, and it loses its hiding place! 🌱"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 603,
+      "chapter_number": 61,
+      "chapter_name_tamil": "மடியின்மை",
+      "chapter_name_english": "Unsluggishness",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Weaver Bird Who Hugged His Laziness",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "A foolish one who keeps laziness close to his heart lets his family's home fall apart even before his own day is done.",
+      "master_script": {
+        "hook_0_to_3s": "\"I'm Thoongu the weaver bird, and I am VERY good at napping.\"",
+        "story": "High on a riverside palm, the nest of Thoongu (his name means 'sleep'!) swung in the breeze. 'One loose straw today, two tomorrow, no big deal,' he chirped, snuggling back into his afternoon nap. All around, the other weaver birds wove and tightened from dawn to dusk, but Thoongu hugged his laziness like a cosy pillow. Then the monsoon wind came howling. Strand by strand, his nest unravelled while he was still yawning on the branch. His mate and chicks fluttered safely into a kind neighbour's nest, but Thoongu's home was gone, long before he ever woke up to fix it.",
+        "kural_narration": {
+          "tamil_line1": "மடிமடிக் கொண்டொழுகும் பேதை பிறந்த",
+          "tamil_line2": "குடிமடியும் தன்னினும் முந்து.",
+          "pronunciation_syllables": "Ma-di-ma-dik Kon-do-zhu-gum Pay-dhai Pi-ran-dha | Ku-di-ma-di-yum Than-ni-num Mun-dhu",
+          "iso_15919": "maṭimaṭik koṇṭoḻukum pētai piṟanta / kuṭimaṭiyum taṉṉiṉum muntu.",
+          "recitation_cadence_note": "Storyteller's tempo (~88 BPM) with a gentle warning tone. Roll 'Madimadik · kondozhugum' slowly like a drowsy yawn, give a soft, pitying stress on 'pedhai', pause after 'pirandha', then land 'kudimadiyum · thanninum · mundhu' with firm, clear weight."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns: a person who holds destructive laziness close, like a fool hugging something harmful, will see his family's home and fortune crumble even before he himself is gone. Laziness doesn't only hurt you; it hurts everyone who depends on you.",
+        "memorable_closing_line": "A nest is woven one straw at a time, and lost one nap at a time."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush painterly 2.5D nature-documentary-meets-fable animation with golden riverside light, swaying palmyra fronds, and dramatic teal monsoon skies.",
+          "color_palette": [
+            "#D4A373 (Woven Straw Gold)",
+            "#6A994E (Palmyra Frond Green)",
+            "#264653 (Monsoon Storm Teal)",
+            "#F4A261 (Sunset River Amber)",
+            "#FEFAE0 (Morning Mist Ivory)"
+          ],
+          "character_design": "Thoongu: a round, fluffy yellow-and-brown weaver bird with droopy half-closed eyes and a tiny leaf for a blanket. His mate: sleek, alert, carrying a fresh strand of grass. Three fuzzy chicks peeking out. Busy neighbour weaver birds with tool-like beaks. A tall palmyra tree leaning over a wide Tamil Nadu river.",
+          "motion_graphics_and_icons": "Floating 'Zzz' letters that loosen nest straws, a 'loose-straw counter' ticking up, wind-swirl lines in the storm, and straws that re-weave themselves into the golden palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Lazy, swaying clarinet lullaby (76 BPM) for Thoongu's naps against chirpy flute for the busy neighbours; dark timpani and wind strings at 0:11 for the storm; tender veena and flute at 0:24; soft, hopeful harp finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Tiny bird snore + happy chirp"
+            },
+            {
+              "time": "0:05",
+              "cue": "Straw 'twang' coming loose"
+            },
+            {
+              "time": "0:11",
+              "cue": "Howling monsoon gust + thunder rumble"
+            },
+            {
+              "time": "0:16",
+              "cue": "Rapid wing flutters of the escaping family"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + soft bell"
+            },
+            {
+              "time": "0:44",
+              "cue": "Morning birdsong + single straw tug"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Soft rounded hand-lettered font, ivory fill with deep teal outline, '#D4A373' / '#F4A261' straw-to-amber karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Thoongu pops his head out of his swaying nest straight at the camera, introduces himself proudly, and immediately yawns.",
+            "graphics_and_overlays": "Floating 'Zzz' bubbles + name tag: 'Thoongu = Sleep'",
+            "audio_and_sfx": "Tiny bird snore + happy chirp.",
+            "on_screen_caption_en": "\"I'm Thoongu, and I'm VERY good at napping!\" 🐦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Thoongu waves off a loose straw with his wing and curls up on the branch, while neighbour weaver birds zip back and forth tightening their nests.",
+            "graphics_and_overlays": "Loose-straw counter ticking: '1… 2… 5… 12…'",
+            "audio_and_sfx": "Straw 'twang' + busy chirping + lazy clarinet.",
+            "on_screen_caption_en": "\"One loose straw? No big deal!\" And Thoongu napped again..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Teal storm clouds roll in; the monsoon wind tugs the nest, and straws whip away one by one while Thoongu blinks sleepily on his branch.",
+            "graphics_and_overlays": "Wind-swirl lines + flying straw particles.",
+            "audio_and_sfx": "Howling gust + thunder rumble + timpani rolls.",
+            "on_screen_caption_en": "Then the monsoon wind came, and the nest began to unravel! 🌪️"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "His mate guides the chicks safely into a neighbour's sturdy nest; Thoongu finally wakes to find only a bare branch where his home used to hang.",
+            "graphics_and_overlays": "A single straw floats down and drifts toward the golden scroll.",
+            "audio_and_sfx": "Rapid wing flutters, then a hush and a soft rain patter.",
+            "on_screen_caption_en": "His family flew to safety, but his home was gone before he woke."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls across the rain-washed palm fronds; each Tamil seer glows in 4+3 rhythm with a woven-straw karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on the scroll + straw-knot highlight + phonetic guide below.",
+            "audio_and_sfx": "Tender veena and flute under clear Kural recitation.",
+            "on_screen_caption_en": "மடிமடிக் கொண்டொழுகும் பேதை பிறந்த / குடிமடியும் தன்னினும் முந்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Thoongu hugs a fluffy cloud labelled 'Laziness'; behind him a nest shaped like a family home unravels first, before he even notices; then the cloud bursts and he lets go.",
+            "graphics_and_overlays": "Icon flow: 'Hug Laziness ➔ Home Falls First ➔ Everyone Hurts'",
+            "audio_and_sfx": "Gentle cautionary strings + soft chime.",
+            "on_screen_caption_en": "Hug laziness close, and your family's home falls even before you do."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "At sunrise Thoongu tugs his very first straw tight on a fresh branch, his chicks cheering, then the camera tilts back to the swaying palm to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #603 · Chapter 61: Unsluggishness'",
+            "audio_and_sfx": "Morning birdsong + hopeful harp finish.",
+            "on_screen_caption_en": "A nest is woven one straw at a time, and lost one nap at a time. 🪺"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 603,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆற்றங்கரைப் பனைமரங்களில் தொங்கும் கூடுகளுக்குப் புகழ்பெற்ற தூக்கணாங்குருவியை வைத்து, அழிவு தரும் மடியைத் தனக்குள் கொண்டு ஒழுகும் 'பேதை'யின் நிலையை விலங்குக் கதையாகக் காட்டுகிறது; 'தூங்கு' என்ற பெயரே சோம்பலை நினைவூட்டும்.",
+          "hook_0_to_3s": "\"நான்தான் தூங்கு, ஒரு தூக்கணாங்குருவி. தூங்குறதுல நான்தான் நம்பர் ஒன்!\"",
+          "story": "ஆற்றங்கரைப் பனைமரத்தில் தூங்குவின் கூடு காற்றில் ஆடிக்கொண்டிருந்தது. 'இன்னைக்கு ஒரு நார் தளர்ந்தா என்ன, நாளைக்கு ரெண்டு தளர்ந்தா என்ன?' என்று கீச்சிட்டு, மதியத் தூக்கத்தில் சுருண்டது. பக்கத்துக் குருவிகள் எல்லாம் நாள் முழுக்க நெய்து இறுக்கின. தூங்குவோ சோம்பலை ஒரு மெத்தென்ற தலையணை மாதிரி கட்டிப்பிடித்துக்கொண்டது. ஒருநாள் மழைக்காலக் காற்று ஊளையிட்டு வந்தது. தூங்கு கொட்டாவி விட்டுக்கொண்டிருக்கும்போதே, நார் நாராகக் கூடு பிரிந்து போனது. அதன் துணையும் குஞ்சுகளும் பக்கத்துக் கூட்டுக்குப் பத்திரமாகப் பறந்தன. ஆனால் தூங்கு எழுந்து சரி செய்வதற்கு முன்பே, அதன் வீடு காணாமல் போயிருந்தது.",
+          "kural_recitation": {
+            "tamil_text": "மடிமடிக் கொண்டொழுகும் பேதை பிறந்த\nகுடிமடியும் தன்னினும் முந்து.",
+            "native_pronunciation_guide": "மடி-மடிக் · கொண்-டொழு-கும் · பே-தை · பிறந்-த | குடி-மடி-யும் · தன்-னி-னும் · முந்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அழிவைத் தரும் சோம்பலைத் தன் மனத்துக்குள்ளேயே வைத்துக்கொண்டு வாழும் அறிவில்லாதவன் பிறந்த குடும்பம், அவனுக்கும் முன்பே அழிந்துவிடும் என்கிறார் திருவள்ளுவர். சோம்பல் நம்மை மட்டும் அல்ல, நம்மை நம்பியிருக்கும் எல்லோரையும் பாதிக்கும்.",
+          "closing_line": "கூடு கட்டுவது ஒவ்வொரு நாராக; இழப்பது ஒவ்வொரு தூக்கமாக!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"நான்தான் தூங்கு... தூங்குறதுல நம்பர் ஒன்!\" 🐦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"ஒரு நார் தளர்ந்தா என்ன?\" என்று தூங்கு மீண்டும் தூங்கியது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மழைக்காலக் காற்று வந்தது! கூடு நார் நாராகப் பிரிந்தது! 🌪️"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "குடும்பம் தப்பியது; ஆனால் தூங்கு எழுவதற்கு முன்பே வீடு போனது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மடிமடிக் கொண்டொழுகும் பேதை பிறந்த / குடிமடியும் தன்னினும் முந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சோம்பலைக் கட்டிப்பிடிப்பவனின் குடும்பம் அவனுக்கு முன்பே அழியும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "கூடு கட்டுவது ஒவ்வொரு நாராக; இழப்பது ஒவ்வொரு தூக்கமாக! 🪺"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 603,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the weaver bird (thookanaankuruvi), famous across Tamil Nadu for hanging nests on riverside palmyra trees; the bird's name 'Thoongu' (sleep) playfully echoes the Kural's fool who hugs ruinous sloth close.",
+          "hook_0_to_3s": "\"I'm Thoongu the weaver bird, and I am VERY good at napping.\"",
+          "story": "High on a riverside palm, the nest of Thoongu (his name means 'sleep'!) swung in the breeze. 'One loose straw today, two tomorrow, no big deal,' he chirped, snuggling back into his afternoon nap. All around, the other weaver birds wove and tightened from dawn to dusk, but Thoongu hugged his laziness like a cosy pillow. Then the monsoon wind came howling. Strand by strand, his nest unravelled while he was still yawning on the branch. His mate and chicks fluttered safely into a kind neighbour's nest, but Thoongu's home was gone, long before he ever woke up to fix it.",
+          "kural_recitation": {
+            "tamil_text": "மடிமடிக் கொண்டொழுகும் பேதை பிறந்த\nகுடிமடியும் தன்னினும் முந்து.",
+            "native_pronunciation_guide": "MA-di-ma-dik KON-do-zhu-gum PAY-dhai pi-RAN-dha / KU-di-ma-di-yum THAN-ni-num MUN-dhu"
+          },
+          "meaning": "Thiruvalluvar warns: a person who holds destructive laziness close, like a fool hugging something harmful, will see his family's home and fortune crumble even before he himself is gone. Laziness doesn't only hurt you; it hurts everyone who depends on you.",
+          "closing_line": "A nest is woven one straw at a time, and lost one nap at a time.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"I'm Thoongu, and I'm VERY good at napping!\" 🐦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"One loose straw? No big deal!\" And Thoongu napped again..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then the monsoon wind came, and the nest began to unravel! 🌪️"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "His family flew to safety, but his home was gone before he woke."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மடிமடிக் கொண்டொழுகும் பேதை பிறந்த / குடிமடியும் தன்னினும் முந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Hug laziness close, and your family's home falls even before you do."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "A nest is woven one straw at a time, and lost one nap at a time. 🪺"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 604,
+      "chapter_number": 61,
+      "chapter_name_tamil": "மடியின்மை",
+      "chapter_name_english": "Unsluggishness",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Goat, the Gate, and the Great Big Mess",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When someone sinks into laziness and stops making worthy efforts, their family suffers and small mistakes pile up into big troubles.",
+      "master_script": {
+        "hook_0_to_3s": "CRASH! \"Maaa-aa!\" A goat was standing on the kitchen table.",
+        "story": "It all started small. After school, Ravi was too lazy to latch the front gate. He was too lazy to put the lid back on the rice tin, and too lazy to turn off the dripping tap. So the neighbour's goat strolled right in, munched Paati's freshly washed saree off the clothesline, and leapt onto the table. The rice tin toppled. Ants marched in a long black line. The tap flooded the floor, and Appa skidded straight into a puddle of soggy rice. Ravi stared at the chaos. Three tiny lazy moments had grown into one enormous family disaster. Grumbling, he grabbed the mop, but first, he latched the gate.",
+        "kural_narration": {
+          "tamil_line1": "குடிமடிந்து குற்றம் பெருகும் மடிமடிந்து",
+          "tamil_line2": "மாண்ட உஞற்றி லவர்க்கு.",
+          "pronunciation_syllables": "Ku-di-ma-din-dhu Kut-ram Pe-ru-gum Ma-di-ma-din-dhu | Maan-da U-nyat-ri La-var-ku",
+          "iso_15919": "kuṭimaṭintu kuṟṟam perukum maṭimaṭintu / māṇṭa uñaṟṟi lavarkku.",
+          "recitation_cadence_note": "Lively, slightly rolling tempo (~100 BPM) that mirrors piling-up trouble. Build momentum through 'Kudimadindhu · kutram · perugum', echo the matching sound of 'madimadindhu' playfully, pause, then slow and steady on 'maanda · unyatri · lavarkku' as a clear, serious landing."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: when people sink into laziness and stop doing good, careful work, two things happen. Their family's well-being falls apart, and their faults and mistakes keep multiplying. Skipping small jobs invites big troubles!",
+        "memorable_closing_line": "Lazy little moments don't stay little."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Zany, squash-and-stretch 2D cartoon slapstick with exaggerated expressions, speed lines, and a warm, cluttered Tamil village-home interior.",
+          "color_palette": [
+            "#F77F00 (Marigold Chaos Orange)",
+            "#FCBF49 (Spilled Rice Gold)",
+            "#003049 (Ant Trail Navy)",
+            "#D62828 (Saree Crimson)",
+            "#EAE2B7 (Lime-Wash Wall Beige)"
+          ],
+          "character_design": "Ravi (10): floppy hair, school bag dangling off one shoulder, untucked shirt, comically slow shuffle. A mischievous white goat with a crooked grin and one floppy ear. Paati in a cotton saree with reading glasses on her head. Appa with a towel over his shoulder. A village home with a thinnai, a backyard clothesline, steel rice tin, and brass tap.",
+          "motion_graphics_and_icons": "Domino-chain icons linking each lazy choice to a disaster, 'Lazy Moment #1/#2/#3' counters, cartoon speed lines, a growing 'Trouble Meter', and rice grains that swirl into the golden scroll."
+        },
+        "audio_direction": {
+          "bgm": "Bumbling bassoon-and-xylophone comedy theme (120 BPM) that speeds up with each disaster; a cartoon slide-whistle cascade at 0:11; a sheepish pause at 0:18; calm veena and flute at 0:24; a perky ukulele button at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Plate crash + loud goat bleat"
+            },
+            {
+              "time": "0:04",
+              "cue": "Gate creak, lid clatter, tap drip-drip-drip"
+            },
+            {
+              "time": "0:11",
+              "cue": "Fabric munch + rice-tin clang + slide whistle"
+            },
+            {
+              "time": "0:15",
+              "cue": "Comic 'splat' as Appa slips"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + soft bell"
+            },
+            {
+              "time": "0:44",
+              "cue": "Gate latch 'click!' + goat 'maa?'"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Bouncy cartoon font, white fill with navy outline, '#F77F00' / '#FCBF49' marigold-to-rice karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Smash cut: a white goat stands proudly on the kitchen table among scattered plates, chewing a crimson saree, while Ravi freezes in the doorway.",
+            "graphics_and_overlays": "Big comic burst text: 'CRASH!'",
+            "audio_and_sfx": "Plate crash + loud goat bleat.",
+            "on_screen_caption_en": "CRASH! There's a goat on the kitchen table! 🐐"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rewind effect to after school: Ravi shuffles in, leaves the gate swinging, drops the rice-tin lid beside the tin, and ignores the dripping tap.",
+            "graphics_and_overlays": "Counters pop: 'Lazy Moment #1 · #2 · #3'",
+            "audio_and_sfx": "Gate creak + lid clatter + drip-drip-drip + bumbling bassoon.",
+            "on_screen_caption_en": "Gate open, lid off, tap dripping: three lazy little choices..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The domino chain: goat wanders in, yanks Paati's saree off the line, leaps onto the table, rice tin topples, ants march in a line.",
+            "graphics_and_overlays": "Domino-chain icons linking each lazy moment to a disaster + rising 'Trouble Meter'.",
+            "audio_and_sfx": "Fabric munch + tin clang + slide-whistle cascade.",
+            "on_screen_caption_en": "The goat ate the saree, the rice spilled, the ants marched in!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Appa steps in and skids across the flooded floor into a puddle of soggy rice; Ravi looks at the chaos, realising three tiny lazy moments caused it all.",
+            "graphics_and_overlays": "'3 tiny lazy moments = 1 GIANT mess' equation floats up toward the golden scroll.",
+            "audio_and_sfx": "Comic splat + sheepish trombone 'wah'.",
+            "on_screen_caption_en": "Appa slipped! 3 tiny lazy moments = 1 GIANT family mess! 😵"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls over the now-quiet kitchen; each Tamil seer glows in 4+3 rhythm with a hopping rice-grain karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on the scroll + rice-grain highlight + phonetic guide below.",
+            "audio_and_sfx": "Calm veena and flute under clear Kural recitation.",
+            "on_screen_caption_en": "குடிமடிந்து குற்றம் பெருகும் மடிமடிந்து / மாண்ட உஞற்றி லவர்க்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A cosy family house sinks into a pillow labelled 'Sloth'; as it sinks, little gremlin-shaped 'Faults' multiply around it; when hands start working, the house rises and the gremlins vanish.",
+            "graphics_and_overlays": "Icon flow: 'Sink into Sloth ➔ Family Falls + Faults Multiply'",
+            "audio_and_sfx": "Light pizzicato strings + soft resolving chime.",
+            "on_screen_caption_en": "Sink into laziness, and your family suffers while faults multiply."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ravi latches the gate with a satisfying click and wags a finger at the goat, who peeks back with a cheeky grin to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #604 · Chapter 61: Unsluggishness'",
+            "audio_and_sfx": "Gate latch click + puzzled goat 'maa?' + ukulele button.",
+            "on_screen_caption_en": "Lazy little moments don't stay little! 🧹"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 604,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திண்ணை, கொல்லைப்புறத் துணிக்கொடி, அரிசி டப்பா, ஊர் சுற்றும் பக்கத்து வீட்டு ஆடு என்று கலகலப்பான கிராமத்து வீட்டில், 'குடிமடிந்து குற்றம் பெருகும்' என்ற கருத்தைச் சிரிக்க வைக்கும் தொடர் விபத்தாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "டமால்! \"ம்ம்மேஏஏ!\" சமையலறை மேசை மேல ஒரு ஆடு நின்னுக்கிட்டிருந்தது!",
+          "story": "எல்லாம் சின்னதாத்தான் ஆரம்பிச்சது. பள்ளியிலிருந்து வந்த ரவிக்கு வாசல் கதவைத் தாழ்ப்பாள் போடச் சோம்பல். அரிசி டப்பாவை மூடச் சோம்பல். சொட்டும் குழாயை அடைக்கவும் சோம்பல். அதனால் பக்கத்து வீட்டு ஆடு ஜாலியா உள்ளே நுழைந்து, கொடியில் காய்ந்த பாட்டியின் புடவையைக் கடித்து, மேசை மேல் தாவியது! அரிசி டப்பா கவிழ்ந்தது. எறும்புகள் வரிசையா வந்தன. குழாய்த் தண்ணீர் தரையெல்லாம் பரவியது; அப்பா அரிசிக் குட்டையில் சறுக்கி விழுந்தார்! மூன்று சின்னச் சோம்பல் நொடிகள் ஒரு பெரிய குடும்பக் குழப்பம் ஆனது. ரவி முணுமுணுத்துக்கொண்டே துடைப்பத்தை எடுத்தான், ஆனால் முதலில் கதவைத் தாழ்ப்பாள் போட்டுவிட்டு!",
+          "kural_recitation": {
+            "tamil_text": "குடிமடிந்து குற்றம் பெருகும் மடிமடிந்து\nமாண்ட உஞற்றி லவர்க்கு.",
+            "native_pronunciation_guide": "குடி-மடிந்-து · குற்-றம் · பெரு-கும் · மடி-மடிந்-து | மாண்-ட · உஞற்-றி · லவர்க்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "சோம்பலில் விழுந்து, சிறந்த முயற்சி எதுவும் செய்யாமல் இருப்பவர்களுக்கு, குடும்பத்தின் பெருமையும் நலமும் அழியும்; குற்றங்களும் தவறுகளும் பெருகிக்கொண்டே போகும் என்கிறார் திருவள்ளுவர். சின்ன வேலைகளைத் தள்ளிப்போட்டால் பெரிய பிரச்சனைகள் வரும்!",
+          "closing_line": "சின்னச் சோம்பல் சின்னதாவே இருக்காது!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டமால்! மேசை மேல ஒரு ஆடு! 🐐"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கதவு திறந்து, டப்பா மூடாமல், குழாய் சொட்ட... ரவியின் மூன்று சோம்பல்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆடு புடவையைக் கடித்தது, அரிசி கவிழ்ந்தது, எறும்புகள் வந்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அப்பா சறுக்கினார்! மூன்று சின்னச் சோம்பல் = ஒரு பெரிய குழப்பம்! 😵"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடிமடிந்து குற்றம் பெருகும் மடிமடிந்து / மாண்ட உஞற்றி லவர்க்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சோம்பலில் விழுந்தால் குடும்பம் சரியும், குற்றங்கள் பெருகும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "சின்னச் சோம்பல் சின்னதாவே இருக்காது! 🧹"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 604,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the Kural in a lively Tamil village home with a thinnai, a backyard clothesline, a steel rice tin, and a wandering neighbourhood goat, turning 'faults multiply' into a laugh-out-loud domino chain for ages 5–12.",
+          "hook_0_to_3s": "CRASH! \"Maaa-aa!\" A goat was standing on the kitchen table.",
+          "story": "It all started small. After school, Ravi was too lazy to latch the front gate. He was too lazy to put the lid back on the rice tin, and too lazy to turn off the dripping tap. So the neighbour's goat strolled right in, munched Paati's freshly washed saree off the clothesline, and leapt onto the table. The rice tin toppled. Ants marched in a long black line. The tap flooded the floor, and Appa skidded straight into a puddle of soggy rice. Ravi stared at the chaos. Three tiny lazy moments had grown into one enormous family disaster. Grumbling, he grabbed the mop, but first, he latched the gate.",
+          "kural_recitation": {
+            "tamil_text": "குடிமடிந்து குற்றம் பெருகும் மடிமடிந்து\nமாண்ட உஞற்றி லவர்க்கு.",
+            "native_pronunciation_guide": "KU-di-ma-DIN-dhu KUT-ram pe-RU-gum MA-di-ma-DIN-dhu / MAAN-da u-NYAT-ri la-VAR-ku"
+          },
+          "meaning": "Thiruvalluvar says: when people sink into laziness and stop doing good, careful work, two things happen. Their family's well-being falls apart, and their faults and mistakes keep multiplying. Skipping small jobs invites big troubles!",
+          "closing_line": "Lazy little moments don't stay little.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CRASH! There's a goat on the kitchen table! 🐐"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Gate open, lid off, tap dripping: three lazy little choices..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The goat ate the saree, the rice spilled, the ants marched in!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Appa slipped! 3 tiny lazy moments = 1 GIANT family mess! 😵"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடிமடிந்து குற்றம் பெருகும் மடிமடிந்து / மாண்ட உஞற்றி லவர்க்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Sink into laziness, and your family suffers while faults multiply."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Lazy little moments don't stay little! 🧹"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 605,
+      "chapter_number": 61,
+      "chapter_name_tamil": "மடியின்மை",
+      "chapter_name_english": "Unsluggishness",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Four Pretty Boats That Always Sink",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Delay, forgetfulness, laziness, and too much sleep feel comfortable and fun, but they are pleasure boats that carry people straight to ruin.",
+      "master_script": {
+        "hook_0_to_3s": "What has four bright sails, soft cushions, and always sinks in the middle of the river?",
+        "story": "Long ago, at a busy river ferry, a young cloth-seller named Maran had to cross before the morning market. Four painted boats bobbed at the shore, each piled with silk cushions and a name stitched on its sail: Later, Forgot, Lazy, and Snooze. 'Climb aboard, rest your feet,' they seemed to whisper. But old Valli the ferrywoman tapped her oar against her plain wooden boat. 'Those four leak, my boy. They're comfy until midstream, then down they go, with your cloth and your market day.' Maran chose Valli's sturdy boat, rowed alongside her, and reached the market before anyone else.",
+        "kural_narration": {
+          "tamil_line1": "நெடுநீர் மறவி மடிதுயில் நான்கும்",
+          "tamil_line2": "கெடுநீரார் காமக் கலன்.",
+          "pronunciation_syllables": "Ne-du-neer Ma-ra-vi Ma-di-thu-yil Naan-gum | Ke-du-nee-raar Kaa-mak Ka-lan",
+          "iso_15919": "neṭunīr maṟavi maṭituyil nāṉkum / keṭunīrār kāmak kalaṉ.",
+          "recitation_cadence_note": "Flowing, oar-stroke tempo (~86 BPM), like a boat song. Count the four habits with an even, rowing beat ('Nedu-neer · maravi · madi-thuyil · naangum'), pause, then let 'kedu-neeraar · kaamak · kalan' glide down to a calm but solemn landing."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar names four habits: putting things off, forgetting, being lazy, and oversleeping. To people heading for ruin, these feel like cosy pleasure boats, but they sink and carry dreams down with them. Choose effort, the boat that floats!",
+        "memorable_closing_line": "Comfort that leaks is no boat at all. Pick up the oar."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Timeless folktale animation in the style of a hand-painted Tanjore-inspired scroll come to life: gold-leaf accents, flat decorative patterns, and shimmering river water.",
+          "color_palette": [
+            "#C9A227 (Tanjore Gold Leaf)",
+            "#1D3557 (Deep River Indigo)",
+            "#E76F51 (Painted Sail Coral)",
+            "#8D6E63 (Weathered Oar Brown)",
+            "#F8EDEB (Dawn Mist Blush)"
+          ],
+          "character_design": "Maran (16): lean young cloth-seller with a cloth bundle on his head, a white veshti, and eager eyes. Valli: an old, strong ferrywoman with silver hair in a bun, sun-creased smile, and a sturdy bamboo oar. Four flamboyant boats with cushions and painted sails reading Later, Forgot, Lazy, Snooze. An ancient stone river ghat with temple gopurams on the far bank.",
+          "motion_graphics_and_icons": "Each sail's name glows with a sleepy icon (hourglass, cloud-brain, sloth, moon), tiny leak droplets sparkle in the hulls, oar ripples form a path across the river, and the ripples curl into the golden palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Mysterious riddle motif on santoor (84 BPM) for the hook; a soft, tempting waltz on strings for the painted boats; a steady oar-stroke rhythm on mridangam and nadaswaram from 0:18; serene veena at 0:24; triumphant folk-ensemble finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Gentle river lapping + mysterious chime"
+            },
+            {
+              "time": "0:05",
+              "cue": "Silk rustle + dreamy whisper 'rest your feet…'"
+            },
+            {
+              "time": "0:12",
+              "cue": "Wooden oar tap + tiny water-leak trickle"
+            },
+            {
+              "time": "0:18",
+              "cue": "Rhythmic oar splashes"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + temple bell across water"
+            },
+            {
+              "time": "0:44",
+              "cue": "Bustling market chatter + boat bump on shore"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Elegant rounded serif font, blush-white fill with indigo outline, '#C9A227' / '#E76F51' gold-to-coral karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A slow pan across a misty dawn river reveals four gorgeous painted boats with puffy cushions bobbing at the ghat, their sails fluttering.",
+            "graphics_and_overlays": "Riddle card in gold leaf: '4 sails · soft cushions · always sink?'",
+            "audio_and_sfx": "River lapping + mysterious santoor chime.",
+            "on_screen_caption_en": "Four bright sails, soft cushions... and they ALWAYS sink! ⛵"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Maran hurries down the stone steps with his cloth bundle; the four sails glow with their names Later, Forgot, Lazy, and Snooze, and cushions fluff themselves invitingly.",
+            "graphics_and_overlays": "Sail icons pop: hourglass, foggy brain, sloth, moon.",
+            "audio_and_sfx": "Silk rustle + tempting string waltz + dreamy whisper.",
+            "on_screen_caption_en": "Later, Forgot, Lazy, Snooze: four comfy boats called to Maran..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Valli taps her oar on her plain boat and points: water quietly trickles through tiny holes hidden under the silk cushions of all four boats.",
+            "graphics_and_overlays": "Zoom-in circles highlighting leak droplets.",
+            "audio_and_sfx": "Wooden oar tap + water-leak trickle.",
+            "on_screen_caption_en": "Valli the ferrywoman: \"Those four leak, my boy!\""
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Maran climbs into Valli's sturdy boat and they row together across the shimmering river, while one empty painted boat drifts off and sinks with a 'bloop'.",
+            "graphics_and_overlays": "Oar ripples form a glowing path that flows toward the golden scroll.",
+            "audio_and_sfx": "Rhythmic oar splashes + mridangam groove + comic 'bloop'.",
+            "on_screen_caption_en": "Maran rowed the sturdy boat and reached the market first! 🚣"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls over the river like a sail; each Tamil seer glows in 4+3 rhythm with a tiny paper-boat karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on the scroll + paper-boat highlight + phonetic guide below.",
+            "audio_and_sfx": "Serene veena under clear Kural recitation.",
+            "on_screen_caption_en": "நெடுநீர் மறவி மடிதுயில் நான்கும் / கெடுநீரார் காமக் கலன்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "The four boats line up, labelled Delay, Forgetfulness, Laziness, Oversleep; they look cosy, then tilt and sink, while a simple boat labelled 'Effort' sails safely to a bright shore.",
+            "graphics_and_overlays": "Icon flow: '4 Comfy Habits = Pleasure Boats ➔ Sink ➔ Effort Floats!'",
+            "audio_and_sfx": "Gentle strings + bright chime as 'Effort' lands.",
+            "on_screen_caption_en": "Delay, forgetting, laziness, and oversleeping: pleasure boats that sink!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Maran unrolls his cloth at the bustling market as Valli waves from the river, then the camera drifts back to the misty ghat to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #605 · Chapter 61: Unsluggishness'",
+            "audio_and_sfx": "Market chatter + triumphant folk-ensemble finish.",
+            "on_screen_caption_en": "Comfort that leaks is no boat at all. Pick up the oar! 🚣"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 605,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பழங்காலப் படகுத்துறைக் கதையாக, அறிவுள்ள படகோட்டிப் பாட்டியின் மூலம், திருவள்ளுவரின் 'காமக் கலன்' (விரும்பி ஏறும் இன்பப் படகு) உவமையையும் நெடுநீர், மறவி, மடி, துயில் என்ற நான்கு பழக்கங்களையும் நான்கு வண்ணப் படகுகளாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "நான்கு வண்ணப் பாய்மரம், மெத்தென்ற மெத்தை, ஆனால் ஆற்றின் நடுவில் எப்போதும் மூழ்கும். அது என்ன?",
+          "story": "முன்னொரு காலத்தில், பரபரப்பான ஒரு படகுத்துறையில், துணி வியாபாரி இளைஞன் மாறன் காலைச் சந்தைக்கு முன் ஆற்றைக் கடக்க வேண்டியிருந்தது. கரையில் நான்கு வண்ணப் படகுகள் ஆடின; ஒவ்வொன்றிலும் பட்டு மெத்தை, பாயில் ஒரு பெயர்: 'அப்புறம்', 'மறந்துட்டேன்', 'சோம்பல்', 'தூக்கம்'. 'ஏறிக்கோ, கால் நீட்டி ஓய்வெடு!' என்று அவை அழைப்பது போல் இருந்தது. ஆனால் படகோட்டி வள்ளிப் பாட்டி தன் எளிய மரப்படகில் துடுப்பைத் தட்டினாள். 'அந்த நாலும் ஓட்டைப் படகுகள், தம்பி. நடு ஆறு வரைக்கும் சுகம்; அப்புறம் உன் துணியும் சந்தை நாளும் சேர்ந்து மூழ்கிடும்!' மாறன் வள்ளிப் பாட்டியின் உறுதியான படகில் ஏறி, அவளோடு சேர்ந்து துடுப்புப் போட்டு, எல்லோருக்கும் முன் சந்தையை அடைந்தான்.",
+          "kural_recitation": {
+            "tamil_text": "நெடுநீர் மறவி மடிதுயில் நான்கும்\nகெடுநீரார் காமக் கலன்.",
+            "native_pronunciation_guide": "நெடு-நீர் · மற-வி · மடி-துயில் · நான்-கும் | கெடு-நீ-ரார் · கா-மக் · கலன் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "காலம் தாழ்த்துதல், மறதி, சோம்பல், அளவுக்கு மீறிய தூக்கம் ஆகிய நான்கும், கெட்டுப்போகப் போகிறவர்கள் விரும்பி ஏறும் இன்பப் படகுகள் என்கிறார் திருவள்ளுவர். பார்க்கச் சுகமாகத் தெரிந்தாலும், அவை நம் கனவுகளை மூழ்கடித்துவிடும். முயற்சி என்னும் படகே கரை சேர்க்கும்!",
+          "closing_line": "ஓட்டைச் சுகம் படகே அல்ல; துடுப்பை எடு!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "நான்கு அழகான படகுகள்... ஆனால் எப்போதும் மூழ்கும்! ⛵"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'அப்புறம்', 'மறந்துட்டேன்', 'சோம்பல்', 'தூக்கம்': மாறனை அழைத்த படகுகள்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வள்ளிப் பாட்டி: \"அந்த நாலும் ஓட்டைப் படகுகள், தம்பி!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உறுதியான படகில் துடுப்புப் போட்டு மாறன் முதலில் கரை சேர்ந்தான்! 🚣"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நெடுநீர் மறவி மடிதுயில் நான்கும் / கெடுநீரார் காமக் கலன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "காலம் தாழ்த்தல், மறதி, சோம்பல், அதிகத் தூக்கம்: அழிவுக்கான இன்பப் படகுகள்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "ஓட்டைச் சுகம் படகே அல்ல; துடுப்பை எடு! 🚣"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 605,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "A timeless Tamil river-ferry folktale with a wise old ferrywoman, turning Thiruvalluvar's striking metaphor 'kaamak kalan' (alluring pleasure-boat) and the four habits of delay, forgetfulness, sloth, and oversleep into four painted boats.",
+          "hook_0_to_3s": "What has four bright sails, soft cushions, and always sinks in the middle of the river?",
+          "story": "Long ago, at a busy river ferry, a young cloth-seller named Maran had to cross before the morning market. Four painted boats bobbed at the shore, each piled with silk cushions and a name stitched on its sail: Later, Forgot, Lazy, and Snooze. 'Climb aboard, rest your feet,' they seemed to whisper. But old Valli the ferrywoman tapped her oar against her plain wooden boat. 'Those four leak, my boy. They're comfy until midstream, then down they go, with your cloth and your market day.' Maran chose Valli's sturdy boat, rowed alongside her, and reached the market before anyone else.",
+          "kural_recitation": {
+            "tamil_text": "நெடுநீர் மறவி மடிதுயில் நான்கும்\nகெடுநீரார் காமக் கலன்.",
+            "native_pronunciation_guide": "NE-du-neer MA-ra-vi MA-di-THU-yil NAAN-gum / KE-du-NEE-raar KAA-mak KA-lan"
+          },
+          "meaning": "Thiruvalluvar names four habits: putting things off, forgetting, being lazy, and oversleeping. To people heading for ruin, these feel like cosy pleasure boats, but they sink and carry dreams down with them. Choose effort, the boat that floats!",
+          "closing_line": "Comfort that leaks is no boat at all. Pick up the oar.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Four bright sails, soft cushions... and they ALWAYS sink! ⛵"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Later, Forgot, Lazy, Snooze: four comfy boats called to Maran..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Valli the ferrywoman: \"Those four leak, my boy!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Maran rowed the sturdy boat and reached the market first! 🚣"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நெடுநீர் மறவி மடிதுயில் நான்கும் / கெடுநீரார் காமக் கலன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Delay, forgetting, laziness, and oversleeping: pleasure boats that sink!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Comfort that leaks is no boat at all. Pick up the oar! 🚣"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 606,
+      "chapter_number": 61,
+      "chapter_name_tamil": "மடியின்மை",
+      "chapter_name_english": "Unsluggishness",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Royal Seeds That Never Sprouted",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even a king's generous gift brings nothing to a lazy person; only steady effort turns good fortune into real fruit.",
+      "master_script": {
+        "hook_0_to_3s": "Ravi won a whole box of royal prize seeds, and he planted exactly none of them.",
+        "story": "At the palace garden fair, the Raja himself handed nine-year-old Ravi a velvet box of golden tomato seeds. 'Grow me a feast!' he laughed. Ravi had a plan: no digging, no watering, just clever shortcuts. He tied a leaky watering can to Pappu the dog's collar. Pappu spotted a cat, zoomed off, and watered Mrs. Kamala's drying saris instead. The seeds sat in their box, cozy and dry. Next door, little Nila planted plain market seeds and watered them every single morning. By summer, Nila's basket overflowed with tomatoes. Ravi's royal box? Still full.",
+        "kural_narration": {
+          "tamil_line1": "படியுடையார் பற்றமைந்தக் கண்ணும் மடியுடையார்",
+          "tamil_line2": "மாண்பயன் எய்தல் அரிது.",
+          "pronunciation_syllables": "Pa-ti-yu-tai-yaar Pat-ra-main-dhak Kan-num Ma-ti-yu-tai-yaar | Maan-pa-yan Ey-dhal A-ri-dhu",
+          "iso_15919": "paṭiyuṭaiyār paṟṟamaintak kaṇṇum maṭiyuṭaiyār / māṇpayaṉ eytal aritu.",
+          "recitation_cadence_note": "Light, bouncy storytelling tempo (~92 BPM). Glide through the first three seers, then lean playfully on 'மடியுடையார்' (the lazy ones) with a gentle shake of the head; pause, and land 'மாண்பயன் எய்தல் அரிது' slowly and clearly, letting 'அரிது' fall like a soft drumbeat."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: even if a lazy person is handed the riches and kindness of great kings, they will rarely get any real, lasting good from it. A gift is only a seed. Without effort to look after it, it never grows into anything wonderful.",
+        "memorable_closing_line": "A gift can open the door, but only effort walks you through it."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright 2D cut-paper comic animation with springy squash-and-stretch timing, sun-washed garden textures, and exaggerated cartoon motion lines.",
+          "color_palette": [
+            "#E63946 (Ripe Tomato Red)",
+            "#FFB703 (Royal Seed Gold)",
+            "#8AC926 (Sprout Lime Green)",
+            "#6A4C93 (Velvet Box Purple)",
+            "#FFF8E7 (Sunny Courtyard Cream)"
+          ],
+          "character_design": "Ravi (age 9): spiky hair, oversized sunhat, sly grin, orange kurta with soil-free spotless knees. Nila (age 6): two braids, tiny tin watering can, muddy toes. Pappu: a floppy-eared brown village dog. The Raja: round, jolly, jewelled turban. Setting: neighbouring Tamil village courtyards with clotheslines and clay pots.",
+          "motion_graphics_and_icons": "Comic 'BRILLIANT IDEA!' lightbulb pops, dotted-line dog chase path, splash bursts on saris, calendar pages flipping, and a growing-versus-empty pot split-screen meter."
+        },
+        "audio_direction": {
+          "bgm": "Playful bassoon and pizzicato comedy theme (112 BPM) for Ravi's schemes; slapstick xylophone runs during the dog chase; settles into gentle nadaswaram and mridangam for the Kural at 0:24; ends on a cheeky tuba-and-flute sting.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Velvet box creak + royal trumpet toot"
+            },
+            {
+              "time": "0:07",
+              "cue": "Rope knot squeak + tin can rattle"
+            },
+            {
+              "time": "0:12",
+              "cue": "Dog bark, cat yowl, and big water SPLOOSH"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft daily water-pour trickles + sprout pop"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + temple bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Empty box hollow 'tok' + comic slide whistle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical, lower-middle safe zone. Chunky rounded comic font, white fill with deep purple outline, '#FFB703' gold karaoke highlight bouncing seer by seer.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Ravi holds up a sparkling velvet box of golden seeds toward camera, then dramatically tosses it onto a shelf and flops into a hammock.",
+            "graphics_and_overlays": "Stamp graphic: 'PLANTED: 0' with a cartoon zero spinning.",
+            "audio_and_sfx": "Trumpet toot + hammock creak.",
+            "on_screen_caption_en": "Royal prize seeds… planted: ZERO 🌱"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "At the palace fair the jolly Raja hands Ravi the box. Back home, Ravi ties a dripping watering can to Pappu's collar with a proud thumbs-up.",
+            "graphics_and_overlays": "Blueprint doodle: 'Lazy Genius Plan: Dog = Sprinkler'.",
+            "audio_and_sfx": "Comedy bassoon + rope squeak + tin rattle.",
+            "on_screen_caption_en": "Ravi's 'genius' plan: a dog as a sprinkler!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Pappu spots a cat, zooms off in a dust cloud, and soaks Mrs. Kamala's colourful saris on the line. Ravi hides behind a pot.",
+            "graphics_and_overlays": "Dotted chase path, splash bursts, 'OOPS!' bubble.",
+            "audio_and_sfx": "Bark, yowl, SPLOOSH, xylophone run.",
+            "on_screen_caption_en": "Pappu chased a cat and soaked the saris! 💦"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Calendar pages flip. Ravi's seed box gathers dust; next door, Nila waters her plain pots every dawn as tiny green sprouts rise.",
+            "graphics_and_overlays": "Split-screen meter: 'Royal seeds + no effort = 0' vs 'Plain seeds + daily care = 🍅'.",
+            "audio_and_sfx": "Gentle trickles + sprout pops + soft flute.",
+            "on_screen_caption_en": "Nila watered plain seeds every day. Ravi didn't."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls over the two courtyards; each seer lights up in 4+3 rhythm with a bouncing golden seed marker.",
+            "graphics_and_overlays": "Full Tamil couplet + bouncing seed karaoke + phonetic line below.",
+            "audio_and_sfx": "Veena and mridangam behind clear Kural recitation.",
+            "on_screen_caption_en": "படியுடையார் பற்றமைந்தக் கண்ணும் மடியுடையார் / மாண்பயன் எய்தல் அரிது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Ravi peers into his still-full royal box while Nila's basket overflows. A crown icon pours gifts onto a sleeping figure, but nothing grows.",
+            "graphics_and_overlays": "Icon flow: 'Big gift + lazy hands = no harvest' ➔ 'Small gift + busy hands = feast!'",
+            "audio_and_sfx": "Warm strings + light marimba.",
+            "on_screen_caption_en": "Even a king's gift gives nothing to lazy hands."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ravi finally grabs a trowel, Nila tosses him a tomato, and Pappu trots by dripping wet, looping back to the hammock shot.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #606 · Chapter 61: Unsluggishness'.",
+            "audio_and_sfx": "Slide whistle + tuba sting + giggle.",
+            "on_screen_caption_en": "A gift opens the door; effort walks you through! 🍅"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 606,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "கிராமத் திருவிழா, ராஜாவின் பரிசு விதைகள், கொடியில் காயும் சேலைகள், தினமும் நீர் ஊற்றும் சிறுமி என்று பழக்கமான தமிழ்க் காட்சிகள் வழியாக 'படியுடையார் பற்று' என்ற அரசர் அருளின் கருத்தை குழந்தைகளுக்குப் புரிய வைக்கிறது.",
+          "hook_0_to_3s": "ராஜா கொடுத்த பரிசு விதைகள் ஒரு பெட்டி நிறைய! ரவி அதில் ஒன்றைக்கூட நடவில்லை.",
+          "story": "அரண்மனைத் தோட்டத் திருவிழாவில் ராஜாவே ஒன்பது வயசு ரவியிடம் தங்கத் தக்காளி விதைப் பெட்டியைக் கொடுத்தார். 'எனக்கு ஒரு விருந்து வளர்த்துக் கொடு!' என்று சிரித்தார். ரவிக்கோ தோண்டவும் வேண்டாம், தண்ணீர் ஊற்றவும் வேண்டாம், குறுக்கு வழி போதும்! ஓட்டை வாளியை பப்பு நாயின் கழுத்தில் கட்டினான். பப்பு ஒரு பூனையைப் பார்த்துப் பாய்ந்து ஓடி, கமலா அம்மாவின் காயும் சேலைகளையெல்லாம் நனைத்துவிட்டது! விதைகளோ பெட்டிக்குள்ளேயே தூங்கின. பக்கத்து வீட்டு நிலா சாதாரண சந்தை விதைகளை நட்டு, தினமும் காலையில் தண்ணீர் ஊற்றினாள். கோடையில் அவள் கூடை நிறைய தக்காளி! ரவியின் ராஜ பெட்டி? இன்னும் நிறைந்தே இருந்தது.",
+          "kural_recitation": {
+            "tamil_text": "படியுடையார் பற்றமைந்தக் கண்ணும் மடியுடையார்\nமாண்பயன் எய்தல் அரிது.",
+            "native_pronunciation_guide": "படி-யு-டை-யார் · பற்-ற-மைந்-தக் · கண்-ணும் · மடி-யு-டை-யார் | மாண்-பயன் · எய்-தல் · அரி-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பெரிய அரசர்களின் செல்வமும் அன்பும் தானாகவே வந்து சேர்ந்தாலும், சோம்பல் உடையவர் அதனால் சிறந்த பயனை அடைவது அரிது என்கிறார் திருவள்ளுவர். பரிசு ஒரு விதை மட்டுமே; அதைக் காக்கும் முயற்சி இல்லாவிட்டால் அது ஒருபோதும் வளராது.",
+          "closing_line": "பரிசு கதவைத் திறக்கும்; முயற்சிதான் உள்ளே அழைத்துச் செல்லும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ராஜாவின் பரிசு விதைகள்… நட்டது: பூஜ்ஜியம் 🌱"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ரவியின் 'புத்திசாலி' திட்டம்: நாயே தண்ணீர் ஊற்றும்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பப்பு பூனையைத் துரத்தி சேலைகளை நனைத்தது! 💦"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நிலா தினமும் நீர் ஊற்றினாள்; ரவி ஊற்றவில்லை."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "படியுடையார் பற்றமைந்தக் கண்ணும் மடியுடையார் / மாண்பயன் எய்தல் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சோம்பல் கைகளுக்கு ராஜ பரிசும் பயன் தராது."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பரிசு கதவைத் திறக்கும்; முயற்சி உள்ளே அழைக்கும்! 🍅"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 606,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a child-scale version of 'the favour of princes': a Raja's prize seeds at a village fair, so ages 5–12 can laugh at Ravi's shortcut schemes and see why a gift alone yields no fruit.",
+          "hook_0_to_3s": "Ravi won a whole box of royal prize seeds, and he planted exactly none of them.",
+          "story": "At the palace garden fair, the Raja himself handed nine-year-old Ravi a velvet box of golden tomato seeds. 'Grow me a feast!' he laughed. Ravi had a plan: no digging, no watering, just clever shortcuts. He tied a leaky watering can to Pappu the dog's collar. Pappu spotted a cat, zoomed off, and watered Mrs. Kamala's drying saris instead. The seeds sat in their box, cozy and dry. Next door, little Nila planted plain market seeds and watered them every single morning. By summer, Nila's basket overflowed with tomatoes. Ravi's royal box? Still full.",
+          "kural_recitation": {
+            "tamil_text": "படியுடையார் பற்றமைந்தக் கண்ணும் மடியுடையார்\nமாண்பயன் எய்தல் அரிது.",
+            "native_pronunciation_guide": "PUH-ti-yoo-tai-yaar PUT-ra-main-dhuk KUN-num MUH-ti-yoo-tai-yaar / MAAN-puh-yun AY-dhul UH-ri-dhu"
+          },
+          "meaning": "Thiruvalluvar says: even if a lazy person is handed the riches and kindness of great kings, they will rarely get any real, lasting good from it. A gift is only a seed. Without effort to look after it, it never grows into anything wonderful.",
+          "closing_line": "A gift can open the door, but only effort walks you through it.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Royal prize seeds… planted: ZERO 🌱"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ravi's 'genius' plan: a dog as a sprinkler!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Pappu chased a cat and soaked the saris! 💦"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Nila watered plain seeds every day. Ravi didn't."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "படியுடையார் பற்றமைந்தக் கண்ணும் மடியுடையார் / மாண்பயன் எய்தல் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even a king's gift gives nothing to lazy hands."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A gift opens the door; effort walks you through! 🍅"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 607,
+      "chapter_number": 61,
+      "chapter_name_tamil": "மடியின்மை",
+      "chapter_name_english": "Unsluggishness",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Five More Minutes… and a Lot of Teasing",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "People who cling to laziness and skip worthy effort end up hearing scolding and teasing; working hard keeps your head high.",
+      "master_script": {
+        "hook_0_to_3s": "\"Five more minutes, I promise!\" mumbled Arjun from under the blanket.",
+        "story": "Arjun and his cousin Meena, both ten, had one week to build a model lighthouse for the science fair. Every day Meena cut cardboard and wired the tiny bulb. Every day Arjun said, 'Five more minutes,' and napped. On fair day, the lighthouse leaned like a sleepy giraffe, because Arjun's half was never glued. Classmates snickered: 'Did the lighthouse take a nap too?' Arjun's ears burned. That evening he didn't wait to be told. 'I messed up. Can we fix it together tomorrow, at six?' Meena handed him the glue. 'Six sharp. No snooze button.'",
+        "kural_narration": {
+          "tamil_line1": "இடிபுரிந்து எள்ளுஞ்சொல் கேட்பர் மடிபுரிந்து",
+          "tamil_line2": "மாண்ட உஞற்றி லவர்.",
+          "pronunciation_syllables": "I-ti-pu-rin-dhu El-lunj-chol Ket-par Ma-ti-pu-rin-dhu | Maan-ta Ug-nat-ri La-var",
+          "iso_15919": "iṭipurintu eḷḷuñcol kēṭpar maṭipurintu / māṇṭa uñaṟṟi lavar.",
+          "recitation_cadence_note": "Conversational, slightly wry tempo (~88 BPM). Give 'இடிபுரிந்து' a firm, knocking stress, slow down on 'எள்ளுஞ்சொல் கேட்பர்' as if hearing the teasing, then pause before 'மடிபுரிந்து'. Finish 'மாண்ட உஞற்றி லவர்' steadily and evenly."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns: people who love laziness and never try worthy, noble work will have to hear scolding first, and then mocking words from others. Hard work protects your good name; laziness invites teasing.",
+        "memorable_closing_line": "Snooze today, get teased tomorrow."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm 3D-stylized slice-of-school animation with soft rim lighting, cardboard and craft-paper textures, and expressive close-ups for comic timing.",
+          "color_palette": [
+            "#1D3557 (Night Lighthouse Navy)",
+            "#F4A261 (Cardboard Tan)",
+            "#FFE066 (Tiny Bulb Yellow)",
+            "#E76F51 (Burning Ears Coral)",
+            "#A8DADC (Science Fair Mint)"
+          ],
+          "character_design": "Arjun (age 10): messy curls, oversized striped pyjama shirt, blanket cape, sleepy half-moon eyes. Meena (age 10): neat ponytail, safety goggles on forehead, glue gun holstered like a tool belt. Classmates in school uniforms. Settings: shared bedroom-workshop with cardboard scraps and a school hall science fair.",
+          "motion_graphics_and_icons": "Floating 'Zzz' letters that stack up like bricks, day-counter cards (Mon–Sun), a wobbling lighthouse tilt meter, teasing speech bubbles that bonk Arjun's head, and a bright alarm clock reading 6:00."
+        },
+        "audio_direction": {
+          "bgm": "Soft lo-fi ukulele and snapping fingers (96 BPM) for the cousin banter; a deflating trombone wobble at the fair; calm veena and kanjira for the Kural at 0:24; hopeful handclap groove rising at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Blanket rustle + muffled yawn"
+            },
+            {
+              "time": "0:05",
+              "cue": "Scissors snipping cardboard + snore whistle"
+            },
+            {
+              "time": "0:12",
+              "cue": "Lighthouse creak and tilt + classroom snickers"
+            },
+            {
+              "time": "0:19",
+              "cue": "Glue bottle squeeze + determined breath"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + soft gong"
+            },
+            {
+              "time": "0:43",
+              "cue": "Alarm clock ring at six + high-five clap"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical, lower-middle safe zone. Friendly rounded sans-serif, white fill with navy outline; karaoke highlight glows '#FFE066' like a lighthouse beam sweeping across each seer.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Extreme close-up: a blanket lump on a bed mumbles; an arm pokes out and slaps the snooze button.",
+            "graphics_and_overlays": "Bold text burst: 'FIVE MORE MINUTES!' with stacking 'Zzz' blocks.",
+            "audio_and_sfx": "Blanket rustle + yawn + snooze click.",
+            "on_screen_caption_en": "\"Five more minutes, I promise!\" 😴"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Day cards flip Monday to Saturday: Meena cuts cardboard and wires a bulb while Arjun dozes on a beanbag beside her.",
+            "graphics_and_overlays": "Day-counter cards + progress bar: Meena 100%, Arjun 0%.",
+            "audio_and_sfx": "Ukulele groove + scissor snips + snore whistle.",
+            "on_screen_caption_en": "Meena built. Arjun napped. All week."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "At the school science fair, the lighthouse leans dramatically like a sleepy giraffe. Classmates point and giggle; Arjun's ears glow red.",
+            "graphics_and_overlays": "Teasing bubbles: 'Did the lighthouse take a nap too?' bonk Arjun's head.",
+            "audio_and_sfx": "Creak, trombone wobble, snickers.",
+            "on_screen_caption_en": "The lighthouse leaned… and everyone laughed. 🗼"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Evening on the steps. Arjun takes a breath and speaks first: 'I messed up. Six o'clock tomorrow?' Meena hands him the glue bottle.",
+            "graphics_and_overlays": "Small glowing text: 'Lazy hands → teasing words'.",
+            "audio_and_sfx": "Quiet crickets + glue squeeze + soft flute.",
+            "on_screen_caption_en": "\"I messed up. Six o'clock tomorrow?\""
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll rises like a lighthouse beam over the school hall; each seer glows in 4+3 rhythm with a sweeping light marker.",
+            "graphics_and_overlays": "Full Tamil couplet + beam-sweep karaoke + phonetic guide.",
+            "audio_and_sfx": "Veena and kanjira with clear recitation.",
+            "on_screen_caption_en": "இடிபுரிந்து எள்ளுஞ்சொல் கேட்பர் மடிபுரிந்து / மாண்ட உஞற்றி லவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split world: a dozing figure surrounded by pointing fingers and scolding clouds, versus a busy builder surrounded by cheering friends.",
+            "graphics_and_overlays": "Icon flow: 'Love laziness ➔ skip good work ➔ hear scolding & teasing'.",
+            "audio_and_sfx": "Gentle strings + light tabla.",
+            "on_screen_caption_en": "Lazy hands skip good work and hear teasing words."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Dawn: the alarm reads 6:00, Arjun leaps out of bed first and hands Meena the goggles, then the blanket lump image loops back.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #607 · Chapter 61: Unsluggishness'.",
+            "audio_and_sfx": "Alarm ring + high-five clap.",
+            "on_screen_caption_en": "Snooze today, get teased tomorrow! ⏰"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 607,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளி அறிவியல் கண்காட்சி, உறவுக்காரப் பிள்ளைகள் இடையேயான செல்லச் சண்டை, 'இன்னும் ஐந்து நிமிஷம்' என்ற பழக்கமான சாக்கு வழியாக 'இடிபுரிந்து எள்ளுஞ்சொல்' என்ற கருத்தைக் குழந்தைகளுக்கு நெருக்கமாக்குகிறது.",
+          "hook_0_to_3s": "\"இன்னும் அஞ்சு நிமிஷம், சத்தியமா!\" என்று போர்வைக்குள்ளிருந்து முணுமுணுத்தான் அர்ஜுன்.",
+          "story": "அர்ஜுனும் அவன் அத்தை மகள் மீனாவும், இருவருக்கும் பத்து வயசு, அறிவியல் கண்காட்சிக்கு ஒரு கலங்கரை விளக்க மாதிரி செய்ய ஒரு வாரம் இருந்தது. தினமும் மீனா அட்டை வெட்டி, குட்டி பல்பை இணைத்தாள். தினமும் அர்ஜுன் 'இன்னும் அஞ்சு நிமிஷம்' என்று தூங்கினான். கண்காட்சி நாளில் அர்ஜுனின் பாதி ஒட்டப்படாததால், விளக்கு தூக்கக் கலக்கமான ஒட்டகச்சிவிங்கி போல சாய்ந்து நின்றது! 'விளக்கும் தூங்குதா?' என்று வகுப்புத் தோழர்கள் கேலி செய்தனர். அர்ஜுனின் காது சிவந்தது. அன்று மாலை யாரும் சொல்லாமலேயே அவன் சொன்னான்: 'தப்பு என்னோடதுதான். நாளைக் காலை ஆறு மணிக்கு சேர்ந்து சரி செய்யலாமா?' மீனா பசையை நீட்டினாள்: 'சரியா ஆறு மணி. ஸ்னூஸ் கிடையாது!'",
+          "kural_recitation": {
+            "tamil_text": "இடிபுரிந்து எள்ளுஞ்சொல் கேட்பர் மடிபுரிந்து\nமாண்ட உஞற்றி லவர்.",
+            "native_pronunciation_guide": "இடி-புரிந்-து · எள்-ளுஞ்-சொல் · கேட்-பர் · மடி-புரிந்-து | மாண்-ட · உஞற்-றி · லவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "சோம்பலை விரும்பி, சிறந்த முயற்சி செய்யாதவர்கள் முதலில் பிறர் இடித்துச் சொல்லும் கண்டிப்பையும், பிறகு இகழ்ந்து பேசும் கேலிச் சொற்களையும் கேட்க நேரிடும் என்கிறார் திருவள்ளுவர். உழைப்பு நம் நல்ல பெயரைக் காக்கும்.",
+          "closing_line": "இன்று தூங்கினால், நாளை கேலிதான்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"இன்னும் அஞ்சு நிமிஷம், சத்தியமா!\" 😴"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மீனா செய்தாள்; அர்ஜுன் தூங்கினான். வாரம் முழுக்க!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "விளக்கு சாய்ந்தது… எல்லோரும் சிரித்தார்கள்! 🗼"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"தப்பு என்னோடது. நாளை ஆறு மணிக்கு?\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இடிபுரிந்து எள்ளுஞ்சொல் கேட்பர் மடிபுரிந்து / மாண்ட உஞற்றி லவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சோம்பலால் முயற்சி இல்லாதவர் கேலிச்சொல் கேட்பர்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "இன்று தூங்கினால், நாளை கேலிதான்! ⏰"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 607,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Recasts the classical 'reproof and contumely' as playground teasing at a school science fair, keeping the moral honest while letting two cousins fix things themselves without an adult lecture.",
+          "hook_0_to_3s": "\"Five more minutes, I promise!\" mumbled Arjun from under the blanket.",
+          "story": "Arjun and his cousin Meena, both ten, had one week to build a model lighthouse for the science fair. Every day Meena cut cardboard and wired the tiny bulb. Every day Arjun said, 'Five more minutes,' and napped. On fair day, the lighthouse leaned like a sleepy giraffe, because Arjun's half was never glued. Classmates snickered: 'Did the lighthouse take a nap too?' Arjun's ears burned. That evening he didn't wait to be told. 'I messed up. Can we fix it together tomorrow, at six?' Meena handed him the glue. 'Six sharp. No snooze button.'",
+          "kural_recitation": {
+            "tamil_text": "இடிபுரிந்து எள்ளுஞ்சொல் கேட்பர் மடிபுரிந்து\nமாண்ட உஞற்றி லவர்.",
+            "native_pronunciation_guide": "I-ti-poo-rin-dhu EL-lunj-chol KAYT-pur MUH-ti-poo-rin-dhu / MAAN-tuh OOG-nut-ri LUH-vur"
+          },
+          "meaning": "Thiruvalluvar warns: people who love laziness and never try worthy, noble work will have to hear scolding first, and then mocking words from others. Hard work protects your good name; laziness invites teasing.",
+          "closing_line": "Snooze today, get teased tomorrow.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Five more minutes, I promise!\" 😴"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Meena built. Arjun napped. All week."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The lighthouse leaned… and everyone laughed. 🗼"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"I messed up. Six o'clock tomorrow?\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இடிபுரிந்து எள்ளுஞ்சொல் கேட்பர் மடிபுரிந்து / மாண்ட உஞற்றி லவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Lazy hands skip good work and hear teasing words."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Snooze today, get teased tomorrow! ⏰"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 608,
+      "chapter_number": 61,
+      "chapter_name_tamil": "மடியின்மை",
+      "chapter_name_english": "Unsluggishness",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Squirrels Who Stopped Gathering",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "When laziness settles into a family, it slowly makes them dependent on, and bossed around by, those who wish them ill.",
+      "master_script": {
+        "hook_0_to_3s": "From the top branch of the old banyan tree, I, Kutti the squirrel, watched my family lose our home.",
+        "story": "We used to be the busiest squirrels on the banyan tree, gathering nuts from sunrise to sunset. Then Uncle Mani found a sunny branch and said, 'Why rush? Tomorrow is fine.' Soon everyone napped beside him. Our nut store shrank to dust. When the rains came, we were hungry, and the bossy crows on the next branch had plenty. 'Want food?' cawed their leader. 'Then fetch our twigs and polish our nest.' So we did, every single day. Being lazy hadn't given us rest. It had given the crows a crew of helpers.",
+        "kural_narration": {
+          "tamil_line1": "மடிமை குடிமைக்கண் தங்கின்தன் ஒன்னார்க்கு",
+          "tamil_line2": "அடிமை புகுத்தி விடும்.",
+          "pronunciation_syllables": "Ma-ti-mai Ku-ti-maik-kan Than-gin-dhan On-naark-ku | A-ti-mai Pu-kuth-thi Vi-tum",
+          "iso_15919": "maṭimai kuṭimaikkaṇ taṅkiṉtaṉ oṉṉārkku / aṭimai pukutti viṭum.",
+          "recitation_cadence_note": "Storybook-fable tempo (~84 BPM), gentle but grave. Keep 'மடிமை குடிமைக்கண்' soft and drowsy, give 'தங்கின்தன் ஒன்னார்க்கு' a darker, lower tone, then pause and deliver 'அடிமை புகுத்தி விடும்' slowly and clearly as the warning."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: if laziness makes its home in a family, it will soon push that family under the control of its enemies. When we stop working for ourselves, we end up working for others who do not care for us.",
+        "memorable_closing_line": "Laziness is a quiet guest that slowly takes over the whole house."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush watercolour-and-gouache nature fable in 2.5D parallax, with golden-hour light through banyan aerial roots and soft monsoon greys for the turn.",
+          "color_palette": [
+            "#2D6A4F (Banyan Leaf Green)",
+            "#B5838D (Squirrel Fur Rosewood)",
+            "#F2CC8F (Sunny Branch Gold)",
+            "#3D405B (Crow Feather Slate)",
+            "#81B29A (Monsoon Moss)"
+          ],
+          "character_design": "Kutti (young squirrel narrator): big curious eyes, three stripes, a tiny leaf satchel. Uncle Mani: plump, droopy-eyed squirrel sprawled on a sunny branch. Crow leader: glossy, puffed-up, wears a bottlecap like a crown. Setting: an enormous village banyan tree with hanging roots, nut hollows, and a crow nest on the neighbouring branch.",
+          "motion_graphics_and_icons": "Nut-store gauge that drains from full to empty, drifting 'Tomorrow…' clouds, rain streak overlays, crow speech bubbles with bold caws, and twig-carrying chore tally marks."
+        },
+        "audio_direction": {
+          "bgm": "Bright tabla-and-flute forest bustle (100 BPM) at the start; slows into a lazy hammock waltz as napping spreads; darker cello and rain drone at the crow scene; reflective veena for the Kural at 0:24; a hopeful bamboo flute rebuild at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rustling banyan leaves + soft squirrel chitter"
+            },
+            {
+              "time": "0:06",
+              "cue": "Nuts clicking into hollows, then a long contented yawn"
+            },
+            {
+              "time": "0:12",
+              "cue": "Thunder rumble + rain + hollow empty-store echo"
+            },
+            {
+              "time": "0:18",
+              "cue": "Sharp crow caw + twig snap"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + deep temple bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Quick paws scampering + nut drop 'plink'"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical, lower-middle safe zone. Soft hand-lettered storybook font, cream fill with deep green outline; karaoke highlight in '#F2CC8F' acorn-gold rolling across each seer.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Kutti peers down from the highest banyan branch straight into camera, tail drooping, as an empty nut hollow yawns open beside her.",
+            "graphics_and_overlays": "Narration tag: 'Kutti remembers…' with a drifting leaf.",
+            "audio_and_sfx": "Leaf rustle + soft chitter.",
+            "on_screen_caption_en": "Kutti the squirrel remembers how it all went wrong… 🐿️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flashback: squirrels race up and down roots stuffing hollows with nuts. Uncle Mani stretches on a sunny branch: 'Why rush? Tomorrow is fine.' One by one, the others curl up beside him.",
+            "graphics_and_overlays": "Nut-store gauge draining; 'Tomorrow…' clouds multiplying.",
+            "audio_and_sfx": "Busy tabla slowing into lazy waltz + yawn.",
+            "on_screen_caption_en": "\"Why rush? Tomorrow is fine,\" yawned Uncle Mani."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Monsoon clouds roll in. The squirrel family huddles, tummies rumbling, over an empty hollow while the crows' nest next door bulges with food.",
+            "graphics_and_overlays": "Gauge hits EMPTY with a hollow echo.",
+            "audio_and_sfx": "Thunder + rain + empty echo.",
+            "on_screen_caption_en": "The rains came. Our nut store was empty. 🌧️"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The crow leader caws: 'Want food? Fetch our twigs!' The squirrels haul twigs and polish the nest as tally marks pile up.",
+            "graphics_and_overlays": "Tally marks: 'Chores for the crows: Day 1, 2, 3…'",
+            "audio_and_sfx": "Crow caw + twig snaps + low cello.",
+            "on_screen_caption_en": "\"Want food? Fetch our twigs!\" cawed the crows."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls among the banyan's aerial roots; each seer glows in 4+3 rhythm with a rolling acorn marker.",
+            "graphics_and_overlays": "Full Tamil couplet + acorn karaoke + phonetic guide.",
+            "audio_and_sfx": "Veena with clear Kural recitation.",
+            "on_screen_caption_en": "மடிமை குடிமைக்கண் தங்கின்தன் ஒன்னார்க்கு / அடிமை புகுத்தி விடும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Pull back to show a cosy home where a drowsy cloud seeps in under the door, then the family inside bows to shadowy rivals. The cloud is swept out and the family stands tall again.",
+            "graphics_and_overlays": "Icon flow: 'Laziness moves in ➔ family weakens ➔ rivals take charge'.",
+            "audio_and_sfx": "Soft strings + gentle chimes.",
+            "on_screen_caption_en": "When laziness moves into a family, rivals take charge."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Kutti wakes her family at sunrise and they scamper off gathering nuts together, the crows staring in surprise. Loop to Kutti on the top branch.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #608 · Chapter 61: Unsluggishness'.",
+            "audio_and_sfx": "Scampering paws + nut plink + flute rise.",
+            "on_screen_caption_en": "Laziness is a quiet guest that takes over the house. 🏡"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 608,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆலமரம், அணில் குடும்பம், அதிகாரம் செய்யும் காகங்கள், மழைக்காலச் சேமிப்பு என்ற தமிழ் நாட்டுப்புற உவமைகள் வழியாக 'அடிமை புகுத்தி விடும்' என்ற எச்சரிக்கையைக் குழந்தைகளுக்கு மென்மையாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "பழைய ஆலமரத்தின் உச்சிக் கிளையிலிருந்து, நான் குட்டி அணில், என் குடும்பம் வீட்டை இழந்ததைப் பார்த்தேன்.",
+          "story": "ஒரு காலத்தில் ஆலமரத்திலேயே நாங்கள்தான் சுறுசுறுப்பான அணில்கள்! காலை முதல் மாலை வரை கொட்டைகள் சேகரிப்போம். ஒருநாள் மணி மாமா வெயில் கிளையில் படுத்துக்கொண்டு, 'ஏன் அவசரம்? நாளைக்குப் பார்த்துக்கலாம்' என்றார். கொஞ்ச நாளில் எல்லோரும் அவர் பக்கத்தில் தூங்க ஆரம்பித்தோம். எங்கள் சேமிப்பு காலியானது. மழை வந்ததும் பசியில் வாடினோம்; பக்கத்துக் கிளைக் காகங்களிடமோ நிறைய உணவு. 'சாப்பாடு வேணுமா? எங்க குச்சிகளைக் கொண்டு வா, கூட்டைத் துடை!' என்று கரைந்தது காகத் தலைவன். தினமும் அப்படியே செய்தோம். சோம்பல் எங்களுக்கு ஓய்வு தரவில்லை; காகங்களுக்கு வேலையாட்களைத் தந்தது.",
+          "kural_recitation": {
+            "tamil_text": "மடிமை குடிமைக்கண் தங்கின்தன் ஒன்னார்க்கு\nஅடிமை புகுத்தி விடும்.",
+            "native_pronunciation_guide": "மடி-மை · குடி-மைக்-கண் · தங்-கின்-தன் · ஒன்-னார்க்-கு | அடி-மை · புகுத்-தி · விடும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "சோம்பல் ஒரு குடும்பத்தில் வந்து தங்கிவிட்டால், அது அந்தக் குடும்பத்தையே பகைவர்களுக்கு அடிபணிய வைத்துவிடும் என்கிறார் திருவள்ளுவர். நமக்காக நாம் உழைக்காவிட்டால், நம்மை விரும்பாதவர்களுக்காக உழைக்க வேண்டி வரும்.",
+          "closing_line": "சோம்பல் ஒரு அமைதியான விருந்தாளி; மெல்ல மெல்ல வீட்டையே பிடித்துக்கொள்ளும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "எல்லாம் எப்படி மாறியது என்று நினைக்கிறாள் குட்டி அணில்… 🐿️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"ஏன் அவசரம்? நாளைக்குப் பார்த்துக்கலாம்!\" என்றார் மணி மாமா."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மழை வந்தது. சேமிப்பு காலி! 🌧️"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"சாப்பாடு வேணுமா? குச்சி கொண்டு வா!\" என்றன காகங்கள்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மடிமை குடிமைக்கண் தங்கின்தன் ஒன்னார்க்கு / அடிமை புகுத்தி விடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சோம்பல் குடிபுகுந்தால், பகைவர் ஆட்சி செய்வர்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "சோம்பல் மெல்ல வீட்டையே பிடித்துக்கொள்ளும். 🏡"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 608,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Softens the classical image of 'bondage to foes' into a gentle animal fable where lazy squirrels must do chores for bossy crows, making the consequence clear without being frightening for ages 5–12.",
+          "hook_0_to_3s": "From the top branch of the old banyan tree, I, Kutti the squirrel, watched my family lose our home.",
+          "story": "We used to be the busiest squirrels on the banyan tree, gathering nuts from sunrise to sunset. Then Uncle Mani found a sunny branch and said, 'Why rush? Tomorrow is fine.' Soon everyone napped beside him. Our nut store shrank to dust. When the rains came, we were hungry, and the bossy crows on the next branch had plenty. 'Want food?' cawed their leader. 'Then fetch our twigs and polish our nest.' So we did, every single day. Being lazy hadn't given us rest. It had given the crows a crew of helpers.",
+          "kural_recitation": {
+            "tamil_text": "மடிமை குடிமைக்கண் தங்கின்தன் ஒன்னார்க்கு\nஅடிமை புகுத்தி விடும்.",
+            "native_pronunciation_guide": "MUH-ti-mai KOO-ti-maik-kun THUN-gin-dhun ON-naark-ku / UH-ti-mai POO-kooth-thi VI-tum"
+          },
+          "meaning": "Thiruvalluvar says: if laziness makes its home in a family, it will soon push that family under the control of its enemies. When we stop working for ourselves, we end up working for others who do not care for us.",
+          "closing_line": "Laziness is a quiet guest that slowly takes over the whole house.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Kutti the squirrel remembers how it all went wrong… 🐿️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"Why rush? Tomorrow is fine,\" yawned Uncle Mani."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The rains came. Our nut store was empty. 🌧️"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"Want food? Fetch our twigs!\" cawed the crows."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மடிமை குடிமைக்கண் தங்கின்தன் ஒன்னார்க்கு / அடிமை புகுத்தி விடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "When laziness moves into a family, rivals take charge."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Laziness is a quiet guest that takes over the house. 🏡"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 609,
+      "chapter_number": 61,
+      "chapter_name_tamil": "மடியின்மை",
+      "chapter_name_english": "Unsluggishness",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Bell Over the Pottery Shop",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When one person gives up laziness, the troubles that crept into a whole family begin to fade away.",
+      "master_script": {
+        "hook_0_to_3s": "The little brass bell over the pottery shop door had been silent for a month.",
+        "story": "Dust lay on every pot in Appa's shop. The wheel stood still, the shutters opened late, and customers walked past to the new store. Eleven-year-old Selvi noticed it all from the back step. One morning she simply woke before the crows. She swept the floor, washed the dusty pots until their red glow came back, and painted a small sign: 'Fresh lamps for Karthigai!' Appa watched quietly, then sat down at his wheel. By the week's end the shutters rose at dawn, the wheel hummed, and the brass bell rang. Then it rang again.",
+        "kural_narration": {
+          "tamil_line1": "குடியாண்மை யுள்வந்த குற்றம் ஒருவன்",
+          "tamil_line2": "மடியாண்மை மாற்றக் கெடும்.",
+          "pronunciation_syllables": "Ku-ti-yaan-mai Yul-van-dha Kut-ram O-ru-van | Ma-ti-yaan-mai Maat-rak Ke-tum",
+          "iso_15919": "kuṭiyāṇmai yuḷvanta kuṟṟam oruvaṉ / maṭiyāṇmai māṟṟak keṭum.",
+          "recitation_cadence_note": "Calm, unhurried tempo (~80 BPM), like a quiet morning. Let 'குடியாண்மை யுள்வந்த குற்றம்' sound heavy and slow, lift warmly on 'ஒருவன்', then give 'மடியாண்மை மாற்ற' a brisk, sweeping energy and finish softly and hopefully on 'கெடும்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: when a person changes their lazy ways, the faults and troubles that have come into their family and their strength will disappear. One person's effort can lift up a whole household.",
+        "memorable_closing_line": "One busy broom can sweep a whole family's troubles away."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Quiet, painterly 2D slice-of-life animation with soft morning haze, warm terracotta textures, drifting dust motes in sunbeams, and gentle, lingering camera moves.",
+          "color_palette": [
+            "#C1440E (Terracotta Pot Red)",
+            "#F6BD60 (Karthigai Lamp Glow)",
+            "#84A59D (Dawn Courtyard Sage)",
+            "#B08968 (Dusty Shelf Clay)",
+            "#F7EDE2 (Morning Haze Cream)"
+          ],
+          "character_design": "Selvi (age 11): plaited hair tied with a red ribbon, faded green pavadai, clay-smudged fingers, thoughtful quiet eyes. Appa: lean potter with a grey-streaked moustache and a sweat towel over his shoulder. Setting: a small potter's shop in a Tamil street with a brass door bell, rows of clay pots and agal lamps, and a still wheel.",
+          "motion_graphics_and_icons": "Dust motes floating in light shafts, a silent bell with a tiny 'mute' squiggle, before/after shine wipes over pots, hand-painted signboard reveal, and a bell icon that chimes with ripple rings."
+        },
+        "audio_direction": {
+          "bgm": "Sparse solo veena and soft rain-stick ambience (72 BPM) for the dusty opening; gentle broom-brush rhythm and ghatam joining as Selvi works; serene nadaswaram for the Kural at 0:24; warm full ensemble with the bell as a melodic motif at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Distant street sounds + silent bell creak"
+            },
+            {
+              "time": "0:05",
+              "cue": "Crows at dawn + broom swishes"
+            },
+            {
+              "time": "0:11",
+              "cue": "Water splash on clay + soft polishing squeak"
+            },
+            {
+              "time": "0:18",
+              "cue": "Potter's wheel starting to hum"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + soft brass bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Brass door bell ringing twice + cheerful chatter"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical, lower-middle safe zone. Elegant rounded serif, warm cream fill with terracotta outline; karaoke highlight in '#F6BD60' lamp-glow flickering across each seer.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Slow push-in on a still brass bell above a dusty shop door; dust motes drift through a single shaft of light.",
+            "graphics_and_overlays": "Tiny 'mute' squiggle beside the bell; text: 'Silent for a month'.",
+            "audio_and_sfx": "Distant street hum + faint creak.",
+            "on_screen_caption_en": "The shop bell had been silent for a month. 🔔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Inside: dust on every pot, a still wheel, shutters half-closed. Selvi watches from the back step as customers walk past to the new store.",
+            "graphics_and_overlays": "Gentle labels: 'Late shutters · Dusty pots · Still wheel'.",
+            "audio_and_sfx": "Solo veena + soft footsteps passing.",
+            "on_screen_caption_en": "Dusty pots, a still wheel, customers walking past."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Before dawn, Selvi sweeps, washes, and polishes; the pots glow red again. She paints a sign: 'Fresh lamps for Karthigai!'",
+            "graphics_and_overlays": "Before/after shine wipe across the shelves.",
+            "audio_and_sfx": "Broom swishes + water splashes + polishing squeak.",
+            "on_screen_caption_en": "Selvi woke early and made the pots shine again. 🧹"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Appa pauses in the doorway, watches silently, rolls up his sleeves, and sits at his wheel. Clay begins to spin.",
+            "graphics_and_overlays": "Soft caption: 'One change starts many.'",
+            "audio_and_sfx": "Wheel hum + ghatam rhythm joining.",
+            "on_screen_caption_en": "Appa quietly sat down at his wheel."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls across the shining shelves; each seer glows in 4+3 rhythm with a flickering agal-lamp marker.",
+            "graphics_and_overlays": "Full Tamil couplet + lamp-flame karaoke + phonetic guide.",
+            "audio_and_sfx": "Nadaswaram with clear Kural recitation.",
+            "on_screen_caption_en": "குடியாண்மை யுள்வந்த குற்றம் ஒருவன் / மடியாண்மை மாற்றக் கெடும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A family tree of tiny pots: grey cracks fade from each one as a single figure sets down her broom and gets to work.",
+            "graphics_and_overlays": "Icon flow: 'Drop laziness ➔ family troubles fade ➔ home shines'.",
+            "audio_and_sfx": "Warm strings + gentle chimes.",
+            "on_screen_caption_en": "Give up laziness, and family troubles fade away."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Shutters rise at dawn, a customer pushes the door, and the brass bell rings twice as Selvi and Appa share a small smile. Loop to the bell close-up.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #609 · Chapter 61: Unsluggishness'.",
+            "audio_and_sfx": "Bell ring ×2 + light chatter.",
+            "on_screen_caption_en": "One busy broom can sweep a family's troubles away. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 609,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மண்பாண்டக் கடை, கார்த்திகை அகல் விளக்குகள், கதவு மணி, குயவர் சக்கரம் என்ற தமிழ் வாழ்வியல் காட்சிகள் வழியாக 'குடியாண்மையுள் வந்த குற்றம்' நீங்கும் அழகை அமைதியாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "மண்பாண்டக் கடைக் கதவின் மேலிருந்த சின்னப் பித்தளை மணி ஒரு மாதமாக ஒலிக்கவே இல்லை.",
+          "story": "அப்பாவின் கடையில் ஒவ்வொரு பானையிலும் தூசி. சக்கரம் சுழலவில்லை, கடை தாமதமாகத் திறந்தது, வாடிக்கையாளர்கள் புதிய கடைக்குப் போனார்கள். பதினொரு வயசு செல்வி பின்வாசல் படியிலிருந்து எல்லாவற்றையும் கவனித்தாள். ஒருநாள் காகம் கரைவதற்கு முன்பே எழுந்தாள். தரையைப் பெருக்கினாள், பானைகளைக் கழுவி அவற்றின் சிவப்பு மினுமினுப்பைத் திரும்பக் கொண்டு வந்தாள், 'கார்த்திகைக்குப் புதிய அகல் விளக்குகள்!' என்று ஒரு சின்னப் பலகை எழுதினாள். அப்பா அமைதியாகப் பார்த்துவிட்டு, தன் சக்கரத்தின் முன் அமர்ந்தார். வார இறுதியில் விடியலிலேயே கடை திறந்தது, சக்கரம் சுழன்றது, பித்தளை மணி ஒலித்தது. மீண்டும் ஒலித்தது.",
+          "kural_recitation": {
+            "tamil_text": "குடியாண்மை யுள்வந்த குற்றம் ஒருவன்\nமடியாண்மை மாற்றக் கெடும்.",
+            "native_pronunciation_guide": "குடி-யாண்-மை · யுள்-வந்-த · குற்-றம் · ஒரு-வன் | மடி-யாண்-மை · மாற்-றக் · கெடும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவன் தன்னை ஆளும் சோம்பலை மாற்றிவிட்டால், அவனுடைய குடும்பத்திலும் ஆண்மையிலும் வந்து சேர்ந்த குற்றங்களும் குறைகளும் நீங்கிவிடும் என்கிறார் திருவள்ளுவர். ஒருவரின் முயற்சி ஒரு குடும்பத்தையே உயர்த்தும்.",
+          "closing_line": "ஒரு சுறுசுறுப்பான துடைப்பம், குடும்பத்தின் துயரங்களையே பெருக்கித் தள்ளும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கடை மணி ஒரு மாதமாக ஒலிக்கவில்லை. 🔔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தூசிப் பானைகள், நின்ற சக்கரம், கடந்து போகும் மக்கள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "செல்வி அதிகாலையில் எழுந்து பானைகளை மினுக்கினாள். 🧹"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அப்பா அமைதியாகச் சக்கரத்தின் முன் அமர்ந்தார்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடியாண்மை யுள்வந்த குற்றம் ஒருவன் / மடியாண்மை மாற்றக் கெடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சோம்பலை மாற்றினால் குடும்பக் குறைகள் நீங்கும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "ஒரு துடைப்பம் குடும்பத் துயரங்களைப் பெருக்கித் தள்ளும். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 609,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the Kural in a family pottery shop before the Karthigai lamp festival, showing how one child quietly giving up sluggish habits revives a household's fortunes, true to Parimelazhagar's 'faults in family and strength'.",
+          "hook_0_to_3s": "The little brass bell over the pottery shop door had been silent for a month.",
+          "story": "Dust lay on every pot in Appa's shop. The wheel stood still, the shutters opened late, and customers walked past to the new store. Eleven-year-old Selvi noticed it all from the back step. One morning she simply woke before the crows. She swept the floor, washed the dusty pots until their red glow came back, and painted a small sign: 'Fresh lamps for Karthigai!' Appa watched quietly, then sat down at his wheel. By the week's end the shutters rose at dawn, the wheel hummed, and the brass bell rang. Then it rang again.",
+          "kural_recitation": {
+            "tamil_text": "குடியாண்மை யுள்வந்த குற்றம் ஒருவன்\nமடியாண்மை மாற்றக் கெடும்.",
+            "native_pronunciation_guide": "KOO-ti-yaan-mai YOOL-vun-dha KOOT-rum O-roo-vun / MUH-ti-yaan-mai MAAT-ruk KAY-tum"
+          },
+          "meaning": "Thiruvalluvar says: when a person changes their lazy ways, the faults and troubles that have come into their family and their strength will disappear. One person's effort can lift up a whole household.",
+          "closing_line": "One busy broom can sweep a whole family's troubles away.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "The shop bell had been silent for a month. 🔔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Dusty pots, a still wheel, customers walking past."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Selvi woke early and made the pots shine again. 🧹"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Appa quietly sat down at his wheel."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குடியாண்மை யுள்வந்த குற்றம் ஒருவன் / மடியாண்மை மாற்றக் கெடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Give up laziness, and family troubles fade away."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "One busy broom can sweep a family's troubles away. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 610,
+      "chapter_number": 61,
+      "chapter_name_tamil": "மடியின்மை",
+      "chapter_name_english": "Unsluggishness",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Three Giant Steps and a King Who Never Slept In",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "A leader who never gives in to laziness can gain everything, as far as the whole wide world.",
+      "master_script": {
+        "hook_0_to_3s": "What takes just three steps to cover the whole world?",
+        "story": "Long ago, says an old tale, a tiny visitor named Vamana asked a proud king for only three steps of land. The king laughed and agreed. Then Vamana grew taller than mountains! One step covered the earth, one covered the sky, and the third settled the matter. People called him Trivikrama, the one who measured the worlds with his feet. Centuries later, a village storyteller told this tale about a young queen who rose before the sun, listened to every farmer, and mended every canal. Step by tireless step, her kingdom grew until it seemed to stretch as far as Trivikrama's stride.",
+        "kural_narration": {
+          "tamil_line1": "மடியிலா மன்னவன் எய்தும் அடியளந்தான்",
+          "tamil_line2": "தாஅய தெல்லாம் ஒருங்கு.",
+          "pronunciation_syllables": "Ma-ti-yi-laa Man-na-van Ey-dhum A-ti-ya-lan-dhaan | Thaa-a-ya Thel-laam O-run-gu",
+          "iso_15919": "maṭiyilā maṉṉavaṉ eytum aṭiyaḷantāṉ / tāaya tellām oruṅku.",
+          "recitation_cadence_note": "Grand, story-teller tempo (~86 BPM) with a sense of wonder. Stride evenly through 'மடியிலா மன்னவன் எய்தும்', then stretch 'அடியளந்தான்' as if taking a giant step. Hold the elongated 'தாஅய' (thaa-a-ya) with a gentle swell and land 'தெல்லாம் ஒருங்கு' fully and triumphantly."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: a ruler who is never lazy will gain, all together, the whole world that the Lord measured with his feet. In the old story of Trivikrama, three giant steps covered everything. A tireless person's effort can reach just as far!",
+        "memorable_closing_line": "Tireless feet travel farther than any giant's stride."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Epic Tamil temple-mural inspired 2D animation (Kerala and Thanjavur fresco textures) with gold-leaf accents, layered parallax skies, and dramatic scale shifts for the giant steps.",
+          "color_palette": [
+            "#0B3C5D (Cosmic Sky Indigo)",
+            "#D4AF37 (Temple Gold Leaf)",
+            "#C8553D (Fresco Vermilion)",
+            "#328CC1 (River Canal Blue)",
+            "#F5E6CA (Mural Plaster Ivory)"
+          ],
+          "character_design": "Vamana / Trivikrama: a small, serene boy with an umbrella and water pot who grows into a vast, gentle cosmic figure with starry robes. The proud king: tall crown, astonished open mouth. Young queen Ilavarasi: braided hair with jasmine, practical cotton sari tucked for walking, lantern in hand at dawn. A village storyteller (thatha with a walking stick) framing the tale under a temple tree.",
+          "motion_graphics_and_icons": "Giant glowing footprints stamping across earth and sky, a scale ruler that snaps as Vamana grows, sunrise clock marks for the queen's early starts, kingdom map borders spreading outward step by step, and gold-leaf sparkles."
+        },
+        "audio_direction": {
+          "bgm": "Mysterious tanpura drone and soft konnakol riddle rhythm (90 BPM) for the hook; booming thavil and nadaswaram fanfare as Vamana grows; brisk mridangam march for the tireless queen; reverent veena for the Kural at 0:24; soaring orchestral-Carnatic finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Three deep footstep booms"
+            },
+            {
+              "time": "0:06",
+              "cue": "Proud royal laughter + tiny umbrella click"
+            },
+            {
+              "time": "0:11",
+              "cue": "Rising cosmic whoosh + earth-and-sky stomps"
+            },
+            {
+              "time": "0:18",
+              "cue": "Rooster crow at dawn + canal water gushing"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + great temple bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Map borders spreading with a shimmering sweep + conch call"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical, lower-middle safe zone. Bold decorative serif inspired by temple inscriptions, ivory fill with indigo outline; karaoke highlight in '#D4AF37' gold footprints stepping across each seer.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Black screen; three giant golden footprints stamp toward camera one after another, the last one covering the whole frame.",
+            "graphics_and_overlays": "Riddle text: '3 steps = the whole world?'",
+            "audio_and_sfx": "Three deep booms + konnakol.",
+            "on_screen_caption_en": "What takes just 3 steps to cover the whole world? 👣"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Under a temple tree, a storyteller thatha begins. Mural-style: little Vamana with his umbrella asks the proud king for three steps of land; the king laughs and agrees.",
+            "graphics_and_overlays": "Speech scroll: 'Only three steps, please.'",
+            "audio_and_sfx": "Royal laughter + umbrella click + tanpura.",
+            "on_screen_caption_en": "Little Vamana asked for only three steps of land."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Vamana grows past palm trees, mountains, and clouds. One foot covers the earth, the other the sky. The king's crown tilts in awe.",
+            "graphics_and_overlays": "Snapping scale ruler; label 'Trivikrama: the World-Measurer'.",
+            "audio_and_sfx": "Cosmic whoosh + thavil and nadaswaram fanfare.",
+            "on_screen_caption_en": "Then he grew… and measured earth and sky! 🌏"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Shift to young queen Ilavarasi rising before the rooster, lantern in hand, listening to farmers and mending a canal. Her kingdom map borders creep outward with each dawn.",
+            "graphics_and_overlays": "Sunrise tally marks + spreading map borders.",
+            "audio_and_sfx": "Rooster crow + water gush + brisk mridangam.",
+            "on_screen_caption_en": "A tireless queen rose before the sun, every day."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls across a starry mural sky; each seer glows in 4+3 rhythm with golden footprint karaoke stepping word to word.",
+            "graphics_and_overlays": "Full Tamil couplet + footprint karaoke + phonetic guide.",
+            "audio_and_sfx": "Reverent veena with clear Kural recitation.",
+            "on_screen_caption_en": "மடியிலா மன்னவன் எய்தும் அடியளந்தான் / தாஅய தெல்லாம் ஒருங்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "The queen's tireless footprints and Trivikrama's giant footprints overlap across a glowing world map until they match.",
+            "graphics_and_overlays": "Icon flow: 'No laziness ➔ step by step ➔ the whole world!'",
+            "audio_and_sfx": "Uplifting strings + gold chimes.",
+            "on_screen_caption_en": "A never-lazy ruler gains the whole wide world."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "The queen strides toward the sunrise as the map fills completely; the storyteller taps his stick three times, looping back to the three footprints.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #610 · Chapter 61: Unsluggishness'.",
+            "audio_and_sfx": "Conch call + soaring finale.",
+            "on_screen_caption_en": "Tireless feet travel farther than any giant's stride! 🌅"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 610,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "வாமனன்–திரிவிக்கிரமன் கதை, கோயில் ஓவியப் பாணி, ஊர்க் கதைசொல்லும் தாத்தா, கால்வாய் சீரமைக்கும் இளவரசி என்ற தமிழ் மரபுப் படிமங்கள் வழியாக 'அடியளந்தான் தாஅயது' என்ற குறிப்பைக் குழந்தைகளுக்கு விளக்குகிறது.",
+          "hook_0_to_3s": "மூன்றே அடியில் உலகம் முழுவதையும் அளக்க முடியுமா?",
+          "story": "முன்னொரு காலத்தில், குட்டி வாமனன் ஒரு பெருமைக்கார அரசனிடம் மூன்றே அடி நிலம் கேட்டான். அரசன் சிரித்துக்கொண்டே சம்மதித்தான். உடனே வாமனன் மலைகளைவிட உயரமாக வளர்ந்தான்! ஒரு அடியில் பூமி, இன்னொரு அடியில் வானம், மூன்றாவது அடியில் கதை முடிந்தது. அதனால்தான் அவனை 'திரிவிக்கிரமன்', காலடியால் உலகை அளந்தவன், என்கிறோம். பல நூற்றாண்டுகள் கழித்து, ஊர்க் கதைசொல்லி தாத்தா இந்தக் கதையை ஒரு இளம் அரசி பற்றிச் சொன்னார்: அவள் சூரியனுக்கு முன்பே எழுந்து, ஒவ்வொரு விவசாயியின் குறையையும் கேட்டு, ஒவ்வொரு கால்வாயையும் சீர் செய்தாள். சோர்வில்லாத அடிமேல் அடி வைத்து, அவள் நாடு திரிவிக்கிரமனின் அடி அளவுக்கு விரிந்தது!",
+          "kural_recitation": {
+            "tamil_text": "மடியிலா மன்னவன் எய்தும் அடியளந்தான்\nதாஅய தெல்லாம் ஒருங்கு.",
+            "native_pronunciation_guide": "மடி-யிலா · மன்-னவன் · எய்-தும் · அடி-யளந்-தான் | தா-அ-ய · தெல்-லாம் · ஒருங்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தன் காலடியால் உலகம் முழுவதையும் அளந்த இறைவன் கடந்த பரப்பு அனைத்தையும், சோம்பல் இல்லாத அரசன் ஒருசேர அடைவான் என்கிறார் திருவள்ளுவர். சோர்வில்லாத முயற்சி உலகம் முழுவதையும் எட்டும்!",
+          "closing_line": "சோர்வில்லாத கால்கள், எந்த ராட்சத அடியையும் விடத் தொலைவு செல்லும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மூன்றே அடியில் உலகம் முழுவதும்? 👣"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "குட்டி வாமனன் மூன்றே அடி நிலம் கேட்டான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பிறகு வளர்ந்து பூமியையும் வானத்தையும் அளந்தான்! 🌏"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சோர்வில்லாத இளம் அரசி தினமும் சூரியனுக்கு முன் எழுந்தாள்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மடியிலா மன்னவன் எய்தும் அடியளந்தான் / தாஅய தெல்லாம் ஒருங்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மடியிலா மன்னவன் உலகம் முழுவதையும் அடைவான்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "சோர்வில்லாத கால்கள் எந்த ராட்சத அடியையும் மிஞ்சும்! 🌅"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 610,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Explains the classical allusion 'adiyalandhaan' (He who measured with His feet) through the beloved Vamana/Trivikrama folktale, then pairs it with a tireless young queen so children see the Kural's promise in action.",
+          "hook_0_to_3s": "What takes just three steps to cover the whole world?",
+          "story": "Long ago, says an old tale, a tiny visitor named Vamana asked a proud king for only three steps of land. The king laughed and agreed. Then Vamana grew taller than mountains! One step covered the earth, one covered the sky, and the third settled the matter. People called him Trivikrama, the one who measured the worlds with his feet. Centuries later, a village storyteller told this tale about a young queen who rose before the sun, listened to every farmer, and mended every canal. Step by tireless step, her kingdom grew until it seemed to stretch as far as Trivikrama's stride.",
+          "kural_recitation": {
+            "tamil_text": "மடியிலா மன்னவன் எய்தும் அடியளந்தான்\nதாஅய தெல்லாம் ஒருங்கு.",
+            "native_pronunciation_guide": "MUH-ti-yi-laa MUN-nuh-vun AY-dhum UH-ti-yuh-lun-dhaan / THAA-uh-yuh THEL-laam O-roon-goo"
+          },
+          "meaning": "Thiruvalluvar says: a ruler who is never lazy will gain, all together, the whole world that the Lord measured with his feet. In the old story of Trivikrama, three giant steps covered everything. A tireless person's effort can reach just as far!",
+          "closing_line": "Tireless feet travel farther than any giant's stride.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What takes just 3 steps to cover the whole world? 👣"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Little Vamana asked for only three steps of land."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then he grew… and measured earth and sky! 🌏"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "A tireless queen rose before the sun, every day."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மடியிலா மன்னவன் எய்தும் அடியளந்தான் / தாஅய தெல்லாம் ஒருங்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A never-lazy ruler gains the whole wide world."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Tireless feet travel farther than any giant's stride! 🌅"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "kural_number": 618,
+  "chapter_number": 62,
+  "chapter_name_tamil": "ஆள்வினையுடைமை",
+  "chapter_name_english": "Manly Effort",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Volcano That Only Burped Once",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "Bad luck is never shameful; the real shame is knowing what needs to be done and still not making the effort.",
+  "master_script": {
+    "hook_0_to_3s": "\"Roll up that poster. Nobody's seeing our volcano now!\"",
+    "story": "At the school science fair, Malar, ten, ducked behind the table. Their baking-soda volcano had let out one sad burp, because the shop had run out of vinegar that morning. Her twin, Kavin, shook his head. 'The shop running out isn't our fault, Malar. That's just bad luck.' 'It still looks embarrassing,' she muttered. 'You know what would be embarrassing? Knowing what to do and not doing it.' They flipped open their notebook: any sour acid works. Malar sprinted to the canteen for lemons. Five squeezes later, FWOOSH! Pink foam poured down the cardboard mountain, and the judges leaned in.",
+    "kural_narration": {
+      "tamil_line1": "பொறியின்மை யார்க்கும் பழியன்று அறிவறிந்து",
+      "tamil_line2": "ஆள்வினை இன்மை பழி.",
+      "pronunciation_syllables": "Po-ri-yin-mai Yaark-kum Pa-zhi-yan-dru A-ri-va-rin-dhu | Aal-vi-nai In-mai Pa-zhi",
+      "iso_15919": "poṟiyiṉmai yārkkum paḻiyaṉṟu aṟivaṟintu / āḷviṉai iṉmai paḻi.",
+      "recitation_cadence_note": "Clear, reassuring, conversational tempo (~92 BPM). Say the first three seers ('Poriyinmai · yaarkkum · pazhiyandru') gently and kindly, pause after 'arivarindhu' as if thinking, then deliver 'Aalvinai inmai pazhi' firmly, with a crisp stop on the final 'pazhi'."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar says having bad luck is never a shame for anyone. What IS shameful is knowing what needs to be learned and done, and still not putting in the effort. Luck is not in our hands; trying always is.",
+    "memorable_closing_line": "Bad luck is no blame. Not trying is."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Bright 3D school-day animation with chunky cardboard textures, poster-paint colors, and fizzy particle effects, framed like a lively vlog.",
+      "color_palette": [
+        "#FF6F61 (Volcano Coral)",
+        "#FFC93C (Lemon Squeeze Yellow)",
+        "#3D5A80 (Notebook Navy)",
+        "#F7A8C4 (Pink Foam)",
+        "#98C1D9 (Classroom Sky Blue)"
+      ],
+      "character_design": "Malar (10): long braid with a pencil tucked behind her ear, safety goggles pushed up on her forehead, quick to feel embarrassed but quicker to run. Kavin (10): her twin, round glasses, rolled-up sleeves, calm and logical, carrying a doodle-filled notebook. Setting: a busy school hall with rows of project tables and paper banners.",
+      "motion_graphics_and_icons": "Sad single 'burp' bubble with a tiny raincloud above it, notebook pages that flip and highlight 'any sour acid works!', lemon icons dropping in, an explosive pink foam burst, scroll edges drawn like notebook margins."
+    },
+    "audio_direction": {
+      "bgm": "Quirky bassoon-and-marimba school groove (108 BPM); deflated trombone 'wah-wah' for the fizzle; thoughtful piano when Kavin speaks; racing pizzicato for the lemon dash; calm veena for the scroll; triumphant brass-and-claps finale.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Poster crinkle + hurried whisper"
+        },
+        {
+          "time": "0:04",
+          "cue": "Tiny pathetic 'blorp' bubble + trombone wah-wah"
+        },
+        {
+          "time": "0:12",
+          "cue": "Notebook page flip + pencil tap"
+        },
+        {
+          "time": "0:16",
+          "cue": "Running sneakers squeak + lemon squeeze squirts"
+        },
+        {
+          "time": "0:24",
+          "cue": "Paper-to-palm-leaf rustle + scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Big FWOOSH foam burst + applause"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded marker-style font with navy outline, white fill, and '#FFC93C' lemon-yellow karaoke syllable highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Malar yanks a 'Volcano!' poster off the table and starts rolling it up, whispering urgently at the camera.",
+        "graphics_and_overlays": "Speech bubble: 'Nobody's seeing this!' with a sweat-drop icon.",
+        "audio_and_sfx": "Poster crinkle + hurried whisper sting.",
+        "on_screen_caption_en": "\"Nobody's seeing our volcano now!\" 🌋"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Close-up of the cardboard volcano: one small bubble pops at the top. A flashback shows a shop sign: 'Vinegar: Sold Out'.",
+        "graphics_and_overlays": "Mini raincloud over the volcano + 'Sold Out' stamp.",
+        "audio_and_sfx": "Blorp bubble + trombone wah-wah.",
+        "on_screen_caption_en": "One sad burp... the shop had no vinegar."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Kavin crouches behind the table next to Malar; they argue back and forth, then both stare at the open notebook as a line glows: 'Any sour acid works!'",
+        "graphics_and_overlays": "Glowing highlighter swipe over the notebook line.",
+        "audio_and_sfx": "Thoughtful piano + page flip.",
+        "on_screen_caption_en": "Bad luck isn't our fault. Not trying would be!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Malar dashes through the hall to the canteen and returns with an armful of lemons; the twins squeeze them into the volcano together.",
+        "graphics_and_overlays": "Lemon icons bouncing into the crater; a counter '1, 2, 3, 4, 5!'.",
+        "audio_and_sfx": "Sneaker squeaks + juicy squirts + rising strings.",
+        "on_screen_caption_en": "They knew what to do, so they did it. 🍋"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi unfurls from the twins' notebook with doodled margins; each seer lights up in 4+3 rhythm under a bouncing lemon-drop karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + lemon-drop highlight + phonetic guide below.",
+        "audio_and_sfx": "Calm veena under clear Kural recitation.",
+        "on_screen_caption_en": "பொறியின்மை யார்க்கும் பழியன்று அறிவறிந்து / ஆள்வினை இன்மை பழி."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "A balance scale: on one side a little gray cloud labeled 'Bad Luck', weightless; on the other, a folded-arms figure labeled 'Knew but Didn't Try', heavy and sinking.",
+        "graphics_and_overlays": "Icon flow: 'Bad Luck = No Blame' ✔ vs. 'Knowing + Not Trying = Blame' ✖.",
+        "audio_and_sfx": "Light marimba + soft chime.",
+        "on_screen_caption_en": "Bad luck is no shame; not trying is."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "FWOOSH! Pink foam pours down the volcano; judges lean in, the twins high-five with sticky lemon hands, then the poster unrolls again to loop to Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #618 · Chapter 62: Manly Effort'.",
+        "audio_and_sfx": "Foam burst + applause + brass finish.",
+        "on_screen_caption_en": "Bad luck is no blame. Not trying is! 💪"
+      }
+    ]
+  }
+}

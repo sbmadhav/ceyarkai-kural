@@ -1,0 +1,133 @@
+{
+  "kural_number": 605,
+  "chapter_number": 61,
+  "chapter_name_tamil": "மடியின்மை",
+  "chapter_name_english": "Unsluggishness",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Four Pretty Boats That Always Sink",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "Delay, forgetfulness, laziness, and too much sleep feel comfortable and fun, but they are pleasure boats that carry people straight to ruin.",
+  "master_script": {
+    "hook_0_to_3s": "What has four bright sails, soft cushions, and always sinks in the middle of the river?",
+    "story": "Long ago, at a busy river ferry, a young cloth-seller named Maran had to cross before the morning market. Four painted boats bobbed at the shore, each piled with silk cushions and a name stitched on its sail: Later, Forgot, Lazy, and Snooze. 'Climb aboard, rest your feet,' they seemed to whisper. But old Valli the ferrywoman tapped her oar against her plain wooden boat. 'Those four leak, my boy. They're comfy until midstream, then down they go, with your cloth and your market day.' Maran chose Valli's sturdy boat, rowed alongside her, and reached the market before anyone else.",
+    "kural_narration": {
+      "tamil_line1": "நெடுநீர் மறவி மடிதுயில் நான்கும்",
+      "tamil_line2": "கெடுநீரார் காமக் கலன்.",
+      "pronunciation_syllables": "Ne-du-neer Ma-ra-vi Ma-di-thu-yil Naan-gum | Ke-du-nee-raar Kaa-mak Ka-lan",
+      "iso_15919": "neṭunīr maṟavi maṭituyil nāṉkum / keṭunīrār kāmak kalaṉ.",
+      "recitation_cadence_note": "Flowing, oar-stroke tempo (~86 BPM), like a boat song. Count the four habits with an even, rowing beat ('Nedu-neer · maravi · madi-thuyil · naangum'), pause, then let 'kedu-neeraar · kaamak · kalan' glide down to a calm but solemn landing."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar names four habits: putting things off, forgetting, being lazy, and oversleeping. To people heading for ruin, these feel like cosy pleasure boats, but they sink and carry dreams down with them. Choose effort, the boat that floats!",
+    "memorable_closing_line": "Comfort that leaks is no boat at all. Pick up the oar."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Timeless folktale animation in the style of a hand-painted Tanjore-inspired scroll come to life: gold-leaf accents, flat decorative patterns, and shimmering river water.",
+      "color_palette": [
+        "#C9A227 (Tanjore Gold Leaf)",
+        "#1D3557 (Deep River Indigo)",
+        "#E76F51 (Painted Sail Coral)",
+        "#8D6E63 (Weathered Oar Brown)",
+        "#F8EDEB (Dawn Mist Blush)"
+      ],
+      "character_design": "Maran (16): lean young cloth-seller with a cloth bundle on his head, a white veshti, and eager eyes. Valli: an old, strong ferrywoman with silver hair in a bun, sun-creased smile, and a sturdy bamboo oar. Four flamboyant boats with cushions and painted sails reading Later, Forgot, Lazy, Snooze. An ancient stone river ghat with temple gopurams on the far bank.",
+      "motion_graphics_and_icons": "Each sail's name glows with a sleepy icon (hourglass, cloud-brain, sloth, moon), tiny leak droplets sparkle in the hulls, oar ripples form a path across the river, and the ripples curl into the golden palm-leaf scroll."
+    },
+    "audio_direction": {
+      "bgm": "Mysterious riddle motif on santoor (84 BPM) for the hook; a soft, tempting waltz on strings for the painted boats; a steady oar-stroke rhythm on mridangam and nadaswaram from 0:18; serene veena at 0:24; triumphant folk-ensemble finish at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Gentle river lapping + mysterious chime"
+        },
+        {
+          "time": "0:05",
+          "cue": "Silk rustle + dreamy whisper 'rest your feet…'"
+        },
+        {
+          "time": "0:12",
+          "cue": "Wooden oar tap + tiny water-leak trickle"
+        },
+        {
+          "time": "0:18",
+          "cue": "Rhythmic oar splashes"
+        },
+        {
+          "time": "0:24",
+          "cue": "Palm-leaf scroll unfurl + temple bell across water"
+        },
+        {
+          "time": "0:44",
+          "cue": "Bustling market chatter + boat bump on shore"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical lower-middle safe zone. Elegant rounded serif font, blush-white fill with indigo outline, '#C9A227' / '#E76F51' gold-to-coral karaoke syllable highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "A slow pan across a misty dawn river reveals four gorgeous painted boats with puffy cushions bobbing at the ghat, their sails fluttering.",
+        "graphics_and_overlays": "Riddle card in gold leaf: '4 sails · soft cushions · always sink?'",
+        "audio_and_sfx": "River lapping + mysterious santoor chime.",
+        "on_screen_caption_en": "Four bright sails, soft cushions... and they ALWAYS sink! ⛵"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Maran hurries down the stone steps with his cloth bundle; the four sails glow with their names Later, Forgot, Lazy, and Snooze, and cushions fluff themselves invitingly.",
+        "graphics_and_overlays": "Sail icons pop: hourglass, foggy brain, sloth, moon.",
+        "audio_and_sfx": "Silk rustle + tempting string waltz + dreamy whisper.",
+        "on_screen_caption_en": "Later, Forgot, Lazy, Snooze: four comfy boats called to Maran..."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Valli taps her oar on her plain boat and points: water quietly trickles through tiny holes hidden under the silk cushions of all four boats.",
+        "graphics_and_overlays": "Zoom-in circles highlighting leak droplets.",
+        "audio_and_sfx": "Wooden oar tap + water-leak trickle.",
+        "on_screen_caption_en": "Valli the ferrywoman: \"Those four leak, my boy!\""
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Maran climbs into Valli's sturdy boat and they row together across the shimmering river, while one empty painted boat drifts off and sinks with a 'bloop'.",
+        "graphics_and_overlays": "Oar ripples form a glowing path that flows toward the golden scroll.",
+        "audio_and_sfx": "Rhythmic oar splashes + mridangam groove + comic 'bloop'.",
+        "on_screen_caption_en": "Maran rowed the sturdy boat and reached the market first! 🚣"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi unfurls over the river like a sail; each Tamil seer glows in 4+3 rhythm with a tiny paper-boat karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on the scroll + paper-boat highlight + phonetic guide below.",
+        "audio_and_sfx": "Serene veena under clear Kural recitation.",
+        "on_screen_caption_en": "நெடுநீர் மறவி மடிதுயில் நான்கும் / கெடுநீரார் காமக் கலன்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "The four boats line up, labelled Delay, Forgetfulness, Laziness, Oversleep; they look cosy, then tilt and sink, while a simple boat labelled 'Effort' sails safely to a bright shore.",
+        "graphics_and_overlays": "Icon flow: '4 Comfy Habits = Pleasure Boats ➔ Sink ➔ Effort Floats!'",
+        "audio_and_sfx": "Gentle strings + bright chime as 'Effort' lands.",
+        "on_screen_caption_en": "Delay, forgetting, laziness, and oversleeping: pleasure boats that sink!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "Maran unrolls his cloth at the bustling market as Valli waves from the river, then the camera drifts back to the misty ghat to loop into Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #605 · Chapter 61: Unsluggishness'",
+        "audio_and_sfx": "Market chatter + triumphant folk-ensemble finish.",
+        "on_screen_caption_en": "Comfort that leaks is no boat at all. Pick up the oar! 🚣"
+      }
+    ]
+  }
+}

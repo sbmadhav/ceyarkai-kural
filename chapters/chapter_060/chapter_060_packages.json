@@ -1,0 +1,2317 @@
+{
+  "chapter_number": 60,
+  "kural_range": [
+    591,
+    600
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 591,
+      "chapter_number": 60,
+      "chapter_name_tamil": "ஊக்கமுடைமை",
+      "chapter_name_english": "Energy",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Weaver Who Owned Silk… But Not Really!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Energy is the truest wealth; without it, even the treasures we already hold slip out of our hands.",
+      "master_script": {
+        "hook_0_to_3s": "In old Kanchipuram, the richest weaver owned a chest full of silk, but the moths owned it better.",
+        "story": "Long ago, cousins Ravi and Selvi each inherited a loom. Ravi got a carved chest of shimmering silk, so he locked it up and napped, waiting for a 'perfect day' to weave. Selvi got only plain cotton thread, but she sat at her loom every sunrise, clack-clack-clack. One festival morning, Ravi finally opened his chest. Out fluttered a cloud of moths, and his silk was full of holes. Selvi's stall, meanwhile, was piled with bright cotton saris, and buyers were lining up. The village elder chuckled softly. 'Ravi had silk, but only Selvi truly had something.'",
+        "kural_narration": {
+          "tamil_line1": "உடையர் எனப்படுவது ஊக்கம் அஃதில்லார்",
+          "tamil_line2": "உடையது உடையரோ மற்று.",
+          "pronunciation_syllables": "U-dai-yar E-nap-pa-du-va-dhu Ook-kam Akh-dhil-laar | U-dai-ya-dhu U-dai-ya-ro Mat-ru",
+          "iso_15919": "uṭaiyar eṉappaṭuvatu ūkkam aḵtillār / uṭaiyatu uṭaiyarō maṟṟu.",
+          "recitation_cadence_note": "Thoughtful, storyteller tempo (~84 BPM). Let 'Udaiyar' ring like a proud announcement, lean warmly on 'Ookkam', pause after 'akhdhillaar', then ask 'udaiyaro' with a gentle rising, questioning lift before settling softly on 'matru'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says the people we should really call 'rich' are those who own energy, that eager, get-up-and-do-it spirit. Someone without energy may hold money, land, or silk, but can they truly call it theirs? Without the energy to use and guard it, it slips away.",
+        "memorable_closing_line": "Energy is the one treasure that makes every other treasure truly yours."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Hand-painted 2.5D folktale animation inspired by temple-mural textures and Kanchipuram silk patterns, warm lamplit interiors and sun-washed village lanes.",
+          "color_palette": [
+            "#C1121F (Kanchi Silk Crimson)",
+            "#E9C46A (Zari Gold Thread)",
+            "#2A9D8F (Peacock Border Teal)",
+            "#F4EBD0 (Unbleached Cotton Cream)",
+            "#6D4C41 (Old Teak Loom Brown)"
+          ],
+          "character_design": "Ravi (young man): round sleepy face, oversized silk turban slipping over one eye, always yawning. Selvi (young woman): bright focused eyes, braided hair tucked with a cotton thread spool, sleeves rolled up. Village elder: thin, silver-bearded, carrying a palm-leaf fan. Setting: a timeless Kanchipuram weavers' street with wooden pit looms.",
+          "motion_graphics_and_icons": "Moth swarms forming a little question mark, a shuttle zipping across the loom leaving golden thread trails, a sunrise counter ticking days on Selvi's wall, and a golden Olai Chuvadi palm-leaf scroll unrolling."
+        },
+        "audio_direction": {
+          "bgm": "Light veena and mridangam folk groove (96 BPM) for the village; a comic bassoon dip for Ravi's naps; serene nadaswaram-flute blend at 0:24 for the Kural; warm, rising strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Heavy wooden chest lid creak + tiny moth wing flutter"
+            },
+            {
+              "time": "0:05",
+              "cue": "Loud comic snore + rhythmic loom clack-clack"
+            },
+            {
+              "time": "0:12",
+              "cue": "Chest padlock click + whoosh of moths escaping"
+            },
+            {
+              "time": "0:19",
+              "cue": "Bustling market chatter + coins clinking"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden scroll unfurl + soft temple bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Single bright loom shuttle 'zip!' + sparkle chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with deep teak-brown outline, cream fill, and '#E9C46A' zari-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A heavy carved chest creaks open in a dim room; instead of treasure, a puff of moths flutters straight at the camera.",
+            "graphics_and_overlays": "Ornate silk-border title card: 'WHO REALLY OWNS IT?'",
+            "audio_and_sfx": "Creaky lid + moth flutter + playful pizzicato sting",
+            "on_screen_caption_en": "Who REALLY owns a chest full of silk? 🧵"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Split screen: Ravi locks his silk chest and curls up for a nap, while Selvi sits at her loom at sunrise weaving plain cotton.",
+            "graphics_and_overlays": "Sunrise counter: 'Day 1 · Day 2 · Day 3...' ticking on Selvi's side; snore 'Zzz' bubbles on Ravi's side",
+            "audio_and_sfx": "Comic snore + steady loom clack-clack",
+            "on_screen_caption_en": "Ravi napped. Selvi wove every sunrise..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Festival morning: Ravi proudly flings his chest open; moths burst out and his silk unrolls full of holes like a fishing net.",
+            "graphics_and_overlays": "Hole-by-hole pop graphics and a drooping turban",
+            "audio_and_sfx": "Padlock click + moth whoosh + sad trombone slide",
+            "on_screen_caption_en": "Surprise! Moths had eaten Ravi's silk!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Discovery",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Selvi's stall glows with colourful cotton saris and a happy line of buyers; the elder taps Ravi's shoulder with his fan.",
+            "graphics_and_overlays": "Thought bubble: silk chest vs. busy loom, the loom glowing gold",
+            "audio_and_sfx": "Market chatter + coin clinks + gentle chuckle",
+            "on_screen_caption_en": "Selvi's busy loom made her truly rich ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Golden Scroll Kural Recitation",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls over a glowing loom as the Kural appears line by line.",
+            "graphics_and_overlays": "Tamil couplet in gold karaoke highlight with ISO transliteration beneath",
+            "audio_and_sfx": "Scroll unfurl + temple bell + serene flute",
+            "on_screen_caption_en": "உடையர் எனப்படுவது ஊக்கம் அஃதில்லார் / உடையது உடையரோ மற்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Meaning Explained",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated Selvi's loom turns into a heart-shaped spark of energy that 'locks' onto the saris, coins, and tools around her, making them glow as truly hers.",
+            "graphics_and_overlays": "Icons: ⚡ Energy → 🧵 Things become truly yours",
+            "audio_and_sfx": "Warm strings + soft sparkle",
+            "on_screen_caption_en": "Without energy, can we truly own anything?"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ravi, sleeves now rolled up, joins Selvi at a second loom; both shuttles fly in rhythm as the sun rises.",
+            "graphics_and_overlays": "Closing text card in zari-gold script",
+            "audio_and_sfx": "Shuttle zip + bright chime",
+            "on_screen_caption_en": "Energy makes every treasure truly yours! ⚡"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 591,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Set among Kanchipuram's famous silk-weaving streets (தறி, பட்டு, பருத்திச் சேலை), with a village elder's gentle line echoing Parimelazhagar's reading that those without ஊக்கம் lose even what they already possess.",
+          "hook_0_to_3s": "பழைய காஞ்சிபுரத்தில் ஒரு பணக்கார நெசவாளரிடம் பெட்டி நிறையப் பட்டு இருந்தது; ஆனால் அதை உண்மையில் ஆண்டது பூச்சிகள்தான்!",
+          "story": "முன்னொரு காலத்தில் ரவிக்கும் செல்விக்கும் ஆளுக்கு ஒரு தறி கிடைத்தது. ரவிக்குக் கிடைத்ததோ ஜொலிக்கும் பட்டு நூல் நிறைந்த செதுக்கிய பெட்டி! 'நல்ல நாள் வரட்டும்' என்று அதைப் பூட்டி வைத்துவிட்டு அவன் தூங்கினான். செல்விக்குக் கிடைத்தது வெறும் பருத்தி நூல்தான்; ஆனாலும் தினமும் விடியற்காலையில் 'டக்-டக்-டக்' என்று நெய்தாள். ஒரு திருவிழா காலையில் ரவி பெட்டியைத் திறந்தான்; பூச்சிகள் கூட்டமாகப் பறந்தன, பட்டு முழுக்க ஓட்டைகள்! செல்வியின் கடையிலோ வண்ணப் பருத்திச் சேலைகள் குவிந்திருந்தன, வாங்க ஆட்கள் வரிசையில் நின்றார்கள். ஊர்ப் பெரியவர் மெதுவாகச் சிரித்தார்: 'பட்டு ரவியிடம் இருந்தது; ஆனால் உண்மையில் உடையவள் செல்விதான்.'",
+          "kural_recitation": {
+            "tamil_text": "உடையர் எனப்படுவது ஊக்கம் அஃதில்லார்\nஉடையது உடையரோ மற்று.",
+            "native_pronunciation_guide": "உடை-யர் · எனப்-படு-வது · ஊக்-கம் · அஃ-தில்-லார் | உடை-யது · உடை-யரோ · மற்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவரை 'உடையவர்' என்று சொல்லத் தகுந்த சிறந்த செல்வம் ஊக்கம்தான் என்கிறார் திருவள்ளுவர். ஊக்கம் இல்லாதவர்களிடம் பணம், நிலம், பட்டு எது இருந்தாலும் அவர்கள் அதை உண்மையில் உடையவர்கள் ஆவார்களா? இல்லை! காக்கும் ஊக்கம் இல்லாததால் அதையும் இழந்துவிடுவார்கள்.",
+          "closing_line": "மற்ற செல்வங்களை உன்னுடையதாக்குவது ஊக்கம் என்ற ஒரே செல்வம்தான்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பெட்டி நிறையப் பட்டு... உண்மையில் யாருடையது? 🧵"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ரவி தூங்கினான்; செல்வி தினமும் நெய்தாள்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அடடா! ரவியின் பட்டை பூச்சிகள் தின்றுவிட்டன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சுறுசுறுப்பான தறியால் செல்வியே உண்மையான செல்வந்தர் ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உடையர் எனப்படுவது ஊக்கம் அஃதில்லார் / உடையது உடையரோ மற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஊக்கம் இல்லாதவர் எதையும் உண்மையில் உடையவர் ஆவாரோ?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "ஊக்கமே எல்லாச் செல்வத்தையும் நம்முடையதாக்கும்! ⚡"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 591,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Retells the Kural as a timeless Kanchipuram weavers' folktale, turning the abstract idea of 'owning energy' into a concrete contrast between a locked-up silk chest and a busy cotton loom.",
+          "hook_0_to_3s": "In old Kanchipuram, the richest weaver owned a chest full of silk, but the moths owned it better.",
+          "story": "Long ago, cousins Ravi and Selvi each inherited a loom. Ravi got a carved chest of shimmering silk, so he locked it up and napped, waiting for a 'perfect day' to weave. Selvi got only plain cotton thread, but she sat at her loom every sunrise, clack-clack-clack. One festival morning, Ravi finally opened his chest. Out fluttered a cloud of moths, and his silk was full of holes. Selvi's stall, meanwhile, was piled with bright cotton saris, and buyers were lining up. The village elder chuckled softly. 'Ravi had silk, but only Selvi truly had something.'",
+          "kural_recitation": {
+            "tamil_text": "உடையர் எனப்படுவது ஊக்கம் அஃதில்லார்\nஉடையது உடையரோ மற்று.",
+            "native_pronunciation_guide": "U-dai-yar E-nap-pa-du-va-dhu Ook-kam Akh-dhil-laar / U-dai-ya-dhu U-dai-ya-ro Mat-ru"
+          },
+          "meaning": "Thiruvalluvar says the people we should really call 'rich' are those who own energy, that eager, get-up-and-do-it spirit. Someone without energy may hold money, land, or silk, but can they truly call it theirs? Without the energy to use and guard it, it slips away.",
+          "closing_line": "Energy is the one treasure that makes every other treasure truly yours.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Who REALLY owns a chest full of silk? 🧵"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ravi napped. Selvi wove every sunrise..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Surprise! Moths had eaten Ravi's silk!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Selvi's busy loom made her truly rich ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உடையர் எனப்படுவது ஊக்கம் அஃதில்லார் / உடையது உடையரோ மற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Without energy, can we truly own anything?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Energy makes every treasure truly yours! ⚡"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 592,
+      "chapter_number": 60,
+      "chapter_name_tamil": "ஊக்கமுடைமை",
+      "chapter_name_english": "Energy",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Squirrel Who Lost 400 Nuts (And Kept the Best Thing!)",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Things we own can float away, but the energy in our heart stays with us forever and helps us rebuild.",
+      "master_script": {
+        "hook_0_to_3s": "My name is Kutti the squirrel, and yesterday I owned four hundred nuts.",
+        "story": "Kutti the palm squirrel had stuffed a hollow in the old tamarind tree with nuts, seeds, and one shiny groundnut she was especially proud of. Then came the monsoon storm. Whoosh! The river swelled, the hollow flooded, and every last nut floated away downstream. Kutti sat on a soggy branch, tail drooping, for exactly one minute. Then her nose twitched. Fresh seeds were dropping from the drenched neem tree! Zip, scamper, zip! By sunset her new hollow was half full. A sleepy owl blinked down at her. 'The storm took your nuts, little one. It forgot to take your hurry.'",
+        "kural_narration": {
+          "tamil_line1": "உள்ளம் உடைமை உடைமை பொருளுடைமை",
+          "tamil_line2": "நில்லாது நீங்கி விடும்.",
+          "pronunciation_syllables": "Ul-lam U-dai-mai U-dai-mai Po-rul-u-dai-mai | Nil-laa-dhu Neen-gi Vi-dum",
+          "iso_15919": "uḷḷam uṭaimai uṭaimai poruḷuṭaimai / nillātu nīṅki viṭum.",
+          "recitation_cadence_note": "Steady, heartfelt tempo (~88 BPM). Give the repeated 'udaimai udaimai' a firm, rooted double beat like tapping a tree trunk, soften 'porul-udaimai', then let 'nillaadhu neengi vidum' drift away gently like nuts floating downstream."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says that the energy inside your heart is the only thing you truly own. Money and things are like nuts in a tree hollow: one day they may float away. But an eager, never-give-up spirit stays with you and helps you gather everything again.",
+        "memorable_closing_line": "Nuts float away; a busy heart stays."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Soft watercolor-textured 2.5D nature animation with rain-glossed leaves, glowing raindrops, and a cozy dusk finish.",
+          "color_palette": [
+            "#8D6E63 (Tamarind Bark Brown)",
+            "#81B29A (Neem Leaf Green)",
+            "#3D5A80 (Monsoon River Blue)",
+            "#F2CC8F (Groundnut Gold)",
+            "#F4A261 (Sunset Hollow Orange)"
+          ],
+          "character_design": "Kutti: a tiny Indian palm squirrel with three bold back stripes, a fluffy expressive tail, and big shiny eyes. The owl: round, sleepy, half-lidded, perched on a high branch with a fluffy grey chest. Setting: an old tamarind tree beside a swelling village river and a dripping neem tree.",
+          "motion_graphics_and_icons": "A floating nut counter dropping from 400 to 0, ripple rings, a heart-shaped spark glowing in Kutti's chest, seed icons zipping into the new hollow, and a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Cheerful marimba and flute (100 BPM) for Kutti's intro; rumbling cello and rain textures for the storm; a gentle veena and flute bed for the Kural at 0:24; bouncy pizzicato finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Squirrel chitter + nut rattle"
+            },
+            {
+              "time": "0:06",
+              "cue": "Thunder rumble + rushing river whoosh"
+            },
+            {
+              "time": "0:12",
+              "cue": "Soft drip on a soggy branch + quick nose-twitch 'boing'"
+            },
+            {
+              "time": "0:18",
+              "cue": "Rapid scamper patter + seed 'plip-plip'"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden scroll unfurl + wooden flute note"
+            },
+            {
+              "time": "0:43",
+              "cue": "Sleepy owl 'hoo' + playful chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with bark-brown outline, white fill, and '#F2CC8F' groundnut-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Kutti pops her head out of a tree hollow, cheeks stuffed, and talks straight to camera while proudly holding a shiny groundnut.",
+            "graphics_and_overlays": "Nut counter badge: '400 🥜'",
+            "audio_and_sfx": "Squirrel chitter + nut rattle",
+            "on_screen_caption_en": "Yesterday, Kutti owned 400 nuts! 🐿️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Monsoon clouds roll in; the river swells and floods the hollow as nuts bob away downstream, the counter falling fast.",
+            "graphics_and_overlays": "Counter tumbling: '400 → 120 → 0'",
+            "audio_and_sfx": "Thunder + river whoosh + bubbly 'plonk' sounds",
+            "on_screen_caption_en": "Then a storm floated every nut away..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kutti sits on a soggy branch, tail drooping; a tiny clock over her head ticks exactly one minute. Then her nose twitches.",
+            "graphics_and_overlays": "'1 MINUTE' stopwatch icon, then a glowing spark in her chest",
+            "audio_and_sfx": "Soft drip + nose-twitch boing",
+            "on_screen_caption_en": "One minute of sadness... then a twitch!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Discovery",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Fresh seeds rain from the neem tree; Kutti zips, scampers, and fills a new hollow as the sun sets.",
+            "graphics_and_overlays": "Seed icons flying into the hollow, new counter climbing '0 → 150'",
+            "audio_and_sfx": "Scamper patter + plip-plip + bouncy marimba",
+            "on_screen_caption_en": "Zip! Scamper! A brand-new pile by sunset 🌅"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Golden Scroll Kural Recitation",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls between rain-washed branches as the Kural glows line by line.",
+            "graphics_and_overlays": "Tamil couplet in gold karaoke highlight with ISO transliteration beneath",
+            "audio_and_sfx": "Scroll unfurl + wooden flute",
+            "on_screen_caption_en": "உள்ளம் உடைமை உடைமை பொருளுடைமை / நில்லாது நீங்கி விடும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Meaning Explained",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A floating pile of coins and toys drifts off on the river while the glowing spark stays bright inside Kutti's chest.",
+            "graphics_and_overlays": "Icons: 💰 floats away · ⚡ stays forever",
+            "audio_and_sfx": "Gentle veena + warm strings",
+            "on_screen_caption_en": "Things can float away, but energy stays!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The owl blinks down from above; Kutti flicks her tail, grins, and dashes off for one more seed.",
+            "graphics_and_overlays": "Closing text card with a tiny bouncing squirrel tail",
+            "audio_and_sfx": "Owl hoo + playful chime",
+            "on_screen_caption_en": "Nuts float away; a busy heart stays. ⚡"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 592,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the familiar Tamil village squirrel (அணில்) and monsoon river imagery, and a wise owl's line about சுறுசுறுப்பு, to make 'உள்ளம் உடைமை' (energy of mind as true wealth) concrete for young children.",
+          "hook_0_to_3s": "என் பெயர் குட்டி அணில். நேற்று என்னிடம் நானூறு கொட்டைகள் இருந்தன!",
+          "story": "குட்டி அணில் பழைய புளியமரப் பொந்து நிறையக் கொட்டைகளையும் விதைகளையும் சேர்த்து வைத்திருந்தது; அதில் ஒரு பளபளக்கும் வேர்க்கடலை அதற்கு ரொம்பப் பிடிக்கும். அப்போது வந்தது பெரும் மழைப்புயல்! 'ஷ்ஷ்ஷ்!' ஆறு பெருகியது, பொந்துக்குள் தண்ணீர் புகுந்தது, கொட்டைகள் எல்லாம் மிதந்து போயின. நனைந்த கிளையில் வாலைத் தொங்கவிட்டு ஒரே ஒரு நிமிடம் உட்கார்ந்தது குட்டி. பிறகு அதன் மூக்கு துடித்தது: நனைந்த வேப்பமரத்திலிருந்து புதிய விதைகள் உதிர்ந்துகொண்டிருந்தன! ஓடி, தாவி, சேகரித்து... சூரியன் மறையும்போது புதிய பொந்து பாதி நிறைந்திருந்தது. தூக்கக் கலக்கத்தில் இருந்த ஆந்தை கண் சிமிட்டியது: 'புயல் உன் கொட்டைகளை எடுத்துப் போனது; உன் சுறுசுறுப்பை எடுக்க மறந்துவிட்டது!'",
+          "kural_recitation": {
+            "tamil_text": "உள்ளம் உடைமை உடைமை பொருளுடைமை\nநில்லாது நீங்கி விடும்.",
+            "native_pronunciation_guide": "உள்-ளம் · உடை-மை · உடை-மை · பொருளு-டை-மை | நில்-லா-து · நீங்-கி · விடும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உள்ளத்தில் இருக்கும் ஊக்கமே ஒருவருக்கு நிலையான உடைமை என்கிறார் திருவள்ளுவர். பணமும் பொருளும் பொந்தில் வைத்த கொட்டைகள் போல; ஒருநாள் நம்மை விட்டு நீங்கிவிடலாம். ஆனால் மனதில் உள்ள ஊக்கம் நம்மோடு என்றும் இருந்து, எல்லாவற்றையும் மீண்டும் சேர்க்க உதவும்.",
+          "closing_line": "கொட்டைகள் மிதந்து போகும்; சுறுசுறுப்பான உள்ளம் தங்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "நேற்று குட்டி அணிலிடம் 400 கொட்டைகள்! 🐿️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "புயல் வந்து எல்லாக் கொட்டைகளையும் அடித்துச் சென்றது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஒரு நிமிடம் சோகம்... பிறகு மூக்கு துடித்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஓடி, தாவி, மாலைக்குள் புதிய குவியல் 🌅"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உள்ளம் உடைமை உடைமை பொருளுடைமை / நில்லாது நீங்கி விடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பொருள் நீங்கிவிடும்; ஊக்கமே நிலையான உடைமை!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "கொட்டைகள் மிதந்து போகும்; ஊக்கம் தங்கும் ⚡"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 592,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Tells the Kural as an animal fable from the squirrel's own point of view, so children feel the difference between a hoard that can wash away and an energetic spirit that stays.",
+          "hook_0_to_3s": "My name is Kutti the squirrel, and yesterday I owned four hundred nuts.",
+          "story": "Kutti the palm squirrel had stuffed a hollow in the old tamarind tree with nuts, seeds, and one shiny groundnut she was especially proud of. Then came the monsoon storm. Whoosh! The river swelled, the hollow flooded, and every last nut floated away downstream. Kutti sat on a soggy branch, tail drooping, for exactly one minute. Then her nose twitched. Fresh seeds were dropping from the drenched neem tree! Zip, scamper, zip! By sunset her new hollow was half full. A sleepy owl blinked down at her. 'The storm took your nuts, little one. It forgot to take your hurry.'",
+          "kural_recitation": {
+            "tamil_text": "உள்ளம் உடைமை உடைமை பொருளுடைமை\nநில்லாது நீங்கி விடும்.",
+            "native_pronunciation_guide": "Ul-lam U-dai-mai U-dai-mai Po-rul-u-dai-mai / Nil-laa-dhu Neen-gi Vi-dum"
+          },
+          "meaning": "Thiruvalluvar says that the energy inside your heart is the only thing you truly own. Money and things are like nuts in a tree hollow: one day they may float away. But an eager, never-give-up spirit stays with you and helps you gather everything again.",
+          "closing_line": "Nuts float away; a busy heart stays.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Yesterday, Kutti owned 400 nuts! 🐿️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Then a storm floated every nut away..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One minute of sadness... then a twitch!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Zip! Scamper! A brand-new pile by sunset 🌅"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உள்ளம் உடைமை உடைமை பொருளுடைமை / நில்லாது நீங்கி விடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Things can float away, but energy stays!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Nuts float away; a busy heart stays. ⚡"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 593,
+      "chapter_number": 60,
+      "chapter_name_tamil": "ஊக்கமுடைமை",
+      "chapter_name_english": "Energy",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Wave Ate Our Castle! Now What?",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "People who hold energy firmly don't wail 'We've lost everything!' when something is lost; they simply start building again.",
+      "master_script": {
+        "hook_0_to_3s": "\"Don't you dare say it's ruined, Arun!\"",
+        "story": "Arun, nine, and his little sister Tara, six, had spent all morning on Marina Beach building a sandcastle with four towers and a seashell gate. Then one sneaky wave rolled in. Splash! Only a lumpy hill was left. 'It's ruined! We lost everything!' Arun groaned, flopping onto the sand. Tara crossed her arms. 'We lost the castle. We didn't lose our hands.' 'It took two hours!' 'So now we know how to do it faster.' Arun opened one eye. 'Fine. But this time we build a wall first.' 'Deal. You dig, I'll pat.' By lunchtime, a bigger castle stood behind a proud sand wall.",
+        "kural_narration": {
+          "tamil_line1": "ஆக்கம் இழந்தேமென்று அல்லாவார் ஊக்கம்",
+          "tamil_line2": "ஒருவந்தம் கைத்துடை யார்.",
+          "pronunciation_syllables": "Aak-kam I-zhan-dhe-men-dru Al-laa-vaar Ook-kam | O-ru-van-dham Kaith-thu-dai Yaar",
+          "iso_15919": "ākkam iḻantēmeṉṟu allāvār ūkkam / oruvantam kaittuṭai yār.",
+          "recitation_cadence_note": "Brisk, confident tempo (~94 BPM). Start 'Aakkam izhandhemendru' with a mock-sigh, then turn firm and steady on 'allaavaar', give 'Ookkam' a bright lift, and land 'oruvandham kaiththudai yaar' with grounded, unshakeable certainty."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says people who hold energy firmly in their hands, like treasure, never moan 'Oh no, we've lost all we had!' even when they lose something. Why? Because the energy that built it the first time is still with them, ready to build again.",
+        "memorable_closing_line": "Waves can take a castle, but never the builders."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright, sun-drenched 3D seaside animation with sparkly sand grains, foamy turquoise waves, and expressive squash-and-stretch character acting.",
+          "color_palette": [
+            "#00A6A6 (Marina Wave Turquoise)",
+            "#F6D7A7 (Warm Beach Sand)",
+            "#EF476F (Kite Pink)",
+            "#FFD23F (Midday Sun Yellow)",
+            "#FFFFFF (Sea Foam White)"
+          ],
+          "character_design": "Arun (age 9): lanky, dramatic, floppy cap worn backwards, sand on his nose. Tara (age 6): small, determined, two puffy pigtails, holding a red plastic spade like a sword. Setting: Chennai's Marina Beach with a lighthouse in the distance and gentle fishing boats.",
+          "motion_graphics_and_icons": "A wave-shaped 'SPLASH!' word burst, a dramatic slow-mo collapse, a blueprint sketch of a sand wall drawn in the air, a pair of glowing hands icon, and a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Playful ukulele and hand-percussion beach groove (102 BPM); a mock-dramatic violin swell when the castle falls; calm flute and veena under the Kural at 0:24; upbeat, sunny finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Toy spade thunk into sand + seagull cry"
+            },
+            {
+              "time": "0:07",
+              "cue": "Wave roar + big comic SPLASH"
+            },
+            {
+              "time": "0:12",
+              "cue": "Flop onto sand 'thwump' + exaggerated groan"
+            },
+            {
+              "time": "0:18",
+              "cue": "Rapid digging scrape + spade pat-pat-pat"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden scroll unfurl + soft conch-like tone"
+            },
+            {
+              "time": "0:43",
+              "cue": "Wave lapping harmlessly against wall + high-five clap"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with ocean-teal outline, white fill, and '#FFD23F' sunshine-yellow karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Tara points her red spade right at the camera (and at Arun), pigtails bouncing, a soggy sand lump behind them.",
+            "graphics_and_overlays": "Bold speech bubble: 'DON'T SAY IT!'",
+            "audio_and_sfx": "Spade thunk + seagull cry",
+            "on_screen_caption_en": "\"Don't you dare say it's ruined!\" 🏖️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rewind-style flashback: the siblings proudly finish a four-tower castle with a seashell gate, then a sneaky wave rolls in.",
+            "graphics_and_overlays": "'2 HOURS OF WORK' badge, then a giant 'SPLASH!' burst",
+            "audio_and_sfx": "Wave roar + comic splash",
+            "on_screen_caption_en": "Two hours of castle... then SPLASH! 🌊"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Arun flops backwards onto the sand groaning; Tara crosses her arms and holds up her sandy hands.",
+            "graphics_and_overlays": "Arun's thought bubble: 'LOST EVERYTHING!' crossed out by Tara's: 'Still have hands ✋✋'",
+            "audio_and_sfx": "Thwump + groan + plucky pizzicato",
+            "on_screen_caption_en": "\"We lost the castle, not our hands!\" ✋"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Discovery",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Arun opens one eye, sketches a wall in the air with his finger; they shake on it and start digging and patting fast.",
+            "graphics_and_overlays": "Floating blueprint sketch: 'WALL FIRST!'",
+            "audio_and_sfx": "Digging scrapes + pat-pat-pat + ukulele groove",
+            "on_screen_caption_en": "Wall first! Dig, pat, build again!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Golden Scroll Kural Recitation",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls over the shimmering sea as the Kural glows line by line.",
+            "graphics_and_overlays": "Tamil couplet in gold karaoke highlight with ISO transliteration beneath",
+            "audio_and_sfx": "Scroll unfurl + calm flute",
+            "on_screen_caption_en": "ஆக்கம் இழந்தேமென்று அல்லாவார் ஊக்கம் / ஒருவந்தம் கைத்துடை யார்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Meaning Explained",
+            "timestamp": "0:33–0:43",
+            "visual_action": "The glowing hands icon holds a spark of energy; a toy castle crumbles and rebuilds itself bigger from that spark.",
+            "graphics_and_overlays": "Icons: 🏰 lost → ⚡ still in hand → 🏰 rebuilt",
+            "audio_and_sfx": "Warm veena + rising strings",
+            "on_screen_caption_en": "The energetic never cry, 'We lost it all!'"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing",
+            "timestamp": "0:43–0:50",
+            "visual_action": "A new wave laps harmlessly against the sand wall; the siblings high-five beside their bigger castle.",
+            "graphics_and_overlays": "Closing text card with a seashell sparkle",
+            "audio_and_sfx": "Gentle wave lap + high-five clap",
+            "on_screen_caption_en": "Waves take castles, never the builders! 🏰"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 593,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Set on Chennai's Marina Beach with natural Tamil sibling banter ('எல்லாம் போச்சு!', 'ஒப்பந்தம்!'), showing a child's own firm ஊக்கம், held like கைப்பொருள், as in Parimelazhagar's commentary, without any adult lecture.",
+          "hook_0_to_3s": "\"அருண், 'எல்லாம் போச்சு'ன்னு மட்டும் சொல்லாதே!\"",
+          "story": "ஒன்பது வயது அருணும் அவன் ஆறு வயதுத் தங்கை தாராவும் காலை முழுக்க மெரினா கடற்கரையில் நான்கு கோபுரங்களும் சங்கு வாசலும் கொண்ட மணல் கோட்டை கட்டினார்கள். அப்போது ஒரு குறும்பு அலை வந்தது. 'சளார்!' மிஞ்சியது ஒரு மணல் மேடு மட்டும்தான். 'எல்லாம் போச்சு! எல்லாத்தையும் இழந்துட்டோம்!' என்று அருண் மணலில் விழுந்தான். தாரா கைகளைக் கட்டிக்கொண்டாள்: 'கோட்டைதான் போச்சு; நம்ம கைகள் போகலையே!' 'ரெண்டு மணி நேரம் ஆச்சு!' 'அதனால இப்போ சீக்கிரம் கட்டத் தெரியும்.' அருண் ஒரு கண்ணைத் திறந்தான்: 'சரி, ஆனா இந்த தடவை முதல்ல சுவர் கட்டுவோம்.' 'ஒப்பந்தம்! நீ தோண்டு, நான் தட்டுறேன்.' மதிய உணவு நேரத்துக்குள், பெருமையான மணல் சுவருக்குப் பின்னால் இன்னும் பெரிய கோட்டை நின்றது.",
+          "kural_recitation": {
+            "tamil_text": "ஆக்கம் இழந்தேமென்று அல்லாவார் ஊக்கம்\nஒருவந்தம் கைத்துடை யார்.",
+            "native_pronunciation_guide": "ஆக்-க · மிழந்-தே-மென் · றல்-லா-வா · ரூக்-க | மொரு-வந்-தம் · கைத்-துடை · யார் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நிலைத்த ஊக்கத்தைத் தம் கையில் உள்ள செல்வமாக வைத்திருப்பவர்கள், பொருளை இழந்தாலும் 'ஐயோ, எல்லாவற்றையும் இழந்தோமே!' என்று கலங்க மாட்டார்கள் என்கிறார் திருவள்ளுவர். ஏனென்றால், முதலில் கட்டிய அதே ஊக்கம் இன்னும் அவர்களிடமே இருக்கிறது!",
+          "closing_line": "அலை கோட்டையை எடுக்கலாம்; கட்டியவர்களின் ஊக்கத்தை அல்ல.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"எல்லாம் போச்சு'ன்னு சொல்லாதே!\" 🏖️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ரெண்டு மணி நேரக் கோட்டை... சளார்! 🌊"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"கோட்டைதான் போச்சு, கைகள் இல்லை!\" ✋"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "முதலில் சுவர்! தோண்டு, தட்டு, மீண்டும் கட்டு!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஆக்கம் இழந்தேமென்று அல்லாவார் ஊக்கம் / ஒருவந்தம் கைத்துடை யார்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஊக்கம் உடையவர் 'இழந்தோமே' என்று கலங்கார்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "அலை கோட்டையை எடுக்கும்; ஊக்கத்தை அல்ல! 🏰"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 593,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns the Kural into a lively sibling exchange on a beach where the younger sister talks her brother out of despair, so kids hear the 'we've lost everything' cry answered by energy itself.",
+          "hook_0_to_3s": "\"Don't you dare say it's ruined, Arun!\"",
+          "story": "Arun, nine, and his little sister Tara, six, had spent all morning on Marina Beach building a sandcastle with four towers and a seashell gate. Then one sneaky wave rolled in. Splash! Only a lumpy hill was left. 'It's ruined! We lost everything!' Arun groaned, flopping onto the sand. Tara crossed her arms. 'We lost the castle. We didn't lose our hands.' 'It took two hours!' 'So now we know how to do it faster.' Arun opened one eye. 'Fine. But this time we build a wall first.' 'Deal. You dig, I'll pat.' By lunchtime, a bigger castle stood behind a proud sand wall.",
+          "kural_recitation": {
+            "tamil_text": "ஆக்கம் இழந்தேமென்று அல்லாவார் ஊக்கம்\nஒருவந்தம் கைத்துடை யார்.",
+            "native_pronunciation_guide": "Aak-kam I-zhan-dhe-men-dru Al-laa-vaar Ook-kam / O-ru-van-dham Kaith-thu-dai Yaar"
+          },
+          "meaning": "Thiruvalluvar says people who hold energy firmly in their hands, like treasure, never moan 'Oh no, we've lost all we had!' even when they lose something. Why? Because the energy that built it the first time is still with them, ready to build again.",
+          "closing_line": "Waves can take a castle, but never the builders.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Don't you dare say it's ruined!\" 🏖️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Two hours of castle... then SPLASH! 🌊"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"We lost the castle, not our hands!\" ✋"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Wall first! Dig, pat, build again!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஆக்கம் இழந்தேமென்று அல்லாவார் ஊக்கம் / ஒருவந்தம் கைத்துடை யார்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "The energetic never cry, 'We lost it all!'"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Waves take castles, never the builders! 🏰"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 594,
+      "chapter_number": 60,
+      "chapter_name_tamil": "ஊக்கமுடைமை",
+      "chapter_name_english": "Energy",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Good Luck Asked for Directions… to HIS House!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Good fortune finds its own way to the person whose energy never wavers, even through mishaps.",
+      "master_script": {
+        "hook_0_to_3s": "CLANG! SPLASH! Bawk-bawk-BAWK!",
+        "story": "Every dawn, eleven-year-old Imran practiced bowling against the wall of his lane in Madurai. Today's ball bounced off the wall, clanged a milk can, splashed the neighbor's washing bucket, and sent a very offended hen flapping onto the vegetable cart. The vegetable seller sighed. Imran apologized, scooped up the tomatoes, and bowled again. And again. That same morning, a district cricket coach stepped off the bus, puzzled. 'Excuse me,' he asked the vegetable seller, 'where does the boy who bowls here every single dawn live?' The seller pointed with a tomato. 'Follow the clanging.'",
+        "kural_narration": {
+          "tamil_line1": "ஆக்கம் அதர்வினாய்ச் செல்லும் அசைவிலா",
+          "tamil_line2": "ஊக்க முடையா னுழை.",
+          "pronunciation_syllables": "Aak-kam A-dhar-vi-naaich Chel-lum A-sai-vi-laa | Ook-ka Mu-dai-yaa Nu-zhai",
+          "iso_15919": "ākkam atarviṉāyc cellum acaivilā / ūkka muṭaiyā ṉuḻai.",
+          "recitation_cadence_note": "Lively, bouncing tempo (~98 BPM). Let 'Aakkam adharvinaaich chellum' stroll forward like footsteps asking directions, hold 'asaivilaa' firm and unwavering, then deliver 'ookka mudaiyaa nuzhai' with a warm, arriving-at-the-door finish."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says that good fortune asks for directions and walks straight to the home of a person whose energy never wobbles. When you keep going without giving up, even through mishaps, you don't have to chase luck. Luck comes looking for you!",
+        "memorable_closing_line": "Keep trying, and luck will learn your address."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Snappy, cartoon-comedy 2D/3D hybrid with bold outlines, exaggerated physics, and a golden dawn glow over a busy Madurai lane.",
+          "color_palette": [
+            "#FF6B35 (Dawn Lane Orange)",
+            "#E63946 (Cricket Ball Red)",
+            "#F1FAEE (Whitewashed Wall)",
+            "#457B9D (Milk Can Steel Blue)",
+            "#8AC926 (Vegetable Cart Green)"
+          ],
+          "character_design": "Imran (age 11): wiry, gap-toothed grin, oversized cricket shirt with a hand-painted number 7, scuffed canvas shoes. Vegetable seller: plump, patient, towel on shoulder. The hen: dramatic, fluffy, outraged. District coach: tall, cap and whistle, carrying a clipboard. Setting: a narrow Madurai lane with temple gopuram silhouette at dawn.",
+          "motion_graphics_and_icons": "Dotted-line ball trajectory ricocheting like a pinball, comic impact words (CLANG! SPLASH! BAWK!), a map pin hopping along streets toward Imran's house, and a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Zany xylophone and tabla chase (112 BPM) for the domino mishap; a sheepish tuba for the apology; serene flute and veena at 0:24 for the Kural; triumphant brass-and-nadaswaram fanfare at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Metal CLANG + water SPLASH + hen squawk"
+            },
+            {
+              "time": "0:06",
+              "cue": "Ball thwack on wall + rolling milk can"
+            },
+            {
+              "time": "0:12",
+              "cue": "Tomatoes rolling 'bonk-bonk' + sheepish whistle"
+            },
+            {
+              "time": "0:18",
+              "cue": "Bus brakes hiss + door creak"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden scroll unfurl + temple bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Distant CLANG + coach's whistle tweet"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with steel-blue outline, white fill, and '#E63946' cricket-ball-red karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Fast comic montage: a cricket ball clangs a milk can, splashes a bucket, and launches a hen mid-squawk into a vegetable cart.",
+            "graphics_and_overlays": "Giant pop-art impact words: CLANG! SPLASH! BAWK!",
+            "audio_and_sfx": "Clang + splash + hen squawk",
+            "on_screen_caption_en": "CLANG! SPLASH! BAWK! 🏏🐔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rewind to dawn: Imran bowls against his lane wall; a dotted line traces the ball ricocheting like a pinball.",
+            "graphics_and_overlays": "Dotted-line trajectory with tiny score counter: 'Mishaps: 3'",
+            "audio_and_sfx": "Ball thwack + rolling can + zany xylophone",
+            "on_screen_caption_en": "Imran bowls at his wall every single dawn!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The vegetable seller sighs; Imran apologizes, scoops tomatoes back, then bowls again... and again.",
+            "graphics_and_overlays": "Repeat counter: 'Try #41 · #42 · #43'",
+            "audio_and_sfx": "Tomato bonks + sheepish tuba + steady thwacks",
+            "on_screen_caption_en": "Oops... sorry! Then bowl again. And again."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Discovery",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A bus hisses to a stop; the coach steps off, looking at his clipboard, and asks the vegetable seller for directions.",
+            "graphics_and_overlays": "Map pin icon hopping along the lane toward Imran",
+            "audio_and_sfx": "Bus brakes + door creak + curious bassoon",
+            "on_screen_caption_en": "A coach asks: \"Where does that boy live?\""
+          },
+          {
+            "scene_number": 5,
+            "phase": "Golden Scroll Kural Recitation",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls over the dawn-lit lane as the Kural glows line by line.",
+            "graphics_and_overlays": "Tamil couplet in gold karaoke highlight with ISO transliteration beneath",
+            "audio_and_sfx": "Scroll unfurl + temple bell + calm flute",
+            "on_screen_caption_en": "ஆக்கம் அதர்வினாய்ச் செல்லும் அசைவிலா / ஊக்க முடையா னுழை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Meaning Explained",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A tiny glowing figure labelled 'Good Fortune' carries a map, asks passers-by the way, and knocks on Imran's door.",
+            "graphics_and_overlays": "Icons: ⚡ Unwavering energy → 🗺️ Fortune finds the way → 🏠",
+            "audio_and_sfx": "Warm veena + playful strings",
+            "on_screen_caption_en": "Good fortune finds the never-give-up kid!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing",
+            "timestamp": "0:43–0:48",
+            "visual_action": "The seller points with a tomato; the coach follows the distant clanging and finds Imran mid-bowl; whistle tweets.",
+            "graphics_and_overlays": "Closing text card with a bouncing cricket ball",
+            "audio_and_sfx": "Distant clang + whistle tweet + brass fanfare",
+            "on_screen_caption_en": "Keep trying, and luck learns your address! 🏠"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 594,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Set in a bustling Madurai lane with street cricket, a காய்கறிக்காரர், and a comic chain of mishaps, vividly staging Mu. Varadarajan's image of ஆக்கம் 'asking the way' (வழி கேட்டுக்கொண்டு) to the home of the unwavering.",
+          "hook_0_to_3s": "டங்! சளப்! கொக்-கொக்-கொக்!",
+          "story": "மதுரையில் தினமும் விடியற்காலையில், பதினொரு வயது இம்ரான் தன் தெருச் சுவரில் பந்து வீசிப் பழகுவான். இன்று பந்து சுவரில் பட்டுத் திரும்பி, பால் கேனில் 'டங்' என்று மோதி, பக்கத்து வீட்டு வாளித் தண்ணீரைச் சிதறடித்து, கோபமான ஒரு கோழியைக் காய்கறி வண்டி மேல் பறக்க வைத்தது! காய்கறிக்காரர் பெருமூச்சு விட்டார். இம்ரான் மன்னிப்புக் கேட்டு, தக்காளிகளைப் பொறுக்கி வைத்துவிட்டு, மீண்டும் வீசினான். மீண்டும் வீசினான். அதே காலையில், மாவட்ட கிரிக்கெட் பயிற்சியாளர் ஒருவர் பேருந்திலிருந்து இறங்கி யோசனையுடன் கேட்டார்: 'தினமும் விடியற்காலையில் இங்கே பந்து வீசும் பையன் வீடு எங்கே?' காய்கறிக்காரர் ஒரு தக்காளியால் சுட்டிக்காட்டினார்: 'டங் சத்தம் வர்ற பக்கம் போங்க!'",
+          "kural_recitation": {
+            "tamil_text": "ஆக்கம் அதர்வினாய்ச் செல்லும் அசைவிலா\nஊக்க முடையா னுழை.",
+            "native_pronunciation_guide": "ஆக்-க · மதர்-வினாய்ச் · செல்-லு · மசை-விலா | ஊக்-க · முடை-யா · னுழை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தளராத ஊக்கம் உடையவனிடம் ஆக்கம் தானே வழி கேட்டுக்கொண்டு போய்ச் சேரும் என்கிறார் திருவள்ளுவர். தடுமாற்றங்கள் வந்தாலும் விடாமல் முயன்றால், நாம் அதிர்ஷ்டத்தைத் துரத்த வேண்டியதில்லை; அதுவே நம்மைத் தேடி வரும்!",
+          "closing_line": "விடாமல் முயன்றால், வெற்றிக்கே உன் வீட்டு முகவரி தெரிந்துவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டங்! சளப்! கொக்-கொக்! 🏏🐔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இம்ரான் தினமும் விடியலில் பந்து வீசுவான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஐயோ, மன்னிச்சுக்கோங்க! மீண்டும் வீசு!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பயிற்சியாளர் கேட்டார்: \"அந்தப் பையன் வீடு எங்கே?\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஆக்கம் அதர்வினாய்ச் செல்லும் அசைவிலா / ஊக்க முடையா னுழை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தளராத ஊக்கம் உடையவனை ஆக்கம் தேடி வரும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "விடாமல் முயன்றால் வெற்றி உன் வீடு தேடி வரும்! 🏠"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 594,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Renders the Kural's playful image of fortune asking for directions as slapstick street-cricket comedy, ending with a coach literally asking the way to the persistent boy's home.",
+          "hook_0_to_3s": "CLANG! SPLASH! Bawk-bawk-BAWK!",
+          "story": "Every dawn, eleven-year-old Imran practiced bowling against the wall of his lane in Madurai. Today's ball bounced off the wall, clanged a milk can, splashed the neighbor's washing bucket, and sent a very offended hen flapping onto the vegetable cart. The vegetable seller sighed. Imran apologized, scooped up the tomatoes, and bowled again. And again. That same morning, a district cricket coach stepped off the bus, puzzled. 'Excuse me,' he asked the vegetable seller, 'where does the boy who bowls here every single dawn live?' The seller pointed with a tomato. 'Follow the clanging.'",
+          "kural_recitation": {
+            "tamil_text": "ஆக்கம் அதர்வினாய்ச் செல்லும் அசைவிலா\nஊக்க முடையா னுழை.",
+            "native_pronunciation_guide": "Aak-kam A-dhar-vi-naaich Chel-lum A-sai-vi-laa / Ook-ka Mu-dai-yaa Nu-zhai"
+          },
+          "meaning": "Thiruvalluvar says that good fortune asks for directions and walks straight to the home of a person whose energy never wobbles. When you keep going without giving up, even through mishaps, you don't have to chase luck. Luck comes looking for you!",
+          "closing_line": "Keep trying, and luck will learn your address.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CLANG! SPLASH! BAWK! 🏏🐔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Imran bowls at his wall every single dawn!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Oops... sorry! Then bowl again. And again."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "A coach asks: \"Where does that boy live?\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஆக்கம் அதர்வினாய்ச் செல்லும் அசைவிலா / ஊக்க முடையா னுழை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Good fortune finds the never-give-up kid!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Keep trying, and luck learns your address! 🏠"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 595,
+      "chapter_number": 60,
+      "chapter_name_tamil": "ஊக்கமுடைமை",
+      "chapter_name_english": "Energy",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why the Lotus Never Drowns",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Just as a lotus stem grows as long as the water is deep, a person rises as high as the energy and spirit in their heart.",
+      "master_script": {
+        "hook_0_to_3s": "After three days of rain, the temple pond had climbed two whole steps.",
+        "story": "Kavya, twelve, sat on the stone steps of the temple tank with her sketchbook, the air smelling of wet stone and camphor. Last week she had drawn the pink lotuses resting just above the water. Today the water was much higher, yet there they were again, floating right on top, as if nothing had changed. A flower seller rinsing her baskets nearby said, 'The stem grows with the water. More water, longer stem.' Kavya looked at her own half-finished drawing, the one she had nearly given up on. She sharpened her pencil and kept going.",
+        "kural_narration": {
+          "tamil_line1": "வெள்ளத் தனைய மலர்நீட்டம் மாந்தர்தம்",
+          "tamil_line2": "உள்ளத் தனையது உயர்வு.",
+          "pronunciation_syllables": "Vel-lath Tha-nai-ya Ma-lar-neet-tam Maan-dhar-dham | Ul-lath Tha-nai-ya-dhu U-yar-vu",
+          "iso_15919": "veḷḷat taṉaiya malarnīṭṭam māntartam / uḷḷat taṉaiyatu uyarvu.",
+          "recitation_cadence_note": "Calm, flowing, reflective tempo (~80 BPM). Let 'vellath thanaiya' ripple softly like rising water, stretch 'malarneettam' gently upward like a growing stem, pause after 'maandhardham', then lift 'ullath thanaiyadhu' and bloom warmly on 'uyarvu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says a water-flower's stem is as long as the water is deep. In the same way, how high a person rises in life depends on how much energy and spirit is in their heart. A big, eager heart lifts you high, like deep water lifting a lotus!",
+        "memorable_closing_line": "Fill your heart deep, and you'll bloom high."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Gentle, painterly 2D animation with soft pencil-sketch overlays, misty post-rain light, and reflective water surfaces around an ancient stone temple tank.",
+          "color_palette": [
+            "#F28482 (Lotus Petal Pink)",
+            "#84A98C (Lotus Leaf Sage)",
+            "#52796F (Deep Temple Tank Green)",
+            "#CAD2C5 (Wet Granite Grey)",
+            "#F6BD60 (Camphor Lamp Glow)"
+          ],
+          "character_design": "Kavya (age 12): tall, thoughtful, short hair tucked behind her ears, ink-smudged fingers, a worn sketchbook and a stubby pencil. Flower seller: middle-aged woman in a faded green sari, jasmine strands on her arm, rinsing bamboo baskets. Setting: a granite-stepped temple tank (theppakulam) with a gopuram reflected in still water.",
+          "motion_graphics_and_icons": "Chalk-like water-level marks on the stone steps, a sketched lotus stem stretching downward with the water line, a soft glow rising from Kavya's heart like a water gauge, and a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Quiet solo veena and soft rain-drip ambience (72 BPM); a hopeful flute phrase at 0:18; serene flute and tanpura drone under the Kural at 0:24; warm, gently swelling strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Single water drop 'plink' into still pond + distant temple bell"
+            },
+            {
+              "time": "0:06",
+              "cue": "Pencil scratching on paper + pages rustling"
+            },
+            {
+              "time": "0:12",
+              "cue": "Basket rinsing splash + soft ripple"
+            },
+            {
+              "time": "0:19",
+              "cue": "Pencil sharpener twist + quiet determined breath"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden scroll unfurl + tanpura drone"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle lotus 'bloom' shimmer + soft bell"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with deep tank-green outline, white fill, and '#F28482' lotus-pink karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of rain-darkened granite steps; still water now covers two steps that were dry last week, a gopuram reflected on the surface.",
+            "graphics_and_overlays": "Hand-drawn chalk marks: 'Last week' and 'Today' two steps apart",
+            "audio_and_sfx": "Water drop plink + distant temple bell",
+            "on_screen_caption_en": "After 3 days of rain, the pond climbed two steps 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavya sits on the steps flipping between last week's lotus sketch and the pond, puzzled that the flowers still float on top.",
+            "graphics_and_overlays": "Side-by-side sketch comparison with a small '?' doodle",
+            "audio_and_sfx": "Pencil scratch + page rustle + soft veena",
+            "on_screen_caption_en": "Yet the lotuses still floated right on top..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The flower seller rinses baskets and gestures to the lotus; a cutaway reveals the long stem stretching down to the pond floor.",
+            "graphics_and_overlays": "Animated stem-length ruler growing with the water line",
+            "audio_and_sfx": "Basket splash + soft ripple",
+            "on_screen_caption_en": "\"More water, longer stem!\" 🪷"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Discovery",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavya looks at her half-finished drawing, quietly sharpens her pencil, and begins sketching again.",
+            "graphics_and_overlays": "Pencil-sketch lines filling in the unfinished drawing",
+            "audio_and_sfx": "Sharpener twist + hopeful flute phrase",
+            "on_screen_caption_en": "Kavya picked up her pencil again ✏️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Golden Scroll Kural Recitation",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls over the shimmering temple tank as the Kural glows line by line.",
+            "graphics_and_overlays": "Tamil couplet in gold karaoke highlight with ISO transliteration beneath",
+            "audio_and_sfx": "Scroll unfurl + tanpura drone + calm flute",
+            "on_screen_caption_en": "வெள்ளத் தனைய மலர்நீட்டம் மாந்தர்தம் / உள்ளத் தனையது உயர்வு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Meaning Explained",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split screen: water rising lifts a lotus higher; a glowing 'energy gauge' in a child's heart rises, lifting the child up a staircase.",
+            "graphics_and_overlays": "Icons: 💧 Deep water → 🪷 Tall lotus · ⚡ Deep energy → ⬆️ High rise",
+            "audio_and_sfx": "Warm veena + gentle strings",
+            "on_screen_caption_en": "Deep water lifts the lotus; energy lifts you!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Wide shot at dusk: Kavya's finished lotus drawing held up against the real lotuses glowing on the high water.",
+            "graphics_and_overlays": "Closing text card blooming like a lotus",
+            "audio_and_sfx": "Lotus shimmer + soft bell",
+            "on_screen_caption_en": "Fill your heart deep, and you'll bloom high 🪷"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 595,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Set at a Tamil temple tank (கோயில் குளம்) after the rains, with a பூக்காரம்மா's simple observation, quietly illustrating the classical lotus-stem simile (மலர்நீட்டம்) that Parimelazhagar and Mu. Varadarajan explain.",
+          "hook_0_to_3s": "மூன்று நாள் மழைக்குப் பிறகு, கோயில் குளத்தின் தண்ணீர் இரண்டு படிகள் மேலே ஏறியிருந்தது.",
+          "story": "பன்னிரண்டு வயது காவ்யா, ஓவியப் புத்தகத்துடன் கோயில் குளத்தின் கல் படிகளில் அமர்ந்திருந்தாள்; ஈரக் கல்லும் கற்பூரமும் கலந்த மணம் காற்றில் வீசியது. போன வாரம் தண்ணீருக்குச் சற்று மேலே மிதந்த இளஞ்சிவப்புத் தாமரைகளை அவள் வரைந்திருந்தாள். இன்று தண்ணீர் மிக உயர்ந்திருந்தது; ஆனாலும் அதே தாமரைகள் நீர்மட்டத்தின் மேலேயே மிதந்தன, ஒன்றுமே மாறாதது போல! பக்கத்தில் கூடைகளைக் கழுவிக்கொண்டிருந்த பூக்காரம்மா சொன்னார்: 'தண்ணி ஏற ஏறத் தண்டும் நீளும்மா.' காவ்யா பாதியில் நிறுத்த நினைத்திருந்த தன் ஓவியத்தைப் பார்த்தாள். பென்சிலைக் கூர்மையாக்கி, மீண்டும் வரையத் தொடங்கினாள்.",
+          "kural_recitation": {
+            "tamil_text": "வெள்ளத் தனைய மலர்நீட்டம் மாந்தர்தம்\nஉள்ளத் தனையது உயர்வு.",
+            "native_pronunciation_guide": "வெள்-ளத் · தனை-ய · மலர்-நீட்-டம் · மாந்-தர்-த | முள்-ளத் · தனை-ய · துயர்-வு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நீர்ப்பூக்களின் தண்டின் நீளம், அவை நிற்கும் நீரின் ஆழத்தின் அளவே இருக்கும். அதுபோல, மனிதர்களின் வாழ்க்கை உயர்வும் அவர்கள் உள்ளத்தில் உள்ள ஊக்கத்தின் அளவே இருக்கும் என்கிறார் திருவள்ளுவர். ஆழமான நீர் தாமரையை உயர்த்துவது போல, பெரிய ஊக்கம் நம்மை உயர்த்தும்!",
+          "closing_line": "உள்ளத்தில் ஊக்கம் ஆழமானால், வாழ்க்கை உயரத்தில் மலரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மூன்று நாள் மழை; குளம் இரண்டு படி ஏறியது 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆனாலும் தாமரைகள் மேலேயே மிதந்தன..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"தண்ணி ஏற ஏறத் தண்டும் நீளும்!\" 🪷"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "காவ்யா மீண்டும் பென்சிலை எடுத்தாள் ✏️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வெள்ளத் தனைய மலர்நீட்டம் மாந்தர்தம் / உள்ளத் தனையது உயர்வு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நீர் அளவே மலர் நீளம்; ஊக்க அளவே உயர்வு!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "உள்ளத்தில் ஊக்கம் ஆழமானால் உயரத்தில் மலர்வாய் 🪷"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 595,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Presents the Kural's lotus-stem simile as a quiet, observational moment at a temple pond, letting children discover the comparison between water depth and a person's inner energy on their own.",
+          "hook_0_to_3s": "After three days of rain, the temple pond had climbed two whole steps.",
+          "story": "Kavya, twelve, sat on the stone steps of the temple tank with her sketchbook, the air smelling of wet stone and camphor. Last week she had drawn the pink lotuses resting just above the water. Today the water was much higher, yet there they were again, floating right on top, as if nothing had changed. A flower seller rinsing her baskets nearby said, 'The stem grows with the water. More water, longer stem.' Kavya looked at her own half-finished drawing, the one she had nearly given up on. She sharpened her pencil and kept going.",
+          "kural_recitation": {
+            "tamil_text": "வெள்ளத் தனைய மலர்நீட்டம் மாந்தர்தம்\nஉள்ளத் தனையது உயர்வு.",
+            "native_pronunciation_guide": "Vel-lath Tha-nai-ya Ma-lar-neet-tam Maan-dhar-dham / Ul-lath Tha-nai-ya-dhu U-yar-vu"
+          },
+          "meaning": "Thiruvalluvar says a water-flower's stem is as long as the water is deep. In the same way, how high a person rises in life depends on how much energy and spirit is in their heart. A big, eager heart lifts you high, like deep water lifting a lotus!",
+          "closing_line": "Fill your heart deep, and you'll bloom high.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "After 3 days of rain, the pond climbed two steps 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Yet the lotuses still floated right on top..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"More water, longer stem!\" 🪷"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Kavya picked up her pencil again ✏️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வெள்ளத் தனைய மலர்நீட்டம் மாந்தர்தம் / உள்ளத் தனையது உயர்வு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Deep water lifts the lotus; energy lifts you!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Fill your heart deep, and you'll bloom high 🪷"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 596,
+      "chapter_number": 60,
+      "chapter_name_tamil": "ஊக்கமுடைமை",
+      "chapter_name_english": "Energy",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Cardboard Tower That Aimed for the Ceiling Fan",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Always aim your thoughts high; even when a lofty goal falls short, the effort of aiming high keeps its worth and lifts you farther than a timid plan ever could.",
+      "master_script": {
+        "hook_0_to_3s": "Higher! Make it touch the ceiling fan!",
+        "story": "Meera and her little brother Arun were stacking cardboard boxes into a tower. \"The chair is tall enough. That's safe,\" Arun argued. \"Safe is boring. Let's aim for the fan!\" Meera shot back. After a lot of huffing, they agreed to try for the top. Box on box, the tower wobbled up past the chair, past the table, all the way to the window ledge, and stopped. No fan. Arun squinted up at it and shrugged. \"We missed the fan. But we beat my chair plan by a mile.\"",
+        "kural_narration": {
+          "tamil_line1": "உள்ளுவ தெல்லாம் உயர்வுள்ளல் மற்றது",
+          "tamil_line2": "தள்ளினுந் தள்ளாமை நீர்த்து.",
+          "pronunciation_syllables": "Ul-lu-va The-llaam U-yar-vul-lal Mat-ra-dhu | Thal-li-nun Thal-laa-mai Neerth-thu",
+          "iso_15919": "uḷḷuva tellām uyarvuḷḷal maṟṟatu / taḷḷiṉun taḷḷāmai nīrttu.",
+          "recitation_cadence_note": "Bright, rising, determined tempo (~92 BPM). Climb steadily through the first four seers like stacking boxes, lift the voice on 'உயர்வுள்ளல்' (uyarvullal), pause after 'மற்றது', then deliver 'தள்ளினுந் தள்ளாமை' with a gentle bounce before settling firmly on 'நீர்த்து'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: let everything you think about be about rising high. Even if fate pushes that big goal away, a lofty aim is never truly thrown away. Its worth stays with you, and you are never blamed for dreaming big.",
+        "memorable_closing_line": "Aim for the stars; even falling short lands you above the rooftop."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Cozy 2.5D paper-craft animation with cardboard textures, hand-drawn crayon doodles, and warm afternoon sunlight slanting through a living-room window.",
+          "color_palette": [
+            "#E9C46A (Cardboard Tan)",
+            "#F4A261 (Afternoon Apricot)",
+            "#2A9D8F (Ceiling Fan Teal)",
+            "#264653 (Deep Ink Blue)",
+            "#FFFFFF (Paper White)"
+          ],
+          "character_design": "Meera (age 10): long braid tied with a red ribbon, paint-smudged overalls, fearless grin, holds a roll of tape like a trophy. Arun (age 8): round glasses, striped T-shirt, cautious frown that melts into a lopsided smile. A sunny Chennai apartment living room with a slowly spinning ceiling fan.",
+          "motion_graphics_and_icons": "Dotted height-marker lines labeled 'Chair', 'Table', 'Window', 'FAN!' climbing the wall; crayon arrows that sprout as boxes stack; golden Olai Chuvadi scroll unrolling like a measuring tape."
+        },
+        "audio_direction": {
+          "bgm": "Playful marimba and ukulele bounce (100 BPM) during the sibling debate; builds with rising string pizzicato as the tower grows; calms into veena and bamboo flute at 0:24; ends with a cheerful brass-and-mridangam flourish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Cardboard thump + whoosh of ceiling fan blades"
+            },
+            {
+              "time": "0:05",
+              "cue": "Tape-roll screech + playful 'hmph!' sting"
+            },
+            {
+              "time": "0:12",
+              "cue": "Rising xylophone run with each stacked box"
+            },
+            {
+              "time": "0:17",
+              "cue": "Wobbly boing + soft creak as tower settles at the window ledge"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + temple bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Triumphant kazoo toot + high-five clap"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with '#264653' outline, white fill, and '#E9C46A' / '#2A9D8F' karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Meera stands on tiptoe pointing at the ceiling fan, a box tower half-built beside her, while Arun clutches the base looking worried.",
+            "graphics_and_overlays": "Doodle arrow shooting up to the fan: 'GOAL: THE FAN!'",
+            "audio_and_sfx": "Cardboard thump + fan whoosh + bouncy marimba sting.",
+            "on_screen_caption_en": "Higher! Make it touch the ceiling fan! 📦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Arun taps the chair seat as a height mark; Meera folds her arms and shakes her head. Split-screen shows two tiny plans: a short tower vs. a sky-high one.",
+            "graphics_and_overlays": "Two thought-bubbles: 'Chair = safe' vs. 'Fan = awesome'.",
+            "audio_and_sfx": "Ukulele back-and-forth + comic 'hmph!' stings.",
+            "on_screen_caption_en": "Arun wanted 'chair-high'. Meera wanted 'fan-high'."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Montage of the siblings stacking together: past the chair, past the table, the tower sways and settles at the window ledge, just short of the fan.",
+            "graphics_and_overlays": "Wall height markers light up one by one: Chair ✔ Table ✔ Window ✔ Fan ✖.",
+            "audio_and_sfx": "Rising xylophone + wobbly boing.",
+            "on_screen_caption_en": "Past the chair... past the table... almost to the fan!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Arun pushes up his glasses, looks at the window-high tower, then at the chair, and shrugs with a grin. Meera bumps his fist.",
+            "graphics_and_overlays": "Measuring tape graphic: 'Chair plan' tiny vs. 'Fan plan' tall.",
+            "audio_and_sfx": "Warm flute phrase rising.",
+            "on_screen_caption_en": "Missed the fan, but beat the chair plan by a mile!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls up the living-room wall beside the cardboard tower. Each Tamil seer glows in 4+3 rhythm as a tiny box hops from word to word.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing cardboard-box karaoke marker + phonetic guide below.",
+            "audio_and_sfx": "Veena and soft mridangam under clear Kural recitation.",
+            "on_screen_caption_en": "உள்ளுவ தெல்லாம் உயர்வுள்ளல் மற்றது / தள்ளினுந் தள்ளாமை நீர்த்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "The camera rises like a kite above the apartment, showing a girl planting a sapling, a boy drawing a rocket, and a village team building a bridge, each aiming high and climbing step by step.",
+            "graphics_and_overlays": "Icon flow: 'Big Aim ➔ Real Effort ➔ Even short of the top, you've risen!'",
+            "audio_and_sfx": "Uplifting strings + gentle chime.",
+            "on_screen_caption_en": "Think big; a lofty aim is never wasted."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Meera tapes a paper star to the top box while Arun sneaks one more box onto the stack, looping back to the opening.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #596 · Chapter 60: Energy' + paper star sparkle.",
+            "audio_and_sfx": "Cheerful brass toot + high-five clap.",
+            "on_screen_caption_en": "Aim for the stars; even falling short lands you above the rooftop! ⭐"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 596,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மீரா, அருண் என்ற அக்கா-தம்பி இடையேயான செல்லச் சண்டை மூலம், 'உள்ளுவதெல்லாம் உயர்வுள்ளல்' என்ற உயர்ந்த எண்ணத்தின் மதிப்பை வீட்டு அட்டைப்பெட்டிக் கோபுரத்தில் குழந்தைகளுக்குப் புரிய வைக்கிறது.",
+          "hook_0_to_3s": "இன்னும் உயரம்! மின்விசிறியைத் தொடுற வரைக்கும் கட்டு!",
+          "story": "மீராவும் அவள் தம்பி அருணும் அட்டைப்பெட்டிகளால் ஒரு கோபுரம் கட்டிக்கொண்டிருந்தார்கள். 'நாற்காலி உயரம் போதும், அதுதான் பாதுகாப்பு,' என்றான் அருண். 'பாதுகாப்புன்னா போர்! மின்விசிறி வரைக்கும் போகலாம்!' என்றாள் மீரா. கொஞ்ச நேர வாக்குவாதத்துக்குப் பிறகு இருவரும் உச்சிக்கே முயன்றார்கள். பெட்டி மேல் பெட்டி... நாற்காலியைத் தாண்டி, மேசையைத் தாண்டி, கோபுரம் ஜன்னல் விளிம்பு வரை வந்து நின்றது. மின்விசிறியைத் தொடவில்லை! அருண் மேலே பார்த்துத் தோளைக் குலுக்கினான்: 'விசிறியைத் தொடலை. ஆனா என் நாற்காலித் திட்டத்தை ரொம்ப தூரம் தாண்டிட்டோம்!'",
+          "kural_recitation": {
+            "tamil_text": "உள்ளுவ தெல்லாம் உயர்வுள்ளல் மற்றது\nதள்ளினுந் தள்ளாமை நீர்த்து.",
+            "native_pronunciation_guide": "உள்ளுவ · தெல்லா · முயர்வுள்ளல் · மற்றது | தள்ளினுந் · தள்ளாமை · நீர்த்து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் நினைப்பது எல்லாம் உயர்வைப் பற்றியதாகவே இருக்க வேண்டும் என்கிறார் திருவள்ளுவர். அந்த உயர்ந்த இலக்கு சில நேரம் கைகூடாமல் போனாலும், அந்த எண்ணத்தை விடக்கூடாது; உயர்வாக எண்ணியதன் பெருமை ஒருபோதும் தள்ளப்படாது!",
+          "closing_line": "நட்சத்திரத்தைக் குறி வை; தவறினாலும் கூரைக்கு மேலேதான் இருப்பாய்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "இன்னும் உயரம்! மின்விசிறி வரைக்கும்! 📦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அருணுக்கு 'நாற்காலி உயரம்'; மீராவுக்கு 'விசிறி உயரம்'!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நாற்காலியைத் தாண்டி... மேசையைத் தாண்டி... ஜன்னல் வரை!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "விசிறியைத் தொடலை; ஆனா ரொம்ப உயரம் வந்துட்டோம்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உள்ளுவ தெல்லாம் உயர்வுள்ளல் மற்றது / தள்ளினுந் தள்ளாமை நீர்த்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உயர்வாகவே எண்ணு; உயர்ந்த எண்ணம் வீண் போகாது!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நட்சத்திரத்தைக் குறி வை; கூரைக்கு மேலே இருப்பாய்! ⭐"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 596,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's call to 'think only of rising high' into a relatable sibling debate over a cardboard tower, showing children that a lofty aim keeps its value even when it falls short.",
+          "hook_0_to_3s": "Higher! Make it touch the ceiling fan!",
+          "story": "Meera and her little brother Arun were stacking cardboard boxes into a tower. \"The chair is tall enough. That's safe,\" Arun argued. \"Safe is boring. Let's aim for the fan!\" Meera shot back. After a lot of huffing, they agreed to try for the top. Box on box, the tower wobbled up past the chair, past the table, all the way to the window ledge, and stopped. No fan. Arun squinted up at it and shrugged. \"We missed the fan. But we beat my chair plan by a mile.\"",
+          "kural_recitation": {
+            "tamil_text": "உள்ளுவ தெல்லாம் உயர்வுள்ளல் மற்றது\nதள்ளினுந் தள்ளாமை நீர்த்து.",
+            "native_pronunciation_guide": "Ul-lu-va The-llaam U-yar-vul-lal Mat-ra-dhu / Thal-li-nun Thal-laa-mai Neerth-thu"
+          },
+          "meaning": "Thiruvalluvar says: let everything you think about be about rising high. Even if fate pushes that big goal away, a lofty aim is never truly thrown away. Its worth stays with you, and you are never blamed for dreaming big.",
+          "closing_line": "Aim for the stars; even falling short lands you above the rooftop.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Higher! Make it touch the ceiling fan! 📦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Arun wanted 'chair-high'. Meera wanted 'fan-high'."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Past the chair... past the table... almost to the fan!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Missed the fan, but beat the chair plan by a mile!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உள்ளுவ தெல்லாம் உயர்வுள்ளல் மற்றது / தள்ளினுந் தள்ளாமை நீர்த்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Think big; a lofty aim is never wasted."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Aim for the stars; even falling short lands you above the rooftop! ⭐"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 597,
+      "chapter_number": 60,
+      "chapter_name_tamil": "ஊக்கமுடைமை",
+      "chapter_name_english": "Energy",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Kombi the Elephant Who Stood Firm in the Storm",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "People with true inner energy do not give up when trouble strikes; like an elephant planting its feet firmly when hurt, they stand steady and keep their dignity.",
+      "master_script": {
+        "hook_0_to_3s": "Plink. Plonk. CRACK! Hailstones bounced off Kombi's wrinkly gray back.",
+        "story": "Kombi, a young elephant, was crossing a mountain pass with her baby brother when the sky burst into hail. Thorny bushes scratched her legs. From the trees, monkeys screeched, \"Turn back! Run!\" The deer scattered in every direction. Kombi did not run. She pressed all four feet into the mud like temple pillars, tucked her little brother safely under her belly, lowered her great head, and held still. When the storm finally rumbled away, she shook off the ice and took one calm step forward.",
+        "kural_narration": {
+          "tamil_line1": "சிதைவிடத்து ஒல்கார் உரவோர் புதையம்பிற்",
+          "tamil_line2": "பட்டுப்பா டூன்றுங் களிறு.",
+          "pronunciation_syllables": "Si-dhai-vi-tath-thu Ol-kaar U-ra-vor Pu-dhai-yam-bir | Pat-tup-paa Toon-drung Ka-li-ru",
+          "iso_15919": "citaiviṭattu olkār uravōr putaiyampiṟ / paṭṭuppā ṭūṉṟuṅ kaḷiṟu.",
+          "recitation_cadence_note": "Steady, grounded, majestic tempo (~84 BPM). Let the first line roll like distant thunder, slow down and press weight onto 'பட்டுப்பா டூன்றுங்' (pattuppaa toondrung) as if planting feet, then end with a proud, resonant 'களிறு'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says strong-hearted people do not give way when ruin comes. Just as a brave elephant, even when pierced by a bundle of arrows, plants its feet and holds its ground, people with energy stay firm and keep their dignity in hard times.",
+        "memorable_closing_line": "Storms test your feet. Brave hearts plant them deeper."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Painterly 2.5D nature-documentary storybook look with misty mountain layers, glistening hailstones, and dramatic storm-light breaking into golden sunshine.",
+          "color_palette": [
+            "#6C757D (Elephant Slate Gray)",
+            "#3A5A40 (Mountain Moss Green)",
+            "#ADE8F4 (Hailstone Ice Blue)",
+            "#7F5539 (Monsoon Mud Brown)",
+            "#FFC300 (Breaking Sun Gold)"
+          ],
+          "character_design": "Kombi: a young Asian elephant with gentle amber eyes, small curved tusks, a faded pink patch on her ear, and a determined brow. Her baby brother: tiny, fuzzy-headed, with an oversized trunk. Chattering langur monkeys and darting spotted deer in a Western Ghats mountain pass.",
+          "motion_graphics_and_icons": "Hail-dots bouncing with comic-book 'PLINK' lettering, glowing root-lines spreading from Kombi's feet into the earth, a shield-dome outline around the baby, and the golden scroll unrolling between two misty peaks."
+        },
+        "audio_direction": {
+          "bgm": "Low taiko and tavil rumble (88 BPM) with nervous woodwinds as the storm hits; steady cello pulse as Kombi plants her feet; serene nadaswaram-inspired melody at 0:24; warm sunrise orchestral swell at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Plink-plonk hail on thick skin + thunder crack"
+            },
+            {
+              "time": "0:06",
+              "cue": "Thorny bush rustle + monkey screeches"
+            },
+            {
+              "time": "0:12",
+              "cue": "Deep earthy THUD as each foot plants"
+            },
+            {
+              "time": "0:18",
+              "cue": "Storm rumbling away + dripping leaves"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden scroll unfurl + soft elephant trumpet echo"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bright birdsong + gentle trumpet call"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Sturdy rounded font with '#3A5A40' outline, white fill, and '#ADE8F4' / '#FFC300' ice-to-sun karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Extreme close-up of hailstones bouncing off Kombi's wrinkled gray back; she blinks as ice pings off her ear.",
+            "graphics_and_overlays": "Comic lettering 'PLINK! PLONK! CRACK!' bursting around her.",
+            "audio_and_sfx": "Hail patter + thunder crack.",
+            "on_screen_caption_en": "Plink. Plonk. CRACK! ⛈️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kombi and her baby brother trudge up a muddy pass as thorny bushes scratch and monkeys in the trees shriek and point back down the trail.",
+            "graphics_and_overlays": "Monkey speech bubble: 'TURN BACK! RUN!'",
+            "audio_and_sfx": "Nervous woodwinds + monkey screeches + bush rustle.",
+            "on_screen_caption_en": "Hail, thorns, and monkeys yelling 'Run!'"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Deer scatter past, but Kombi plants each foot deep into the mud, curls her body over her little brother, and lowers her head into the storm.",
+            "graphics_and_overlays": "Glowing root-lines spreading down from her four feet: 'STAND FIRM'.",
+            "audio_and_sfx": "Deep THUD per foot + steady cello pulse.",
+            "on_screen_caption_en": "Kombi didn't run. She planted her feet like pillars."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The clouds part; sunlight hits Kombi as she shakes ice from her ears and takes one calm step forward with her brother trotting beside her.",
+            "graphics_and_overlays": "Sun-ray graphic and a tiny footprint trail glowing ahead.",
+            "audio_and_sfx": "Storm fading + dripping leaves + warm horn.",
+            "on_screen_caption_en": "Storm over. One calm step forward. 🐘"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls between two misty mountain peaks behind Kombi. Each Tamil seer glows in 4+3 rhythm as a glowing elephant footprint stamps from word to word.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing elephant-footprint karaoke marker + phonetic guide below.",
+            "audio_and_sfx": "Nadaswaram-inspired melody and soft thavil under clear Kural recitation.",
+            "on_screen_caption_en": "சிதைவிடத்து ஒல்கார் உரவோர் புதையம்பிற் / பட்டுப்பா டூன்றுங் களிறு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Visual parallels: a girl who lost a race tightening her shoelaces for the next one; a boy rebuilding a rain-washed sandcastle; an old-style war elephant standing calm among arrows drawn as soft stylized lines.",
+            "graphics_and_overlays": "Icon flow: 'Trouble Strikes ➔ Heart Stays Strong ➔ Stand Firm!'",
+            "audio_and_sfx": "Rising orchestral strings + earthy drum.",
+            "on_screen_caption_en": "Even when hit hard, the brave stand firm."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kombi lifts her trunk to the sunrise as her baby brother copies her pose; the frame tightens on her planted feet, looping to the opening hail shot.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #597 · Chapter 60: Energy' + golden sun flare.",
+            "audio_and_sfx": "Gentle trumpet call + birdsong.",
+            "on_screen_caption_en": "Storms test your feet. Brave hearts plant them deeper. 🌄"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 597,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மேற்குத் தொடர்ச்சி மலையின் யானை, குரங்குகள், ஆலங்கட்டி மழை ஆகிய இயற்கைக் காட்சிகளைக் கொண்டு, அம்புகள் தைத்தும் 'பட்டுப்பாடு ஊன்றும் களிறு' என்ற வள்ளுவரின் உவமையைக் குழந்தைகளுக்கு மென்மையாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "டப்! டொப்! டமால்! கொம்பியின் சுருக்கம் விழுந்த சாம்பல் முதுகில் ஆலங்கட்டிகள் துள்ளின.",
+          "story": "இளம் யானை கொம்பி தன் குட்டித் தம்பியுடன் ஒரு மலைப்பாதையைக் கடந்துகொண்டிருந்தது. திடீரென்று ஆலங்கட்டி மழை! முட்புதர்கள் கால்களைக் கீறின. மரங்களிலிருந்து குரங்குகள் கத்தின: 'திரும்பு! ஓடு!' மான்கள் நாலா பக்கமும் சிதறி ஓடின. ஆனால் கொம்பி ஓடவில்லை. கோயில் தூண்கள் போல நான்கு கால்களையும் சேற்றில் அழுத்தி ஊன்றியது; தம்பியைத் தன் வயிற்றுக்கு அடியில் பத்திரமாக மறைத்தது; பெரிய தலையைத் தாழ்த்தி அசையாமல் நின்றது. புயல் ஓய்ந்ததும், உடலிலிருந்த பனிக்கட்டியை உதறிவிட்டு, அமைதியாக அடுத்த அடியை எடுத்து வைத்தது.",
+          "kural_recitation": {
+            "tamil_text": "சிதைவிடத்து ஒல்கார் உரவோர் புதையம்பிற்\nபட்டுப்பா டூன்றுங் களிறு.",
+            "native_pronunciation_guide": "சிதைவிடத் · தொல்கா · ருரவோர் · புதையம்பிற் | பட்டுப்பா · டூன்றுங் · களிறு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உடம்பை மறைக்கும் அளவுக்கு அம்புகள் தைத்தாலும், வீர யானை தளராமல் கால்களை ஊன்றித் தன் பெருமையை நிலைநிறுத்தும். அதுபோல ஊக்கம் உடையவர்கள், அழிவோ தோல்வியோ வந்தாலும் மனம் தளர மாட்டார்கள் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "புயல் கால்களைச் சோதிக்கும்; உறுதியான மனம் அவற்றை இன்னும் ஆழமாக ஊன்றும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டப்! டொப்! டமால்! ⛈️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆலங்கட்டி, முட்கள், 'ஓடு!' என்று கத்தும் குரங்குகள்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கொம்பி ஓடவில்லை; தூண் போலக் கால்களை ஊன்றியது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "புயல் ஓய்ந்தது; அமைதியாக அடுத்த அடி! 🐘"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சிதைவிடத்து ஒல்கார் உரவோர் புதையம்பிற் / பட்டுப்பா டூன்றுங் களிறு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "துன்பம் வந்தாலும் ஊக்கமுடையவர் தளர மாட்டார்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "புயல் கால்களைச் சோதிக்கும்; உறுதி அவற்றை ஆழமாக ஊன்றும்! 🌄"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 597,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Keeps Thiruvalluvar's war-elephant image but softens it for young children into a mountain hailstorm fable, so the lesson of standing firm in hard times lands without frightening imagery.",
+          "hook_0_to_3s": "Plink. Plonk. CRACK! Hailstones bounced off Kombi's wrinkly gray back.",
+          "story": "Kombi, a young elephant, was crossing a mountain pass with her baby brother when the sky burst into hail. Thorny bushes scratched her legs. From the trees, monkeys screeched, \"Turn back! Run!\" The deer scattered in every direction. Kombi did not run. She pressed all four feet into the mud like temple pillars, tucked her little brother safely under her belly, lowered her great head, and held still. When the storm finally rumbled away, she shook off the ice and took one calm step forward.",
+          "kural_recitation": {
+            "tamil_text": "சிதைவிடத்து ஒல்கார் உரவோர் புதையம்பிற்\nபட்டுப்பா டூன்றுங் களிறு.",
+            "native_pronunciation_guide": "Si-dhai-vi-tath-thu Ol-kaar U-ra-vor Pu-dhai-yam-bir / Pat-tup-paa Toon-drung Ka-li-ru"
+          },
+          "meaning": "Thiruvalluvar says strong-hearted people do not give way when ruin comes. Just as a brave elephant, even when pierced by a bundle of arrows, plants its feet and holds its ground, people with energy stay firm and keep their dignity in hard times.",
+          "closing_line": "Storms test your feet. Brave hearts plant them deeper.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Plink. Plonk. CRACK! ⛈️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Hail, thorns, and monkeys yelling 'Run!'"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Kombi didn't run. She planted her feet like pillars."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Storm over. One calm step forward. 🐘"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சிதைவிடத்து ஒல்கார் உரவோர் புதையம்பிற் / பட்டுப்பா டூன்றுங் களிறு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even when hit hard, the brave stand firm."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Storms test your feet. Brave hearts plant them deeper. 🌄"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 598,
+      "chapter_number": 60,
+      "chapter_name_tamil": "ஊக்கமுடைமை",
+      "chapter_name_english": "Energy",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Pooja's Basket and the Joy of Giving",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Only people with energy and effort get to enjoy the proud, happy feeling of being generous; without effort, there is nothing to share.",
+      "master_script": {
+        "hook_0_to_3s": "The courtyard still smelled of last night's rain when Pooja tiptoed out with her watering can.",
+        "story": "For a whole month, Pooja had woken before sunrise to water her tiny backyard patch and pull weeds. Today her basket was heavy with tomatoes and bright green spinach. Without a word, she left one bundle on the neighbor's doorstep and handed another to the flower seller at the bus stop, who tucked a jasmine string behind Pooja's ear in thanks. From the window, her cousin Ravi watched. He had slept in all month, and his own pots held only dry soil. Pooja walked home lighter than the basket.",
+        "kural_narration": {
+          "tamil_line1": "உள்ளம் இலாதவர் எய்தார் உலகத்து",
+          "tamil_line2": "வள்ளியம் என்னுஞ் செருக்கு.",
+          "pronunciation_syllables": "Ul-lam I-laa-dha-var Ey-dhaar U-la-gath-thu | Val-li-yam En-nunj Se-ruk-ku",
+          "iso_15919": "uḷḷam ilātavar eytār ulakattu / vaḷḷiyam eṉṉuñ cerukku.",
+          "recitation_cadence_note": "Gentle, warm, morning-calm tempo (~86 BPM). Speak the first line softly and evenly like dawn birdsong, open the voice brightly on 'வள்ளியம்' (valliyam), and let 'செருக்கு' land with quiet, dignified pride."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says those without energy in their hearts will never gain the proud joy of saying, \"We are generous givers in this world.\" Effort fills the basket first, and only then can we enjoy the happiness of giving.",
+        "memorable_closing_line": "You can only give from a basket you worked to fill."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Soft watercolor slice-of-life animation with dewy morning light, gentle steam and mist, and hand-inked outlines in a quiet Tamil Nadu town street.",
+          "color_palette": [
+            "#E63946 (Ripe Tomato Red)",
+            "#52B788 (Fresh Spinach Green)",
+            "#FFE8D6 (Dawn Peach Glow)",
+            "#8D99AE (Rain-Wet Stone Gray)",
+            "#FFFFFF (Jasmine White)"
+          ],
+          "character_design": "Pooja (age 11): short wavy hair with a green hair clip, rolled-up salwar sleeves, muddy rubber sandals, calm focused eyes. Ravi (age 10): sleepy tousled hair, oversized T-shirt, chin propped on a windowsill. The flower seller: a cheerful young woman with a basket of jasmine strings at a small-town bus stop.",
+          "motion_graphics_and_icons": "A calendar page-flip sunrise montage, tiny seedling-to-plant growth timelapse doodles, a soft glowing 'heart-thread' linking each gift to its receiver, and the golden scroll woven from leafy vines."
+        },
+        "audio_direction": {
+          "bgm": "Quiet acoustic guitar and soft veena (80 BPM) for the dawn courtyard; light flute and tabla during the giving walk; gentle sitar and bamboo flute at 0:24; tender string-and-chime finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Dripping eaves + watering-can trickle + distant rooster"
+            },
+            {
+              "time": "0:05",
+              "cue": "Calendar page flips + soft rustle of leaves"
+            },
+            {
+              "time": "0:12",
+              "cue": "Basket creak + soft doorstep thump"
+            },
+            {
+              "time": "0:16",
+              "cue": "Bus engine idle + jasmine string rustle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Leafy scroll unfurl + temple bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle wind chime + sparrow chirp"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded font with '#8D99AE' outline, white fill, and '#52B788' / '#E63946' leaf-to-tomato karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Pooja tiptoes across a rain-wet courtyard at dawn holding a dented watering can, steam rising from puddles in pink light.",
+            "graphics_and_overlays": "Tiny text drifting like mist: 'Day 30'.",
+            "audio_and_sfx": "Dripping eaves + watering trickle + rooster.",
+            "on_screen_caption_en": "Rainy dawn. A watering can. Day 30. 🌱"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A quick sunrise montage: Pooja watering, weeding, and checking seedlings every morning as calendar pages flip; Ravi's window stays shut and dark.",
+            "graphics_and_overlays": "Calendar flip graphic with a growing plant icon on each page.",
+            "audio_and_sfx": "Page flips + soft guitar strums.",
+            "on_screen_caption_en": "Every morning for a month, Pooja tended her garden."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Pooja lifts a basket overflowing with tomatoes and spinach, sets one bundle on the neighbor's doorstep, and hands another to the bus-stop flower seller, who tucks jasmine behind her ear.",
+            "graphics_and_overlays": "Soft glowing heart-threads connecting the basket to each receiver.",
+            "audio_and_sfx": "Basket creak + bus idle + jasmine rustle.",
+            "on_screen_caption_en": "Her full basket became gifts for others. 🍅"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ravi, chin on the windowsill, glances at his pots of dry, cracked soil, then at Pooja walking home with an empty basket and a quiet smile.",
+            "graphics_and_overlays": "Split frame: 'Effort = something to give' vs. 'No effort = nothing to share'.",
+            "audio_and_sfx": "Tender flute line.",
+            "on_screen_caption_en": "Ravi's pots were empty. Pooja's heart was full."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi woven with spinach vines unrolls over the courtyard. Each Tamil seer glows in 4+3 rhythm as a tiny tomato seed bounces from word to word.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing tomato-seed karaoke marker + phonetic guide below.",
+            "audio_and_sfx": "Sitar and soft mridangam under clear Kural recitation.",
+            "on_screen_caption_en": "உள்ளம் இலாதவர் எய்தார் உலகத்து / வள்ளியம் என்னுஞ் செருக்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Vignettes of energetic givers: a boy who saved his pocket money to buy library books for his class, a girl knitting scarves for a shelter, a village well dug by many busy hands.",
+            "graphics_and_overlays": "Icon flow: 'Energy ➔ Effort ➔ Plenty ➔ Joy of Giving!'",
+            "audio_and_sfx": "Warm strings + light tabla.",
+            "on_screen_caption_en": "No energy, no effort, no joy of giving."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Next dawn, Ravi appears at the courtyard with his own watering can; Pooja hands him a seed packet without a word, and the frame loops to the misty opening.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #598 · Chapter 60: Energy' + jasmine sparkle.",
+            "audio_and_sfx": "Wind chime + sparrow chirp.",
+            "on_screen_caption_en": "You can only give from a basket you worked to fill. 🧺"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 598,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மழை ஈரமான முற்றம், மண்வாசனை, பேருந்து நிறுத்தத்து மல்லிகைச் சரம் போன்ற தமிழ் ஊர் வாழ்க்கைக் காட்சிகளில், ஊக்கத்தால் வரும் 'வள்ளியம் என்னும் செருக்கு' என்ற கொடைப் பெருமையை அமைதியாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "நேற்றிரவு மழையின் மண்வாசனை முற்றத்தில் இன்னும் மிதந்துகொண்டிருந்தது; பூஜா பூவாளியுடன் மெதுவாக வெளியே வந்தாள்.",
+          "story": "ஒரு மாதம் முழுவதும், தினமும் விடியற்காலையில் எழுந்து பூஜா தன் சின்னத் தோட்டத்துக்குத் தண்ணீர் ஊற்றினாள், களை பிடுங்கினாள். இன்று அவள் கூடை நிறைய சிவந்த தக்காளியும் பச்சைக் கீரையும்! ஒரு வார்த்தையும் பேசாமல், பக்கத்து வீட்டு வாசற்படியில் ஒரு கட்டு வைத்தாள்; பேருந்து நிறுத்தத்தில் பூ விற்கும் அக்காவுக்கு இன்னொரு கட்டு கொடுத்தாள். அக்கா நன்றியோடு ஒரு மல்லிகைச் சரத்தை அவள் தலையில் வைத்தாள். ஜன்னல் வழியே அவள் சித்தப்பா பையன் ரவி பார்த்துக்கொண்டிருந்தான். மாதம் முழுக்கத் தூங்கிக் கழித்த அவனுடைய தொட்டிகளில் காய்ந்த மண் மட்டுமே இருந்தது. காலிக் கூடையோடு, நிறைந்த மனதோடு பூஜா வீடு திரும்பினாள்.",
+          "kural_recitation": {
+            "tamil_text": "உள்ளம் இலாதவர் எய்தார் உலகத்து\nவள்ளியம் என்னுஞ் செருக்கு.",
+            "native_pronunciation_guide": "உள்ள · மிலாதவ · ரெய்தா · ருலகத்து | வள்ளிய · மென்னுஞ் · செருக்கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஊக்கம் இல்லாதவர்கள், 'நாங்கள் பிறருக்கு வாரி வழங்கும் வள்ளல்கள்' என்று மகிழும் பெருமையை இந்த உலகில் ஒருபோதும் அடைய மாட்டார்கள் என்கிறார் திருவள்ளுவர். ஊக்கத்தோடு உழைத்தால்தான் கொடுக்கும் மகிழ்ச்சி கிடைக்கும்!",
+          "closing_line": "உழைத்து நிரப்பிய கூடையிலிருந்துதான் அள்ளிக் கொடுக்க முடியும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழை ஈர விடியல். ஒரு பூவாளி. முப்பதாவது நாள். 🌱"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஒரு மாதம் தினமும் பூஜா தோட்டத்தைப் பராமரித்தாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நிறைந்த கூடை பிறருக்குப் பரிசானது! 🍅"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ரவியின் தொட்டிகள் காலி; பூஜாவின் மனம் நிறைவு."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உள்ளம் இலாதவர் எய்தார் உலகத்து / வள்ளியம் என்னுஞ் செருக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஊக்கம் இல்லையேல் கொடுக்கும் பெருமையும் இல்லை!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "உழைத்து நிரப்பிய கூடையிலிருந்துதான் கொடுக்க முடியும்! 🧺"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 598,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates the classical idea of the 'pride of liberality' into a quiet, relatable act of a child sharing home-grown vegetables, showing that energy and effort come before the joy of giving.",
+          "hook_0_to_3s": "The courtyard still smelled of last night's rain when Pooja tiptoed out with her watering can.",
+          "story": "For a whole month, Pooja had woken before sunrise to water her tiny backyard patch and pull weeds. Today her basket was heavy with tomatoes and bright green spinach. Without a word, she left one bundle on the neighbor's doorstep and handed another to the flower seller at the bus stop, who tucked a jasmine string behind Pooja's ear in thanks. From the window, her cousin Ravi watched. He had slept in all month, and his own pots held only dry soil. Pooja walked home lighter than the basket.",
+          "kural_recitation": {
+            "tamil_text": "உள்ளம் இலாதவர் எய்தார் உலகத்து\nவள்ளியம் என்னுஞ் செருக்கு.",
+            "native_pronunciation_guide": "Ul-lam I-laa-dha-var Ey-dhaar U-la-gath-thu / Val-li-yam En-nunj Se-ruk-ku"
+          },
+          "meaning": "Thiruvalluvar says those without energy in their hearts will never gain the proud joy of saying, \"We are generous givers in this world.\" Effort fills the basket first, and only then can we enjoy the happiness of giving.",
+          "closing_line": "You can only give from a basket you worked to fill.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rainy dawn. A watering can. Day 30. 🌱"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Every morning for a month, Pooja tended her garden."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Her full basket became gifts for others. 🍅"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Ravi's pots were empty. Pooja's heart was full."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உள்ளம் இலாதவர் எய்தார் உலகத்து / வள்ளியம் என்னுஞ் செருக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "No energy, no effort, no joy of giving."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "You can only give from a basket you worked to fill. 🧺"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 599,
+      "chapter_number": 60,
+      "chapter_name_tamil": "ஊக்கமுடைமை",
+      "chapter_name_english": "Energy",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Mystery of the Giant Who Backed Away",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Energy and courage matter more than size or sharp weapons; even a huge, well-armed elephant shrinks back when a spirited tiger charges.",
+      "master_script": {
+        "hook_0_to_3s": "I'm bigger than a bus and carry two sharp spears, yet I backed away from a striped cat. Who am I?",
+        "story": "Under the village banyan tree, Muthu the storyteller set a puzzle for the children. Raja was the biggest tusker in the forest, with a mountain of a body and tusks like polished spears. Yet one evening, when a tiger half his size sprang from the tall grass, Raja stepped back. Why? \"The tiger had bigger teeth?\" guessed Kayal. \"No.\" \"Magic?\" tried Suresh. \"Not even close.\" Muthu leaned in and whispered the answer. \"The tiger's eyes blazed with spirit. Raja had the size, but not the spark.\"",
+        "kural_narration": {
+          "tamil_line1": "பரியது கூர்ங்கோட்டது ஆயினும் யானை",
+          "tamil_line2": "வெரூஉம் புலிதாக் குறின்.",
+          "pronunciation_syllables": "Pa-ri-ya-dhu Koorng-kot-ta-dhu Aa-yi-num Yaa-nai | Ve-roo-um Pu-li-thaak Ku-rin",
+          "iso_15919": "pariyatu kūrṅkōṭṭatu āyiṉum yāṉai / verūum pulitāk kuṟiṉ.",
+          "recitation_cadence_note": "Mysterious, suspenseful storyteller tempo (~88 BPM). Draw out the first line slowly as if describing a giant, hold a dramatic pause after 'யானை', then speed up sharply on 'வெரூஉம் புலிதாக் குறின்' like a sudden pounce, landing crisply on 'குறின்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says the elephant has a huge body and sharp tusks, yet it trembles when a tiger attacks. The tiger has energy and the elephant does not. In the same way, a person full of spirit can stand up to someone bigger and better armed.",
+        "memorable_closing_line": "Big muscles are nice. A brave spark is mightier."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm shadow-puppet-meets-storybook 2D animation: the village scene in lantern-lit amber, the forest tale rendered as layered leather-puppet silhouettes against glowing dusk screens.",
+          "color_palette": [
+            "#FF8C42 (Tiger Stripe Orange)",
+            "#2D2D2A (Shadow Puppet Charcoal)",
+            "#F6E7CB (Lantern Parchment Cream)",
+            "#5F0F40 (Dusk Plum)",
+            "#FFD60A (Spark Gold)"
+          ],
+          "character_design": "Muthu (storyteller, age 70): lean, white-bearded, wears a checked lungi and a towel over his shoulder, uses expressive hand-shadows. Kayal (age 9): pigtails and curious squint. Suresh (age 6): gap-toothed, wildly guessing. Raja: a towering puppet-silhouette tusker. The tiger: compact, sleek, with glowing amber eyes.",
+          "motion_graphics_and_icons": "Hand-shadow puppets morphing into forest silhouettes, a magnifying-glass 'clue' icon, a size-comparison ruler between elephant and tiger, and a golden spark igniting inside the tiger's chest."
+        },
+        "audio_direction": {
+          "bgm": "Mysterious low flute and ghatam (90 BPM) under the riddle; tense string tremolo during the forest tale; dramatic drum hit at the pounce; reflective veena at 0:24; bright folk-band finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Lantern flicker + curious harp pluck"
+            },
+            {
+              "time": "0:06",
+              "cue": "Heavy elephant footsteps + rustling grass"
+            },
+            {
+              "time": "0:10",
+              "cue": "Tiger roar + whoosh of a pounce"
+            },
+            {
+              "time": "0:14",
+              "cue": "Comic buzzer for wrong guesses"
+            },
+            {
+              "time": "0:24",
+              "cue": "Shadow-screen glow + scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Kids' laughter + bright folk drum flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with '#2D2D2A' outline, cream fill, and '#FF8C42' / '#FFD60A' stripe-to-spark karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Muthu's hands cast an elephant-shaped shadow on a lantern-lit wall under the banyan tree, then flick it into a small striped cat shadow.",
+            "graphics_and_overlays": "Floating riddle card: 'Bigger than a bus. Two spears. Afraid of a cat?' with a question mark.",
+            "audio_and_sfx": "Lantern flicker + mysterious flute.",
+            "on_screen_caption_en": "Bigger than a bus... scared of a striped cat? 🤔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Shadow-puppet tale: Raja the giant tusker strolls through the forest, trees bending as he passes, tusks gleaming.",
+            "graphics_and_overlays": "Size ruler overlay: 'Raja = HUGE', tusk icons labeled 'SHARP'.",
+            "audio_and_sfx": "Heavy footsteps + tense strings.",
+            "on_screen_caption_en": "Raja: biggest body, sharpest tusks in the forest."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "From the tall grass a much smaller tiger springs with blazing eyes; Raja rears and steps back. Cut to the children: Kayal and Suresh shout guesses.",
+            "graphics_and_overlays": "Wrong-answer stamps: 'Bigger teeth? ✖' 'Magic? ✖'.",
+            "audio_and_sfx": "Tiger roar + pounce whoosh + comic buzzers.",
+            "on_screen_caption_en": "A tiger half his size pounced, and Raja stepped back!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Muthu leans close, lantern glow on his face, and taps his chest; the tiger silhouette lights up with a golden spark inside.",
+            "graphics_and_overlays": "Clue reveal: 'Answer = ENERGY (ஊக்கம்)'.",
+            "audio_and_sfx": "Soft gong + rising flute.",
+            "on_screen_caption_en": "Raja had the size. The tiger had the spark. ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi glows on the shadow-puppet screen under the banyan tree. Each Tamil seer lights up in 4+3 rhythm as a tiny tiger paw-print hops from word to word.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing paw-print karaoke marker + phonetic guide below.",
+            "audio_and_sfx": "Veena and gentle ghatam under clear Kural recitation.",
+            "on_screen_caption_en": "பரியது கூர்ங்கோட்டது ஆயினும் யானை / வெரூஉம் புலிதாக் குறின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Parallel scenes: a small chess player confidently facing a taller champion, a tiny ant team hauling a big leaf, a young singer stepping bravely onto a big stage.",
+            "graphics_and_overlays": "Icon flow: 'Size + Sharp Tools < Energy & Courage!'",
+            "audio_and_sfx": "Uplifting strings + folk percussion.",
+            "on_screen_caption_en": "Spirit beats size and sharp tools."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Suresh puffs out his chest and does a playful tiger pose; Kayal laughs, and Muthu's hands make a new shadow riddle, looping to the start.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #599 · Chapter 60: Energy' + golden spark burst.",
+            "audio_and_sfx": "Kids' laughter + bright folk drum flourish.",
+            "on_screen_caption_en": "Big muscles are nice. A brave spark is mightier. 🐯"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 599,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆலமரத்தடி கதைசொல்லல், தோல்பாவைக்கூத்து நிழல்கள் போன்ற தமிழ்க் கிராம மரபுகளைக் கொண்டு, உருவத்தை விட ஊக்கமே வலிமை என்ற வள்ளுவரின் 'பிறிது மொழிதல்' உவமையை ஒரு புதிராகக் குழந்தைகளுக்குத் தருகிறது.",
+          "hook_0_to_3s": "நான் பேருந்தை விடப் பெரியவன், இரண்டு கூர்மையான ஈட்டிகள் வைத்திருக்கிறேன்; ஆனாலும் ஒரு வரிப்பூனையைக் கண்டு பின்வாங்கினேன். நான் யார்?",
+          "story": "ஆலமரத்தடியில் கதைசொல்லி முத்து தாத்தா பிள்ளைகளுக்கு ஒரு புதிர் போட்டார். காட்டிலேயே மிகப் பெரிய கொம்பன் யானை ராஜா; மலை போல உடம்பு, ஈட்டி போலக் கூர்மையான தந்தங்கள். ஆனால் ஒரு மாலை, உயர்ந்த புற்களுக்குள்ளிருந்து தன்னில் பாதி அளவே உள்ள ஒரு புலி பாய்ந்தபோது, ராஜா பின்வாங்கியது! ஏன்? 'புலிக்குப் பெரிய பல்லா?' என்றாள் கயல். 'இல்லை.' 'மந்திரமா?' என்றான் சுரேஷ். 'பக்கத்தில்கூட இல்லை.' தாத்தா குனிந்து மெல்லச் சொன்னார்: 'புலியின் கண்களில் ஊக்கத் தீ எரிந்தது. ராஜாவிடம் உருவம் இருந்தது; ஊக்கம் இல்லை.'",
+          "kural_recitation": {
+            "tamil_text": "பரியது கூர்ங்கோட்டது ஆயினும் யானை\nவெரூஉம் புலிதாக் குறின்.",
+            "native_pronunciation_guide": "பரியது · கூர்ங்கோட்ட · தாயினும் · யானை | வெரூஉம் · புலிதாக் · குறின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "யானை பருத்த உடலும் கூர்மையான கொம்புகளும் கொண்டது; இருந்தாலும் ஊக்கமுள்ள புலி தாக்கினால் அது அஞ்சும். உருவத்தையும் ஆயுதத்தையும் விட, ஊக்கமே உண்மையான வலிமை என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "பெரிய தசைகள் நல்லதுதான்; ஆனால் துணிச்சலான ஊக்கச் சுடர் அதைவிட வலிமையானது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பேருந்தை விடப் பெரியவன்... பூனைக்குப் பயமா? 🤔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ராஜா: காட்டிலேயே பெரிய உடம்பு, கூர்மையான தந்தங்கள்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பாதி அளவுள்ள புலி பாய்ந்தது; ராஜா பின்வாங்கியது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ராஜாவிடம் உருவம்; புலியிடம் ஊக்கம்! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பரியது கூர்ங்கோட்டது ஆயினும் யானை / வெரூஉம் புலிதாக் குறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உருவமும் ஆயுதமும் அல்ல; ஊக்கமே வலிமை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பெரிய தசையை விட, ஊக்கச் சுடர் வலிமையானது! 🐯"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 599,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the beloved Tamil tradition of village banyan-tree storytelling and shadow puppetry to turn Thiruvalluvar's elephant-and-tiger allegory into an interactive riddle about energy beating size.",
+          "hook_0_to_3s": "I'm bigger than a bus and carry two sharp spears, yet I backed away from a striped cat. Who am I?",
+          "story": "Under the village banyan tree, Muthu the storyteller set a puzzle for the children. Raja was the biggest tusker in the forest, with a mountain of a body and tusks like polished spears. Yet one evening, when a tiger half his size sprang from the tall grass, Raja stepped back. Why? \"The tiger had bigger teeth?\" guessed Kayal. \"No.\" \"Magic?\" tried Suresh. \"Not even close.\" Muthu leaned in and whispered the answer. \"The tiger's eyes blazed with spirit. Raja had the size, but not the spark.\"",
+          "kural_recitation": {
+            "tamil_text": "பரியது கூர்ங்கோட்டது ஆயினும் யானை\nவெரூஉம் புலிதாக் குறின்.",
+            "native_pronunciation_guide": "Pa-ri-ya-dhu Koorng-kot-ta-dhu Aa-yi-num Yaa-nai / Ve-roo-um Pu-li-thaak Ku-rin"
+          },
+          "meaning": "Thiruvalluvar says the elephant has a huge body and sharp tusks, yet it trembles when a tiger attacks. The tiger has energy and the elephant does not. In the same way, a person full of spirit can stand up to someone bigger and better armed.",
+          "closing_line": "Big muscles are nice. A brave spark is mightier.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Bigger than a bus... scared of a striped cat? 🤔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Raja: biggest body, sharpest tusks in the forest."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "A tiger half his size pounced, and Raja stepped back!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Raja had the size. The tiger had the spark. ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பரியது கூர்ங்கோட்டது ஆயினும் யானை / வெரூஉம் புலிதாக் குறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Spirit beats size and sharp tools."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Big muscles are nice. A brave spark is mightier. 🐯"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 600,
+      "chapter_number": 60,
+      "chapter_name_tamil": "ஊக்கமுடைமை",
+      "chapter_name_english": "Energy",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Boy Who Accidentally Became a Tree",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Energy is a person's true strength and wealth; someone without it is like a tree that merely looks human.",
+      "master_script": {
+        "hook_0_to_3s": "Today, Kavin announced, he would not move a single finger.",
+        "story": "To dodge his chores, Kavin froze on the front porch like a statue, arms stretched wide. A sparrow landed on his head. His sister Nila draped a wet towel over his arm to dry. A baby goat began nibbling the hem of his shirt. Then the neighbor aunty peeked over the wall and frowned. \"Who planted a new tree on your porch?\" Kavin sprang into the air. \"I'm NOT a tree!\" Nila didn't even look up. \"Then stop standing like one.\" Kavin grabbed the broom.",
+        "kural_narration": {
+          "tamil_line1": "உரமொருவற்கு உள்ள வெறுக்கைஅஃ தில்லார்",
+          "tamil_line2": "மரம்மக்க ளாதலே வேறு.",
+          "pronunciation_syllables": "U-ra-mo-ru-var-ku Ul-la Ve-ruk-kai-akh Thil-laar | Ma-ram-mak-ka Laa-dha-lay Vay-ru",
+          "iso_15919": "uramoruvaṟku uḷḷa veṟukkaiaḵ tillār / marammakka ḷātalē vēṟu.",
+          "recitation_cadence_note": "Lively, playful-then-firm tempo (~94 BPM). Bounce briskly through 'உரமொருவற்கு உள்ள வெறுக்கை', give a crisp catch on the aytham in 'அஃ', then slow and widen on 'மரம்மக்க ளாதலே' before a short, decisive 'வேறு'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says a person's true strength is an abundance of energy. Those without it are like trees; the only difference is that they happen to have a human shape.",
+        "memorable_closing_line": "Roots are for trees. Feet are for doing!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bouncy 2D cartoon slapstick with thick outlines, squash-and-stretch motion, and a sunny Tamil village courtyard bursting with saturated colors.",
+          "color_palette": [
+            "#06D6A0 (Leafy Mint Green)",
+            "#EF476F (Bubblegum Pink)",
+            "#FFD166 (Sunny Porch Yellow)",
+            "#118AB2 (Clear Sky Blue)",
+            "#8B5E3C (Tree Bark Brown)"
+          ],
+          "character_design": "Kavin (age 9): spiky hair, mismatched socks, dramatic frozen-statue pose with puffed cheeks. Nila (age 12): ponytail, unbothered smirk, carries a laundry basket. A plump sparrow, a mischievous baby goat, and a squinting neighbor aunty in a bright saree peeking over a whitewashed wall.",
+          "motion_graphics_and_icons": "Leaf sprouts comically popping from Kavin's elbows and ears as he stands still, a 'Tree-o-meter' gauge filling up, bark texture creeping up his legs, and the golden scroll unrolling like a jungle vine."
+        },
+        "audio_direction": {
+          "bgm": "Cheeky bassoon and tuba waltz (96 BPM) as Kavin freezes; layered comic pizzicato for each new 'tree visitor'; quick drum roll at the aunty's line; calm veena and flute at 0:24; peppy brass-and-thavil finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Dramatic 'freeze' gong + record-scratch"
+            },
+            {
+              "time": "0:05",
+              "cue": "Sparrow flutter + tiny chirp on head"
+            },
+            {
+              "time": "0:08",
+              "cue": "Wet towel 'flap-splat' + goat bleat"
+            },
+            {
+              "time": "0:14",
+              "cue": "Aunty's 'Hmmm?' + drum roll"
+            },
+            {
+              "time": "0:17",
+              "cue": "Boing jump + broom swoosh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Vine-scroll unfurl + temple bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Brisk sweeping swish-swish + cheerful brass hit"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Chunky bubbly font with '#8B5E3C' outline, white fill, and '#06D6A0' / '#EF476F' leaf-to-pink karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Kavin strikes a dramatic frozen pose on the porch, arms spread wide, cheeks puffed, eyes squeezed shut, as a chore list flutters down beside him.",
+            "graphics_and_overlays": "Bold sticker: 'MOVEMENT: 0%'.",
+            "audio_and_sfx": "Freeze gong + record scratch.",
+            "on_screen_caption_en": "Today, Kavin would not move a single finger. 🙅"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A sparrow lands on his head, Nila casually hangs a dripping towel on his arm, and a baby goat starts chewing his shirt hem; Kavin's eyes dart but he stays frozen.",
+            "graphics_and_overlays": "Tree-o-meter gauge filling: 'Branch? ✔ Laundry line? ✔ Goat snack? ✔'.",
+            "audio_and_sfx": "Sparrow chirp + towel splat + goat bleat.",
+            "on_screen_caption_en": "A bird, a towel, a goat... Kavin didn't budge!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The neighbor aunty peeks over the wall, squints, and points: 'Who planted a new tree here?' Kavin springs up in a squash-and-stretch leap, leaves flying off him.",
+            "graphics_and_overlays": "Speech bubble: 'NEW TREE?!' + leaves popping off.",
+            "audio_and_sfx": "Drum roll + boing jump.",
+            "on_screen_caption_en": "'Who planted a new tree on your porch?' 🌳"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nila, still folding laundry, raises one eyebrow; Kavin huffs, then grabs the broom and starts sweeping at top speed.",
+            "graphics_and_overlays": "Text pop: 'Not a tree? Then move like a person!'",
+            "audio_and_sfx": "Broom swoosh + bright flute.",
+            "on_screen_caption_en": "'Then stop standing like one.'"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls like a jungle vine across the sunny porch. Each Tamil seer glows in 4+3 rhythm as a little green leaf bounces from word to word.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing leaf karaoke marker + phonetic guide below.",
+            "audio_and_sfx": "Veena and soft flute under clear Kural recitation.",
+            "on_screen_caption_en": "உரமொருவற்கு உள்ள வெறுக்கைஅஃ தில்லார் / மரம்மக்க ளாதலே வேறு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side gags: a real tree standing still vs. a boy lying lazily on a mat, both with identical sleepy faces; then the boy springs up to help, fly a kite, and read, while the tree stays put.",
+            "graphics_and_overlays": "Icon flow: 'Energy = Real Strength · No Energy = Tree in Human Shape'.",
+            "audio_and_sfx": "Bouncy strings + light percussion.",
+            "on_screen_caption_en": "Energy is true strength. Without it, we're just trees!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavin sweeps so fast the dust forms a heart, the sparrow riding happily on his broom; he freezes once more as a joke, looping to the opening pose.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #600 · Chapter 60: Energy' + leafy sparkle.",
+            "audio_and_sfx": "Swish-swish + cheerful brass hit.",
+            "on_screen_caption_en": "Roots are for trees. Feet are for doing! 🧹"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 600,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திண்ணை, முற்றத்து ஆட்டுக்குட்டி, எட்டிப்பார்க்கும் பக்கத்து வீட்டு அத்தை போன்ற தமிழ் வீட்டுக் காட்சிகளில் நகைச்சுவையாக, 'ஊக்கம் இல்லாதவர் மக்கள் வடிவில் உள்ள மரம்' என்ற வள்ளுவரின் கூர்மையான உவமையைக் குழந்தைகளுக்குச் சிரிப்போடு சொல்கிறது.",
+          "hook_0_to_3s": "'இன்று நான் ஒரு விரலைக்கூட அசைக்க மாட்டேன்!' என்று அறிவித்தான் கவின்.",
+          "story": "வேலை செய்யாமல் தப்பிக்க, கவின் திண்ணையில் கைகளை விரித்துச் சிலை போல நின்றான். ஒரு சிட்டுக்குருவி அவன் தலையில் வந்து உட்கார்ந்தது. அக்கா நிலா ஈரத் துண்டை அவன் கையில் காயப் போட்டாள். ஒரு ஆட்டுக்குட்டி அவன் சட்டை நுனியைக் கடிக்க ஆரம்பித்தது! பக்கத்து வீட்டு அத்தை சுவருக்கு மேல் எட்டிப் பார்த்து, 'யாருப்பா திண்ணையில புது மரம் நட்டது?' என்றாள். கவின் துள்ளிக் குதித்தான்: 'நான் மரம் இல்லை!' நிலா நிமிர்ந்துகூடப் பார்க்கவில்லை: 'அப்போ மரம் மாதிரி நிக்காதே.' கவின் துடைப்பத்தைக் கையில் எடுத்தான்.",
+          "kural_recitation": {
+            "tamil_text": "உரமொருவற்கு உள்ள வெறுக்கைஅஃ தில்லார்\nமரம்மக்க ளாதலே வேறு.",
+            "native_pronunciation_guide": "உரமொருவற் · குள்ள · வெறுக்கைஅஃ · தில்லார் | மரம்மக்க · ளாதலே · வேறு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவனுக்கு உண்மையான வலிமையும் செல்வமும் ஊக்க மிகுதியே. அந்த ஊக்கம் இல்லாதவர்கள் வடிவத்தில் மட்டுமே மனிதர்கள்; மற்றபடி அவர்கள் மரங்களைப் போன்றவர்களே என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "வேர்கள் மரங்களுக்கு; கால்கள் செயலுக்கு!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "இன்று கவின் ஒரு விரலைக்கூட அசைக்க மாட்டானாம்! 🙅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "குருவி, துண்டு, ஆட்டுக்குட்டி... கவின் அசையவே இல்லை!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "'யாருப்பா திண்ணையில புது மரம் நட்டது?' 🌳"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "'அப்போ மரம் மாதிரி நிக்காதே!'"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உரமொருவற்கு உள்ள வெறுக்கைஅஃ தில்லார் / மரம்மக்க ளாதலே வேறு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஊக்கமே உண்மை வலிமை; இல்லையேல் நாமும் மரமே!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "வேர்கள் மரங்களுக்கு; கால்கள் செயலுக்கு! 🧹"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 600,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's sharp image of energyless people as 'trees in human form' into gentle porch slapstick, letting children laugh their way to the lesson that energy is real strength.",
+          "hook_0_to_3s": "Today, Kavin announced, he would not move a single finger.",
+          "story": "To dodge his chores, Kavin froze on the front porch like a statue, arms stretched wide. A sparrow landed on his head. His sister Nila draped a wet towel over his arm to dry. A baby goat began nibbling the hem of his shirt. Then the neighbor aunty peeked over the wall and frowned. \"Who planted a new tree on your porch?\" Kavin sprang into the air. \"I'm NOT a tree!\" Nila didn't even look up. \"Then stop standing like one.\" Kavin grabbed the broom.",
+          "kural_recitation": {
+            "tamil_text": "உரமொருவற்கு உள்ள வெறுக்கைஅஃ தில்லார்\nமரம்மக்க ளாதலே வேறு.",
+            "native_pronunciation_guide": "U-ra-mo-ru-var-ku Ul-la Ve-ruk-kai-akh Thil-laar / Ma-ram-mak-ka Laa-dha-lay Vay-ru"
+          },
+          "meaning": "Thiruvalluvar says a person's true strength is an abundance of energy. Those without it are like trees; the only difference is that they happen to have a human shape.",
+          "closing_line": "Roots are for trees. Feet are for doing!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Today, Kavin would not move a single finger. 🙅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A bird, a towel, a goat... Kavin didn't budge!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "'Who planted a new tree on your porch?' 🌳"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "'Then stop standing like one.'"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உரமொருவற்கு உள்ள வெறுக்கைஅஃ தில்லார் / மரம்மக்க ளாதலே வேறு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Energy is true strength. Without it, we're just trees!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Roots are for trees. Feet are for doing! 🧹"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

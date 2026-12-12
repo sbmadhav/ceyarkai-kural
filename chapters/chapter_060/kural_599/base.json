@@ -1,0 +1,133 @@
+{
+  "kural_number": 599,
+  "chapter_number": 60,
+  "chapter_name_tamil": "ஊக்கமுடைமை",
+  "chapter_name_english": "Energy",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Mystery of the Giant Who Backed Away",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "Energy and courage matter more than size or sharp weapons; even a huge, well-armed elephant shrinks back when a spirited tiger charges.",
+  "master_script": {
+    "hook_0_to_3s": "I'm bigger than a bus and carry two sharp spears, yet I backed away from a striped cat. Who am I?",
+    "story": "Under the village banyan tree, Muthu the storyteller set a puzzle for the children. Raja was the biggest tusker in the forest, with a mountain of a body and tusks like polished spears. Yet one evening, when a tiger half his size sprang from the tall grass, Raja stepped back. Why? \"The tiger had bigger teeth?\" guessed Kayal. \"No.\" \"Magic?\" tried Suresh. \"Not even close.\" Muthu leaned in and whispered the answer. \"The tiger's eyes blazed with spirit. Raja had the size, but not the spark.\"",
+    "kural_narration": {
+      "tamil_line1": "பரியது கூர்ங்கோட்டது ஆயினும் யானை",
+      "tamil_line2": "வெரூஉம் புலிதாக் குறின்.",
+      "pronunciation_syllables": "Pa-ri-ya-dhu Koorng-kot-ta-dhu Aa-yi-num Yaa-nai | Ve-roo-um Pu-li-thaak Ku-rin",
+      "iso_15919": "pariyatu kūrṅkōṭṭatu āyiṉum yāṉai / verūum pulitāk kuṟiṉ.",
+      "recitation_cadence_note": "Mysterious, suspenseful storyteller tempo (~88 BPM). Draw out the first line slowly as if describing a giant, hold a dramatic pause after 'யானை', then speed up sharply on 'வெரூஉம் புலிதாக் குறின்' like a sudden pounce, landing crisply on 'குறின்'."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar says the elephant has a huge body and sharp tusks, yet it trembles when a tiger attacks. The tiger has energy and the elephant does not. In the same way, a person full of spirit can stand up to someone bigger and better armed.",
+    "memorable_closing_line": "Big muscles are nice. A brave spark is mightier."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Warm shadow-puppet-meets-storybook 2D animation: the village scene in lantern-lit amber, the forest tale rendered as layered leather-puppet silhouettes against glowing dusk screens.",
+      "color_palette": [
+        "#FF8C42 (Tiger Stripe Orange)",
+        "#2D2D2A (Shadow Puppet Charcoal)",
+        "#F6E7CB (Lantern Parchment Cream)",
+        "#5F0F40 (Dusk Plum)",
+        "#FFD60A (Spark Gold)"
+      ],
+      "character_design": "Muthu (storyteller, age 70): lean, white-bearded, wears a checked lungi and a towel over his shoulder, uses expressive hand-shadows. Kayal (age 9): pigtails and curious squint. Suresh (age 6): gap-toothed, wildly guessing. Raja: a towering puppet-silhouette tusker. The tiger: compact, sleek, with glowing amber eyes.",
+      "motion_graphics_and_icons": "Hand-shadow puppets morphing into forest silhouettes, a magnifying-glass 'clue' icon, a size-comparison ruler between elephant and tiger, and a golden spark igniting inside the tiger's chest."
+    },
+    "audio_direction": {
+      "bgm": "Mysterious low flute and ghatam (90 BPM) under the riddle; tense string tremolo during the forest tale; dramatic drum hit at the pounce; reflective veena at 0:24; bright folk-band finish at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Lantern flicker + curious harp pluck"
+        },
+        {
+          "time": "0:06",
+          "cue": "Heavy elephant footsteps + rustling grass"
+        },
+        {
+          "time": "0:10",
+          "cue": "Tiger roar + whoosh of a pounce"
+        },
+        {
+          "time": "0:14",
+          "cue": "Comic buzzer for wrong guesses"
+        },
+        {
+          "time": "0:24",
+          "cue": "Shadow-screen glow + scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Kids' laughter + bright folk drum flourish"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with '#2D2D2A' outline, cream fill, and '#FF8C42' / '#FFD60A' stripe-to-spark karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Muthu's hands cast an elephant-shaped shadow on a lantern-lit wall under the banyan tree, then flick it into a small striped cat shadow.",
+        "graphics_and_overlays": "Floating riddle card: 'Bigger than a bus. Two spears. Afraid of a cat?' with a question mark.",
+        "audio_and_sfx": "Lantern flicker + mysterious flute.",
+        "on_screen_caption_en": "Bigger than a bus... scared of a striped cat? 🤔"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Shadow-puppet tale: Raja the giant tusker strolls through the forest, trees bending as he passes, tusks gleaming.",
+        "graphics_and_overlays": "Size ruler overlay: 'Raja = HUGE', tusk icons labeled 'SHARP'.",
+        "audio_and_sfx": "Heavy footsteps + tense strings.",
+        "on_screen_caption_en": "Raja: biggest body, sharpest tusks in the forest."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "From the tall grass a much smaller tiger springs with blazing eyes; Raja rears and steps back. Cut to the children: Kayal and Suresh shout guesses.",
+        "graphics_and_overlays": "Wrong-answer stamps: 'Bigger teeth? ✖' 'Magic? ✖'.",
+        "audio_and_sfx": "Tiger roar + pounce whoosh + comic buzzers.",
+        "on_screen_caption_en": "A tiger half his size pounced, and Raja stepped back!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Muthu leans close, lantern glow on his face, and taps his chest; the tiger silhouette lights up with a golden spark inside.",
+        "graphics_and_overlays": "Clue reveal: 'Answer = ENERGY (ஊக்கம்)'.",
+        "audio_and_sfx": "Soft gong + rising flute.",
+        "on_screen_caption_en": "Raja had the size. The tiger had the spark. ✨"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi glows on the shadow-puppet screen under the banyan tree. Each Tamil seer lights up in 4+3 rhythm as a tiny tiger paw-print hops from word to word.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing paw-print karaoke marker + phonetic guide below.",
+        "audio_and_sfx": "Veena and gentle ghatam under clear Kural recitation.",
+        "on_screen_caption_en": "பரியது கூர்ங்கோட்டது ஆயினும் யானை / வெரூஉம் புலிதாக் குறின்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Parallel scenes: a small chess player confidently facing a taller champion, a tiny ant team hauling a big leaf, a young singer stepping bravely onto a big stage.",
+        "graphics_and_overlays": "Icon flow: 'Size + Sharp Tools < Energy & Courage!'",
+        "audio_and_sfx": "Uplifting strings + folk percussion.",
+        "on_screen_caption_en": "Spirit beats size and sharp tools."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "Suresh puffs out his chest and does a playful tiger pose; Kayal laughs, and Muthu's hands make a new shadow riddle, looping to the start.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #599 · Chapter 60: Energy' + golden spark burst.",
+        "audio_and_sfx": "Kids' laughter + bright folk drum flourish.",
+        "on_screen_caption_en": "Big muscles are nice. A brave spark is mightier. 🐯"
+      }
+    ]
+  }
+}
