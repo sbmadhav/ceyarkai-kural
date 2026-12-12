@@ -58,6 +58,7 @@ export interface KuralItem {
   syl: string;
   pal: string[];
   infographic: string | null;
+  infographicVideo?: string | null;
   audio: Record<string, KuralAudioTrack>;
   locales: Record<string, KuralLocaleScript>;
 }

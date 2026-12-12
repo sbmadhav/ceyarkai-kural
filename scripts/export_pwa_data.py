@@ -32,7 +32,12 @@ def main() -> None:
 
     existing_infographics = {
         int(p.stem.replace("kural_", "")): f"/infographics/{p.name}"
-        for p in INFOGRAPHICS_OUT.glob("kural_*.*")
+        for p in INFOGRAPHICS_OUT.glob("kural_*.jpg")
+        if p.stem.replace("kural_", "").isdigit()
+    }
+    existing_videos = {
+        int(p.stem.replace("kural_", "")): f"/infographics/{p.name}"
+        for p in INFOGRAPHICS_OUT.glob("kural_*.mp4")
         if p.stem.replace("kural_", "").isdigit()
     }
 
@@ -117,6 +122,7 @@ def main() -> None:
                     "syl": kn.get("pronunciation_syllables", db[k].get("transliteration_readable", "")),
                     "pal": pal,
                     "infographic": existing_infographics.get(k),
+                    "infographicVideo": existing_videos.get(k),
                     "audio": k_audio,
                     "locales": locales_map,
                 }

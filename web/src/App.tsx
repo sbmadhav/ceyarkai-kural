@@ -10,21 +10,25 @@ import {
   Play,
   Repeat,
   Search,
+  Share2,
   Sparkles,
   Sprout,
   Star,
   Video,
-  Volume2,
   X,
 } from 'lucide-react';
 import type { AgeMode, ChapterData, KuralItem, PwaManifest } from './types';
+import { ThreeStage } from './components/ThreeStage';
+import { LivingInfographic } from './components/LivingInfographic';
+import { AudioPlayerDeck } from './components/AudioPlayerDeck';
 import { RemixStudio } from './components/RemixStudio';
+import { ShareCardModal } from './components/ShareCardModal';
 
 const FLAGSHIP_QUICK_JUMPS = [
-  { ch: 1, k: 1, label: '✨ #1 Golden First Block', emoji: '🧱' },
-  { ch: 2, k: 11, label: '🌧️ #11 Magic Rain Potion', emoji: '💧' },
-  { ch: 3, k: 24, label: '🐘 #24 Five Baby Elephants', emoji: '🌱' },
-  { ch: 3, k: 30, label: '👑 #30 The Kindest Crown', emoji: '🪷' },
+  { ch: 1, k: 1, label: '✨ #1 Golden Block', badge: '4 Langs MP3 + Motion' },
+  { ch: 2, k: 11, label: '🌧️ #11 Magic Rain', badge: 'MP3 + Motion' },
+  { ch: 3, k: 24, label: '🐘 #24 Five Elephants', badge: 'MP3 + Motion' },
+  { ch: 3, k: 30, label: '👑 #30 Kindest Crown', badge: 'MP3 + Motion' },
 ];
 
 interface BeforeInstallPromptEvent extends Event {
@@ -32,18 +36,35 @@ interface BeforeInstallPromptEvent extends Event {
   userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
 }
 
+function getInitialParams() {
+  const params = new URLSearchParams(window.location.search);
+  const k = Number(params.get('kural'));
+  const validK = Number.isInteger(k) && k >= 1 && k <= 1330 ? k : 1;
+  const lang = params.get('lang') || 'en-US';
+  return { kural: validK, chapter: Math.floor((validK - 1) / 10) + 1, lang };
+}
+
 export default function App() {
+  const init = useMemo(getInitialParams, []);
   const [manifest, setManifest] = useState<PwaManifest | null>(null);
   const [chapterData, setChapterData] = useState<ChapterData | null>(null);
-  const [activeChapter, setActiveChapter] = useState<number>(1);
-  const [activeKuralNum, setActiveKuralNum] = useState<number>(1);
+  const [activeChapter, setActiveChapter] = useState<number>(init.chapter);
+  const [activeKuralNum, setActiveKuralNum] = useState<number>(init.kural);
   const [ageMode, setAgeMode] = useState<AgeMode>('explorer');
-  const [activeLang, setActiveLang] = useState<string>('en-US');
+  const [activeLang, setActiveLang] = useState<string>(init.lang);
+
   const [drawerOpen, setDrawerOpen] = useState<boolean>(false);
+  const [shareOpen, setShareOpen] = useState<boolean>(false);
   const [bookFilter, setBookFilter] = useState<number>(0);
   const [searchQuery, setSearchQuery] = useState<string>('');
-  const [stars, setStars] = useState<number>(() => Number(localStorage.getItem('kural_stars') || '3'));
-  const [autoLoop, setAutoLoop] = useState<boolean>(true);
+  const [stars, setStars] = useState<number>(() => Number(localStorage.getItem('kural_stars') || '5'));
+
+  const [fxEnabled, setFxEnabled] = useState<boolean>(true);
+  const [webglSupported, setWebglSupported] = useState<boolean>(true);
+
+  const [loop, setLoop] = useState<boolean>(false);
+  const [muted, setMuted] = useState<boolean>(false);
+  const [playbackRate, setPlaybackRate] = useState<number>(1);
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [audioTime, setAudioTime] = useState<number>(0);
   const [audioDur, setAudioDur] = useState<number>(0);
@@ -52,7 +73,6 @@ export default function App() {
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  // Load manifest
   useEffect(() => {
     fetch('/data/manifest.json')
       .then((r) => r.json())
@@ -60,7 +80,6 @@ export default function App() {
       .catch(console.error);
   }, []);
 
-  // Capture PWA install prompt
   useEffect(() => {
     const handler = (e: Event) => {
       e.preventDefault();
@@ -70,7 +89,6 @@ export default function App() {
     return () => window.removeEventListener('beforeinstallprompt', handler);
   }, []);
 
-  // Lazy-load active chapter JSON
   useEffect(() => {
     const padded = String(activeChapter).padStart(3, '0');
     fetch(`/data/chapters/ch_${padded}.json`)
@@ -84,7 +102,14 @@ export default function App() {
       .catch(console.error);
   }, [activeChapter]);
 
-  // Persist stars
+  // Keep URL deep-link synced
+  useEffect(() => {
+    const url = new URL(window.location.href);
+    url.searchParams.set('kural', String(activeKuralNum));
+    url.searchParams.set('lang', activeLang);
+    window.history.replaceState({}, '', url.toString());
+  }, [activeKuralNum, activeLang]);
+
   useEffect(() => {
     localStorage.setItem('kural_stars', String(stars));
   }, [stars]);
@@ -94,7 +119,6 @@ export default function App() {
     return chapterData.kurals.find((k) => k.n === activeKuralNum) || chapterData.kurals[0] || null;
   }, [chapterData, activeKuralNum]);
 
-  // Pick best available locale for current kural
   const resolvedLang = useMemo(() => {
     if (!kural) return 'en-US';
     if (kural.locales[activeLang]) return activeLang;
@@ -106,7 +130,6 @@ export default function App() {
   const localeMeta = manifest?.locales.find((l) => l.code === resolvedLang);
   const isRtl = Boolean(localeMeta?.rtl);
 
-  // Resolve real Chirp 3: HD MP3 audio track (prefer selected language, fallback to en-US or ta-IN if available)
   const audioTrack = useMemo(() => {
     if (!kural) return null;
     return (
@@ -123,7 +146,6 @@ export default function App() {
     return Object.entries(kural.audio).find(([, v]) => v.url === audioTrack.url)?.[0] || null;
   }, [kural, audioTrack]);
 
-  // Reset audio when switching Kural or track
   useEffect(() => {
     setIsPlaying(false);
     setAudioTime(0);
@@ -134,6 +156,13 @@ export default function App() {
     }
   }, [activeKuralNum, audioTrack?.url]);
 
+  useEffect(() => {
+    if (audioRef.current) {
+      audioRef.current.playbackRate = playbackRate;
+      audioRef.current.muted = muted;
+    }
+  }, [playbackRate, muted]);
+
   const togglePlay = () => {
     const el = audioRef.current;
     if (!el || !audioTrack) return;
@@ -143,6 +172,26 @@ export default function App() {
     } else {
       el.play().then(() => setIsPlaying(true)).catch(() => {});
     }
+  };
+
+  const handleSeek = (t: number) => {
+    if (!audioRef.current) return;
+    audioRef.current.currentTime = Math.max(0, Math.min(audioDur || 999, t));
+    setAudioTime(audioRef.current.currentTime);
+  };
+
+  const handleSkip = (delta: number) => handleSeek(audioTime + delta);
+
+  const handleJumpToKural = () => {
+    if (!audioRef.current || !audioTrack) return;
+    const target = audioTrack.kuralStart ?? 0;
+    audioRef.current.currentTime = target;
+    setAudioTime(target);
+    audioRef.current.play().then(() => setIsPlaying(true)).catch(() => {});
+  };
+
+  const cycleSpeed = () => {
+    setPlaybackRate((r) => (r === 1 ? 1.25 : r === 1.25 ? 0.75 : 1));
   };
 
   const jumpToKural = (ch: number, kNum: number) => {
@@ -158,18 +207,19 @@ export default function App() {
     setActiveKuralNum(next);
   };
 
-  const handleInstall = async () => {
-    if (!installEvent) return;
-    await installEvent.prompt();
-    setInstallEvent(null);
-  };
-
   const isInKuralSegment = Boolean(
     audioTrack?.kuralStart != null &&
       audioTrack?.kuralEnd != null &&
       audioTime >= audioTrack.kuralStart &&
       audioTime <= audioTrack.kuralEnd
   );
+
+  // Active karaoke scene index synced to audio progress
+  const activeSceneIndex = useMemo(() => {
+    if (!script || script.caps.length === 0 || !audioDur) return -1;
+    const ratio = audioTime / audioDur;
+    return Math.min(script.caps.length - 1, Math.floor(ratio * script.caps.length));
+  }, [script, audioTime, audioDur]);
 
   const filteredChapters = useMemo(() => {
     if (!manifest) return [];
@@ -185,8 +235,10 @@ export default function App() {
     return (
       <div className="min-h-screen flex items-center justify-center bg-[#FFF8E7] p-6">
         <div className="storybook-card rounded-3xl px-8 py-6 text-center space-y-2">
-          <div className="text-4xl animate-bounce">🦜</div>
-          <div className="text-lg font-extrabold text-slate-900">Opening Thirukkural for kids of all ages...</div>
+          <div className="text-5xl animate-bounce">🦜</div>
+          <div className="font-display text-xl font-bold text-slate-900">
+            Loading Thirukkural for kids of all ages...
+          </div>
         </div>
       </div>
     );
@@ -195,16 +247,25 @@ export default function App() {
   const availableLocaleCodes = Object.keys(kural.locales);
 
   return (
-    <div className="min-h-screen bg-[#FFF8E7] text-slate-900 pb-14">
+    <div className="relative min-h-screen text-slate-900 pb-16">
+      {/* Full-Page Interactive Three.js WebGL Stage (with automatic non-WebGL CSS fallback) */}
+      <ThreeStage
+        palette={kural.pal}
+        isPlaying={isPlaying}
+        isKuralMoment={isInKuralSegment}
+        enabled={fxEnabled}
+        onWebGLStatus={setWebglSupported}
+      />
+
       {audioTrack && (
         <audio
           ref={audioRef}
           src={audioTrack.url}
-          loop={ageMode === 'sprout' && autoLoop}
+          loop={loop || ageMode === 'sprout'}
           onTimeUpdate={(e) => setAudioTime(e.currentTarget.currentTime)}
           onLoadedMetadata={(e) => setAudioDur(e.currentTarget.duration)}
           onEnded={() => {
-            if (!(ageMode === 'sprout' && autoLoop)) {
+            if (!(loop || ageMode === 'sprout')) {
               setIsPlaying(false);
               setStars((s) => s + 1);
             }
@@ -212,342 +273,343 @@ export default function App() {
         />
       )}
 
-      {/* Top Arcade Header */}
-      <header className="sticky top-0 z-30 bg-[#FFF8E7]/95 backdrop-blur border-b-2 border-[#F3E3BE]">
-        <div className="max-w-6xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2.5 min-w-0">
-            <div className="w-11 h-11 rounded-2xl bg-[#FFD166] border-2 border-[#EAB308] flex items-center justify-center text-2xl shadow-sm shrink-0">
-              🦜
+      {/* Floating Glass Top Navigation */}
+      <div className="sticky top-0 z-30 px-3 sm:px-6 pt-3">
+        <header className="max-w-6xl mx-auto glass-panel rounded-[1.75rem] px-3.5 sm:px-5 py-2.5 space-y-2.5">
+          <div className="flex flex-wrap items-center justify-between gap-2.5">
+            {/* Brand */}
+            <div className="flex items-center gap-2.5 min-w-0">
+              <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-[#FFD166] to-[#FFB703] border-2 border-white flex items-center justify-center text-2xl shadow-md shrink-0">
+                🦜
+              </div>
+              <div className="min-w-0">
+                <h1 className="font-display text-base sm:text-xl font-bold tracking-tight text-slate-900 truncate">
+                  Thirukkural for kids of all ages
+                </h1>
+                <div className="text-[11px] font-bold text-[#118AB2] truncate">
+                  1,330 Kurals · 48 Languages · Living Infographics
+                </div>
+              </div>
             </div>
-            <div className="min-w-0">
-              <h1 className="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 truncate">
-                Thirukkural for kids of all ages
-              </h1>
-              <p className="text-xs font-semibold text-[#118AB2] truncate">
-                1,330 Kurals · 133 Chapters · 48 Chirp 3: HD Languages
-              </p>
-            </div>
-          </div>
 
-          <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#FFD166] text-xs font-extrabold text-slate-900 border border-[#EAB308]">
-              <Star className="w-3.5 h-3.5 fill-amber-600 text-amber-700" />
-              {stars} Stars
-            </span>
-
-            <button
-              onClick={() => setDrawerOpen(true)}
-              className="bouncy-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#118AB2] text-white text-xs font-bold"
-            >
-              <BookOpen className="w-3.5 h-3.5" />
-              All 133 Chapters
-            </button>
-
-            {installEvent && (
+            {/* Right Actions */}
+            <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
               <button
-                onClick={handleInstall}
-                className="bouncy-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#06D6A0] text-slate-900 text-xs font-extrabold"
+                onClick={() => setFxEnabled((v) => !v)}
+                className={`px-2.5 py-1.5 rounded-full text-[11px] font-extrabold border transition-colors ${
+                  fxEnabled && webglSupported
+                    ? 'bg-[#118AB2]/12 border-[#118AB2]/35 text-[#118AB2]'
+                    : 'bg-white/80 border-[#EED7A1] text-slate-600'
+                }`}
+                title="Toggle Three.js WebGL 3D scene vs CSS fallback"
               >
-                <Download className="w-3.5 h-3.5" />
-                Install App
+                {fxEnabled && webglSupported ? '✨ 3D WebGL' : '🎨 2D Fallback'}
               </button>
-            )}
-          </div>
-        </div>
 
-        {/* 1-Tap Age Mode Switcher + Flagship Quick Jumps */}
-        <div className="max-w-6xl mx-auto px-3 sm:px-6 pb-3 flex flex-col md:flex-row md:items-center justify-between gap-2.5">
-          <div className="inline-grid grid-cols-3 gap-1.5 p-1 rounded-2xl bg-[#F6EBD0] border border-[#EED7A1]">
-            <button
-              onClick={() => setAgeMode('sprout')}
-              className={`inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-extrabold transition-all ${
-                ageMode === 'sprout'
-                  ? 'bg-[#06D6A0] text-slate-900 shadow-sm'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              <Sprout className="w-4 h-4" />
-              Sprout (2–4)
-            </button>
-            <button
-              onClick={() => setAgeMode('explorer')}
-              className={`inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-extrabold transition-all ${
-                ageMode === 'explorer'
-                  ? 'bg-[#FFD166] text-slate-900 shadow-sm'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              <Compass className="w-4 h-4" />
-              Explorer (5–8)
-            </button>
-            <button
-              onClick={() => setAgeMode('creator')}
-              className={`inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-extrabold transition-all ${
-                ageMode === 'creator'
-                  ? 'bg-[#EF476F] text-white shadow-sm'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              <Video className="w-4 h-4" />
-              Creator Remix (9–12)
-            </button>
-          </div>
+              <span className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-[#FFD166] text-xs font-extrabold text-slate-900 shadow-sm">
+                <Star className="w-3.5 h-3.5 fill-amber-600 text-amber-700" />
+                {stars}
+              </span>
 
-          <div className="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap">
-            <span className="text-xs font-bold text-slate-500 mr-1">Art + Audio:</span>
-            {FLAGSHIP_QUICK_JUMPS.map((fj) => (
               <button
-                key={fj.k}
-                onClick={() => jumpToKural(fj.ch, fj.k)}
-                className={`px-3 py-1.5 rounded-full text-xs font-bold border transition-colors ${
-                  activeKuralNum === fj.k
-                    ? 'bg-[#118AB2] text-white border-[#118AB2]'
-                    : 'bg-white text-slate-700 border-[#EED7A1] hover:border-[#118AB2]'
+                onClick={() => setShareOpen(true)}
+                className="bouncy-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#EF476F] text-white text-xs font-extrabold"
+              >
+                <Share2 className="w-3.5 h-3.5" />
+                Share
+              </button>
+
+              <button
+                onClick={() => setDrawerOpen(true)}
+                className="bouncy-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#118AB2] text-white text-xs font-extrabold"
+              >
+                <BookOpen className="w-3.5 h-3.5" />
+                133 Chapters
+              </button>
+
+              {installEvent && (
+                <button
+                  onClick={async () => {
+                    await installEvent.prompt();
+                    setInstallEvent(null);
+                  }}
+                  className="bouncy-btn inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#06D6A0] text-slate-900 text-xs font-extrabold"
+                >
+                  <Download className="w-3.5 h-3.5" />
+                  Install
+                </button>
+              )}
+            </div>
+          </div>
+
+          {/* Second Row: 3 Age Modes + Flagship Living Art Pills + Language Switcher */}
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2 pt-1.5 border-t border-[#F3D99B]/70">
+            <div className="inline-grid grid-cols-3 gap-1 p-1 rounded-2xl bg-[#F6EBD0]/85 border border-[#EED7A1]">
+              <button
+                onClick={() => setAgeMode('sprout')}
+                className={`inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all ${
+                  ageMode === 'sprout' ? 'bg-[#06D6A0] text-slate-900 shadow' : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
-                {fj.label}
+                <Sprout className="w-3.5 h-3.5" />
+                Sprout (2–4)
               </button>
-            ))}
-          </div>
-        </div>
-      </header>
+              <button
+                onClick={() => setAgeMode('explorer')}
+                className={`inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all ${
+                  ageMode === 'explorer' ? 'bg-[#FFD166] text-slate-900 shadow' : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                <Compass className="w-3.5 h-3.5" />
+                Explorer (5–8)
+              </button>
+              <button
+                onClick={() => setAgeMode('creator')}
+                className={`inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold transition-all ${
+                  ageMode === 'creator' ? 'bg-[#EF476F] text-white shadow' : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                <Video className="w-3.5 h-3.5" />
+                Remix Studio (9–12)
+              </button>
+            </div>
 
-      {/* Main Content */}
+            <div className="flex items-center justify-between lg:justify-end gap-2 overflow-x-auto whitespace-nowrap">
+              <div className="flex items-center gap-1.5">
+                {FLAGSHIP_QUICK_JUMPS.map((fj) => (
+                  <button
+                    key={fj.k}
+                    onClick={() => jumpToKural(fj.ch, fj.k)}
+                    className={`px-3 py-1.5 rounded-full text-xs font-extrabold border transition-all ${
+                      activeKuralNum === fj.k
+                        ? 'bg-[#118AB2] text-white border-[#118AB2] shadow-sm'
+                        : 'bg-white/90 text-slate-700 border-[#EED7A1] hover:border-[#118AB2]'
+                    }`}
+                  >
+                    {fj.label}
+                  </button>
+                ))}
+              </div>
+
+              <div className="inline-flex items-center gap-1.5 pl-2 border-l border-[#EED7A1] shrink-0">
+                <Globe className="w-4 h-4 text-[#118AB2]" />
+                <select
+                  value={resolvedLang}
+                  onChange={(e) => setActiveLang(e.target.value)}
+                  className="px-2.5 py-1.5 rounded-xl bg-white border border-[#EED7A1] text-xs font-extrabold text-slate-800 focus:outline-none focus:border-[#118AB2]"
+                >
+                  {availableLocaleCodes.map((code) => {
+                    const m = manifest.locales.find((x) => x.code === code);
+                    const hasMp3 = Boolean(kural.audio[code]);
+                    return (
+                      <option key={code} value={code}>
+                        {m ? `${m.en} (${m.nat})` : code} {hasMp3 ? '🔊' : ''}
+                      </option>
+                    );
+                  })}
+                </select>
+              </div>
+            </div>
+          </div>
+        </header>
+      </div>
+
+      {/* Main Stage */}
       <main className="max-w-6xl mx-auto px-3 sm:px-6 pt-5 space-y-5">
-        {/* Kural Navigation Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
+        {/* Chapter & Kural Stepper Strip */}
+        <div className="glass-panel rounded-3xl px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-3 min-w-0">
             <button
               onClick={() => stepKural(-1)}
               disabled={activeKuralNum <= 1}
-              className="bouncy-btn p-2 rounded-2xl bg-white border-2 border-[#F3E3BE] disabled:opacity-40"
+              className="bouncy-btn p-2 rounded-2xl bg-white border border-[#EED7A1] disabled:opacity-40 shrink-0"
               aria-label="Previous Kural"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
-            <div>
-              <div className="text-xs font-bold text-[#118AB2]">
-                Chapter {chapterData.chapter_number}: {chapterData.chapter_tamil} ({chapterData.chapter_english})
+            <div className="min-w-0">
+              <div className="text-xs font-extrabold text-[#118AB2] truncate">
+                Chapter {chapterData.chapter_number} · {chapterData.chapter_tamil} ({chapterData.chapter_english})
               </div>
-              <div className="text-base sm:text-lg font-extrabold text-slate-900">
+              <h2 className="font-display text-lg sm:text-xl font-bold text-slate-900 truncate">
                 Kural #{kural.n} — {kural.t}
-              </div>
+              </h2>
             </div>
             <button
               onClick={() => stepKural(1)}
               disabled={activeKuralNum >= 1330}
-              className="bouncy-btn p-2 rounded-2xl bg-white border-2 border-[#F3E3BE] disabled:opacity-40"
+              className="bouncy-btn p-2 rounded-2xl bg-white border border-[#EED7A1] disabled:opacity-40 shrink-0"
               aria-label="Next Kural"
             >
               <ChevronRight className="w-5 h-5" />
             </button>
           </div>
 
-          {/* Language Selector */}
-          <div className="flex items-center gap-2">
-            <Globe className="w-4 h-4 text-[#118AB2]" />
-            <select
-              value={resolvedLang}
-              onChange={(e) => setActiveLang(e.target.value)}
-              className="px-3 py-2 rounded-2xl bg-white border-2 border-[#F3E3BE] text-xs font-bold text-slate-800 focus:outline-none focus:border-[#118AB2]"
-            >
-              {availableLocaleCodes.map((code) => {
-                const m = manifest.locales.find((x) => x.code === code);
-                const hasMp3 = Boolean(kural.audio[code]);
-                return (
-                  <option key={code} value={code}>
-                    {m ? `${m.en} (${m.nat})` : code} {hasMp3 ? '🔊' : ''}
-                  </option>
-                );
-              })}
-            </select>
-            <span className="text-xs font-mono px-2.5 py-1 rounded-full bg-[#F6EBD0] text-slate-700 font-bold">
-              {availableLocaleCodes.length}/48 langs
-            </span>
+          {/* 10-Kural Quick Dots inside Active Chapter */}
+          <div className="flex items-center gap-1 overflow-x-auto">
+            {chapterData.kurals.map((item) => (
+              <button
+                key={item.n}
+                onClick={() => setActiveKuralNum(item.n)}
+                className={`w-8 h-8 rounded-xl text-xs font-extrabold transition-all shrink-0 ${
+                  item.n === activeKuralNum
+                    ? 'bg-[#FFD166] text-slate-900 border-2 border-amber-500 scale-105'
+                    : 'bg-white/85 text-slate-600 border border-[#EED7A1] hover:border-[#118AB2]'
+                }`}
+              >
+                {item.n}
+              </button>
+            ))}
           </div>
         </div>
 
-        {/* AGE MODE 1: SPROUT (2–4) — Giant Picture + Huge Play Button */}
+        {/* AGE MODE 1: SPROUT (2–4) — Giant Living Picture + Massive Play Button */}
         {ageMode === 'sprout' && (
-          <div className="flex flex-col items-center">
-            <div className="relative w-full max-w-[400px] aspect-[9/16] rounded-[2.5rem] overflow-hidden border-4 border-[#FFD166] shadow-2xl flex flex-col justify-between bg-gradient-to-b from-[#FFD166] to-[#118AB2]">
-              {kural.infographic ? (
-                <img
-                  src={kural.infographic}
-                  alt={kural.t}
-                  className="absolute inset-0 w-full h-full object-cover"
-                />
-              ) : (
-                <div
-                  className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center"
-                  style={{
-                    background: `linear-gradient(160deg, ${kural.pal[0]}, ${kural.pal[1] || '#118AB2'})`,
-                  }}
-                >
-                  <div className="text-7xl mb-4">🦜✨</div>
-                  <div className="text-xl font-extrabold text-white drop-shadow">{kural.t}</div>
+          <div className="flex flex-col items-center gap-4">
+            <LivingInfographic
+              kural={kural}
+              script={script}
+              localeLabel={localeMeta?.nat || resolvedLang}
+              isRtl={isRtl}
+              isKuralMoment={isInKuralSegment}
+              compact
+              onJumpToKuralAudio={handleJumpToKural}
+            />
+            <div className="glass-panel rounded-full px-5 py-3 flex items-center gap-4">
+              <button
+                onClick={togglePlay}
+                disabled={!audioTrack}
+                className="bouncy-btn w-16 h-16 rounded-full bg-[#EF476F] text-white flex items-center justify-center shadow-xl disabled:opacity-45"
+                aria-label="Play or Pause Story"
+              >
+                {isPlaying ? <Pause className="w-8 h-8" /> : <Play className="w-8 h-8 ml-1" />}
+              </button>
+              <div className="space-y-0.5">
+                <div className="font-display text-base font-bold text-slate-900">
+                  {audioTrack ? (isPlaying ? 'Listening Together!' : 'Tap Pink Button to Play!') : 'Pick #1, #11, #24, or #30 for Audio!'}
                 </div>
-              )}
-
-              <div className="relative z-10 p-4 flex items-center justify-between">
-                <span className="px-4 py-1.5 rounded-full bg-[#FFF8E7]/95 text-sm font-extrabold shadow">
-                  🦜 Kural #{kural.n}
-                </span>
                 <button
-                  onClick={() => setAutoLoop((v) => !v)}
-                  className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-extrabold shadow ${
-                    autoLoop ? 'bg-[#06D6A0] text-slate-900' : 'bg-white/90 text-slate-600'
-                  }`}
+                  onClick={() => setLoop((v) => !v)}
+                  className="inline-flex items-center gap-1 text-xs font-extrabold text-[#118AB2]"
                 >
                   <Repeat className="w-3.5 h-3.5" />
-                  {autoLoop ? 'Loop ON' : 'Loop OFF'}
+                  Auto-Loop Always On for Sprout Mode
                 </button>
-              </div>
-
-              <div className="relative z-10 p-5 flex flex-col items-center gap-3">
-                <div
-                  className={`w-full rounded-3xl p-4 text-center shadow-lg border-2 transition-all ${
-                    isInKuralSegment
-                      ? 'bg-[#FFD166] border-white scale-105'
-                      : 'bg-[#FFF8E7]/95 border-[#F3E3BE]'
-                  }`}
-                >
-                  <div className="text-base font-extrabold text-slate-900 leading-relaxed">
-                    {kural.l1}
-                    <br />
-                    {kural.l2}
-                  </div>
-                </div>
-
-                <button
-                  onClick={togglePlay}
-                  disabled={!audioTrack}
-                  className="bouncy-btn w-20 h-20 rounded-full bg-[#EF476F] text-white flex items-center justify-center shadow-xl disabled:opacity-50"
-                  aria-label="Play or Pause Story Audio"
-                >
-                  {isPlaying ? <Pause className="w-9 h-9" /> : <Play className="w-9 h-9 ml-1" />}
-                </button>
-
-                <span className="px-4 py-1 rounded-full bg-[#FFF8E7]/95 text-xs font-extrabold text-slate-800 shadow">
-                  {audioTrack
-                    ? isPlaying
-                      ? `🔊 Playing Chirp 3: HD (${audioTrackLang})...`
-                      : 'Tap Big Pink Button to Listen!'
-                    : 'Tap #1, #11, #24, or #30 above for Live Audio!'}
-                </span>
               </div>
             </div>
           </div>
         )}
 
-        {/* AGE MODE 2: EXPLORER (5–8) — Live Nano Banana Infographic + Karaoke + Quiz */}
+        {/* AGE MODE 2: EXPLORER (5–8) — Living Infographic + Studio Audio Deck + Visual 3-Step Meaning Flow */}
         {ageMode === 'explorer' && (
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-            {/* Left: 9:16 Visual Infographic Card with Live Localized Overlay */}
-            <div className="lg:col-span-5 flex flex-col items-center">
-              <div className="relative w-full max-w-[380px] aspect-[9/16] rounded-[2.25rem] overflow-hidden border-4 border-[#FFD166] shadow-xl flex flex-col justify-between bg-[#FFF8E7]">
-                {kural.infographic ? (
-                  <img
-                    src={kural.infographic}
-                    alt={kural.t}
-                    className="absolute inset-0 w-full h-full object-cover"
-                  />
-                ) : (
-                  <div
-                    className="absolute inset-0 flex flex-col items-center justify-center p-6 text-center"
-                    style={{
-                      background: `linear-gradient(155deg, ${kural.pal[0]}, ${kural.pal[1] || '#118AB2'})`,
-                    }}
-                  >
-                    <Sparkles className="w-14 h-14 text-white/90 mb-3" />
-                    <div className="text-lg font-extrabold text-white drop-shadow">{kural.t}</div>
-                    <div className="mt-2 px-3 py-1 rounded-full bg-white/20 text-white text-xs font-bold">
-                      Nano Banana Infographic Queued
-                    </div>
-                  </div>
-                )}
-
-                {/* Top Golden Olai Chuvadi Scroll Overlay */}
-                <div className="relative z-10 p-3.5">
-                  <div
-                    className={`rounded-2xl px-3.5 py-2.5 text-center shadow-lg border-2 transition-all ${
-                      isInKuralSegment
-                        ? 'bg-[#FFD166] border-white scale-[1.02]'
-                        : 'bg-[#FFF8E7]/94 border-[#F3E3BE]'
-                    }`}
-                  >
-                    <div className="text-[11px] font-extrabold uppercase tracking-wider text-amber-700 mb-0.5">
-                      {isInKuralSegment ? '✨ RECITING TAMIL KURAL NOW ✨' : `Olai Chuvadi · Kural #${kural.n}`}
-                    </div>
-                    <div className="text-sm font-extrabold text-slate-900 leading-snug">
-                      {kural.l1}
-                      <br />
-                      {kural.l2}
-                    </div>
-                    <div className="text-[11px] font-mono text-slate-600 mt-1 truncate">
-                      {script.p || kural.syl}
-                    </div>
-                  </div>
-                </div>
-
-                {/* Bottom Live Audio + Localized Meaning Bar */}
-                <div className="relative z-10 p-3.5 space-y-2" dir={isRtl ? 'rtl' : 'ltr'}>
-                  <div className="rounded-2xl p-3 bg-[#FFF8E7]/95 border-2 border-[#F3E3BE] shadow-lg space-y-2">
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="text-xs font-extrabold text-[#118AB2] truncate">
-                        {localeMeta?.nat || resolvedLang} · {kural.dur}s
-                      </span>
-                      <button
-                        onClick={togglePlay}
-                        disabled={!audioTrack}
-                        className="bouncy-btn inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-[#EF476F] text-white disabled:opacity-45"
-                      >
-                        {isPlaying ? <Pause className="w-3.5 h-3.5" /> : <Volume2 className="w-3.5 h-3.5" />}
-                        {audioTrack ? (isPlaying ? 'Pause' : 'Play Audio') : 'No MP3 Yet'}
-                      </button>
-                    </div>
-                    {audioTrack && audioDur > 0 && (
-                      <div className="h-1.5 rounded-full bg-[#F3E3BE] overflow-hidden">
-                        <div
-                          className="h-full bg-[#118AB2] transition-all"
-                          style={{ width: `${Math.min(100, (audioTime / audioDur) * 100)}%` }}
-                        />
-                      </div>
-                    )}
-                    <p className="text-xs font-bold text-slate-800 leading-snug">{script.c}</p>
-                  </div>
-                </div>
-              </div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            {/* Left Column: Living 9:16 Infographic Poster */}
+            <div className="lg:col-span-5 lg:sticky lg:top-36 space-y-3">
+              <LivingInfographic
+                kural={kural}
+                script={script}
+                localeLabel={localeMeta?.nat || resolvedLang}
+                isRtl={isRtl}
+                isKuralMoment={isInKuralSegment}
+                onJumpToKuralAudio={handleJumpToKural}
+              />
             </div>
 
-            {/* Right: Story, Meaning, 7-Scene Timeline & Mini Quiz */}
-            <div className="lg:col-span-7 space-y-4" dir={isRtl ? 'rtl' : 'ltr'}>
+            {/* Right Column: Studio Audio Deck + Visual Infographic Flow + Karaoke + Quiz */}
+            <div className="lg:col-span-7 space-y-4">
+              <AudioPlayerDeck
+                audioTrack={audioTrack}
+                audioTrackLang={audioTrackLang}
+                isPlaying={isPlaying}
+                currentTime={audioTime}
+                duration={audioDur}
+                playbackRate={playbackRate}
+                muted={muted}
+                loop={loop}
+                isKuralMoment={isInKuralSegment}
+                onTogglePlay={togglePlay}
+                onSeek={handleSeek}
+                onSkip={handleSkip}
+                onCycleSpeed={cycleSpeed}
+                onToggleMute={() => setMuted((m) => !m)}
+                onToggleLoop={() => setLoop((l) => !l)}
+                onJumpToKural={handleJumpToKural}
+              />
+
+              {/* Visual 3-Step Infographic Explainer Flow */}
+              <div className="storybook-card rounded-3xl p-5 space-y-4" dir={isRtl ? 'rtl' : 'ltr'}>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wide text-[#118AB2]">
+                    <Sparkles className="w-4 h-4 text-[#FFB703]" />
+                    Visual Meaning Breakdown
+                  </span>
+                  <button
+                    onClick={() => setShareOpen(true)}
+                    className="text-xs font-extrabold text-[#EF476F] hover:underline"
+                  >
+                    Save as 9:16 Poster →
+                  </button>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div className="rounded-2xl p-3.5 bg-[#FFF8E7] border-2 border-[#FFD166] space-y-1.5">
+                    <div className="text-2xl">🎬</div>
+                    <div className="text-xs font-extrabold text-amber-800 uppercase">1. The Spark</div>
+                    <p className="text-xs font-bold text-slate-800 leading-relaxed">“{script.h}”</p>
+                  </div>
+                  <div className="rounded-2xl p-3.5 bg-[#EFF8FB] border-2 border-[#118AB2]/35 space-y-1.5">
+                    <div className="text-2xl">💡</div>
+                    <div className="text-xs font-extrabold text-[#118AB2] uppercase">2. The Secret</div>
+                    <p className="text-xs font-semibold text-slate-800 leading-relaxed">{script.m}</p>
+                  </div>
+                  <div className="rounded-2xl p-3.5 bg-[#ECFDF5] border-2 border-[#06D6A0] space-y-1.5">
+                    <div className="text-2xl">🌟</div>
+                    <div className="text-xs font-extrabold text-emerald-800 uppercase">3. Superpower</div>
+                    <p className="text-xs font-bold text-slate-800 leading-relaxed">{script.c}</p>
+                  </div>
+                </div>
+
+                <div className="rounded-2xl p-4 bg-white border border-[#F3E3BE] space-y-1.5">
+                  <div className="text-xs font-extrabold text-slate-500 uppercase">Full Storybook Tale</div>
+                  <p className="text-sm leading-relaxed text-slate-700 font-medium">{script.s}</p>
+                </div>
+              </div>
+
+              {/* Synced 7-Scene Karaoke Captions */}
+              {script.caps.length > 0 && (
+                <div className="storybook-card rounded-3xl p-5 space-y-2.5" dir={isRtl ? 'rtl' : 'ltr'}>
+                  <div className="text-xs font-extrabold uppercase tracking-wide text-[#118AB2]">
+                    🎞️ 7-Scene Karaoke Timeline (Highlights Live with Audio)
+                  </div>
+                  <div className="space-y-1.5">
+                    {script.caps.map(([ts, cap], i) => {
+                      const active = isPlaying && i === activeSceneIndex;
+                      return (
+                        <div
+                          key={i}
+                          className={`flex items-start gap-2.5 px-3.5 py-2 rounded-2xl border text-xs transition-all ${
+                            active
+                              ? 'bg-[#FFD166]/45 border-amber-500 font-extrabold scale-[1.01]'
+                              : 'bg-[#FFF8E7]/75 border-[#F3E3BE] font-semibold text-slate-700'
+                          }`}
+                        >
+                          <span className="font-mono font-bold text-[#118AB2] shrink-0">{ts}</span>
+                          <span>{cap}</span>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              )}
+
+              {/* Star Mini-Quiz */}
               <div className="storybook-card rounded-3xl p-5 space-y-3">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFD166] text-xs font-extrabold text-slate-900">
-                  🎬 0:00–0:03 Hook
-                </div>
-                <p className="text-base font-extrabold text-slate-900">“{script.h}”</p>
-                <p className="text-sm leading-relaxed text-slate-700">{script.s}</p>
-              </div>
-
-              <div className="storybook-card rounded-3xl p-5 space-y-2.5">
-                <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#06D6A0] text-xs font-extrabold text-slate-900">
-                  💡 Kid-Friendly Meaning
-                </div>
-                <p className="text-sm leading-relaxed text-slate-800">{script.m}</p>
-              </div>
-
-              {/* Mini Quiz */}
-              <div className="storybook-card rounded-3xl p-5 space-y-3" dir="ltr">
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-extrabold uppercase tracking-wide text-[#EF476F]">
                     🎯 Quick Star Challenge
                   </span>
-                  <span className="text-xs font-bold text-slate-500">Earn +1 Star!</span>
+                  <span className="text-xs font-bold text-slate-500">Tap the right chapter for +1 ⭐</span>
                 </div>
-                <p className="text-sm font-bold text-slate-900">
-                  Which chapter does Kural #{kural.n} belong to?
-                </p>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                   {[
                     chapterData.chapter_english,
@@ -573,44 +635,34 @@ export default function App() {
                   ))}
                 </div>
               </div>
-
-              {/* 7-Scene Captions Strip */}
-              {script.caps.length > 0 && (
-                <div className="storybook-card rounded-3xl p-5 space-y-2.5" dir={isRtl ? 'rtl' : 'ltr'}>
-                  <div className="text-xs font-extrabold uppercase tracking-wide text-[#118AB2]">
-                    🎞️ 7-Scene Storyboard Captions
-                  </div>
-                  <div className="space-y-1.5">
-                    {script.caps.map(([ts, cap], i) => (
-                      <div
-                        key={i}
-                        className="flex items-start gap-2.5 px-3 py-2 rounded-xl bg-[#FFF8E7] border border-[#F3E3BE] text-xs"
-                      >
-                        <span className="font-mono font-bold text-[#118AB2] shrink-0">{ts}</span>
-                        <span className="font-medium text-slate-800">{cap}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              )}
             </div>
           </div>
         )}
 
-        {/* AGE MODE 3: CREATOR (9–12) — Working Client-Side Video Remix Studio */}
+        {/* AGE MODE 3: CREATOR (9–12) — Client-Side Video Remix Studio */}
         {ageMode === 'creator' && (
           <RemixStudio kural={kural} script={script} audioTrack={audioTrack} rtl={isRtl} />
         )}
       </main>
 
-      {/* All 133 Chapters / 1,330 Kurals Browser Drawer */}
+      {/* Parent-Gated Share Hub Modal */}
+      <ShareCardModal
+        open={shareOpen}
+        onClose={() => setShareOpen(false)}
+        kural={kural}
+        script={script}
+        langCode={resolvedLang}
+        onOpenRemixStudio={() => setAgeMode('creator')}
+      />
+
+      {/* All 133 Chapters Drawer */}
       {drawerOpen && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 flex justify-end">
+        <div className="fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-sm flex justify-end">
           <div className="w-full max-w-md bg-[#FFF8E7] h-full flex flex-col border-l-4 border-[#FFD166] shadow-2xl">
             <div className="p-4 border-b-2 border-[#F3E3BE] flex items-center justify-between">
               <div>
-                <h2 className="text-base font-extrabold text-slate-900">All 133 Chapters (1,330 Kurals)</h2>
-                <p className="text-xs text-slate-600">Tap any chapter to jump right in</p>
+                <h2 className="font-display text-lg font-bold text-slate-900">All 133 Chapters (1,330 Kurals)</h2>
+                <p className="text-xs text-slate-600">Jump to any chapter in Aram, Porul, or Inbam</p>
               </div>
               <button
                 onClick={() => setDrawerOpen(false)}
@@ -661,7 +713,7 @@ export default function App() {
                   onClick={() => jumpToKural(c.ch, c.kStart)}
                   className={`w-full text-left p-3 rounded-2xl border-2 transition-colors ${
                     c.ch === activeChapter
-                      ? 'bg-[#FFD166]/40 border-[#118AB2]'
+                      ? 'bg-[#FFD166]/45 border-[#118AB2]'
                       : 'bg-white border-[#F3E3BE] hover:border-[#118AB2]'
                   }`}
                 >
@@ -671,17 +723,15 @@ export default function App() {
                     </span>
                     <div className="flex items-center gap-1">
                       {c.hasInfographic && (
-                        <span className="px-1.5 py-0.5 rounded bg-[#FFD166] text-[10px] font-extrabold">🎨 Art</span>
+                        <span className="px-1.5 py-0.5 rounded bg-[#FFD166] text-[10px] font-extrabold">🎬 Living</span>
                       )}
                       {c.audioCount > 0 && (
                         <span className="px-1.5 py-0.5 rounded bg-[#06D6A0] text-[10px] font-extrabold">🔊 MP3</span>
                       )}
-                      <span className="text-[10px] font-mono font-bold text-slate-500">
-                        {c.localesReady}L
-                      </span>
+                      <span className="text-[10px] font-mono font-bold text-slate-500">{c.localesReady}L</span>
                     </div>
                   </div>
-                  <div className="text-sm font-extrabold text-slate-900 mt-0.5">{c.ta}</div>
+                  <div className="font-tamil text-sm font-extrabold text-slate-900 mt-0.5">{c.ta}</div>
                   <div className="text-xs text-slate-600">{c.en}</div>
                 </button>
               ))}
