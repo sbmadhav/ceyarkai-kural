@@ -1,0 +1,133 @@
+{
+  "kural_number": 872,
+  "chapter_number": 88,
+  "chapter_name_tamil": "பகைத்திறந்தெரிதல்",
+  "chapter_name_english": "Knowing the Quality of Hate",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Stylus Stronger Than a Hundred Arrows",
+  "target_duration_seconds": 49,
+  "target_age_group": "5–12 years",
+  "core_moral": "Even if you happen to clash with someone strong in arms, never make enemies of wise thinkers, writers, and speakers whose words shape minds and travel far.",
+  "master_script": {
+    "hook_0_to_3s": "What tiny tool has no sharp blade, yet travels farther than a hundred arrows?",
+    "story": "In an ancient Chola town, eleven-year-old Prince Vikram bumped the archery captain's target during festival practice. The captain grumbled for an afternoon and forgot it by sundown. The next morning, Vikram chuckled at old Pulavar Ilanko, the town chronicler, for carrying only a palm-leaf stylus instead of a bow. Ilanko tapped his stylus calmly against a wooden scroll case. An arrow lands once in the dirt, he explained, while a single wise verse travels across ten kingdoms and lives for generations. Vikram bowed low and asked to hear the chronicler's stories.",
+    "kural_narration": {
+      "tamil_line1": "வில்லேர் உழவர் பகைகொளினும் கொள்ளற்க",
+      "tamil_line2": "சொல்லேர் உழவர் பகை.",
+      "pronunciation_syllables": "Vil-ler U-zha-var Pa-kai-ko-li-num Kol-lar-ka | Sol-ler U-zha-var Pa-kai",
+      "iso_15919": "villēr uḻavar pakaikoḷiṉum koḷḷaṟka / collēr uḻavar pakai.",
+      "recitation_cadence_note": "Resonant, dignified storyteller cadence (~86 BPM). Highlight the poetic parallel between 'வில்லேர் உழவர்' ('viller uzhavar' — bow-ploughers) and 'சொல்லேர் உழவர்' ('soller uzhavar' — word-ploughers), pausing crisply after 'kollarka' so the second line lands with quiet authority."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar calls warriors 'ploughers of the bow' and wise writers and thinkers 'ploughers of words.' Even if you accidentally upset someone with physical strength, never make enemies of people who wield wisdom and words—because their influence reaches far deeper and lasts much longer.",
+    "memorable_closing_line": "Arrows land once in the dirt, while wise words echo for a hundred years."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Rich classical Chola miniature-inspired 2.5D animation with warm sandstone courtyards, brass oil-lamp highlights, and fluttering palm-leaf manuscripts.",
+      "color_palette": [
+        "#C8553D (Chola Sandstone Red)",
+        "#F4A261 (Palm-Leaf Ochre)",
+        "#264653 (Royal Ink Teal)",
+        "#E9C46A (Brass Stylus Gold)",
+        "#FAF3E0 (Ivory Scroll Cream)"
+      ],
+      "character_design": "Prince Vikram (age 11): neat topknot with a small gold band, saffron silk angavastram, curious and spirited; Archery Captain: broad-shouldered with a wooden longbow; Pulavar Ilanko: calm elderly Tamil poet-scholar in crisp white veshti holding an iron ezhuthaani (stylus) and palm-leaf bundle.",
+      "motion_graphics_and_icons": "Animated bow-arrow stopping in a wooden target versus glowing golden Tamil letters flying like swallows across hills, rivers, and villages; Olai Chuvadi scroll unfurling from Ilanko's stylus."
+    },
+    "audio_direction": {
+      "bgm": "Opens with a mysterious tabla pulse and plucked veena riddle motif (96 BPM); shifts to lively festival mridangam at 0:03; calms at 0:14 into a stately bansuri flute and tanpura drone; blooms into classical Carnatic strings during the Kural at 0:24 and finishes with a warm, resonant flourish at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Soft stylus tap on palm leaf + crisp bowstring twang"
+        },
+        {
+          "time": "0:05",
+          "cue": "Wooden target wobble + lighthearted festival crowd murmur"
+        },
+        {
+          "time": "0:12",
+          "cue": "Gentle brass-ring clink as Ilanko taps his scroll case"
+        },
+        {
+          "time": "0:18",
+          "cue": "Soaring wind chime as glowing letters sweep across a map"
+        },
+        {
+          "time": "0:24",
+          "cue": "Veena glissando + golden palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Warm resonant gong chime + quill-scratch flourish"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic warm-rounded display font with deep teal outline, ivory fill, and '#E9C46A' brass-gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "A glowing brass palm-leaf stylus hovers beside a quiver of wooden arrows as shimmering golden words drift out of the stylus tip into the sky.",
+        "graphics_and_overlays": "Riddle banner: 'NO SHARP BLADE · TRAVELS FARTHER THAN ARROWS'",
+        "audio_and_sfx": "Bowstring twang followed by a bright stylus chime.",
+        "on_screen_caption_en": "What tiny tool travels farther than a hundred arrows?"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "At a sunlit Chola courtyard, Prince Vikram accidentally bumps the archery captain's target. The captain frowns briefly, then shrugs it off by sunset.",
+        "graphics_and_overlays": "Small sundial icon spinning from noon to sunset: 'Bow clash: over by dusk.'",
+        "audio_and_sfx": "Target thud + soft festival drums.",
+        "on_screen_caption_en": "Vikram upset the archery captain—forgotten by sundown."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "The next morning, Vikram teases old chronicler Pulavar Ilanko for carrying only a stylus. Ilanko calmly taps his scroll case and golden words lift into the air.",
+        "graphics_and_overlays": "Visual contrast: 1 arrow sticking in dirt vs. glowing words crossing ten hills.",
+        "audio_and_sfx": "Stylus tap + soaring bamboo flute chord.",
+        "on_screen_caption_en": "An arrow lands once; wise words travel across ten kingdoms."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Vikram lowers his playful grin, bows respectfully to Ilanko, and sits beside the stone pillar to listen as the chronicler opens a golden palm-leaf bundle.",
+        "graphics_and_overlays": "Golden ribbon weaving from the stylus into the Kural scroll.",
+        "audio_and_sfx": "Warm tanpura hum + gentle veena pluck.",
+        "on_screen_caption_en": "Vikram bowed and chose respect over teasing."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A luminous Olai Chuvadi scroll unfurls over the Chola courtyard. Each Tamil seer glows in 4+3 cadence as a brass stylus traces the golden script.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + stylus-tip karaoke glow + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+        "on_screen_caption_en": "வில்லேர் உழவர் பகைகொளினும் கொள்ளற்க / சொல்லேர் உழவர் பகை."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Split-screen storybook panel: a bowman in a training yard on the left, and a circle of writers, teachers, and storytellers sharing glowing scrolls across generations on the right.",
+        "graphics_and_overlays": "Clean icon flow: 'Bow Strength = Temporary · Word Wisdom = Lasting!'",
+        "audio_and_sfx": "Stately Carnatic strings + soft bell chimes.",
+        "on_screen_caption_en": "Never make enemies of wise writers and speakers."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:49",
+        "visual_action": "Vikram practices writing carefully on a palm leaf beside Ilanko; the brass stylus lifts into frame, echoing Scene 1 for a smooth loop.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #872 · Chapter 88: Knowing the Quality of Hate'.",
+        "audio_and_sfx": "Warm resonant chime + gentle veena cadence.",
+        "on_screen_caption_en": "Arrows land once; wise words echo for a hundred years."
+      }
+    ]
+  }
+}

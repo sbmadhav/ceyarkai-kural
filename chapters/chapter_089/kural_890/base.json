@@ -1,0 +1,133 @@
+{
+  "kural_number": 890,
+  "chapter_number": 89,
+  "chapter_name_tamil": "உட்பகை",
+  "chapter_name_english": "Enmity within",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Flute-Maker's Hut and the Hidden Hiss",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "Living or working closely under one roof with someone who lacks harmony of heart is as uneasy and perilous as sharing a small hut with a cobra.",
+  "master_script": {
+    "hook_0_to_3s": "Every evening in the little thatched workshop, the oil lamp flickered and the floorboards creaked with an uneasy hush.",
+    "story": "Long ago in a Tamil river village, a gentle bamboo flute-maker named Velan welcomed a new helper into his cozy thatched hut. Yet the helper never shared Velan's goodwill. Whenever Velan stepped out for water, a tuned bamboo flute turned up nicked or a bundle of reeds vanished behind the firewood basket. Soon Velan found himself watching every shadow and listening to every rustle in his own home—just as if a coiled cobra were living beneath his woven mat! One dusk, Velan saw the helper quietly snapping a finished reed in two. Calmly, Velan set down his carving knife and parted ways with the unharmonious helper, welcoming peaceful music back under his roof.",
+    "kural_narration": {
+      "tamil_line1": "உடம்பாடு இலாதவர் வாழ்க்கை குடங்கருள்",
+      "tamil_line2": "பாம்போடு உடனுறைந் தற்று.",
+      "pronunciation_syllables": "U-tam-paa-tu I-laa-dha-var Vaazhk-kai Ku-tan-ga-rul | Paam-po-tu U-ta-nu-rain That-ru",
+      "iso_15919": "uṭampāṭu ilātavar vāḻkkai kuṭaṅkaruḷ / pāmpōṭu uṭaṉuṟain taṟṟu.",
+      "recitation_cadence_note": "Atmospheric, folktale cadence (~86 BPM). Let line 1 ('உடம்பாடு இலாதவர் வாழ்க்கை குடங்கருள்') glide with thoughtful clarity, pause deliberately before line 2, and deliver 'பாம்போடு உடனுறைந் தற்று' with quiet, unforgettable resonance."
+    },
+    "kid_friendly_meaning": "Closing Chapter 89, Thiruvalluvar paints an unforgettable picture: sharing your daily life with people whose hearts are not in harmony with yours is just like living inside a tiny hut with a cobra—you can never truly relax or feel safe.",
+    "memorable_closing_line": "Peace under one roof asks for honest hearts, never a hidden hiss in the dark."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Rich, atmospheric 2.5D classical South Indian folktale illustration with warm oil-lamp chiaroscuro, woven palm thatch, carved bamboo textures, and stylized shadow-puppet silhouettes.",
+      "color_palette": [
+        "#3D2C2E (Thatched Timber Shadow)",
+        "#E09F3E (Clay Oil-Lamp Amber)",
+        "#335C67 (Twilight Village Teal)",
+        "#9E2A2B (Terracotta Hearth Red)",
+        "#FFF3B0 (Warm Bamboo Glow)"
+      ],
+      "character_design": "Velan: a calm, silver-streaked village flute-maker in a simple cream veshti and shoulder cloth, carving bamboo beside glowing clay lamps; his restless helper wears a furrowed brow and dark indigo shawl. A stylized, non-gory shadow-puppet cobra silhouette illustrates the classic proverb.",
+      "motion_graphics_and_icons": "Shadow-puppet silhouette of a coiled cobra projected briefly on the hut wall by lamplight, dissolving into golden musical notes and an unfurling Olai Chuvadi."
+    },
+    "audio_direction": {
+      "bgm": "Opens with solitary, resonant bamboo flute notes over soft evening crickets (82 BPM); adds low mysterious tanpura and hushed woodblock ticks at 0:11; transitions at 0:24 into classical Tamil veena and serene flute; blooms into joyful, airy village bansuri melody at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Soft oil-lamp flicker + quiet wooden floorboard creak + evening crickets"
+        },
+        {
+          "time": "0:07",
+          "cue": "Gentle bamboo carving shave + suspicious rustle near firewood basket"
+        },
+        {
+          "time": "0:14",
+          "cue": "Subtle dry-leaf rustle + stylized shadow-puppet hiss echo"
+        },
+        {
+          "time": "0:19",
+          "cue": "Sharp dry bamboo reed snap + calm wooden door closing"
+        },
+        {
+          "time": "0:24",
+          "cue": "Deep temple-bell harmonic + golden Olai Chuvadi scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Pure, sweet bamboo flute scale floating out into the sunlit village"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic warm storybook font with timber-shadow outline, cream-white fill, and '#E09F3E' oil-lamp-amber karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Inside a cozy thatched village workshop at dusk, a clay oil lamp flickers gently as long bamboo shadows stretch across the floorboard with a mysterious hush.",
+        "graphics_and_overlays": "Warm parchment title vignette: 'AN UNEASY HUSH UNDER ONE ROOF...'",
+        "audio_and_sfx": "Soft lamp crackle + subtle floorboard creak + evening crickets.",
+        "on_screen_caption_en": "Every evening in the little hut, the floorboards creaked with an uneasy hush. 🪔"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Flute-maker Velan kindly shares his workbench with a new helper, yet whenever Velan steps out, the helper secretly nicks a bamboo flute and hides reeds behind a basket.",
+        "graphics_and_overlays": "Warm lantern spotlight contrasting Velan's open hands with the helper's sideways glance.",
+        "audio_and_sfx": "Bamboo carving + quiet rustle behind woven basket.",
+        "on_screen_caption_en": "Velan's new helper lived in his hut yet secretly damaged his flutes."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Velan pauses by his mat, glancing nervously at every shadow; a stylized shadow-puppet silhouette of a coiled cobra ripples gently on the mud wall beside the firewood.",
+        "graphics_and_overlays": "Artistic shadow-puppet motif: 'LIVING WITH DISTRUST = SHARING A HUT WITH A COBRA'",
+        "audio_and_sfx": "Hushed tanpura drone + soft rustle of dry thatch.",
+        "on_screen_caption_en": "Every step felt tense—like sharing a tiny hut with a hidden cobra!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Catching the helper snapping a finished reed, Velan calmly asks him to leave; as the doorway clears, warm golden lamplight fills the hut and rises into a palm-leaf scroll.",
+        "graphics_and_overlays": "Golden lantern light swirling upward into an unfurling Olai Chuvadi.",
+        "audio_and_sfx": "Crisp reed snap + gentle wooden door latch + warm flute breath.",
+        "on_screen_caption_en": "Velan calmly parted ways with the distrustful helper to restore peace."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A radiant Olai Chuvadi unfurls beside glowing village oil lamps and carved bamboo flutes. Each Tamil seer lights up in 4+3 cadence with a warm amber glow.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + amber-gold karaoke highlight + phonetic guide.",
+        "audio_and_sfx": "Classical Tamil veena and serene bamboo flute accompanying clear Kural recitation.",
+        "on_screen_caption_en": "உடம்பாடு இலாதவர் வாழ்க்கை குடங்கருள் / பாம்போடு உடனுறைந் தற்று."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "A storybook split-panel contrasts a tense, shadowed hut with an unharmonious companion against a bright, open courtyard where sincere friends craft and share music freely.",
+        "graphics_and_overlays": "Clean icon flow: 'No Harmony of Heart ➔ Constant Fear ➔ Like a Cobra in One's Hut'",
+        "audio_and_sfx": "Expressive folk strings + clear temple-bell chime.",
+        "on_screen_caption_en": "Living closely with people who lack true harmony feels like sharing a hut with a cobra!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "At sunrise, Velan plays a joyful bamboo melody on his doorstep while village children gather safely around, and the oil lamp glows peacefully inside.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #890 · Chapter 89: Enmity Within'",
+        "audio_and_sfx": "Pure, uplifting bamboo flute cadence + warm morning birdsong.",
+        "on_screen_caption_en": "Peace under one roof asks for honest hearts, never a hidden hiss. 🎶"
+      }
+    ]
+  }
+}
