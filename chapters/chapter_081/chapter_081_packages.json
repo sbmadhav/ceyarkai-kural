@@ -1,0 +1,2309 @@
+{
+  "chapter_number": 81,
+  "kural_range": [
+    801,
+    810
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 801,
+      "chapter_number": 81,
+      "chapter_name_tamil": "பழைமை",
+      "chapter_name_english": "Familiarity",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Squirrel Who Raided the Owl's Snack Stash!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "True familiarity (Pazhaimai) is the kind of deep friendship that welcomes the easy freedoms a close friend takes without ever feeling annoyed or resentful.",
+      "master_script": {
+        "hook_0_to_3s": "Scritch-scratch! A tiny red squirrel just raided the old barn owl's prized snack stash right under his yellow eyes!",
+        "story": "High in an old tamarind tree, Barn Owl Ovi and Red Squirrel Kiki had shared the same warm hollow for three monsoons. One breezy morning, Kiki darted in without asking, snatched Ovi's biggest sweet tamarind seed, and accidentally sent Ovi's neat twig pile tumbling down the bark. A nosy mynah bird perched nearby, squawking for a big feather-flying argument. Instead, Ovi simply blinked slowly, ruffled his wings once, and nudged a second seed toward Kiki. Old friends don't keep a rigid rulebook; they leave room for each other's comfortable freedom.",
+        "kural_narration": {
+          "tamil_line1": "பழைமை எனப்படுவது யாதெனின் யாதும்",
+          "tamil_line2": "கிழமையைக் கீழ்ந்திடா நட்பு.",
+          "pronunciation_syllables": "Pa-zhai-mai E-nap-pa-du-va-dhu Yaa-dhe-nin Yaa-dhum | Ki-zha-mai-yaik Keezhn-dhi-taa Nat-pu",
+          "iso_15919": "paḻaimai eṉappaṭuvatu yāteṉiṉ yātum / kiḻamaiyaik kīḻntiṭā naṭpu.",
+          "recitation_cadence_note": "Warm, steady, conversational cadence (~88 BPM). Flow smoothly across the four opening seers ('Pazhaimai · enappaduvadhu · yaadhenin · yaadhum') with a gentle inquisitive lift on 'yaadhenin', pause softly, then land firmly and warmly on 'kizhamaiyaik · keezhndhitaa · natpu'."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar asks a clear question: what does real 'Pazhaimai'—deep familiarity—actually mean? It isn't just knowing someone for a long time. It is a friendship so warm and trusting that you never get upset or put down the comfortable freedoms a close friend takes with you.",
+        "memorable_closing_line": "True familiarity never builds fences around a friend's freedom."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Cozy woodland 2.5D storybook animation with dappled morning sunlight filtering through feathered tamarind leaves, warm bark textures, and expressive animal silhouettes.",
+          "color_palette": [
+            "#8D5B4C (Tamarind Bark Umber)",
+            "#E07A5F (Squirrel Russet Red)",
+            "#F2CC8F (Owl Feather Cream)",
+            "#52796F (Canopy Moss Green)",
+            "#F4A261 (Morning Sunbeam Gold)"
+          ],
+          "character_design": "Ovi: plump, calm barn owl with heart-shaped cream face, big amber eyes, and a neat little moss cushion in his tree hollow. Kiki: energetic russet-red palm squirrel with three pale back stripes and an oversized fluffy tail. Nosy Mynah: glossy dark bird with bright yellow beak and wide gossiping eyes.",
+          "motion_graphics_and_icons": "Tiny comic dust-puffs when twigs tumble, an animated 'No Fences' dashed-line disappearing into golden vines, and a warm Olai Chuvadi scroll floating between sunlit tamarind branches."
+        },
+        "audio_direction": {
+          "bgm": "Starts with nimble marimba and acoustic guitar plucks (106 BPM) matching Kiki's dash; settles at 0:11 into a warm woodwind and kalimba groove; transitions at 0:24 into classical Tamil bamboo flute and soft veena; finishes at 0:43 with a light, cheerful forest string cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Quick claw scritch-scratch on tree bark + tiny squirrel squeak"
+            },
+            {
+              "time": "0:06",
+              "cue": "Dry twigs clattering down branches + dramatic mynah squawk"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft owl feather ruffle + gentle wooden slide of a seed"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm sunlit harp swell as the two friends sit side by side"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple bell chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Playful squirrel chatter + gentle morning breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with deep bark-brown outline, crisp cream-white fill, and '#F4A261' sunbeam-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up inside a sunlit tree hollow: Kiki the russet squirrel pops up with cheeks already puffed, grabbing a shiny tamarind seed right in front of Barn Owl Ovi's wide yellow eyes.",
+            "graphics_and_overlays": "Bouncing kinetic text: 'SNACK RAID IN PROGRESS!' with tiny comic motion lines.",
+            "audio_and_sfx": "Quick bark scritch-scratch + playful marimba riff.",
+            "on_screen_caption_en": "Scritch-scratch! A tiny squirrel just raided the owl's snack stash! 🐿️🦉"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kiki's fluffy tail accidentally sweeps Ovi's neatly stacked twigs off the hollow's ledge. On a nearby branch, a nosy mynah bird leans forward with wide eyes, expecting an angry squabble.",
+            "graphics_and_overlays": "Small thought-bubble above the mynah showing cartoon lightning bolts.",
+            "audio_and_sfx": "Clattering twigs + curious mynah squawk + playful suspense plucks.",
+            "on_screen_caption_en": "Kiki bumped Ovi's twigs too—the mynah expected a huge fight!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Instead of scolding, Ovi gives one calm slow blink, settles his feathers, and nudges a second plump seed toward Kiki. The mynah blinks in surprise and hops away.",
+            "graphics_and_overlays": "The mynah's lightning-bolt bubble pops into a warm golden heart-leaf.",
+            "audio_and_sfx": "Soft feather ruffle + warm acoustic guitar chord.",
+            "on_screen_caption_en": "Instead of getting mad, Ovi calmly slid over a second seed!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ovi and Kiki munch quietly side by side in the golden hollow as sunlit leaves drift upward to unroll the palm-leaf scroll.",
+            "graphics_and_overlays": "Soft glowing ribbon: 'Pazhaimai = Warm, Easy Freedom'",
+            "audio_and_sfx": "Gentle bamboo flute rising over woodland breeze.",
+            "on_screen_caption_en": "Old friends leave room for each other's comfortable freedom."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls across the sunlit tamarind canopy. Each Tamil seer lights up in 4+3 rhythm with a gliding golden leaf karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden leaf highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "பழைமை எனப்படுவது யாதெனின் யாதும் / கிழமையைக் கீழ்ந்திடா நட்பு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook vignette showing animal and kid pairs sharing pencils, borrowing a cap, and sitting comfortably without stiff rules, all linked by a glowing golden thread.",
+            "graphics_and_overlays": "Clean icon flow: 'Close Bond ➔ Easy Freedom ➔ No Resentment = True Pazhaimai'",
+            "audio_and_sfx": "Warm uplifting strings + soft kalimba shimmer.",
+            "on_screen_caption_en": "True familiarity welcomes a close friend's freedom without annoyance."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kiki playfully peeks back into the hollow as Ovi gives a friendly wink, framing the tree hollow cleanly to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #801 · Chapter 81: Familiarity' + sunlit leaf sparkle.",
+            "audio_and_sfx": "Warm acoustic finale + soft chime.",
+            "on_screen_caption_en": "True familiarity never builds fences around a friend's freedom. 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 801,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the fable in a familiar South Indian புளியமரம் (tamarind tree) with ஆந்தை (owl), அணில் (squirrel), and மைனா (mynah) to make Thiruvalluvar's classical terms 'பழைமை' (familiarity) and 'கிழமை' (right of intimacy) natural and vivid for Tamil children.",
+          "hook_0_to_3s": "சரக் சரக்! ஆந்தையின் கண் முன்னாலேயே ஒரு குட்டி அணில் அதன் புளியங்கொட்டைக் குவியலைக் கொள்ளையடித்துவிட்டது!",
+          "story": "பழைய புளியமரப் பொந்தில் ஆந்தை ஓவியும் அணில் கிக்கும் மூன்று மழைக்காலங்களாக ஒன்றாக வசித்து வந்தன. ஒரு காலை வேளையில், கிக்கி கேட்காமலேயே உள்ளே நுழைந்து ஓவியின் பெரிய புளியங்கொட்டையை எடுத்தது; அதோடு ஓவி அடுக்கி வைத்த குச்சிகளும் கீழே விழுந்தன! பக்கத்துக் கிளையில் இருந்த மைனா, பெரிய சண்டை நடக்கப் போகிறது என்று கத்தியது. ஆனால் ஓவி கோபப்படாமல் மெதுவாகக் கண்சிமிட்டி, இன்னொரு புளியங்கொட்டையையும் கிக்கி பக்கம் தள்ளி வைத்தது. பழகிய நண்பர்கள் உரிமையைக் கண்டு ஒருபோதும் முகம் சுளிக்க மாட்டார்கள்.",
+          "kural_recitation": {
+            "tamil_text": "பழைமை எனப்படுவது யாதெனின் யாதும்\nகிழமையைக் கீழ்ந்திடா நட்பு.",
+            "native_pronunciation_guide": "பழை-மை · எனப்-படு-வ-து · யா-தெ-னின் · யா-தும் | கிழ-மை-யைக் · கீழ்ந்-தி-டா · நட்-பு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உண்மையான 'பழைமை' என்று சொல்லப்படுவது எது என்று திருவள்ளுவர் விளக்குகிறார். பல காலம் பழகிய நண்பர்கள் நம்மிடம் உரிமை எடுத்துக்கொண்டு செய்யும் எந்தச் செயலையும் சிறிதும் குறை சொல்லாமல், வெறுக்காமல் ஏற்றுக்கொள்ளும் நட்பே உண்மையான பழைமையாகும்.",
+          "closing_line": "நெருங்கிய நண்பரின் உரிமைக்கு உண்மையான நட்பு ஒருபோதும் வேலி போடாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சரக் சரக்! ஆந்தையின் புளியங்கொட்டையைத் தூக்கிய குட்டி அணில்! 🐿️🦉"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "குச்சிகளும் சிதறின—பெரிய சண்டை வரும் என மைனா பார்த்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கோபப்படாமல் ஓவி இன்னொரு கொட்டையையும் தள்ளி வைத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பழகிய நண்பர்கள் உரிமையைக் கண்டு முகம் சுளிக்க மாட்டார்கள்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பழைமை எனப்படுவது யாதெனின் யாதும் / கிழமையைக் கீழ்ந்திடா நட்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நண்பரின் உரிமைச் செயலை வெறுக்காமல் ஏற்பதே உண்மையான பழைமை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நண்பரின் உரிமைக்கு உண்மையான நட்பு வேலி போடாது. 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 801,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a woodland fable of a barn owl and palm squirrel sharing a tamarind-tree hollow to illustrate 'Pazhaimai' (true familiarity) and 'Kizhamai' (the affectionate freedom close friends naturally take) for ages 5–12.",
+          "hook_0_to_3s": "Scritch-scratch! A tiny red squirrel just raided the old barn owl's prized snack stash right under his yellow eyes!",
+          "story": "High in an old tamarind tree, Barn Owl Ovi and Red Squirrel Kiki had shared the same warm hollow for three monsoons. One breezy morning, Kiki darted in without asking, snatched Ovi's biggest sweet tamarind seed, and accidentally sent Ovi's neat twig pile tumbling down the bark. A nosy mynah bird perched nearby, squawking for a big feather-flying argument. Instead, Ovi simply blinked slowly, ruffled his wings once, and nudged a second seed toward Kiki. Old friends don't keep a rigid rulebook; they leave room for each other's comfortable freedom.",
+          "kural_recitation": {
+            "tamil_text": "பழைமை எனப்படுவது யாதெனின் யாதும்\nகிழமையைக் கீழ்ந்திடா நட்பு.",
+            "native_pronunciation_guide": "PA-zhai-mai E-nap-pa-du-va-dhu YAA-dhe-nin YAA-dhum / KI-zha-mai-yaik KEEZHN-dhi-taa NAT-pu"
+          },
+          "meaning": "Poet Thiruvalluvar asks what real 'Pazhaimai'—true familiarity—really is. It isn't just knowing someone for years. It is a friendship so trusting that you never resent or push away the comfortable freedoms a close friend takes with you.",
+          "closing_line": "True familiarity never builds fences around a friend's freedom.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Scritch-scratch! A tiny squirrel just raided the owl's snack stash! 🐿️🦉"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kiki bumped Ovi's twigs too—the mynah expected a huge fight!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Instead of getting mad, Ovi calmly slid over a second seed!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Old friends leave room for each other's comfortable freedom."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பழைமை எனப்படுவது யாதெனின் யாதும் / கிழமையைக் கீழ்ந்திடா நட்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "True familiarity welcomes a close friend's freedom without annoyance."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "True familiarity never builds fences around a friend's freedom. 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 802,
+      "chapter_number": 81,
+      "chapter_name_tamil": "பழைமை",
+      "chapter_name_english": "Familiarity",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Space-Cat Doodle on My Comic Page!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Easy, relaxed freedom with one another is the very heart of friendship, and welcoming that freedom cheerfully is the mark of a wise, generous person.",
+      "master_script": {
+        "hook_0_to_3s": "\"Hey! You drew a space-cat right in the middle of my brand-new comic page!\"",
+        "story": "Ten-year-old Vikram stared at his open sketchbook, where his best friend Kabir had doodled a goofy cat in a jetpack right next to Vikram's neatly inked astronaut. For two seconds, Vikram's eyebrows knitted tight. Then Kabir scratched his head and muttered, \"Your astronaut looked kinda lonely out there in deep space.\" Vikram looked back at the crooked space-cat, let out a sudden laugh, and grabbed his blue pen to draw a matching helmet on it. Neither of them needed a lecture—that relaxed, playful freedom was what made their friendship feel warm instead of stiff.",
+        "kural_narration": {
+          "tamil_line1": "நட்பிற் குறுப்புக் கெழுதகைமை மற்றதற்கு",
+          "tamil_line2": "உப்பாதல் சான்றோர் கடன்.",
+          "pronunciation_syllables": "Nat-pir Ku-rup-puk Ke-zhu-dha-kai-mai Mat-ra-dhar-ku | Up-paa-dhal Saan-dror Ka-dan",
+          "iso_15919": "naṭpiṟ kuṟuppuk keḻutakaimai maṟṟataṟku / uppātal cāṉṟōr kaṭaṉ.",
+          "recitation_cadence_note": "Bright, rhythmic, cheerful pace (~92 BPM). Keep the four opening seers ('Natpir · kuruppuk · kezhudhakaimai · matradharku') crisp and bouncy, pause gently, then give warm, savor-filled emphasis to 'uppaadhal' before landing squarely on 'saandror kadan'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar compares friendly freedom—'Kezhudhakaimai'—to an essential part of friendship's own body! And just as a pinch of flavor makes food delicious, noble and wise friends gladly welcome that easy closeness instead of getting prickly about it.",
+        "memorable_closing_line": "Easy warmth is the secret spice that keeps a friendship delicious."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 2.5D sketchbook-meets-animation style where lively ink doodles pop off cream drawing paper in a sunlit afternoon bedroom.",
+          "color_palette": [
+            "#2B2D42 (Comic Ink Navy)",
+            "#EF476F (Sketchbook Coral)",
+            "#FFD166 (Space-Helmet Gold)",
+            "#06D6A0 (Notebook Mint)",
+            "#FAF3E0 (Drawing Paper Cream)"
+          ],
+          "character_design": "Vikram (age 10): glasses slightly askew, striped polo shirt, holding a fine-liner pen over a spiral sketchbook. Kabir (age 10): tousled hair, teal hoodie with rolled-up sleeves, mischievous sheepish grin, holding a stubby blue pencil.",
+          "motion_graphics_and_icons": "Animated hand-drawn astronaut and jetpack space-cat leaping right off the notebook page, comic speech bubbles, and a golden Olai Chuvadi scroll framed with tiny doodle stars."
+        },
+        "audio_direction": {
+          "bgm": "Opens with bouncy indie acoustic guitar and finger-snaps (110 BPM) during the banter; warms at 0:12 with cheerful ukulele and piano chords; transitions at 0:24 into serene Tamil veena and bamboo flute; ends at 0:43 with a bright playful chord flourish.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Quick pencil scribble + dramatic comic page-flip"
+            },
+            {
+              "time": "0:07",
+              "cue": "Soft comic 'boing!' as the space-cat doodle wiggles on the page"
+            },
+            {
+              "time": "0:13",
+              "cue": "Bright laugh + crisp felt-tip pen drawing a helmet"
+            },
+            {
+              "time": "0:19",
+              "cue": "Sparkling chime as astronaut and space-cat high-five on paper"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle bell resonance + golden scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Satisfying fist-bump pop + cheerful ukulele strum"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded comic-friendly typeface with deep ink-navy outline, clean white fill, and '#FFD166' gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Over-the-shoulder shot of Vikram holding up his sketchbook: right beside his sharp astronaut sits a wobbly, big-eyed cat wearing a jetpack.",
+            "graphics_and_overlays": "Pop-art speech burst: 'SPACE-CAT INVASION!' with doodle arrows.",
+            "audio_and_sfx": "Fast pencil scribble + snappy acoustic guitar accent.",
+            "on_screen_caption_en": "\"Hey! You drew a space-cat right on my brand-new comic page!\" 🐱🚀"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Vikram frowns slightly while Kabir rubs the back of his neck with a sheepish half-smile, pointing at the empty black space around Vikram's solo astronaut.",
+            "graphics_and_overlays": "Tiny animated thought-caption beside the astronaut: 'Kinda lonely out here...'",
+            "audio_and_sfx": "Playful plucked strings + tiny comic squeak.",
+            "on_screen_caption_en": "Vikram frowned—until Kabir said the astronaut looked lonely!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Vikram cracks a laugh, leans in, and smoothly draws a round glass space-helmet and star-badge onto Kabir's goofy cat. Both boys grin as the two doodles come alive on the page.",
+            "graphics_and_overlays": "Animated blue ink lines tracing the helmet with a cheerful sparkle.",
+            "audio_and_sfx": "Warm pen-stroke sound + upbeat ukulele melody.",
+            "on_screen_caption_en": "Vikram laughed and drew a matching helmet for the space-cat!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The inked astronaut and space-cat fist-bump in mid-air, their star-trail swooping upward to unroll the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing ribbon: 'Easy Freedom = Heart of Friendship'",
+            "audio_and_sfx": "Warm flute entrance blending over gentle guitar.",
+            "on_screen_caption_en": "Playful closeness is what makes friendship feel warm, not stiff."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls over a starry notebook sky. Each Tamil seer glows in 4+3 rhythm with a bouncing golden star karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden star highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நட்பிற் குறுப்புக் கெழுதகைமை மற்றதற்கு / உப்பாதல் சான்றோர் கடன்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful animated diagram showing a friendship 'recipe': easy closeness ('Kezhudhakaimai') as the core ingredient, with a wise friend's cheerful welcome ('Uppaadhal') sparkling like sweet flavor over it.",
+            "graphics_and_overlays": "Clean icon flow: 'Easy Closeness + Cheerful Welcome = Noble Friendship'",
+            "audio_and_sfx": "Bright piano and orchestral strings + warm chime.",
+            "on_screen_caption_en": "Welcoming a friend's easy closeness is the duty of the wise!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Vikram and Kabir slide the sketchbook between them and start drawing a whole fleet of space pets together, zooming cleanly back onto the comic page to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #802 · Chapter 81: Familiarity' + doodle stars.",
+            "audio_and_sfx": "Cheerful ukulele finish + bright pen click.",
+            "on_screen_caption_en": "Easy warmth is the secret spice that keeps a friendship delicious. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 802,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights the natural peer banter of Tamil kids sharing a drawing notebook and explains 'உப்பாதல்' (bringing sweetness/flavor, like salt in a dish) alongside 'கெழுதகைமை' (intimate right of friendship) in crisp, relatable Tamil.",
+          "hook_0_to_3s": "\"ஏய்! என் புது காமிக்ஸ் பக்கத்து நடுவுல நீ ஒரு விண்வெளிப் பூனையை வரைஞ்சு வெச்சிருக்கியே!\"",
+          "story": "பத்து வயசு விக்ரம் தன் ஓவிய நோட்டைப் பார்த்துத் திகைத்தான். அவன் அழகாக வரைந்த விண்வெளி வீரர் பக்கத்தில், அவனுடைய நெருங்கிய நண்பன் கபீர் ஒரு வேடிக்கையான ராக்கெட் பூனையைக் கிறுக்கி வைத்திருந்தான்! இரண்டு நொடி விக்ரமின் புருவம் சுருங்கியது. \"உன் விண்வெளி வீரர் தனியா இருக்காரேன்னு தோணுச்சு!\" என்று கபீர் சிரித்தபடியே சொன்னான். விக்ரமுக்குச் சிரிப்பு வந்துவிட்டது; உடனே தன் நீலப் பேனாவை எடுத்து அந்தப் பூனைக்கும் ஒரு விண்வெளித் தலைக்கவசம் வரைந்தான். உரிமையோடு பழகும் இந்த அன்பான சுதந்திரம்தான் நட்புக்கு இனிமை சேர்க்கிறது.",
+          "kural_recitation": {
+            "tamil_text": "நட்பிற் குறுப்புக் கெழுதகைமை மற்றதற்கு\nஉப்பாதல் சான்றோர் கடன்.",
+            "native_pronunciation_guide": "நட்-பிற் · குறுப்-புக் · கெழு-தகை-மை · மற்-றதற்-கு | உப்-பா-தல் · சான்-றோர் · கடன் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நண்பர்கள் உரிமையோடு செய்யும் செயல்களே நட்பிற்கு உயிரான உறுப்பு என்று திருவள்ளுவர் கூறுகிறார். உணவுக்கு உப்பு சுவை தருவது போல, அந்த உரிமைக்கு இனிமையாக உடன்பட்டு மகிழ்வதே சான்றோர்களின் கடமையாகும்.",
+          "closing_line": "நட்பை எப்போதும் இனிமையாக்கும் ரகசிய சுவை இந்த அன்பான உரிமைதான்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"என் புது காமிக்ஸ் பக்கத்துல விண்வெளிப் பூனையா?!\" 🐱🚀"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "விக்ரம் முறைத்தான்—\"வீரர் தனியா இருக்காரே\" என்றான் கபீர்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சிரித்துக்கொண்டே விக்ரம் பூனைக்கும் தலைக்கவசம் வரைந்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "இந்த உரிமையான சுதந்திரம்தான் நட்புக்கு இனிமை சேர்க்கிறது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நட்பிற் குறுப்புக் கெழுதகைமை மற்றதற்கு / உப்பாதல் சான்றோர் கடன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நண்பரின் உரிமைக்கு இனிமையாக உடன்படுவதே சான்றோர் கடமை!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நட்பை இனிமையாக்கும் ரகசிய சுவை இந்த அன்பான உரிமைதான். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 802,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's vivid metaphor 'உப்பாதல்' (being the pleasant savor/salt/sweetness of a friend's liberty) through two 10-year-old peers playfully co-drawing a comic sketchbook without adult intervention.",
+          "hook_0_to_3s": "\"Hey! You drew a space-cat right in the middle of my brand-new comic page!\"",
+          "story": "Ten-year-old Vikram stared at his open sketchbook, where his best friend Kabir had doodled a goofy cat in a jetpack right next to Vikram's neatly inked astronaut. For two seconds, Vikram's eyebrows knitted tight. Then Kabir scratched his head and muttered, \"Your astronaut looked kinda lonely out there in deep space.\" Vikram looked back at the crooked space-cat, let out a sudden laugh, and grabbed his blue pen to draw a matching helmet on it. Neither of them needed a lecture—that relaxed, playful freedom was what made their friendship feel warm instead of stiff.",
+          "kural_recitation": {
+            "tamil_text": "நட்பிற் குறுப்புக் கெழுதகைமை மற்றதற்கு\nஉப்பாதல் சான்றோர் கடன்.",
+            "native_pronunciation_guide": "NAT-pir KU-rup-puk KE-zhu-dha-kai-mai MAT-ra-dhar-ku / UP-paa-dhal SAAN-dror KA-dan"
+          },
+          "meaning": "Thiruvalluvar says that easy, friendly freedom—'Kezhudhakaimai'—is a vital limb of friendship itself. And welcoming that closeness with a warm, cheerful heart is the duty of wise and noble people.",
+          "closing_line": "Easy warmth is the secret spice that keeps a friendship delicious.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Hey! You drew a space-cat right on my brand-new comic page!\" 🐱🚀"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Vikram frowned—until Kabir said the astronaut looked lonely!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Vikram laughed and drew a matching helmet for the space-cat!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Playful closeness is what makes friendship feel warm, not stiff."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நட்பிற் குறுப்புக் கெழுதகைமை மற்றதற்கு / உப்பாதல் சான்றோர் கடன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Welcoming a friend's easy closeness is the duty of the wise!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Easy warmth is the secret spice that keeps a friendship delicious. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 803,
+      "chapter_number": 81,
+      "chapter_name_tamil": "பழைமை",
+      "chapter_name_english": "Familiarity",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Great Mango-Yellow Bench Disaster!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Years of close friendship mean very little unless you accept what a friend does out of familiarity as warmly as if you had chosen to do it yourself.",
+      "master_script": {
+        "hook_0_to_3s": "What wears a blue bike helmet, trips on a brick, and accidentally turns a wooden garden bench neon mango-yellow?",
+        "story": "Eleven-year-old Rohan wanted to surprise his longtime neighbor Dev by painting Dev's scuffed backyard cricket wickets before Saturday's match. One wobble on a loose brick sent the open paint tin flying—SPLAT—drenching the wickets, a watering can, and half of Dev's favorite bench in blazing yellow! Rohan froze, paintbrush dripping onto his sneakers. Dev stepped outside, stared at the glowing half-yellow bench, and instead of yelling, picked up the spare brush and painted matching yellow stripes on the other half so it looked totally planned. If years of friendship can't back up a friend's well-meant move, what were all those years even for?",
+        "kural_narration": {
+          "tamil_line1": "பழகிய நட்பெவன் செய்யுங் கெழுதகைமை",
+          "tamil_line2": "செய்தாங்கு அமையாக் கடை.",
+          "pronunciation_syllables": "Pa-zha-gi-ya Nat-pe-van Sey-yung Ke-zhu-dha-kai-mai | Sey-dhaan-gu A-mai-yaak Ka-dai",
+          "iso_15919": "paḻakiya naṭpevaṉ ceyyuṅ keḻutakaimai / ceytāṅku amaiyāk kaṭai.",
+          "recitation_cadence_note": "Expressive, thoughtful cadence (~88 BPM). Give a slight rhetorical lift on 'natpevan seyyung' ('what avail is it?'), flow cleanly into 'kezhudhakaimai', pause softly, then deliver 'seydhaangu amaiyaak kadai' with clear, steady conviction."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks a bold question: what good is a long-standing friendship if you refuse to accept what a close friend does out of affection as if you had done it yourself? Real friendship means standing by your friend's bold, well-meant actions with a generous heart.",
+        "memorable_closing_line": "Long-standing friendship shines brightest when you stand beside a friend's bold move like it was your own."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lively slapstick 2.5D animated comedy set in a sun-drenched neighborhood courtyard with bright paint splashes, dynamic squash-and-stretch motion, and playful cartoon timing.",
+          "color_palette": [
+            "#FFB703 (Mango-Yellow Paint)",
+            "#219EBC (Bike Helmet Blue)",
+            "#FB8500 (Terracotta Brick Orange)",
+            "#023047 (Courtyard Shadow Navy)",
+            "#8ECAE6 (Saturday Morning Sky)"
+          ],
+          "character_design": "Rohan (age 11): slightly lanky, still wearing his blue bicycle helmet crookedly, holding a dripping bristle brush with a yellow smudge across his cheek. Dev (age 11): wearing cricket jersey and sneakers, calm deadpan humor turning into an upbeat grin.",
+          "motion_graphics_and_icons": "Slow-motion paint-splatter arcs, freeze-frame comic 'OOPS!' starbursts, animated yellow paint-stripe wipes, and a golden Olai Chuvadi scroll bordered with tiny paintbrushes."
+        },
+        "audio_direction": {
+          "bgm": "Starts with jaunty cartoon pizzicato and snare brushes (116 BPM) for the slapstick stumble; drops to comedic silence at 0:11 before blooming into warm acoustic guitar and whistle groove; transitions at 0:24 into classical Tamil veena and flute; finishes at 0:43 with an energetic brass-and-guitar cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Wobbly brick clack + comical slide-whistle"
+            },
+            {
+              "time": "0:06",
+              "cue": "Big juicy paint 'SPLAT!' + slow drip-drip-drip on sneakers"
+            },
+            {
+              "time": "0:12",
+              "cue": "Backyard door creak + quiet comedic pause"
+            },
+            {
+              "time": "0:15",
+              "cue": "Confident double paintbrush 'swish-swish!' across wood"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cricket bat tap + cheerful guitar chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold playful sans-serif with deep shadow-navy outline, crisp white fill, and '#FFB703' mango-yellow karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze-frame mid-air chaos: Rohan in a blue bike helmet teeters on a loose courtyard brick while a tin of bright mango-yellow paint arcs dramatically toward a wooden bench.",
+            "graphics_and_overlays": "Comic freeze-frame stamp: '3... 2... 1... SPLAT!'",
+            "audio_and_sfx": "Brick wobble + comic slide-whistle.",
+            "on_screen_caption_en": "What wears a bike helmet and paints the wrong bench mango-yellow? 🎨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "The paint lands—SPLASH—coating the backyard cricket wickets, a metal watering can, and half of Dev's wooden bench in blazing yellow. Rohan freezes stiff as a statue while yellow drops plop onto his shoes.",
+            "graphics_and_overlays": "Tiny comic drip counter: 'Wickets ✓ · Watering can ✓ · Half a bench... UH-OH!'",
+            "audio_and_sfx": "Big paint splat + comical drip-drip silence.",
+            "on_screen_caption_en": "Rohan tried to surprise Dev's wickets—and splashed half his bench!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Dev steps out, eyes the bright yellow mess, pauses one beat—then grabs the spare paintbrush, dips it in, and paints crisp matching yellow racing stripes on the other half of the bench!",
+            "graphics_and_overlays": "Sparkling design label: 'CUSTOM CRICKET BENCH — TOTALLY PLANNED!'",
+            "audio_and_sfx": "Confident brush swishes + upbeat acoustic guitar kick-in.",
+            "on_screen_caption_en": "Dev grabbed a brush and painted matching stripes on the other side!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Both boys step back, admiring their wild new yellow-striped bench, as a ribbon of golden paint swirls upward to unroll the palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing banner: 'Owning a Friend's Bold Move'",
+            "audio_and_sfx": "Warm bamboo flute melody rising smoothly.",
+            "on_screen_caption_en": "If old friendship can't survive a splash of paint, what is it for?"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls above the sunlit courtyard. Each Tamil seer glows in 4+3 rhythm with a bouncing golden paintbrush karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "பழகிய நட்பெவன் செய்யுங் கெழுதகைமை / செய்தாங்கு அமையாக் கடை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side animated panel: a stiff calendar ticking off '5 Years' with two friends turning away vs. two friends laughing and sharing a paintbrush over a bright courtyard project.",
+            "graphics_and_overlays": "Clean icon flow: 'Years Together + Accepting a Friend's Act as Your Own = True Value'",
+            "audio_and_sfx": "Uplifting orchestral strings + cheerful acoustic strums.",
+            "on_screen_caption_en": "Long friendship counts when you accept a friend's act like your own!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Rohan and Dev sit on their brand-new yellow-striped bench tossing a cricket ball, while Rohan's blue bike helmet sits beside the paint tin, looping cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #803 · Chapter 81: Familiarity' + sunny paint-drop sparkle.",
+            "audio_and_sfx": "Upbeat guitar finale + crisp cricket-ball catch.",
+            "on_screen_caption_en": "Stand beside a friend's bold move like it was your own. 🏏✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 803,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a funny neighborhood cricket wicket painting mishap so Tamil children immediately grasp Thiruvalluvar's vivid point—accepting a longtime friend's well-meant act as if we had done it ourselves (செய்தாங்கு அமைதல்).",
+          "hook_0_to_3s": "நீல சைக்கிள் ஹெல்மெட் போட்டுக்கொண்டு, செங்கலில் தடுக்கி, மர பெஞ்சை மாம்பழ மஞ்சளாக மாற்றியது யார்?",
+          "story": "பதினொரு வயது ரோகன் தன் நெருங்கிய நண்பன் தேவ்வை ஆச்சரியப்படுத்த, சனிக்கிழமை கிரிக்கெட் போட்டிக்கு முன் தேவ்வின் ஸ்டம்புகளுக்குப் பெயிண்ட் அடிக்க நினைத்தான். ஒரு செங்கலில் கால் இடற—சடார்! மஞ்சள் பெயிண்ட் டப்பா பறந்து ஸ்டம்புகள், தண்ணீர் வாளி, தேவ்வின் மர பெஞ்சின் பாதிப் பகுதி எல்லாம் பளிச் மஞ்சளாகிவிட்டன! ரோகன் உறைந்து நின்றான். வெளியே வந்த தேவ் கோபப்படாமல், இன்னொரு பிரஷை எடுத்து பெஞ்சின் மறுபாதியிலும் மஞ்சள் கோடுகள் போட்டு அழகான டிசைனாக மாற்றினான். பல வருஷ நட்பு ஒரு சின்னத் தவறைத் தாங்கவில்லை என்றால் என்ன பயன்?",
+          "kural_recitation": {
+            "tamil_text": "பழகிய நட்பெவன் செய்யுங் கெழுதகைமை\nசெய்தாங்கு அமையாக் கடை.",
+            "native_pronunciation_guide": "பழ-கிய · நட்-பெவன் · செய்-யுங் · கெழு-தகை-மை | செய்-தாங்-கு · அமை-யாக் · கடை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நெடுங்காலம் பழகிய நண்பர் உரிமையோடு செய்த செயலைத் தாமே செய்தது போல எண்ணி உடன்படாவிட்டால், அவரோடு பல காலம் பழகிய நட்பினால் என்ன பயன் என்று திருவள்ளுவர் கேட்கிறார்.",
+          "closing_line": "நண்பரின் அன்பான செயலை நம்முடையது போல ஏற்றுக்கொள்ளும்போதுதான் பழைய நட்பு ஒளிரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "செங்கலில் தடுக்கி மர பெஞ்சை மாம்பழ மஞ்சளாக்கியது யார்? 🎨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஸ்டம்புக்குப் பெயிண்ட் அடிக்கப் போய் பெஞ்சின் பாதியும் மஞ்சளானது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தேவ் இன்னொரு பிரஷ் எடுத்து மறுபாதியிலும் கோடுகள் போட்டான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பழைய நட்பு இதைத் தாங்கவில்லை என்றால் என்ன பயன்?"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பழகிய நட்பெவன் செய்யுங் கெழுதகைமை / செய்தாங்கு அமையாக் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நண்பர் உரிமையோடு செய்ததை நாமே செய்தது போல் ஏற்க வேண்டும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "நண்பரின் செயலை நம்முடையது போல் ஏற்கும்போது நட்பு ஒளிரும். 🏏✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 803,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a lighthearted backyard cricket paint-splash mishap to make Thiruvalluvar's pointed phrase 'செய்தாங்கு அமையாக் கடை' (not accepting a friend's familiar act as though you had done it yourself) funny and crystal clear for ages 5–12.",
+          "hook_0_to_3s": "What wears a blue bike helmet, trips on a brick, and accidentally turns a wooden garden bench neon mango-yellow?",
+          "story": "Eleven-year-old Rohan wanted to surprise his longtime neighbor Dev by painting Dev's scuffed backyard cricket wickets before Saturday's match. One wobble on a loose brick sent the open paint tin flying—SPLAT—drenching the wickets, a watering can, and half of Dev's favorite bench in blazing yellow! Rohan froze, paintbrush dripping onto his sneakers. Dev stepped outside, stared at the glowing half-yellow bench, and instead of yelling, picked up the spare brush and painted matching yellow stripes on the other half so it looked totally planned. If years of friendship can't back up a friend's well-meant move, what were all those years even for?",
+          "kural_recitation": {
+            "tamil_text": "பழகிய நட்பெவன் செய்யுங் கெழுதகைமை\nசெய்தாங்கு அமையாக் கடை.",
+            "native_pronunciation_guide": "PA-zha-gi-ya NAT-pe-van SEY-yung KE-zhu-dha-kai-mai / SEY-dhaan-gu A-mai-yaak KA-dai"
+          },
+          "meaning": "Thiruvalluvar asks a sharp question: what good is a long-standing friendship if you can't accept what a close friend does out of familiarity as warmly as if you had done it yourself? True friendship means owning your friend's well-meant act with an open heart.",
+          "closing_line": "Long-standing friendship shines brightest when you stand beside a friend's bold move like it was your own.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What wears a bike helmet and paints the wrong bench mango-yellow? 🎨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Rohan tried to surprise Dev's wickets—and splashed half his bench!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Dev grabbed a brush and painted matching stripes on the other side!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "If old friendship can't survive a splash of paint, what is it for?"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பழகிய நட்பெவன் செய்யுங் கெழுதகைமை / செய்தாங்கு அமையாக் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Long friendship counts when you accept a friend's act like your own!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Stand beside a friend's bold move like it was your own. 🏏✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 804,
+      "chapter_number": 81,
+      "chapter_name_tamil": "பழைமை",
+      "chapter_name_english": "Familiarity",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Chalk Wheel on the Rainy Courtyard Crate",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "When close friends step in to help without waiting to be asked, wise and warm-hearted people treasure the love behind their action and welcome it gladly.",
+      "master_script": {
+        "hook_0_to_3s": "Rain drummed softly on the tin roof of the neighborhood cycle shop, and the afternoon sky had already turned slate-gray.",
+        "story": "Nine-year-old Ananya hurried back from flute practice, worrying that the wooden art-supply crate she had left on the courtyard steps would be soaked right through. She hadn't asked anyone to touch it. Yet when she turned the corner, the crate sat bone-dry under the awning, tucked snugly inside a folded jute sack—with her friend Farhan's signature chalk doodle, a tiny bicycle wheel, drawn on the corner. Farhan hadn't waited for permission; he had simply seen the clouds and acted out of care. Ananya patted the dry sack, grateful to have a friend who knew her well enough not to wait to be asked.",
+        "kural_narration": {
+          "tamil_line1": "விழைதகையான் வேண்டி இருப்பர் கெழுதகையாற்",
+          "tamil_line2": "கேளாது நட்டார் செயின்.",
+          "pronunciation_syllables": "Vi-zhai-dha-kai-yaan Ven-di I-rup-par Ke-zhu-dha-kai-yaar | Ke-laa-dhu Nat-taar Se-yin",
+          "iso_15919": "viḻaitakaiyāṉ vēṇṭi iruppar keḻutakaiyāṟ / kēḷātu naṭṭār ceyiṉ.",
+          "recitation_cadence_note": "Gentle, affectionate, appreciative cadence (~86 BPM). Let 'Vizhaidhakaiyaan · vendi · iruppar' sound warm and welcoming, carry smoothly into 'kezhudhakaiyaar', pause softly, and land tenderly on 'kelaadhu · nattaar · seyin'."
+        },
+        "kid_friendly_meaning": "When a true friend trusts your closeness enough to step in and do something helpful without asking first, wise people don't complain about not being asked. They see the genuine affection behind the deed and welcome it happily!",
+        "memorable_closing_line": "When a true friend helps without being asked, the love behind the act is the real gift."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric, painterly 2.5D slice-of-life animation inspired by cozy monsoon evenings, glowing warm tungsten awning lights, wet cobblestones, and delicate chalk textures.",
+          "color_palette": [
+            "#3D5A80 (Monsoon Slate Blue)",
+            "#E0FBFC (Rain-Mist Silver)",
+            "#EE6C4D (Warm Awning Terracotta)",
+            "#F6BD60 (Tungsten Lantern Gold)",
+            "#84A59D (Courtyard Sage Green)"
+          ],
+          "character_design": "Ananya (age 9): wearing a mustard raincoat with a cloth flute pouch slung across her shoulder, practical braid, calm expressive eyes. Setting: a lively South Indian neighborhood courtyard beside a small cycle repair awning with hanging brass bells and stacked wooden crates.",
+          "motion_graphics_and_icons": "Soft falling rain streaks, a glowing white-chalk bicycle wheel gently spinning into life on the jute sack, and an Olai Chuvadi scroll lit by warm lantern glow."
+        },
+        "audio_direction": {
+          "bgm": "Begins with soft rain-on-tin ambience and a tender acoustic piano ostinato (86 BPM); adds warm cello and acoustic guitar at 0:12 as Ananya spots the dry crate; shifts at 0:24 into serene Tamil bamboo flute and veena; concludes at 0:43 with a peaceful rain-washed string chord.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady soft monsoon rain pattering on a corrugated tin roof"
+            },
+            {
+              "time": "0:05",
+              "cue": "Quick sneakers splashing lightly on wet stone steps"
+            },
+            {
+              "time": "0:12",
+              "cue": "Gentle rustle of dry jute sack + warm lantern hum"
+            },
+            {
+              "time": "0:17",
+              "cue": "Delicate chalk-drawing shimmer as the tiny bicycle wheel glows"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft bronze bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Distant cheerful bicycle bell 'tring-tring!' through the rain"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded storybook font with deep slate-navy outline, soft warm-white fill, and '#F6BD60' lantern-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Silver raindrops drum softly on a sloped tin awning over a quiet neighborhood cycle courtyard, casting warm golden reflections in puddles below.",
+            "graphics_and_overlays": "Soft poetic opener text fading in with rain ripples: 'A sudden monsoon shower...'",
+            "audio_and_sfx": "Soothing rain on tin roof + soft piano notes.",
+            "on_screen_caption_en": "Rain drummed softly on the tin roof as the sky turned gray... 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ananya hurries down the wet lane in her mustard raincoat, clutching her flute pouch and glancing anxiously toward the open courtyard steps where she left her wooden art crate.",
+            "graphics_and_overlays": "Small thought-bubble showing a soggy paintbox under raindrops.",
+            "audio_and_sfx": "Light footsteps on wet stone + hurried cello plucks.",
+            "on_screen_caption_en": "Ananya worried her wooden art crate outside was soaked through!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Turning into the courtyard, Ananya stops: her crate sits completely dry under the warm lantern awning, wrapped in a folded jute sack with a tiny white-chalk bicycle wheel drawn on the corner.",
+            "graphics_and_overlays": "Gentle golden spotlight circling Farhan's tiny chalk bicycle-wheel mark.",
+            "audio_and_sfx": "Warm piano-cello swell + soft shimmer chime.",
+            "on_screen_caption_en": "It sat bone-dry under a sack—marked with Farhan's tiny chalk wheel!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ananya rests her hand lightly on the dry jute sack with a quiet smile, watching a lantern-lit raindrop drift upward to unfurl the golden scroll.",
+            "graphics_and_overlays": "Warm glowing ribbon: 'Unasked Help = Quiet Care'",
+            "audio_and_sfx": "Serene bamboo flute rising over soft rain.",
+            "on_screen_caption_en": "Farhan didn't wait to be asked—he simply acted out of care."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls beneath the rain-washed lantern glow. Each Tamil seer lights up in 4+3 rhythm with a glowing golden raindrop karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gliding golden raindrop highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "விழைதகையான் வேண்டி இருப்பர் கெழுதகையாற் / கேளாது நட்டார் செயின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle animated vignettes: a friend tucking a raincoat over a bike seat, saving a seat on a bus, and carrying in a wet crate—each greeted with warm gratitude rather than fussing.",
+            "graphics_and_overlays": "Clean icon flow: 'Friend Acts Unasked ➔ See the Affection ➔ Welcome It Gladly'",
+            "audio_and_sfx": "Warm strings and acoustic guitar + soft chime.",
+            "on_screen_caption_en": "Wise people gladly welcome helpful acts done unasked by close friends."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Ananya picks up her dry crate as Farhan waves from across the lane on his bicycle; the camera tilts back up to the gentle rain drumming on the tin awning to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #804 · Chapter 81: Familiarity' + tiny chalk wheel icon.",
+            "audio_and_sfx": "Cheerful distant bicycle bell + peaceful piano chord.",
+            "on_screen_caption_en": "When a friend helps unasked, the love behind it is the real gift. 🚲"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 804,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures a gentle South Indian rainy-evening scene—தகரக் கூரை (tin roof), சணல் சாக்கு (jute sack), சைக்கிள் கடை (cycle shop)—to express 'கெழுதகையாற் கேளாது நட்டார் செயின்' (friends acting unasked out of familiarity) naturally for Tamil children.",
+          "hook_0_to_3s": "சைக்கிள் கடையின் தகரக் கூரையில் மழை மென்மையாகத் தாளம் போட்டது; மாலை வானம் சாம்பல் நிறமாகியிருந்தது.",
+          "story": "ஒன்பது வயது அனன்யா புல்லாங்குழல் வகுப்பிலிருந்து வேகமாகத் திரும்பினாள். முற்றத்துப் படியில் வைத்திருந்த தன் மர ஓவியப் பெட்டி மழையில் நனைந்திருக்குமோ என்று அவளுக்குக் கவலை. அதை எடுக்க அவள் யாரிடமும் சொல்லவில்லை. ஆனால் திரும்பிப் பார்த்தபோது, பெட்டி நிழற்கூரையின் கீழ் ஒரு சணல் சாக்கால் மூடப்பட்டு உலர்வாக இருந்தது! அதன் ஓரத்தில் அவளுடைய நண்பன் ஃபர்ஹானின் அடையாளமான குட்டி சைக்கிள் சக்கரம் சாக்பீஸால் வரையப்பட்டிருந்தது. அனுமதி கேட்காமல் அன்பால் செய்த அந்த உதவியை எண்ணி அனன்யா மனதார நன்றி உணர்ந்தாள்.",
+          "kural_recitation": {
+            "tamil_text": "விழைதகையான் வேண்டி இருப்பர் கெழுதகையாற்\nகேளாது நட்டார் செயின்.",
+            "native_pronunciation_guide": "விழை-தகை-யான் · வேண்-டி · இருப்-பர் · கெழு-தகை-யாற் | கே-ளா-து · நட்-டார் · செ-யின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நெருங்கிய நண்பர்கள் உரிமை எடுத்துக்கொண்டு நம்மைக் கேளாமலேயே ஒரு காரியத்தைச் செய்தால், அந்த அன்பான உரிமையைப் போற்றி அறிவுடையவர்கள் அதனை விரும்பி ஏற்றுக்கொள்வார்கள் என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "நல்ல நண்பர் கேளாமலேயே செய்யும் உதவியில், அந்த அன்புதான் மிகப்பெரிய பரிசு.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தகரக் கூரையில் மழை பொழிய மாலை வானம் இருண்டது... 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வெளியே வைத்த ஓவியப் பெட்டி நனைந்திருக்குமோ என அனன்யா பதறினாள்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சாக்கால் மூடப்பட்டு உலர்வாக இருந்தது—ஃபர்ஹானின் சாக்பீஸ் சக்கரத்துடன்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கேட்காமலேயே அன்போடு உதவிய நண்பனை எண்ணி அவள் மகிழ்ந்தாள்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "விழைதகையான் வேண்டி இருப்பர் கெழுதகையாற் / கேளாது நட்டார் செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நண்பர் உரிமையால் கேளாது செய்தாலும் அறிவுடையோர் விரும்பி ஏற்பர்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "கேளாமலேயே நண்பர் செய்யும் உதவியில் அன்புதான் பெரிய பரிசு. 🚲"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 804,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a quiet monsoon slice-of-life moment at a neighborhood cycle courtyard to bring Thiruvalluvar's 'கேளாது நட்டார் செயின்' (when friends act without asking first) to life with understated warmth for ages 5–12.",
+          "hook_0_to_3s": "Rain drummed softly on the tin roof of the neighborhood cycle shop, and the afternoon sky had already turned slate-gray.",
+          "story": "Nine-year-old Ananya hurried back from flute practice, worrying that the wooden art-supply crate she had left on the courtyard steps would be soaked right through. She hadn't asked anyone to touch it. Yet when she turned the corner, the crate sat bone-dry under the awning, tucked snugly inside a folded jute sack—with her friend Farhan's signature chalk doodle, a tiny bicycle wheel, drawn on the corner. Farhan hadn't waited for permission; he had simply seen the clouds and acted out of care. Ananya patted the dry sack, grateful to have a friend who knew her well enough not to wait to be asked.",
+          "kural_recitation": {
+            "tamil_text": "விழைதகையான் வேண்டி இருப்பர் கெழுதகையாற்\nகேளாது நட்டார் செயின்.",
+            "native_pronunciation_guide": "VI-zhai-dha-kai-yaan VEN-di I-rup-par KE-zhu-dha-kai-yaar / KE-laa-dhu NAT-taar SE-yin"
+          },
+          "meaning": "When close friends rely on their bond and do something helpful without asking first, wise and warm-hearted people recognize the affection behind the act and gladly accept it.",
+          "closing_line": "When a true friend helps without being asked, the love behind the act is the real gift.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rain drummed softly on the tin roof as the sky turned gray... 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ananya worried her wooden art crate outside was soaked through!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "It sat bone-dry under a sack—marked with Farhan's tiny chalk wheel!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Farhan didn't wait to be asked—he simply acted out of care."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "விழைதகையான் வேண்டி இருப்பர் கெழுதகையாற் / கேளாது நட்டார் செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Wise people gladly welcome helpful acts done unasked by close friends."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "When a friend helps unasked, the love behind it is the real gift. 🚲"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 805,
+      "chapter_number": 81,
+      "chapter_name_tamil": "பழைமை",
+      "chapter_name_english": "Familiarity",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Mystery of the Chipped Clay Lamp",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "When a close friend accidentally does something that hurts you, understand that it came from simple ignorance or deep familiarity—never assume they meant to be unkind.",
+      "master_script": {
+        "hook_0_to_3s": "One chipped clay lamp nearly ended a twenty-year friendship in a quiet riverside potter's village.",
+        "story": "Master potter Velan had left his finest carved festival lamp drying in the courtyard before heading to the river. While he was gone, his childhood friend Murugan dropped by, spotted dark storm clouds rolling in, and hurried to carry the heavy drying tray indoors—accidentally bumping the lamp's rim against the wooden doorframe. When Velan returned and saw the chipped clay on the shelf, his chest tightened with hurt. Then he noticed the trail of wet muddy footprints leading from the rain-splashed yard straight to the dry shelf, and the whole puzzle clicked into place: Murugan hadn't acted out of unkindness, only a clumsy mix of haste and brotherly closeness.",
+        "kural_narration": {
+          "tamil_line1": "பேதைமை ஒன்றோ பெருங்கிழமை என்றுணர்க",
+          "tamil_line2": "நோதக்க நட்டார் செயின்.",
+          "pronunciation_syllables": "Pe-dhai-mai On-dro Pe-run-gi-zha-mai En-dru-nar-ka | No-dhak-ka Nat-taar Se-yin",
+          "iso_15919": "pētaimai oṉṟō peruṅkiḻamai eṉṟuṇarka / nōtakka naṭṭār ceyiṉ.",
+          "recitation_cadence_note": "Calm, wise, folktale-narrator cadence (~84 BPM). Give balanced weight to 'Pedhaimai ondro' (ignorance alone?) and 'perungizhamai' (great intimacy) before pausing gently on 'endrunarka', then resolve softly and clearly on 'nodhakka · nattaar · seyin'."
+        },
+        "kid_friendly_meaning": "Even the best friends sometimes make mistakes that sting. Thiruvalluvar advises us to pause and understand that when a true friend does something painful, it comes either from a simple, unknowing slip or from feeling so completely close to us—not from a lack of love.",
+        "memorable_closing_line": "Before you judge a friend's painful slip, look for the trust or honest mistake behind it."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich, handcrafted 2.5D South Indian folktale animation with warm terracotta clay textures, golden oil-lamp shadows, carved teak doorframes, and expressive clue-spotting camera pans.",
+          "color_palette": [
+            "#C85A32 (Potter's Terracotta Clay)",
+            "#2A3D45 (Storm-Cloud Indigo)",
+            "#F4C063 (Festival Deepam Gold)",
+            "#7A6B5D (Wet Courtyard Mud)",
+            "#F5EFE6 (Limestone Wall Cream)"
+          ],
+          "character_design": "Velan: kind-eyed village potter in a simple woven cotton vesti and towel over his shoulder, clay smudges on his forearms. Murugan: loyal childhood friend in an earthy ochre shawl, slightly hurried and earnest. Setting: traditional Tamil potter's workshop with spinning wheel, drying trays, and carved wooden doorway.",
+          "motion_graphics_and_icons": "Subtle magnifying-lens clue highlights tracing the muddy footprints from the wet courtyard to the dry shelf, a gentle split-scale showing 'Honest Slip / Deep Closeness', and a warm Olai Chuvadi scroll lit by a glowing clay lamp."
+        },
+        "audio_direction": {
+          "bgm": "Opens with intriguing low plucked veena and soft hand-drum pulse (88 BPM) for the mini-mystery; warms at 0:14 with lyrical bamboo flute and strings as Velan traces the footprints; shifts at 0:24 into classical Tamil veena and mridangam accompaniment; concludes at 0:43 with a serene, glowing folk cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Delicate clay 'clink-chip!' sound + distant rolling thunder"
+            },
+            {
+              "time": "0:07",
+              "cue": "Hurried footsteps + wooden tray bumping softly against a doorframe"
+            },
+            {
+              "time": "0:14",
+              "cue": "Gentle realization harp chime as muddy footprints catch the lantern light"
+            },
+            {
+              "time": "0:20",
+              "cue": "Warm clay-smoothing sound + soft breath of relief"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft flicker of a lit oil lamp + peaceful flute note"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic rounded storybook typeface with deep indigo-earth outline, warm cream fill, and '#F4C063' lamp-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Dramatic close-up on a finely carved terracotta festival lamp sitting on a wooden workshop shelf—with one fresh triangular chip missing from its rim.",
+            "graphics_and_overlays": "Soft glowing folktale title card: 'THE CHIPPED LAMP MYSTERY'",
+            "audio_and_sfx": "Delicate clay clink + intriguing plucked veena.",
+            "on_screen_caption_en": "One chipped clay lamp nearly ended a twenty-year friendship. 🪔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flashback silhouette: storm clouds roll over the courtyard while Murugan dashes in to rescue Velan's drying tray of lamps, accidentally clipping the doorframe. Back in the present, Velan holds the chipped lamp with a heavy, hurt expression.",
+            "graphics_and_overlays": "Subtle storm-cloud swirl fading into Velan's workshop.",
+            "audio_and_sfx": "Distant thunder + hurried footsteps + soft wood bump.",
+            "on_screen_caption_en": "Velan returned from the river to find his finest festival lamp chipped!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Velan's gaze drops to the floor: a trail of muddy footprints leads from the rain-soaked yard directly to the dry indoor shelf, ending right beside the rescued tray. His tense shoulders relax as he understands.",
+            "graphics_and_overlays": "Warm golden dotted line tracing the muddy footprints from rain to dry shelf.",
+            "audio_and_sfx": "Gentle realization chime + warm bamboo flute entering.",
+            "on_screen_caption_en": "Then he spotted muddy footprints from the wet yard to the dry shelf!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Velan gently smooths a dab of fresh wet clay onto the chipped rim, smiling quietly as warm lamp-light rises upward to unroll the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing ribbon: 'Clumsy Haste + Deep Trust, Never Unkindness'",
+            "audio_and_sfx": "Peaceful flute and soft strings swelling warmly.",
+            "on_screen_caption_en": "It wasn't unkindness—just haste and deep brotherly closeness."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls beside a softly glowing terracotta Deepam. Each Tamil seer lights up in 4+3 rhythm with a warm golden flame karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gliding lamp-flame highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "பேதைமை ஒன்றோ பெருங்கிழமை என்றுணர்க / நோதக்க நட்டார் செயின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated golden balance-scale gently holding two warm lanterns labeled 'Honest Mistake' and 'Deep Familiarity'—tilting away from a dark storm cloud labeled 'Unkindness'.",
+            "graphics_and_overlays": "Clean icon flow: 'A Friend's Painful Slip ➔ Honest Mistake OR Deep Closeness (Not Unkindness)'",
+            "audio_and_sfx": "Uplifting warm strings + soft bell resonance.",
+            "on_screen_caption_en": "A friend's painful slip comes from an honest mistake or deep closeness."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "At dusk, Velan and Murugan light the mended festival lamp together on the courtyard wall, its warm golden glow softly framing the clay lamp to loop cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #805 · Chapter 81: Familiarity' + warm lamp sparkle.",
+            "audio_and_sfx": "Peaceful folk flute finish + soft lamp glow chime.",
+            "on_screen_caption_en": "Look for the trust or honest mistake behind a friend's slip. 🪔✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 805,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the folktale vignette in a classic Tamil river-village potter's courtyard (குயவர் பட்டறை, திருவிழா அகல் விளக்கு) so children vividly feel how 'பேதைமை' (அறியாமை) and 'பெருங்கிழமை' (மிகுந்த உரிமை) explain a friend's unintended slip.",
+          "hook_0_to_3s": "விளிம்பு உடைந்த ஒரு மண் விளக்கு, ஆற்றங்கரைக் கிராமத்தில் இருபது வருட நட்பையே முறிக்கப் பார்த்தது.",
+          "story": "குயவர் வேலன் திருவிழாவுக்காகச் செதுக்கிய அழகிய மண் விளக்கை முற்றத்தில் காய வைத்துவிட்டு ஆற்றுக்குச் சென்றார். அப்போது அங்கு வந்த அவருடைய சிறுவயது நண்பன் முருகன், கருமேகங்கள் திரள்வதைப் பார்த்து விளக்குத் தட்டை அவசரமாக உள்ளே தூக்கி வைத்தார்; எதிர்பாராமல் வாசல் நிலைப்படியில் தட்டி விளக்கின் விளிம்பு சற்று உடைந்துவிட்டது. திரும்பி வந்த வேலனுக்கு அதைப் பார்த்ததும் மனம் வலித்தது. ஆனால் மழையில் நனைந்த முற்றத்திலிருந்து உலர்ந்த அலமாரி வரை பதிந்திருந்த ஈரக் காலடிகளைப் பார்த்ததும் உண்மை புரிந்தது—அது அன்பின்மையால் அல்ல, அவசரமும் ஆழமான உரிமையும் சேர்ந்து நிகழ்ந்த தவறு மட்டுமே!",
+          "kural_recitation": {
+            "tamil_text": "பேதைமை ஒன்றோ பெருங்கிழமை என்றுணர்க\nநோதக்க நட்டார் செயின்.",
+            "native_pronunciation_guide": "பே-தை-மை · ஒன்-றோ · பெருங்-கிழ-மை · என்-றுணர்-க | நோ-தக்-க · நட்-டார் · செ-யின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நெருங்கிய நண்பர்கள் நம் மனம் வருந்தும்படியான ஒரு செயலைச் செய்துவிட்டால், அதற்குக் காரணம் அறியாமை என்றோ அல்லது நம் மீது கொண்ட மிகுந்த உரிமை என்றோ உணர்ந்து கொள்ள வேண்டும்—அன்பில்லை என்று தவறாக எண்ணக் கூடாது என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நண்பரின் தவறைக் கண்டு கோபப்படுவதற்கு முன், அதன் பின்னிருக்கும் அறியாமையையோ உரிமையையோ பாருங்கள்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "உடைந்த ஒரு மண் விளக்கு இருபது வருட நட்பைச் சோதித்தது. 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆற்றிலிருந்து திரும்பிய வேலன் உடைந்த திருவிழா விளக்கைப் பார்த்தார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "முற்றத்திலிருந்து அலமாரி வரை பதிந்த ஈரக் காலடிகள் உண்மையைச் சொன்னன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அது அன்பின்மை அல்ல—அவசரமும் ஆழமான உரிமையும் மட்டுமே."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பேதைமை ஒன்றோ பெருங்கிழமை என்றுணர்க / நோதக்க நட்டார் செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நண்பரின் வருந்தத்தக்க செயல் அறியாமையாலோ பெருங்கிழமையாலோ நிகழ்ந்ததாகும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "நண்பரின் தவறின் பின்னிருக்கும் அறியாமையையும் உரிமையையும் பாருங்கள். 🪔✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 805,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a village potter mini-mystery about a chipped festival clay lamp to unpack Thiruvalluvar's nuanced pair 'பேதைமை' (ignorance/honest slip) and 'பெருங்கிழமை' (great intimacy) without lecturing, ideal for ages 5–12.",
+          "hook_0_to_3s": "One chipped clay lamp nearly ended a twenty-year friendship in a quiet riverside potter's village.",
+          "story": "Master potter Velan had left his finest carved festival lamp drying in the courtyard before heading to the river. While he was gone, his childhood friend Murugan dropped by, spotted dark storm clouds rolling in, and hurried to carry the heavy drying tray indoors—accidentally bumping the lamp's rim against the wooden doorframe. When Velan returned and saw the chipped clay on the shelf, his chest tightened with hurt. Then he noticed the trail of wet muddy footprints leading from the rain-splashed yard straight to the dry shelf, and the whole puzzle clicked into place: Murugan hadn't acted out of unkindness, only a clumsy mix of haste and brotherly closeness.",
+          "kural_recitation": {
+            "tamil_text": "பேதைமை ஒன்றோ பெருங்கிழமை என்றுணர்க\nநோதக்க நட்டார் செயின்.",
+            "native_pronunciation_guide": "PE-dhai-mai ON-dro PE-run-gi-zha-mai EN-dru-nar-ka / NO-dhak-ka NAT-taar SE-yin"
+          },
+          "meaning": "When close friends do something that hurts or upsets you, Thiruvalluvar reminds us to see it clearly: it comes either from a simple, unknowing mistake or from their deep sense of oneness with you—not from a lack of affection.",
+          "closing_line": "Before you judge a friend's painful slip, look for the trust or honest mistake behind it.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "One chipped clay lamp nearly ended a twenty-year friendship. 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Velan returned from the river to find his finest festival lamp chipped!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then he spotted muddy footprints from the wet yard to the dry shelf!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "It wasn't unkindness—just haste and deep brotherly closeness."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பேதைமை ஒன்றோ பெருங்கிழமை என்றுணர்க / நோதக்க நட்டார் செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A friend's painful slip comes from an honest mistake or deep closeness."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Look for the trust or honest mistake behind a friend's slip. 🪔✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 806,
+      "chapter_number": 81,
+      "chapter_name_tamil": "பழைமை",
+      "chapter_name_english": "Familiarity",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Banyan Tree and the Clumsy Elephant Calf",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Those who stand firm within the true bounds of friendship never abandon their long-standing friends, even when those friends accidentally bring them loss.",
+      "master_script": {
+        "hook_0_to_3s": "Crack! One clumsy scratch snapped the banyan's favorite mossy branch right in half.",
+        "story": "An old river-bank banyan tree had sheltered a little elephant calf named Kutti since he was barely knee-high. Years later, Kutti grew tall and heavy, and one hot afternoon he leaned against the trunk to scratch an itchy ear—snap! A whole shady branch tumbled to the grass. Noisy mynas chattered from above, telling the banyan to drop its roots and chase the careless elephant away. Kutti backed up with drooping ears, worried he had ruined everything. Instead of pulling back, the banyan swayed its remaining green boughs low over Kutti's head, shielding its old friend from the midday sun.",
+        "kural_narration": {
+          "tamil_line1": "எல்லைக்கண் நின்றார் துறவார் தொலைவிடத்தும்",
+          "tamil_line2": "தொல்லைக்கண் நின்றார் தொடர்பு.",
+          "pronunciation_syllables": "El-laik-kan Nin-draar Thu-ra-vaar Tho-lai-vi-dath-thum | Thol-laik-kan Nin-draar Tho-dar-pu",
+          "iso_15919": "ellaikkaṇ niṉṟār tuṟavār tolaiviṭattum / tollaikkaṇ niṉṟār toṭarpu.",
+          "recitation_cadence_note": "Steady, grounded tempo (~88 BPM). Emphasize the echoing pair 'எல்லைக்கண் நின்றார்' ('ellaikkan nindraar') and 'தொல்லைக்கண் நின்றார்' ('thollaikkan nindraar') with calm warmth, pausing cleanly after 'தொலைவிடத்தும்' ('tholaividaththum') before landing firmly on 'தொடர்பு' ('thodarpu')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that people who stay true to the real boundaries of friendship never give up on an old, longtime friend—even when that friend causes them loss or trouble. True loyalty lasts through bumps and mistakes.",
+        "memorable_closing_line": "Real friendship stands taller than any broken branch."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D storybook fable animation with sunlit dappled forest light, rich emerald foliage, soft dust motes, and expressive woodland silhouettes.",
+          "color_palette": [
+            "#2D6A4F (Ancient Banyan Emerald)",
+            "#74C69D (Sunlit Canopy Mint)",
+            "#D4A373 (Warm Bark Ochre)",
+            "#E9C46A (Afternoon Sunbeam Gold)",
+            "#5C677D (Gentle Elephant Slate)"
+          ],
+          "character_design": "Old Banyan Tree: towering braided trunk, hanging aerial roots that sway like gentle curtains, lush mossy canopy. Kutti the young elephant: rounded dusty-slate ears, tiny budding tusks, expressive dark eyes. Two chattering brown mynas perched on a twig.",
+          "motion_graphics_and_icons": "Crisp comic 'CRACK!' wood-grain puff when the branch falls, soft golden root-lines glowing beneath the soil to symbolize deep history, and a golden Olai Chuvadi scroll unfurling through falling green leaves."
+        },
+        "audio_direction": {
+          "bgm": "Begins with warm acoustic kalimba and gentle forest breeze ambience (92 BPM); pauses briefly on the branch snap at 0:07; swells into a tender cello and Tamil bamboo flute theme at 0:18; transitions to serene veena at 0:24 and concludes with an uplifting, grounded woodwind cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp wooden branch crack + fluttering leaf rustle"
+            },
+            {
+              "time": "0:06",
+              "cue": "Playful low elephant trumpet + heavy thud of branch hitting grass"
+            },
+            {
+              "time": "0:12",
+              "cue": "Scolding myna bird chatter + soft sorrowful elephant rumble"
+            },
+            {
+              "time": "0:18",
+              "cue": "Warm breeze swaying wide banyan leaves into cool shade"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle river shimmer + bright flute resolution"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep forest-bark outline, clean cream-white fill, and '#E9C46A' sunbeam-gold syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a thick mossy banyan branch snapping cleanly as a chubby young elephant's shoulder bumps against the trunk, sending bright green leaves spinning toward the lens.",
+            "graphics_and_overlays": "Bold wood-textured sound pop: 'CRACK!' with fluttering leaf trails.",
+            "audio_and_sfx": "Crisp branch snap + rustling canopy leaves.",
+            "on_screen_caption_en": "CRACK! One clumsy scratch snapped the banyan's favorite branch! 🌿"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick sunlit flashback shows tiny calf Kutti napping under the banyan's roots; cuts back to taller Kutti looking stunned beside the fallen branch as midday sun beats down.",
+            "graphics_and_overlays": "Warm timeline ribbon: 'Friends since Kutti was knee-high...'",
+            "audio_and_sfx": "Warm kalimba melody interrupted by a soft branch thud.",
+            "on_screen_caption_en": "The old banyan had sheltered Kutti since he was knee-high."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Two noisy mynas hop along a twig pointing beaks at Kutti to chase him off. Kutti curls his trunk and steps back with drooping ears, afraid their long friendship is over.",
+            "graphics_and_overlays": "Speech bubble icons from the mynas: 'Chase him away!' with tiny exclamation marks.",
+            "audio_and_sfx": "Chattering myna calls + quiet, worried elephant rumble.",
+            "on_screen_caption_en": "Noisy birds urged the tree to chase the careless elephant away!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A gentle breeze sweeps through the canopy; the banyan lowers its remaining wide leafy boughs to cast cool, dappled shade right over Kutti, who leans his forehead softly against the trunk.",
+            "graphics_and_overlays": "Golden glowing root-threads pulsing deep underground: 'Old Friendship Runs Deep!'",
+            "audio_and_sfx": "Warm bamboo flute and cello swell with swaying leaves.",
+            "on_screen_caption_en": "Instead, the banyan lowered its leaves to shade its old friend! 🌳🐘"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls beneath the banyan's shaded canopy as sunlight sparkles through the leaves. Each Tamil seer glows in 4+3 rhythm with a drifting banyan-leaf karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing leaf-pearl highlight + phonetic guide below.",
+            "audio_and_sfx": "Serene classical Tamil veena accompanying clear Kural recitation.",
+            "on_screen_caption_en": "எல்லைக்கண் நின்றார் துறவார் தொலைவிடத்தும் / தொல்லைக்கண் நின்றார் தொடர்பு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook montage: the banyan shading Kutti beside two children patching a torn kite together, linked by a steady golden thread that doesn't snap even when tugged.",
+            "graphics_and_overlays": "Clean icon flow: 'Long-Standing Bond ➔ Even Through Loss ➔ Never Let Go!'",
+            "audio_and_sfx": "Uplifting acoustic guitar and flute harmony.",
+            "on_screen_caption_en": "True friends never abandon an old bond, even when mistakes bring loss."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Wide golden-hour shot of the majestic banyan standing tall by the river with Kutti resting happily in its shade, while a fresh green sprout curls up from the snapped branch stub.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #806 · Chapter 81: Familiarity' + tiny green sprout animation.",
+            "audio_and_sfx": "Gentle river shimmer + bright wooden flute finale.",
+            "on_screen_caption_en": "Real friendship stands taller than any broken branch. 🌱"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 806,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆற்றங்கரை ஆலமரமும் குட்டி யானையும் கொண்ட அழகிய தமிழ் நாட்டுப்புறக் கதை வடிவில், நண்பரால் இழப்பு ஏற்பட்டாலும் பழைய நட்பைக் கைவிடாத பழைமைப் பண்பை எளிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "படார்! ஒரு அசட்டு உரசலில் ஆலமரத்தின் அழகான பச்சைக் கிளை இரண்டாக முறிந்து விழுந்தது.",
+          "story": "ஆற்றங்கரையில் இருந்த பெரிய ஆலமரம், குட்டி யானை சின்னதாக இருந்த காலத்திலிருந்தே அவனுக்கு நிழல் கொடுத்து வந்தது. ஆண்டுகள் ஓடி யானை வளர்ந்து கனமானதும், ஒரு வெயில் மதியத்தில் காது அரிப்பைத் தேய்க்க மரத்தில் சாய்ந்தான்—படார்! பெரிய கிளை ஒன்று புல்லில் முறிந்து விழுந்தது. மேலே இருந்த மைனாக்கள், 'இந்த யானையைத் துரத்திவிடு!' என்று சத்தமிட்டன. குட்டி யானை காதுகளைத் தொங்கப்போட்டுப் பின்வாங்கினான். ஆனால் ஆலமரமோ கோபப்படாமல், மீதமிருந்த தன் பச்சைக் கிளைகளைத் தாழ்த்தி பழைய நண்பனுக்குக் குளிர்ந்த நிழல் தந்தது.",
+          "kural_recitation": {
+            "tamil_text": "எல்லைக்கண் நின்றார் துறவார் தொலைவிடத்தும்\nதொல்லைக்கண் நின்றார் தொடர்பு.",
+            "native_pronunciation_guide": "எல்-லைக்-கண் · நின்-றார் · துற-வார் · தொலை-விடத்-தும் | தொல்-லைக்-கண் · நின்-றார் · தொடர்-பு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நட்பின் உண்மையான வரம்பில் உறுதியாக நிற்பவர்கள், நீண்ட காலமாகப் பழகிய நண்பரால் தமக்கு இழப்பு ஏற்பட்டாலும் அந்தப் பழைய நட்பை ஒருபோதும் கைவிட மாட்டார்கள் என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "உண்மையான நட்பு எந்த முறிந்த கிளையைவிடவும் உயர்ந்து நிற்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்! ஒரு உரசலில் ஆலமரத்தின் கிளை முறிந்து விழுந்தது! 🌿"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "சின்னக் குட்டியாக இருந்தபோதே ஆலமரம் அவனுக்கு நிழல் தந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மைனாக்கள் அந்த யானையைத் துரத்திவிடச் சொல்லிச் சத்தமிட்டன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஆலமரமோ கிளைகளைத் தாழ்த்தி பழைய நண்பனுக்கு நிழல் தந்தது! 🌳🐘"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எல்லைக்கண் நின்றார் துறவார் தொலைவிடத்தும் / தொல்லைக்கண் நின்றார் தொடர்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "இழப்பு வந்தாலும் நல்ல நண்பர்கள் பழைய நட்பைக் கைவிட மாட்டார்கள்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "உண்மையான நட்பு எந்த முறிந்த கிளையைவிடவும் உயர்ந்து நிற்கும். 🌱"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 806,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic South Asian woodland fable—an ancient banyan tree and a young elephant calf—to show children how steadfast loyalty endures even when a longtime friend causes accidental loss.",
+          "hook_0_to_3s": "Crack! One clumsy scratch snapped the banyan's favorite mossy branch right in half.",
+          "story": "An old river-bank banyan tree had sheltered a little elephant calf named Kutti since he was barely knee-high. Years later, Kutti grew tall and heavy, and one hot afternoon he leaned against the trunk to scratch an itchy ear—snap! A whole shady branch tumbled to the grass. Noisy mynas chattered from above, telling the banyan to chase the careless elephant away. Kutti backed up with drooping ears, worried he had ruined everything. Instead of pulling back, the banyan swayed its remaining green boughs low over Kutti's head, shielding its old friend from the midday sun.",
+          "kural_recitation": {
+            "tamil_text": "எல்லைக்கண் நின்றார் துறவார் தொலைவிடத்தும்\nதொல்லைக்கண் நின்றார் தொடர்பு.",
+            "native_pronunciation_guide": "EL-laik-kan NIN-draar THU-ra-vaar THO-lai-vi-dath-thum / THOL-laik-kan NIN-draar THO-dar-pu"
+          },
+          "meaning": "Thiruvalluvar teaches that people who stay true to the real boundaries of friendship never give up on an old, longtime friend—even when that friend causes them loss or trouble. True loyalty lasts through bumps and mistakes.",
+          "closing_line": "Real friendship stands taller than any broken branch.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CRACK! One clumsy scratch snapped the banyan's favorite branch! 🌿"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The old banyan had sheltered Kutti since he was knee-high."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Noisy birds urged the tree to chase the careless elephant away!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Instead, the banyan lowered its leaves to shade its old friend! 🌳🐘"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எல்லைக்கண் நின்றார் துறவார் தொலைவிடத்தும் / தொல்லைக்கண் நின்றார் தொடர்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "True friends never abandon an old bond, even when mistakes bring loss."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Real friendship stands taller than any broken branch. 🌱"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 807,
+      "chapter_number": 81,
+      "chapter_name_tamil": "பழைமை",
+      "chapter_name_english": "Familiarity",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Blue-Paint Volcano Disaster!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Friends whose bond has grown along a long path of genuine affection do not stop loving each other even when a clumsy mistake causes real damage.",
+      "master_script": {
+        "hook_0_to_3s": "Splat! Bright blue poster paint flew straight across the science-fair volcano.",
+        "story": "Ten-year-old Kavin had spent four whole evenings sculpting a papier-mâché volcano for the school exhibition. His best friend since kindergarten, Rishi, tripped over a backpack strap, bumped a wooden ruler, flipped an open paint jar, and drenched the whole brown mountain electric blue! Kavin stared at his soggy blue volcano, his cheeks burning. Rishi stood frozen with one bright blue stripe across his nose, holding up a tiny kitchen sponge. After three silent seconds, Kavin let out a snort, dipped his brush in white paint, and swished foamy waves around the base: 'Congrats, we just invented an underwater volcano!' Years of genuine affection meant even a messy wreck couldn't break their bond.",
+        "kural_narration": {
+          "tamil_line1": "அழிவந்த செய்யினும் அன்பறார் அன்பின்",
+          "tamil_line2": "வழிவந்த கேண்மை யவர்.",
+          "pronunciation_syllables": "A-zhi-van-dha Sey-yi-num An-pa-raar An-pin | Va-zhi-van-dha Ken-mai Ya-var",
+          "iso_15919": "aḻivanta ceyyiṉum aṉpaṟār aṉpiṉ / vaḻivanta kēṇmai yavar.",
+          "recitation_cadence_note": "Warm, buoyant tempo (~90 BPM). Articulate 'அழிவந்த செய்யினும்' ('azhivandha seyyinum') briskly, then soften into a tender, steady emphasis on 'அன்பறார் அன்பின்' ('anparaar anpin') and 'வழிவந்த கேண்மை யவர்' ('vazhivandha kenmai yavar')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says that when two people have walked together on a long road of true love and friendship, their affection does not snap—even if one friend accidentally causes big trouble or damage.",
+        "memorable_closing_line": "Deep affection turns even a blue-paint disaster into a shared laugh."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, tactile 2.5D animated comedy with painterly cardboard textures, glossy poster-paint splashes, energetic motion smears, and cozy bedroom desk lighting.",
+          "color_palette": [
+            "#0077B6 (Electric Poster-Paint Blue)",
+            "#E76F51 (Volcano Terracotta Clay)",
+            "#F4A261 (Warm Desk-Lamp Amber)",
+            "#2A9D8F (Kindergarten Backpack Teal)",
+            "#FAF3DD (Sketchbook Paper Cream)"
+          ],
+          "character_design": "Kavin (age 10): glasses slightly askew, rolled-up olive t-shirt, paint-smudged fingers. Rishi (age 10): messy curls, bright yellow sneakers with untied lace, one comedic streak of blue paint across the bridge of his nose. Cluttered craft table with papier-mâché volcano, brushes, and cardboard trifold.",
+          "motion_graphics_and_icons": "Snappy comic domino-chain arrows (strap ➔ ruler ➔ paint jar ➔ SPLAT!), bubbly ocean-wave brush strokes transforming the disaster, and a golden Olai Chuvadi scroll floating over shimmering blue-and-gold watercolor swirls."
+        },
+        "audio_direction": {
+          "bgm": "Starts with jaunty marimba and bouncy pizzicato strings (112 BPM) for the comic mishap; freezes into a comedic 2-second hush at 0:13; warms into cheerful acoustic guitar and flute at 0:18; transitions to classical Tamil veena at 0:24 and finishes with a lively clap-along melody at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Juicy wet paint 'SPLAT!' + cartoon wobble"
+            },
+            {
+              "time": "0:05",
+              "cue": "Fast domino sequence: sneaker trip + ruler twang + glass jar flip"
+            },
+            {
+              "time": "0:12",
+              "cue": "Tiny sponge squeak in awkward silence"
+            },
+            {
+              "time": "0:17",
+              "cue": "Snorting laugh + quick playful paintbrush swishes"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft metallic bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Double high-five clap + cheerful xylophone trill"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Chunky rounded comic-storybook font with deep navy outline, crisp white fill, and '#F4A261' amber-gold syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Slow-motion burst of bright electric-blue paint arching through the air and splashing dead-center onto a carefully sculpted brown papier-mâché volcano.",
+            "graphics_and_overlays": "Big comic splash lettering: 'SPLAT!' with flying blue droplets.",
+            "audio_and_sfx": "Juicy paint splat + bouncy marimba sting.",
+            "on_screen_caption_en": "SPLAT! Blue paint flew straight across the science-fair volcano! 🎨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rapid comic rewind shows Kavin proudly finishing his volcano after four evenings, then Rishi tripping on a backpack strap, catapulting a ruler into the open blue paint jar.",
+            "graphics_and_overlays": "Playful domino arrows: 'Strap ➔ Ruler ➔ Paint Jar ➔ OH NO!'",
+            "audio_and_sfx": "Zippy pizzicato run + trip, twang, and splash foley.",
+            "on_screen_caption_en": "One clumsy trip ruined four evenings of Kavin's hard work!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin's cheeks flush red as he stares at the soggy blue mountain. Rishi stands frozen with a blue stripe across his nose, sheepishly holding out a tiny yellow sponge.",
+            "graphics_and_overlays": "Awkward silence dots '...' floating between the two best friends.",
+            "audio_and_sfx": "Comedic pause + tiny sponge squeak.",
+            "on_screen_caption_en": "Rishi froze with blue paint on his nose and a tiny sponge in hand."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin snorts with laughter, dips a brush in white paint, and paints wavy sea-foam around the base while Rishi grins and adds a tiny paper submarine to their brand-new 'Underwater Volcano.'",
+            "graphics_and_overlays": "Hand-lettered science-fair banner flips from 'VOLCANO' to 'UNDERWATER VOLCANO!'",
+            "audio_and_sfx": "Shared laugh + brisk brush swishes + bright guitar chord.",
+            "on_screen_caption_en": "'Congrats—we just invented an underwater volcano!' 😂🌊"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls over soft watercolor swirls of ocean blue and warm gold. Each Tamil seer glows in 4+3 rhythm with a bouncing paintbrush-tip karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing golden pearl highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அழிவந்த செய்யினும் அன்பறார் அன்பின் / வழிவந்த கேண்மை யவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A warm photo-strip path shows Kavin and Rishi from kindergarten finger-painting to today's science fair—their glowing golden heart-path stays completely unbroken even over a painted muddle.",
+            "graphics_and_overlays": "Clean icon flow: 'Years of True Love ➔ Even Through Mishaps ➔ Affection Stays Strong!'",
+            "audio_and_sfx": "Warm acoustic guitar and flute harmony.",
+            "on_screen_caption_en": "Longtime friends rooted in real love don't lose affection over mistakes."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "At the school fair, Kavin and Rishi proudly stand beside their fizzing blue underwater volcano, trading a paint-smudged high-five as confetti bubbles rise.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #807 · Chapter 81: Familiarity' + bubbly sparkle.",
+            "audio_and_sfx": "Double high-five clap + cheerful xylophone finale.",
+            "on_screen_caption_en": "Deep affection turns even a blue-paint disaster into a shared laugh. 💙"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 807,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளி அறிவியல் கண்காட்சி எரிமலை மாதிரியில் நீல நிறப் பெயிண்ட் கொட்டும் நகைச்சுவைச் சம்பவத்தின் வழியே, அன்பின் வழியில் வளர்ந்த பழைய நட்பு கேடு வந்தாலும் அன்பை இழக்காது என்பதை குழந்தைகளுக்கு உணர்த்துகிறது.",
+          "hook_0_to_3s": "பளார்! பளிச்சென்ற நீல நிறப் பெயிண்ட் நேராக அறிவியல் கண்காட்சி எரிமலை மேல் கொட்டியது.",
+          "story": "பத்து வயது கவின் நான்கு மாலைப் பொழுதுகளாகக் கஷ்டப்பட்டுக் காகித எரிமலை ஒன்றைச் செய்திருந்தான். பாலர் பள்ளியிலிருந்து அவனின் உயிர் நண்பனான ரிஷி, புத்தகப் பையில் கால் தடுக்கி, அளவுகோலைத் தட்டி, திறந்திருந்த பெயிண்ட் டப்பாவை எரிமலை முழுக்கக் கொட்டிவிட்டான்! கவின் தன் நீல எரிமலையைப் பார்த்துக் கோபத்தில் நின்றான். மூக்கில் நீலக் கோடும் கையில் சின்ன ஸ்பாஞ்சுமாக ரிஷி அப்படியே உறைந்து நின்றான். மூன்று விநாடிகள் கழித்து கவின் சிரித்துவிட்டான்; வெள்ளைப் பெயிண்டால் அடியில் அலைகளை வரைந்து, 'சபாஷ், நாம் கடலுக்குள் இருக்கும் எரிமலையைக் கண்டுபிடித்துவிட்டோம்!' என்றான். ஆழமான அன்பால் வளர்ந்த நட்பை அந்தச் சேதம்கூட உடைக்க முடியவில்லை.",
+          "kural_recitation": {
+            "tamil_text": "அழிவந்த செய்யினும் அன்பறார் அன்பின்\nவழிவந்த கேண்மை யவர்.",
+            "native_pronunciation_guide": "அழி-வந்த · செய்-யி-னும் · அன்-ப-றார் · அன்-பின் | வழி-வந்த · கேண்-மை · யவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அன்பின் வழியே நீண்ட காலமாக நட்புக் கொண்டவர்கள், அந்த நண்பர் தமக்கு அழிவு தரும் செயலைச் செய்தாலும்கூட அவர்மேல் வைத்திருக்கும் அன்பை ஒருபோதும் குறைத்துக்கொள்ள மாட்டார்கள் என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "ஆழமான அன்பு ஒரு பெரிய குழப்பத்தையும்கூடச் சிரிப்பாக மாற்றிவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பளார்! நீலப் பெயிண்ட் நேராக எரிமலை மேல் கொட்டியது! 🎨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஒரு தடுமாற்றத்தில் கவினின் நான்கு நாள் உழைப்பு நனைந்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மூக்கில் நீலக் கோடும் சின்ன ஸ்பாஞ்சுமாக ரிஷி உறைந்து நின்றான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "'சபாஷ்—நாம் கடல் எரிமலையைக் கண்டுபிடித்துவிட்டோம்!' 😂🌊"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அழிவந்த செய்யினும் அன்பறார் அன்பின் / வழிவந்த கேண்மை யவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்பின் வழிவந்த நண்பர்கள் தவறு நடந்தாலும் அன்பை விடமாட்டார்கள்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "ஆழமான அன்பு பெரிய குழப்பத்தையும் சிரிப்பாக மாற்றிவிடும். 💙"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 807,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a lighthearted school science-fair slapstick mishap between childhood friends to show children how deep, long-grown affection survives accidental damage with humor and grace.",
+          "hook_0_to_3s": "Splat! Bright blue poster paint flew straight across the science-fair volcano.",
+          "story": "Ten-year-old Kavin had spent four whole evenings sculpting a papier-mâché volcano for the school exhibition. His best friend since kindergarten, Rishi, tripped over a backpack strap, bumped a wooden ruler, flipped an open paint jar, and drenched the whole brown mountain electric blue! Kavin stared at his soggy blue volcano, his cheeks burning. Rishi stood frozen with one bright blue stripe across his nose, holding up a tiny kitchen sponge. After three silent seconds, Kavin let out a snort, dipped his brush in white paint, and swished foamy waves around the base: 'Congrats, we just invented an underwater volcano!' Years of genuine affection meant even a messy wreck couldn't break their bond.",
+          "kural_recitation": {
+            "tamil_text": "அழிவந்த செய்யினும் அன்பறார் அன்பின்\nவழிவந்த கேண்மை யவர்.",
+            "native_pronunciation_guide": "UH-zhi-van-dha SEY-yi-num AN-pa-raar AN-pin / VUH-zhi-van-dha KEN-mai YUH-var"
+          },
+          "meaning": "Thiruvalluvar says that when two people have walked together on a long road of true love and friendship, their affection does not snap—even if one friend accidentally causes big trouble or damage.",
+          "closing_line": "Deep affection turns even a blue-paint disaster into a shared laugh.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SPLAT! Blue paint flew straight across the science-fair volcano! 🎨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One clumsy trip ruined four evenings of Kavin's hard work!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Rishi froze with blue paint on his nose and a tiny sponge in hand."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "'Congrats—we just invented an underwater volcano!' 😂🌊"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அழிவந்த செய்யினும் அன்பறார் அன்பின் / வழிவந்த கேண்மை யவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Longtime friends rooted in real love don't lose affection over mistakes."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Deep affection turns even a blue-paint disaster into a shared laugh. 💙"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 808,
+      "chapter_number": 81,
+      "chapter_name_tamil": "பழைமை",
+      "chapter_name_english": "Familiarity",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "No Rumors Allowed on Relay Day!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "For those who master true friendship by refusing to listen to gossip about their close friends, even a day when a friend slips up becomes a rewarding day to show loyalty and grace.",
+      "master_script": {
+        "hook_0_to_3s": "'Hey, did you hear Meera forgot to bring the relay baton again?'",
+        "story": "Before morning track practice, two teammates hurried over to eleven-year-old Ananya, eager to complain about her longtime friend Meera. Ananya raised a calm hand and stopped them mid-sentence: 'Save the rumors—I'll talk to Meera myself.' Two minutes later, Meera jogged onto the field out of breath, clutching a tightly rolled newspaper as an emergency baton and apologizing nonstop. Instead of scolding her, Ananya grinned, tossed Meera her spare chalk pouch, and called out, 'Good thing we've got a backup plan—let's run!' For Ananya, shutting out gossip and backing up a friend on an off day turned a stumble into a great morning.",
+        "kural_narration": {
+          "tamil_line1": "கேளிழுக்கம் கேளாக் கெழுதகைமை வல்லார்க்கு",
+          "tamil_line2": "நாளிழுக்கம் நட்டார் செயின்.",
+          "pronunciation_syllables": "Ke-li-zhuk-kam Ke-laak Ke-zhu-dha-kai-mai Val-laark-ku | Naa-li-zhuk-kam Nat-taar Se-yin",
+          "iso_15919": "kēḷiḻukkam kēḷāk keḻutakaimai vallārkku / nāḷiḻukkam naṭṭār ceyiṉ.",
+          "recitation_cadence_note": "Crisp, rhythmic tempo (~90 BPM). Bring out the rich Tamil alliteration in 'கேளிழுக்கம் · கேளாக் · கெழுதகைமை' ('kelizhukkam · kelaak · kezhudhakaimai'), pause neatly after 'வல்லார்க்கு' ('vallaarkku'), and give warm emphasis to 'நாளிழுக்கம் நட்டார் செயின்' ('naalizhukkam nattaar seyin')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar praises friends who refuse to listen when others gossip about their close friend's faults. For someone with that kind of steady loyalty, even the day a friend makes a mistake becomes a truly worthwhile day—because it lets real friendship shine.",
+        "memorable_closing_line": "Shutting out gossip makes your loyalty shine brightest on a friend's off day."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp, sunlit 2.5D animated sports-field storybook style with bright terracotta running-track lines, fresh morning sky blues, expressive peer banter, and lively motion lines.",
+          "color_palette": [
+            "#E63946 (Track-Lane Terracotta)",
+            "#457B9D (Morning Sky Cobalt)",
+            "#F1FAEE (Chalk-Line Crisp White)",
+            "#FFB703 (Relay Sunbeam Gold)",
+            "#1D3557 (Sneaker Navy)"
+          ],
+          "character_design": "Ananya (age 11): neat high ponytail, blue-and-gold track jersey, calm confident posture. Meera (age 11): braids flying, red wristbands, clutching a taped-up rolled newspaper baton with a sheepish grin. Two whispering teammates near the bleachers.",
+          "motion_graphics_and_icons": "Whisper-cloud gossip bubbles gently popped by Ananya's raised stop-hand, energetic chalk-dust sprint lines, and a golden Olai Chuvadi scroll unfurling above the sunlit oval track."
+        },
+        "audio_direction": {
+          "bgm": "Opens with light sneaker-tapping percussion and upbeat acoustic bass (108 BPM); adds bright whistle-synth accents during the peer banter; opens into an inspiring guitar and hand-clap groove at 0:18; softens to classical Tamil veena at 0:24 and finishes with a triumphant track-day melody at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft whispering buzz + crisp school-track whistle chirp"
+            },
+            {
+              "time": "0:08",
+              "cue": "Clean bubble-pop sound as gossip clouds vanish"
+            },
+            {
+              "time": "0:13",
+              "cue": "Fast jogging footsteps on gravel + paper baton crinkle"
+            },
+            {
+              "time": "0:19",
+              "cue": "Chalk pouch toss + crisp baton handoff tap"
+            },
+            {
+              "time": "0:24",
+              "cue": "Bright brass chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Syncopated sprint whoosh + cheerful chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean bold athletic-storybook font with deep navy outline, crisp white fill, and '#FFB703' gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Two teammates lean close to Ananya beside the sunlit running track, cupping hands around their mouths as smoky whisper-bubbles drift toward her ear.",
+            "graphics_and_overlays": "Floating speech-bubble quote: 'Did you hear Meera forgot the baton AGAIN?'",
+            "audio_and_sfx": "Whispering buzz + light sneaker-beat intro.",
+            "on_screen_caption_en": "'Hey, did you hear Meera forgot the relay baton again?' 🏃‍♀️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ananya raises one calm hand like a polite shield—pop! The smoky gossip bubbles burst into harmless sparkles as she replies firmly that she'll talk to Meera herself.",
+            "graphics_and_overlays": "Clean badge pop: 'NO RUMORS! Talk directly to your friend.'",
+            "audio_and_sfx": "Clean bubble-pop SFX + steady bassline.",
+            "on_screen_caption_en": "Ananya stopped them: 'Save the rumors—I'll talk to Meera myself.'"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Meera jogs onto the field puffing hard, holding up a neatly rolled newspaper taped at the ends as a makeshift baton, looking worried she let Ananya down.",
+            "graphics_and_overlays": "Playful arrow pointing to the newspaper: 'Emergency Backup Baton!'",
+            "audio_and_sfx": "Jogging footsteps + crinkling paper baton.",
+            "on_screen_caption_en": "Meera rushed in with a rolled newspaper, apologizing nonstop."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ananya grins without a single scolding word, tosses Meera her spare chalk pouch, and lines up at the starting lane beside her as both friends laugh and tap fists.",
+            "graphics_and_overlays": "Sunlit ribbon banner: 'A Bumpy Day Turned Bright!'",
+            "audio_and_sfx": "Chalk pouch catch + upbeat acoustic guitar groove.",
+            "on_screen_caption_en": "Ananya didn't scold—she grinned: 'Great backup plan! Let's run!' ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls across the bright morning sky above the track lanes. Each Tamil seer glows in 4+3 rhythm with a gliding golden baton-sparkle karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden sparkle highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கேளிழுக்கம் கேளாக் கெழுதகைமை வல்லார்க்கு / நாளிழுக்கம் நட்டார் செயின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Ananya and Meera pass the newspaper baton smoothly down the track while a glowing golden calendar tile flips to mark the day with a bright star.",
+            "graphics_and_overlays": "Clean icon flow: 'Refuse Gossip ➔ Forgive a Friend's Slip ➔ A Day Worth Celebrating!'",
+            "audio_and_sfx": "Inspiring acoustic guitar and rhythmic claps.",
+            "on_screen_caption_en": "Refusing gossip turns even a friend's mistake into a rewarding day."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Ananya and Meera sprint past the finish tape side by side in bright morning sunlight, cheering together as the newspaper baton gleams like gold.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #808 · Chapter 81: Familiarity' + golden star.",
+            "audio_and_sfx": "Sprint whoosh + uplifting acoustic finale.",
+            "on_screen_caption_en": "Shutting out gossip makes your loyalty shine brightest on a friend's off day. 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 808,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளி ஓட்டப்பந்தயப் பயிற்சியில் நடக்கும் தோழிகளின் உரையாடல் மூலம், நண்பரைப் பற்றிய புறங்கூறலைக் கேட்காமல் அவர் தவறு செய்யும் நாளையும் நட்பின் சிறப்பைக் காட்டும் பயனுள்ள நாளாக மாற்றும் பெருந்தன்மையை விளக்குகிறது.",
+          "hook_0_to_3s": "'ஏய், மீரா மறுபடியும் ரிலே குச்சியை மறந்துட்டு வந்துட்டாளாமே, கேள்விப்பட்டியா?'",
+          "story": "காலை ஓட்டப்பந்தயப் பயிற்சிக்கு முன், இரண்டு தோழிகள் பதினொரு வயது அனன்யாவிடம் ஓடி வந்து அவளின் நெருங்கிய தோழி மீராவைப் பற்றிக் குறை சொல்லத் தொடங்கினர். அனன்யா அமைதியாகக் கையை உயர்த்தி, 'புறணி வேண்டாம்—நான் மீராவிடமே பேசிக்கொள்கிறேன்' என்று நிறுத்திவிட்டாள். இரண்டு நிமிடங்களில் மூச்சிரைக்க ஓடி வந்த மீரா, அவசரக் குச்சியாகச் சுருட்டிய செய்தித்தாளைப் பிடித்தபடி மன்னிப்புக் கேட்டாள். அனன்யா திட்டாமல் சிரித்தபடி தன் சாக் பையைத் தூக்கிப் போட்டு, 'நல்லவேளை மாற்றுத் திட்டம் இருக்கு—ஓடலாம் வா!' என்றாள். புறங்கூறலைத் தவிர்த்துத் தோழியைத் தாங்கியதால் அந்தக் காலை மிக இனிமையான நாளானது.",
+          "kural_recitation": {
+            "tamil_text": "கேளிழுக்கம் கேளாக் கெழுதகைமை வல்லார்க்கு\nநாளிழுக்கம் நட்டார் செயின்.",
+            "native_pronunciation_guide": "கேளி-ழுக்-கம் · கே-ளாக் · கெழு-தகை-மை · வல்-லார்க்-கு | நாளி-ழுக்-கம் · நட்-டார் · செயின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நெருங்கிய நண்பர் செய்த தவறைப் பிறர் வந்து சொன்னாலும் அதைக் காதில் வாங்காத உயர்ந்த நட்புரிமை கொண்டவர்களுக்கு, அந்த நண்பர் பிழை செய்யும் நாளும்கூடத் தம் அன்பைக் காட்டும் பயனுள்ள நன்னாளாகவே அமையும் என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "புறங்கூறலைத் தடுக்கும்போதுதான் தோழியின் தடுமாற்ற நாளிலும் உங்கள் நட்பு ஒளிரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'மீரா மறுபடியும் ரிலே குச்சியை மறந்துட்டாளாமே?' 🏃‍♀️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அனன்யா தடுத்தாள்: 'புறணி வேண்டாம்—நானே மீராவிடம் பேசுகிறேன்.'"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சுருட்டிய செய்தித்தாளுடன் மீரா ஓடி வந்து மன்னிப்புக் கேட்டாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அனன்யா சிரித்தாள்: 'நல்ல மாற்றுத் திட்டம்—ஓடலாம் வா!' ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கேளிழுக்கம் கேளாக் கெழுதகைமை வல்லார்க்கு / நாளிழுக்கம் நட்டார் செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "புறணி கேளாத நட்புக்கு நண்பர் பிழை செய்யும் நாளும் நன்னாளாகும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "புறங்கூறலைத் தடுத்தால் தடுமாற்ற நாளிலும் நட்பு ஒளிரும். 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 808,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's subtle insight—that refusing to entertain fault-finding against a close friend turns even the friend's off day into a meaningful day of grace—into relatable school-track peer banter.",
+          "hook_0_to_3s": "'Hey, did you hear Meera forgot to bring the relay baton again?'",
+          "story": "Before morning track practice, two teammates hurried over to eleven-year-old Ananya, eager to complain about her longtime friend Meera. Ananya raised a calm hand and stopped them mid-sentence: 'Save the rumors—I'll talk to Meera myself.' Two minutes later, Meera jogged onto the field out of breath, clutching a tightly rolled newspaper as an emergency baton and apologizing nonstop. Instead of scolding her, Ananya grinned, tossed Meera her spare chalk pouch, and called out, 'Good thing we've got a backup plan—let's run!' For Ananya, shutting out gossip and backing up a friend on an off day turned a stumble into a great morning.",
+          "kural_recitation": {
+            "tamil_text": "கேளிழுக்கம் கேளாக் கெழுதகைமை வல்லார்க்கு\nநாளிழுக்கம் நட்டார் செயின்.",
+            "native_pronunciation_guide": "KE-li-zhuk-kam KE-laak KE-zhu-dha-kai-mai VAL-laark-ku / NAA-li-zhuk-kam NAT-taar SE-yin"
+          },
+          "meaning": "Thiruvalluvar praises friends who refuse to listen when others gossip about their close friend's faults. For someone with that kind of steady loyalty, even the day a friend makes a mistake becomes a truly worthwhile day—because it lets real friendship shine.",
+          "closing_line": "Shutting out gossip makes your loyalty shine brightest on a friend's off day.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'Hey, did you hear Meera forgot the relay baton again?' 🏃‍♀️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ananya stopped them: 'Save the rumors—I'll talk to Meera myself.'"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Meera rushed in with a rolled newspaper, apologizing nonstop."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Ananya didn't scold—she grinned: 'Great backup plan! Let's run!' ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கேளிழுக்கம் கேளாக் கெழுதகைமை வல்லார்க்கு / நாளிழுக்கம் நட்டார் செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Refusing gossip turns even a friend's mistake into a rewarding day."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Shutting out gossip makes your loyalty shine brightest on a friend's off day. 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 809,
+      "chapter_number": 81,
+      "chapter_name_tamil": "பழைமை",
+      "chapter_name_english": "Familiarity",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Two Cups of Ginger Tea at the Tailor's Shop",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "The whole world admires and longs for the friendship of someone who never forsakes an unbroken, long-standing bond.",
+      "master_script": {
+        "hook_0_to_3s": "Every Saturday morning, the bicycle bell rings twice outside the little tailor's shop.",
+        "story": "On a sunny corner lane, tailor Velan has stitched shirts for thirty years, and his childhood friend Sundar still pedals over every weekend to help sort bright buttons by color. Lately, Sundar's hands tremble a little, so brass buttons sometimes tumble right into the wooden-button jar. Velan never sighs, never hurries him, and never tells him to stay home. He simply pours two steaming cups of ginger tea and sits beside Sundar to sort the shiny buttons together while trading old stories. From the bus stop across the street, schoolkids and shopkeepers watch quietly—wishing they had a friend half as faithful as Velan.",
+        "kural_narration": {
+          "tamil_line1": "கெடாஅ வழிவந்த கேண்மையார் கேண்மை",
+          "tamil_line2": "விடாஅர் விழையும் உலகு.",
+          "pronunciation_syllables": "Ke-daa-a Va-zhi-van-dha Ken-mai-yaar Ken-mai | Vi-daa-ar Vi-zhai-yum U-la-ku",
+          "iso_15919": "keṭāa vaḻivanta kēṇmaiyār kēṇmai / viṭāar viḻaiyum ulaku.",
+          "recitation_cadence_note": "Gentle, lyrical tempo (~86 BPM). Honor the elongated classical vowels (uyiralabedai) in 'கெடாஅ' ('ke-daa-a') and 'விடாஅர்' ('vi-daa-ar') with a smooth, unhurried breath, pausing softly after 'கேண்மை' ('kenmai') before resting warmly on 'விழையும் உலகு' ('vizhaiyum ulaku')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar observes that when someone holds fast to an unbroken, lifelong friendship and refuses to let it go, everyone around them notices—and the whole world wants to be friends with a person that loyal!",
+        "memorable_closing_line": "Stay faithful to an old friend, and the whole world will want to walk beside you."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Cozy, sunlit 2.5D slice-of-life storybook illustration with warm wooden workshop textures, colorful glass button jars, drifting morning steam, and gentle neighborhood depth.",
+          "color_palette": [
+            "#BC6C25 (Tailor Teakwood Warm)",
+            "#DDA15E (Ginger-Tea Honey Gold)",
+            "#3A86FF (Cobalt Button Blue)",
+            "#D62828 (Spool Thread Crimson)",
+            "#FEFAE0 (Morning Cotton Cream)"
+          ],
+          "character_design": "Tailor Velan: silver-streaked mustache, measuring tape draped around his shoulders, round spectacles, calm unhurried hands. Sundar: striped cotton shirt, vintage black bicycle outside the doorway, slightly trembling fingers sorting shiny buttons. Neighborhood schoolkids with backpacks and a fruit-seller watching warmly from the bus stop across the lane.",
+          "motion_graphics_and_icons": "Soft brass bicycle-bell sound rings, glowing multicolored button-sparkle trails, rising tea-steam curls forming a quiet heart, and a golden Olai Chuvadi scroll unfurling over spools of rainbow thread."
+        },
+        "audio_direction": {
+          "bgm": "Begins with soft acoustic guitar fingerpicking and a gentle vintage sewing-machine hum (86 BPM); adds warm flute and santoor harmonics at 0:18; transitions to classical Tamil veena at 0:24 and resolves with a tender, radiant neighborhood theme at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Two crisp vintage bicycle bell rings ('tring-tring!') + morning street birds"
+            },
+            {
+              "time": "0:08",
+              "cue": "Soft clink of brass and wooden buttons tumbling into glass jars"
+            },
+            {
+              "time": "0:15",
+              "cue": "Warm ginger tea pouring into steel tumblers"
+            },
+            {
+              "time": "0:24",
+              "cue": "Delicate tanpura shimmer + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle bicycle bell chime + warm acoustic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded classic storybook font with warm espresso-brown outline, cream-white fill, and '#DDA15E' honey-gold syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Morning sunlight slants across a cozy corner tailor shop as an old black bicycle rolls to a stop outside and its chrome bell rings twice—'tring-tring!'",
+            "graphics_and_overlays": "Delicate golden sound-rings rippling from the bicycle bell: 'Saturday Morning Ritual'",
+            "audio_and_sfx": "Two crisp bicycle bell rings + gentle acoustic guitar.",
+            "on_screen_caption_en": "Every Saturday morning, the bicycle bell rings twice outside the tailor's shop. 🚲"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Inside the cozy shop lined with bright cloth bolts, Sundar sits beside tailor Velan sorting shiny buttons; his trembling hand accidentally drops brass buttons into the wooden-button jar.",
+            "graphics_and_overlays": "Close-up highlight on mixed brass and wooden buttons clinking together.",
+            "audio_and_sfx": "Soft sewing-machine hum + clinking buttons in glass jars.",
+            "on_screen_caption_en": "Velan's old friend Sundar sometimes mixed up the button jars."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Instead of sighing or rushing, Velan sets down his scissors, pours two steaming cups of ginger tea, and slides a saucer of buttons between them so they can sort together calmly.",
+            "graphics_and_overlays": "Curving steam wisps rising from two warm tumblers: 'Patience · Respect · Care'",
+            "audio_and_sfx": "Soothing tea-pour sound + warm bamboo flute entry.",
+            "on_screen_caption_en": "Velan never sighed—he poured two cups of ginger tea and sorted with him. ☕"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Camera pulls gently back across the sunny lane to the bus stop, where schoolkids and a neighborhood baker watch the two old friends laughing over buttons with quiet admiration.",
+            "graphics_and_overlays": "Soft golden warmth radiating from the shop window across the street.",
+            "audio_and_sfx": "Gentle santoor melody over soft morning neighborhood ambience.",
+            "on_screen_caption_en": "Everyone across the lane quietly admired Velan's steady faithfulness."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls over colorful spools of silk thread and gleaming buttons. Each Tamil seer glows in 4+3 rhythm with a warm golden thread-needle karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing golden highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft tanpura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கெடாஅ வழிவந்த கேண்மையார் கேண்மை / விடாஅர் விழையும் உலகு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A golden thread from Velan's shop weaves gracefully through the whole neighborhood—linking schoolkids, neighbors, and travelers who all wave warmly toward the loyal tailor.",
+            "graphics_and_overlays": "Clean icon flow: 'Unbroken Old Friendship ➔ Never Forsaken ➔ Admired by the Whole World!'",
+            "audio_and_sfx": "Radiant acoustic strings and flute harmony.",
+            "on_screen_caption_en": "The whole world admires and desires a friend who stays loyal forever."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Velan and Sundar clink their tea tumblers beside neatly sorted button jars as golden morning light fills the shop window.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #809 · Chapter 81: Familiarity' + warm golden glow.",
+            "audio_and_sfx": "Soft tumbler clink + gentle acoustic finale.",
+            "on_screen_caption_en": "Stay faithful to an old friend, and the whole world will want to walk beside you. 💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 809,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "சிறிய தையற்கடையில் பழைய நண்பரோடு இஞ்சித் தேநீர் அருந்தியபடி பொத்தான்களைப் பிரிக்கும் எளிய அன்றாடக் காட்சியின் மூலம், தொன்றுதொட்டு வந்த நட்பை விடாதவரை உலகமே விரும்பிப் போற்றும் என்ற வள்ளுவர் கருத்தை நெகிழ்வாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "ஒவ்வொரு சனிக்கிழமை காலையும் அந்தச் சிறிய தையற்கடை வாசலில் சைக்கிள் மணி இரண்டு முறை ஒலிக்கும்.",
+          "story": "தெரு முனையில் முப்பது ஆண்டுகளாகத் தையற்கடை நடத்தும் வேலனிடம், அவருடைய சிறுவயது நண்பர் சுந்தர் இன்றும் வார இறுதியில் வந்து வண்ணப் பொத்தான்களைப் பிரித்துத் தருவார். சமீபத்தில் சுந்தரின் கைகள் சற்று நடுங்குவதால், பித்தளைப் பொத்தான்கள் சில நேரங்களில் மரப் பொத்தான் பாட்டிலில் கலந்துவிடும். வேலன் ஒருநாளும் சலித்துக்கொண்டதில்லை; சுடச்சுட இரண்டு குவளை இஞ்சித் தேநீர் ஊற்றி, பழைய கதைகள் பேசியபடியே நண்பரோடு சேர்ந்து பொத்தான்களைப் பிரிப்பார். எதிரே பேருந்து நிறுத்தத்தில் நிற்கும் பள்ளிப் பிள்ளைகளும் கடைக்காரர்களும் வேலனின் மாறாத நட்பை அமைதியாக வியந்து பார்ப்பார்கள்.",
+          "kural_recitation": {
+            "tamil_text": "கெடாஅ வழிவந்த கேண்மையார் கேண்மை\nவிடாஅர் விழையும் உலகு.",
+            "native_pronunciation_guide": "கெடா-அ · வழி-வந்த · கேண்-மை-யார் · கேண்-மை | விடா-அர் · விழை-யும் · உலகு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உரிமை கெடாமல் தொன்றுதொட்டு வந்த பழைய நட்புறவை ஒருபோதும் கைவிடாமல் போற்றுபவரை, இந்த உலகமே மிகவும் விரும்பிப் பாராட்டும் என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "பழைய நண்பருக்கு உண்மையாக இருங்கள்—உலகமே உங்களோடு நட்பு கொள்ள விரும்பும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒவ்வொரு சனிக்கிழமையும் தையற்கடை வாசலில் சைக்கிள் மணி ஒலிக்கும். 🚲"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பழைய நண்பர் சுந்தர் சில நேரம் பொத்தான் பாட்டில்களைக் கலந்துவிடுவார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வேலன் சலிக்காமல் இஞ்சித் தேநீர் ஊற்றி அவரோடு சேர்ந்து பிரிப்பார். ☕"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எதிரே நிற்கும் அனைவரும் வேலனின் மாறாத நட்பை வியந்து பார்ப்பார்கள்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கெடாஅ வழிவந்த கேண்மையார் கேண்மை / விடாஅர் விழையும் உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பழைய நட்பைக் கைவிடாதவரை இந்த உலகமே விரும்பிப் போற்றும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பழைய நண்பருக்கு உண்மையாக இருங்கள்—உலகமே உங்களைப் போற்றும். 💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 809,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures a quiet, everyday neighborhood moment—a tailor patiently sorting buttons over ginger tea with his elderly childhood friend—to illustrate why the whole world cherishes people who keep old friendships unbroken.",
+          "hook_0_to_3s": "Every Saturday morning, the bicycle bell rings twice outside the little tailor's shop.",
+          "story": "On a sunny corner lane, tailor Velan has stitched shirts for thirty years, and his childhood friend Sundar still pedals over every weekend to help sort bright buttons by color. Lately, Sundar's hands tremble a little, so brass buttons sometimes tumble right into the wooden-button jar. Velan never sighs, never hurries him, and never tells him to stay home. He simply pours two steaming cups of ginger tea and sits beside Sundar to sort the shiny buttons together while trading old stories. From the bus stop across the street, schoolkids and shopkeepers watch quietly—wishing they had a friend half as faithful as Velan.",
+          "kural_recitation": {
+            "tamil_text": "கெடாஅ வழிவந்த கேண்மையார் கேண்மை\nவிடாஅர் விழையும் உலகு.",
+            "native_pronunciation_guide": "Ke-DAA-a Va-zhi-van-dha KEN-mai-yaar KEN-mai / Vi-DAA-ar Vi-zhai-yum OO-la-gu"
+          },
+          "meaning": "Thiruvalluvar observes that when someone holds fast to an unbroken, lifelong friendship and refuses to let it go, everyone around them notices—and the whole world wants to be friends with a person that loyal!",
+          "closing_line": "Stay faithful to an old friend, and the whole world will want to walk beside you.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Every Saturday morning, the bicycle bell rings twice outside the tailor's shop. 🚲"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Velan's old friend Sundar sometimes mixed up the button jars."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Velan never sighed—he poured two cups of ginger tea and sorted with him. ☕"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Everyone across the lane quietly admired Velan's steady faithfulness."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கெடாஅ வழிவந்த கேண்மையார் கேண்மை / விடாஅர் விழையும் உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "The whole world admires and desires a friend who stays loyal forever."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Stay faithful to an old friend, and the whole world will want to walk beside you. 💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 810,
+      "chapter_number": 81,
+      "chapter_name_tamil": "பழைமை",
+      "chapter_name_english": "Familiarity",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Rival Potter Who Clapped the Loudest",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Those who never depart from their kind, gracious nature toward their old friends earn the admiration and affection of even their rivals.",
+      "master_script": {
+        "hook_0_to_3s": "What makes a fierce rival drop his grudge and clap the loudest?",
+        "story": "In an old temple town, two rival master potters—Marudhan and Cholan—competed every harvest festival for the village's golden ribbon. On festival morning, Marudhan's childhood friend, a young cart-driver, bumped a wooden crate and cracked three of Marudhan's finest painted lamps. The crowd hushed, expecting Marudhan to shout and send him away. Instead, Marudhan checked that his friend's hands weren't scratched, poured him a cool tumbler of buttermilk, and arranged the remaining lamps with calm grace. Watching from the opposite stall, rival potter Cholan stepped right across the lane and shook Marudhan's hand—anyone who treats an old friend with such steady kindness wins over even a rival's heart.",
+        "kural_narration": {
+          "tamil_line1": "விழையார் விழையப் படுப பழையார்கண்",
+          "tamil_line2": "பண்பின் தலைப்பிரியா தார்.",
+          "pronunciation_syllables": "Vi-zhai-yaar Vi-zhai-yap Pa-du-pa Pa-zhai-yaar-kan | Pan-pin Tha-laip-pi-ri-yaa Thaar",
+          "iso_15919": "viḻaiyār viḻaiyap paṭupa paḻaiyārkaṇ / paṇpiṉ talaippiriyā tār.",
+          "recitation_cadence_note": "Dignified, resonant folktale tempo (~88 BPM). Highlight the poetic contrast in 'விழையார் விழையப் படுப' ('vizhaiyaar vizhaiyap padupa' — desired even by those who dislike them), pause cleanly after 'பழையார்கண்' ('pazhaiyaarkan'), and land warmly on 'பண்பின் தலைப்பிரியா தார்' ('panpin thalaippiriyaa thaar')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar concludes Chapter 81 with a wonderful promise: when you never lose your kindness and good character toward your old friends—even when they make a mistake—even people who once opposed or rivaled you will come to admire and love you.",
+        "memorable_closing_line": "Unwavering kindness to old friends can turn even a rival into an admirer."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich, luminous 2.5D South Indian folktale illustration with warm terracotta pottery, festive marigold garlands, carved temple-street archways, and painterly golden-hour light.",
+          "color_palette": [
+            "#C85A32 (Kiln-Fired Terracotta)",
+            "#F4A261 (Festival Marigold Gold)",
+            "#264653 (Temple-Lane Indigo)",
+            "#E9D8A6 (Cool Buttermilk Ivory)",
+            "#9B2226 (Festival Ribbon Crimson)"
+          ],
+          "character_design": "Potter Marudhan: crisp white veshti with thin gold border, clay-dusted forearms, calm poised expression. Childhood friend (cart-driver): rolled-up cotton sleeves, worried expression beside a wooden handcart. Rival potter Cholan: proud mustard angavastram, furrowed brows that soften into genuine respect across the lane.",
+          "motion_graphics_and_icons": "Festive hanging mango-leaf torans, subtle cracked-lamp dust puff, warm golden respect-bridge glowing across the market lane between rival stalls, and a golden Olai Chuvadi scroll framed by glowing clay lamps."
+        },
+        "audio_direction": {
+          "bgm": "Opens with traditional Tamil nadaswaram-lite and gentle mridangam festival pulse (96 BPM); hushes into tense silence when the clay lamps crack at 0:09; swells into a noble, heartwarming flute and strings theme at 0:18; transitions to serene veena at 0:24 and closes with a celebratory village-festival harmony at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Festive village bells + wooden cart wheels rolling on stone"
+            },
+            {
+              "time": "0:08",
+              "cue": "Sharp clay-pottery clink and crack + hushed crowd murmur"
+            },
+            {
+              "time": "0:14",
+              "cue": "Cool buttermilk pouring into a clay cup + calm sigh of relief"
+            },
+            {
+              "time": "0:19",
+              "cue": "Steady footsteps across stone lane + firm handshake + warm applause"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful festival hand-claps + bright flute flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Elegant bold folktale-storybook font with deep indigo-terracotta outline, warm ivory fill, and '#F4A261' marigold-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "In a colorful festival lane draped with marigold garlands, rival potter Cholan stands with crossed arms glaring across the street—then suddenly uncrosses his arms and begins clapping warmly.",
+            "graphics_and_overlays": "Bold folktale title flash: 'WHY DID A FIERCE RIVAL CLAP?'",
+            "audio_and_sfx": "Festive village bells + curious percussive beat.",
+            "on_screen_caption_en": "What makes a fierce rival drop his grudge and clap the loudest? 👏"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "At the harvest pottery fair, Marudhan's childhood friend accidentally bumps a wooden crate with his handcart—three intricately painted clay lamps tumble and crack on the stones as villagers hush.",
+            "graphics_and_overlays": "Festival banner overhead: 'Golden Ribbon Pottery Contest'",
+            "audio_and_sfx": "Cart bump + sharp clay crack + hushed crowd murmur.",
+            "on_screen_caption_en": "On contest morning, Marudhan's old friend cracked his finest lamps!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Instead of shouting, Marudhan gently checks his friend's hands for scratches, pours him a cool cup of buttermilk, and calmly arranges his remaining glowing clay lamps on the stall.",
+            "graphics_and_overlays": "Warm golden aura framing Marudhan's calm gesture: 'Kindness First'",
+            "audio_and_sfx": "Cool buttermilk pour + tender bamboo flute melody.",
+            "on_screen_caption_en": "Marudhan checked his friend's hands and offered him cool buttermilk."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Across the lane, rival potter Cholan's stern frown melts. He walks straight over through the festive crowd and shakes Marudhan's clay-dusted hand with genuine respect.",
+            "graphics_and_overlays": "Golden bridge of light connecting the two rival stalls: 'Rival ➔ Admirer'",
+            "audio_and_sfx": "Firm handshake + warm village applause.",
+            "on_screen_caption_en": "Rival potter Cholan walked across the lane to shake Marudhan's hand! 🤝"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls above a row of softly glowing painted terracotta lamps. Each Tamil seer glows in 4+3 rhythm with a warm lamp-flame karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing flame-pearl highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft temple bells accompanying clear Kural recitation.",
+            "on_screen_caption_en": "விழையார் விழையப் படுப பழையார்கண் / பண்பின் தலைப்பிரியா தார்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Both potters and the cart-driver light painted clay lamps together along the temple archway, turning the whole festival street into a warm river of light.",
+            "graphics_and_overlays": "Clean icon flow: 'Steady Kindness to Old Friends ➔ Wins Even a Rival's Heart!'",
+            "audio_and_sfx": "Uplifting flute, strings, and light mridangam pulse.",
+            "on_screen_caption_en": "Never losing kindness toward old friends wins even a rival's respect."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Marudhan, his friend, and Cholan stand smiling under glowing marigold garlands as lanterns rise into the twilight sky.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #810 · Chapter 81: Familiarity' + warm clay-lamp glow.",
+            "audio_and_sfx": "Joyful festival claps + bright flute finale.",
+            "on_screen_caption_en": "Unwavering kindness to old friends can turn even a rival into an admirer. 🪔"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 810,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "கோயில் திருவிழா மண்பாண்டப் போட்டியில் போட்டியிடும் இரு குயவர்களின் கதை வழியாக, பழைய நண்பர் தவறு செய்தாலும் பண்பு மாறாதவரைப் பகைவரும் விரும்பிப் பாராட்டுவர் என்ற திருவள்ளுவரின் அழகிய செய்தியை விளக்குகிறது.",
+          "hook_0_to_3s": "கடும் போட்டியாளரைக்கூடப் பகையை மறந்து உரக்கக் கைதட்ட வைப்பது எது தெரியுமா?",
+          "story": "பழமையான கோயில் ஊரில் மருதன், சோழன் என்ற இரு திறமையான குயவர்கள் ஒவ்வொரு அறுவடைத் திருவிழாவிலும் தங்க நாடாவுக்காகப் போட்டியிடுவார்கள். திருவிழா காலை, மருதனின் சிறுவயது நண்பரான வண்டிக்காரர் தவறுதலாக மரப்பெட்டியில் இடித்து, மருதனின் அழகான வண்ண விளக்குகள் மூன்றை உடைத்துவிட்டார். மருதன் கோபப்படுவார் எனக் கூட்டம் அமைதியானது. ஆனால் மருதனோ நண்பரின் கையில் காயம் இல்லை என்பதை உறுதிசெய்து, குளிர்ந்த மோர் கொடுத்து, மீதமிருந்த விளக்குகளை அமைதியாக அடுக்கினார். எதிர்க்கடையில் பார்த்த போட்டியாளர் சோழன் நேராக வந்து மருதனின் கையைப் பிடித்துப் பாராட்டினார்—பழைய நண்பரிடம் மாறாத பண்பு கொண்டவர் போட்டியாளரின் மனதையும் வென்றுவிடுவார்.",
+          "kural_recitation": {
+            "tamil_text": "விழையார் விழையப் படுப பழையார்கண்\nபண்பின் தலைப்பிரியா தார்.",
+            "native_pronunciation_guide": "விழை-யார் · விழை-யப் · படு-ப · பழை-யார்-கண் | பண்-பின் · தலைப்-பிரி-யா · தார் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பழைய நண்பர்கள் தவறு செய்தாலும்கூட அவர்களிடம் கொண்ட அன்பும் நற்பண்பும் மாறாமல் இருப்பவர்களை, அவர்களின் பகைவர்களும்கூட விரும்பிப் பாராட்டுவார்கள் என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "பழைய நண்பரிடம் மாறாத அன்பு காட்டினால் போட்டியாளரும் உங்களைப் போற்றுவார்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கடும் போட்டியாளரைக்கூடக் கைதட்ட வைப்பது எது தெரியுமா? 👏"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "போட்டி காலை மருதனின் பழைய நண்பர் அழகான விளக்குகளை உடைத்துவிட்டார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மருதன் கோபப்படாமல் நண்பருக்குக் குளிர்ந்த மோர் கொடுத்தார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "போட்டியாளர் சோழன் நேராக வந்து மருதனின் கையைப் பிடித்துப் பாராட்டினார்! 🤝"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "விழையார் விழையப் படுப பழையார்கண் / பண்பின் தலைப்பிரியா தார்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பழைய நண்பரிடம் பண்பு மாறாதவரைப் பகைவரும் விரும்பிப் பாராட்டுவர்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பழைய நண்பரிடம் மாறாத அன்பு போட்டியாளரையும் நண்பராக்கும். 🪔"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 810,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic South Indian harvest-festival folktale of two rival potters to show how unchanging kindness toward an old friend who makes a mistake earns the admiration of even a fierce rival.",
+          "hook_0_to_3s": "What makes a fierce rival drop his grudge and clap the loudest?",
+          "story": "In an old temple town, two rival master potters—Marudhan and Cholan—competed every harvest festival for the village's golden ribbon. On festival morning, Marudhan's childhood friend, a young cart-driver, bumped a wooden crate and cracked three of Marudhan's finest painted lamps. The crowd hushed, expecting Marudhan to shout and send him away. Instead, Marudhan checked that his friend's hands weren't scratched, poured him a cool tumbler of buttermilk, and arranged the remaining lamps with calm grace. Watching from the opposite stall, rival potter Cholan stepped right across the lane and shook Marudhan's hand—anyone who treats an old friend with such steady kindness wins over even a rival's heart.",
+          "kural_recitation": {
+            "tamil_text": "விழையார் விழையப் படுப பழையார்கண்\nபண்பின் தலைப்பிரியா தார்.",
+            "native_pronunciation_guide": "Vi-zhai-YAAR Vi-zhai-yap PA-du-pa Pa-zhai-YAAR-kan / PAN-pin Tha-laip-pi-ri-YAA Thaar"
+          },
+          "meaning": "Thiruvalluvar concludes Chapter 81 with a wonderful promise: when you never lose your kindness and good character toward your old friends—even when they make a mistake—even people who once opposed or rivaled you will come to admire and love you.",
+          "closing_line": "Unwavering kindness to old friends can turn even a rival into an admirer.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What makes a fierce rival drop his grudge and clap the loudest? 👏"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "On contest morning, Marudhan's old friend cracked his finest lamps!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Marudhan checked his friend's hands and offered him cool buttermilk."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Rival potter Cholan walked across the lane to shake Marudhan's hand! 🤝"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "விழையார் விழையப் படுப பழையார்கண் / பண்பின் தலைப்பிரியா தார்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Never losing kindness toward old friends wins even a rival's respect."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Unwavering kindness to old friends can turn even a rival into an admirer. 🪔"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

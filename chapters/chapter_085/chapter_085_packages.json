@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 85,
+  "kural_range": [
+    841,
+    850
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 841,
+      "chapter_number": 85,
+      "chapter_name_tamil": "புல்லறிவாண்மை",
+      "chapter_name_english": "Ignorance",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Richest Kid in the Rainy Bicycle Shed",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Lack of wisdom is the only true poverty; the world does not treat a lack of wealth or fancy possessions as real poverty when a person has a sharp, understanding mind.",
+      "master_script": {
+        "hook_0_to_3s": "Rain drummed on the tin roof while a brand-new bicycle sat completely helpless in the mud.",
+        "story": "On a wet Tuesday afternoon, a shiny gear-bike skidded into a tiny roadside repair shed with a slipped chain. Its owner stared blankly at the tangled metal, tapping his watch and sighing because all his fancy accessories couldn't move the pedals an inch. Without a word, ten-year-old Kavin knelt in his patched shirt, picked up one worn wrench, hooked the chain back onto the sprocket, and gave the wheel a smooth spin. The bicycle purred back to life. Kavin had no gleaming toys of his own, yet in that shed he held the only treasure that actually mattered: knowing how things work.",
+        "kural_narration": {
+          "tamil_line1": "அறிவின்மை இன்மையுள் இன்மை பிறிதின்மை",
+          "tamil_line2": "இன்மையா வையா துலகு.",
+          "pronunciation_syllables": "A-ri-vin-mai In-mai-yul In-mai Pi-ri-dhin-mai | In-mai-yaa Vai-yaa Thu-la-ku",
+          "iso_15919": "aṟiviṉmai iṉmaiyuḷ iṉmai piṟitiṉmai / iṉmaiyā vaiyā tulaku.",
+          "recitation_cadence_note": "Reflective, resonant tempo (~88 BPM). Articulate the striking alliteration of 'inmai' clearly across the first four seers ('Arivinmai · inmaiyul · inmai · piridhinmai'), take a thoughtful breath, and land firmly on 'inmaiyaa · vaiyaa · thulaku'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar opens Chapter 85 with a bold truth: out of every kind of 'not having,' lacking wisdom is the only real poverty. If you have a curious, capable mind, even empty pockets cannot make you poor—and all the shiny things on Earth cannot rescue an empty head!",
+        "memorable_closing_line": "Pockets can be refilled any day, yet a wise mind is wealth nobody can ever lose."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, tactile 2.5D illustrated slice-of-life animation with soft monsoon slate blues outside, cozy amber workshop lighting inside, and crisp painterly raindrop textures.",
+          "color_palette": [
+            "#3A506B (Monsoon Tin-Roof Blue)",
+            "#F4A261 (Workshop Lantern Amber)",
+            "#E9C46A (Brass Gear Gold)",
+            "#2A9D8F (Sprocket Oil Teal)",
+            "#F1FAEE (Rain-Mist Cream)"
+          ],
+          "character_design": "Kavin (age 10): calm, observant eyes, rolled-up cotton sleeves, a smudged wrench tucked in his apron pocket, steady hands. Visiting cyclist (age 11): bright neon windbreaker and sleek chrome gear-bike with a dangling chain. Cozy Tamil village cycle shop with hanging tire tubes and rain dripping off corrugated eaves.",
+          "motion_graphics_and_icons": "Split-scale balance icon weighing shiny coins against a glowing lightbulb-gear mind, subtle grease-sparkle ticks as the bicycle chain snaps into place, and a warm golden Olai Chuvadi scroll framed by gentle rain streaks."
+        },
+        "audio_direction": {
+          "bgm": "Starts with soft rain-on-tin rhythm and a gentle acoustic guitar fingerpicking pattern (92 BPM); adds warm marimba pulses at 0:11 as Kavin fixes the chain; shifts at 0:24 into serene classical veena and mridangam pulse; closes with an uplifting, grounded folk-acoustic chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady rain drumming on corrugated tin roof + bicycle tire squelch in mud"
+            },
+            {
+              "time": "0:06",
+              "cue": "Metallic clank of loose bicycle chain + impatient wristwatch tap"
+            },
+            {
+              "time": "0:12",
+              "cue": "Crisp wrench clink + satisfying ratchet click as chain seats onto sprocket"
+            },
+            {
+              "time": "0:17",
+              "cue": "Smooth freewheel whirring spin"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm tanpura drone + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful bicycle bell 'tring-tring!' riding down a clearing lane"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded sans-serif with deep slate-navy stroke, crisp cream fill, and '#E9C46A' warm brass-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of silver rain drumming on a corrugated tin awning, panning down to a gleaming brand-new bicycle stuck in a puddle with its chain hanging limp.",
+            "graphics_and_overlays": "Subtle chalk-style arrow pointing to the slipped chain: 'Brand-new bike... totally stuck!'",
+            "audio_and_sfx": "Rain drumming on tin + soft metallic chain rattle.",
+            "on_screen_caption_en": "Rain fell on a brand-new bike stuck helpless in the mud. 🌧️🚲"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "The visiting cyclist in a flashy jacket pokes awkwardly at the gears, checks his watch, and shrugs in defeat while Kavin watches quietly from a wooden stool.",
+            "graphics_and_overlays": "Two small floating tags: 'Shiny Gear: 10/10 · Know-How: 0/10'.",
+            "audio_and_sfx": "Clunky metal scrape + gentle acoustic guitar pluck.",
+            "on_screen_caption_en": "All those shiny gadgets couldn't move the pedals an inch..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin kneels calmly with one old wrench, lifts the derailleur, guides the chain onto the teeth, and spins the pedal—making the rear wheel whirr smoothly!",
+            "graphics_and_overlays": "Golden gear-lock sparkles snapping neatly around the spinning sprocket.",
+            "audio_and_sfx": "Crisp ratchet click + smooth bicycle freewheel hum.",
+            "on_screen_caption_en": "With one old wrench and sharp know-how, Kavin fixed it in seconds!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin wipes his hands on a rag as the cyclist nods gratefully and rolls out; a warm lantern glow illuminates a glowing lightbulb-gear symbol above Kavin's head.",
+            "graphics_and_overlays": "Animated scale tipping decisively toward 'Wise Mind' over 'Fancy Things'.",
+            "audio_and_sfx": "Warm marimba swell transitioning into soft tanpura hum.",
+            "on_screen_caption_en": "Knowing how things work is wealth no shiny gadget can replace. 💡"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls gently across the rainy workshop doorway, glowing with brass-gold Tamil letters highlighted in 4+3 rhythm.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden gear-dot karaoke guide + phonetic line.",
+            "audio_and_sfx": "Classical Tamil veena accompanying clear, measured Kural recitation.",
+            "on_screen_caption_en": "அறிவின்மை இன்மையுள் இன்மை பிறிதின்மை / இன்மையா வையா துலகு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook vignette: a kid with an overflowing toy chest looking puzzled at a simple puzzle, contrasted with a kid holding just a notebook and pencil solving challenges with ease.",
+            "graphics_and_overlays": "Clean icon flow: 'Empty Pockets + Wise Mind = Rich · Full Pockets + No Wisdom = Stuck'.",
+            "audio_and_sfx": "Uplifting acoustic guitar and soft flute harmony.",
+            "on_screen_caption_en": "Lack of wisdom is the only real poverty the world counts!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "The rain eases into a soft drizzle; Kavin hangs his wrench neatly on the wooden pegboard and looks up at the tin roof, looping smoothly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #841 · Chapter 85: Ignorance' with brass-gold rim.",
+            "audio_and_sfx": "Friendly bicycle bell + warm acoustic resolve.",
+            "on_screen_caption_en": "A wise mind is wealth nobody can ever lose. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 841,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the contrast between material wealth (பொருள்) and true wisdom (நல்லறிவு) in a familiar Tamil roadside cycle repair shed during rain, echoing Mu. Varadarajan and Parimelazhagar cleanly for kids.",
+          "hook_0_to_3s": "தகரக் கூரையில் மழை கொட்டிக் கொண்டிருக்க, பளபளப்பான புது சைக்கிள் சேற்றில் நகர முடியாமல் நின்றது.",
+          "story": "மழை பெய்த ஒரு மாலையில், சங்கிலி கழன்ற விலையுயர்ந்த கியர் சைக்கிள் ஒன்று சாலையோர சின்ன சைக்கிள் கடைக்குள் வந்தது. சைக்கிள் வைத்திருந்த பையனுக்கு என்ன செய்வதென்றே தெரியாமல் கடிகாரத்தைப் பார்த்தபடி திகைத்து நின்றான். அருகில் இருந்த பத்து வயது கவின், தன் பழைய ஸ்பேனரை எடுத்து அமைதியாகக் குனிந்து, சக்கரப் பல்லில் சங்கிலியைக் கோர்த்து ஒரே சுழற்றில் சைக்கிளை ஓட வைத்தான். கவினிடம் விலையுயர்ந்த பொருட்கள் எதுவும் இல்லை—ஆனால் அந்தக் கடையில் இருந்த உண்மையான செல்வம் அவனுடைய அறிவுதான்.",
+          "kural_recitation": {
+            "tamil_text": "அறிவின்மை இன்மையுள் இன்மை பிறிதின்மை\nஇன்மையா வையா துலகு.",
+            "native_pronunciation_guide": "அறி-வின்-மை · இன்-மை-யுள் · இன்-மை · பிறி-தின்-மை | இன்-மை-யா · வை-யா · துல-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இல்லாமைகள் பல இருந்தாலும், அறிவு இல்லாமல் இருப்பதுதான் மிகக் கொடிய வறுமை என்கிறார் திருவள்ளுவர். மற்ற பொருட்கள் இல்லாததை உலகம் பெரிய வறுமையாகக் கருதாது; ஆனால் நல்லறிவு இல்லாவிட்டால் எவ்வளவு செல்வம் இருந்தாலும் பயனில்லை!",
+          "closing_line": "பொருள் போனால் மீண்டும் சம்பாதிக்கலாம்; ஆனால் நல்லறிவுதான் எப்போதும் குறையாத உண்மைச் செல்வம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழையில் நகர முடியாமல் நின்ற பளபளப்பான புது சைக்கிள்! 🌧️🚲"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "விலையுயர்ந்த சைக்கிள் இருந்தும் அதைச் சரிசெய்யத் தெரியவில்லை..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பழைய ஸ்பேனரும் தெளிவான அறிவும் சேர்ந்து நொடியில் சரிசெய்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பொருளைவிடப் பெரிய செல்வம் நம் அறிவுதான். 💡"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிவின்மை இன்மையுள் இன்மை பிறிதின்மை / இன்மையா வையா துலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அறிவு இல்லாமைதான் உலகம் கருதும் உண்மையான வறுமை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நல்லறிவுதான் எப்போதும் குறையாத உண்மைச் செல்வம். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 841,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds Thiruvalluvar's contrast between material lack and lack of wisdom in an everyday roadside bicycle repair shop, showing ages 5–12 that practical knowledge is real richness.",
+          "hook_0_to_3s": "Rain drummed on the tin roof while a brand-new bicycle sat completely helpless in the mud.",
+          "story": "On a wet Tuesday afternoon, a shiny gear-bike skidded into a tiny roadside repair shed with a slipped chain. Its owner stared blankly at the tangled metal, tapping his watch because all his fancy accessories couldn't move the pedals an inch. Without a word, ten-year-old Kavin knelt in his patched shirt, picked up one worn wrench, hooked the chain back onto the gear, and gave the wheel a smooth spin. The bicycle purred back to life. Kavin had no gleaming toys of his own, yet in that shed he held the only treasure that truly mattered: knowing how things work.",
+          "kural_recitation": {
+            "tamil_text": "அறிவின்மை இன்மையுள் இன்மை பிறிதின்மை\nஇன்மையா வையா துலகு.",
+            "native_pronunciation_guide": "UH-ri-vin-mai IN-mai-yul IN-mai PI-ri-dhin-mai / IN-mai-yaa VAI-yaa THU-la-ku"
+          },
+          "meaning": "Thiruvalluvar opens Chapter 85 with a bold truth: out of every kind of 'not having,' lacking wisdom is the only real poverty. With a curious, capable mind, even empty pockets cannot make you poor—and all the shiny things on Earth cannot rescue an empty head!",
+          "closing_line": "Pockets can be refilled any day, yet a wise mind is wealth nobody can ever lose.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rain fell on a brand-new bike stuck helpless in the mud. 🌧️🚲"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "All those shiny gadgets couldn't move the pedals an inch..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "With one old wrench and sharp know-how, Kavin fixed it in seconds!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Knowing how things work is wealth no gadget can replace. 💡"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிவின்மை இன்மையுள் இன்மை பிறிதின்மை / இன்மையா வையா துலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Lack of wisdom is the only real poverty the world counts!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A wise mind is wealth nobody can ever lose. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 842,
+      "chapter_number": 85,
+      "chapter_name_tamil": "புல்லறிவாண்மை",
+      "chapter_name_english": "Ignorance",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Squirrel's Accidental Jackfruit Feast",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "When a thoughtless or unwise person cheerfully gives something away, it does not come from true wisdom or noble charity—it is simply the good fortune of the one who receives it.",
+      "master_script": {
+        "hook_0_to_3s": "PLOP! A giant golden jackfruit slice tumbled straight from a branch into a sleepy tortoise's lap.",
+        "story": "Up in the banyan tree sat Pichu, the most scatterbrained squirrel on the riverbank, who normally hoarded every seed and never shared a crumb. That morning, Pichu spotted his own wiggling reflection in a puddle, mistook it for a giant rival squirrel, and panicked! Deciding his heavy jackfruit wedge was slowing him down, Pichu cheered 'Take it, take it!' and gleefully tossed it right over the edge. Below, a patient little tortoise named Muttai blinked at the unexpected feast. Pichu hadn't suddenly become wise or generous—it was purely the tortoise's own lucky day!",
+        "kural_narration": {
+          "tamil_line1": "அறிவிலான் நெஞ்சுவந்து ஈதல் பிறிதியாதும்",
+          "tamil_line2": "இல்லை பெறுவான் தவம்.",
+          "pronunciation_syllables": "A-ri-vi-laan Nen-ju-van-dhu Ee-dhal Pi-ri-dhi-yaa-dhum | Il-lai Pe-ru-vaan Tha-vam",
+          "iso_15919": "aṟivilāṉ neñcuvantu ītal piṟitiyātum / illai peṟuvāṉ tavam.",
+          "recitation_cadence_note": "Wry, storyteller tempo (~90 BPM). Deliver 'Arivilaan · nenjuvandhu · eedhal · piridhiyaadhum' with a light, playful lift, pause slightly before 'illai', and land crisply with a knowing smile on 'peruvaan thavam'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar adds a clever observation: if someone who lacks good sense suddenly hands you a gift with a big grin, don't assume they've turned into a wise philanthropist! It isn't their thoughtful generosity—it's simply the receiver's own good fortune and earned luck.",
+        "memorable_closing_line": "When a careless hand drops a treasure, thank good fortune rather than foolishness."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, painterly storybook nature-fable animation with sunlit dappled banyan leaves, warm golden-ochre jackfruit highlights, and expressive cartoon animal silhouettes.",
+          "color_palette": [
+            "#FFB703 (Ripe Jackfruit Gold)",
+            "#588157 (Banyan Canopy Green)",
+            "#8ECAE6 (Riverbank Puddle Blue)",
+            "#A44A3F (Squirrel Russet Brown)",
+            "#FEFAE0 (Sunlit Leaf Cream)"
+          ],
+          "character_design": "Pichu: tiny, wide-eyed Indian palm squirrel with three bold cream stripes, twitchy fluffy tail, and overly dramatic gestures. Muttai: round, calm riverside tortoise with a moss-dappled hexagonal shell and an unhurried, blinking expression. Lush South Indian riverbank with banyan roots and smooth river stones.",
+          "motion_graphics_and_icons": "Comic-book 'PLOP!' impact burst with golden fruit sparkles, dotted trajectory arc from banyan branch to tortoise shell, lucky four-leaf clover chime badge, and an Olai Chuvadi scroll bordered by tiny painted banyan leaves."
+        },
+        "audio_direction": {
+          "bgm": "Opens with bouncy bassoon and woodblock pizzicato (108 BPM) matching Pichu's jittery antics; slows into a gentle, comical marimba waltz at 0:16 for the tortoise; transitions at 0:24 to melodic Tamil bamboo flute and soft ghatam; wraps with a cheerful acoustic strum at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical falling whistle + squishy 'PLOP!' landing on a shell"
+            },
+            {
+              "time": "0:07",
+              "cue": "Excited squirrel chittering + water puddle ripple boing"
+            },
+            {
+              "time": "0:13",
+              "cue": "Playful catapult fling whoosh"
+            },
+            {
+              "time": "0:18",
+              "cue": "Soft tortoise blink click + happy golden sparkle chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Bamboo flute trill + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Satisfied fruit crunch + warm plucked harp chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Playful rounded bold display font with forest-green outline, warm cream fill, and '#FFB703' ripe-jackfruit gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A plump golden jackfruit wedge drops from above and lands with a soft bounce right in front of a dozing riverbank tortoise's nose.",
+            "graphics_and_overlays": "Bouncy comic pop-text: 'PLOP! Free Feast?!'",
+            "audio_and_sfx": "Falling slide-whistle + squishy 'PLOP!' thud.",
+            "on_screen_caption_en": "PLOP! A giant jackfruit slice dropped into a tortoise's lap! 🐢🍈"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flashback up the banyan branch: Pichu the squirrel clutches his snack pile tightly, peers down into a shiny puddle, and panics at his own wiggling reflection!",
+            "graphics_and_overlays": "Wiggly thought-bubble showing Pichu mistaking his reflection for a giant squirrel.",
+            "audio_and_sfx": "Frantic squirrel chatter + bouncy woodblock rhythm.",
+            "on_screen_caption_en": "Scatterbrained Pichu panicked at his own reflection in a puddle!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Grinning wildly to lighten his load, Pichu cheerfully flings the giant jackfruit slice off the branch; it arcs down neatly to Muttai the tortoise on the mossy rock.",
+            "graphics_and_overlays": "Dotted parabola arrow labeled 'Careless Toss ➔ Lucky Catch!'",
+            "audio_and_sfx": "Playful whoosh + gentle sparkle landing chime.",
+            "on_screen_caption_en": "Pichu tossed it away in a rush—right into Muttai's paws!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Muttai takes a calm nibble while Pichu scurries up the wrong tree branch; a golden fortune star floats gently above the tortoise.",
+            "graphics_and_overlays": "Two-column stamp: 'Wise Generosity? Nope! · Receiver's Good Fortune? YES!'",
+            "audio_and_sfx": "Warm marimba cadence fading into flute drone.",
+            "on_screen_caption_en": "That wasn't Pichu's wisdom—it was purely the tortoise's good luck! ⭐"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A sunlit Olai Chuvadi scroll unfurls across the dappled banyan canopy while each Tamil seer glows in 4+3 rhythm with a hopping golden seed marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden highlight + phonetic guide.",
+            "audio_and_sfx": "Tamil bamboo flute and soft ghatam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அறிவிலான் நெஞ்சுவந்து ஈதல் பிறிதியாதும் / இல்லை பெறுவான் தவம்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook diagram: a goofy jester tossing coins blindly into the air while a kind, hardworking traveler catches one cleanly—showing the gift reflects the receiver's good fortune, not the giver's wisdom.",
+            "graphics_and_overlays": "Clean icon flow: 'Thoughtless Gift ≠ True Wisdom · It's the Receiver's Good Fortune!'",
+            "audio_and_sfx": "Light acoustic guitar and sparkling harp arpeggio.",
+            "on_screen_caption_en": "When a fool gladly gives, it's just the receiver's good fortune!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Muttai finishes his sweet snack under the banyan shade as another leaf flutters down from the high branch, looping smoothly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #842 · Chapter 85: Ignorance' with banyan-leaf trim.",
+            "audio_and_sfx": "Cheerful crunch + bright acoustic finish.",
+            "on_screen_caption_en": "Thank good fortune, not foolishness, for a careless gift! 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 842,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses classic Tamil riverbank fable charm—ஆலமரம் (banyan tree), பலாச்சுளை (jackfruit wedge), அணில் (squirrel), and ஆமை (tortoise)—to explain 'பெறுவான் தவம்' (receiver's good fortune/merit) faithfully for kids.",
+          "hook_0_to_3s": "பொத்! மரக்கிளையிலிருந்து பெரிய பலாச்சுளை ஒன்று நேராகத் தூங்கிக்கொண்டிருந்த ஆமையின் மடியில் விழுந்தது.",
+          "story": "ஆற்றங்கரை ஆலமரத்தில் வாழ்ந்த பிச்சு என்ற பதற்றக்கார அணில், ஒரு விதையைக்கூட யாருக்கும் பகிர்ந்து கொடுத்ததில்லை. அன்று காலை தண்ணீரில் தன் நிழலையே பார்த்துப் பெரிய எதிரி அணில் என்று பயந்துவிட்டது! கையில் இருந்த கனமான பலாச்சுளை ஓடத் தடையாக இருந்ததால், 'எடுத்துக்கோ, எடுத்துக்கோ!' என்று மகிழ்ச்சியாகக் கீழே வீசிவிட்டு ஓடியது. கீழே அமைதியாக இருந்த முட்டை ஆமைக்கு எதிர்பாராத விருந்து கிடைத்தது. இது பிச்சுவின் புத்திசாலித்தனமான கொடை இல்லை—அந்த ஆமையின் நல்ல அதிர்ஷ்டம்தான்!",
+          "kural_recitation": {
+            "tamil_text": "அறிவிலான் நெஞ்சுவந்து ஈதல் பிறிதியாதும்\nஇல்லை பெறுவான் தவம்.",
+            "native_pronunciation_guide": "அறி-வி-லான் · நெஞ்-சு-வந் · தீ-தல் · பிறி-தி-யா-து | மில்-லை · பெறு-வான் · தவம் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அறிவில்லாத ஒருவர் மனம் மகிழ்ந்து ஒரு பொருளைக் கொடுத்தால், அது அவருடைய சிந்தித்த ஈகைக் குணம் இல்லை என்கிறார் திருவள்ளுவர். அதற்குக் காரணம் வேறொன்றுமில்லை—அப்பொருளைப் பெறுகிறவரின் நல்வினையும் நல்ல அதிர்ஷ்டமுமே ஆகும்!",
+          "closing_line": "சிந்திக்காமல் விழும் பரிசுக்குப் பின்னால் இருப்பது கொடுப்பவரின் அறிவல்ல, பெறுபவரின் நல்ல பேறுதான்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பொத்! ஆமையின் மடியில் விழுந்த பெரிய பலாச்சுளை! 🐢🍈"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தன் நிழலையே பார்த்துப் பதறிப்போன பிச்சு அணில்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அவசரத்தில் வீசிய பழம் நேராக ஆமைக்கு விருந்தானது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "இது அணிலின் ஈகையல்ல—ஆமையின் நல்ல அதிர்ஷ்டம்! ⭐"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிவிலான் நெஞ்சுவந்து ஈதல் பிறிதியாதும் / இல்லை பெறுவான் தவம்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அறிவற்றவன் மகிழ்ந்து கொடுத்தால், அது பெறுபவனின் நல்வினையே!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "சிந்திக்காமல் வரும் பரிசு பெறுபவரின் நல்ல பேறுதான்! 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 842,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Thiruvalluvar's subtle point about 'peruvaan thavam' (the receiver's good fortune/merit) using a lighthearted riverbank animal fable of a scatterbrained squirrel and a patient tortoise.",
+          "hook_0_to_3s": "PLOP! A giant golden jackfruit slice tumbled straight from a branch into a sleepy tortoise's lap.",
+          "story": "Up in the banyan tree sat Pichu, the most scatterbrained squirrel on the riverbank, who normally hoarded every seed and never shared a crumb. That morning, Pichu spotted his own wiggling reflection in a puddle, mistook it for a giant rival squirrel, and panicked! Deciding his heavy jackfruit wedge was slowing him down, Pichu cheered 'Take it, take it!' and gleefully tossed it right over the edge. Below, a patient little tortoise named Muttai blinked at the unexpected feast. Pichu hadn't suddenly become wise or generous—it was purely the tortoise's own lucky day!",
+          "kural_recitation": {
+            "tamil_text": "அறிவிலான் நெஞ்சுவந்து ஈதல் பிறிதியாதும்\nஇல்லை பெறுவான் தவம்.",
+            "native_pronunciation_guide": "UH-ri-vi-laan NEN-ju-van-dhu EE-dhal PI-ri-dhi-yaa-dhum / IL-lai PE-ru-vaan THUH-vam"
+          },
+          "meaning": "Thiruvalluvar adds a clever observation: if someone who lacks good sense suddenly hands out a gift with a big grin, don't mistake it for wise generosity! It isn't thoughtful charity—it is simply the receiver's own good fortune and earned luck.",
+          "closing_line": "When a careless hand drops a treasure, thank good fortune rather than foolishness.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "PLOP! A giant jackfruit slice dropped into a tortoise's lap! 🐢🍈"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Scatterbrained Pichu panicked at his own reflection in a puddle!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Pichu tossed it away in a rush—right into Muttai's paws!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "That wasn't Pichu's wisdom—it was purely the tortoise's good luck! ⭐"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிவிலான் நெஞ்சுவந்து ஈதல் பிறிதியாதும் / இல்லை பெறுவான் தவம்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "When a fool gladly gives, it's just the receiver's good fortune!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Thank good fortune, not foolishness, for a careless gift! 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 843,
+      "chapter_number": 85,
+      "chapter_name_tamil": "புல்லறிவாண்மை",
+      "chapter_name_english": "Ignorance",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Upside-Down Pop-Up Tent Disaster!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Foolish choices can bring more trouble upon ourselves than even an enemy trying to harm us could ever manage to cause.",
+      "master_script": {
+        "hook_0_to_3s": "\"I don't need instructions—how hard can four tent poles be?\"",
+        "story": "At the school hilltop camp, eleven-year-old Naveen tossed the two-line tent manual over his shoulder and got to work. First, he bent the spring poles backward. Next, he tied the anchor rope around his own shoe to hold it steady. When he yanked the final clip, BOING! The whole canvas popped open like a giant parachute, flipped him upside down, and wrapped him inside a swinging orange nylon cocoon! Even a rival team plotting the trickiest prank in camp history could never have tied Naveen up that thoroughly—he managed the whole disaster all by himself.",
+        "kural_narration": {
+          "tamil_line1": "அறிவிலார் தாந்தம்மைப் பீழிக்கும் பீழை",
+          "tamil_line2": "செறுவார்க்கும் செய்தல் அரிது.",
+          "pronunciation_syllables": "A-ri-vi-laar Thaan-dham-maip Pee-zhik-kum Pee-zhai | Se-ru-vaark-kum Sey-dhal A-ri-dhu",
+          "iso_15919": "aṟivilār tāntammaip pīḻikkum pīḻai / ceṟuvārkkum ceytal aritu.",
+          "recitation_cadence_note": "Crisp, emphatic tempo (~90 BPM). Give clear percussive rhythm to 'Arivilaar · thaandhammaip · peezhikkum · peezhai', pause cleanly after 'peezhai', and deliver 'seruvaarkkum · seydhal · aridhu' with a dry, memorable finality."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns us with sharp humor: the trouble and mess that unwise people bring down on their own heads is so big that even their worst enemies would find it hard to cause them that much harm! Stopping to think saves us from becoming our own biggest obstacle.",
+        "memorable_closing_line": "Skipping good sense can tangle you up faster than any rival ever could."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Energetic, expressive cartoon-slapstick 2.5D animation with bright hillside campsite colors, snappy squash-and-stretch motion smears, and crisp evening-sun silhouettes.",
+          "color_palette": [
+            "#FB5607 (Pop-Up Tent Orange)",
+            "#3A86FF (Hilltop Camp Sky Blue)",
+            "#8338EC (Rival Banner Purple)",
+            "#FFBE0B (Campfire Sunlight Yellow)",
+            "#386641 (Pine Meadow Green)"
+          ],
+          "character_design": "Naveen (age 11): spiky hair, overconfident smirk, bright hiking vest with too many pockets, sneakers tangled in bright yellow guy-ropes. Two amused campmates sitting calmly beside their neatly pitched green tent on a breezy South Indian hillside meadow.",
+          "motion_graphics_and_icons": "Fluttering instruction sheet stamped 'READ ME FIRST!', comic spring-coil 'BOING!' rings, tangled-knot radar gauge spinning into the red, and an Olai Chuvadi scroll pinned at the corners with tiny wooden tent pegs."
+        },
+        "audio_direction": {
+          "bgm": "Starts with jaunty snare-brush march and playful xylophone (114 BPM); builds into comedic brass-slide and timpani roll during the tent explosion at 0:11; shifts at 0:24 into poised Tamil veena and soft mridangam; concludes with a cheeky upbeat acoustic cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Paper manual crumpled and tossed with a comical 'fwoop!'"
+            },
+            {
+              "time": "0:07",
+              "cue": "Creaking fiberglass tent poles bending under tension + tight rope knot squeak"
+            },
+            {
+              "time": "0:12",
+              "cue": "Giant cartoon spring 'BOING!' + parachute canvas snap + dizzy bird chirps"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft hammock creak as Naveen swings upside down"
+            },
+            {
+              "time": "0:24",
+              "cue": "Crisp woodblock tap + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Unzipping tent flap + cheerful whistle tune"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold comic-storybook sans-serif with deep pine-charcoal outline, crisp white fill, and '#FFBE0B' campfire-yellow karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Naveen grins confidently at the camera and tosses a folded tent instruction sheet straight over his shoulder onto the grass.",
+            "graphics_and_overlays": "Floating speech-bubble pop: 'Instructions? No thanks!' with a wobbling warning triangle.",
+            "audio_and_sfx": "Paper toss 'fwoop!' + cheeky xylophone riff.",
+            "on_screen_caption_en": "\"I don't need instructions—how hard can four tent poles be?\" ⛺"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Fast comic montage: Naveen jams the flexible poles in backward, ties a yellow anchor rope around his own sneaker, and tugs the final plastic clip with all his might.",
+            "graphics_and_overlays": "Comic danger meter ticking up: 'Backward Poles ✓ · Rope on Shoe ✓ · Uh-oh!'",
+            "audio_and_sfx": "Creaking poles + frantic snare drumroll.",
+            "on_screen_caption_en": "Backward poles plus a rope tied to his own shoe..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "BOING! The orange pop-up tent erupts like a spring-loaded parachute, hoisting Naveen upside down in a swinging nylon cocoon while his campmates blink in disbelief!",
+            "graphics_and_overlays": "Big comic starburst: 'BOING!!' with spinning rope swirls.",
+            "audio_and_sfx": "Huge spring boing + snapping canvas + gentle swinging creak.",
+            "on_screen_caption_en": "BOING! The tent wrapped Naveen upside down like a giant burrito! 🌀"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A dotted thought-bubble shows a comical rival team scratching their heads because even their best prank couldn't match Naveen's self-made tangle.",
+            "graphics_and_overlays": "Comparison tag: 'Rival's Best Prank < Skipping Common Sense'.",
+            "audio_and_sfx": "Playful tuba sigh fading into serene tanpura.",
+            "on_screen_caption_en": "No rival could have tangled him up better than he did himself!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls cleanly against the hillside sunset, pinned by tiny wooden tent pegs, lighting up each Tamil seer in 4+3 cadence.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing yellow karaoke guide + phonetic text.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அறிவிலார் தாந்தம்மைப் பீழிக்கும் பீழை / செறுவார்க்கும் செய்தல் அரிது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful side-by-side icons: rushing without thinking creates a domino chain of self-made troubles, while pausing to learn and plan keeps the path clear and safe.",
+            "graphics_and_overlays": "Clean icon flow: 'Foolish Choices ➔ Self-Made Trouble (Harder Than Any Enemy!)'",
+            "audio_and_sfx": "Bright acoustic guitar and light flute melody.",
+            "on_screen_caption_en": "Fools bring more trouble on themselves than even enemies can!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Freed from the tangle, Naveen finally picks up the crumpled two-line manual from the grass with a sheepish grin, looping neatly back toward Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #843 · Chapter 85: Ignorance' with campfire spark.",
+            "audio_and_sfx": "Zippy tent unzip + cheerful acoustic sting.",
+            "on_screen_caption_en": "Skipping good sense tangles you faster than any rival could! 🏕️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 843,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a lighthearted school-camp tent-pitching slapstick mishap to make Thiruvalluvar's phrase 'தாந்தம்மைப் பீழிக்கும் பீழை' (self-inflicted trouble surpassing any foe's) vivid and funny for children.",
+          "hook_0_to_3s": "\"வழிகாட்டித் தாளெல்லாம் எனக்குத் தேவையில்லை—நாலு கூடாரக் கம்பியை மாட்டுவது என்ன பெரிய விஷயம்?\"",
+          "story": "பள்ளி மலைமுகாமில் பதினொரு வயது நவீன், இரண்டு வரி கூடார வழிகாட்டியைத் தூக்கிப் போட்டுவிட்டு வேலையில் இறங்கினான். முதலில் வில் கம்பிகளைத் தலைகீழாக வளைத்தான்; அடுத்ததாகக் கயிற்றைத் தன் ஷூவிலேயே கட்டிப் பிடித்தான்! கடைசி கிளிப்பை இழுத்ததும் டொய்ங்! முழு கூடாரமும் பாராசூட் போல விரிந்து, நவீனைத் தலைகீழாக ஆரஞ்சு துணி மூட்டைக்குள் சுற்றித் தொங்கவிட்டது! எந்தப் போட்டி அணியும் திட்டம் போட்டுக்கூட இவ்வளவு சிக்கலை உண்டாக்கியிருக்க முடியாது—நவீனே தனக்குத்தானே செய்துகொண்டான்.",
+          "kural_recitation": {
+            "tamil_text": "அறிவிலார் தாந்தம்மைப் பீழிக்கும் பீழை\nசெறுவார்க்கும் செய்தல் அரிது.",
+            "native_pronunciation_guide": "அறி-வி-லார் · தாந்-தம்-மைப் · பீ-ழிக்-கும் · பீ-ழை | செறு-வார்க்-கும் · செய்-த · லரி-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அறிவு இல்லாதவர்கள் சிந்திக்காமல் தங்களுக்குத் தாங்களே உண்டாக்கிக் கொள்ளும் துன்பம், அவர்களுடைய பகைவர்களால்கூடச் செய்ய முடியாத அளவு பெரியதாக இருக்கும் என்கிறார் திருவள்ளுவர். யோசித்துச் செயல்படுவதுதான் நம்மைச் சிக்கலிலிருந்து காக்கும்!",
+          "closing_line": "நல்லறிவைத் தவிர்த்து அவசரப்பட்டால், எந்தப் பகைவரையும் விட வேகமாக நாமே நம்மைச் சிக்கவைத்துக் கொள்வோம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"வழிகாட்டித் தாள் தேவையில்லை—இது என்ன பெரிய விஷயம்?\" ⛺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தலைகீழான கம்பிகள், ஷூவில் கட்டிய கயிறு..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "டொய்ங்! கூடாரமே நவீனைத் தலைகீழாகச் சுற்றித் தொங்கவிட்டது! 🌀"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எந்தப் போட்டியாளரும் இவ்வளவு சிக்கலைத் தந்திருக்க முடியாது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிவிலார் தாந்தம்மைப் பீழிக்கும் பீழை / செறுவார்க்கும் செய்தல் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அறிவற்றவர் தமக்குத் தாமே தரும் துன்பம் பகைவராலும் செய்ய அரிது!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "சிந்திக்காமல் செயல்பட்டால் நாமே நம்மைச் சிக்கவைத்துக் கொள்வோம்! 🏕️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 843,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's vivid warning about self-inflicted trouble exceeding an enemy's harm into a relatable, slapstick camping-trip pop-up tent mishap for ages 5–12.",
+          "hook_0_to_3s": "\"I don't need instructions—how hard can four tent poles be?\"",
+          "story": "At the school hilltop camp, eleven-year-old Naveen tossed the two-line tent manual over his shoulder and got to work. First, he bent the spring poles backward. Next, he tied the anchor rope around his own shoe to hold it steady. When he yanked the final clip, BOING! The whole canvas popped open like a giant parachute, flipped him upside down, and wrapped him inside a swinging orange nylon cocoon! Even a rival team plotting the trickiest prank in camp history could never have tied Naveen up that thoroughly—he managed the whole disaster all by himself.",
+          "kural_recitation": {
+            "tamil_text": "அறிவிலார் தாந்தம்மைப் பீழிக்கும் பீழை\nசெறுவார்க்கும் செய்தல் அரிது.",
+            "native_pronunciation_guide": "UH-ri-vi-laar THAAN-dham-maip PEE-zhik-kum PEE-zhai / SE-ru-vaark-kum SEY-dhal UH-ri-dhu"
+          },
+          "meaning": "Thiruvalluvar warns us with sharp humor: the trouble that unwise people bring down on their own heads is so big that even their worst enemies would find it hard to cause them that much harm! Stopping to think keeps us from becoming our own biggest obstacle.",
+          "closing_line": "Skipping good sense can tangle you up faster than any rival ever could.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"I don't need instructions—how hard can four tent poles be?\" ⛺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Backward poles plus a rope tied to his own shoe..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "BOING! The tent wrapped Naveen upside down like a giant burrito! 🌀"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "No rival could have tangled him up better than he did himself!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிவிலார் தாந்தம்மைப் பீழிக்கும் பீழை / செறுவார்க்கும் செய்தல் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Fools bring more trouble on themselves than even enemies can!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Skipping good sense tangles you faster than any rival could! 🏕️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 844,
+      "chapter_number": 85,
+      "chapter_name_tamil": "புல்லறிவாண்மை",
+      "chapter_name_english": "Ignorance",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Apprentice Who Named a Boat Lantern a Star",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "True foolishness is the arrogance that convinces itself 'I am already wise' and stops looking, listening, and learning.",
+      "master_script": {
+        "hook_0_to_3s": "What single sentence instantly proves a person still has lots to learn?",
+        "story": "On a breezy harbour tower long ago, a town astronomer invited young apprentices to chart the faintest constellation above the sea. Loud apprentice Rudra didn't even touch a spyglass—he crossed his arms and declared, 'I already know every star in the sky; there is nothing left for me to learn!' He pointed proudly to a glowing yellow dot near the horizon and named it a brand-new comet. Beside him, quiet nine-year-old Meena peered carefully through the brass lens and spotted gentle waves underneath it: Rudra's grand 'comet' was an oil lantern swinging on a fishing boat mast! Boasting that you already know everything is the clearest mark of ignorance.",
+        "kural_narration": {
+          "tamil_line1": "வெண்மை எனப்படுவ தியாதெனின் ஒண்மை",
+          "tamil_line2": "உடையம்யாம் என்னும் செருக்கு.",
+          "pronunciation_syllables": "Ven-mai E-nap-pa-tu-va Thi-yaa-dhe-nin On-mai | U-tai-yam-yaam En-num Se-ruk-ku",
+          "iso_15919": "veṇmai eṉappaṭuva tiyāteṉiṉ oṇmai / uṭaiyamyām eṉṉum cerukku.",
+          "recitation_cadence_note": "Inquisitive, poised tempo (~88 BPM). Pose the question cleanly on 'Venmai · enappatuva · thiyaadhenin', let 'onmai' shimmer slightly, pause before line 2, and give firm, clear gravity to 'utaiyamyaam · ennum · serukku'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks and answers a timeless riddle: if someone asks 'What really is ignorance?', the answer is the puffed-up pride that says, 'We are already wise!' The moment you decide you know it all, you stop learning—and mistake a boat lantern for a star.",
+        "memorable_closing_line": "True wisdom stays curious, while foolishness shouts that it already knows enough."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Luminous coastal-folktale 2.5D storybook animation with deep indigo twilight skies, warm brass-spyglass highlights, twinkling star maps, and gently rippling harbour waters.",
+          "color_palette": [
+            "#1D3557 (Harbour Twilight Indigo)",
+            "#F4D35E (Brass Spyglass Gold)",
+            "#EE964B (Fishing Lantern Amber)",
+            "#457B9D (Moonlit Sea Slate)",
+            "#F1FAEE (Constellation Chalk White)"
+          ],
+          "character_design": "Meena (age 9): braided hair with a wooden clip, indigo cotton kurta, holding a pocket star-notebook and a gleaming brass spyglass. Rudra (age 12): tall plumed cap, nose tilted high, grand sweeping hand gestures. Ancient stone coastal observatory overlooking a bustling Tamil port with wooden fishing catamarans.",
+          "motion_graphics_and_icons": "Iris-zoom brass spyglass view transforming a glowing 'comet' dot into a bobbing wooden boat lantern, constellation chalk lines connecting across the night sky, and an Olai Chuvadi scroll framed by compass roses."
+        },
+        "audio_direction": {
+          "bgm": "Begins with mysterious celesta and soft harbour-wave ambience (92 BPM); adds a playful puffed-up bassoon motif for Rudra at 0:08; shifts into a clear harp shimmer as Meena looks through the spyglass at 0:15; transitions at 0:24 into classical Tamil flute and veena; ends with warm nocturnal strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Gentle coastal breeze + curious chime ping"
+            },
+            {
+              "time": "0:08",
+              "cue": "Pompous trumpet puff as Rudra points dramatically to the horizon"
+            },
+            {
+              "time": "0:14",
+              "cue": "Brass telescope slide-extend click + lens focus shimmer"
+            },
+            {
+              "time": "0:18",
+              "cue": "Soft harbour wave lap + creaking wooden boat lantern sway"
+            },
+            {
+              "time": "0:24",
+              "cue": "Starry santoor ripple + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Pencil sketching a star in a notebook + warm twilight chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Crisp storybook serif-rounded hybrid with midnight-indigo outline, starlight-cream fill, and '#F4D35E' brass-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A glowing question mark sketched in constellation stars shimmers above a coastal stone observatory overlooking the twilight sea.",
+            "graphics_and_overlays": "Chalk-star sky overlay: 'One sentence that gives ignorance away...'",
+            "audio_and_sfx": "Curious celesta ping + soft harbour breeze.",
+            "on_screen_caption_en": "What single sentence proves someone still has lots to learn? 🌟"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "On the observatory balcony, boastful apprentice Rudra pushes the brass spyglass aside, puffs out his chest, and points dramatically at a bright dot near the horizon.",
+            "graphics_and_overlays": "Puffed speech-bubble: '\"I already know EVERY star!\"'",
+            "audio_and_sfx": "Cheeky bassoon strut + brief pompous horn toot.",
+            "on_screen_caption_en": "Rudra boasted he knew every star and spotted a new 'comet'!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Quiet nine-year-old Meena slides open the brass spyglass; the camera zooms through the circular lens to reveal Rudra's 'comet' is actually an oil lantern swinging on a fishing boat!",
+            "graphics_and_overlays": "Brass spyglass iris reticle: 'Comet? Nope — Fishing Boat Lantern!'",
+            "audio_and_sfx": "Telescope slide click + lapping waves + soft lantern creak.",
+            "on_screen_caption_en": "Through the spyglass, Meena saw his 'comet' was a boat lantern! ⛵"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Rudra's tall plumed cap droops slightly as Meena calmly sketches the real constellation overhead; a constellation diagram links 'Pride: I know it all' to a blindfold.",
+            "graphics_and_overlays": "Glowing star-chart note: 'Thinking you know it all = True Ignorance'.",
+            "audio_and_sfx": "Shimmering harp cadence transitioning into warm flute.",
+            "on_screen_caption_en": "Boasting 'I know it all' is the surest disguise ignorance wears."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls beneath the starry harbour sky, bordered by brass compass roses, illuminating each Tamil seer in 4+3 cadence.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gliding star-dot karaoke guide + phonetic line.",
+            "audio_and_sfx": "Classical Tamil bamboo flute and veena accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வெண்மை எனப்படுவ தியாதெனின் ஒண்மை / உடையம்யாம் என்னும் செருக்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Visual contrast: a closed, locked treasure chest labeled 'I Already Know Everything' collects cobwebs, while an open notebook labeled 'Let's Look Closer' fills with glowing stars and ideas.",
+            "graphics_and_overlays": "Clean icon flow: 'Puffed-Up Pride = Ignorance · Humble Curiosity = Real Wisdom'.",
+            "audio_and_sfx": "Warm nocturnal strings + gentle bell sparkles.",
+            "on_screen_caption_en": "Ignorance is the conceit that says, 'We are already wise!'"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Meena offers the brass spyglass back toward the night sky as a quiet star twinkles overhead, smoothly looping into the starry question mark of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #844 · Chapter 85: Ignorance' with compass star.",
+            "audio_and_sfx": "Gentle notebook sketch sound + luminous chord resolve.",
+            "on_screen_caption_en": "True wisdom stays curious; foolishness shouts it knows enough. 🔭"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 844,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic coastal Tamil port observatory story—துறைமுகக் கோபுரம், தொலைநோக்கி, மீன்பிடிப் படகு விளக்கு—to illuminate 'வெண்மை' (ignorance) and 'செருக்கு' (arrogant pride of thinking one is already wise).",
+          "hook_0_to_3s": "ஒருவருக்கு இன்னும் நிறைய கற்க வேண்டியிருக்கிறது என்பதை உடனே காட்டிக்கொடுக்கும் ஒரே வாக்கியம் எது?",
+          "story": "பழைய துறைமுகக் கோபுரத்தில் வானியல் ஆசிரியர் மாணவர்களை விண்மீன்களைக் கணிக்க அழைத்தார். ருத்ரன் தொலைநோக்கியைக் கூடத் தொடாமல், 'எனக்கு வானத்து நட்சத்திரம் எல்லாம் தெரியும், இனி கற்க ஒன்றும் இல்லை!' என்று பெருமையாகக் கூறி, கடற்கரையில் தெரிந்த மஞ்சள் புள்ளியைப் புதிய வால்நட்சத்திரம் என்றான். அருகில் இருந்த ஒன்பது வயது மீனா அமைதியாகப் பித்தளைத் தொலைநோக்கியில் பார்த்ததும் உண்மை தெரிந்தது—அது ஒரு மீன்பிடிப் படகின் பாய்மரத்தில் ஆடும் எண்ணெய் விளக்கு! எல்லாம் தெரியும் என்ற ஆணவம்தான் அறியாமையின் அடையாளம்.",
+          "kural_recitation": {
+            "tamil_text": "வெண்மை எனப்படுவ தியாதெனின் ஒண்மை\nஉடையம்யாம் என்னும் செருக்கு.",
+            "native_pronunciation_guide": "வெண்-மை · எனப்-படு-வ · தியா-தெ-னின் · ஒண்-மை | உடை-யம்-யாம் · என்-னும் · செருக்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "புல்லறிவு அல்லது அறியாமை என்றால் என்ன என்று கேட்டால், 'நாங்கள் மிகுந்த அறிவு உடையவர்கள்' என்று ஒருவன் தன்னைத்தானே நினைத்துக் கொள்ளும் ஆணவமும் மயக்கமும்தான் என்கிறார் திருவள்ளுவர். எல்லாம் தெரியும் என்று நினைக்கும் கணமே கற்றல் நின்றுவிடும்!",
+          "closing_line": "உண்மையான அறிவு எப்போதும் ஆர்வத்தோடு கற்றுக்கொண்டே இருக்கும்; அறியாமைதான் தனக்கு எல்லாம் தெரியும் என்று கூச்சலிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அறியாமையை உடனே காட்டிக்கொடுக்கும் ஒரே வாக்கியம் எது? 🌟"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'எல்லா நட்சத்திரமும் தெரியும்' என்று ருத்ரன் பெருமை பேசினான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தொலைநோக்கியில் பார்த்த மீனா அது படகு விளக்கு எனக் கண்டாள்! ⛵"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "'எல்லாம் தெரியும்' என்ற ஆணவம்தான் அறியாமையின் அடையாளம்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வெண்மை எனப்படுவ தியாதெனின் ஒண்மை / உடையம்யாம் என்னும் செருக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தன்னை அறிவுடையவன் என நினைக்கும் செருக்கே அறியாமை!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "உண்மை அறிவு கற்றுக்கொண்டே இருக்கும்; அறியாமை ஆணவம் கொள்ளும். 🔭"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 844,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's definition of 'venmai' (shallowness/ignorance) as the pride 'we are wise' to life through a coastal port astronomer vignette where a boastful apprentice mistakes a boat lantern for a comet.",
+          "hook_0_to_3s": "What single sentence instantly proves a person still has lots to learn?",
+          "story": "On a breezy harbour tower long ago, a town astronomer invited young apprentices to chart the faintest constellation above the sea. Loud apprentice Rudra didn't even touch a spyglass—he crossed his arms and declared, 'I already know every star in the sky; there is nothing left for me to learn!' He pointed proudly to a glowing yellow dot near the horizon and named it a brand-new comet. Beside him, quiet nine-year-old Meena peered carefully through the brass lens and spotted gentle waves underneath it: Rudra's grand 'comet' was an oil lantern swinging on a fishing boat mast! Boasting that you already know everything is the clearest mark of ignorance.",
+          "kural_recitation": {
+            "tamil_text": "வெண்மை எனப்படுவ தியாதெனின் ஒண்மை\nஉடையம்யாம் என்னும் செருக்கு.",
+            "native_pronunciation_guide": "VEN-mai E-nap-pa-tu-va THI-yaa-dhe-nin ON-mai / OO-tai-yam-yaam EN-num SE-ruk-ku"
+          },
+          "meaning": "Thiruvalluvar asks and answers a timeless riddle: if someone asks 'What really is ignorance?', the answer is the puffed-up pride that says, 'We are already wise!' The moment you decide you know it all, you stop learning—and mistake a boat lantern for a star.",
+          "closing_line": "True wisdom stays curious, while foolishness shouts that it already knows enough.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What single sentence proves someone still has lots to learn? 🌟"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Rudra boasted he knew every star and spotted a new 'comet'!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Through the spyglass, Meena saw his 'comet' was a boat lantern! ⛵"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Boasting 'I know it all' is the surest disguise ignorance wears."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வெண்மை எனப்படுவ தியாதெனின் ஒண்மை / உடையம்யாம் என்னும் செருக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Ignorance is the conceit that says, 'We are already wise!'"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "True wisdom stays curious; foolishness shouts it knows enough. 🔭"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 845,
+      "chapter_number": 85,
+      "chapter_name_tamil": "புல்லறிவாண்மை",
+      "chapter_name_english": "Ignorance",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Snapped Violin String & the Origami Cranes",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Pretending to know things you have never learned makes other people doubt even the skills you have truly mastered.",
+      "master_script": {
+        "hook_0_to_3s": "One fake boast can make everyone question the one thing you're actually great at.",
+        "story": "Twelve-year-old Ananya could fold breathtaking paper cranes with her eyes half-closed, and her younger brother Sid genuinely admired her craft. At the weekend hobby table, though, someone set down a wooden violin—and instead of saying 'I haven't learned that yet,' Ananya shrugged casually and claimed she tuned violins all the time. She twisted a peg way too hard—TWANG! The string snapped right across the table! Sid blinked, looked from the broken violin back to Ananya's delicate paper cranes, and muttered, 'Hold on... did you really fold those cranes yourself, or did you buy them?' Pretending to know what you never studied puts a cloud of doubt over what you truly mastered.",
+        "kural_narration": {
+          "tamil_line1": "கல்லாத மேற்கொண் டொழுகல் கசடற",
+          "tamil_line2": "வல்லதூஉம் ஐயம் தரும்.",
+          "pronunciation_syllables": "Kal-laa-dha Mer-kon To-zhu-kal Ka-sa-ta-ra | Val-la-dhoo-um Ai-yam Tha-rum",
+          "iso_15919": "kallāta mēṟkoṇ ṭoḻukal kacaṭaṟa / vallatūum aiyam tarum.",
+          "recitation_cadence_note": "Clear, conversational tempo (~89 BPM). Articulate 'Kallaadha · merkon · tozhukal · kasatara' smoothly, savor the classical elongated vowel in 'valladhooum', and close with a crisp, memorable landing on 'aiyam tharum'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar shares a super practical insight: when you pretend to know a subject you have never actually learned, people start wondering if you're faking everything else too—even the things you really, truly worked hard to master!",
+        "memorable_closing_line": "Be honest about what you haven't learned yet, and people will always trust what you truly know."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, crisp contemporary storybook 2.5D animation with sunlit hobby-room wood tones, jewel-colored folded origami paper, and expressive sibling body language.",
+          "color_palette": [
+            "#E76F51 (Origami Coral Red)",
+            "#264653 (Violin Case Slate)",
+            "#E9C46A (Spruce Wood Honey)",
+            "#2A9D8F (Craft Paper Teal)",
+            "#FAF3DD (Hobby Table Cream)"
+          ],
+          "character_design": "Ananya (age 12): neat ponytail, colorful paper scraps near her elbows, wearing a teal cardigan with rolled cuffs, shifting from breezy overconfidence to sheepish honesty. Sid (age 8): curious round glasses, oversized hoodie, holding a tiny coral origami crane and tilting his head in skeptical confusion. Cozy sunlit community craft table with origami trays and a wooden violin case.",
+          "motion_graphics_and_icons": "Crisp origami-fold crease sparkles around the cranes, comic jagged 'TWANG!' soundwave erupting from the violin peg, floating doubt-cloud question marks drifting over the paper cranes, and an Olai Chuvadi scroll folded at the corner like an origami wing."
+        },
+        "audio_direction": {
+          "bgm": "Starts with nimble pizzicato violin and crisp paper-folding percussion (102 BPM); stops abruptly on the snapped string at 0:12 followed by a comical silent beat; shifts at 0:24 into poised classical Tamil veena and gentle mridangam; wraps with warm, honest acoustic guitar and strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp paper crease fold + light pizzicato pluck"
+            },
+            {
+              "time": "0:08",
+              "cue": "Creaking wooden violin peg twisting tighter and tighter"
+            },
+            {
+              "time": "0:12",
+              "cue": "Sharp metallic string snap 'TWANG!' + sudden room hush"
+            },
+            {
+              "time": "0:18",
+              "cue": "Curious question-mark 'hmm?' woodblock double-tap"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm veena resonance + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Clean origami crane wing-flap pop + gentle harp resolve"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded modern sans-serif with deep slate outline, warm cream fill, and '#E76F51' origami-coral karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A row of stunning, jewel-colored origami cranes stands proudly on a wooden table—until a sudden cartoon shadow of a giant question mark sweeps across them.",
+            "graphics_and_overlays": "Bold floating tag: 'Real Talent... Suddenly Doubted?!'",
+            "audio_and_sfx": "Crisp paper fold + subtle pizzicato mystery chord.",
+            "on_screen_caption_en": "One fake boast can make people doubt what you're truly great at. 🦢"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ananya effortlessly finishes a coral origami crane as little brother Sid watches in admiration; then someone sets down a violin and Ananya waves confidently, claiming she tunes them all the time.",
+            "graphics_and_overlays": "Badge check: 'Origami: Master ✓ · Violin Tuning: Never Learned!'",
+            "audio_and_sfx": "Lively pizzicato + tightening wooden peg creak.",
+            "on_screen_caption_en": "Ananya mastered origami—but pretended she could tune a violin too!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ananya cranks the peg too far—TWANG! The string snaps and curls up! Sid stares at the violin, then squints skeptically at Ananya's handmade paper cranes.",
+            "graphics_and_overlays": "Jagged comic 'TWANG!!' + drifting '?' bubbles over the origami cranes.",
+            "audio_and_sfx": "Loud snapped violin string + comic silence + double woodblock 'hmm?'",
+            "on_screen_caption_en": "TWANG! Suddenly Sid wondered if she even folded her cranes herself!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ananya sets the violin gently back in its case and tells Sid honestly, 'I don't know violin—let's ask the music teacher.' The gray doubt-cloud over her cranes begins to clear.",
+            "graphics_and_overlays": "Clean equation: 'Faking 1 Skill ➔ Doubt Over Real Skills'.",
+            "audio_and_sfx": "Soft acoustic guitar exhale leading into tanpura hum.",
+            "on_screen_caption_en": "Faking what you don't know casts doubt on what you truly mastered."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls smoothly across the sunlit craft table, with an origami-folded corner accent lighting up each Tamil seer in 4+3 cadence.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gliding coral-gold highlight + phonetic line.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கல்லாத மேற்கொண் டொழுகல் கசடற / வல்லதூஉம் ஐயம் தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Clear visual metaphor: a kid wearing a badge that says 'Mastered!' adds a wobbly paper mask saying 'Expert at Everything'—making friends squint at the real badge too; taking off the fake mask makes the real badge shine bright.",
+            "graphics_and_overlays": "Clean icon flow: 'Pretending to Know ➔ Doubt · Honesty ➔ Lasting Trust!'",
+            "audio_and_sfx": "Warm acoustic guitar and bright strings.",
+            "on_screen_caption_en": "Pretending to know unlearned skills makes others doubt your real ones!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Ananya happily shows Sid how to fold his very first paper crane step by step, placing it in line with the row of cranes to loop smoothly back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #845 · Chapter 85: Ignorance' with origami crane icon.",
+            "audio_and_sfx": "Crisp paper fold + warm harp chord.",
+            "on_screen_caption_en": "Be honest about what's new, and everyone trusts what you truly know. 🎻"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 845,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates 'கல்லாத மேற்கொண்டு ஒழுகல்' (pretending to know what one has not studied) causing doubt over 'கசடற வல்லது' (flawless real mastery) through relatable sibling dialogue over origami and violin tuning.",
+          "hook_0_to_3s": "ஒரு பொய்ப் பெருமை, நீங்கள் உண்மையிலேயே சிறப்பாகச் செய்யும் திறமையின் மீதும் சந்தேகத்தை உண்டாக்கிவிடும்.",
+          "story": "பன்னிரண்டு வயது அனன்யா அழகான காகிதப் பறவைகளை மிக நேர்த்தியாக மடிப்பாள்; அவளுடைய தம்பி சித் அதைப் பார்த்து எப்போதும் வியப்பான். வார இறுதி கைவினை மேசையில் ஒரு வயலின் வைக்கப்பட்டிருந்தது. 'எனக்கு இது தெரியாது' என்று சொல்வதற்குப் பதிலாக, 'வயலின் சுருதி சேர்ப்பதெல்லாம் எனக்குச் சாதாரணம்!' என்று அனன்யா திருகையை அழுத்தித் திருகினாள்—டங்! கம்பி அறுந்து தெறித்தது! அதைப் பார்த்த சித், 'இரு அக்கா... அந்தக் காகிதப் பறவைகளையாவது நீதான் மடித்தாயா, இல்லை கடையில் வாங்கினாயா?' என்று சந்தேகத்தோடு கேட்டான்.",
+          "kural_recitation": {
+            "tamil_text": "கல்லாத மேற்கொண் டொழுகல் கசடற\nவல்லதூஉம் ஐயம் தரும்.",
+            "native_pronunciation_guide": "கல்-லா-த · மேற்-கொண் · டொழு-கல் · கச-டற | வல்-ல-தூஉ · மை-யம் · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் கற்காத விஷயங்களையும் கற்றவர் போல நடித்துக் காட்டினால், நாம் உண்மையிலேயே குற்றமற நன்கு கற்றுத் தேர்ந்த திறமைகளின் மீதும் மற்றவர்களுக்குச் சந்தேகம் வந்துவிடும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "தெரியாததைத் தெரியாது என்று நேர்மையாகச் சொன்னால், நமக்குத் தெரிந்த திறமையை உலகம் எப்போதும் நம்பும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரு பொய்ப் பெருமை உங்கள் உண்மைத் திறமையிலும் சந்தேகம் தரும். 🦢"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "காகிதக் கலையில் சிறந்த அனன்யா, வயலின் தெரியும் என நடித்தாள்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "டங்! கம்பி அறுந்ததும் தம்பிக்கு அவள் பறவைகளிலும் சந்தேகம்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தெரியாததை நடித்தால், தெரிந்த திறமையிலும் ஐயம் வரும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கல்லாத மேற்கொண் டொழுகல் கசடற / வல்லதூஉம் ஐயம் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கல்லாததை நடித்தால் கசடறக் கற்றதிலும் சந்தேகம் உண்டாகும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "தெரியாததை நேர்மையாகச் சொன்னால், தெரிந்த திறமை நம்பப்படும். 🎻"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 845,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's sharp psychology—that pretending to know unlearned things undermines trust in one's genuine mastery—through sibling banter over origami cranes and a snapped violin string.",
+          "hook_0_to_3s": "One fake boast can make everyone question the one thing you're actually great at.",
+          "story": "Twelve-year-old Ananya could fold breathtaking paper cranes with her eyes half-closed, and her younger brother Sid genuinely admired her craft. At the weekend hobby table, though, someone set down a wooden violin—and instead of saying 'I haven't learned that yet,' Ananya shrugged casually and claimed she tuned violins all the time. She twisted a peg way too hard—TWANG! The string snapped right across the table! Sid blinked, looked from the broken violin back to Ananya's delicate paper cranes, and muttered, 'Hold on... did you really fold those cranes yourself, or did you buy them?' Pretending to know what you never studied puts a cloud of doubt over what you truly mastered.",
+          "kural_recitation": {
+            "tamil_text": "கல்லாத மேற்கொண் டொழுகல் கசடற\nவல்லதூஉம் ஐயம் தரும்.",
+            "native_pronunciation_guide": "KAL-laa-dha MER-kon TO-zhu-kal KA-sa-ta-ra / VAL-la-dhoo-um AI-yam THUH-rum"
+          },
+          "meaning": "Thiruvalluvar shares a super practical insight: when you pretend to know a subject you have never actually learned, people start wondering if you're faking everything else too—even the things you really, truly worked hard to master!",
+          "closing_line": "Be honest about what you haven't learned yet, and people will always trust what you truly know.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "One fake boast can make people doubt what you're truly great at. 🦢"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ananya mastered origami—but pretended she could tune a violin too!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "TWANG! Suddenly Sid wondered if she even folded her cranes herself!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Faking what you don't know casts doubt on what you truly mastered."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கல்லாத மேற்கொண் டொழுகல் கசடற / வல்லதூஉம் ஐயம் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Pretending to know unlearned skills makes others doubt your real ones!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Be honest about what's new, and everyone trusts what you truly know. 🎻"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 846,
+      "chapter_number": 85,
+      "chapter_name_tamil": "புல்லறிவாண்மை",
+      "chapter_name_english": "Ignorance",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Spotless Kurta, Bursty Satchel: What Clothes Cannot Hide",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Polishing how we look on the outside while refusing to notice and fix our inner mistakes is shallow ignorance; real dignity comes from correcting our faults.",
+      "master_script": {
+        "hook_0_to_3s": "Zip, brush, polish—Kavin shined his shoes to a mirror gleam while his bursting satchel hid three unreturned borrowed things!",
+        "story": "Ten-year-old Kavin spent twenty minutes ironing his festival kurta and slicking down his hair for school assembly, proud of looking spotless. The instant he bent down on stage to grab a dropped chalk piece, his overstuffed satchel popped its brass clasp! Out tumbled Maya's lost compass, Arjun's bent wooden ruler, and two overdue library books—clattering right across the wooden floor in front of everyone. Kavin's ears turned bright red as he knelt to gather them. A crisp shirt could hide dust, not careless habits; fixing what was wrong inside mattered far more than dressing up the outside.",
+        "kural_narration": {
+          "tamil_line1": "அற்றம் மறைத்தலோ புல்லறிவு தம்வயின்",
+          "tamil_line2": "குற்றம் மறையா வழி.",
+          "pronunciation_syllables": "At-ram Ma-raith-tha-lo Pul-la-ri-vu Tham-va-yin | Kut-ram Ma-rai-yaa Va-zhi",
+          "iso_15919": "aṟṟam maṟaittalō pullaṟivu tamvayiṉ / kuṟṟam maṟaiyā vaḻi.",
+          "recitation_cadence_note": "Crisp, reflective tempo (~88 BPM). Deliver the first four seers ('Atram · maraiththalo · pullarivu · thamvayin') with clear, rhythmic contrast, pause lightly after 'thamvayin', and give firm, thoughtful weight to 'குற்றம் மறையா வழி' ('kutram maraiyaa vazhi')."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar points out a funny truth about shallow thinking: if we do not notice and fix the mistakes inside our own character, what good is carefully covering up our outside with neat clothes? Real respectability begins when we spot our faults and make them right.",
+        "memorable_closing_line": "Spotless clothes never hide an unfixed habit; true polish starts inside."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive 2.5D comic-storybook animation with crisp linework, playful slapstick timing, warm sunlit school-hall wood tones, and bright pops of color on tumbling school supplies.",
+          "color_palette": [
+            "#E76F51 (Terracotta Stage Curtain)",
+            "#F4A261 (Marigold Festival Kurta)",
+            "#2A9D8F (Chalkboard Teal)",
+            "#264653 (Deep Ink Navy)",
+            "#FAF3E0 (Crisp Assembly Ivory)"
+          ],
+          "character_design": "Kavin (age 10): neat side-parted hair, bright marigold cotton kurta, oversized leather satchel bulging with colorful straps, expressive eyebrows. Bustling sunlit school assembly hall with wooden stage planks and curious classmates.",
+          "motion_graphics_and_icons": "Sparkle-shine bursts on polished shoes that comical-clatter into floating borrowed-item tags ('Maya's Compass!', 'Overdue Book!'), transitioning to a golden Olai Chuvadi scroll with an inner-heart polish glow."
+        },
+        "audio_direction": {
+          "bgm": "Opens with bouncy marimba and woodblock pizzicato (112 BPM) for Kavin's primping; comical brass-slide stumble at 0:11; shifts at 0:24 into calm Tamil veena and bamboo flute for the Kural; resolves with warm acoustic guitar and hand-claps at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Snappy brush-swish + sparkling shoe-shine 'ting!'"
+            },
+            {
+              "time": "0:06",
+              "cue": "Steam-iron hiss + proud collar-pat thump"
+            },
+            {
+              "time": "0:11",
+              "cue": "Brass clasp 'SNAP!' + comical wooden clatter of compass, ruler, and books"
+            },
+            {
+              "time": "0:18",
+              "cue": "Soft sigh + gentle footsteps returning items to classmates"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + resonant tanpura drone"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm chime + cheerful school-bell resolve"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif with '#264653' navy outline, clean ivory fill, and '#F4A261' marigold-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of Kavin buffing his shoes until they glint like mirrors, while behind his back his bulging satchel visibly strains against a shaking brass buckle.",
+            "graphics_and_overlays": "Sparkle arrows pointing to shoes ('SPOTLESS!') and trembling arrows pointing to satchel ('UH-OH...').",
+            "audio_and_sfx": "Snappy brush-swish + shiny 'ting!' + creaking leather strain.",
+            "on_screen_caption_en": "Mirror-bright shoes, bursting satchel of secrets! ✨🎒"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavin checks his reflection in a classroom window, smoothing his crisp marigold kurta and marching proudly onto the wooden assembly stage.",
+            "graphics_and_overlays": "Playful checklist ticks: 'Pressed kurta? Check! · Neat hair? Check! · Honest habits? ...'",
+            "audio_and_sfx": "Bouncy marimba rhythm + proud marching footsteps.",
+            "on_screen_caption_en": "Kavin spent twenty minutes making his outside look spotless."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin bends to pick up a chalk stick—SNAP! His satchel springs open, spilling Maya's compass, Arjun's ruler, and overdue library books across the stage as classmates blink in surprise.",
+            "graphics_and_overlays": "Comic impact lines + popping labels on each tumbled item.",
+            "audio_and_sfx": "Brass clasp snap + comedic wooden clatter + gentle tuba dip.",
+            "on_screen_caption_en": "One bow—and every unreturned item clattered across the stage!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "With red ears but steady hands, Kavin gathers the items, apologizes to Maya and Arjun, and watches a warm golden light swirl up from his honest handshake into a palm-leaf scroll.",
+            "graphics_and_overlays": "Clean split graphic: 'Outside Polish' fading softly while 'Inside Honesty' glows bright.",
+            "audio_and_sfx": "Soft marimba transition into serene bamboo flute.",
+            "on_screen_caption_en": "Neat clothes cannot hide an unfixed mistake inside."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unrolls over warm chalkboard teal, illuminating each Tamil seer in 4+3 cadence with a glowing marigold dot.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden syllable marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam pulse accompanying Kural recitation.",
+            "on_screen_caption_en": "அற்றம் மறைத்தலோ புல்லறிவு தம்வயின் / குற்றம் மறையா வழி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated split-screen: a child scrubbing mud off a jacket while ignoring a tangled knot of unkind habits, then untangling the inner knot so both heart and smile shine naturally.",
+            "graphics_and_overlays": "Icon flow: 'Spot Faults Inside ➔ Fix Them Honestly ➔ Real Dignity!'",
+            "audio_and_sfx": "Warm acoustic guitar and gentle harp arpeggios.",
+            "on_screen_caption_en": "Fixing inner mistakes matters far more than dressing up the outside."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kavin zips his now-tidy satchel cleanly, hands back the last library book with a genuine nod, and steps off stage as the camera loops smoothly back to his shiny shoes.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #846 · Chapter 85: Ignorance'",
+            "audio_and_sfx": "Cheerful acoustic resolve + crisp chime.",
+            "on_screen_caption_en": "Spotless clothes never hide an unfixed habit; true polish starts inside. 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 846,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Preserves Mu. Varadarajan and Parimelazhagar's classical distinction between external appearance ('ஆடையால் அற்றம் மறைத்தல்') and removing inner character flaws ('தம்வயின் குற்றம் நீக்குதல்') through a lighthearted Tamil school-assembly scene.",
+          "hook_0_to_3s": "பளிச், பளிச்! ஷூவைக் கண்ணாடி போலத் துடைத்த கவின், புத்தகப் பையில் திருப்பித் தராத மூன்று பொருட்களை ஒளித்து வைத்திருந்தான்!",
+          "story": "பத்து வயசு கவின் பள்ளி விழாவுக்காக இருபது நிமிஷம் தன் புதுச் சட்டையை அயர்ன் செய்து, தலை வாரிப் பளபளன்னு மேடைக்குப் போனான். கீழே விழுந்த சாக்பீஸை எடுக்க அவன் குனிந்த நொடியில், பிதுங்கி வழிந்த அவன் பையின் கொக்கி 'பட்'னு திறந்துவிட்டது! மாயாவின் காம்பஸ், அர்ஜுனின் அளவுகோல், இரண்டு நூலகப் புத்தகங்கள் எல்லாம் மேடை முழுக்க 'கடகட'ன்னு உருண்டு விழுந்தன. வெட்கத்தில் காது சிவக்கக் கவின் அவற்றை அள்ளினான். பளிச்சென்ற ஆடை வெளிப்புறத்தை மறைக்கலாம்; ஆனால் உள்ளிருக்கும் தவறைத் திருத்தாமல் அலங்காரம் செய்வது பயனில்லை என்று அவனுக்குப் புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "அற்றம் மறைத்தலோ புல்லறிவு தம்வயின்\nகுற்றம் மறையா வழி.",
+            "native_pronunciation_guide": "அற்-றம் · மறைத்-த-லோ · புல்-ல-றி-வு · தம்-வ-யின் | குற்-றம் · மறை-யா · வழி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நம்மிடம் இருக்கும் உள்ளக் குற்றங்களை உணர்ந்து அவற்றைத் திருத்திக் கொள்ளாதபோது, வெளிப்புற உடலை மட்டும் ஆடையால் அழகாக மறைத்துக் கொள்வது சிற்றறிவே என்கிறார் திருவள்ளுவர். முதலில் நம் தவறுகளைச் சரிசெய்வதே உண்மையான அறிவு!",
+          "closing_line": "பளிச்சென்ற உடை நம் தவறை மறைக்காது; உண்மையான அழகு உள்ளத்தைப் பண்படுத்துவதில் தொடங்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பளபளக்கும் ஷூ, ஆனால் பை நிறைய ஒளித்த பொருட்கள்! ✨🎒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வெளித்தோற்றம் பளிச்சென்று இருக்கக் கவின் நேரம் செலவிட்டான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "குனிந்ததும் திருப்பித் தராத பொருட்கள் மேடையில் உருண்டன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உள்ளிருக்கும் தவறை நல்ல ஆடை மறைக்க முடியாது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அற்றம் மறைத்தலோ புல்லறிவு தம்வயின் / குற்றம் மறையா வழி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நம் குற்றங்களைத் திருத்தாமல் வெளித்தோற்றத்தை மட்டும் மறைப்பது புல்லறிவு."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உண்மையான அழகு உள்ளத்தைத் திருத்துவதில் தொடங்கும். 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 846,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's classical contrast between covering external nakedness ('அற்றம்') and failing to remove inner faults ('குற்றம்') into a relatable, age-appropriate comic school-assembly mishap about polishing one's outfit while hiding careless habits.",
+          "hook_0_to_3s": "Zip, brush, polish—Kavin shined his shoes to a mirror gleam while his bursting satchel hid three unreturned borrowed things!",
+          "story": "Ten-year-old Kavin spent twenty minutes ironing his festival kurta and slicking down his hair for school assembly, proud of looking spotless. The instant he bent down on stage to grab a dropped chalk piece, his overstuffed satchel popped its brass clasp! Out tumbled Maya's lost compass, Arjun's bent wooden ruler, and two overdue library books—clattering right across the wooden floor in front of everyone. Kavin's ears turned bright red as he knelt to gather them. A crisp shirt could hide dust, not careless habits; fixing what was wrong inside mattered far more than dressing up the outside.",
+          "kural_recitation": {
+            "tamil_text": "அற்றம் மறைத்தலோ புல்லறிவு தம்வயின்\nகுற்றம் மறையா வழி.",
+            "native_pronunciation_guide": "AT-ram MA-raith-tha-lo PUL-la-ri-vu THAM-va-yin / KUT-ram MA-rai-yaa VA-zhi"
+          },
+          "meaning": "Poet Thiruvalluvar points out a funny truth about shallow thinking: if we do not notice and fix the mistakes inside our own character, what good is carefully covering up our outside with neat clothes? Real respectability begins when we spot our faults and make them right.",
+          "closing_line": "Spotless clothes never hide an unfixed habit; true polish starts inside.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Mirror-bright shoes, bursting satchel of secrets! ✨🎒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin spent twenty minutes making his outside look spotless."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One bow—and every unreturned item clattered across the stage!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Neat clothes cannot hide an unfixed mistake inside."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அற்றம் மறைத்தலோ புல்லறிவு தம்வயின் / குற்றம் மறையா வழி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Fixing inner mistakes matters far more than dressing up the outside."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Spotless clothes never hide an unfixed habit; true polish starts inside. 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 847,
+      "chapter_number": 85,
+      "chapter_name_tamil": "புல்லறிவாண்மை",
+      "chapter_name_english": "Ignorance",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Chatterbox Squirrel Who Gave Away the Walnut Hollow",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Failing to guard precious secrets and wise counsel brings heavy trouble right back onto our own shoulders.",
+      "master_script": {
+        "hook_0_to_3s": "\"Tell nobody where the winter walnut hollow is!\" warned the old hill-mynah.",
+        "story": "High in the misty banyan canopy, an elder hill-mynah trusted young squirrel Chittu with two rare gifts: the secret location of a hidden walnut hollow and careful counsel to keep quiet until the rains arrived. Before sunset, Chittu puffed out his fluffy tail and bragged about his secret stash to a blue jay, two curious crows, and a troop of chatterbox macaques! When storm clouds rolled in at dawn, Chittu scampered to the hollow and found nothing left except three empty walnut shells. Nobody had tricked him; letting precious counsel and a trusted secret slip had brought the whole trouble right onto himself.",
+        "kural_narration": {
+          "tamil_line1": "அருமறை சோரும் அறிவிலான் செய்யும்",
+          "tamil_line2": "பெருமிறை தானே தனக்கு.",
+          "pronunciation_syllables": "A-ru-ma-rai So-rum A-ri-vi-laan Sey-yum | Pe-ru-mi-rai Thaa-ne Tha-nak-ku",
+          "iso_15919": "arumaṟai cōrum aṟivilāṉ ceyyum / perumiṟai tāṉē taṉakku.",
+          "recitation_cadence_note": "Cautionary, storytelling cadence (~88 BPM). Flow smoothly across 'Arumarai · sorum · arivilaan · seyyum', pause cleanly after 'seyyum', and let 'பெருமிறை தானே தனக்கு' ('perumirai thaane thanakku') land with clear, sober emphasis."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns that a careless person who lets precious secrets slip or ignores rare, wise guidance ends up causing huge trouble for themselves—no enemy is needed when our own carelessness hurts us!",
+        "memorable_closing_line": "Guard wise words and trusted secrets, or your own carelessness will become your biggest trouble."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush painted-woodland 2.5D fable animation with dappled banyan-leaf sunlight, shifting into cool indigo monsoon twilight when the hollow is discovered empty.",
+          "color_palette": [
+            "#386641 (Banyan Canopy Green)",
+            "#BC6C25 (Warm Walnut Amber)",
+            "#DDA15E (Golden Squirrel Fur)",
+            "#3D5A80 (Monsoon Twilight Blue)",
+            "#FEFAE0 (Misty Morning Cream)"
+          ],
+          "character_design": "Chittu the palm squirrel: three crisp cream stripes along a chestnut back, oversized expressive tail, eager twitching nose. Elder hill-mynah: glossy midnight-blue feathers, bright yellow beak, calm watchful eyes. Supporting woodland cast of blue jay, crows, and macaques in a sprawling banyan grove.",
+          "motion_graphics_and_icons": "Glowing padlock-shaped speech bubble that leaks golden whisper-sparks when Chittu brags, turning into cartoon rainclouds over an empty hollow, then parting to unveil a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with nimble wooden flute and light tabla taps (106 BPM) matching Chittu's scampering; deepens into a moody low-string hush at 0:13; shifts at 0:24 into classical Tamil flute and veena; finishes with gentle, wise acoustic guitar at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp hill-mynah whistle + rustling banyan leaves"
+            },
+            {
+              "time": "0:06",
+              "cue": "Excited squirrel chittering + crow caws and monkey chatter"
+            },
+            {
+              "time": "0:12",
+              "cue": "Distant monsoon thunder rumble + hollow wooden echo of three empty shells"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft raindrop patters + quiet squirrel sigh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + soft chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle forest wind-chime + warm harp chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Warm storybook serif-rounded font with '#3D5A80' slate-navy outline, cream fill, and '#DDA15E' amber-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "The elder hill-mynah leans down from a mossy banyan branch, holding one wing gently over her beak as she whispers to wide-eyed Chittu the squirrel.",
+            "graphics_and_overlays": "Floating golden speech-bubble padlock: 'KEEP THIS SECRET!'",
+            "audio_and_sfx": "Clear hill-mynah whistle + hushed leaf rustle.",
+            "on_screen_caption_en": "\"Tell nobody where the walnut hollow is!\" 🐦🤫"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Unable to hold it in, Chittu bounds from branch to branch with a puffed-up tail, excitedly pointing toward the hollow while a blue jay, two crows, and macaques lean in eagerly.",
+            "graphics_and_overlays": "Glowing whisper-sparks escaping Chittu's cracked padlock icon.",
+            "audio_and_sfx": "Playful flute trills + excited chittering and bird calls.",
+            "on_screen_caption_en": "Before sunset, Chittu bragged to every bird and monkey in the grove."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Under cool monsoon clouds at dawn, Chittu peeks into the hidden banyan hollow—only three cracked walnut shells rattle inside while distant macaques munch happily.",
+            "graphics_and_overlays": "Hollow echo rings rippling out from the empty tree cavity.",
+            "audio_and_sfx": "Distant thunder + hollow shell clink + soft descending flute.",
+            "on_screen_caption_en": "By morning, only three empty walnut shells remained!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Chittu tucks his tail quietly beside the hill-mynah on a dry branch, realizing no one tricked him—his own loose tongue caused the loss—as a golden leaf unfurls into the scroll.",
+            "graphics_and_overlays": "Soft glowing label: 'Careless Words ➔ Self-Made Trouble'",
+            "audio_and_sfx": "Gentle rain patter blending into serene veena strings.",
+            "on_screen_caption_en": "Nobody tricked Chittu; his own loose tongue caused the trouble."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls across the sunlit banyan canopy, lighting each Tamil seer in 4+3 cadence with a glowing amber acorn marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing amber highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil bamboo flute and veena accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அருமறை சோரும் அறிவிலான் செய்யும் / பெருமிறை தானே தனக்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated fable vignette: a glowing treasure-box of wise advice and trusted secrets—when guarded carefully, it shelters the woodland; when carelessly spilled, storm clouds gather.",
+            "graphics_and_overlays": "Clean icon flow: 'Guard Wise Counsel & Secrets ➔ Stay Safe & Steady'",
+            "audio_and_sfx": "Warm acoustic guitar and gentle santoor.",
+            "on_screen_caption_en": "Ignoring rare advice or spilling secrets brings big trouble on yourself."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Chittu carefully stashes fresh seeds in a new hidden nook and gives the elder hill-mynah a quiet, knowing nod before scampering cleanly back to the opening banyan branch.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #847 · Chapter 85: Ignorance'",
+            "audio_and_sfx": "Warm woodland harp chord + soft chime.",
+            "on_screen_caption_en": "Guard wise words and trusted secrets before carelessness hurts you. 🌰"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 847,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures both Tamil commentarial shades of 'அருமறை'—அரிய மறைபொருள் (Mu. Varadarajan) and அரிய அறிவுரை (Parimelazhagar & Solomon Pappaiya)—through a classic banyan-grove fable of a young palm squirrel (அணில்) and a wise hill-mynah (மலைமைனா).",
+          "hook_0_to_3s": "\"மழைக்காலத்து வால்நட் பொந்து எங்கே இருக்குன்னு யார்கிட்டயும் சொல்லாதே!\" என்று எச்சரித்தது பெரிய மலைமைனா.",
+          "story": "ஆலமரத்தின் உயரமான கிளையில், அறிவுள்ள மலைமைனா குட்டி அணில் சிட்டுவிடம் இரண்டு அரிய பொக்கிஷங்களை ஒப்படைத்தது: ரகசிய வால்நட் பொந்தின் இடமும், மழை வரும் வரை அமைதியாக இருக்க வேண்டும் என்ற அறிவுரையும்! ஆனால் மாலை ஆவதற்குள் சிட்டு தன் வாலைச் சிலுப்பிக் கொண்டு நீலக்குருவி, காகங்கள், குரங்குக் கூட்டம் எல்லாரிடமும் பெருமையாகச் சொல்லிவிட்டது. விடியற்காலை மழை மேகம் சூழ்ந்ததும் பொந்துக்கு ஓடிய சிட்டு கண்டது வெறும் மூன்று காலி ஓடுகளைத்தான்! யாரும் அதை ஏமாற்றவில்லை; அரிய அறிவுரையையும் ரகசியத்தையும் காக்காததால் தனக்குத் தானே பெருந்துன்பம் தேடிக் கொண்டது.",
+          "kural_recitation": {
+            "tamil_text": "அருமறை சோரும் அறிவிலான் செய்யும்\nபெருமிறை தானே தனக்கு.",
+            "native_pronunciation_guide": "அரு-மறை · சோ-ரும் · அறி-வி-லான் · செய்-யும் | பெரு-மிறை · தா-னே · தனக்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மனத்தில் வைத்துக் காக்க வேண்டிய அரிய ரகசியத்தையும், நல்வழி காட்டும் அரிய அறிவுரையையும் தவறவிடும் அறிவில்லாதவன், வேறு யாரும் செய்யாமலேயே தனக்குத் தானே பெரிய துன்பத்தை உண்டாக்கிக் கொள்வான் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "அரிய அறிவுரையையும் நம்பிக்கையான ரகசியத்தையும் காத்துக்கொள்; இல்லையெனில் நம் கவனக்குறைவே நமக்குப் பெருந்துன்பமாகும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"ரகசியப் பொந்தை யார்கிட்டயும் சொல்லாதே!\" 🐦🤫"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மாலையிலேயே சிட்டு காடு முழுக்கப் பெருமையாகச் சொல்லிவிட்டது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "காலையில் பொந்தில் வெறும் மூன்று காலி ஓடுகள் மட்டுமே மிஞ்சின!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தன் கவனக்குறைவால் சிட்டு தனக்குத் தானே துன்பம் தேடிக் கொண்டது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அருமறை சோரும் அறிவிலான் செய்யும் / பெருமிறை தானே தனக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அரிய ரகசியத்தையும் அறிவுரையையும் காக்காதவன் தனக்கே தீங்கு செய்துகொள்வான்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "அரிய அறிவுரையையும் ரகசியத்தையும் கவனமாகக் காத்துக்கொள். 🌰"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 847,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Harmonizes both classical Tamil readings of 'அருமறை'—a guarded secret (Mu. Varadarajan, V.V.S. Aiyar) and precious wise counsel (Parimelazhagar, Solomon Pappaiya)—inside a crisp woodland animal fable for ages 5–12.",
+          "hook_0_to_3s": "\"Tell nobody where the winter walnut hollow is!\" warned the old hill-mynah.",
+          "story": "High in the misty banyan canopy, an elder hill-mynah trusted young squirrel Chittu with two rare gifts: the secret location of a hidden walnut hollow and careful counsel to keep quiet until the rains arrived. Before sunset, Chittu puffed out his fluffy tail and bragged about his secret stash to a blue jay, two curious crows, and a troop of chatterbox macaques! When storm clouds rolled in at dawn, Chittu scampered to the hollow and found nothing left except three empty walnut shells. Nobody had tricked him; letting precious counsel and a trusted secret slip had brought the whole trouble right onto himself.",
+          "kural_recitation": {
+            "tamil_text": "அருமறை சோரும் அறிவிலான் செய்யும்\nபெருமிறை தானே தனக்கு.",
+            "native_pronunciation_guide": "A-ru-ma-rai SO-rum A-ri-vi-laan SEY-yum / PE-ru-mi-rai THAA-ne THA-nak-ku"
+          },
+          "meaning": "Thiruvalluvar warns that a careless person who lets precious secrets slip or ignores rare, wise guidance ends up causing huge trouble for themselves—no enemy is needed when our own carelessness hurts us!",
+          "closing_line": "Guard wise words and trusted secrets, or your own carelessness will become your biggest trouble.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Tell nobody where the walnut hollow is!\" 🐦🤫"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Before sunset, Chittu bragged to every bird and monkey in the grove."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "By morning, only three empty walnut shells remained!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Nobody tricked Chittu; his own loose tongue caused the trouble."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அருமறை சோரும் அறிவிலான் செய்யும் / பெருமிறை தானே தனக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Ignoring rare advice or spilling secrets brings big trouble on yourself."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Guard wise words and trusted secrets before carelessness hurts you. 🌰"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 848,
+      "chapter_number": 85,
+      "chapter_name_tamil": "புல்லறிவாண்மை",
+      "chapter_name_english": "Ignorance",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Sinking Bottle-Raft: Neither Listening Nor Thinking",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Someone who neither acts on helpful advice nor thinks things through on their own becomes a heavy burden to everyone around them.",
+      "master_script": {
+        "hook_0_to_3s": "\"I'll build the rainwater raft my own way,\" declared Dev, tossing the sketch right into the grass.",
+        "story": "Nine-year-old Dev and his older sister Tara had one sunny afternoon to build a floating bottle-raft for the pond race. Tara pointed out that every bottle cap needed to be twisted tight and the bamboo poles lashed in a crisscross, yet Dev waved her off without checking a single knot himself. When Tara asked how he planned to balance the deck instead, Dev just shrugged—he had no plan of his own either! Halfway through their back-and-forth, their half-tied raft drifted off the bank, filled with water, and sank straight into the reeds. Watching bubbles pop to the surface, Dev finally chuckled at himself and reached for the twine: refusing both good guidance and your own clear thinking only weighs down the whole team.",
+        "kural_narration": {
+          "tamil_line1": "ஏவவும் செய்கலான் தான்தேறான் அவ்வுயிர்",
+          "tamil_line2": "போஒம் அளவுமோர் நோய்.",
+          "pronunciation_syllables": "E-va-vum Sey-ka-laan Thaan-dhe-raan Av-vu-yir | Po-om A-la-vu-mor Noi",
+          "iso_15919": "ēvavum ceykalāṉ tāṉtēṟāṉ avvuyir / pōom aḷavumōr nōy.",
+          "recitation_cadence_note": "Steady, emphatic cadence (~86 BPM). Articulate the contrast clearly across 'Evavum seykalaan' (won't do when told) and 'Thaandheraan' (won't figure out himself), pause briefly after 'avvuyir', and elongate the classical alapedai 'போஒம்' ('po-om') smoothly before landing firmly on 'alavumor noi'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar describes a tough truth in plain words: if someone will not do what is right even when wise friends guide them, and will not figure it out for themselves either, their stubbornness becomes a constant headache and burden for the world around them.",
+        "memorable_closing_line": "Either steer with your own clear thinking or welcome a helpful compass, because drifting stubbornly sinks every boat."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant sunlit 2.5D animated storybook style with sparkling pond reflections, tactile bamboo and cotton-twine textures, and lively sibling expressions.",
+          "color_palette": [
+            "#0096C7 (Pond Ripple Blue)",
+            "#52B788 (Reed Bank Emerald)",
+            "#FFB703 (Afternoon Sun Gold)",
+            "#FB8500 (Bamboo Twine Orange)",
+            "#F1FAEE (Cloud Foam White)"
+          ],
+          "character_design": "Dev (age 9): messy curls, rolled-up denim shorts, bright orange tee, holding loose twine. Tara (age 11): braided hair with a green ribbon, practical teal shirt, holding a chalk-drawn raft diagram. Sunlit village pond edge lined with reeds and floating lily pads.",
+          "motion_graphics_and_icons": "Playful twin-gauge meter showing 'Listens to Advice: 0%' and 'Own Plan: 0%', comical cartoon water-bubbles rising from the sunken raft, transitioning into a golden Olai Chuvadi scroll floating over calm pond ripples."
+        },
+        "audio_direction": {
+          "bgm": "Starts with brisk acoustic ukulele and shaker groove (110 BPM) for sibling banter; comedic glug-glug bass slide at 0:13 as the raft sinks; transitions at 0:24 into grounded Tamil veena and flute; rises into an upbeat cooperative acoustic finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Paper-sketch flutter + cheeky twine snap"
+            },
+            {
+              "time": "0:07",
+              "cue": "Loose plastic bottles rattling + casual shoulder-shrug squeak"
+            },
+            {
+              "time": "0:13",
+              "cue": "Splash + comical 'bloop-bloop-glug!' sinking bubbles"
+            },
+            {
+              "time": "0:19",
+              "cue": "Shared sibling chuckle + firm bamboo knot pull"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + water-chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Smooth raft glide splash + bright acoustic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded bold font with '#023E8A' deep water-navy outline, crisp white fill, and '#FFB703' sunlit-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Dev playfully tosses Tara's neatly drawn raft blueprint onto the grassy pond bank while holding a tangled bundle of bamboo sticks and plastic bottles.",
+            "graphics_and_overlays": "Flying paper-sketch trail with bold stamp: 'NO PLAN NEEDED!'",
+            "audio_and_sfx": "Paper flutter + upbeat ukulele strum.",
+            "on_screen_caption_en": "\"I'll build the raft my own way!\" — Dev tossed the sketch aside. 🛶"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Tara points to loose bottle caps and asks for Dev's plan; Dev waves her advice away, then shrugs blankly when she taps the unfinished deck.",
+            "graphics_and_overlays": "Twin playful meters dropping to empty: 'Helpful Advice: Ignored · Own Plan: None!'",
+            "audio_and_sfx": "Lively banter rhythm + rattling bottles + comical shrug squeak.",
+            "on_screen_caption_en": "He ignored Tara's tips—and had no plan of his own either!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Their half-tied bottle raft slides off the muddy bank, tilts sideways, fills with pond water, and sinks straight into the reeds with a trail of comical bubbles.",
+            "graphics_and_overlays": "Popping bubble icons floating up: 'BLOOP! GLUG! SINK!'",
+            "audio_and_sfx": "Splash + comical bubbling sink + playful bassoon dip.",
+            "on_screen_caption_en": "Halfway through arguing, the half-tied raft sank like a brick!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Dev laughs at the rising bubbles, picks up the sketch and twine, and kneels beside Tara to tighten the caps together as shimmering pond light lifts into the golden scroll.",
+            "graphics_and_overlays": "Glowing balance icon: 'Listen Well + Think Clearly = Smooth Sailing'",
+            "audio_and_sfx": "Warm sibling chuckle fading into calm bamboo flute.",
+            "on_screen_caption_en": "Refusing both good advice and clear thinking weighs everyone down."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls gently above sunlit pond ripples, highlighting each Tamil seer in 4+3 cadence with a glowing golden compass-star.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing compass-star highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஏவவும் செய்கலான் தான்தேறான் அவ்வுயிர் / போஒம் அளவுமோர் நோய்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook animation: a stubborn rower ignoring both a lighthouse beam and his own map drifts in circles, while two teammates combining advice and curiosity glide effortlessly across the water.",
+            "graphics_and_overlays": "Clean icon flow: 'Welcome Good Advice ➔ Think for Yourself ➔ Lift the Team!'",
+            "audio_and_sfx": "Uplifting acoustic strings and gentle marimba.",
+            "on_screen_caption_en": "Neither taking wise advice nor thinking for yourself burdens everyone."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Dev and Tara launch their tightly lashed bottle-raft cleanly across the sparkling pond, high-fiving as the raft glides smoothly past the grassy bank to loop back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #848 · Chapter 85: Ignorance'",
+            "audio_and_sfx": "Crisp water glide + bright ukulele-guitar finale.",
+            "on_screen_caption_en": "Steer with clear thinking or welcome a compass—don't sink the boat! 🧭"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 848,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Echoes the beloved Tamil saying highlighted by M. Karunanidhi ('சொந்தப் புத்தியும் இல்லாமல் சொல் புத்தியும் கேட்காதவர்') and Mu. Varadarajan's commentary through a playful sibling banter scene building a bamboo-and-bottle raft.",
+          "hook_0_to_3s": "\"மழைநீர் தெப்பத்தை என் இஷ்டப்படி கட்டுவேன்!\" என்றபடி வரைபடத்தைப் புல்லில் வீசினான் தேவ்.",
+          "story": "ஒன்பது வயசு தேவும் அவன் அக்கா தாராவும் குளத்துப் போட்டிக்காக பாட்டில் தெப்பம் கட்டத் தொடங்கினார்கள். பாட்டில் மூடிகளை இறுக்கமாக மூடி, மூங்கிலைக் குறுக்காகக் கட்ட வேண்டும் என்று தாரா சொன்னதை தேவ் தட்டிக்கழித்தான். \"சரி, உன் திட்டம் என்ன?\" என்று தாரா கேட்டதும் தேவ் தோளைக் குலுக்கினான்—அவனிடம் சொந்தத் திட்டமும் இல்லை! இருவரும் பேசிக்கொண்டிருந்தபோதே, அரைகுறையாகக் கட்டிய தெப்பம் தண்ணீரில் நழுவி 'புளுக் புளுக்' என்று மூழ்கிவிட்டது. நீர்க்குமிழிகளைப் பார்த்துச் சிரித்தபடியே தேவ் கயிற்றை எடுத்தான்: சொல் புத்தியும் கேட்காமல், சொந்தப் புத்தியும் பயன்படுத்தாமல் இருப்பது முழு குழுவுக்கும் சுமையாகிவிடும்.",
+          "kural_recitation": {
+            "tamil_text": "ஏவவும் செய்கலான் தான்தேறான் அவ்வுயிர்\nபோஒம் அளவுமோர் நோய்.",
+            "native_pronunciation_guide": "ஏவ-வும் · செய்-க-லான் · தான்-தே-றான் · அவ்-வு-யிர் | போ-ஒம் · அள-வு-மோர் · நோய் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நன்மையான செயலைப் பிறர் எடுத்துச் சொன்னாலும் செய்யாமல், தானாகவும் சிந்தித்துத் தெளியாமல் இருப்பவனின் வாழ்க்கை, அவனுக்கும் இந்த உலகத்திற்கும் நீங்காத நோயைப் போலப் பெரும் சுமையாகும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "சொந்தச் சிந்தனையோடு வழிகாட்டு அல்லது நல்ல வழிகாட்டலை ஏற்றுக்கொள்; இரண்டும் இல்லாத பிடிவாதம் படகை மூழ்கடிக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"என் இஷ்டப்படி தெப்பம் கட்டுவேன்!\" — வரைபடத்தை வீசினான் தேவ். 🛶"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தாராவின் ஆலோசனையும் கேட்கவில்லை; சொந்தத் திட்டமும் இல்லை!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அரைகுறைத் தெப்பம் குளத்தில் 'புளுக்' என்று மூழ்கிவிட்டது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சொல் புத்தியும் சொந்தப் புத்தியும் இல்லாவிட்டால் குழுவுக்கே சுமை."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஏவவும் செய்கலான் தான்தேறான் அவ்வுயிர் / போஒம் அளவுமோர் நோய்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சொன்னாலும் செய்யாமல் தானும் உணராமல் இருப்பது உலகிற்கே நோய்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "சிந்தித்துச் செயல்படு அல்லது நல்ல வழிகாட்டலை ஏற்றுக்கொள்! 🧭"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 848,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's vivid metaphor of a person who neither heeds counsel ('ஏவவும் செய்கலான்') nor reasons independently ('தான்தேறான்') being a lifelong burden ('ஓர் நோய்') into a lively, relatable sibling raft-building mishap without adult lecturing.",
+          "hook_0_to_3s": "\"I'll build the rainwater raft my own way,\" declared Dev, tossing the sketch right into the grass.",
+          "story": "Nine-year-old Dev and his older sister Tara had one sunny afternoon to build a floating bottle-raft for the pond race. Tara pointed out that every bottle cap needed to be twisted tight and the bamboo poles lashed in a crisscross, yet Dev waved her off without checking a single knot himself. When Tara asked how he planned to balance the deck instead, Dev just shrugged—he had no plan of his own either! Halfway through their back-and-forth, their half-tied raft drifted off the bank, filled with water, and sank straight into the reeds. Watching bubbles pop to the surface, Dev finally chuckled at himself and reached for the twine: refusing both good guidance and your own clear thinking only weighs down the whole team.",
+          "kural_recitation": {
+            "tamil_text": "ஏவவும் செய்கலான் தான்தேறான் அவ்வுயிர்\nபோஒம் அளவுமோர் நோய்.",
+            "native_pronunciation_guide": "E-va-vum SEY-ka-laan THAAN-dhe-raan AV-vu-yir / PO-om A-la-vu-mor NOI"
+          },
+          "meaning": "Thiruvalluvar describes a tough truth in plain words: if someone will not do what is right even when wise friends guide them, and will not figure it out for themselves either, their stubbornness becomes a constant headache and burden for the world around them.",
+          "closing_line": "Either steer with your own clear thinking or welcome a helpful compass, because drifting stubbornly sinks every boat.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"I'll build the raft my own way!\" — Dev tossed the sketch aside. 🛶"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "He ignored Tara's tips—and had no plan of his own either!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Halfway through arguing, the half-tied raft sank like a brick!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Refusing both good advice and clear thinking weighs everyone down."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஏவவும் செய்கலான் தான்தேறான் அவ்வுயிர் / போஒம் அளவுமோர் நோய்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Neither taking wise advice nor thinking for yourself burdens everyone."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Steer with clear thinking or welcome a compass—don't sink the boat! 🧭"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 849,
+      "chapter_number": 85,
+      "chapter_name_tamil": "புல்லறிவாண்மை",
+      "chapter_name_english": "Ignorance",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Astronomer's Telescope and the Closed-Eye Merchant",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Trying to force wisdom onto someone who stubbornly refuses to see only makes the teacher look foolish, while the closed-minded person stays convinced they are right.",
+      "master_script": {
+        "hook_0_to_3s": "Can a brass telescope prove the moon isn't a flat silver coin to someone who keeps both eyes shut?",
+        "story": "In an old Tamil harbor town, astronomer Sundaram invited a boastful spice merchant to peek at the glowing crescent moon through his handmade brass lens. The merchant crossed his arms and refused to look, insisting the moon was simply a flat silver coin dangling on an invisible string. Determined to win the debate, Sundaram sketched star charts in the beach sand, waved oil lanterns, and argued until his voice grew squeaky—while onlookers chuckled at the famous scholar losing his cool, and the merchant strolled away prouder than ever of his coin theory. Quietly wiping his lens, Sundaram shook his head: arguing endlessly with someone who refuses to look only makes the teacher look silly.",
+        "kural_narration": {
+          "tamil_line1": "காணாதான் காட்டுவான் தான்காணான் காணாதான்",
+          "tamil_line2": "கண்டானாம் தான்கண்ட வாறு.",
+          "pronunciation_syllables": "Kaa-naa-dhaan Kaat-tu-vaan Thaan-kaa-naan Kaa-naa-dhaan | Kan-daa-naam Thaan-kan-da Vaa-ru",
+          "iso_15919": "kāṇātāṉ kāṭṭuvāṉ tāṉkāṇāṉ kāṇātāṉ / kaṇṭāṉām tāṉkaṇṭa vāṟu.",
+          "recitation_cadence_note": "Rhythmic, clever wordplay tempo (~88 BPM). Highlight the poetic alliteration of 'காணாதான் · காட்டுவான் · தான்காணான் · காணாதான்' cleanly without rushing, pause gently after the fourth seer, and land with dry, knowing wit on 'கண்டானாம் தான்கண்ட வாறு' ('kandaanaam thaankanda vaaru')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar uses clever wordplay about seeing: if you keep trying to teach someone who refuses to open their mind, you end up looking foolish yourself—while they walk away convinced their narrow guess is the whole truth!",
+        "memorable_closing_line": "You cannot open eyes that insist on staying shut, so stay curious enough to keep yours open."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich coastal-folktale 2.5D illustration with glowing brass-lantern warmth against deep starlit indigo skies, hand-drawn sand diagrams, and expressive theatrical silhouettes.",
+          "color_palette": [
+            "#1D3557 (Harbor Night Indigo)",
+            "#E9C46A (Brass Telescope Gold)",
+            "#F4A261 (Lantern Flame Amber)",
+            "#A8DADC (Crescent Moon Silver)",
+            "#FFF8F0 (Chalk Starlight Cream)"
+          ],
+          "character_design": "Astronomer Sundaram: gentle-eyed coastal scholar in a cotton shawl carrying a gleaming brass spyglass and rolled star map. Boastful merchant: tall silk turban, puffed chest, eyes squeezed tightly shut while pointing stubbornly at a painted silver coin. Starlit South Indian harbor pier with warm oil lamps and amused townsfolk.",
+          "motion_graphics_and_icons": "Glowing constellation lines sketched in sand contrasting with a comical bouncing 'silver coin' thought-bubble above the merchant's head, dissolving into a golden Olai Chuvadi scroll framed by crescent moonlight."
+        },
+        "audio_direction": {
+          "bgm": "Opens with mysterious plucked santoor and soft ocean waves (92 BPM); playful staccato woodwinds rise at 0:11 as Sundaram argues frantically; settles at 0:24 into classical Tamil veena and bamboo flute; ends with serene starlight harp at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Brass telescope slide-click + gentle harbor wave wash"
+            },
+            {
+              "time": "0:06",
+              "cue": "Stubborn 'hmph!' + metallic coin-spin clink"
+            },
+            {
+              "time": "0:11",
+              "cue": "Rapid sand-sketching swishes + soft crowd chuckles"
+            },
+            {
+              "time": "0:19",
+              "cue": "Cloth wiping brass lens + calm ocean breeze"
+            },
+            {
+              "time": "0:24",
+              "cue": "Starlight chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft telescope focus click + shimmering harp resolve"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic storybook rounded font with '#1D3557' midnight-indigo outline, starlight-cream fill, and '#E9C46A' brass-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Under a luminous crescent moon on a lantern-lit pier, Sundaram offers his gleaming brass telescope to a merchant who stands with both eyes squeezed tightly shut.",
+            "graphics_and_overlays": "Floating crescent moon beside a tiny glowing question mark: 'EYES SHUT?!'",
+            "audio_and_sfx": "Brass telescope click + gentle ocean wave.",
+            "on_screen_caption_en": "Can a telescope show the moon to someone with eyes shut? 🔭🌙"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "The merchant crosses his arms and points skyward, imagining the moon as a flat silver coin on a string, while Sundaram eagerly unrolls a star map.",
+            "graphics_and_overlays": "Comic thought-bubble over merchant: a flat coin dangling on a string.",
+            "audio_and_sfx": "Playful santoor plucks + metallic coin-clink.",
+            "on_screen_caption_en": "The merchant refused to look—insisting the moon was a flat coin!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Sundaram draws frantic diagrams in the sand and waves lanterns until his hair musses up; townsfolk giggle at the flustered scholar while the merchant struts off grinning smugly.",
+            "graphics_and_overlays": "Swirling chalk-arrows spinning around Sundaram while the merchant marches off.",
+            "audio_and_sfx": "Fast woodwind flurry + gentle crowd chuckles.",
+            "on_screen_caption_en": "Sundaram argued himself hoarse—while the merchant strolled away prouder!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Sundaram calmly polishes his brass lens under the peaceful stars, realizing you cannot force sight onto closed eyes, as moonlight unfolds into the golden scroll.",
+            "graphics_and_overlays": "Calm silver-gold banner: 'Closed Minds Reject Even Clear Proof'",
+            "audio_and_sfx": "Soothing harbor waves blending into Tamil bamboo flute.",
+            "on_screen_caption_en": "Arguing with someone who refuses to learn only makes you look silly."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls beneath the starry harbor sky, lighting each Tamil seer in 4+3 cadence with a drifting crescent-moon highlight.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing moon-gold marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and santoor accompanying crisp Kural recitation.",
+            "on_screen_caption_en": "காணாதான் காட்டுவான் தான்காணான் காணாதான் / கண்டானாம் தான்கண்ட வாறு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle folktale split-frame: a stubborn figure hugging a tiny blurry puddle-view while ignoring the wide starry sky, contrasted with a curious child eagerly peering through the brass lens.",
+            "graphics_and_overlays": "Clean icon flow: 'Stubborn Mind = Narrow View · Curious Mind = Wide Universe!'",
+            "audio_and_sfx": "Serene harp and warm orchestral strings.",
+            "on_screen_caption_en": "Forcing wisdom on a closed mind fails—they still think they know best!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "A curious harbor child steps up to peek through Sundaram's telescope, her eyes reflecting craters and stars, as the camera glides smoothly back to the brass lens in Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #849 · Chapter 85: Ignorance'",
+            "audio_and_sfx": "Shimmering starlight chime + warm harp chord.",
+            "on_screen_caption_en": "Stay curious enough to keep your own eyes open! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 849,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights the playful Tamil wordplay of 'காணாதான் / காட்டுவான் / தான்காணான்' (Mu. Varadarajan & Solomon Pappaiya) through a memorable harbor-town folktale of astronomer Sundaram and a stubborn merchant.",
+          "hook_0_to_3s": "இரண்டு கண்களையும் இறுக்கமாக மூடிக்கொண்டிருப்பவரிடம், தொலைநோக்கியால் நிலாவைக் காட்ட முடியுமா?",
+          "story": "பழைய கடற்கரை ஊரில் வானியல் அறிஞர் சுந்தரம், ஒரு பிடிவாதமான வணிகரைத் தன் பித்தளைத் தொலைநோக்கி வழியே பிறை நிலாவைப் பார்க்க அழைத்தார். ஆனால் வணிகர் பார்க்கவே மறுத்து, \"நிலா என்பது கயிற்றில் தொங்கும் தட்டையான வெள்ளி நாணயம்!\" என்று சாதித்தார். அதை மறுத்துப் புரிய வைக்கச் சுந்தரம் மணலில் படம் வரைந்தார், விளக்கைக் காட்டினார், தொண்டை கரகரக்கும் வரை வாதிட்டார். கடைசியில் ஊர் மக்கள் அறிஞரைப் பார்த்துச் சிரித்தார்கள்; வணிகரோ தன் நாணயக் கதையே சரி என்று பெருமையாக நடந்து போனார். தொலைநோக்கியைத் துடைத்தபடி சுந்தரம் உணர்ந்தார்: கற்கவே விரும்பாதவரிடம் அறிவு காட்ட முயல்வது நம்மையே அறியாதவராகக் காட்டிவிடும்.",
+          "kural_recitation": {
+            "tamil_text": "காணாதான் காட்டுவான் தான்காணான் காணாதான்\nகண்டானாம் தான்கண்ட வாறு.",
+            "native_pronunciation_guide": "காணா-தான் · காட்டு-வான் · தான்-கா-ணான் · காணா-தான் | கண்-டா-னாம் · தான்-கண்ட · வாறு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உண்மையை உணரும் விருப்பமே இல்லாதவனுக்கு அறிவு காட்ட முயல்பவன், தானே அறிவில்லாதவனைப் போலத் தோன்றிவிடுவான்; அந்த அறிவில்லாதவனோ தான் கண்ட குறுகிய எண்ணமே பெரிய அறிவு என்று நம்பிக்கொண்டிருப்பான் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "மூடிக்கொண்ட கண்களை வலுக்கட்டாயமாகத் திறக்க முடியாது; அதனால் கற்கும் ஆர்வத்தோடு நம் கண்களை எப்போதும் திறந்து வைத்திருப்போம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கண்களை மூடியவரிடம் தொலைநோக்கியால் நிலாவைக் காட்ட முடியுமா? 🔭🌙"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நிலா வெள்ளி நாணயம் என்று வணிகர் பார்க்கவே மறுத்தார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சுந்தரம் வாதிட்டுக் களைத்தார்; வணிகர் பெருமையாக நடந்து போனார்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கற்க மறுப்பவருக்கு அறிவு காட்ட முயன்றால் நாமே திகைப்போம்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "காணாதான் காட்டுவான் தான்காணான் காணாதான் / கண்டானாம் தான்கண்ட வாறு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அறிவில்லாதவன் தான் அறிந்ததே முழு உண்மை என்று எண்ணுவான்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "கற்கும் ஆர்வத்தோடு நம் கண்களை எப்போதும் திறந்து வைப்போம்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 849,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's famous wordplay on 'seeing' ('காணாதான் / காட்டுவான் / தான்காணான்') to life through a classic Tamil coastal-astronomer folktale vignette about a brass telescope and a stubborn merchant who refuses to look.",
+          "hook_0_to_3s": "Can a brass telescope prove the moon isn't a flat silver coin to someone who keeps both eyes shut?",
+          "story": "In an old Tamil harbor town, astronomer Sundaram invited a boastful spice merchant to peek at the glowing crescent moon through his handmade brass lens. The merchant crossed his arms and refused to look, insisting the moon was simply a flat silver coin dangling on an invisible string. Determined to win the debate, Sundaram sketched star charts in the beach sand, waved oil lanterns, and argued until his voice grew squeaky—while onlookers chuckled at the famous scholar losing his cool, and the merchant strolled away prouder than ever of his coin theory. Quietly wiping his lens, Sundaram shook his head: arguing endlessly with someone who refuses to look only makes the teacher look silly.",
+          "kural_recitation": {
+            "tamil_text": "காணாதான் காட்டுவான் தான்காணான் காணாதான்\nகண்டானாம் தான்கண்ட வாறு.",
+            "native_pronunciation_guide": "KAA-naa-dhaan KAAT-tu-vaan THAAN-kaa-naan KAA-naa-dhaan / KAN-daa-naam THAAN-kan-da VAA-ru"
+          },
+          "meaning": "Thiruvalluvar uses clever wordplay about seeing: if you keep trying to teach someone who refuses to open their mind, you end up looking foolish yourself—while they walk away convinced their narrow guess is the whole truth!",
+          "closing_line": "You cannot open eyes that insist on staying shut, so stay curious enough to keep yours open.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Can a telescope show the moon to someone with eyes shut? 🔭🌙"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The merchant refused to look—insisting the moon was a flat coin!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Sundaram argued himself hoarse—while the merchant strolled away prouder!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Arguing with someone who refuses to learn only makes you look silly."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "காணாதான் காட்டுவான் தான்காணான் காணாதான் / கண்டானாம் தான்கண்ட வாறு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Forcing wisdom on a closed mind fails—they still think they know best!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Stay curious enough to keep your own eyes open! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 850,
+      "chapter_number": 85,
+      "chapter_name_tamil": "புல்லறிவாண்மை",
+      "chapter_name_english": "Ignorance",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Dry-Sky Traveler in the Pouring Courtyard",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Stubbornly denying plain truths that the whole wise world recognizes makes a person seem completely out of touch, like a wandering ghost from another world.",
+      "master_script": {
+        "hook_0_to_3s": "Warm cardamom steam rose from the brass kettle as steady rain drummed across the courtyard tiles.",
+        "story": "Under the sheltered eaves of the neighborhood potter's lane, twelve-year-old Meera paused her sketching as a drenched traveler marched straight through the puddles. Raindrops dripped off his eyebrows, umbrellas bobbed all around him, and clay gutters overflowed, yet he pointed at the gray sky and declared loudly that not a single drop of rain existed! The tea-seller, the potter, and two schoolchildren exchanged quiet glances, stopped trying to argue, and simply stepped aside as though a translucent ghost from another realm had wandered down their street. Tucking her sketchpad dry under her shawl, Meera realized that denying plain truth everyone can clearly see leaves a person feeling strangely unreal in the human world.",
+        "kural_narration": {
+          "tamil_line1": "உலகத்தார் உண்டென்பது இல்லென்பான் வையத்து",
+          "tamil_line2": "அலகையா வைக்கப் படும்.",
+          "pronunciation_syllables": "U-la-kath-thaar Un-den-pa-dhu Il-len-paan Vai-yath-thu | A-la-kai-yaa Vaik-kap Pa-dum",
+          "iso_15919": "ulakattār uṇṭeṉpatu illeṉpāṉ vaiyattu / alakaiyā vaikkap paṭum.",
+          "recitation_cadence_note": "Measured, resonant cadence (~86 BPM). Emphasize the crisp antithesis between 'உண்டென்பது' ('undenpadhu' — what is) and 'இல்லென்பான்' ('illenpaan' — says is not), pause thoughtfully after 'vaiyaththu', and deliver 'அலகையா வைக்கப் படும்' ('alakaiyaa vaikkap padum') with vivid, memorable clarity."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar concludes the chapter on Ignorance with a striking picture: someone who stubbornly says 'no' to clear, well-known truths that wise people all over the world agree exist will be viewed as a strange ghost wandering among humans—out of touch with reality!",
+        "memorable_closing_line": "Honest minds face plain truth together, while stubborn denial leaves a person wandering like a ghost."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric watercolor-meets-2.5D slice-of-life animation with glistening monsoon courtyard tiles, cozy amber tea-stall glow, and gentle stylized translucent-mist effect around the stubborn traveler.",
+          "color_palette": [
+            "#457B9D (Monsoon Slate Rain)",
+            "#E07A5F (Wet Terracotta Tile)",
+            "#F2CC8F (Warm Tea-Stall Amber)",
+            "#81B29A (Courtyard Moss Green)",
+            "#F4F1DE (Misty Courtyard Cream)"
+          ],
+          "character_design": "Meera (age 12): thoughtful dark eyes, simple cotton kurti with a woven shawl over her sketchpad, seated on a stone verandah step. Stubborn traveler: soaked coat, dripping nose, arms folded stiffly with a subtle whimsical pale-blue misty outline whenever he denies the rain. Warm South Indian potter's courtyard with steaming brass tea-kettle and colorful umbrellas.",
+          "motion_graphics_and_icons": "Rain-ripple rings around boots contrasted with a comic floating 'SUNNY & DRY!' sign above the soaked traveler, shifting softly into a translucent storybook phantom silhouette, then clearing into a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with peaceful raindrop ambience, warm cello, and delicate acoustic guitar (84 BPM); introduces a quirky muted-marimba motif at 0:08 for the stubborn traveler; moves into deep, classic Tamil veena and bamboo flute at 0:24; closes with warm, grounded strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Gentle brass kettle steam hiss + steady monsoon rain on clay tiles"
+            },
+            {
+              "time": "0:06",
+              "cue": "Heavy soggy boot-splashes in deep courtyard puddles"
+            },
+            {
+              "time": "0:12",
+              "cue": "Playful ethereal mist-shimmer as neighbors quietly step aside"
+            },
+            {
+              "time": "0:19",
+              "cue": "Sketchpad closing softly + calm rain patter"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + resonant bell chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm tea-cup clink + soothing rain-and-flute fade"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean humanist rounded font with '#2B3A4A' rain-slate outline, warm cream fill, and '#F2CC8F' lantern-amber karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of curling cardamom steam rising from a brass tea kettle beside glistening wet terracotta tiles as steady silver rain drums across the courtyard.",
+            "graphics_and_overlays": "Soft ambient ripple graphic: 'Rainy Courtyard Afternoon'",
+            "audio_and_sfx": "Kettle steam + soothing steady rain on tiles.",
+            "on_screen_caption_en": "Warm tea steam rose as steady rain drummed across the courtyard. ☕🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Meera pauses her pencil under the porch eaves as a thoroughly soaked traveler splashes through deep puddles, pointing at the gray clouds and declaring loudly that it isn't raining at all.",
+            "graphics_and_overlays": "Ironic floating badge over soaked traveler: 'TOTALLY DRY!' while raindrops drip off his nose.",
+            "audio_and_sfx": "Soggy puddle splashes + quirky plucked marimba.",
+            "on_screen_caption_en": "Drenched in puddles, a traveler insisted no rain was falling at all!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The potter, tea-seller, and schoolchildren stop trying to argue and quietly step aside; for a moment, the traveler glows with a whimsical translucent-ghost mist as he marches past alone.",
+            "graphics_and_overlays": "Soft pale-blue storybook mist outlining the traveler like a drifting phantom.",
+            "audio_and_sfx": "Gentle eerie mist-chime + quiet footsteps stepping aside.",
+            "on_screen_caption_en": "Neighbors simply stepped aside—as if a ghost from another world walked by."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Meera tucks her dry sketchpad carefully under her shawl and looks out at the shared umbrellas in the lane, as warm lantern light lifts into the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Clean warm banner: 'Denying Plain Truth Separates Us from Reality'",
+            "audio_and_sfx": "Calm rain ambience transitioning into Tamil bamboo flute.",
+            "on_screen_caption_en": "Denying clear truth everyone sees leaves a person strangely out of place."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls gently above the rainy courtyard eaves, lighting each Tamil seer in 4+3 cadence with a warm lantern-amber droplet.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing amber highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "உலகத்தார் உண்டென்பது இல்லென்பான் வையத்து / அலகையா வைக்கப் படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook panorama: neighbors sharing umbrellas, sunlight, and honest observations together, while a lone stubborn figure covering his eyes drifts slightly out of focus like a misty silhouette.",
+            "graphics_and_overlays": "Clean icon flow: 'Recognize Clear Truth ➔ Stay Grounded & Connected'",
+            "audio_and_sfx": "Warm grounded cello and acoustic guitar.",
+            "on_screen_caption_en": "Denying what the whole wise world knows makes one seem like a ghost on earth."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Meera sketches the bright umbrellas and steaming tea kettle together under the sheltered eaves, panning smoothly back to the curling cardamom steam from Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #850 · Chapter 85: Ignorance'",
+            "audio_and_sfx": "Warm tea-cup clink + soothing acoustic resolve.",
+            "on_screen_caption_en": "Honest minds face plain truth together; denial leaves you wandering alone. ☂️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 850,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Faithfully reflects Mu. Varadarajan, Solomon Pappaiya, and Parimelazhagar on 'உலகத்தார் உண்டென்பது இல்லென்பான் வையத்து அலகையா வைக்கப்படும்' through a gentle, sensory Tamil rainy-courtyard scene without frightening imagery.",
+          "hook_0_to_3s": "பித்தளைக் கெட்டிலிலிருந்து ஏலக்காய் தேநீர் ஆவி எழும்ப, முற்றத்து ஓடுகளில் மழை சீராகப் பெய்து கொண்டிருந்தது.",
+          "story": "குயவர் தெருவின் கூரை நிழலில் அமர்ந்து படம் வரைந்துகொண்டிருந்த பன்னிரண்டு வயசு மீரா, மழையில் நனைந்தபடியே வந்த ஒரு வழிப்போக்கரைக் கவனித்தாள். புருவத்திலிருந்து நீர் சொட்ட, குடைகள் சூழ, தெருவில் மழைநீர் ஓடிக்கொண்டிருக்க, அவரோ வானத்தைக் காட்டி \"இங்கே ஒரு சொட்டு மழையே இல்லை!\" என்று உரக்கச் சாதித்தார். தேநீர்க்காரரும் குயவரும் பள்ளிப் பிள்ளைகளும் வாதிடுவதை நிறுத்திவிட்டு, வேறு உலகத்திலிருந்து வந்த பேய் போல அவரைப் பார்த்து அமைதியாக விலகி வழிவிட்டார்கள். தன் ஓவியப் புத்தகத்தைத் துணியில் மறைத்த மீராவுக்குப் புரிந்தது: எல்லோரும் தெளிவாக அறியும் உண்மையைப் பிடிவாதமாக மறுப்பவர் உலகத்தில் தனியாகவே ஒதுக்கப்படுவார்.",
+          "kural_recitation": {
+            "tamil_text": "உலகத்தார் உண்டென்பது இல்லென்பான் வையத்து\nஅலகையா வைக்கப் படும்.",
+            "native_pronunciation_guide": "உல-கத்-தார் · உண்-டென்-பது · இல்-லென்-பான் · வை-யத்-து | அல-கை-யா · வைக்-கப் · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உலகத்து அறிஞர்கள் பலரும் உண்டு என்று தெளிவாகக் கூறும் உண்மையைத் தன் சிற்றறிவால் இல்லை என்று பிடிவாதமாக மறுப்பவன், இவ்வுலகில் மனிதனாக அல்லாமல் காணப்படும் பேயாகக் கருதி ஒதுக்கப்படுவான் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நேர்மையான மனம் தெளிவான உண்மையை ஏற்றுக்கொள்ளும்; பிடிவாத மறுப்பு நம்மை உலகத்திலிருந்து தனிமைப்படுத்திவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தேநீர் ஆவி எழும்ப, முற்றத்தில் மழை சீராகப் பெய்தது. ☕🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மழையில் நனைந்தபடியே \"மழையே இல்லை!\" என்று ஒருவர் சாதித்தார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மக்கள் வாதிடாமல் பேயைப் பார்ப்பது போல் அமைதியாக விலகினார்கள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தெளிவான உண்மையை மறுப்பது நம்மை உலகத்திலிருந்து தனிமைப்படுத்தும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உலகத்தார் உண்டென்பது இல்லென்பான் வையத்து / அலகையா வைக்கப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உலகத்தார் உண்டு என்பதை இல்லை என்பவன் வையத்துப் பேயாகக் கருதப்படுவான்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நேர்மையான மனம் எப்போதும் தெளிவான உண்மையை ஏற்றுக்கொள்ளும். ☂️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 850,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's memorable image of 'வையத்து அலகை' (being regarded as a ghost/phantom on earth when denying universally recognized truths) into a gentle, non-scary rainy-courtyard slice-of-life observation for ages 5–12.",
+          "hook_0_to_3s": "Warm cardamom steam rose from the brass kettle as steady rain drummed across the courtyard tiles.",
+          "story": "Under the sheltered eaves of the neighborhood potter's lane, twelve-year-old Meera paused her sketching as a drenched traveler marched straight through the puddles. Raindrops dripped off his eyebrows, umbrellas bobbed all around him, and clay gutters overflowed, yet he pointed at the gray sky and declared loudly that not a single drop of rain existed! The tea-seller, the potter, and two schoolchildren exchanged quiet glances, stopped trying to argue, and simply stepped aside as though a translucent ghost from another realm had wandered down their street. Tucking her sketchpad dry under her shawl, Meera realized that denying plain truth everyone can clearly see leaves a person feeling strangely unreal in the human world.",
+          "kural_recitation": {
+            "tamil_text": "உலகத்தார் உண்டென்பது இல்லென்பான் வையத்து\nஅலகையா வைக்கப் படும்.",
+            "native_pronunciation_guide": "U-la-kath-thaar UN-den-pa-dhu IL-len-paan VAI-yath-thu / A-la-kai-yaa VAIK-kap PA-dum"
+          },
+          "meaning": "Poet Thiruvalluvar concludes the chapter on Ignorance with a striking picture: someone who stubbornly says 'no' to clear, well-known truths that wise people all over the world agree exist will be viewed as a strange ghost wandering among humans—out of touch with reality!",
+          "closing_line": "Honest minds face plain truth together, while stubborn denial leaves a person wandering like a ghost.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Warm tea steam rose as steady rain drummed across the courtyard. ☕🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Drenched in puddles, a traveler insisted no rain was falling at all!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Neighbors simply stepped aside—as if a ghost from another world walked by."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Denying clear truth everyone sees leaves a person strangely out of place."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உலகத்தார் உண்டென்பது இல்லென்பான் வையத்து / அலகையா வைக்கப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Denying what the whole wise world knows makes one seem like a ghost on earth."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Honest minds face plain truth together; denial leaves you wandering alone. ☂️"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

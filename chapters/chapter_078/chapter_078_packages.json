@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 78,
+  "kural_range": [
+    771,
+    780
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 771,
+      "chapter_number": 78,
+      "chapter_name_tamil": "படைச்செருக்கு",
+      "chapter_name_english": "Military Spirit",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Hilltop Captain Whose Courage Stone Remembers",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Unshakable courage and proud loyalty to a brave leader inspire such awe that even the fiercest challengers think twice before standing in their path.",
+      "master_script": {
+        "hook_0_to_3s": "\"Step back from that hilltop gate—you really don't want to face our captain!\"",
+        "story": "In an ancient Tamil hill-fort, ten-year-old signal drummer Kavin stood atop the stone rampart as a boastful troop marched up the dusty trail. Kavin didn't tremble or run. He tapped his steady parai drum and pointed down the hillside meadow, where rows of weathered hero-stones—nadukal—stood tall under the neem trees. Every stone remembered a rival champion who once thought he could defeat Kavin's fearless captain. Hearing the calm pride in Kavin's voice and seeing the silent witness of the meadow, the rival troop halted at the ridge and turned back before a single trumpet blew.",
+        "kural_narration": {
+          "tamil_line1": "என்னைமுன் நில்லன்மின் தெவ்விர் பலரென்னை",
+          "tamil_line2": "முன்நின்று கல்நின் றவர்.",
+          "pronunciation_syllables": "En-nai-mun Nil-lan-min Thev-vir Pa-la-ren-nai | Mun-nin-dru Kal-nin Ra-var",
+          "iso_15919": "eṉṉaimuṉ nillaṉmiṉ tevvir palareṉṉai / muṉniṉṟu kalniṉ ṟavar.",
+          "recitation_cadence_note": "Resolute, proud, marching tempo (~88 BPM). Deliver the first four seers ('Ennaimun · nillanmin · thevvir · palarennai') with clear, ringing confidence like a fort herald, pause briefly after 'palarennai', and land firmly on 'munnindru · kalnin · ravar' with dignified weight."
+        },
+        "kid_friendly_meaning": "In this bold opening couplet of Chapter 78 on Military Spirit, Thiruvalluvar captures a loyal defender's proud warning: 'O challengers, do not stand against my leader! Many who once dared to face him now stand only as carved memorial stones.' It celebrates fearless confidence and deep pride in a courageous leader.",
+        "memorable_closing_line": "True courage speaks so loudly that even stone remembers it."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D historical storybook illustration inspired by Sangam-era hill forts, sandstone ramparts, golden sunset light, and carved granite hero-stones.",
+          "color_palette": [
+            "#C85A32 (Fort Terracotta Red)",
+            "#E9B44C (Sangam Sunset Gold)",
+            "#4A5D4E (Neem Canopy Sage)",
+            "#6B6E70 (Carved Nadukal Granite)",
+            "#2C3531 (Rampart Shadow Slate)"
+          ],
+          "character_design": "Kavin (age 10): poised young fort drummer wearing a woven ochre cotton angavastram, dark hair tied with a red cloth band, holding a round leather parai drum and bamboo sticks atop a broad stone battlement overlooking misty hills and upright carved hero-stones.",
+          "motion_graphics_and_icons": "Rhythmic drum-wave rings pulsing across the hillside, subtle golden outline highlights tracing ancient carved stone silhouettes, and an Olai Chuvadi palm-leaf scroll unrolling over a sunlit stone arch."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a single crisp parai drumbeat and low resonant horn (92 BPM); unfolds into a dignified Sangam-inspired percussion and strings underscore at 0:11; softens to solo veena and gentle mridangam at 0:24; closes with a warm heroic brass-and-flute chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Firm double tap of a parai drum + hilltop breeze"
+            },
+            {
+              "time": "0:05",
+              "cue": "Distant rhythmic footsteps along a gravel mountain trail"
+            },
+            {
+              "time": "0:12",
+              "cue": "Steady drum pulse + rustling neem leaves around standing stones"
+            },
+            {
+              "time": "0:19",
+              "cue": "Footsteps halting + quiet wind sweeping across the ridge"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple bell shimmer + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Final triumphant parai tap + warm chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold chiseled storybook sans-serif with deep slate outline, warm ivory fill, and '#E9B44C' sunset-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Ten-year-old Kavin leans confidently over a sunlit hill-fort stone wall, lifting his drumstick in a firm halt gesture toward the dusty road below.",
+            "graphics_and_overlays": "Bold parchment callout banner: 'STEP BACK FROM THE GATE!'",
+            "audio_and_sfx": "Crisp parai drum double-tap + sweeping hill breeze.",
+            "on_screen_caption_en": "\"Step back—you don't want to face our captain!\" 🥁"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A long line of rival banners climbs the winding hill path toward the fort while Kavin stands calm and unshaken on the rampart, tapping a steady beat.",
+            "graphics_and_overlays": "Small hill-fort map trail showing rival banners advancing toward the high stone gate.",
+            "audio_and_sfx": "Distant marching cadence + steady confident drum rhythm.",
+            "on_screen_caption_en": "Rival troops marched up the hill, but Kavin never trembled."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin points across the sunlit meadow below where rows of ancient carved hero-stones (nadukal) stand silently beneath swaying neem trees, catching the amber light.",
+            "graphics_and_overlays": "Subtle golden label beside a carved granite stone: 'Nadukal — Ancient Hero-Stones'.",
+            "audio_and_sfx": "Resonant string swell + rustling leaves.",
+            "on_screen_caption_en": "He pointed to the meadow of ancient hero-stones below."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The rival troop leaders pause on the ridge, exchange a respectful glance at the fort's proud banner and the meadow of stones, and turn quietly back down the hill.",
+            "graphics_and_overlays": "Glowing shield-and-banner crest shimmering into a golden palm-leaf scroll.",
+            "audio_and_sfx": "Marching footsteps halting + noble bamboo flute motif.",
+            "on_screen_caption_en": "Courage and reputation stopped the challengers in their tracks!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls across the sunset sky above the hill-fort. Each Tamil seer glows in 4+3 rhythm with a moving golden spear-tip marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing gold highlight + syllable pronunciation guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "என்னைமுன் நில்லன்மின் தெவ்விர் பலரென்னை / முன்நின்று கல்நின் றவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Illustrated panel transitions from a fearless captain standing tall at the fort gate to loyal defenders raising their banners in unity and pride.",
+            "graphics_and_overlays": "Clean visual flow: 'Fearless Leader ➔ Proud Loyalty ➔ Challengers Think Twice!'",
+            "audio_and_sfx": "Warm heroic strings + gentle temple bell.",
+            "on_screen_caption_en": "Loyal pride in a fearless leader makes rivals think twice!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Golden sunset washes over the hilltop fort as Kavin rests his hand on his drum, looking proudly over the valley before lifting his drumstick to loop cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #771 · Chapter 78: Military Spirit'.",
+            "audio_and_sfx": "Final resonant parai tap + warm brass-and-flute chord.",
+            "on_screen_caption_en": "True courage speaks so loudly that even stone remembers it. 🏰"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 771,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights the classical Sangam heritage of நடுகல் (hero-stones), மலைக்கோட்டை (hill-fort), and பறை முழக்கம் (parai drumbeat), honoring Mu. Varadarajan and Parimelazhagar's interpretation in child-friendly Tamil.",
+          "hook_0_to_3s": "\"கோட்டை வாசலை விட்டுப் பின்வாங்குங்க! எங்க தலைவருக்கு முன்னால நிற்க நினைக்காதீங்க!\"",
+          "story": "பழங்கால மலைக்கோட்டையின் மதில்மேல் நின்ற பத்து வயசுப் பறை முழக்கும் சிறுவன் கவின், மலைப்பாதையில் ஏறி வந்த எதிரிப்படையைப் பார்த்து அஞ்சவே இல்லை. தன் பறையை உறுதியாகத் தட்டிவிட்டு, கீழே வேப்பமரங்களுக்கு இடையே வரிசையாக நின்ற பழைய நடுகற்களைக் காட்டினான். எங்க அஞ்சாநெஞ்சத் தலைவனை எதிர்த்து நின்ற பல பெருமைக்காரர்கள் இப்போது நடுகல்லாய் நிற்கிறார்கள் என்றான் கவின். அவன் குரலில் இருந்த வீரப் பெருமிதத்தையும் நடுகல் வயலையும் பார்த்த எதிரிப்படை, ஒரு எக்காளம் கூட ஊதுவதற்கு முன்பே திரும்பிச் சென்றது.",
+          "kural_recitation": {
+            "tamil_text": "என்னைமுன் நில்லன்மின் தெவ்விர் பலரென்னை\nமுன்நின்று கல்நின் றவர்.",
+            "native_pronunciation_guide": "என்-னை-முன் · நில்-லன்-மின் · தெவ்-விர் · பல-ரென்-னை | முன்-நின்-று · கல்-நின் · றவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "படைச்செருக்கு அதிகாரத்தின் முதல் குறளில், தன் தலைவனின் வீரத்தைப் பெருமையோடு முழங்கும் வீரனின் குரலைத் திருவள்ளுவர் காட்டுகிறார். 'பகைவர்களே, என் தலைவன் முன் எதிர்த்து நிற்காதீர்கள்; அப்படி நின்ற பலர் இன்று நடுகல்லாய்ச் சிலையாகி நிற்கிறார்கள்' என்று அஞ்சா நெஞ்சத்தையும் தலைவன் மேலுள்ள நம்பிக்கையையும் போற்றுகிறார்.",
+          "closing_line": "உண்மையான வீரத்தின் புகழ் கல்லிலும் காலம் கடந்து நிற்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"எங்க தலைவருக்கு முன்னால நிற்க நினைக்காதீங்க!\" 🥁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "எதிரிப்படை வந்தபோதும் கவின் அஞ்சாமல் பறை தட்டினான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கீழே நின்ற பழைய நடுகற்களைக் காட்டிப் பெருமையுடன் பேசினான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தலைவனின் வீரப் புகழே எதிரிகளைப் பின்வாங்க வைத்தது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "என்னைமுன் நில்லன்மின் தெவ்விர் பலரென்னை / முன்நின்று கல்நின் றவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வீரத் தலைவன் மேலுள்ள பெருமிதமே படையின் பெரிய வலிமை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உண்மையான வீரத்தின் புகழ் கல்லிலும் காலம் கடந்து நிற்கும். 🏰"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 771,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Introduces the historical Tamil tradition of nadukal (carved hero-stones) through a proud young hill-fort signal drummer, keeping Kural 771's heroic warning vivid yet non-graphic for ages 5–12.",
+          "hook_0_to_3s": "\"Step back from that hilltop gate—you really don't want to face our captain!\"",
+          "story": "In an ancient Tamil hill-fort, ten-year-old signal drummer Kavin stood atop the stone wall as a boastful troop marched up the trail. Kavin didn't tremble or run. He tapped his steady parai drum and pointed to the hillside meadow, where rows of ancient hero-stones—nadukal—stood tall under the neem trees. Every stone remembered a rival champion who once thought he could defeat Kavin's fearless captain. Hearing the calm pride in Kavin's voice and seeing the silent meadow, the rival troop halted at the ridge and turned back before a single trumpet blew.",
+          "kural_recitation": {
+            "tamil_text": "என்னைமுன் நில்லன்மின் தெவ்விர் பலரென்னை\nமுன்நின்று கல்நின் றவர்.",
+            "native_pronunciation_guide": "EN-nai-mun NIL-lan-min THEV-vir PA-la-ren-nai / MUN-nin-dru KAL-nin RA-var"
+          },
+          "meaning": "In this bold opening couplet of Chapter 78 on Military Spirit, Thiruvalluvar captures a loyal defender's proud warning: 'O challengers, do not stand against my leader! Many who once dared to face him now stand only as carved memorial stones.' It celebrates fearless confidence and deep pride in a courageous leader.",
+          "closing_line": "True courage speaks so loudly that even stone remembers it.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Step back—you don't want to face our captain!\" 🥁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Rival troops marched up the hill, but Kavin never trembled."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He pointed to the meadow of ancient hero-stones below."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Courage and reputation stopped the challengers in their tracks!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "என்னைமுன் நில்லன்மின் தெவ்விர் பலரென்னை / முன்நின்று கல்நின் றவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Loyal pride in a fearless leader makes rivals think twice!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "True courage speaks so loudly that even stone remembers it. 🏰"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 772,
+      "chapter_number": 78,
+      "chapter_name_tamil": "படைச்செருக்கு",
+      "chapter_name_english": "Military Spirit",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why Missing a Giant Target Beats Hitting a Tiny One!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Daring to take on a huge, worthy challenge—even if you miss—brings far greater pride and growth than settling for an easy, tiny victory.",
+      "master_script": {
+        "hook_0_to_3s": "Missing a giant target can actually beat hitting a tiny one!",
+        "story": "At the sunlit archery yard, eleven-year-old Aarav lined up his blunted wooden arrow and nailed a tiny painted hare just ten paces away. \"Bullseye!\" he cheered, grinning at his friend Meera. Meera didn't even glance at the close target. She picked up a long practice javelin and aimed all the way across the field at the towering wooden elephant cutout. Her throw whistled through the breeze and missed the painted tusk by inches! \"Ha, you missed!\" Aarav teased. Meera shrugged with a quiet smile: \"Anyone can hit a tiny hare right under their nose, Aarav. Trying for the giant elephant makes my arm stronger every single throw.\" Aarav looked from his easy bullseye to the towering distant target—then quietly grabbed a practice javelin to stand beside her.",
+        "kural_narration": {
+          "tamil_line1": "கான முயலெய்த அம்பினில் யானை",
+          "tamil_line2": "பிழைத்தவேல் ஏந்தல் இனிது.",
+          "pronunciation_syllables": "Kaa-na Mu-ya-ley-dha Am-pi-nil Yaa-nai | Pi-zhait-tha-vel En-dhal I-ni-dhu",
+          "iso_15919": "kāṉa muyaleyta ampiṉil yāṉai / piḻaittavēl ēntal iṉitu.",
+          "recitation_cadence_note": "Spirited, uplifting tempo (~90 BPM). Let the first four seers ('Kaana · muyaleydha · ampinil · yaanai') rise in scale from the small forest hare to the grand elephant, pause cleanly after 'yaanai', and give proud, joyful emphasis to 'pizhaiththavel · endhal · inidhu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar paints an unforgettable picture: holding a spear that aimed at a mighty elephant and missed is far more glorious than holding an arrow that hit a small forest hare! Great spirit means choosing big, worthy goals instead of settling for easy, tiny wins.",
+        "memorable_closing_line": "Aim your arrows at elephants, and even your misses will make you braver."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp, sunlit 2.5D animated sports-fable aesthetic with open grassy training grounds, warm teakwood targets, and breezy afternoon clouds.",
+          "color_palette": [
+            "#2D6A4F (Practice Field Green)",
+            "#F4A261 (Carved Teakwood Amber)",
+            "#E76F51 (Target Ribbon Coral)",
+            "#264653 (Archery Slate Blue)",
+            "#FAF3DD (Afternoon Cloud Cream)"
+          ],
+          "character_design": "Aarav (age 11): energetic boy in a cobalt tunic and braided wristband holding a small practice bow. Meera (age 11): focused girl with a braided ponytail and terracotta vest holding a long blunted bamboo practice javelin. Sunny open meadow with a small close-up wooden hare target and a tall painted elephant cutout far downrange.",
+          "motion_graphics_and_icons": "Dotted trajectory arcs comparing the short easy arrow path against the soaring long javelin arc, bold distance markers ('10 paces' vs '50 paces'), and a golden Olai Chuvadi scroll framed by stylized elephant silhouettes."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a brisk acoustic guitar and hand-drum groove (106 BPM); builds with lively flute and marimba during the friendly banter at 0:11; transitions to graceful veena and tabla at 0:24; finishes with an inspiring upbeat folk-orchestral swell at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Clean arrow-twang followed by a soaring javelin whoosh"
+            },
+            {
+              "time": "0:05",
+              "cue": "Quick wooden 'thunk!' of an arrow hitting a nearby board"
+            },
+            {
+              "time": "0:12",
+              "cue": "Long breezy whistle of a javelin sailing across the field + soft grass thud"
+            },
+            {
+              "time": "0:19",
+              "cue": "Playful chuckle + footsteps stepping up to the long-throw line"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm harp sweep + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Double javelin whoosh + bright uplifting chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean bold athletic sans-serif with deep slate-blue outline, crisp white fill, and '#F4A261' amber karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Split-screen close-up: a tiny arrow sticking neatly into a close wooden hare target on the left, while a long bamboo javelin arcs high toward a towering elephant target on the right.",
+            "graphics_and_overlays": "Bold comparison banner: 'TINY HIT vs. GIANT MISS?!'",
+            "audio_and_sfx": "Arrow twang + soaring javelin whoosh.",
+            "on_screen_caption_en": "Missing a giant target can beat hitting a tiny one! 🎯"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Aarav easily hits the tiny painted hare ten paces away and pumps his fist, while Meera steps to the far line and launches her practice javelin toward the distant giant elephant cutout.",
+            "graphics_and_overlays": "Distance tags popping up: 'Easy Close Target' vs. 'Far Giant Challenge'.",
+            "audio_and_sfx": "Quick wood thunk + long whistling throw.",
+            "on_screen_caption_en": "Aarav hit the easy hare; Meera aimed for the distant elephant!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Meera's javelin skims inches past the elephant's painted tusk into the grass. Aarav laughs, and Meera points calmly at the huge distance she just covered with a proud grin.",
+            "graphics_and_overlays": "Glowing trajectory ribbon measuring Meera's bold throw across the field.",
+            "audio_and_sfx": "Soft grass thud + lively banter rhythm.",
+            "on_screen_caption_en": "Meera missed by inches—but her aim stretched her strength!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Aarav glances back at his tiny close target, puts down his small bow, picks up a long practice javelin, and lines up beside Meera facing the giant elephant target.",
+            "graphics_and_overlays": "Animated golden spark jumping from the tiny hare icon to the mighty elephant icon.",
+            "audio_and_sfx": "Uplifting flute run leading into the scroll unfurl.",
+            "on_screen_caption_en": "Big challenges make you stronger than easy wins ever could!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls across the sunny meadow sky. Each Tamil seer lights up in 4+3 rhythm with a moving golden javelin-tip karaoke pointer.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gold syllable glow + pronunciation guide below.",
+            "audio_and_sfx": "Classical Tamil veena and gentle tabla accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கான முயலெய்த அம்பினில் யானை / பிழைத்தவேல் ஏந்தல் இனிது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful animated montage of kids tackling big, worthy challenges—climbing a tall rock wall, solving a tricky math puzzle, learning a tough song—smiling proudly even on the first try.",
+            "graphics_and_overlays": "Clean icon flow: 'Tiny Easy Win < Bold Big Attempt = True Glory!'",
+            "audio_and_sfx": "Inspiring acoustic guitar + bright marimba melody.",
+            "on_screen_caption_en": "Aiming high—even if you miss—brings more glory than easy wins!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Aarav and Meera both launch their practice javelins side by side across the golden field toward the giant elephant cutout, the soaring arc looping smoothly back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #772 · Chapter 78: Military Spirit'.",
+            "audio_and_sfx": "Twin javelin whooshes + joyful chime finale.",
+            "on_screen_caption_en": "Aim your arrows at elephants, and even misses make you braver. 🐘"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 772,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a friendly village practice field with painted wooden hare and elephant targets to bring Thiruvalluvar's vivid metaphor (முயல் எய்த அம்பு vs. யானை பிழைத்த வேல்) alive for young Tamil listeners without violence.",
+          "hook_0_to_3s": "பெரிய இலக்கைக் குறிவைத்துத் தவறுவதுகூட, சின்ன இலக்கை அடிப்பதைவிடச் சிறந்தது!",
+          "story": "வெயில் காயும் பயிற்சித் திடலில் பதினொரு வயசு ஆரவ், பத்தடி தூரத்தில் இருந்த சின்ன மர முயல் பலகையை அம்பால் அடித்துவிட்டுப் பெருமையாகச் சிரித்தான். அவன் தோழி மீராவோ பக்கத்துப் பலகையைப் பார்க்கவே இல்லை. நீளமான பயிற்சி வேலை எடுத்து, தூரத்தில் நின்ற பெரிய யானைப் பலகையைக் குறிவைத்து எறிந்தாள். வேல் யானைத் தந்தத்திற்குப் பக்கத்தில் நூலிழையில் தவறிப் புல்லில் விழுந்தது! 'நீ தோத்துட்ட!' என்று ஆரவ் கிண்டல் செய்தான். 'எளிதான சின்ன இலக்கை யார் வேணா அடிக்கலாம் ஆரவ்; பெரிய இலக்கை முயலும் ஒவ்வொரு முறையும் என் திறமை வளரும்!' என்றாள் மீரா. ஆரவ் தன் சின்ன அம்பை வைத்துவிட்டு, மீரா பக்கத்தில் பெரிய வேலைத் தூக்கி நின்றான்.",
+          "kural_recitation": {
+            "tamil_text": "கான முயலெய்த அம்பினில் யானை\nபிழைத்தவேல் ஏந்தல் இனிது.",
+            "native_pronunciation_guide": "கா-ன · முய-லெய்-த · அம்-பி-னில் · யா-னை | பிழைத்-த-வேல் · ஏந்-தல் · இனி-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "காட்டில் ஓடும் சிறிய முயலைத் தவறாமல் வீழ்த்திய அம்பைப் பிடித்திருப்பதை விட, வலிமையான யானையைக் குறிவைத்து எறிந்து தவறிய வேலைக் கையில் ஏந்துவது மிகவும் சிறந்தது என்கிறார் திருவள்ளுவர். எளிய சின்ன வெற்றிகளை விட, பெரிய சவால்களைத் துணிச்சலோடு எடுப்பதே உண்மையான பெருமை!",
+          "closing_line": "பெரிய இலக்கை நோக்கி எறியும் ஒவ்வொரு முயற்சியும் உன்னை வலிமையாக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பெரிய இலக்கைக் குறிவைத்துத் தவறுவதுகூடச் சிறந்தது! 🎯"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆரவ் சின்ன முயலை அடித்தான்; மீரா பெரிய யானையைக் குறிவைத்தாள்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நூலிழையில் தவறினாலும் மீராவின் துணிச்சல் பெரிதாக இருந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எளிய வெற்றியைவிடப் பெரிய முயற்சியே நம்மை வளர்க்கும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கான முயலெய்த அம்பினில் யானை / பிழைத்தவேல் ஏந்தல் இனிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "முயல் எய்த அம்பைவிட யானை பிழைத்த வேலே உயர்ந்தது!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பெரிய இலக்கை நோக்கி எறியும் முயற்சியே உன்னை வலிமையாக்கும். 🐘"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 772,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates the classical hare-arrow vs. elephant-spear contrast into a playful, non-violent archery practice with wooden painted targets, keeping the lesson about aiming for worthy challenges crystal clear for ages 5–12.",
+          "hook_0_to_3s": "Missing a giant target can actually beat hitting a tiny one!",
+          "story": "At the sunlit archery yard, eleven-year-old Aarav nailed a tiny painted hare just ten paces away. \"Bullseye!\" he cheered at his friend Meera. Meera ignored the close target, lifted a long practice javelin, and aimed all the way across the field at the towering wooden elephant cutout. Her throw whistled past the painted tusk by inches! \"Ha, you missed!\" Aarav teased. Meera grinned: \"Anyone can hit a tiny hare right under their nose, Aarav. Trying for the giant elephant makes me stronger every single throw.\" Aarav looked from his easy bullseye to the towering distant target—then quietly picked up a javelin to stand beside her.",
+          "kural_recitation": {
+            "tamil_text": "கான முயலெய்த அம்பினில் யானை\nபிழைத்தவேல் ஏந்தல் இனிது.",
+            "native_pronunciation_guide": "KAA-na MU-ya-ley-dha AM-pi-nil YAA-nai / PI-zhait-tha-vel EN-dhal I-ni-dhu"
+          },
+          "meaning": "Thiruvalluvar paints an unforgettable picture: holding a spear that aimed at a mighty elephant and missed is far more glorious than holding an arrow that hit a small forest hare! Great spirit means choosing big, worthy goals instead of settling for easy, tiny wins.",
+          "closing_line": "Aim your arrows at elephants, and even your misses will make you braver.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Missing a giant target can beat hitting a tiny one! 🎯"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Aarav hit the easy hare; Meera aimed for the distant elephant!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Meera missed by inches—but her aim stretched her strength!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Big challenges make you stronger than easy wins ever could!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கான முயலெய்த அம்பினில் யானை / பிழைத்தவேல் ஏந்தல் இனிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Aiming high—even if you miss—brings more glory than easy wins!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Aim your arrows at elephants, and even misses make you braver. 🐘"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 773,
+      "chapter_number": 78,
+      "chapter_name_tamil": "படைச்செருக்கு",
+      "chapter_name_english": "Military Spirit",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Fearless Stag Who Saved His Rival",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Fierce, unyielding courage is great valor, yet showing generous mercy and help to a rival when misfortune strikes is the sharpest, noblest edge of true bravery.",
+      "master_script": {
+        "hook_0_to_3s": "CRACK! A storm-broken branch pinned the rival buck right in the rushing stream.",
+        "story": "In the Western Ghats forest, Kuru the spotted stag and his rival Vena often locked antlers over the sunlit grassy ridge. Kuru was the bravest stag in the hills—never backing down from a fair contest. One monsoon afternoon, thunder cracked a heavy teak bough straight across the shallow stream, pinning Vena's leg in the swirling water. The whole herd watched from the bank. Kuru could have claimed the ridge forever without lifting a hoof. Instead, he waded right into the rushing current, hooked his strong antlers beneath the wet timber, and heaved it clear so Vena could scramble onto dry moss. With a calm nod, Kuru stepped back to let his rival recover.",
+        "kural_narration": {
+          "tamil_line1": "பேராண்மை என்ப தறுகண்ஒன் றுற்றக்கால்",
+          "tamil_line2": "ஊராண்மை மற்றதன் எஃகு.",
+          "pronunciation_syllables": "Pee-raan-mai En-pa Tha-ru-kan-on Rut-rak-kaal | Oo-raan-mai Mat-ra-dhan Eq-ku",
+          "iso_15919": "pērāṇmai eṉpa taṟukaṇoṉ ṟuṟṟakkāl / ūrāṇmai maṟṟataṉ eḵku.",
+          "recitation_cadence_note": "Noble, resonant tempo (~88 BPM). Give firm strength to 'Peraanmai · enpa · tharukanon · rutrakkaal', pause cleanly after 'rutrakkaal', and soften with warm, luminous dignity on 'ooraanmai · matradhan · eqku'—giving clear articulation to the final 'எஃகு'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that fearless courage in a tough contest is called great valor—but showing generous kindness to a rival when trouble strikes them is the sharpest, finest edge of that valor! True heroes are fierce when standing firm and merciful when someone falls.",
+        "memorable_closing_line": "Bravery makes you strong, and kindness to a fallen rival makes you truly great."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush, atmospheric 2.5D wildlife storybook animation set in the misty Western Ghats, with rain-washed teak forests, silver streams, and warm golden sunbreaks after the storm.",
+          "color_palette": [
+            "#1B4332 (Western Ghats Canopy Green)",
+            "#D4A373 (Spotted Stag Ochre)",
+            "#457B9D (Monsoon Stream Slate)",
+            "#F6BD60 (Sunbreak Gold)",
+            "#F1FAEE (Mist Ribbon White)"
+          ],
+          "character_design": "Kuru: tall, majestic spotted chital stag with branching ivory-tipped antlers and calm amber eyes. Vena: slightly smaller rival buck with sleek russet coat and expressive ears. Set along a mossy rocky stream beneath towering rain-dappled teak trees.",
+          "motion_graphics_and_icons": "Stylized raindrop streaks shifting into warm golden sunbeams when Kuru lifts the branch, a gleaming steel-and-gold blade motif symbolizing 'எஃகு' (sharpest edge of valor), and a golden Olai Chuvadi scroll framed by fern fronds."
+        },
+        "audio_direction": {
+          "bgm": "Opens with dramatic low cello and a distant monsoon rumble (96 BPM); swells with heroic French horn and rhythmic percussion as Kuru wades into the stream at 0:11; softens into serene Tamil flute and veena at 0:24; blooms into warm, noble orchestral strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp wood-crack + splash of a falling branch in rushing water"
+            },
+            {
+              "time": "0:05",
+              "cue": "Brisk clack of antlers + wind sweeping through forest leaves"
+            },
+            {
+              "time": "0:12",
+              "cue": "Heavy hooves splashing into the stream + straining timber creak"
+            },
+            {
+              "time": "0:18",
+              "cue": "Branch sliding away + grateful splash onto dry mossy bank"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear water chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle forest birdsong + warm sunbeam chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Graceful bold storybook serif-sans with deep forest-green outline, soft cream fill, and '#F6BD60' sunbreak-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A heavy rain-slick teak branch snaps and splashes into a rushing forest stream, pinning young buck Vena's leg while the storm wind whips the ferns.",
+            "graphics_and_overlays": "Dynamic comic sound-burst: 'CRACK!' over rippling silver water.",
+            "audio_and_sfx": "Loud branch crack + rushing stream splash.",
+            "on_screen_caption_en": "CRACK! A fallen branch pinned the rival buck in the stream! 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Brief sunny flashback of Kuru and Vena locking antlers over the grassy ridge, then cutting back to the storm as Kuru watches his trapped rival from the high bank.",
+            "graphics_and_overlays": "Soft split-vignette badge: 'Rivals on the Ridge'.",
+            "audio_and_sfx": "Quick antler clack transitioning to rushing monsoon water.",
+            "on_screen_caption_en": "Kuru and Vena were fierce rivals—now Vena was trapped."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Without hesitation, Kuru splashes straight into the swirling current, hooks his strong antlers under the heavy branch, and heaves it aside with all his might.",
+            "graphics_and_overlays": "Golden strength-arcs pulsing around Kuru's antlers as the heavy log lifts.",
+            "audio_and_sfx": "Deep splashes + creaking timber + heroic horn swell.",
+            "on_screen_caption_en": "Instead of gloating, Kuru waded in and lifted the heavy branch!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Vena scrambles onto dry mossy ground and looks back in quiet gratitude; clouds part as a warm beam of gold light touches Kuru's antlers and unfurls the scroll.",
+            "graphics_and_overlays": "Shimmering crest: 'Courage + Kindness = True Valor'.",
+            "audio_and_sfx": "Calm stream trickle + warm bamboo flute rising.",
+            "on_screen_caption_en": "Helping a fallen rival showed the sharpest edge of courage!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls over the sunlit misty forest ridge. Each Tamil seer glows in 4+3 rhythm with a moving golden leaf-spark karaoke pointer.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gold seer highlight + syllable guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "பேராண்மை என்ப தறுகண்ஒன் றுற்றக்கால் / ஊராண்மை மற்றதன் எஃகு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Illustrated emblem shows a shining shield of bravery receiving a gleaming golden edge of kindness as two kids on a sports field help a tripped opponent back up.",
+            "graphics_and_overlays": "Clean visual flow: 'Fearless Courage ➔ Helping a Fallen Rival = Sharpest Edge!'",
+            "audio_and_sfx": "Warm uplifting strings + gentle bell shimmer.",
+            "on_screen_caption_en": "Courage is great—kindness to a fallen rival is its sharpest edge!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Sunlight sparkles across the forest stream as Kuru stands proudly on the sunlit ridge beside the peaceful hills, mist swirling cleanly back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #773 · Chapter 78: Military Spirit'.",
+            "audio_and_sfx": "Peaceful forest birdsong + noble orchestral chord.",
+            "on_screen_caption_en": "Bravery makes you strong; kindness makes you truly great. 🦌"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 773,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the classical concept of தறுகண் (fearless valor) and ஊராண்மை (chivalrous mercy, echoing Parimelazhagar's note on noble generosity to a fallen opponent) in the familiar Western Ghats forest with spotted stags.",
+          "hook_0_to_3s": "படார்! புயலில் முறிந்த பெரிய மரக்கிளை போட்டியாளர் மானை ஓடையில் சிக்க வைத்தது!",
+          "story": "மேற்குத் தொடர்ச்சி மலைக்காட்டில் புள்ளிமான் குருவும், அதன் போட்டியாளர் வேனாவும் புல்வெளி மேட்டுக்காக அடிக்கடி கொம்பு மோதிப் போட்டியிடும். குரு மிகுந்த துணிச்சல்காரன்; எந்தப் போட்டியிலும் பின்வாங்க மாட்டான். ஒரு மழைநாளில், கனத்த தேக்குக் கிளை முறிந்து காட்டோடையில் விழுந்து வேனாவின் காலை அழுத்திவிட்டது. குரு நினைத்திருந்தால் புல்வெளியைத் தனதாக்கிக் கொண்டிருக்கலாம். ஆனால், ஓடும் வெள்ளத்தில் துணிந்து இறங்கி, தன் வலிமையான கொம்புகளால் அந்தப் பெரிய கிளையைத் தூக்கி எறிந்து வேனாவைக் கரைசேர்த்தான். பிறகு அமைதியாகத் தலையசைத்து ஒதுங்கி நின்றான்.",
+          "kural_recitation": {
+            "tamil_text": "பேராண்மை என்ப தறுகண்ஒன் றுற்றக்கால்\nஊராண்மை மற்றதன் எஃகு.",
+            "native_pronunciation_guide": "பே-ராண்-மை · என்-ப · தறு-கண்-ஒன் · றுற்-றக்-கால் | ஊ-ராண்-மை · மற்-ற-தன் · எஃ-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "எதிரிகளை அஞ்சாமல் எதிர்கொள்ளும் வீரத்தைப் 'பேராண்மை' என்று போற்றுவர். ஆனால், அந்தப் போட்டியாளருக்கு ஒரு துன்பம் வரும்போது இரக்கம் காட்டி உதவுவதே அந்த வீரத்தின் கூர்மையான உச்சம் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "துணிச்சல் உன்னை வலிமையாக்கும்; வீழ்ந்தவருக்கு உதவும் கருணையே உன்னைப் பெருமையாக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்! முறிந்த மரக்கிளை போட்டியாளர் மானைச் சிக்க வைத்தது! 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "குருவும் வேனாவும் போட்டியாளர்கள்; இப்போது வேனா சிக்கிக்கொண்டான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மகிழாமல், குரு ஓடையில் இறங்கி அந்தப் பெரிய கிளையைத் தூக்கினான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வீழ்ந்த போட்டியாளருக்கு உதவுவதே வீரத்தின் கூர்மையான அழகு!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பேராண்மை என்ப தறுகண்ஒன் றுற்றக்கால் / ஊராண்மை மற்றதன் எஃகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அஞ்சாமை பேராண்மை; துன்பத்தில் உதவும் கருணை அதன் கூர்மை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "துணிச்சல் வலிமையாக்கும்; கருணையே உன்னைப் பெருமையாக்கும். 🦌"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 773,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Thiruvalluvar's pairing of 'தறுகண்' (fierce courage) and 'ஊராண்மை' (chivalrous generosity to a fallen foe) through a Western Ghats wildlife fable of two rival stags, making battlefield chivalry vivid and relatable for ages 5–12.",
+          "hook_0_to_3s": "CRACK! A storm-broken branch pinned the rival buck right in the rushing stream.",
+          "story": "In the Western Ghats forest, Kuru the spotted stag and his rival Vena often locked antlers over the sunlit ridge. Kuru was the bravest stag in the hills, never backing down from a fair contest. One stormy afternoon, thunder cracked a heavy teak branch straight across the stream, pinning Vena's leg in the swirling water. Kuru could have claimed the ridge forever without lifting a hoof. Instead, he waded right into the rushing current, hooked his strong antlers beneath the wet timber, and heaved it clear so Vena could scramble onto dry moss. With a calm nod, Kuru stepped back to let his rival recover.",
+          "kural_recitation": {
+            "tamil_text": "பேராண்மை என்ப தறுகண்ஒன் றுற்றக்கால்\nஊராண்மை மற்றதன் எஃகு.",
+            "native_pronunciation_guide": "PEE-raan-mai EN-pa THA-ru-kan-on RUT-rak-kaal / OO-raan-mai MAT-ra-dhan EQ-ku"
+          },
+          "meaning": "Thiruvalluvar teaches that fearless courage in a tough contest is called great valor—but showing generous kindness to a rival when trouble strikes them is the sharpest, finest edge of that valor! True heroes are fierce when standing firm and merciful when someone falls.",
+          "closing_line": "Bravery makes you strong, and kindness to a fallen rival makes you truly great.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CRACK! A fallen branch pinned the rival buck in the stream! 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kuru and Vena were fierce rivals—now Vena was trapped."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Instead of gloating, Kuru waded in and lifted the heavy branch!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Helping a fallen rival showed the sharpest edge of courage!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பேராண்மை என்ப தறுகண்ஒன் றுற்றக்கால் / ஊராண்மை மற்றதன் எஃகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Courage is great—kindness to a fallen rival is its sharpest edge!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Bravery makes you strong; kindness makes you truly great. 🦌"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 774,
+      "chapter_number": 78,
+      "chapter_name_tamil": "படைச்செருக்கு",
+      "chapter_name_english": "Military Spirit",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Laughing Defender Who Turned a Setback Into a Comeback!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "An unshakable, cheerful warrior spirit doesn't crumble when hit by a setback—it laughs with courage and turns the very obstacle into fresh strength.",
+      "master_script": {
+        "hook_0_to_3s": "What do you do when you run out of tools right in the middle of the biggest challenge?",
+        "story": "In the school courtyard's Cardboard Fort Relay, nine-year-old Karthik hurled his last bright foam javelin and tagged out the giant rolling cardboard elephant heading for his team's flag! Before he could cheer, a second wobbly cardboard elephant rolled around the corner—and his belt was completely empty! Karthik patted his pockets, spun in a goofy circle, and right then—BOINK!—a rival team's stray foam javelin stuck straight onto the velcro strap of his cardboard vest! Everyone expected him to freeze. Instead, Karthik burst out laughing, plucked the foam javelin right off his own chest, and charged back into the relay like he had just found treasure!",
+        "kural_narration": {
+          "tamil_line1": "கைவேல் களிற்றொடு போக்கி வருபவன்",
+          "tamil_line2": "மெய்வேல் பறியா நகும்.",
+          "pronunciation_syllables": "Kai-vel Ka-lit-ro-tu Pok-ki Va-ru-pa-van | Mey-vel Pa-ri-yaa Na-kum",
+          "iso_15919": "kaivēl kaḷiṟṟoṭu pōkki varupavaṉ / meyvēl paṟiyā nakum.",
+          "recitation_cadence_note": "Energetic, triumphant tempo (~92 BPM). Deliver the first four seers ('Kaivel · kalitrotu · pokki · varupavan') with brisk heroic momentum, pause sharply after 'varupavan', and let 'meyvel · pariyaa · nakum' ring out with bright, fearless joy on 'நகும்' ('nakum' — smiles/laughs)."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar describes a legendary Sangam warrior who hurled his spear at a charging war-elephant and ran to look for another—then laughed with joy when he spotted a spear stuck in his own chest and plucked it out to keep going! It celebrates a fearless heart that smiles right through setbacks and turns them into fuel.",
+        "memorable_closing_line": "A fearless heart laughs at setbacks and turns them into strength."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, dynamic 2.5D slapstick-adventure animation with colorful painted cardboard forts, bright foam relay props, and snappy comic motion lines.",
+          "color_palette": [
+            "#FF6B35 (Foam Javelin Tangerine)",
+            "#004E89 (Courtyard Jersey Cobalt)",
+            "#FFD23F (Cardboard Crown Gold)",
+            "#1A936F (Relay Flag Emerald)",
+            "#FFF8F0 (Chalk-Line Cream)"
+          ],
+          "character_design": "Karthik (age 9): bouncy, expressive kid wearing a painted cardboard chest-vest with a blue velcro patch, sneakers, and a bandana. Colorful school courtyard with two playful giant cardboard elephants on skateboard wheels pushed by giggling teammates.",
+          "motion_graphics_and_icons": "Comic 'EMPTY!' pocket-flip bubbles, a bouncy 'BOINK!' star-burst when the foam javelin sticks to his vest, swirling laugh-sparkle lines, and a golden Olai Chuvadi scroll framed by playful shield doodles."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a quirky pizzicato and snare-drum march (112 BPM); accelerates into a playful cartoon brass-and-percussion chase at 0:11; shifts to warm, proud Tamil veena and mridangam at 0:24; ends with an upbeat victory fanfare at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Snappy whistle + empty-pocket pat-pat sound"
+            },
+            {
+              "time": "0:06",
+              "cue": "Foam javelin whoosh + comical cardboard rattle as Elephant #1 stops"
+            },
+            {
+              "time": "0:12",
+              "cue": "Squeaky skateboard wheels rolling in + dramatic drumroll"
+            },
+            {
+              "time": "0:16",
+              "cue": "Rubber 'BOINK!' + crisp velcro rip + bright burst of laughter"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant cymbal shimmer + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheering crowd pop + upbeat brass chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Punchy rounded comic sans-serif with deep cobalt outline, crisp white fill, and '#FFD23F' bright gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Karthik stands in a bustling school courtyard flipping both empty pockets inside-out with a comedic wide-eyed grin while a giant cardboard elephant rolls into frame behind him.",
+            "graphics_and_overlays": "Bouncy comic bubble: 'OUT OF TOOLS?!'",
+            "audio_and_sfx": "Playful whistle + pocket-pat sound.",
+            "on_screen_caption_en": "What do you do when you run out of tools mid-challenge? 🤔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Karthik launches his last orange foam javelin, tagging out Cardboard Elephant #1—only for Cardboard Elephant #2 to wobble around the corner while Karthik's belt is empty!",
+            "graphics_and_overlays": "Pop-up counter: 'Foam Javelins Left: 0!'",
+            "audio_and_sfx": "Foam whoosh + squeaky wheels + comical horn 'uh-oh!'",
+            "on_screen_caption_en": "Karthik tossed his last foam spear—and a second elephant rolled up!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "BOINK! A rival's stray foam javelin sticks straight onto the velcro patch of Karthik's cardboard vest! Karthik blinks down at it, bursts into laughter, and yanks it off with a huge grin.",
+            "graphics_and_overlays": "Bright comic 'BOINK!' burst transforming into a glowing 'BONUS SPEAR!' arrow.",
+            "audio_and_sfx": "Rubber boink + crisp velcro rip + joyful laugh.",
+            "on_screen_caption_en": "BOINK! A stray spear stuck to his vest—and he laughed and grabbed it!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Karthik dashes joyfully back into the relay waving the plucked foam javelin overhead, his unstoppable grin transitioning smoothly into the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Sparkling banner: 'Setback ➔ Fresh Strength!'",
+            "audio_and_sfx": "Upbeat trumpet run leading into warm veena.",
+            "on_screen_caption_en": "Instead of panicking, he turned a surprise hit into his comeback!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls across the sunlit courtyard sky. Each Tamil seer glows in 4+3 rhythm with a lively golden spear-spark karaoke pointer.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gold seer highlight + syllable pronunciation guide.",
+            "audio_and_sfx": "Classical Tamil veena and spirited mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கைவேல் களிற்றொடு போக்கி வருபவன் / மெய்வேல் பறியா நகும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Stylized shadow-puppet frieze of a fearless Sangam hero smiling proudly even in the heat of challenge, morphing into kids bouncing back from a spilled art project and a missed pass with cheerful grit.",
+            "graphics_and_overlays": "Clean icon flow: 'Tough Hit ➔ Fearless Smile ➔ Keep Going Stronger!'",
+            "audio_and_sfx": "Uplifting orchestral percussion + bright flute melody.",
+            "on_screen_caption_en": "True heroes smile through setbacks and turn them into fresh fuel!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Karthik high-fives his teammates beside the cardboard fort, tossing his foam javelin playfully in the air as the camera swings back to his empty-pocket grin for a clean loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #774 · Chapter 78: Military Spirit'.",
+            "audio_and_sfx": "Playful brass fanfare + happy crowd cheer.",
+            "on_screen_caption_en": "A fearless heart laughs at setbacks and turns them into strength. 🛡️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 774,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns the classic heroic imagery of கைவேல் and மெய்வேல் into a cheerful school-ground cardboard-fort relay game so young children laugh along while grasping Thiruvalluvar's admiration for fearless, smiling resilience.",
+          "hook_0_to_3s": "பெரிய போட்டியின் நடுவே கையில் இருந்த கருவி தீர்ந்துபோனால் என்ன செய்வீர்கள்?",
+          "story": "பள்ளி மைதானத்து அட்டைக்கோட்டை விளையாட்டில் ஒன்பது வயசு கார்த்திக், தன் கையில் இருந்த கடைசி பஞ்சு வேலை வீசி முதல் அட்டை யானையை நிறுத்திவிட்டான்! அடுத்து இன்னொரு அட்டை யானை உருண்டு வர, அவன் இடுப்புப் பை காலியாக இருந்தது! திகைத்துச் சுற்றிப் பார்த்தபோது, எதிரணியின் பஞ்சு வேல் ஒன்று 'டொய்ங்' என்று கார்த்திக்கின் அட்டைக் கவசத்தில் இருந்த வெல்க்ரோ பட்டையில் ஒட்டிக்கொண்டது! கார்த்திக் பயப்படவே இல்லை—கலகலவெனச் சிரித்தபடியே தன் நெஞ்சில் ஒட்டிய அந்த வேலையே பறித்துக்கொண்டு உற்சாகமாக ஓடினான்!",
+          "kural_recitation": {
+            "tamil_text": "கைவேல் களிற்றொடு போக்கி வருபவன்\nமெய்வேல் பறியா நகும்.",
+            "native_pronunciation_guide": "கை-வேல் · களிற்-றொ-டு · போக்-கி · வரு-ப-வன் | மெய்-வேல் · பறி-யா · நகும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "கையில் இருந்த வேலை எதிர்த்து வந்த யானையின் மேல் எறிந்துவிட்டு வேறு வேல் தேடும் வீரன், தன் மார்பில் பதிந்த வேலைக் கண்டதும் வருந்தாமல் மகிழ்ச்சியோடு சிரித்து அதைப் பறிப்பான் என்கிறார் திருவள்ளுவர். துணிச்சலான உள்ளம் சோதனைகளையும் சிரித்துக்கொண்டே வலிமையாக மாற்றும்!",
+          "closing_line": "அஞ்சாத உள்ளம் சோதனைகளைப் பார்த்துச் சிரித்து அவற்றையே வலிமையாக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "போட்டியின் நடுவே கருவி தீர்ந்துபோனால் என்ன செய்வீர்கள்? 🤔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கடைசி பஞ்சு வேல் போனதும் இரண்டாவது அட்டை யானை வந்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "டொய்ங்! கவசத்தில் ஒட்டிய வேலையே சிரித்துக்கொண்டே பறித்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "திகைப்பதை விட்டுவிட்டு சோதனையையே வாய்ப்பாக மாற்றினான்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கைவேல் களிற்றொடு போக்கி வருபவன் / மெய்வேல் பறியா நகும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உண்மையான வீரர்கள் சோதனைகளிலும் சிரித்துக்கொண்டே முன்னேறுவார்கள்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "அஞ்சாத உள்ளம் சோதனைகளையே வலிமையாக மாற்றும். 🛡️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 774,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts the dramatic Sangam image of a warrior laughing as he plucks a spear from his chest into a lighthearted school courtyard Cardboard Fort Relay with velcro foam javelins, preserving the exact spirit of joyful resilience for ages 5–12.",
+          "hook_0_to_3s": "What do you do when you run out of tools right in the middle of the biggest challenge?",
+          "story": "In the school courtyard's Cardboard Fort Relay, nine-year-old Karthik hurled his last foam javelin and tagged out the giant rolling cardboard elephant heading for his team's flag! Before he could cheer, a second wobbly cardboard elephant rolled around the corner—and his belt was completely empty! Karthik patted his pockets, spun in a goofy circle, and right then—BOINK!—a rival's stray foam javelin stuck straight onto the velcro strap of his cardboard vest! Instead of freezing, Karthik burst out laughing, plucked the foam javelin right off his own chest, and charged back into the relay like he had just found treasure!",
+          "kural_recitation": {
+            "tamil_text": "கைவேல் களிற்றொடு போக்கி வருபவன்\nமெய்வேல் பறியா நகும்.",
+            "native_pronunciation_guide": "KAI-vel KA-lit-ro-tu POK-ki VA-ru-pa-van / MEY-vel PA-ri-yaa NA-kum"
+          },
+          "meaning": "Thiruvalluvar describes a legendary Sangam warrior who hurled his spear at a charging war-elephant and ran to look for another—then laughed with joy when he spotted a spear stuck in his own chest and plucked it out to keep going! It celebrates a fearless heart that smiles right through setbacks and turns them into fuel.",
+          "closing_line": "A fearless heart laughs at setbacks and turns them into strength.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What do you do when you run out of tools mid-challenge? 🤔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Karthik tossed his last foam spear—and a second elephant rolled up!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "BOINK! A stray spear stuck to his vest—and he laughed and grabbed it!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Instead of panicking, he turned a surprise hit into his comeback!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கைவேல் களிற்றொடு போக்கி வருபவன் / மெய்வேல் பறியா நகும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "True heroes smile through setbacks and turn them into fresh fuel!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "A fearless heart laughs at setbacks and turns them into strength. 🛡️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 775,
+      "chapter_number": 78,
+      "chapter_name_tamil": "படைச்செருக்கு",
+      "chapter_name_english": "Military Spirit",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Unblinking Gaze Beside the Glowing Forge",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Truly courageous people keep their eyes steady and their focus unbroken when danger or pressure flies straight toward them, refusing to flinch even for a heartbeat.",
+      "master_script": {
+        "hook_0_to_3s": "Sparks leaped like fireflies from the glowing forge, yet the artisan's eyes never blinked.",
+        "story": "At dusk in the open-air bronze workshop, twelve-year-old Ilai sat behind the protective clay screen, helping pump the bamboo bellows for his aunt, a master temple-bell caster. As glowing amber metal poured into the sand mold, a shower of tiny harmless sparks popped across the courtyard air. Ilai flinched, shut his eyes tight, and let the bellows slip—causing the ember bed to dip and flicker. He glanced up at his aunt. Standing calmly behind her tongs, her steady eyes stayed locked on the pour without a single blink until the bronze settled bright and smooth. Ilai drew a quiet breath, steadied his grip, fixed his gaze on the glowing coals, and pumped smoothly as the next shower of sparks danced harmlessly past.",
+        "kural_narration": {
+          "tamil_line1": "விழித்தகண் வேல்கொண் டெறிய அழித்திமைப்பின்",
+          "tamil_line2": "ஒட்டன்றோ வன்க ணவர்க்கு.",
+          "pronunciation_syllables": "Vi-zhit-tha-kan Vel-kon Te-ri-ya A-zhit-thi-maip-pin | Ot-tan-dro Van-ka Na-vark-ku",
+          "iso_15919": "viḻittakaṇ vēlkoṇ ṭeṟiya aḻittimaippiṉ / oṭṭaṉṟō vaṉka ṇavarkku.",
+          "recitation_cadence_note": "Focused, intense, unwavering tempo (~86 BPM). Deliver the first four seers ('Vizhiththakan · velkon · teriya · azhiththimaippin') with crisp, taut precision, pause cleanly after 'azhiththimaippin', and give a resonant, questioning weight to 'ottandro · vanka · navarkku'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks a sharp question about true bravery: when a spear flies straight at a fearless hero's steady gaze, wouldn't even blinking and breaking that gaze feel like retreat? Real courage means staying calm, focused, and unflinching when pressure comes straight at you.",
+        "memorable_closing_line": "Steady eyes and a calm mind keep you standing tall when pressure flies your way."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric, painterly 2.5D twilight slice-of-life animation glowing with warm furnace embers, cool indigo evening shadows, and drifting golden spark trails.",
+          "color_palette": [
+            "#1D2D44 (Dusk Courtyard Indigo)",
+            "#F77F00 (Molten Bronze Ember)",
+            "#FCBF49 (Spark Firefly Gold)",
+            "#8D5B4C (Baked Clay Screen Brown)",
+            "#EAE2B7 (Warm Lantern Parchment)"
+          ],
+          "character_design": "Ilai (age 12): thoughtful boy in a rolled-sleeve cotton shirt sitting safely behind a low terracotta spark-screen pumping twin bamboo bellows. His aunt (age 40s): composed master bronze-caster in a deep maroon cotton sari with iron tongs, framed by glowing bronze temple-bell molds.",
+          "motion_graphics_and_icons": "Slow-motion golden spark arcs drifting across the foreground, subtle luminous eye-focus rings reflecting the ember glow, and an Olai Chuvadi scroll unfurling like hammered gold leaf over the dusk courtyard."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a quiet, hypnotic tanpura drone and soft rhythmic bellows breath (84 BPM); weaves in warm acoustic cello and gentle mridangam pulse at 0:11; transitions to solo veena and soft temple-bell resonance at 0:24; closes with a serene, confident orchestral swell at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft crackle of glowing coals + sparkling firefly-like ember pops"
+            },
+            {
+              "time": "0:06",
+              "cue": "Whoosh of bamboo bellows + crisp spark shower hiss"
+            },
+            {
+              "time": "0:12",
+              "cue": "Bellows slipping with a soft wooden clunk + coals dimming"
+            },
+            {
+              "time": "0:18",
+              "cue": "Calm deep breath + steady rhythmic bellows push + glowing ember roar"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant bronze temple-bell ring + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Pure lingering bronze bell chime + warm dusk breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean, poised sans-serif with deep indigo outline, warm parchment fill, and '#FCBF49' ember-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of bright golden sparks drifting in slow motion past a calm, unblinking pair of eyes reflecting the warm orange glow of a traditional bronze forge at dusk.",
+            "graphics_and_overlays": "Minimal glowing amber caption accent framing the drifting sparks.",
+            "audio_and_sfx": "Soft coal crackle + delicate ember pops over a quiet tanpura drone.",
+            "on_screen_caption_en": "Sparks leaped from the forge, yet her eyes never blinked. 🔥"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ilai pumps the bamboo bellows behind a clay screen while his aunt pours molten bronze; when bright sparks pop into the air, Ilai flinches shut and drops the handle, dimming the coals.",
+            "graphics_and_overlays": "Subtle heat-meter bar dipping as the bellows pause.",
+            "audio_and_sfx": "Bellows whoosh + spark hiss + soft wooden clunk.",
+            "on_screen_caption_en": "Ilai flinched at the flying sparks and let the forge fire dip."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ilai watches his aunt's calm, unwavering gaze stay locked on the glowing bronze stream until the pour finishes smoothly without a single tremble.",
+            "graphics_and_overlays": "Soft golden focus-ring tracing her steady gaze from eyes to mold.",
+            "audio_and_sfx": "Warm cello swell + smooth molten pour hum.",
+            "on_screen_caption_en": "He watched his aunt hold a calm, steady gaze through the sparks."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ilai takes a slow breath, fixes his eyes steadily on the embers, and pumps the bellows evenly; the coals roar bright gold as sparks float past and unfurl the scroll.",
+            "graphics_and_overlays": "Warm ember ribbon forming the phrase: 'Calm Eyes · Unbroken Focus'.",
+            "audio_and_sfx": "Deep steady breath + even bellows rhythm + bronze chime.",
+            "on_screen_caption_en": "Ilai steadied his eyes—and kept the glowing fire bright!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls over the indigo twilight workshop. Each Tamil seer glows in 4+3 rhythm with a steady amber ember-spark karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gold seer highlight + syllable pronunciation guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft bronze bell resonance accompanying clear Kural recitation.",
+            "on_screen_caption_en": "விழித்தகண் வேல்கொண் டெறிய அழித்திமைப்பின் / ஒட்டன்றோ வன்க ணவர்க்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Crisp illustrated panels of a fearless hero keeping an unblinking gaze, followed by kids holding calm focus on stage, at a spelling bee, and in goal during a fast shot.",
+            "graphics_and_overlays": "Clean visual flow: 'Pressure Flies In ➔ Stay Calm & Unflinching ➔ Stand Tall!'",
+            "audio_and_sfx": "Confident strings + steady soft mridangam pulse.",
+            "on_screen_caption_en": "For the truly brave, even flinching under pressure feels like retreat!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ilai and his aunt admire a freshly cooled, gleaming golden bronze bell in the dusk courtyard as gentle sparks rise from the forge, looping cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #775 · Chapter 78: Military Spirit'.",
+            "audio_and_sfx": "Clear resonant bronze bell chime + serene final chord.",
+            "on_screen_caption_en": "Steady eyes and a calm mind keep you standing tall. 🔔"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 775,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds Thiruvalluvar's vivid phrase 'விழித்தகண் ... அழித்திமைப்பின்' in a serene traditional Tamil bronze-casting workshop (வெண்கலப் பட்டறை), teaching steady focus and unflinching courage without graphic combat.",
+          "hook_0_to_3s": "உலைக்களத்திலிருந்து மின்மினிபோல் தீப்பொறிகள் பறந்தன; ஆனாலும் அந்தக் கலைஞரின் கண்கள் இமைக்கவே இல்லை.",
+          "story": "மாலை நேரத்துத் திறந்தவெளி வெண்கலப் பட்டறையில் பன்னிரண்டு வயசு இளையன், மண் தடுப்பின் பின்னால் அமர்ந்து தன் அத்தைக்காக மூங்கில் துருத்தியை ஊதிக்கொண்டிருந்தான். கோவில் மணி அச்சில் உருகிய வெண்கலத்தை ஊற்றும்போது சின்னச் சின்னத் தீப்பொறிகள் காற்றில் பறந்தன. இளையன் சட்டெனக் கண்களை இறுக்க மூடிப் பின்வாங்கியதால் துருத்தி நழுவி நெருப்பு தணிந்தது. நிமிர்ந்து பார்த்தபோது, அத்தையின் கண்கள் ஒருமுறைகூட இமைக்காமல் அமைதியாக அச்சிலேயே நிலைத்திருந்தன. இளையன் ஆழமாக மூச்சுவிட்டு, தன் பார்வையை உறுதியாக நெருப்பில் நிலைநிறுத்தி, தீப்பொறிகளுக்கு நடுவே துருத்தியைச் சீராக ஊதினான்.",
+          "kural_recitation": {
+            "tamil_text": "விழித்தகண் வேல்கொண் டெறிய அழித்திமைப்பின்\nஒட்டன்றோ வன்க ணவர்க்கு.",
+            "native_pronunciation_guide": "விழித்-த-கண் · வேல்-கொண் · டெறி-ய · அழித்-தி-மைப்-பின் | ஒட்-டன்-றோ · வன்-க · ணவர்க்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "எதிரியை நோக்கி நிமிர்ந்து பார்க்கும் வீரரின் கண், வேல் பாய்ந்து வரும்போது அந்த உறுதியான பார்வையைக் கலைத்து இமைத்தால்கூட அது தோல்விக்குச் சமம் அல்லவா என்கிறார் திருவள்ளுவர். நெருக்கடி நேராக வரும்போதும் கண் இமைக்காமல் நிதானமாக நிற்பதே உண்மையான வீரம்!",
+          "closing_line": "அசையாத பார்வையும் அமைதியான மனமும் எந்த நெருக்கடியிலும் உன்னை நிமிர்ந்து நிற்க வைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தீப்பொறிகள் பறந்தபோதும் அந்தக் கண்கள் இமைக்கவில்லை. 🔥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பொறிகளைப் பார்த்து இளையன் கண்களை மூடியதால் நெருப்பு தணிந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அத்தையின் அசையாத அமைதியான பார்வையைக் கவனித்தான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பார்வையை உறுதிப்படுத்தி நெருப்பைப் பிரகாசமாக எரிய வைத்தான்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "விழித்தகண் வேல்கொண் டெறிய அழித்திமைப்பின் / ஒட்டன்றோ வன்க ணவர்க்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நெருக்கடி வரும்போது கண் இமைப்பதும் வீரர்க்குப் பின்வாங்கலே!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "அசையாத பார்வையும் அமைதியான மனமும் உன்னை நிமிர்ந்து நிற்க வைக்கும். 🔔"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 775,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates the classical warrior's unblinking gaze ('விழித்தகண்') against a hurled lance into a quiet twilight Tamil bronze-casting workshop where steady eyes hold firm amid flying sparks, making unflinching composure vivid for ages 5–12.",
+          "hook_0_to_3s": "Sparks leaped like fireflies from the glowing forge, yet the artisan's eyes never blinked.",
+          "story": "At dusk in the open-air bronze workshop, twelve-year-old Ilai sat behind a protective clay screen, pumping the bamboo bellows for his aunt, a master temple-bell caster. As glowing metal poured into the mold, a shower of tiny harmless sparks popped across the evening air. Ilai flinched, shut his eyes, and let the bellows slip, letting the embers dip. Looking up, he saw his aunt's steady eyes stay locked on the pour without a single blink until the bronze settled smooth. Ilai drew a quiet breath, steadied his grip, fixed his gaze on the glowing coals, and pumped evenly as the next shower of sparks danced past.",
+          "kural_recitation": {
+            "tamil_text": "விழித்தகண் வேல்கொண் டெறிய அழித்திமைப்பின்\nஒட்டன்றோ வன்க ணவர்க்கு.",
+            "native_pronunciation_guide": "VI-zhit-tha-kan VEL-kon TE-ri-ya A-zhit-thi-maip-pin / OT-tan-dro VAN-ka NA-vark-ku"
+          },
+          "meaning": "Thiruvalluvar asks a sharp question about true bravery: when a spear flies straight at a fearless hero's steady gaze, wouldn't even blinking and breaking that gaze feel like retreat? Real courage means staying calm, focused, and unflinching when pressure comes straight at you.",
+          "closing_line": "Steady eyes and a calm mind keep you standing tall when pressure flies your way.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Sparks leaped from the forge, yet her eyes never blinked. 🔥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ilai flinched at the flying sparks and let the forge fire dip."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He watched his aunt hold a calm, steady gaze through the sparks."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Ilai steadied his eyes—and kept the glowing fire bright!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "விழித்தகண் வேல்கொண் டெறிய அழித்திமைப்பின் / ஒட்டன்றோ வன்க ணவர்க்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "For the truly brave, even flinching under pressure feels like retreat!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Steady eyes and a calm mind keep you standing tall. 🔔"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 776,
+      "chapter_number": 78,
+      "chapter_name_tamil": "படைச்செருக்கு",
+      "chapter_name_english": "Military Spirit",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why the Mountain Goat Kept Only the Scratched Pebbles",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "True heroes measure their lives by the days they stepped forward with courage and earned honorable marks of bravery, counting days spent hiding in comfort as wasted.",
+      "master_script": {
+        "hook_0_to_3s": "Clink! Clink! Clink! High on a rocky cliff, a mountain goat tossed six shiny pebbles straight off the ledge—and kept only two scratched ones.",
+        "story": "Every evening in the Western Ghats, Kundru the Nilgiri tahr tallied his week with cliffside stones. Smooth white pebbles stood for quiet days spent napping deep inside a sheltered cave. Rough, chipped stones stood for stormy days when he stood on the front ridge, horns lowered and knees dusty, guiding the younger kids safely past rolling gravel. When a curious hill myna asked why he threw the spotless pebbles away, Kundru tapped a scuff on his horn and snorted softly: easy days fade from memory, while days of standing bravely on the front line are the only ones worth counting.",
+        "kural_narration": {
+          "tamil_line1": "விழுப்புண் படாதநாள் எல்லாம் வழுக்கினுள்",
+          "tamil_line2": "வைக்கும்தன் நாளை எடுத்து.",
+          "pronunciation_syllables": "Vi-zhup-pun Pa-daa-dha-naal El-laam Va-zhuk-ki-nul | Vaik-kum-dhan Naa-lai E-dut-thu",
+          "iso_15919": "viḻuppuṇ paṭātanāḷ ellām vaḻukkiṉuḷ / vaikkumtaṉ nāḷai eṭuttu.",
+          "recitation_cadence_note": "Bold, resolute tempo (~88 BPM). Give crisp weight to 'விழுப்புண்' (vizhuppun — honorable front-line wound), carry the 4-seer sweep steadily to 'வழுக்கினுள்' (vazhukkinul), pause briefly, then land firmly and reflectively on 'வைக்கும்தன் நாளை எடுத்து'."
+        },
+        "kid_friendly_meaning": "In Chapter 78 on Military Spirit, Thiruvalluvar describes the fearless heart of a true warrior. Looking back over their calendar, a brave hero counts every day they never stepped forward to earn a front-facing mark of courage as a wasted day, because real valor faces challenges head-on instead of hiding safely behind the lines.",
+        "memorable_closing_line": "Real courage measures a day by the hard steps you took, not the easy ones you skipped."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich painterly 2.5D wildlife storybook animation set in the misty Western Ghats, blending dramatic slate-rock cliff textures with warm sunset amber light and expressive animal acting.",
+          "color_palette": [
+            "#3D405B (Western Ghats Slate)",
+            "#E07A5F (Terracotta Courage Red)",
+            "#F2CC8F (Mountain Sunset Gold)",
+            "#81B29A (Highland Moss Green)",
+            "#F4F1DE (Misty Cloud Cream)"
+          ],
+          "character_design": "Kundru: sturdy dark-coated Nilgiri tahr (mountain goat) with curved, lightly scuffed horns, steady amber eyes, and sure hooves. Companion: a lively glossy-black hill myna with bright yellow eye-patches perched on a weathered boulder.",
+          "motion_graphics_and_icons": "Tally row of smooth white pebbles vs. glowing amber-edged scratched pebbles, subtle dust puffs on rocky trails, and a classic golden Olai Chuvadi scroll framed by mountain mist."
+        },
+        "audio_direction": {
+          "bgm": "Opens with crisp rhythmic hand-percussion and mountain wind (96 BPM); warms into acoustic strings and deep cello as Kundru guards the ridge at 0:11; transitions to noble Tamil veena and mridangam cadence for the Kural at 0:24; swells into an inspiring highland finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Three sharp pebble clinks tumbling down a rocky cliff"
+            },
+            {
+              "time": "0:07",
+              "cue": "Soft howling highland wind + hooves clattering on loose shale"
+            },
+            {
+              "time": "0:14",
+              "cue": "Curious hill myna whistle-chirp"
+            },
+            {
+              "time": "0:19",
+              "cue": "Firm hoof-tap on stone + resonant low drumbeat"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + clear brass bell chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Uplifting flute trill + gentle mountain breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded typeface with deep slate-indigo outline, crisp cream fill, and '#F2CC8F' to '#E07A5F' warm sunset karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of Kundru's hoof flicking smooth white pebbles off a sun-lit cliff ledge while cradling two rough, scratched stones beside him.",
+            "graphics_and_overlays": "Bold pebble counter: '6 Smooth ✖ · 2 Scratched ✔'",
+            "audio_and_sfx": "Three crisp stone clinks + mountain wind whoosh.",
+            "on_screen_caption_en": "Clink! Why did this mountain goat toss away the shiny pebbles? 🪨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flashback split-panel: smooth pebbles show Kundru snoozing safely in a shaded rock cave, while rough pebbles show him bracing against gusty mountain rain on the front trail.",
+            "graphics_and_overlays": "Clean badge icons: 'Safe Cave Day' vs. 'Front-Line Courage Day'.",
+            "audio_and_sfx": "Gentle breeze shifting into brisk highland rain and rolling gravel.",
+            "on_screen_caption_en": "Smooth stones meant easy cave days. Rough stones meant brave days."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kundru stands firm on the narrow ridge, guiding young mountain kids past loose rocks with dusty knees and a proud scuff across his curved horn, while a hill myna lands beside him.",
+            "graphics_and_overlays": "Subtle golden highlight circling the brave scuff on Kundru's horn.",
+            "audio_and_sfx": "Steady rhythmic percussion + cheerful myna chirp.",
+            "on_screen_caption_en": "He stood on the front ledge so the young herd crossed safely!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kundru taps one scratched pebble into his little rock hollow as sunset gold washes over the Western Ghats, morphing into an unfurling palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing phrase: 'Front-Line Courage = Days That Truly Count'",
+            "audio_and_sfx": "Deep drumbeat rising into classical Tamil veena.",
+            "on_screen_caption_en": "Only the days we face challenges head-on truly count."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi unfurls across the misty mountain peak. Each Tamil seer illuminates in 4+3 Venba rhythm with a glowing amber stone marker.",
+            "graphics_and_overlays": "Full canonical Tamil couplet + 4+3 seer highlight + phonetic guide underneath.",
+            "audio_and_sfx": "Clear Tamil Kural recitation with stately veena and soft mridangam.",
+            "on_screen_caption_en": "விழுப்புண் படாதநாள் எல்லாம் வழுக்கினுள் / வைக்கும்தன் நாளை எடுத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Illustrated calendar pages flip past: days of hiding fade pale grey, while days of brave effort—helping a teammate, standing up for fairness, facing tough tasks—glow warm terracotta gold.",
+            "graphics_and_overlays": "Icon trail: 'Face Challenges Head-On ➔ Honorable Effort ➔ A Day Well Lived!'",
+            "audio_and_sfx": "Warm orchestral strings swelling with crisp calendar-flip chimes.",
+            "on_screen_caption_en": "A true hero counts days without brave front-line effort as wasted!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kundru gazes out over the golden valley beside the hill myna, gently nudging a fresh pebble on the ledge to loop seamlessly back to Scene 1.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #776 · Chapter 78: Military Spirit'",
+            "audio_and_sfx": "Inspiring bamboo flute finale + soft stone clink.",
+            "on_screen_caption_en": "Measure your days by the hard steps you took, not the easy ones you skipped."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 776,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மேற்குத் தொடர்ச்சி மலையின் வரையாட்டைக் (Nilgiri tahr) கதைநாயகனாக வைத்து, புறமுதுகிடாமல் முன்னின்று பெறும் 'விழுப்புண்' என்ற சங்கத் தமிழ் வீர மரபை 5–12 வயதுக் குழந்தைகளுக்கு அழகாகவும் தெளிவாகவும் உணர்த்துகிறது.",
+          "hook_0_to_3s": "டக்! டக்! டக்! செங்குத்தான மலை விளிம்பில் நின்ற ஒரு வரையாடு, ஆறு பளபளப்பான கூழாங்கற்களைக் கீழே தள்ளிவிட்டு—சிராய்ப்புப் பட்ட இரண்டு கற்களை மட்டும் பத்திரமாக எடுத்துக் கொண்டது.",
+          "story": "மேற்குத் தொடர்ச்சி மலையில் வாழ்ந்த குன்று என்ற வரையாடு, தினமும் மாலையில் கற்களை வைத்துத் தன் நாட்களைக் கணக்கிடும். வெள்ளையான மென்மையான கற்கள், குகைக்குள் பாதுகாப்பாகத் தூங்கி ஓய்வெடுத்த நாட்களுக்கானவை. சிராய்ப்பும் கீறலும் உள்ள கற்கள், மழைக்காற்றிலும் உருளும் கற்களுக்கு நடுவிலும் முன்னின்று குட்டிகளைப் பத்திரமாகக் கடத்திவிட்ட நாட்களுக்கானவை. பளபளப்பான கற்களை ஏன் வீசுகிறாய் என்று மலை மைனா கேட்டபோது, குன்று தன் கொம்பிலிருந்த கீறலைத் தட்டி மென்மையாகச் சொன்னது: ஓய்வாகக் கழிந்த நாட்கள் மறந்துபோகும்; துணிந்து முன்னின்று உழைத்த நாட்கள் மட்டுமே கணக்கில் சேரும்.",
+          "kural_recitation": {
+            "tamil_text": "விழுப்புண் படாதநாள் எல்லாம் வழுக்கினுள்\nவைக்கும்தன் நாளை எடுத்து.",
+            "native_pronunciation_guide": "விழுப்-புண் · படா-த-நாள் · எல்-லாம் · வழுக்-கினுள் | வைக்-கும்-தன் · நா-ளை · எடுத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "படைச்செருக்கு அதிகாரத்தில் திருவள்ளுவர் உண்மையான வீரனின் மனஉறுதியைப் போற்றுகிறார்! ஒரு வீரன் தன் கடந்த நாட்களை எண்ணிப் பார்க்கும்போது, துணிச்சலாக முன்னின்று விழுப்புண் பெறாத நாட்களை எல்லாம் வீணாகத் தவறிய நாட்களாகவே கருதுவான். சவால்களைக் கண்டு ஒளிந்துகொள்ளாமல் நேருக்கு நேர் எதிர்கொள்வதே உண்மையான வீரம்.",
+          "closing_line": "எளிதாகத் தப்பித்த நாட்களை விட, துணிந்து முன்னின்று உழைத்த நாட்களே வாழ்க்கையில் கணக்கில் சேரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டக்! பளபளப்பான கற்களை வரையாடு ஏன் கீழே தள்ளியது? 🪨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மென்மையான கல் ஓய்வு நாள்; கீறல் கல் துணிச்சல் நாள்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "குட்டிகளைக் காக்க மலை விளிம்பில் முன்னின்று காத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "துணிந்து முன்னின்று உழைத்த நாட்களே உண்மையான நாட்கள்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "விழுப்புண் படாதநாள் எல்லாம் வழுக்கினுள் / வைக்கும்தன் நாளை எடுத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "துணிச்சலான விழுப்புண் படாத நாட்களை வீரன் வீணான நாளாகக் கருதுவான்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "துணிந்து முன்னின்று உழைத்த நாட்களே வாழ்க்கையில் கணக்கில் சேரும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 776,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates the classical Tamil concept of 'விழுப்புண்' (honorable front-facing battle wounds showing a warrior never fled) into an age-appropriate Western Ghats wildlife fable featuring a Nilgiri tahr (வரையாடு) who values days of courageous protection over easy days in hiding.",
+          "hook_0_to_3s": "Clink! Clink! Clink! High on a rocky cliff, a mountain goat tossed six shiny pebbles straight off the ledge—and kept only two scratched ones.",
+          "story": "Every evening in the Western Ghats, Kundru the mountain goat tallied his week with cliffside stones. Smooth white pebbles stood for quiet days spent napping deep inside a sheltered cave. Rough, chipped stones stood for stormy days when he stood on the front ridge, horns lowered and knees dusty, guiding the younger kids safely past rolling gravel. When a curious hill myna asked why he threw the spotless pebbles away, Kundru tapped a scuff on his horn and snorted softly: easy days fade from memory, while days of standing bravely on the front line are the only ones worth counting.",
+          "kural_recitation": {
+            "tamil_text": "விழுப்புண் படாதநாள் எல்லாம் வழுக்கினுள்\nவைக்கும்தன் நாளை எடுத்து.",
+            "native_pronunciation_guide": "VI-zhup-pun PA-daa-dha-naal EL-laam VA-zhuk-ki-nul / VAIK-kum-dhan NAA-lai E-dut-thu"
+          },
+          "meaning": "In Chapter 78 on Military Spirit, poet Thiruvalluvar paints the fearless heart of a true warrior. Looking back over their calendar, a brave hero counts every day they did not step forward to earn a front-facing mark of courage as a wasted day, because real valor faces tough moments head-on instead of hiding safely behind the lines.",
+          "closing_line": "Real courage measures a day by the hard steps you took, not the easy ones you skipped.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Clink! Why did this mountain goat toss away the shiny pebbles? 🪨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Smooth stones meant easy cave days. Rough stones meant brave days."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He stood on the front ledge so the young herd crossed safely!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Only the days we face challenges head-on truly count."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "விழுப்புண் படாதநாள் எல்லாம் வழுக்கினுள் / வைக்கும்தன் நாளை எடுத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A true hero counts days without brave front-line effort as wasted!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Measure your days by the hard steps you took, not the easy ones you skipped."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 777,
+      "chapter_number": 78,
+      "chapter_name_tamil": "படைச்செருக்கு",
+      "chapter_name_english": "Military Spirit",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Plain Bronze Anklet That Outshone Every Jewel",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "For fearless heroes who prize lasting, world-wide honor above personal comfort or safety, the warrior's anklet is the most splendid ornament of all.",
+      "master_script": {
+        "hook_0_to_3s": "'Not a single ruby? Not even one pearl?' eleven-year-old Senthil muttered, turning a plain bronze anklet in his hands.",
+        "story": "Inside a lantern-lit Chola bronze workshop, apprentice Senthil polished a heavy ring called a Veera Kazhal—a hero's anklet. Beside trays of glittering necklaces, the simple metal band looked almost dull. Minutes later, a mud-splashed town sentinel limped through the doorway after pulling three stranded carts clear of a roaring floodwater crossing. He paid no mind to his own bruised elbows; he only asked if every traveler had reached dry ground. When the master smith fastened the plain bronze anklet around his ankle, the forge-light caught the metal—and Senthil saw why no ruby in the palace could match its shine.",
+        "kural_narration": {
+          "tamil_line1": "சுழலும் இசைவேண்டி வேண்டா உயிரார்",
+          "tamil_line2": "கழல்யாப்புக் காரிகை நீர்த்து.",
+          "pronunciation_syllables": "Su-zha-lum I-sai-ven-di Ven-daa U-yi-raar | Ka-zhal-yaap-puk Kaa-ri-kai Neert-thu",
+          "iso_15919": "cuḻalum icaivēṇṭi vēṇṭā uyirār / kaḻalyāppuk kārikai nīrttu.",
+          "recitation_cadence_note": "Majestic, proud tempo (~86 BPM). Let 'சுழலும் இசைவேண்டி' (suzhalum isaivendi — world-circling renown) roll smoothly with grandeur, contrast 'வேண்டா உயிரார்' with quiet resolve, pause briefly, and ring out 'கழல்யாப்புக் காரிகை நீர்த்து' like bronze resonating in torchlight."
+        },
+        "kid_friendly_meaning": "In ancient Tamil tradition, brave defenders wore a special anklet called a Veera Kazhal. Thiruvalluvar says that for selfless heroes who care more about earning lasting, world-wide honor than protecting their own comfort, tying on that hero's anklet is a true ornament of beauty—far grander than gold or jewels.",
+        "memorable_closing_line": "True honor is the brightest jewel anyone can ever wear."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm historical 2.5D animated folktale set in a glowing Chola-era artisan workshop, with flickering bronze-forge embers, deep indigo twilight outside, and gleaming metallic highlights.",
+          "color_palette": [
+            "#CD7F32 (Polished Veera Kazhal Bronze)",
+            "#1D3557 (Chola Twilight Indigo)",
+            "#FFB703 (Forge Ember Gold)",
+            "#A8DADC (Monsoon River Mist)",
+            "#FFF3E0 (Warm Oil-Lamp Cream)"
+          ],
+          "character_design": "Senthil (age 11): observant bronze-smith apprentice with charcoal-smudged cheeks, cotton dhoti, and polishing cloth. Town sentinel: calm, sturdy Chola guard with rain-soaked cloak, kind steady eyes, and quiet dignity.",
+          "motion_graphics_and_icons": "Sparkling ruby/pearl icons fading beside a radiant bronze anklet halo, rippling world-globe lines representing 'suzhalum isai' (fame circling the earth), and a classic golden palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with gentle hammer-on-bronze rhythms and tanpura drone (92 BPM); deepens with dramatic strings and distant rain at 0:11; shifts into regal Tamil veena and soft temple bell at 0:24; ends on a warm, triumphant orchestral chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft metallic ring of a bronze anklet turning on a wooden workbench"
+            },
+            {
+              "time": "0:08",
+              "cue": "Crackling workshop forge embers + gentle cloth-polishing swish"
+            },
+            {
+              "time": "0:12",
+              "cue": "Heavy rain outside as wooden door creaks open + muddy footsteps"
+            },
+            {
+              "time": "0:19",
+              "cue": "Crisp bronze clasp locking into place + warm resonant shimmer"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden Olai Chuvadi unfurl + clear veena pluck"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bright bronze bell chime + uplifting strings"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic rounded bold font with deep twilight-indigo outline, warm ivory fill, and '#FFB703' forge-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of 11-year-old Senthil holding a plain bronze Veera Kazhal up to an oil lamp, squinting quizzically at its smooth unjeweled surface.",
+            "graphics_and_overlays": "Floating dialogue tag: 'No rubies?! No pearls?!'",
+            "audio_and_sfx": "Soft metallic bronze clink + curious tanpura pluck.",
+            "on_screen_caption_en": "'Not a single ruby? Not even one pearl?' Senthil muttered."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Camera pans across the Chola workshop: trays of sparkling royal necklaces sit beside the heavy, plain bronze hero's anklet Senthil is polishing.",
+            "graphics_and_overlays": "Clean label: 'Veera Kazhal = Hero's Anklet'",
+            "audio_and_sfx": "Warm forge crackle + rhythmic cloth polishing.",
+            "on_screen_caption_en": "Next to palace jewels, the hero's bronze anklet looked plain."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Rain pours outside as a mud-splashed sentinel enters; a brief visual vignette shows him bravely guiding three stranded carts across rushing floodwaters to safety.",
+            "graphics_and_overlays": "Soft amber ripple icon highlighting 'Selfless Courage'.",
+            "audio_and_sfx": "Storm rain fade + steady heroic strings.",
+            "on_screen_caption_en": "Then a rain-soaked guard walked in after rescuing stranded travelers."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The master smith fastens the bronze anklet around the sentinel's ankle; firelight catches the ring in a brilliant golden gleam as Senthil watches in quiet awe.",
+            "graphics_and_overlays": "Glowing caption tag: 'Earned Courage Shines Brighter Than Gold'",
+            "audio_and_sfx": "Resonant bronze clasp sound + rising veena chord.",
+            "on_screen_caption_en": "The moment he wore it, that plain bronze outshone every jewel!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls over a stylized spinning globe encircled by ribbons of starlight. Each Tamil seer glows in 4+3 rhythm with a gleaming bronze ring marker.",
+            "graphics_and_overlays": "Full canonical Tamil couplet + 4+3 seer highlight + phonetic guide.",
+            "audio_and_sfx": "Stately Tamil Kural recitation with veena and soft temple bell.",
+            "on_screen_caption_en": "சுழலும் இசைவேண்டி வேண்டா உயிரார் / கழல்யாப்புக் காரிகை நீர்த்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A golden ribbon of renown circles an illustrated Earth as everyday heroes—rescuers, protectors, and brave helpers—step forward fearlessly, crowned with warm light rather than jewels.",
+            "graphics_and_overlays": "Icon flow: 'Selfless Bravery ➔ Lasting World-Wide Honor ➔ True Beauty'",
+            "audio_and_sfx": "Majestic orchestral strings + gentle metallic shimmer.",
+            "on_screen_caption_en": "For heroes who seek lasting honor above fear, courage is their finest ornament!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Senthil sets a freshly polished bronze anklet carefully on the velvet cloth, turning it once in the warm lamp glow to loop smoothly back to Scene 1.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #777 · Chapter 78: Military Spirit'",
+            "audio_and_sfx": "Triumphant bronze chime + warm string resolve.",
+            "on_screen_caption_en": "True honor is the brightest jewel anyone can ever wear. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 777,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "சோழர் கால வெண்கலச் சிற்பக் கூடத்தின் வழியே 'வீரக்கழல்' என்ற தமிழ் மரபையும், உலகம் சூழும் புகழை ('சுழலும் இசை') உயிரை விட மேலாகக் கருதும் வீரத்தின் அழகையும் குழந்தைகளுக்குக் காட்சிப்படுத்துகிறது.",
+          "hook_0_to_3s": "'ஒரு மாணிக்கம் கூட இல்லையா? ஒரு முத்து கூட இல்லையா?' என்று பதினொரு வயது செந்தில் தன் கையிலிருந்த வெறும் வெண்கல வளையத்தைப் புரட்டிப் பார்த்தான்.",
+          "story": "விளக்கொளியில் ஒளிர்ந்த சோழர் கால வெண்கலப் பட்டறையில், செந்தில் ஒரு கனமான வீரக்கழலை மெருகேற்றிக் கொண்டிருந்தான். பக்கத்திலிருந்த மின்னும் நகைகளுக்கு நடுவே அது வெறும் உலோக வளையமாகவே தெரிந்தது. சிறிது நேரத்தில், பெருவெள்ளத்தில் சிக்கிய மூன்று வண்டிகளைப் பத்திரமாகக் கரைசேர்த்த காவலர் ஒருவர் சேறும் சகதியுமாக உள்ளே வந்தார். தன் காயத்தைப் பற்றிக் கவலைப்படாமல், பயணிகள் அனைவரும் நலமா என்றே கேட்டார். தலைமைக் கொல்லர் அந்த வெண்கலக் கழலை அவர் காலில் கட்டிய நொடியில், உலை நெருப்பின் ஒளி அதில் பட்டு மின்னியது—எந்த ரத்தினமும் அதற்கு ஈடாகாது என்பதைச் செந்தில் உணர்ந்தான்.",
+          "kural_recitation": {
+            "tamil_text": "சுழலும் இசைவேண்டி வேண்டா உயிரார்\nகழல்யாப்புக் காரிகை நீர்த்து.",
+            "native_pronunciation_guide": "சுழ-லும் · இசை-வேண்-டி · வேண்-டா · உயி-ரார் | கழல்-யாப்-புக் · காரி-கை · நீர்த்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உலகம் முழுவதும் பரவி நிலைத்து நிற்கும் புகழை விரும்பி, தம் உயிரைப் பற்றிக்கூடக் கவலைப்படாமல் துணிந்து நிற்கும் வீரர்கள் காலில் கட்டிக்கொள்ளும் வீரக்கழலே அவர்களுக்கு மிகப் பெரிய அழகாகும் என்று திருவள்ளுவர் போற்றுகிறார். தங்கமும் ரத்தினமும் தரும் அழகை விட, தன்னலமற்ற வீரமும் புகழுமே உயர்ந்த அணிகலன்.",
+          "closing_line": "உண்மையான புகழும் வீரமுமே ஒருவர் அணியக்கூடிய மிகப் பிரகாசமான அணிகலன்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'ஒரு மாணிக்கம் கூட இல்லையா?' என்றான் செந்தில்."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மின்னிய நகைகளுக்கு நடுவே வீரக்கழல் எளிமையாகத் தெரிந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வெள்ளத்தில் சிக்கியவர்களைக் காத்த காவலர் உள்ளே வந்தார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அவர் காலில் கட்டியதும் அந்த வெண்கலக் கழல் ஒளிர்ந்தது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சுழலும் இசைவேண்டி வேண்டா உயிரார் / கழல்யாப்புக் காரிகை நீர்த்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "புகழை விரும்பும் வீரர்க்கு வீரக்கழலே தனி அழகு!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "உண்மையான புகழும் வீரமுமே மிகப் பிரகாசமான அணிகலன். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 777,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Introduces the historical Tamil 'Veera Kazhal' (வீரக்கழல் — hero's anklet) through a vivid Chola-era bronze workshop vignette, helping kids ages 5–12 grasp why selfless honor outshines gems and gold.",
+          "hook_0_to_3s": "'Not a single ruby? Not even one pearl?' eleven-year-old Senthil muttered, turning a plain bronze anklet in his hands.",
+          "story": "Inside a lantern-lit Chola bronze workshop, apprentice Senthil polished a heavy ring called a Veera Kazhal—a hero's anklet. Beside trays of glittering necklaces, the simple metal band looked almost dull. Minutes later, a mud-splashed town sentinel limped through the doorway after pulling three stranded carts clear of a roaring floodwater crossing. He paid no mind to his own bruised elbows; he only asked if every traveler had reached dry ground. When the master smith fastened the plain bronze anklet around his ankle, the forge-light caught the metal—and Senthil saw why no ruby in the palace could match its shine.",
+          "kural_recitation": {
+            "tamil_text": "சுழலும் இசைவேண்டி வேண்டா உயிரார்\nகழல்யாப்புக் காரிகை நீர்த்து.",
+            "native_pronunciation_guide": "SU-zha-lum I-sai-VEN-di VEN-daa U-yi-raar / KA-zhal-yaap-puk KAA-ri-kai NEERT-thu"
+          },
+          "meaning": "In ancient Tamil tradition, brave defenders wore a special anklet called a Veera Kazhal. Thiruvalluvar says that for selfless heroes who care more about earning lasting, world-wide honor than guarding their own comfort, tying on that hero's anklet is a true ornament of beauty—far grander than gold or jewels.",
+          "closing_line": "True honor is the brightest jewel anyone can ever wear.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'Not a single ruby? Not even one pearl?' Senthil muttered."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Next to palace jewels, the hero's bronze anklet looked plain."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then a rain-soaked guard walked in after rescuing stranded travelers."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The moment he wore it, that plain bronze outshone every jewel!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சுழலும் இசைவேண்டி வேண்டா உயிரார் / கழல்யாப்புக் காரிகை நீர்த்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "For heroes who seek lasting honor above fear, courage is their finest ornament!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "True honor is the brightest jewel anyone can ever wear. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 778,
+      "chapter_number": 78,
+      "chapter_name_tamil": "படைச்செருக்கு",
+      "chapter_name_english": "Military Spirit",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "When the Captain Got Stern on the Kabaddi Court",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Truly courageous and disciplined people never let their spirit, focus, or excellence shrink—even when their leader or captain is stern or displeased with them.",
+      "master_script": {
+        "hook_0_to_3s": "One grumpy shout from a strict leader is enough to make most people quit on the spot.",
+        "story": "At halftime on the red-earth kabaddi court, the team captain snapped sharply at ten-year-olds Ananya and Kavya for leaving a gap on the left corner. Kavya slumped onto the chalk line and muttered, 'If she's going to bark at us, why bother trying so hard?' Ananya tossed her a pinch of grip-chalk and shot back, 'Are we playing for her mood, or because we're defenders?' Kavya paused, rubbed the chalk across her palms, and stood up straight. When the whistle blew, the two friends locked arms like a brick wall—not sulking, not shrinking, playing their sharpest round all afternoon.",
+        "kural_narration": {
+          "tamil_line1": "உறின்உயிர் அஞ்சா மறவர் இறைவன்",
+          "tamil_line2": "செறினும் சீர்குன்றல் இலர்.",
+          "pronunciation_syllables": "U-rin-u-yir An-jaa Ma-ra-var I-rai-van | Se-ri-num Seer-kun-dral I-lar",
+          "iso_15919": "uṟiṉuyir añcā maṟavar iṟaivaṉ / ceṟiṉum cīrkuṉṟal ilar.",
+          "recitation_cadence_note": "Firm, steady cadence (~90 BPM). Deliver 'உறின்உயிர் அஞ்சா மறவர்' with crisp athletic confidence, pause cleanly after 'இறைவன்' (iraivan — ruler/leader), and accent 'சீர்குன்றல் இலர்' (seerkundral ilar — never lose their noble excellence) with unwavering poise."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar describes fearless warriors who never tremble when duty calls: even if their own king or leader grows stern or scolds them, their courage and discipline never drop by even a single inch. Real strength stays steady from the inside, no matter how stormy someone's voice gets.",
+        "memorable_closing_line": "Keep your courage steady, even when the captain's voice turns stormy."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Energetic 2.5D stylized sports-storybook animation with sun-baked South Indian red-earth court textures, crisp chalk lines, dynamic motion trails, and expressive peer banter.",
+          "color_palette": [
+            "#C8553D (Red-Earth Kabaddi Clay)",
+            "#2B2D42 (Steady Discipline Navy)",
+            "#F4A261 (Afternoon Sun Amber)",
+            "#2A9D8F (Team Jersey Teal)",
+            "#EDF2F4 (Chalk-Line White)"
+          ],
+          "character_design": "Ananya (age 10): braided hair with ribbon, teal sports jersey, focused grin, tossing grip-chalk. Kavya (age 10): short ponytail, matching teal jersey, shifting from a deflated slouch to a resolute athletic stance.",
+          "motion_graphics_and_icons": "Storm-cloud speech puff from the captain that bounces off a glowing 'Steady Spirit' shield icon, chalk-dust burst transitions, and a golden Olai Chuvadi scroll framed by clean geometric court lines."
+        },
+        "audio_direction": {
+          "bgm": "Starts with punchy rhythmic clapping and tabla-snare groove (108 BPM); dips briefly for peer banter at 0:07; kicks back up with determined bass and brass at 0:15; moves into crisp Tamil veena and mridangam at 0:24; finishes with an upbeat stadium-cheer pulse at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp referee whistle + quick stomp on red clay"
+            },
+            {
+              "time": "0:06",
+              "cue": "Soft deflated sigh + chalk-powder puff"
+            },
+            {
+              "time": "0:14",
+              "cue": "Confident two-hand chalk clap!"
+            },
+            {
+              "time": "0:18",
+              "cue": "Second whistle blow + energetic sneaker-sprint crunch"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + crisp drum roll"
+            },
+            {
+              "time": "0:43",
+              "cue": "Upbeat team high-five snap + triumphant horn hit"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold athletic rounded font with deep navy outline, crisp white fill, and '#F4A261' / '#2A9D8F' dynamic karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A stern team captain gestures sharply from the sideline with a tiny cartoon storm-puff over her shoulder while players freeze on the sunlit kabaddi court.",
+            "graphics_and_overlays": "Bold kinetic text: 'Strict Shout = Quit?'",
+            "audio_and_sfx": "Sharp referee whistle + brisk percussive beat.",
+            "on_screen_caption_en": "One grumpy shout from a strict leader makes most people quit."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavya slumps near the white chalk line looking discouraged after the captain's scolding, while Ananya jogs over holding a pinch of white grip-chalk.",
+            "graphics_and_overlays": "Speech bubble: 'Why bother trying so hard?'",
+            "audio_and_sfx": "Music softens to a quiet rhythmic pulse + soft shoe scuff.",
+            "on_screen_caption_en": "After a scolding, Kavya wanted to sulk and stop trying."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ananya tosses the chalk to Kavya with a steady look: 'Are we playing for her mood, or because we're defenders?' Kavya claps the chalk on her palms and rises tall.",
+            "graphics_and_overlays": "Crisp chalk-cloud burst forming the words: 'PLAY WITH HEART!'",
+            "audio_and_sfx": "Confident chalk clap + energetic bassline returning.",
+            "on_screen_caption_en": "Ananya asked: 'Do we play for her mood, or with real pride?'"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Whistle blows! Ananya and Kavya lock arms in a rock-solid defense stance, unwavering and focused, as golden dust rises into the unfurling scroll.",
+            "graphics_and_overlays": "Steady meter icon staying at 100% despite storm clouds above.",
+            "audio_and_sfx": "Whistle + rising Tamil mridangam and veena.",
+            "on_screen_caption_en": "They didn't shrink—they played their sharpest round all day!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls across the warm sunlit sky above the court. Each Tamil seer lights up in 4+3 Venba rhythm with a glowing teal-and-gold shield marker.",
+            "graphics_and_overlays": "Full canonical Tamil couplet + 4+3 seer highlight + phonetic guide.",
+            "audio_and_sfx": "Clear Tamil Kural recitation with stately veena and crisp mridangam.",
+            "on_screen_caption_en": "உறின்உயிர் அஞ்சா மறவர் இறைவன் / செறினும் சீர்குன்றல் இலர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split vignettes of kids staying poised and giving their best—a young violinist after a strict rehearsal note, a goalie after a tough halftime talk—standing tall with steady golden glow.",
+            "graphics_and_overlays": "Icon flow: 'Tough Feedback ➔ Stay Disciplined ➔ Excellence Never Drops!'",
+            "audio_and_sfx": "Uplifting rhythmic strings + warm brass swells.",
+            "on_screen_caption_en": "Fearless heroes never let their discipline drop, even if their leader gets stern!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ananya and Kavya trade a quick fist-bump on the chalk line as the captain nods in quiet respect from the sideline, looping cleanly back to the court view.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #778 · Chapter 78: Military Spirit'",
+            "audio_and_sfx": "Crisp fist-bump pop + upbeat athletic finale.",
+            "on_screen_caption_en": "Keep your courage steady, even when the captain's voice turns stormy. 💪"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 778,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளிக் கபடி மைதானத்தில் தோழிகள் இருவருக்கிடையே நடக்கும் இயல்பான உரையாடல் வழியே, 'தலைவன் சினந்தாலும் தம் வீரச் சிறப்பு குறையாத மறவர்' என்ற குறள் கருத்தை 5–12 வயதுக் குழந்தைகளுக்குப் பொருத்தமாக விளக்குகிறது.",
+          "hook_0_to_3s": "கண்டிப்பான தலைவர் ஒரே ஒரு முறை கோபமாகக் கத்தினால் போதும், பலர் அந்த இடத்திலேயே முயற்சியைக் கைவிட்டு விடுவார்கள்.",
+          "story": "செம்மண் கபடி மைதானத்தில் இடைவேளையின்போது, இடது ஓரத்தில் இடைவெளி விட்டதற்காகப் பத்து வயது அனன்யாவையும் காவ்யாவையும் அணித்தலைவி கடுமையாகத் திட்டினாள். காவ்யா சுண்ணாம்புக் கோட்டில் சாய்ந்து, 'இப்படித் திட்டினால் நாம ஏன் இவ்வளவு கஷ்டப்பட்டு விளையாடணும்?' என்றாள். அனன்யா ஒரு சிட்டிகை மண்ணை அவளிடம் நீட்டி, 'நாம அவங்க கோபத்துக்காக விளையாடுறோமா, இல்லை நம்ம அணியின் காவலர்கள்ங்கிற பெருமைக்காகவா?' என்று கேட்டாள். காவ்யா ஒரு நொடி யோசித்துவிட்டு, கையைத் தட்டி நிமிர்ந்து நின்றாள். விசில் ஊதியதும் இருவரும் மனம் தளராமல் அன்றைய மிகச்சிறந்த ஆட்டத்தை வெளிப்படுத்தினர்.",
+          "kural_recitation": {
+            "tamil_text": "உறின்உயிர் அஞ்சா மறவர் இறைவன்\nசெறினும் சீர்குன்றல் இலர்.",
+            "native_pronunciation_guide": "உறின்-உயிர் · அஞ்-சா · மற-வர் · இறை-வன் | செறி-னும் · சீர்-குன்-றல் · இலர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "கடமை வரும்போது உயிரைப் பற்றிக்கூட அஞ்சாமல் நிற்கும் உண்மையான வீரர்கள், தம் அரசனோ தலைவனோ கோபப்பட்டுச் சினந்தாலும் தம்முடைய பெருமையிலும் ஒழுக்கத்திலும் சிறிதும் குறைய மாட்டார்கள் என்று திருவள்ளுவர் கூறுகிறார். மற்றவர் கோபத்தைக் கண்டு சோர்ந்துபோகாமல், நம் சிறப்பை எப்போதும் காப்பதே உண்மையான மனவலிமை.",
+          "closing_line": "தலைவரின் குரல் கடுமையானாலும், உன் துணிச்சலும் கடமையுணர்வும் ஒருபோதும் குறையாமல் இருக்கட்டும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தலைவர் கோபமாகக் கத்தினால் பலர் முயற்சியை விட்டுவிடுவார்கள்."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "திட்டு வாங்கியதும் காவ்யா சோர்வாக அமர்ந்துவிட்டாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "'நாம பெருமைக்காக விளையாடுறோமா, கோபத்துக்காகவா?' என்றாள் அனன்யா!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "இருவரும் மனம் தளராமல் மிகச்சிறந்த ஆட்டத்தை ஆடினர்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உறின்உயிர் அஞ்சா மறவர் இறைவன் / செறினும் சீர்குன்றல் இலர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தலைவன் சினந்தாலும் உண்மையான வீரரின் சிறப்பு குறையாது!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "குரல் கடுமையானாலும் உன் துணிச்சல் குறையாமல் இருக்கட்டும். 💪"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 778,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Connects Thiruvalluvar's ideal of warriors who never lose their discipline even under a ruler's displeasure ('இறைவன் செறினும் சீர்குன்றல் இலர்') to a relatable South Asian school kabaddi court moment resolved through peer-to-peer encouragement.",
+          "hook_0_to_3s": "One grumpy shout from a strict leader is enough to make most people quit on the spot.",
+          "story": "At halftime on the red-earth kabaddi court, the team captain snapped sharply at ten-year-olds Ananya and Kavya for leaving a gap on the left corner. Kavya slumped onto the chalk line and muttered, 'If she's going to bark at us, why bother trying so hard?' Ananya tossed her a pinch of grip-chalk and shot back, 'Are we playing for her mood, or because we're defenders?' Kavya paused, rubbed the chalk across her palms, and stood up straight. When the whistle blew, the two friends locked arms like a brick wall—not sulking, not shrinking, playing their sharpest round all afternoon.",
+          "kural_recitation": {
+            "tamil_text": "உறின்உயிர் அஞ்சா மறவர் இறைவன்\nசெறினும் சீர்குன்றல் இலர்.",
+            "native_pronunciation_guide": "U-rin-u-yir AN-jaa MA-ra-var I-rai-van / SE-ri-num SEER-kun-dral I-lar"
+          },
+          "meaning": "Thiruvalluvar describes fearless warriors who never tremble when duty calls: even if their own king or leader grows stern or scolds them, their courage and discipline never drop by even a single inch. Real strength stays steady from the inside, no matter how stormy someone's voice gets.",
+          "closing_line": "Keep your courage steady, even when the captain's voice turns stormy.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "One grumpy shout from a strict leader makes most people quit."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "After a scolding, Kavya wanted to sulk and stop trying."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Ananya asked: 'Do we play for her mood, or with real pride?'"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "They didn't shrink—they played their sharpest round all day!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உறின்உயிர் அஞ்சா மறவர் இறைவன் / செறினும் சீர்குன்றல் இலர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Fearless heroes never let their discipline drop, even if their leader gets stern!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Keep your courage steady, even when the captain's voice turns stormy. 💪"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 779,
+      "chapter_number": 78,
+      "chapter_name_tamil": "படைச்செருக்கு",
+      "chapter_name_english": "Military Spirit",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Muddy-Socked Lantern Vow Nobody Could Blame",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "No one has any right to blame or mock heroes who give everything they have to stay faithful to a solemn vow they undertook.",
+      "master_script": {
+        "hook_0_to_3s": "Can you really blame someone whose shoes are soaked and hat is backwards if they never dropped their promise?",
+        "story": "At the town lantern parade, nine-year-old Rohan vowed to carry the giant paper peacock lantern across the gusty temple square without letting its candle flicker out. Three steps in, a cheeky breeze flipped his cap over his eyebrows. Next, a curious street goat tangled his sandal strap! Hopping on one foot like a startled flamingo, Rohan skidded sideways through a shallow rainwater puddle, splashing mud up to his elbows—yet his hands stayed locked rock-steady overhead, shielding the glowing flame. One paper wing got crinkled, and the crowd chuckled at his soggy socks, until everyone saw the candle still burning bright and erupted into cheers.",
+        "kural_narration": {
+          "tamil_line1": "இழைத்தது இகவாமைச் சாவாரை யாரே",
+          "tamil_line2": "பிழைத்தது ஒறுக்கிற் பவர்.",
+          "pronunciation_syllables": "I-zhait-tha-dhu I-ka-vaa-maich Saa-vaa-rai Yaa-re | Pi-zhait-tha-dhu O-ruk-kir Pa-var",
+          "iso_15919": "iḻaittatu ikavāmaic cāvārai yārē / piḻaittatu oṟukkiṟ pavar.",
+          "recitation_cadence_note": "Rhetorical, spirited tempo (~88 BPM). Lean warmly into 'இழைத்தது இகவாமைச் சாவாரை' (those who give their all not to break their vow), lift the voice cleanly on the challenge 'யாரே' (yaare — who on earth?), pause briefly, and resolve with dignified finality on 'பிழைத்தது ஒறுக்கிற் பவர்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks a bold question about warriors who make a solemn vow and give their very lives trying to fulfill it: who on earth could ever blame them or call them a failure? Even if circumstances get messy or tough, total devotion to your word deserves respect, never scorn.",
+        "memorable_closing_line": "Give your promise everything you have, and no one can ever call your effort a failure."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lively, humorous 2.5D festival-night animation filled with warm paper-lantern glow, expressive slapstick motion arcs, and vibrant South Indian temple-square cobblestones.",
+          "color_palette": [
+            "#FF7F51 (Festival Lantern Coral)",
+            "#FFD166 (Candlelight Flame Gold)",
+            "#264653 (Evening Cobblestone Teal)",
+            "#06D6A0 (Paper Peacock Emerald)",
+            "#FFF8F0 (Lantern Glow Ivory)"
+          ],
+          "character_design": "Rohan (age 9): energetic kid in a crooked cotton cap, bright kurta, and loose sandals, eyes fiercely locked on his glowing paper peacock lantern. Mischievous little white village goat trotting happily past.",
+          "motion_graphics_and_icons": "Playful slapstick motion lines (wind swirl, goat-tangle loop, puddle splash), a tiny steady flame heart-icon that never blinks out, and a golden Olai Chuvadi scroll glowing like a festival lantern."
+        },
+        "audio_direction": {
+          "bgm": "Opens with mischievous pizzicato strings and jaunty flute (112 BPM); accelerates into playful cartoon percussion during the goat-and-puddle mishap at 0:11; transitions into resonant Tamil veena and soft nadaswaram warmth at 0:24; ends with festive village claps and cheerful strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical sneaker-squelch + warm lantern chime"
+            },
+            {
+              "time": "0:07",
+              "cue": "Playful wind-gust whoosh + floppy cap flip"
+            },
+            {
+              "time": "0:12",
+              "cue": "Cheeky goat 'maa!' + comical slip-skid and puddle splash!"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft steady candle crackle followed by crowd applause"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + clear brass cymbal shimmer"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful festival bell + bright woodwind flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Playful rounded bold font with deep teal-slate outline, crisp ivory fill, and '#FFD166' candlelight-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze-frame of 9-year-old Rohan mid-hop with soaked muddy socks and a backwards cap, holding a radiant paper peacock lantern straight and glowing high above his head.",
+            "graphics_and_overlays": "Comic arrows pointing to 'Soaked Socks', 'Backwards Cap', and 'Flame Still Lit! ✔'",
+            "audio_and_sfx": "Playful squelch + bright pizzicato pluck.",
+            "on_screen_caption_en": "Can you blame muddy socks if he never dropped his promise? 🏮"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rohan steps proudly into the breezy temple square holding the giant peacock lantern; instantly a mischievous gust flips his cap down over his eyes.",
+            "graphics_and_overlays": "Breezy wind-swirl doodles + ribbon tag: 'Vow: Keep the Flame Lit!'",
+            "audio_and_sfx": "Jaunty flute + comedic wind whoosh.",
+            "on_screen_caption_en": "Rohan vowed to carry the peacock lantern across the windy square."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A curious goat snags his sandal strap; Rohan hops wildly on one foot and skids through a puddle, splattering mud everywhere while locking both hands steady around the lantern.",
+            "graphics_and_overlays": "Slapstick 'SPLASH!' burst contrasting with a calm glowing flame badge.",
+            "audio_and_sfx": "Goat bleat + cartoon slide-whistle + big water splash.",
+            "on_screen_caption_en": "A goat, a skid, and a puddle—yet he shielded the flame the whole way!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Rohan reaches the festival arch with one crinkled paper wing and muddy sleeves, candle still burning brightly; the crowd's chuckles turn into warm, proud applause.",
+            "graphics_and_overlays": "Glowing banner: 'Total Effort = Zero Blame!'",
+            "audio_and_sfx": "Warm crowd cheers transitioning into Tamil veena.",
+            "on_screen_caption_en": "The crowd cheered—nobody could fault a vow kept with all his heart!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi unfurls beneath floating paper lanterns in the night sky. Each Tamil seer glows in 4+3 Venba rhythm with a dancing lantern-flame marker.",
+            "graphics_and_overlays": "Full canonical Tamil couplet + 4+3 seer highlight + phonetic guide.",
+            "audio_and_sfx": "Spirited Tamil Kural recitation with veena and soft festival rhythm.",
+            "on_screen_caption_en": "இழைத்தது இகவாமைச் சாவாரை யாரே / பிழைத்தது ஒறுக்கிற் பவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated storyboard panels show brave helpers giving 100% to honor their word—a runner finishing a relay after tripping, a hero standing guard through a storm—greeted with respect instead of blame.",
+            "graphics_and_overlays": "Icon flow: 'Make a Vow ➔ Give Everything You Have ➔ Always Deserves Respect'",
+            "audio_and_sfx": "Warm uplifting strings + gentle lantern chimes.",
+            "on_screen_caption_en": "Who can blame heroes who give their very all to keep their word?"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Rohan straightens his crooked cap with one muddy finger while the paper peacock lantern glows proudly beside him, looping cleanly back to the parade square.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #779 · Chapter 78: Military Spirit'",
+            "audio_and_sfx": "Cheerful festival chime + upbeat string resolve.",
+            "on_screen_caption_en": "Give your promise everything you have, and no one can call your effort a failure."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 779,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திருவிழா விளக்கு ஊர்வலத்தில் நடக்கும் நகைச்சுவையான இடையூறுகளின் வழியே, 'சபதம் தவறாமல் முழு முயற்சி செய்யும் வீரரை யாரும் பழித்துப் பேச முடியாது' என்ற குறள் கருத்தைக் குழந்தைகளுக்கு எளிமையாகவும் சுவையாகவும் உணர்த்துகிறது.",
+          "hook_0_to_3s": "காலணி நனைந்து தொப்பி தலைகீழாக இருந்தாலும், கொடுத்த வாக்கைக் காப்பாற்றிய ஒருவரை யாராவது குறை சொல்ல முடியுமா?",
+          "story": "ஊர்த் திருவிழா விளக்கு ஊர்வலத்தில், ஒன்பது வயது ரோகன் பெரிய காகித மயில் விளக்கை அணையாமல் கோயில் திடல் முழுவதும் எடுத்துச் செல்வேன் என்று சபதம் எடுத்தான். மூன்றே அடியில் வீசிய காற்று அவன் தொப்பியைக் கண்களின் மேல் புரட்டிவிட்டது. அடுத்த நொடி ஒரு குட்டி ஆடு அவன் செருப்பு வாரில் சிக்கிக்கொண்டது! ஒற்றைக் காலில் குதித்து, மழைநீர்த் தேக்கத்தில் சறுக்கி, கை முழுவதும் சேறு தெறித்தபோதும்—அவன் இரு கைகளும் விளக்கை அசையாமல் காத்தன. ஒரு காகித இறகு மடிந்துவிட்டாலும் சுடர் அணையாமல் எரிந்ததைப் பார்த்து, சிரித்த கூட்டம் முழுவதும் கைதட்டிப் பாராட்டியது.",
+          "kural_recitation": {
+            "tamil_text": "இழைத்தது இகவாமைச் சாவாரை யாரே\nபிழைத்தது ஒறுக்கிற் பவர்.",
+            "native_pronunciation_guide": "இழைத்-தது · இக-வா-மைச் · சா-வா-ரை · யா-ரே | பிழைத்-தது · ஒறுக்-கிற் · பவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தாம் செய்த சபதத்தில் இருந்து தவறாமல் இருக்கத் தம் உயிரையே கொடுத்துப் போராடும் வீரர்களை, 'செயல் நிறைவேறவில்லை' என்று யாரால் குறை சொல்லவோ இகழவோ முடியும் என்று திருவள்ளுவர் கேட்கிறார். கொடுத்த வாக்கிற்காக முழு மனதுடன் உழைப்பவர் எப்போதும் மரியாதைக்கு உரியவரே.",
+          "closing_line": "கொடுத்த வாக்கிற்காக உன்னால் முடிந்த அனைத்தையும் செய்தால், உன் முயற்சியை யாராலும் தோல்வி என்று சொல்ல முடியாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கொடுத்த வாக்கைக் காப்பாற்றியவரை யாராவது குறை சொல்ல முடியுமா? 🏮"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மயில் விளக்கை அணையாமல் கொண்டு செல்ல ரோகன் சபதம் எடுத்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "காற்று, குட்டி ஆடு, சறுக்கல்—ஆனாலும் சுடரை அணையாமல் காத்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "முழு முயற்சியைப் பார்த்துக் கூட்டம் முழுவதும் கைதட்டியது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இழைத்தது இகவாமைச் சாவாரை யாரே / பிழைத்தது ஒறுக்கிற் பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சபதம் காக்க முழுமையாகப் போராடும் வீரரை யாரால் பழிக்க முடியும்?"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "வாக்கிற்காக முழு முயற்சி செய்தால் யாராலும் தோல்வி எனச் சொல்ல முடியாது."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 779,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a lighthearted festival lantern slapstick mishap to teach Thiruvalluvar's noble principle of 'வஞ்சினம்' (keeping one's solemn vow at all costs), showing ages 5–12 that wholehearted devotion to a promise never deserves blame or ridicule.",
+          "hook_0_to_3s": "Can you really blame someone whose shoes are soaked and hat is backwards if they never dropped their promise?",
+          "story": "At the town lantern parade, nine-year-old Rohan vowed to carry the giant paper peacock lantern across the gusty temple square without letting its candle flicker out. Three steps in, a cheeky breeze flipped his cap over his eyebrows. Next, a curious street goat tangled his sandal strap! Hopping on one foot like a startled flamingo, Rohan skidded sideways through a shallow rainwater puddle, splashing mud up to his elbows—yet his hands stayed locked rock-steady overhead, shielding the glowing flame. One paper wing got crinkled, and the crowd chuckled at his soggy socks, until everyone saw the candle still burning bright and erupted into cheers.",
+          "kural_recitation": {
+            "tamil_text": "இழைத்தது இகவாமைச் சாவாரை யாரே\nபிழைத்தது ஒறுக்கிற் பவர்.",
+            "native_pronunciation_guide": "I-zhait-tha-dhu I-ka-vaa-maich SAA-vaa-rai YAA-re / PI-zhait-tha-dhu O-ruk-kir PA-var"
+          },
+          "meaning": "Thiruvalluvar asks a bold question about warriors who make a solemn vow and give their very lives trying to fulfill it: who on earth could ever blame them or call them a failure? Even if things get messy or tough, total devotion to your word deserves respect, never scorn.",
+          "closing_line": "Give your promise everything you have, and no one can ever call your effort a failure.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Can you blame muddy socks if he never dropped his promise? 🏮"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Rohan vowed to carry the peacock lantern across the windy square."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "A goat, a skid, and a puddle—yet he shielded the flame the whole way!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The crowd cheered—nobody could fault a vow kept with all his heart!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இழைத்தது இகவாமைச் சாவாரை யாரே / பிழைத்தது ஒறுக்கிற் பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Who can blame heroes who give their very all to keep their word?"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Give your promise everything you have, and no one can call your effort a failure."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 780,
+      "chapter_number": 78,
+      "chapter_name_tamil": "படைச்செருக்கு",
+      "chapter_name_english": "Military Spirit",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Quiet Tear Beside the Harbour Bell",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "A life of such selfless courage and loyalty that it moves the leader who cared for you to grateful tears is the rarest honor anyone could ever hope to earn.",
+      "master_script": {
+        "hook_0_to_3s": "Salt wind hummed through the harbour courtyard as an old lighthouse keeper quietly wiped a single tear beside a brass bell.",
+        "story": "Twelve-year-old Meera paused on the stone steps with her sketchbook, watching the retired keeper polish the bell's engraved nameplate until it shone in the dusk. Years earlier, during a fierce coastal cyclone, a young rescue-boat sailor had steered straight into towering waves to guide five fishing boats safely past the reef, giving everything to keep his harbour safe. The old keeper, who had trained and looked after that sailor like family, never spoke loudly about medals—he simply came every sunset to ring the bell once in gratitude. Watching that quiet tear catch the lantern light, Meera understood that being remembered with such deep love is rarer than any treasure.",
+        "kural_narration": {
+          "tamil_line1": "புரந்தார்கண் நீர்மல்கச் சாகிற்பின் சாக்காடு",
+          "tamil_line2": "இரந்துகோள் தக்கது உடைத்து.",
+          "pronunciation_syllables": "Pu-ran-dhaar-kan Neer-mal-kach Saa-kir-pin Saak-kaa-du | I-ran-dhu-kol Thak-ka-dhu U-dait-thu",
+          "iso_15919": "purantārkaṇ nīrmalkac cākiṟpiṉ cākkāṭu / irantukōḷ takkatu uṭaittu.",
+          "recitation_cadence_note": "Tender, deeply reverent tempo (~82 BPM). Let 'புரந்தார்கண் நீர்மல்கச்' (purandhaarkan neermalkach — filling the eyes of the protector with tears) carry gentle emotional warmth, pause respectfully after 'சாக்காடு', and deliver 'இரந்துகோள் தக்கது உடைத்து' with quiet, luminous dignity."
+        },
+        "kid_friendly_meaning": "Closing Chapter 78 on Military Spirit, Thiruvalluvar shares a moving truth about loyalty and service: if a hero's selfless devotion is so great that even the leader who protected and cared for them is moved to grateful tears, such a noble honor is so precious it would be worth asking for with both hands.",
+        "memorable_closing_line": "A life of selfless loyalty earns the rarest honor on earth: being remembered with grateful tears."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Poetic, atmospheric 2.5D seaside storybook animation bathed in soft golden-hour dusk, warm harbour lantern reflections, weathered brass textures, and gentle ocean mist.",
+          "color_palette": [
+            "#1B4965 (Harbour Dusk Blue)",
+            "#D4A373 (Weathered Memorial Brass)",
+            "#F4A261 (Lighthouse Lantern Amber)",
+            "#CAE9FF (Sea-Spray Mist Blue)",
+            "#FAF3E0 (Warm Sketchbook Cream)"
+          ],
+          "character_design": "Meera (age 12): thoughtful coastal town girl in a soft cotton kurta holding a spiral sketchbook and pencil. Retired lighthouse keeper: gentle silver-haired elder in a neat navy jacket holding a soft polishing cloth beside a mounted brass harbour bell.",
+          "motion_graphics_and_icons": "Soft shimmering lantern bokeh, delicate sketchbook ink lines illustrating the historic cyclone rescue, a gentle brass bell ripple, and a serene golden Olai Chuvadi scroll floating over calm twilight waves."
+        },
+        "audio_direction": {
+          "bgm": "Opens with gentle ocean waves, distant harbour bell resonance, and soft solo piano/harp (78 BPM); adds warm cello and flute during the rescue memory at 0:11; transitions into contemplative Tamil veena and bamboo flute for the Kural at 0:24; closes with a peaceful, soaring string chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft coastal sea breeze + gentle distant harbour waves"
+            },
+            {
+              "time": "0:08",
+              "cue": "Soft cloth polishing brass + quiet pencil scratch on paper"
+            },
+            {
+              "time": "0:13",
+              "cue": "Muffled historic storm wind fading into calm lighthouse beam hum"
+            },
+            {
+              "time": "0:20",
+              "cue": "Single warm, resonant toll of the brass harbour bell"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + tender bamboo flute breath"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle wave lap + serene harp arpeggio"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean warm-serif-rounded kid-friendly font with deep harbour-blue outline, soft cream fill, and '#F4A261' lantern-amber karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Soft dusk at a quiet coastal harbour courtyard; a retired lighthouse keeper stands beside a gleaming brass bell and gently wipes a single tear from his cheek.",
+            "graphics_and_overlays": "Subtle golden shimmer around the harbour bell and lantern.",
+            "audio_and_sfx": "Gentle coastal wind + soft piano note.",
+            "on_screen_caption_en": "An old lighthouse keeper wiped a quiet tear beside a brass bell."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "12-year-old Meera sits quietly on the stone steps with her sketchbook, watching the elder carefully polish the engraved brass nameplate until it catches the sunset.",
+            "graphics_and_overlays": "Delicate pencil-sketch border framing the engraved brass plaque.",
+            "audio_and_sfx": "Soft cloth-polishing sound + warm cello swell.",
+            "on_screen_caption_en": "Meera watched him polish the memorial plaque every sunset."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Watercolour flashback: during a fierce coastal cyclone years ago, a brave young rescue-boat sailor steers through high waves to guide five fishing boats safely home past the reef.",
+            "graphics_and_overlays": "Soft glowing lighthouse beam cutting through watercolour rain.",
+            "audio_and_sfx": "Distant storm hush + tender heroic bamboo flute.",
+            "on_screen_caption_en": "Years ago, a brave sailor risked everything to guide five boats home."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Back in the quiet courtyard, the old keeper rings the brass bell once; a golden sound-ripple drifts across the calm twilight sea and unfurls the palm-leaf scroll.",
+            "graphics_and_overlays": "Gentle label: 'Remembered With Grateful Love'",
+            "audio_and_sfx": "Single resonant brass bell chime + rising Tamil veena.",
+            "on_screen_caption_en": "Being remembered with grateful tears is rarer than any gold medal."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A serene golden Olai Chuvadi unfurls above the calm dusk ocean beneath the glowing lighthouse beam. Each Tamil seer illuminates in 4+3 Venba rhythm with a soft amber lantern-drop marker.",
+            "graphics_and_overlays": "Full canonical Tamil couplet + 4+3 seer highlight + phonetic guide.",
+            "audio_and_sfx": "Reverent Tamil Kural recitation with veena and warm flute.",
+            "on_screen_caption_en": "புரந்தார்கண் நீர்மல்கச் சாகிற்பின் சாக்காடு / இரந்துகோள் தக்கது உடைத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Warm glowing lantern light spreads across the harbour town—families, elders, and children honoring selfless helpers whose devotion touched the hearts of those who cared for them.",
+            "graphics_and_overlays": "Icon flow: 'Selfless Devotion ➔ Grateful Tears ➔ The Highest Honor'",
+            "audio_and_sfx": "Soaring gentle strings + peaceful sea ambience.",
+            "on_screen_caption_en": "When selfless devotion moves your protector to grateful tears, that honor is priceless."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Meera finishes a tender sketch of the brass bell and lighthouse beam as the sea breeze gently turns the page, looping peacefully back to the harbour courtyard.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #780 · Chapter 78: Military Spirit'",
+            "audio_and_sfx": "Soft harp chord + quiet ocean breeze.",
+            "on_screen_caption_en": "Selfless loyalty earns the rarest honor on earth: grateful tears of love. 🌊"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 780,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "கடற்கரைத் துறைமுகத்தின் அமைதியான மாலைப் பொழுதில், மீட்புப் பணியில் தன்னலமின்றிச் செயல்பட்ட மாலுமியை நன்றியுடன் நினைவுகூரும் கலங்கரை விளக்கப் பொறுப்பாளர் வழியே, 'புரந்தார்கண் நீர்மல்கச் சாகிற்பின்' என்ற குறளின் ஆழமான நன்றியுணர்வையும் பெருமையையும் குழந்தைகளுக்கு மென்மையாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "துறைமுக முற்றத்தில் உப்புக் காற்று மெல்ல வீச, வயதான கலங்கரை விளக்கப் பொறுப்பாளர் ஒரு பித்தளை மணியின் அருகே நின்று ஒரு சொட்டுக் கண்ணீரை அமைதியாகத் துடைத்தார்.",
+          "story": "பன்னிரண்டு வயது மீரா தன் ஓவியப் புத்தகத்துடன் கல் படிக்கட்டில் நின்று, மாலை வெயிலில் அந்த மணியின் பெயர்ப்பலகையை அவர் மெருகேற்றுவதைப் பார்த்தாள். பல ஆண்டுகளுக்கு முன் வந்த கடும் புயலில், இளம் மீட்புப் படகு மாலுமி ஒருவர் சீறும் அலைகளுக்கு நடுவே சென்று ஐந்து மீன்பிடிப் படகுகளைப் பத்திரமாகக் கரைசேர்த்துத் தன் உயிரையே துறைமுகத்திற்காக அர்ப்பணித்தார். அவரைத் தன் குடும்பம் போல வளர்த்துப் பாதுகாத்த அந்தப் பெரியவர், பதக்கங்களைப் பற்றிப் பேச மாட்டார்—தினமும் மாலையில் நன்றியுடன் அந்த மணியை ஒருமுறை ஒலிப்பார். அந்த அமைதியான கண்ணீரைப் பார்த்த மீராவுக்கு, நன்றியோடு நினைவுகூரப்படுவது எந்தப் பொக்கிஷத்தையும் விட மேலானது என்று புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "புரந்தார்கண் நீர்மல்கச் சாகிற்பின் சாக்காடு\nஇரந்துகோள் தக்கது உடைத்து.",
+            "native_pronunciation_guide": "புரந்-தார்-கண் · நீர்-மல்-கச் · சா-கிற்-பின் · சாக்-காடு | இரந்-து-கோள் · தக்-கது · உடைத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "படைச்செருக்கு அதிகாரத்தின் நிறைவுக் குறளில் திருவள்ளுவர் தன்னலமற்ற விசுவாசத்தைப் போற்றுகிறார்! தம்மைப் பாதுகாத்து வளர்த்த தலைவரின் கண்களில் நன்றியாலும் அன்பாலும் கண்ணீர் பெருகும்படி வீரமும் தியாகமும் காட்டும் பெருமை, பிறரிடம் கேட்டுப் பெற்றுக்கொள்ளும் அளவுக்கு மிக உயர்ந்த சிறப்பை உடையதாகும்.",
+          "closing_line": "தன்னலமற்ற விசுவாசம் வாழ்வில் தேடித்தரும் மிக அரிய பெருமை: நன்றி நிறைந்த அன்புக் கண்ணீரோடு நினைவுகூரப்படுவது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பித்தளை மணியின் அருகே பெரியவர் அமைதியாகக் கண்ணீர் துடைத்தார்."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தினமும் மாலையில் அவர் நினைவுப் பலகையை மெருகேற்றுவதை மீரா பார்த்தாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "புயலில் ஐந்து படகுகளைக் காக்க இளம் மாலுமி தன்னையே அர்ப்பணித்தார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நன்றிக் கண்ணீரோடு நினைவுகூரப்படுவது எந்தப் பதக்கத்தையும் விட உயர்ந்தது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "புரந்தார்கண் நீர்மல்கச் சாகிற்பின் சாக்காடு / இரந்துகோள் தக்கது உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "காத்த தலைவரின் கண்கள் நன்றியால் கலங்கும் பெருமை மிக அரியது!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "தன்னலமற்ற விசுவாசம் நன்றி நிறைந்த அன்புக் கண்ணீரைப் பெற்றுத் தரும். 🌊"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 780,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Gently adapts Thiruvalluvar's deeply moving closing couplet of Chapter 78 ('புரந்தார்கண் நீர்மல்கச் சாகிற்பின்') for ages 5–12 through a quiet coastal memorial scene, emphasizing selfless loyalty, gratitude, and honorable remembrance without graphic imagery.",
+          "hook_0_to_3s": "Salt wind hummed through the harbour courtyard as an old lighthouse keeper quietly wiped a single tear beside a brass bell.",
+          "story": "Twelve-year-old Meera paused on the stone steps with her sketchbook, watching the retired keeper polish the bell's engraved nameplate until it shone in the dusk. Years earlier, during a fierce coastal cyclone, a young rescue-boat sailor had steered straight into towering waves to guide five fishing boats safely past the reef, giving everything to keep his harbour safe. The old keeper, who had trained and looked after that sailor like family, never spoke loudly about medals—he simply came every sunset to ring the bell once in gratitude. Watching that quiet tear catch the lantern light, Meera understood that being remembered with such deep love is rarer than any treasure.",
+          "kural_recitation": {
+            "tamil_text": "புரந்தார்கண் நீர்மல்கச் சாகிற்பின் சாக்காடு\nஇரந்துகோள் தக்கது உடைத்து.",
+            "native_pronunciation_guide": "PU-ran-dhaar-kan NEER-mal-kach SAA-kir-pin SAAK-kaa-du / I-ran-dhu-kol THAK-ka-dhu U-dait-thu"
+          },
+          "meaning": "Closing Chapter 78 on Military Spirit, Thiruvalluvar shares a moving truth about loyalty and service: if a hero's selfless devotion is so great that even the leader who protected and cared for them is moved to grateful tears, such a noble honor is so precious it would be worth asking for with both hands.",
+          "closing_line": "A life of selfless loyalty earns the rarest honor on earth: being remembered with grateful tears.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "An old lighthouse keeper wiped a quiet tear beside a brass bell."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Meera watched him polish the memorial plaque every sunset."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Years ago, a brave sailor risked everything to guide five boats home."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Being remembered with grateful tears is rarer than any gold medal."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "புரந்தார்கண் நீர்மல்கச் சாகிற்பின் சாக்காடு / இரந்துகோள் தக்கது உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "When selfless devotion moves your protector to grateful tears, that honor is priceless."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Selfless loyalty earns the rarest honor on earth: grateful tears of love. 🌊"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
