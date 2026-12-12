@@ -1,0 +1,133 @@
+{
+  "kural_number": 1169,
+  "chapter_number": 117,
+  "chapter_name_tamil": "படர்மெலிந்திரங்கல்",
+  "chapter_name_english": "Complainings",
+  "book_name": "Inbam (Love) — காமத்துப்பால்",
+  "video_title": "The Case of the Ridiculously Slow Wall Clock!",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "When we miss someone who has stayed away, the slow-crawling hours of the night can feel even harder to bear than their absence itself.",
+  "master_script": {
+    "hook_0_to_3s": "\"That wall clock has definitely stopped moving!\"",
+    "story": "Nine-year-old Dev was counting down until his big sister Maya returned from a three-day robotics camp, and tonight the minute hand seemed glued in place. Determined to fix it, Dev stacked three sofa cushions on a stool to inspect the gears—wobble, tip, thump! Down rolled his glowing star projector, spinning Saturn across the ceiling, which startled Pepper the cat into batting Dev's plastic hourglass right across the rug. Lying flat on the cushions, Dev heard a crisp 'tick-tock' overhead. The clock wasn't broken at all; missing Maya was just stretching every minute into a mile!",
+    "kural_narration": {
+      "tamil_line1": "கொடியார் கொடுமையின் தாம்கொடிய விந்நாள்",
+      "tamil_line2": "நெடிய கழியும் இரா.",
+      "pronunciation_syllables": "Ko-di-yaar Ko-du-mai-yin Thaam-ko-di-ya Vin-naal | Ne-di-ya Ka-zhi-yum I-raa",
+      "iso_15919": "koṭiyār koṭumaiyiṉ tāmkoṭiya vinnāḷ / neṭiya kaḻiyum irā.",
+      "recitation_cadence_note": "Crisp, expressive storytelling cadence (~86 BPM). Emphasize the playful rhythmic alliteration of 'கொடியார் கொடுமையின் தாம்கொடிய' clearly, pause briefly after 'விந்நாள்', and gently stretch the syllables of 'நெடிய கழியும் இரா' to echo a long, slow-gliding night."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar uses clever wordplay to capture a feeling every kid knows: when someone we love stays away longer than we wished, the slow, stretching nights feel even meaner than the person who kept us waiting!",
+    "memorable_closing_line": "When you are counting down to a reunion, ten minutes can stretch like a whole winter."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Bouncy, expressive 2.5D slapstick bedroom animation with cozy nightlight purples, glowing Saturn projections swirling over pastel walls, and exaggerated cartoon timing on the clock hands.",
+      "color_palette": [
+        "#3A0CA3 (Bedroom Nightlight Indigo)",
+        "#7209B7 (Star-Projector Violet)",
+        "#F72585 (Playful Cushion Berry)",
+        "#4CC9F0 (Glowing Planet Cyan)",
+        "#FFD166 (Brass Wall-Clock Gold)"
+      ],
+      "character_design": "Dev (age 9): messy hair sticking up in pajamas printed with tiny gears, holding a toy wrench and squinting up at a round brass wall clock. Pepper the tabby cat: wide amber eyes, fluffy tail. Cozy kid's bedroom with robotics posters, stacked colorful cushions, and a spinning star lamp.",
+      "motion_graphics_and_icons": "Rubber-band stretching minute hand on the clock, comic motion lines around the wobbling cushion tower, tumbling hourglass sand sparks, and a golden Olai Chuvadi scroll unfurling inside the glowing star projection."
+    },
+    "audio_direction": {
+      "bgm": "Starts with cheeky pizzicato strings and quirky clock-tick percussion (110 BPM) for the comic mishap; slows comedically at 0:18 into a relaxed acoustic groove; transitions at 0:24 into classical Tamil veena and bamboo flute; finishes at 0:43 with a warm, upbeat marimba-and-strings cadence.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Loud, comically slow 'TICK... ... TOCK' + dramatic zoom whoosh"
+        },
+        {
+          "time": "0:08",
+          "cue": "Cushion wobble squeak + comical domino tumble 'boing-thump!'"
+        },
+        {
+          "time": "0:13",
+          "cue": "Star-projector whirr + surprised cat 'mrrrow!' + plastic hourglass clatter"
+        },
+        {
+          "time": "0:19",
+          "cue": "Clear, steady wall clock 'tick-tock, tick-tock' overhead"
+        },
+        {
+          "time": "0:24",
+          "cue": "Magical starlight chime + golden palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Playful pizzicato bounce + warm bell resolution"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold bouncy comic-friendly font with deep indigo outline, bright white fill, and '#4CC9F0' to '#FFD166' karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Dev glares dramatically through a toy magnifying glass at the brass wall clock whose minute hand seems frozen in molasses.",
+        "graphics_and_overlays": "Comic stamp overlay: 'CLOCK BROKEN?!' with a snail crawling on the minute hand.",
+        "audio_and_sfx": "Comically slow 'TICK... TOCK' + cheeky pizzicato sting.",
+        "on_screen_caption_en": "\"That wall clock has definitely stopped moving!\" ⏰"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "A calendar shows Maya's robotics camp return circled for tomorrow; Dev stacks three bouncy pillows on a stool and climbs up with a toy wrench, wobbling wildly.",
+        "graphics_and_overlays": "Wobbly balance-meter icon tipping left and right: 'Operation Fix Time!'",
+        "audio_and_sfx": "Quirky sneaky pizzicato + squeaky pillow wobble.",
+        "on_screen_caption_en": "Missing his sister Maya, Dev tried to fix the 'stuck' clock..."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Tumble! Dev lands safely on the cushions as the star projector rolls across the floor sending glowing Saturn spinning over the ceiling, while Pepper the cat bats the hourglass across the rug.",
+        "graphics_and_overlays": "Playful comic action lines: 'WOBBLE! SPIN! CLATTER!'",
+        "audio_and_sfx": "Soft pillow thump + projector whirr + surprised cat meow.",
+        "on_screen_caption_en": "One wobble later—Saturn spun and the cat chased the hourglass! 🐱"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Flat on his back with Pepper sitting on his belly, Dev looks up and hears the wall clock ticking smoothly—realizing waiting for Maya is what makes the night stretch out.",
+        "graphics_and_overlays": "Clock hand morphing gently into a stretched golden ribbon unfurling the scroll.",
+        "audio_and_sfx": "Steady 'tick-tock' softening into warm Tamil bamboo flute.",
+        "on_screen_caption_en": "The clock was fine—missing someone just stretches the night!"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "An Olai Chuvadi glows inside the swirling ceiling star-projection. Each Tamil seer illuminates in 4+3 rhythm as a tiny golden pendulum swings beneath the words.",
+        "graphics_and_overlays": "Canonical Tamil couplet on scroll + swinging pendulum karaoke marker + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+        "on_screen_caption_en": "கொடியார் கொடுமையின் தாம்கொடிய விந்நாள் / நெடிய கழியும் இரா."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Whimsical visual contrast: a playfully grumpy crescent moon pulls a stretchy night-ribbon across the sky like taffy while a little calendar page waits for sunrise.",
+        "graphics_and_overlays": "Clean playful equation: 'Waiting Apart ➔ Long, Slow Nights Feel Even Tougher!'",
+        "audio_and_sfx": "Lighthearted strings + gentle clock-chime sparkle.",
+        "on_screen_caption_en": "Slow-crawling nights feel even tougher than the wait itself!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "Dev chuckles, sets his hourglass upright, and tucks in with Pepper as the camera zooms smoothly back to the brass wall clock for a seamless loop.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1169 · Chapter 117: Complainings' with starry gold shimmer.",
+        "audio_and_sfx": "Upbeat marimba flourish + cozy clock tick.",
+        "on_screen_caption_en": "Counting down to a reunion stretches ten minutes like winter! ⏳"
+      }
+    ]
+  }
+}
