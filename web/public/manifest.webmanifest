@@ -1,0 +1,19 @@
+{
+  "name": "Thirukkural for kids of all ages",
+  "short_name": "Kural Kids",
+  "description": "Fun, interactive Thirukkural stories, Nano Banana infographics, 48-language Chirp 3: HD audio, and parent-gated Video Remix Studio for kids ages 2–12 and families.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8E7",
+  "theme_color": "#FFD166",
+  "categories": ["education", "kids", "books"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
