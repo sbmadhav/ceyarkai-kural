@@ -1,0 +1,133 @@
+{
+  "kural_number": 813,
+  "chapter_number": 82,
+  "chapter_name_tamil": "தீ நட்பு",
+  "chapter_name_english": "Evil Friendship",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Secret Scorecard in the Riverside Market!",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "Friends who calculate how much profit they can squeeze out of you are no different from people who only trade smiles for a fee or thieves lurking for loot.",
+  "master_script": {
+    "hook_0_to_3s": "What do a sneaky pocket-picker, a hired flatterer, and a friend with a secret scorecard all have in common?",
+    "story": "In an old riverside market town, a young potter's apprentice named Velan noticed something curious about his wealthy neighbor's companion, Sundar. Every afternoon at the brass-lamp tea stall, Sundar tucked a tiny palm-leaf strip behind his sleeve and scratched tally marks for every silk shawl, sweet box, and favor he got. When a sudden river flood soaked the neighbor's grain sacks, Sundar rolled up his tally strip and walked right past without lifting a finger. Velan solved the mystery on the spot: Sundar was never weighing friendship—only profit on an invisible scale, just like a paid deal-maker or a thief eyeing a coin pouch.",
+    "kural_narration": {
+      "tamil_line1": "உறுவது சீர்தூக்கும் நட்பும் பெறுவது",
+      "tamil_line2": "கொள்வாரும் கள்வரும் நேர்.",
+      "pronunciation_syllables": "U-ru-va-dhu Seer-dhook-kum Nat-pum Pe-ru-va-dhu | Kol-vaa-rum Kal-va-rum Ner",
+      "iso_15919": "uṟuvatu cīrtūkkum naṭpum peṟuvatu / koḷvārum kaḷvarum nēr.",
+      "recitation_cadence_note": "Steady, investigative folktale cadence (~88 BPM). Give deliberate balance to 'உறுவது சீர்தூக்கும் நட்பும்' ('uruvadhu seerdhookkum natpum'), let the enjambment from 'பெறுவது' flow crisply into 'கொள்வாரும்', and land with unmistakable finality on 'கள்வரும் நேர்'."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar puts three kinds of people on the exact same shelf: friends who weigh and measure what profit they can get from you, people who only trade smiles for a price instead of real care, and thieves waiting to take what they want. True friendship is never a business bargain!",
+    "memorable_closing_line": "Real friendship never hides a calculator behind its back."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Rich, atmospheric 2.5D folktale-mystery animation with warm terracotta bazaar stalls, glowing brass oil lamps, and hand-painted river-town textures.",
+      "color_palette": [
+        "#C97A40 (Terracotta Pottery Ochre)",
+        "#D4AF37 (Brass Scale Gold)",
+        "#2B2D42 (Twilight Alley Indigo)",
+        "#4A7C59 (Palm-Leaf Tally Green)",
+        "#FAF3DD (Market Linen Cream)"
+      ],
+      "character_design": "Velan (age 11): observant potter's apprentice with clay smudges on his forearms, tied cotton dhoti, and sharp detective eyes. Sundar: overly polished hanger-on wearing a bright sash, secretly hiding a notched palm-leaf tally strip behind his back. Bustling riverfront market with pottery wheels, grain sacks, and hanging brass lanterns.",
+      "motion_graphics_and_icons": "Three illustrated silhouettes lining up cleanly on a glowing brass balance scale ('Profit-Weighing Pal = Paid Flatterer = Sneaky Thief'), animated tally marks dissolving into smoke, and a golden Olai Chuvadi scroll lit by brass-lamp glow."
+    },
+    "audio_direction": {
+      "bgm": "Intriguing tabla and plucked sitar mystery groove (102 BPM) as Velan observes Sundar; slows into dramatic low strings when Sundar walks past the flooded grain sacks; transitions at 0:24 into classical veena and flute for the Kural; resolves with a crisp, warm acoustic cadence at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Soft riddle chime + brass balance-scale clink"
+        },
+        {
+          "time": "0:06",
+          "cue": "Subtle stylus scratching tiny tally marks onto a dry palm strip"
+        },
+        {
+          "time": "0:13",
+          "cue": "Distant river splash + footsteps walking briskly away"
+        },
+        {
+          "time": "0:19",
+          "cue": "Crisp detective 'aha!' bell + three-way balance scale locking level"
+        },
+        {
+          "time": "0:24",
+          "cue": "Warm temple bell + golden palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Clear pottery-wheel hum + bright closing flute flourish"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic readable storybook sans-serif with twilight-indigo outline, warm linen-cream fill, and '#D4AF37' brass-gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Three playful shadow-cards flip open side by side in a lantern-lit bazaar: a sneaky pocket-picker, a hired flatterer holding a price tag, and a friend hiding a scorecard.",
+        "graphics_and_overlays": "Mystery header: 'WHAT DO ALL THREE HAVE IN COMMON?'",
+        "audio_and_sfx": "Three crisp card-flip snaps + mysterious sitar pluck.",
+        "on_screen_caption_en": "A thief, a paid flatterer, and a scorecard friend—what's the link? ⚖️"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "From his pottery wheel across the lane, Velan watches Sundar grinning at a wealthy merchant while secretly scratching tally marks on a hidden palm strip for every gift and sweet.",
+        "graphics_and_overlays": "Zoom-in magnifier on Sundar's hidden tally strip: 'Shawl ✓ · Sweets ✓ · Favors ✓'.",
+        "audio_and_sfx": "Soft tabla mystery beat + dry stylus scratch.",
+        "on_screen_caption_en": "Velan spotted Sundar secretly counting every gift on a tally strip."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "After a river squall soaks the merchant's grain sacks, Sundar glances at the mess, rolls up his tally strip, and strolls away while Velan runs over to help lift a sack.",
+        "graphics_and_overlays": "Tally strip snapping shut with a faded 'ZERO PROFIT' stamp.",
+        "audio_and_sfx": "Gentle rain-puddle splash + brisk retreating footsteps.",
+        "on_screen_caption_en": "When a flood hit the grain sacks, Sundar shut his list and left!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "An ornate brass market scale shimmers into view, balancing Sundar's tally strip evenly beside a coin-price tag and a thief's pouch—all three weighed equal.",
+        "graphics_and_overlays": "Brass scale label: 'Profit-Counter = Price-Taker = Thief!'",
+        "audio_and_sfx": "Brass scale clink + resonant wooden chime.",
+        "on_screen_caption_en": "He wasn't weighing friendship—only profit on an invisible scale!"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A glowing Olai Chuvadi scroll unfurls across the warm evening riverfront, illuminating each Tamil seer in 4+3 meter with a drifting brass-lantern glow.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + lantern karaoke highlight + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+        "on_screen_caption_en": "உறுவது சீர்தூக்கும் நட்பும் பெறுவது / கொள்வாரும் கள்வரும் நேர்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Visual contrast splits the frame: on one side, a faded brass scale weighing gifts; on the other, Velan and the merchant sharing warm tea with open, empty hands and genuine smiles.",
+        "graphics_and_overlays": "Clean takeaway bar: 'True Friendship = Heart & Care, Never a Price Tag!'",
+        "audio_and_sfx": "Warm acoustic strings + soothing evening market breeze.",
+        "on_screen_caption_en": "Friends who calculate profit are just like thieves and price-dealers."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "Velan sets a fresh clay cup on the tea-stall counter with a knowing grin as the brass lanterns sway gently back toward the opening shadow-cards.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #813 · Chapter 82: Evil Friendship' + lantern gleam.",
+        "audio_and_sfx": "Crisp flute cadence + warm ceramic cup tap.",
+        "on_screen_caption_en": "Real friendship never hides a calculator behind its back! 🏺✨"
+      }
+    ]
+  }
+}
