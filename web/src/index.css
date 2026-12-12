@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #FFF8E7;
+    color: #1E293B;
+    font-family: ui-rounded, 'SF Pro Rounded', 'Nunito', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.storybook-card {
+  background: #FFFFFF;
+  border: 2px solid #F3E3BE;
+  box-shadow: 0 6px 0 #EED7A1;
+}
+
+.bouncy-btn {
+  transition: transform 120ms ease, box-shadow 120ms ease;
+  box-shadow: 0 4px 0 rgba(15, 23, 42, 0.16);
+}
+
+.bouncy-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 rgba(15, 23, 42, 0.16);
+}
