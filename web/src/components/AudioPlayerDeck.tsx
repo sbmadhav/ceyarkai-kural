@@ -142,7 +142,7 @@ export const AudioPlayerDeck: React.FC<AudioPlayerDeckProps> = ({
         <div className="flex items-center justify-between text-[11px] font-mono font-bold text-slate-600">
           <span>{fmt(currentTime)}</span>
           <span className="text-amber-700 font-sans">
-            Story · <strong className="px-1.5 py-0.5 rounded bg-[#FFD166]/60 text-slate-900">✨ Tamil Kural</strong> · Meaning
+            Story · <strong className="px-1.5 py-0.5 rounded bg-[#FFD166]/60 text-slate-900">Tamil Kural</strong> · Meaning
           </span>
           <span>{fmt(total)}</span>
         </div>

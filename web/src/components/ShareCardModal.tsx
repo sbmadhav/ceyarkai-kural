@@ -29,7 +29,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
   if (!open) return null;
 
   const shareUrl = `${window.location.origin}/?kural=${kural.n}&lang=${encodeURIComponent(langCode)}`;
-  const shareText = `🦜 Thirukkural #${kural.n} — ${kural.t}\n\n${kural.l1}\n${kural.l2}\n\n💡 ${script.c}\n${shareUrl}`;
+  const shareText = `Thirukkural #${kural.n} — ${kural.t}\n\n${kural.l1}\n${kural.l2}\n\n${script.c}\n${shareUrl}`;
 
   const handleUnlock = (e: React.FormEvent) => {
     e.preventDefault();
@@ -98,7 +98,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
       ctx.fillStyle = '#B45309';
       ctx.font = '800 28px system-ui, sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText(`🦜 THIRUKKURAL FOR KIDS OF ALL AGES · #${kural.n}`, W / 2, 126);
+      ctx.fillText(`THIRUKKURAL FOR KIDS OF ALL AGES · #${kural.n}`, W / 2, 126);
       ctx.fillStyle = '#0F172A';
       ctx.font = '800 38px system-ui, sans-serif';
       ctx.fillText(kural.l1, W / 2, 198);
