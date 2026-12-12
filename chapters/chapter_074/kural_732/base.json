@@ -1,0 +1,133 @@
+{
+  "kural_number": 732,
+  "chapter_number": 74,
+  "chapter_name_tamil": "நாடு",
+  "chapter_name_english": "The Land",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Orchard Every Forest Creature Wanted to Visit",
+  "target_duration_seconds": 49,
+  "target_age_group": "5–12 years",
+  "core_moral": "A truly prosperous land draws admiration from afar through its abundance and yields bountifully because it is well protected from pests, disasters, and ruin.",
+  "master_script": {
+    "hook_0_to_3s": "From the hilltop, every hungry bird in the forest spotted the same gleaming valley.",
+    "story": "Below the ridge stretched Banyan Grove, where mango branches bent low with sweet fruit and clover bloomed thick beside clear streams. A spotted fawn named Kavi trotted down with a flock of green parakeets, wondering how one valley could stay so rich. Old Barn Owl pointed with a wing: clean canals kept droughts away, watchful owls and frogs kept hungry beetles from chewing the leaves, and sturdy thorn hedges stopped wild boars from trampling the sprouts. Because nothing ruined the grove, its fruit grew twice as plentiful—and creatures from three hills away wished to live there.",
+    "kural_narration": {
+      "tamil_line1": "பெரும்பொருளால் பெட்டக்க தாகி அருங்கேட்டால்",
+      "tamil_line2": "ஆற்ற விளைவது நாடு.",
+      "pronunciation_syllables": "Pe-rum-po-ru-laal Pet-tak-ka Thaa-ki A-run-get-taal | Aat-ra Vi-lai-va-dhu Naa-du",
+      "iso_15919": "perumporuḷāl peṭṭakka tāki aruṅkēṭṭāl / āṟṟa viḷaivatu nāṭu.",
+      "recitation_cadence_note": "Lush, flowing, joyful tempo (~90 BPM). Give bright resonance to 'Perumporulaal pettakka thaaki', articulate 'arungettaal' cleanly before the pause, and let 'aatra vilaivadhu naadu' bloom warmly."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar explains that a wonderful land has two linked gifts: first, its rich resources and abundance make even people from other places admire and desire it; second, because it is kept safe from pests, harsh calamities, and harm, its fields yield plentifully season after season.",
+    "memorable_closing_line": "When abundance is guarded from harm, the whole world wants to visit."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Vibrant 2.5D woodland fable animation with sun-dappled orchard canopies, translucent emerald leaves, golden-orange mangoes, and expressive wildlife characters.",
+      "color_palette": [
+        "#38B000 (Orchard Canopy Green)",
+        "#FFB703 (Ripe Mango Gold)",
+        "#0096C7 (Clear Canal Blue)",
+        "#8D5B4C (Banyan Bark Brown)",
+        "#FFF8E7 (Sunlight Cream)"
+      ],
+      "character_design": "Kavi the spotted fawn (curious ears, warm chestnut coat with cream spots), a lively flock of emerald parakeets, a wise spectacled Barn Owl perched on a banyan limb, and cheerful tree frogs patrolling the garden beds.",
+      "motion_graphics_and_icons": "Glowing shield-leaves deflecting cartoon rainstorm clouds and tiny buzzing beetles, turning into sprouting mango and grain counters that climb steadily upward."
+    },
+    "audio_direction": {
+      "bgm": "Opens with airy wooden flute and sparkling harp arpeggios (102 BPM) over forest birdsong; bounces into a playful marimba and acoustic guitar fable rhythm at 0:11; transitions to calm carnatic flute and santoor at 0:24; blooms into a warm orchestral nature finale at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Fluttering parakeet wings + bright hilltop wind chime"
+        },
+        {
+          "time": "0:06",
+          "cue": "Soft deer hoof-taps on mossy grass + babbling brook"
+        },
+        {
+          "time": "0:13",
+          "cue": "Soft owl hoot + playful frog 'ribbit!' shooing a buzzing beetle away"
+        },
+        {
+          "time": "0:19",
+          "cue": "Popping fruit-blossom chimes as golden mangoes ripen"
+        },
+        {
+          "time": "0:24",
+          "cue": "Golden palm-leaf scroll unfurl + gentle harp glissando"
+        },
+        {
+          "time": "0:43",
+          "cue": "Joyful chorus of birdsong + warm acoustic chord"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Friendly rounded white lettering with forest-green outline and '#FFB703' ripe-mango gold karaoke syllable highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Perched on a misty hilltop branch, emerald parakeets and a spotted fawn gaze down at a sunlit valley sparkling with golden mango trees and silver streams.",
+        "graphics_and_overlays": "Soft glowing pointer over the valley: 'THE MOST ADMIRED VALLEY'",
+        "audio_and_sfx": "Wing flutters + shimmering harp swell.",
+        "on_screen_caption_en": "From the hilltop, every bird spotted the same gleaming valley."
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Spotted fawn Kavi trots into Banyan Grove beside parakeets, marveling at heavy fruit branches and lush clover while looking around for the secret behind so much plenty.",
+        "graphics_and_overlays": "Curiosity bubble over Kavi: 'How does this grove grow so much?'",
+        "audio_and_sfx": "Playful marimba + gentle stream trickle.",
+        "on_screen_caption_en": "Fawn Kavi wondered how Banyan Grove stayed so rich and full."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Barn Owl sweeps a wing across three lively scenes: clear water channels nourishing roots, tree frogs gently shooing leaf-eating beetles, and sturdy hedges protecting young sprouts.",
+        "graphics_and_overlays": "Three green check-shields pop up: 'Steady Water · No Pests · Safe Sprouts!'",
+        "audio_and_sfx": "Owl hoot + frog ribbit + gentle water splash.",
+        "on_screen_caption_en": "Clear streams, watchful frogs, and sturdy hedges kept harm away!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Protected from pests and ruin, the orchard bursts with blossoms and ripe fruit while friendly animals from neighboring hills arrive to admire the thriving valley.",
+        "graphics_and_overlays": "Glowing flow: 'Free from Harm ➔ Abundant Harvest ➔ Admired by All!'",
+        "audio_and_sfx": "Blossom chimes + soaring bamboo flute.",
+        "on_screen_caption_en": "Safe from ruin, the grove bloomed—and everyone wished to live there."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi unfurls beneath the banyan canopy as dappled sunbeams highlight each Tamil seer in 4+3 rhythm with a bouncing golden leaf marker.",
+        "graphics_and_overlays": "Exact Tamil couplet on scroll + bouncing mango-gold karaoke highlight + phonetic guide.",
+        "audio_and_sfx": "Classical flute and santoor accompanying crisp Kural recitation.",
+        "on_screen_caption_en": "பெரும்பொருளால் பெட்டக்க தாகி அருங்கேட்டால் / ஆற்ற விளைவது நாடு."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "The orchard widens into a vibrant countryside of healthy farms, clean water tanks, and bustling markets where visitors arrive with smiles, shielded by a gentle emerald dome from pests and storms.",
+        "graphics_and_overlays": "Clean icon summary: 'Rich Abundance + Protected from Pests & Harm = A Great Land'.",
+        "audio_and_sfx": "Warm strings + gentle percussive groove.",
+        "on_screen_caption_en": "A great land is admired for its wealth and thrives free from harm!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:49",
+        "visual_action": "Kavi trots happily back up the sunlit ridge beside the parakeets, looking out over the gleaming valley again to loop seamlessly into Scene 1.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #732 · Chapter 74: The Land (நாடு)'",
+        "audio_and_sfx": "Joyful birdsong + bright acoustic-orchestral finish.",
+        "on_screen_caption_en": "When abundance is guarded from harm, the whole world wants to visit."
+      }
+    ]
+  }
+}
