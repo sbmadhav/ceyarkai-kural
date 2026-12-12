@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 129,
+  "kural_range": [
+    1281,
+    1290
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 1281,
+      "chapter_number": 129,
+      "chapter_name_tamil": "புணர்ச்சிவிதும்பல்",
+      "chapter_name_english": "Desire for Reunion",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "Sweeter Than Rose-Milk: Joy at the Very Thought!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Unlike a sweet drink that only cheers you when tasted, genuine affection fills the heart with delight at the very thought of a loved one and overflows with joy the moment they appear.",
+      "master_script": {
+        "hook_0_to_3s": "A sweet rose-milk drink only cheers you after you sip it—true love works way faster!",
+        "story": "At the breezy coastal train station, ten-year-old Ananya sat swinging her sandals on a wooden bench, waiting for her older sister Priya to come home from college. The station tea-seller handed Ananya a chilled glass of pink rose-milk, saying it would lift her spirits. The drink tasted nice on her tongue, yet even before her first sip, merely remembering Priya's funny train stories had already made Ananya's heart bubble like fizzy soda! Then the blue locomotive whistled around the bend, Priya stepped onto the platform waving her canvas bag, and Ananya sprang up in pure delight. No drink in any glass could ever sparkle like that.",
+        "kural_narration": {
+          "tamil_line1": "உள்ளக் களித்தலும் காண மகிழ்தலும்",
+          "tamil_line2": "கள்ளுக்கில் காமத்திற் குண்டு.",
+          "pronunciation_syllables": "Ul-lak Ka-lith-tha-lum Kaa-na Ma-kizh-dha-lum | Kal-luk-kil Kaa-math-thir Kun-tu",
+          "iso_15919": "uḷḷak kaḷittalum kāṇa makiḻtalum / kaḷḷukkil kāmattiṟ kuṇṭu.",
+          "recitation_cadence_note": "Warm, buoyant tempo (~92 BPM). Give the first four seers ('Ullak · kaliththalum · kaana · makizhdhalum') a gentle rising lilt like anticipation building, pause softly after 'makizhdhalum', contrast 'kallukkil' cleanly, and land warmly on 'kaamaththir kuntu'."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar compares a festive drink with deep, genuine love. A drink can only make you feel cheerful while you actually taste it. True love is far more wonderful: simply thinking of someone dear fills your mind with quiet happiness, and seeing them face-to-face makes your whole heart dance!",
+        "memorable_closing_line": "Just thinking of someone you love brings a sweetness no drink can ever match."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm sunlit 2.5D storybook animation with soft coastal twilight skies, nostalgic South Indian railway station details, hand-painted gouache textures, and gentle golden bokeh.",
+          "color_palette": [
+            "#E63946 (Rose-Milk Berry Pink)",
+            "#F4A261 (Golden Platform Sunset)",
+            "#2A9D8F (Coastal Palm Teal)",
+            "#264653 (Locomotive Midnight Blue)",
+            "#FFF8E7 (Warm Cream Scroll)"
+          ],
+          "character_design": "Ananya (age 10): braided hair with a blue ribbon, mustard kurta and cotton shorts, holding a chilled steel tumbler of rose-milk. Older sister Priya (age 19): wearing a teal dupatta and carrying a worn canvas travel bag. Sunlit small-town station with wooden benches, brass bell, and swaying coconut palms.",
+          "motion_graphics_and_icons": "Effervescent pink bubbles rising softly from the tumbler contrasted with glowing golden memory-vignettes floating above Ananya's head, transitioning into a sunlit Olai Chuvadi palm-leaf scroll framed by gentle train-steam ribbons."
+        },
+        "audio_direction": {
+          "bgm": "Opens with gentle acoustic guitar and warm marimba (98 BPM) evoking breezy anticipation; swells at 0:12 with soft flute and distant rhythmic train-wheel percussion; shifts at 0:24 into serene Tamil veena and bamboo flute for Kural recitation; resolves at 0:43 with a bright, cozy acoustic chord.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft clink of a chilled tumbler + airy chime flourish"
+            },
+            {
+              "time": "0:07",
+              "cue": "Gentle coastal breeze + distant wooden bench creak"
+            },
+            {
+              "time": "0:13",
+              "cue": "Melodic distant train whistle + soft rhythmic track hum"
+            },
+            {
+              "time": "0:18",
+              "cue": "Quick running footsteps on stone platform + joyful sisterly laugh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm tanpura drone + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle platform bell chime + warm acoustic resolution"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded storybook font with deep midnight-blue outline, crisp warm-cream fill, and '#F4A261' sunset-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a frosty glass of pink rose-milk sitting on a sunny wooden station bench while golden daydream sparkles drift above ten-year-old Ananya's smiling face.",
+            "graphics_and_overlays": "Playful split tag: 'Sweet Drink: Wait for a Sip' vs 'True Love: Instant Joy!'",
+            "audio_and_sfx": "Light glass clink + sparkling marimba chord.",
+            "on_screen_caption_en": "A sweet drink needs a sip—true love works way faster! ✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ananya swings her sandals on the station bench as a kind tea-seller hands her rose-milk. Before she even sips, a warm thought-bubble shows her sister Priya making silly shadow puppets.",
+            "graphics_and_overlays": "Soft golden thought-cloud glowing brighter than the pink drink.",
+            "audio_and_sfx": "Gentle guitar plucks + breezy coastal station ambience.",
+            "on_screen_caption_en": "Just remembering her sister Priya already made Ananya's heart fizz!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The blue train glides smoothly into the station; Priya steps out waving her canvas bag, and Ananya hops off the bench to meet her in a joyful hug under golden evening sunbeams.",
+            "graphics_and_overlays": "Warm sunburst rays blooming behind the sisters as they reunite.",
+            "audio_and_sfx": "Friendly train whistle + quick footsteps + happy laughter.",
+            "on_screen_caption_en": "Then Priya stepped off the train—and pure joy filled the platform!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ananya sets the rose-milk safely on the bench as the two sisters walk side by side, golden firefly-like sparks swirling upward to unroll the palm-leaf scroll.",
+            "graphics_and_overlays": "Clean callout: 'Joy in Thought + Joy in Sight = True Love!'",
+            "audio_and_sfx": "Warm bamboo flute rising softly into classical cadence.",
+            "on_screen_caption_en": "No drink in any glass sparkles like seeing someone you love!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls against the sunset palm skyline. Each Tamil seer illuminates in 4+3 rhythm with a warm golden lantern karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and tanpura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "உள்ளக் களித்தலும் காண மகிழ்தலும் / கள்ளுக்கில் காமத்திற் குண்டு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side storybook panels: a sweet cup only glows when tasted, while a glowing heart lights up twice—first as a warm memory cloud, then even brighter during a happy reunion.",
+            "graphics_and_overlays": "Simple icon flow: 'Think of Them (Warm Joy) ➔ See Them (Overflowing Joy)!'",
+            "audio_and_sfx": "Uplifting acoustic strings + soft celesta bells.",
+            "on_screen_caption_en": "True love brings joy at the mere thought—and even more at the sight!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ananya and Priya clink their tumblers of rose-milk together on the sunny bench, laughing as the sunset breeze sweeps across the platform to loop cleanly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1281 · Chapter 129: Desire for Reunion'",
+            "audio_and_sfx": "Gentle bell chime + cozy acoustic chord fade.",
+            "on_screen_caption_en": "Just thinking of someone you love beats any sweet drink! 🌅"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1281,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's classic distinction between கள் (drink enjoyed only when consumed) and காமம்/அன்பு (affection that delights in both நினைத்தல் and காணுதல்) through a warm South Indian railway station reunion between sisters, paired with a familiar glass of chilled ரோஸ் மில்க்.",
+          "hook_0_to_3s": "குளிர்ந்த ரோஸ் மில்க் குடிச்சாத்தான் இனிக்கும்—ஆனா உண்மையான அன்பு அதைவிட ரொம்ப வேகமா சந்தோஷம் தரும்!",
+          "story": "கடற்கரை ஊர் ரயில் நிலையத்து மர பெஞ்சில் உட்கார்ந்திருந்த பத்து வயது அனன்யா, கல்லூரியில் இருந்து திரும்பும் அக்கா பிரியாவுக்காகக் காத்திருந்தாள். அங்கிருந்த கடைக்காரர் குளிர்ந்த ரோஸ் மில்க் டம்ளரைக் கொடுத்தார். ஆனா அதைக் குடிப்பதற்கு முன்னாடியே, அக்காவின் வேடிக்கையான கதைகளை நினைச்சாலே அனன்யாவின் மனசு குதூகலத்தில் துள்ளியது! அடுத்த நிமிஷம் நீல ரயில் விசில் அடித்து நிற்க, பிரியா கை அசைத்துக் கொண்டே இறங்கியதும் அனன்யாவுக்கு உலகமே மின்னியது போல மகிழ்ச்சி! எந்தப் பானத்தாலும் தர முடியாத இனிமை அது.",
+          "kural_recitation": {
+            "tamil_text": "உள்ளக் களித்தலும் காண மகிழ்தலும்\nகள்ளுக்கில் காமத்திற் குண்டு.",
+            "native_pronunciation_guide": "உள்-ளக் · களித்-த-லும் · கா-ண · மகிழ்-த-லும் | கள்-ளுக்-கில் · கா-மத்-திற் · குண்-டு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பானம் அருந்தினால் மட்டுமே சிறிது நேரம் மகிழ்ச்சி தரும்; ஆனால் ஆழமான அன்பும் காதலும் அப்படியல்ல என்கிறார் திருவள்ளுவர். அன்பானவர்களை நினைத்த அளவிலேயே உள்ளம் களிக்கும், நேரில் கண்ட அளவிலேயே மனம் மகிழ்ச்சியில் பொங்கும்—இந்த இரட்டை இன்பம் உண்மையான அன்புக்கு மட்டுமே உண்டு!",
+          "closing_line": "நினைத்தாலே இனிக்கும், பார்த்தாலே பொங்கும் மகிழ்ச்சி உண்மையான அன்பில் மட்டுமே உள்ளது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பானம் குடிச்சாத்தான் இனிக்கும்—அன்பு நினைச்சாலே இனிக்கும்! ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அக்கா பிரியாவை நினைச்சாலே அனன்யா மனசு துள்ளியது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ரயிலில் இருந்து பிரியா இறங்கியதும் மகிழ்ச்சி பொங்கியது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அன்பானவர்களைப் பார்க்கும் இன்பம் எந்தப் பானத்திலும் இல்லை!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உள்ளக் களித்தலும் காண மகிழ்தலும் / கள்ளுக்கில் காமத்திற் குண்டு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நினைத்தாலே களிப்பும் கண்டாலே மகிழ்வும் உண்மையான அன்புக்கே!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நினைத்தாலே இனிக்கும் மகிழ்ச்சி உண்மையான அன்பில் மட்டுமே! 🌅"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1281,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's classical contrast between 'kallu' (fermented drink) and 'kaamam' (deep love) into a kid-friendly comparison between a sweet chilled rose-milk drink and the double joy of thinking of and reuniting with a beloved older sister.",
+          "hook_0_to_3s": "A sweet rose-milk drink only cheers you after you sip it—true love works way faster!",
+          "story": "At the breezy coastal train station, ten-year-old Ananya sat swinging her sandals on a wooden bench, waiting for her older sister Priya to come home from college. The station tea-seller handed Ananya a chilled glass of pink rose-milk, saying it would lift her spirits. The drink tasted nice on her tongue, yet even before her first sip, merely remembering Priya's funny train stories had already made Ananya's heart bubble like fizzy soda! Then the blue locomotive whistled around the bend, Priya stepped onto the platform waving her canvas bag, and Ananya sprang up in pure delight. No drink in any glass could ever sparkle like that.",
+          "kural_recitation": {
+            "tamil_text": "உள்ளக் களித்தலும் காண மகிழ்தலும்\nகள்ளுக்கில் காமத்திற் குண்டு.",
+            "native_pronunciation_guide": "UL-lak kuh-LITH-thuh-lum KAA-nuh muh-KIZH-dhuh-lum / KUL-luk-kil KAA-muth-thir KUN-tu"
+          },
+          "meaning": "Poet Thiruvalluvar compares a festive drink with deep, genuine love. A drink can only make you feel cheerful while you actually taste it. True love is far more wonderful: simply thinking of someone dear fills your mind with quiet happiness, and seeing them face-to-face makes your whole heart dance!",
+          "closing_line": "Just thinking of someone you love brings a sweetness no drink can ever match.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A sweet drink needs a sip—true love works way faster! ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Just remembering her sister Priya already made Ananya's heart fizz!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then Priya stepped off the train—and pure joy filled the platform!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "No drink in any glass sparkles like seeing someone you love!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உள்ளக் களித்தலும் காண மகிழ்தலும் / கள்ளுக்கில் காமத்திற் குண்டு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "True love brings joy at the mere thought—and even more at the sight!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Just thinking of someone you love beats any sweet drink! 🌅"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1282,
+      "chapter_number": 129,
+      "chapter_name_tamil": "புணர்ச்சிவிதும்பல்",
+      "chapter_name_english": "Desire for Reunion",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Millet Seed and the Towering Palmyra!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "When deep affection fills the heart as tall as a palmyra tree, we should not let even a millet-seed's worth of sulking or stubborn distance sneak inside.",
+      "master_script": {
+        "hook_0_to_3s": "Can one tiny millet seed ever beat a towering palmyra tree?",
+        "story": "In a sunlit village weaving yard, nine-year-old Meera and eleven-year-old Karthik sat back-to-back in stony silence after accidentally tangling a spool of indigo silk. Neither wanted to speak first, even though both missed laughing together at the loom. Master weaver Velan didn't scold them. Instead, he placed one speck-sized golden millet seed in Meera's palm and pointed straight up at the giant palmyra palm shading the courtyard. 'If your care for each other stands tall as that palmyra,' he asked quietly, 'why let a sulk smaller than a millet seed push you apart?' Meera looked at the tiny seed, chuckled, and tossed Karthik the wooden shuttle.",
+        "kural_narration": {
+          "tamil_line1": "தினைத்துணையும் ஊடாமை வேண்டும் பனைத்துணையும்",
+          "tamil_line2": "காமம் நிறைய வரின்.",
+          "pronunciation_syllables": "Thi-naith-thu-nai-yum Oo-taa-mai Ven-tum Pa-naith-thu-nai-yum | Kaa-mam Ni-rai-ya Va-rin",
+          "iso_15919": "tiṉaittuṇaiyum ūṭāmai vēṇṭum paṉaittuṇaiyum / kāmam niṟaiya variṉ.",
+          "recitation_cadence_note": "Crisp, balanced folk-story cadence (~88 BPM). Contrast the tiny scale of 'Thinaith-thunaiyum' with the grand rise of 'Panaith-thunaiyum', pause cleanly at the line break, and deliver 'Kaamam niraiya varin' with steady warmth."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar loves comparing tiny and huge things from Tamil nature! A millet grain is barely the size of a pinhead, while a palmyra palm towers high into the sky. When your love and fondness for someone grows as huge as a palmyra tree, don't hold onto even a millet-seed's worth of sulking!",
+        "memorable_closing_line": "When love grows tall as a palmyra palm, a millet-sized sulk has nowhere to hide."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich hand-crafted 2.5D folk-tale animation inspired by South Indian handloom textiles, warm terracotta courtyards, deep indigo silk threads, and soaring sunlit palmyra silhouettes.",
+          "color_palette": [
+            "#3D5A80 (Handloom Indigo Blue)",
+            "#E07A5F (Courtyard Terracotta)",
+            "#F2CC8F (Golden Millet Grain)",
+            "#2B6E4C (Palmyra Frond Green)",
+            "#FAF3E0 (Raw Cotton Cream)"
+          ],
+          "character_design": "Meera (age 9) and Karthik (age 11): young weaver apprentices in breathable cotton tunics with chalk marks on their sleeves. Master weaver Velan: wiry elder with silver hair, spectacles perched low, wearing a simple cotton veshti beside a wooden pit-loom under a towering palmyra tree.",
+          "motion_graphics_and_icons": "Playful animated scale comparison zooming from a microscopic glowing millet seed all the way up a majestic palmyra palm, plus woven silk threads untangling into a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with rhythmic wooden handloom clack-and-pluck acoustic melody (96 BPM); quiets at 0:11 to a thoughtful solo flute as Velan presents the millet seed; opens into classical Tamil veena and mridangam pulse at 0:24; ends on a bright, breezy folk-harp cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Tiny seed 'plink!' contrasted with a grand wind-in-palms swoosh"
+            },
+            {
+              "time": "0:05",
+              "cue": "Soft silk thread tangle rustle + twin stubborness sighs"
+            },
+            {
+              "time": "0:12",
+              "cue": "Gentle tap of a single millet grain landing in a palm"
+            },
+            {
+              "time": "0:19",
+              "cue": "Wooden shuttle sliding smoothly + warm chuckle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant veena strum + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:44",
+              "cue": "Rhythmic loom shuttle clack-clack + cheerful wind-chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold artisan serif-rounded font with deep indigo outline, warm cotton-cream fill, and '#F2CC8F' millet-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Camera zooms rapidly from a single golden millet grain resting on a fingertip all the way up a towering green palmyra tree swaying against a bright blue sky.",
+            "graphics_and_overlays": "Playful size badge: 'Millet Seed (Tiny!) vs Palmyra Palm (HUGE!)'",
+            "audio_and_sfx": "Delicate seed plink + soaring palm-breeze whoosh.",
+            "on_screen_caption_en": "Can one tiny millet seed ever beat a giant palmyra tree? 🌴"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Beside a wooden handloom with a tangled spool of indigo silk, Meera and Karthik sit back-to-back with arms folded, each secretly peeking over a shoulder while refusing to speak first.",
+            "graphics_and_overlays": "Doodled grumpy storm-cloud no bigger than a tiny seed hovering between them.",
+            "audio_and_sfx": "Soft silk rustle + stubborn silence + gentle breeze.",
+            "on_screen_caption_en": "Meera and Karthik tangled a thread—and stayed stuck in a sulk!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Master weaver Velan gently drops one speck-sized millet grain into Meera's open palm, then points upward at the massive palmyra palm shading the whole weaving yard.",
+            "graphics_and_overlays": "Golden dotted line comparing the tiny seed in her hand to the giant tree.",
+            "audio_and_sfx": "Thoughtful bamboo flute note + soft rustle of palm fronds.",
+            "on_screen_caption_en": "Weaver Velan showed a tiny millet seed beside the towering palmyra."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Meera looks down at the tiny seed, chuckles, and tosses the wooden shuttle back to Karthik. Together they untangle the indigo thread, which weaves smoothly into a golden scroll.",
+            "graphics_and_overlays": "Indigo silk thread morphing into the glowing border of an Olai Chuvadi.",
+            "audio_and_sfx": "Smooth wooden shuttle slide + warm shared laugh.",
+            "on_screen_caption_en": "Why let a millet-sized sulk crowd out palmyra-sized care?"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls beneath fluttering palmyra leaves. Each Tamil seer glows in 4+3 rhythm with a bouncing golden millet-bead karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden bead highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and light mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "தினைத்துணையும் ஊடாமை வேண்டும் பனைத்துணையும் / காமம் நிறைய வரின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "An animated balance scale: on one pan sits a tiny frowning millet grain; on the other rises a lush, glowing palmyra palm of love that effortlessly tips the tiny sulk away into stardust.",
+            "graphics_and_overlays": "Clear icon flow: 'Palmyra-Tall Love ➔ Zero Room for Millet-Sized Sulking!'",
+            "audio_and_sfx": "Uplifting strings + crisp folk-harp arpeggio.",
+            "on_screen_caption_en": "When love grows huge as a palmyra, drop even a millet-sized sulk!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Meera and Karthik weave side by side in lively rhythm under the swaying palmyra palm, while a single millet grain rests peacefully on the courtyard wall to loop cleanly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1282 · Chapter 129: Desire for Reunion'",
+            "audio_and_sfx": "Cheerful loom rhythm + sunny flute resolution.",
+            "on_screen_caption_en": "Palmyra-tall love leaves no room for a millet-sized sulk! 🌾"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1282,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights the beloved Tamil poetic contrast of தினையளவு (tiny millet grain) vs பனையளவு (towering palmyra palm) in a traditional handloom weaving courtyard, keeping the meaning of ஊடாமை (not sulking when affection overflows) clear and memorable for children.",
+          "hook_0_to_3s": "ஒரு சின்னத் தினை விதை, வானளாவிய பனை மரத்தை விடப் பெரிசா இருக்க முடியுமா?",
+          "story": "கிராமத்து நெசவு முற்றத்தில், நீலப் பட்டு நூல் சிக்கிக் கொண்டதால் ஒன்பது வயது மீராவும் பதினொரு வயது கார்த்திக்கும் முகம் திருப்பி அமைதியாக உட்கார்ந்திருந்தார்கள். இருவருக்கும் சேர்ந்து சிரிக்க ஆசைதான், ஆனால் யார் முதலில் பேசுவது என்று பிடிவாதம்! நெசவு ஆசிரியர் வேலன் எதுவும் திட்டவில்லை. ஒரு சின்னத் தினை மணியை மீரா கையில் வைத்துவிட்டு, முற்றத்தில் ஓங்கி நின்ற பனை மரத்தைக் காட்டினார். 'உங்கள் அன்பு அந்தப் பனை அளவுக்குப் பெரிசா இருக்கும்போது, இந்தத் தினை அளவு கோபம் உங்களைப் பிரிக்கலாமா?' என்று மென்மையாகக் கேட்டார். மீரா சிரித்துக் கொண்டே கார்த்திக்கிடம் நூல் நாடாவை வீசினாள்.",
+          "kural_recitation": {
+            "tamil_text": "தினைத்துணையும் ஊடாமை வேண்டும் பனைத்துணையும்\nகாமம் நிறைய வரின்.",
+            "native_pronunciation_guide": "தினைத்-துணை-யும் · ஊ-டா-மை · வேண்-டும் · பனைத்-துணை-யும் | கா-மம் · நிறை-ய · வரின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தமிழ் இயற்கையில் மிகச் சிறியது தினை; மிக உயரமானது பனை மரம்! அன்பும் பாசமும் பனையளவாக மனதில் நிறைந்து பொங்கும்போது, அன்பானவர்களோடு தினையளவு கூடச் சின்னச் சின்ன ஊடலோ கோபமோ கொள்ளாமல் இருப்பதே சிறந்தது என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "பனையளவு அன்பு பெருகும்போது தினையளவு ஊடலுக்கு மனதில் இடமே இல்லை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரு சின்னத் தினை விதை பனை மரத்தை வெல்லுமா? 🌴"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நூல் சிக்கியதால் மீராவும் கார்த்திக்கும் பேசாமல் இருந்தனர்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆசிரியர் வேலன் தினை மணியையும் பனை மரத்தையும் காட்டினார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பனையளவு அன்புக்கு முன் தினையளவு கோபம் எதற்கு?"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தினைத்துணையும் ஊடாமை வேண்டும் பனைத்துணையும் / காமம் நிறைய வரின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பனையளவாக அன்பு நிறைந்தால் தினையளவும் ஊடல் கொள்ளாதே!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பனையளவு அன்பில் தினையளவு ஊடலுக்கு இடமே இல்லை! 🌾"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1282,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Preserves Thiruvalluvar's iconic Tamil scale contrast between 'thinai' (a tiny millet grain) and 'panai' (a towering palmyra palm) inside a warm South Indian handloom workshop vignette suitable for ages 5–12.",
+          "hook_0_to_3s": "Can one tiny millet seed ever beat a towering palmyra tree?",
+          "story": "In a sunlit village weaving yard, nine-year-old Meera and eleven-year-old Karthik sat back-to-back in stony silence after accidentally tangling a spool of indigo silk. Neither wanted to speak first, even though both missed laughing together at the loom. Master weaver Velan didn't scold them. Instead, he placed one speck-sized golden millet seed in Meera's palm and pointed straight up at the giant palmyra palm shading the courtyard. 'If your care for each other stands tall as that palmyra,' he asked quietly, 'why let a sulk smaller than a millet seed push you apart?' Meera looked at the tiny seed, chuckled, and tossed Karthik the wooden shuttle.",
+          "kural_recitation": {
+            "tamil_text": "தினைத்துணையும் ஊடாமை வேண்டும் பனைத்துணையும்\nகாமம் நிறைய வரின்.",
+            "native_pronunciation_guide": "THI-naith-thu-nai-yum OO-taa-mai VEN-tum PUH-naith-thu-nai-yum / KAA-mum ni-RAI-yuh VUH-rin"
+          },
+          "meaning": "Thiruvalluvar loves comparing tiny and huge things from Tamil nature! A millet grain is barely the size of a pinhead, while a palmyra palm towers high into the sky. When your love and fondness for someone grows as huge as a palmyra tree, don't hold onto even a millet-seed's worth of sulking!",
+          "closing_line": "When love grows tall as a palmyra palm, a millet-sized sulk has nowhere to hide.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Can one tiny millet seed ever beat a giant palmyra tree? 🌴"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Meera and Karthik tangled a thread—and stayed stuck in a sulk!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Weaver Velan showed a tiny millet seed beside the towering palmyra."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Why let a millet-sized sulk crowd out palmyra-sized care?"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தினைத்துணையும் ஊடாமை வேண்டும் பனைத்துணையும் / காமம் நிறைய வரின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "When love grows huge as a palmyra, drop even a millet-sized sulk!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Palmyra-tall love leaves no room for a millet-sized sulk! 🌾"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1283,
+      "chapter_number": 129,
+      "chapter_name_tamil": "புணர்ச்சிவிதும்பல்",
+      "chapter_name_english": "Desire for Reunion",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "Milo the River Otter's Restless Eyes!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When we truly care for someone, even if they act carefree and wander off doing as they please, our eyes cannot rest peacefully until we see them safely back again.",
+      "master_script": {
+        "hook_0_to_3s": "Thump, thump, thump—Milo the river otter's tail never stopped tapping the flat mossy stone.",
+        "story": "All afternoon, Milo's breezy older brother Pip had done strictly whatever he pleased—chasing blue dragonflies downstream, diving past Milo's carefully stacked pebble tower without a glance, and vanishing around the willow bend. 'Fine, I'll nap by myself,' Milo muttered, curling his whiskers tight. He tried counting drifting lotus leaves and staring at clouds, yet his round brown eyes refused to stay shut! They kept darting back to the shimmering water bend—until Pip's sleek wet head finally popped up through the ripples with two shiny river shells, and Milo's restless eyes could at last relax.",
+        "kural_narration": {
+          "tamil_line1": "பேணாது பெட்பவே செய்யினும் கொண்கனைக்",
+          "tamil_line2": "காணா தமையல கண்.",
+          "pronunciation_syllables": "Pe-naa-dhu Pet-pa-ve Sey-yi-num Kon-ka-naik | Kaa-naa Tha-mai-ya-la Kan",
+          "iso_15919": "pēṇātu peṭpavē ceyyiṉum koṇkaṉaik / kāṇā tamaiyala kaṇ.",
+          "recitation_cadence_note": "Gentle, flowing river-current tempo (~88 BPM). Give 'Penaadhu petpave seyyinum' a wistful, rhythmic sway, pause tenderly after 'konkanaik', and let 'kaanaa thamaiyala kan' land softly like calm water settling."
+        },
+        "kid_friendly_meaning": "In this tender couplet, Thiruvalluvar describes how deep loyalty feels: even when someone dear acts a little heedless and follows only their own whims, our eyes still cannot find peace or rest until we catch sight of them again.",
+        "memorable_closing_line": "Even when someone we love wanders their own way, our eyes still watch the horizon for their return."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush watercolor-inspired 2.5D woodland river fable animation with shimmering emerald water ripples, swaying weeping willows, iridescent dragonflies, and expressive furry otter characters.",
+          "color_palette": [
+            "#1B998B (Riverbend Jade)",
+            "#8D5B4C (Otter Chestnut Fur)",
+            "#FFD166 (Afternoon Sunbeam Gold)",
+            "#4EA8DE (Dragonfly Sky Blue)",
+            "#F4F1DE (River Pebble Cream)"
+          ],
+          "character_design": "Milo: small, expressive chestnut river otter with twitching whiskers and a tidy stack of smooth river pebbles beside him. Pip: lanky, carefree older otter brother with a mischievous tuft of fur on his head, always darting after bright blue dragonflies.",
+          "motion_graphics_and_icons": "Expanding concentric water ripples marking each time Milo's eyes scan the river bend, shimmering dragonfly trails, and floating lotus petals that curl into a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with playful acoustic bass plucks and soft wooden percussion (94 BPM) matching Milo's tapping tail; drifts into wistful solo oboe and rippling harp at 0:11; transitions to serene Tamil bamboo flute and veena at 0:24; ends with warm, peaceful strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft rhythmic tail thump-thump-thump on damp stone + gentle stream babble"
+            },
+            {
+              "time": "0:06",
+              "cue": "Quick otter splash + zippy dragonfly wing buzz"
+            },
+            {
+              "time": "0:12",
+              "cue": "Soft otter sigh + quiet rustle of willow reeds"
+            },
+            {
+              "time": "0:18",
+              "cue": "Sudden joyful water 'bloop!' as Pip surfaces + happy otter squeaks"
+            },
+            {
+              "time": "0:24",
+              "cue": "Rippling water-harp + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle river lap + warm flute harmonic"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft organic rounded font with deep river-pine outline, warm cream fill, and '#FFD166' sunbeam-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of Milo the small river otter sitting on a mossy riverbank rock, his furry tail thumping restlessly while his wide eyes scan the shimmering green riverbend.",
+            "graphics_and_overlays": "Rhythmic sound-wave doodles: 'Thump · Thump · Thump!' beside Milo's tail.",
+            "audio_and_sfx": "Soft tail-taps on rock + gentle babbling stream.",
+            "on_screen_caption_en": "Thump, thump, thump—Milo's tail wouldn't stop tapping! 🦦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flashback of carefree older brother Pip zooming past Milo's neat pebble stack to chase a sparkling blue dragonfly around the willow bend without even looking back.",
+            "graphics_and_overlays": "Zippy dashed flight-path trail following Pip and the dragonfly downstream.",
+            "audio_and_sfx": "Playful splash + breezy dragonfly hum.",
+            "on_screen_caption_en": "Carefree brother Pip wandered off doing strictly as he pleased..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Milo curls up tightly and squeezes his eyes shut to nap, yet one eye keeps peeking open toward the empty reeds—his restless gaze simply cannot settle down.",
+            "graphics_and_overlays": "Tiny floating eye-blink lines + quiet shimmer over the river bend.",
+            "audio_and_sfx": "Wistful solo flute + soft willow breeze.",
+            "on_screen_caption_en": "Milo tried to nap, yet his eyes kept scanning the river bend!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "With a bright splash, Pip's sleek brown head pops up through the ripples holding two shiny shells; Milo's posture instantly softens in relief as golden water-ripples lift into a scroll.",
+            "graphics_and_overlays": "Glowing golden ripples transforming into the Olai Chuvadi.",
+            "audio_and_sfx": "Happy water pop + cheerful otter chirps + harp glissando.",
+            "on_screen_caption_en": "Only when Pip popped back up could Milo's eyes finally rest!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A sunlit Olai Chuvadi floats gently above the calm green river framed by lotus leaves. Each Tamil seer lights up in 4+3 rhythm with a bouncing golden droplet karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden ripple highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil bamboo flute and veena accompanying clear Kural recitation.",
+            "on_screen_caption_en": "பேணாது பெட்பவே செய்யினும் கொண்கனைக் / காணா தமையல கண்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle storybook montage: a watchful heart-compass glowing softly toward a wandering loved one, turning calm and radiant the instant they step back into view.",
+            "graphics_and_overlays": "Clean icon flow: 'Even When They Wander ➔ Restless Eyes ➔ Peace at Seeing Them!'",
+            "audio_and_sfx": "Warm orchestral strings + soft water-bell chimes.",
+            "on_screen_caption_en": "Deep care means our eyes never truly rest until we see them again."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Milo and Pip float side-by-side on their backs in the golden afternoon river, tossing shiny pebbles while the gentle current drifts back toward the mossy rock of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1283 · Chapter 129: Desire for Reunion'",
+            "audio_and_sfx": "Peaceful stream ambience + soft acoustic chord.",
+            "on_screen_caption_en": "Our eyes still watch the horizon for those we love! 🌊"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1283,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures the tender longing of கண்கள் காணாது அமையல (eyes unable to rest without seeing the loved one) through an engaging Tamil river-otter fable (நீர்நாய் சகோதரர்கள்) that resonates naturally with young listeners.",
+          "hook_0_to_3s": "டப், டப், டப்—ஆற்றங்கரைப் பாறையில் மைலோ என்ற குட்டி நீர்நாயின் வால் நிற்காமல் தட்டிக் கொண்டே இருந்தது.",
+          "story": "மதியம் முழுவதும் மைலோவின் அண்ணன் பிப் தன் விருப்பப்படியே சுற்றிக் கொண்டிருந்தான்—நீலத் தட்டான்களைத் துரத்தினான், மைலோ அழகாக அடுக்கிய கூழாங்கல் கோபுரத்தைக் கூடப் பார்க்காமல் ஆற்று வளைவில் மறைந்தான்! 'சரி, நானே தூங்குறேன்' என்று மைலோ கண்களை இறுக்க மூடினான். ஆனா என்ன செய்தாலும் அவன் கண்கள் அமைதியாக மூடவே இல்லை! திரும்பத் திரும்ப ஆற்று வளைவையே பார்த்துக் கொண்டிருந்தன—கடைசியில் பிப் இரண்டு பளபளக்கும் சிப்பிகளுடன் நீரில் இருந்து எட்டிப் பார்த்ததும் தான் மைலோவின் கண்கள் நிம்மதி அடைந்தன.",
+          "kural_recitation": {
+            "tamil_text": "பேணாது பெட்பவே செய்யினும் கொண்கனைக்\nகாணா தமையல கண்.",
+            "native_pronunciation_guide": "பே-ணா-து · பெட்-ப-வே · செய்-யி-னும் · கொண்-க-னைக் | கா-ணா · தமை-ய-ல · கண் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் உயிராக நேசிக்கும் ஒருவர் நம்மைப் பொருட்படுத்தாமல் தம் விருப்பப்படியே நடந்து கொண்டாலும் கூட, அவரை நேரில் பார்க்காமல் நம் கண்கள் அமைதி அடைவதே இல்லை என்கிறார் திருவள்ளுவர். அதுதான் ஆழமான அன்பின் இயல்பு!",
+          "closing_line": "அன்பானவர் தம் வழியில் சுற்றினாலும், அவரைக் காணும் வரை நம் கண்கள் காத்திருக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டப், டப், டப்—குட்டி நீர்நாய் மைலோவின் வால் தட்டிக் கொண்டே இருந்தது! 🦦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அண்ணன் பிப் தன் விருப்பப்படியே ஆற்றில் சுற்றிக் கொண்டிருந்தான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மைலோ தூங்க முயன்றாலும் கண்கள் ஆற்றையே பார்த்துக் கொண்டிருந்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பிப் திரும்பி வந்ததும் தான் மைலோவின் கண்கள் நிம்மதி அடைந்தன!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பேணாது பெட்பவே செய்யினும் கொண்கனைக் / காணா தமையல கண்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்பானவரைக் காணும் வரை நம் கண்கள் அமைதி அடைவதில்லை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "அவரைக் காணும் வரை நம் கண்கள் வழி மேல் விழி வைத்திருக்கும்! 🌊"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1283,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates the classical devotion of eyes that cannot rest until seeing a carefree beloved into a charming nature fable of two river otter brothers, preserving the exact emotional nuance for children ages 5–12.",
+          "hook_0_to_3s": "Thump, thump, thump—Milo the river otter's tail never stopped tapping the flat mossy stone.",
+          "story": "All afternoon, Milo's breezy older brother Pip had done strictly whatever he pleased—chasing blue dragonflies downstream, diving past Milo's carefully stacked pebble tower without a glance, and vanishing around the willow bend. 'Fine, I'll nap by myself,' Milo muttered, curling his whiskers tight. He tried counting drifting lotus leaves and staring at clouds, yet his round brown eyes refused to stay shut! They kept darting back to the shimmering water bend—until Pip's sleek wet head finally popped up through the ripples with two shiny river shells, and Milo's restless eyes could at last relax.",
+          "kural_recitation": {
+            "tamil_text": "பேணாது பெட்பவே செய்யினும் கொண்கனைக்\nகாணா தமையல கண்.",
+            "native_pronunciation_guide": "PAY-naa-dhu PET-puh-vay SEY-yi-num KON-kuh-naik / KAA-naa thuh-MAI-yuh-luh KUN"
+          },
+          "meaning": "In this tender couplet, Thiruvalluvar describes how deep loyalty feels: even when someone dear acts a little heedless and follows only their own whims, our eyes still cannot find peace or rest until we catch sight of them again.",
+          "closing_line": "Even when someone we love wanders their own way, our eyes still watch the horizon for their return.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Thump, thump, thump—Milo's tail wouldn't stop tapping! 🦦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Carefree brother Pip wandered off doing strictly as he pleased..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Milo tried to nap, yet his eyes kept scanning the river bend!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Only when Pip popped back up could Milo's eyes finally rest!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பேணாது பெட்பவே செய்யினும் கொண்கனைக் / காணா தமையல கண்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Deep care means our eyes never truly rest until we see them again."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Our eyes still watch the horizon for those we love! 🌊"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1284,
+      "chapter_number": 129,
+      "chapter_name_tamil": "புணர்ச்சிவிதும்பல்",
+      "chapter_name_english": "Desire for Reunion",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Grumpy Speech That Vanished at the Gate!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even when we march off determined to stay grumpy with someone we care about, our heart happily forgets the sulk the moment we see them and rushes toward reunion.",
+      "master_script": {
+        "hook_0_to_3s": "'I am NOT sharing a single tamarind candy with Kavin today!'",
+        "story": "Nine-year-old Nila stomped down the jasmine-lined lane beside her cousin Tara, rehearsing her grand grumpy speech because her best friend Kavin had forgotten their kite match yesterday. 'Watch me, Tara—I'm going to cross my arms and stay mad for a whole hour,' Nila declared, practicing her sternest eyebrow scowl at every lamppost. Tara just raised an eyebrow and kept walking. Then Kavin swung open his green wooden gate holding a freshly glued diamond kite and a crooked grin. Before Tara could even blink, Nila's whole grumpy speech evaporated—her feet and her heart sprinted straight over to grab the kite string!",
+        "kural_narration": {
+          "tamil_line1": "ஊடற்கண் சென்றேன்மன் தோழி அதுமறந்து",
+          "tamil_line2": "கூடற்கண் சென்றதுஎன் னெஞ்சு.",
+          "pronunciation_syllables": "Oo-tar-kan Sen-dren-man Tho-zhi A-dhu-ma-ran-dhu | Koo-tar-kan Sen-dra-dhu En Nen-ju",
+          "iso_15919": "ūṭaṟkaṇ ceṉṟēṉmaṉ tōḻi atumaṟantu / kūṭaṟkaṇ ceṉṟatueṉ ṉeñcu.",
+          "recitation_cadence_note": "Playful, conversational tempo (~92 BPM). Give 'Ootarkan sendrenman thozhi' a dramatic, determined march, lift playfully on 'adhumarandhu', and let 'Kootarkan sendradhu en nenju' breeze forward with light-hearted warmth."
+        },
+        "kid_friendly_meaning": "In this witty, relatable Kural, a friend confesses: 'I marched over completely determined to stay upset and sulk! Yet the second I saw the person I care about, my heart forgot the whole sulk and ran straight toward being together again!'",
+        "memorable_closing_line": "A grumpy plan never survives a joyful reunion!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant, bouncy 2.5D neighborhood animation with sun-dappled pastel Tamil street houses, fluttering paper kites, expressive cartoon timing, and playful comic motion lines.",
+          "color_palette": [
+            "#FF6B6B (Diamond Kite Coral)",
+            "#4ECDC4 (Painted Gate Mint)",
+            "#FFE66D (Afternoon Sunburst Yellow)",
+            "#5C4D7D (Tamarind Candy Plum)",
+            "#FFFDF7 (Jasmine Lane White)"
+          ],
+          "character_design": "Nila (age 9): spiky ponytail, denim pinafore over a yellow tee, marching with exaggerated dramatic steps. Cousin Tara (age 10): calm observer in round glasses holding a small paper packet of tamarind candies. Best friend Kavin (age 9): bright striped shirt, smudge of glue on his cheek, proudly holding a colorful diamond kite.",
+          "motion_graphics_and_icons": "A hilarious floating 'GRUMPY SPEECH SCROLL' checklist next to Nila that pops into colorful paper confetti the instant Kavin opens the gate, with the kite tail curving into a golden Olai Chuvadi."
+        },
+        "audio_direction": {
+          "bgm": "Opens with bouncy pizzicato marching strings and snare brush taps (108 BPM) for Nila's comic march; breaks into a sunny acoustic guitar and whistle riff at 0:16 when the gate opens; shifts at 0:24 into melodic Tamil veena and flute; finishes with a breezy kite-flying chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical determined foot-stomp + crisp candy-wrapper crinkle"
+            },
+            {
+              "time": "0:07",
+              "cue": "Playful cartoon eyebrow-scowl 'boing' + rhythmic marching steps"
+            },
+            {
+              "time": "0:14",
+              "cue": "Wooden garden gate creaking open + bubbly 'pop!' as speech bubble vanishes"
+            },
+            {
+              "time": "0:19",
+              "cue": "Paper kite snapping into the breeze + joyful running footsteps"
+            },
+            {
+              "time": "0:24",
+              "cue": "Crisp flute trills + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Happy laughter + soaring wind-kite whoosh"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Lively rounded display font with deep plum outline, crisp white fill, and '#FFE66D' sunburst-yellow karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Nine-year-old Nila marches right toward the camera down a sunny lane, clutching a tiny paper cone of tamarind candies with a comically fierce scowl.",
+            "graphics_and_overlays": "Comic speech banner: 'NO CANDY FOR KAVIN TODAY!'",
+            "audio_and_sfx": "Bouncy marching pizzicato + firm sneaker stomp.",
+            "on_screen_caption_en": "'I am NOT sharing a single candy with Kavin today!' 😤"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nila practices crossing her arms and glaring at lampposts while walking with her amused cousin Tara, listing her grievances about yesterday's missed kite match.",
+            "graphics_and_overlays": "Floating checklist: '1. Cross arms · 2. Stay mad 1 hour · 3. Big speech!'",
+            "audio_and_sfx": "Playful marching snare + cartoon scowl chime.",
+            "on_screen_caption_en": "Nila rehearsed a giant grumpy speech all the way down the lane!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin swings open his mint-green wooden gate holding a bright coral diamond kite with a smudge of glue on his cheek. Instantly, Nila's floating checklist bursts into confetti!",
+            "graphics_and_overlays": "Grumpy speech checklist popping into colorful sparkles with a 'POOF!'",
+            "audio_and_sfx": "Gate creak + comic confetti pop + sunny guitar strum.",
+            "on_screen_caption_en": "Then Kavin opened the gate—and her whole grumpy speech vanished!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nila sprints happily to grab the kite spool while Tara laughs behind her; the fluttering paper kite tail loops across the blue sky to unroll the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Kite tail drawing a heart-loop into the Olai Chuvadi.",
+            "audio_and_sfx": "Breezy kite flutter + warm flute transition.",
+            "on_screen_caption_en": "Her heart forgot the sulk and ran straight toward reunion!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi glides against the breezy blue sky beside colorful floating kites. Each Tamil seer glows in 4+3 rhythm with a bouncing coral-kite karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing kite highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஊடற்கண் சென்றேன்மன் தோழி அதுமறந்து / கூடற்கண் சென்றதுஎன் னெஞ்சு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful animated signpost with two arrows: 'Sulk Road (Left)' and 'Reunion Road (Right)'. A bouncy little cartoon heart starts walking left, spots a friend, spins right around, and dashes right!",
+            "graphics_and_overlays": "Clean icon flow: 'Planned to Sulk ➔ Saw a Loved One ➔ Heart Chose Reunion!'",
+            "audio_and_sfx": "Cheerful strings + playful woodblock boing.",
+            "on_screen_caption_en": "We march off to sulk—yet our heart forgets and rushes to reunite!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Nila, Kavin, and Tara fly the coral kite high above the lane while Nila happily passes Kavin a tamarind candy, panning down the sunny street to loop cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1284 · Chapter 129: Desire for Reunion'",
+            "audio_and_sfx": "Joyful laughter + soaring kite-wind chime.",
+            "on_screen_caption_en": "A grumpy plan never survives a joyful reunion! 🪁"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1284,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Preserves the lively Tamil rhythm of ஊடற்கண் சென்றேன் (went to sulk) vs கூடற்கண் சென்றது என் நெஞ்சு (my heart ran to unite) and the confidante தோழி motif through relatable neighborhood banter over புளிப்பு மிட்டாய் and பட்டம் (kite flying).",
+          "hook_0_to_3s": "'இன்னைக்கு கவினுக்கு ஒரு புளிப்பு மிட்டாய் கூடத் தர மாட்டேன்!'",
+          "story": "நேற்று பட்டம் விடும் போட்டிக்கு கவின் வர மறந்துவிட்டதால், ஒன்பது வயது நிலா தன் தோழி தாராவுடன் கோபமாக நடந்து சென்றாள். 'பார் தாரா, ஒரு மணி நேரம் அவன்கிட்ட பேசாம முகத்தைத் திருப்பிக்கிட்டு இருப்பேன்!' என்று வழி நெடுகக் கோபப் பேச்சை ஒத்திகை பார்த்துக் கொண்டே போனாள். தாரா அமைதியாகப் புன்னகைத்தாள். ஆனால் பச்சை மரக் கதவைத் திறந்து கொண்டு கவின் புதுப் பட்டத்தோடு சிரித்தபடியே நின்ற அடுத்த நொடி—நிலாவின் கோபப் பேச்சு எல்லாம் காற்றோடு போயிற்று! அவள் மனசும் கால்களும் நேராகப் பட்ட நூலைப் பிடிக்க ஓடிவிட்டன.",
+          "kural_recitation": {
+            "tamil_text": "ஊடற்கண் சென்றேன்மன் தோழி அதுமறந்து\nகூடற்கண் சென்றதுஎன் னெஞ்சு.",
+            "native_pronunciation_guide": "ஊ-டற்-கண் · சென்-றேன்-மன் · தோ-ழி · அது-மறந்-து | கூ-டற்-கண் · சென்-ற-து-என் · னெஞ்-சு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'தோழி! அன்பானவரோடு ஊடல் கொள்ளவே முடிவு செய்து சென்றேன்; ஆனால் அவரை நேரில் கண்டதும் என் நெஞ்சம் அந்தக் கோபத்தை மறந்து, அவரோடு மகிழ்ச்சியாகக் கூடுவதற்கே ஓடிவிட்டது!' என்று அன்பின் இனிமையான ஆற்றலை நகைச்சுவையோடு சொல்கிறார் திருவள்ளுவர்.",
+          "closing_line": "மகிழ்ச்சியான சந்திப்புக்கு முன் எந்தக் கோபத் திட்டமும் நிற்காது!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'இன்னைக்கு கவினுக்கு ஒரு மிட்டாய் கூடத் தர மாட்டேன்!' 😤"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நிலா வழி முழுக்க கோபப் பேச்சை ஒத்திகை பார்த்துக் கொண்டே போனாள்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கவின் புதுப் பட்டத்தோடு சிரித்ததும் கோபம் காற்றோடு போயிற்று!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கோபத்தை மறந்து அவள் நெஞ்சம் நட்போடு கூட ஓடிவிட்டது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊடற்கண் சென்றேன்மன் தோழி அதுமறந்து / கூடற்கண் சென்றதுஎன் னெஞ்சு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஊடச் சென்றாலும் அன்பானவரைக் கண்டதும் நெஞ்சம் கூடவே ஓடும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "மகிழ்ச்சியான சந்திப்புக்கு முன் கோபத் திட்டம் நிற்காது! 🪁"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1284,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures the classic Tamil Sangam motif of speaking to a confidante ('thozhi') about marching off to sulk only for the heart to forget and rush to reunion, adapted into lively peer banter between friends flying kites.",
+          "hook_0_to_3s": "'I am NOT sharing a single tamarind candy with Kavin today!'",
+          "story": "Nine-year-old Nila stomped down the jasmine-lined lane beside her cousin Tara, rehearsing her grand grumpy speech because her best friend Kavin had forgotten their kite match yesterday. 'Watch me, Tara—I'm going to cross my arms and stay mad for a whole hour,' Nila declared, practicing her sternest eyebrow scowl at every lamppost. Tara just raised an eyebrow and kept walking. Then Kavin swung open his green wooden gate holding a freshly glued diamond kite and a crooked grin. Before Tara could even blink, Nila's whole grumpy speech evaporated—her feet and her heart sprinted straight over to grab the kite string!",
+          "kural_recitation": {
+            "tamil_text": "ஊடற்கண் சென்றேன்மன் தோழி அதுமறந்து\nகூடற்கண் சென்றதுஎன் னெஞ்சு.",
+            "native_pronunciation_guide": "OO-tar-kun SEN-dren-mun THO-zhi UH-dhu-muh-run-dhu / KOO-tar-kun SEN-druh-dhu EN NEN-ju"
+          },
+          "meaning": "In this witty, relatable Kural, a friend confesses: 'I marched over completely determined to stay upset and sulk! Yet the second I saw the person I care about, my heart forgot the whole sulk and ran straight toward being together again!'",
+          "closing_line": "A grumpy plan never survives a joyful reunion!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'I am NOT sharing a single candy with Kavin today!' 😤"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Nila rehearsed a giant grumpy speech all the way down the lane!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then Kavin opened the gate—and her whole grumpy speech vanished!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Her heart forgot the sulk and ran straight toward reunion!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊடற்கண் சென்றேன்மன் தோழி அதுமறந்து / கூடற்கண் சென்றதுஎன் னெஞ்சு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "We march off to sulk—yet our heart forgets and rushes to reunite!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A grumpy plan never survives a joyful reunion! 🪁"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1285,
+      "chapter_number": 129,
+      "chapter_name_tamil": "புணர்ச்சிவிதும்பல்",
+      "chapter_name_english": "Desire for Reunion",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Disappearing Kohl-Stick and the Golden Crown!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Just as our eyes cannot see the dark kohl-pencil at the exact moment it paints our lashes, when someone we truly love stands right before us, their little faults fade from our sight.",
+      "master_script": {
+        "hook_0_to_3s": "Hold a brass kohl-stick right up to your lashes, and strangely, your own eyes can't even see it.",
+        "story": "Backstage before the school folk-play, ten-year-old Rohan wrote a giant chalk list of complaints after his twin brother Dev tripped over a prop bucket and splashed yellow turmeric water all over Rohan's paper king crown! While waiting for curtain call, Rohan squinted into a mirror dabbing dark stage kohl near his lashes and paused in amusement—he could see the little stick clearly from afar, yet the instant it touched his eye, it vanished completely! Right then, Dev stumbled through the red curtain wearing a lopsided cardboard mustache, tripped over a velvet cushion, and popped up waving a brand-new golden foil crown. Rohan burst out laughing, dropped his complaint slate, and couldn't see a single fault left!",
+        "kural_narration": {
+          "tamil_line1": "எழுதுங்கால் கோல்காணாக் கண்ணேபோல் கொண்கன்",
+          "tamil_line2": "பழிகாணேன் கண்ட இடத்து.",
+          "pronunciation_syllables": "E-zhu-dhun-gaal Kol-kaa-naak Kan-ne-pol Kon-kan | Pa-zhi-kaa-nen Kan-ta I-tath-thu",
+          "iso_15919": "eḻutuṅkāl kōlkāṇāk kaṇṇēpōl koṇkaṉ / paḻikāṇēṉ kaṇṭa iṭattu.",
+          "recitation_cadence_note": "Clever, rhythmic theatrical tempo (~90 BPM). Give 'Ezhudhungaal kolkaanaak kannepol' a crisp, observant sparkle like unveiling a neat riddle, pause gently after 'konkan', and land warmly on 'pazhikaanen kanta itaththu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar uses a brilliant everyday observation! You can spot a dark kohl-pencil from across the room, yet the exact moment it paints your own eyelashes, your eye cannot see it at all. In the same way, we might grumble about a loved one's mistakes when they are away—yet the moment we see them right in front of us, every fault disappears!",
+        "memorable_closing_line": "True affection turns a long list of tiny faults completely invisible the moment you meet."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lively, theatrical 2.5D backstage comedy animation with warm glowing dressing-room bulb lights, rich crimson stage curtains, shimmering gold foil props, and playful slapstick timing.",
+          "color_palette": [
+            "#9B2226 (Stage Curtain Crimson)",
+            "#EE9B00 (Turmeric & Foil Gold)",
+            "#1D3557 (Stage Kohl Midnight)",
+            "#CA6702 (Backstage Lantern Amber)",
+            "#FFF8F0 (Chalkboard Slate Cream)"
+          ],
+          "character_design": "Rohan (age 10): dressed in a colorful folk-play prince vest, holding a chalk slate and a small brass stage kohl-stick before a glowing mirror. Twin brother Dev (age 10): identical spiky hair, wearing a crooked cardboard mustache and clutching a gleaming homemade golden foil crown.",
+          "motion_graphics_and_icons": "Playful optical-illusion close-up showing the brass kohl-stick fading into dotted outlines right at the eyelashes, followed by chalk complaints on Rohan's slate turning into golden stars that unroll an Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with curious pizzicato strings and theatrical tabla-woodblock rhythm (102 BPM) backstage; shifts into slapstick slide-whistle and bouncy marimba at 0:14 when Dev tumbles in; transitions to expressive Tamil veena and nadaswaram-flute duet at 0:24; ends with warm applause-like acoustic sparkle at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft theatrical mirror-chime + curious blink 'tink!'"
+            },
+            {
+              "time": "0:05",
+              "cue": "Comical water-bucket splash + rapid chalk scribbling on slate"
+            },
+            {
+              "time": "0:13",
+              "cue": "Curtain whoosh + slapstick cushion 'poof!' tumble + foil crown shimmer"
+            },
+            {
+              "time": "0:19",
+              "cue": "Hearty twin laughter + chalk complaints magically erasing with a sparkle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Crisp veena chord + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:44",
+              "cue": "Cheerful backstage bell + warm orchestral curtain-call finish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold theatrical storybook font with deep kohl-midnight outline, warm cream fill, and '#EE9B00' foil-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Playful close-up of a brass kohl-stick moving closer to a child's winking eye in a glowing backstage mirror—fading into humorous dashed invisible lines the moment it reaches the lashes.",
+            "graphics_and_overlays": "Fun visual callout: 'Far Away: Visible! · Right at the Eye: Invisible!'",
+            "audio_and_sfx": "Curious theatrical chime + playful blink sound.",
+            "on_screen_caption_en": "Right at your lashes, your own eye can't even see the kohl-stick! 👀"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick comic flashback: twin brother Dev trips over a prop bucket, splashing yellow turmeric water onto Rohan's paper crown; cut to Rohan backstage scribbling a towering chalk complaint list.",
+            "graphics_and_overlays": "Chalk slate checklist: '1. Wet crown! · 2. Yellow spots! · 3. Big mess!'",
+            "audio_and_sfx": "Slapstick splash + speedy chalk-on-slate scribble.",
+            "on_screen_caption_en": "Rohan wrote a huge complaint list after Dev splashed his crown!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Rohan pauses while dabbing stage kohl—then Dev tumbles through the crimson curtain in a lopsided cardboard mustache, bounces off a velvet cushion, and holds up a gleaming golden foil crown!",
+            "graphics_and_overlays": "Comic star-burst 'TA-DA!' shimmering around the new foil crown.",
+            "audio_and_sfx": "Velvet cushion poof + bright foil sparkle + twin giggles.",
+            "on_screen_caption_en": "Then Dev tumbled in with a crooked mustache and a brand-new crown!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Rohan laughs so hard he drops his chalk slate; every written complaint dissolves into golden dust that swirls upward into an unfurling palm-leaf scroll.",
+            "graphics_and_overlays": "Chalk list erasing itself into glowing Olai Chuvadi borders.",
+            "audio_and_sfx": "Magical chime sweep + warm bamboo flute transition.",
+            "on_screen_caption_en": "The moment Rohan saw Dev, every single fault vanished!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls beneath glowing backstage bulb garlands and crimson curtains. Each Tamil seer lights up in 4+3 rhythm with a golden crown-sparkle karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "எழுதுங்கால் கோல்காணாக் கண்ணேபோல் கொண்கன் / பழிகாணேன் கண்ட இடத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Clever split-screen analogy: on the left, an eye cannot see the dark kohl-pencil painting it; on the right, a giant cartoon 'Faults List' turns completely transparent when two loved ones meet.",
+            "graphics_and_overlays": "Clean icon flow: 'Eye Can't See the Brush ➔ Love Can't See Faults Up Close!'",
+            "audio_and_sfx": "Uplifting theatrical strings + bright marimba shimmer.",
+            "on_screen_caption_en": "Just like the eye misses the brush, love forgets faults when we meet!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Rohan puts on the gleaming foil crown and straightens Dev's crooked cardboard mustache as they step onstage together, while the brass kohl-stick glints beside the mirror to loop cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1285 · Chapter 129: Desire for Reunion'",
+            "audio_and_sfx": "Warm curtain-call chord + joyful chime.",
+            "on_screen_caption_en": "True affection turns tiny faults invisible the moment you meet! 👑"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1285,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights the iconic Tamil simile of மை தீட்டும் கோலைக் காணாத கண் (eyes unable to see the kohl-stick while applying it) inside a lively school folk-drama (பள்ளி நாடகம்) backstage scene with twin brothers, making the metaphor immediately visual and fun for kids.",
+          "hook_0_to_3s": "கண்ணுக்கு மை தீட்டும் கோலை இமைக்குப் பக்கத்தில் கொண்டு போனால், நம் கண்ணாலேயே அதைப் பார்க்க முடியாது!",
+          "story": "பள்ளி நாடகத்துக்கு முன், இரட்டைத் தம்பி தேவ் தெரியாமல் வாளியில் தடுக்கி மஞ்சள் நீரை ரோஹனின் காகிதக் கிரீடத்தில் கொட்டிவிட்டான்! பத்து வயது ரோஹன் கோபமாகப் பலகையில் புகார் பட்டியல் எழுதி வைத்தான். பின்மேடையில் கண்ணாடி பார்த்து நாடக மை தீட்டும் போது வேடிக்கையாக இருந்தது—தூரத்தில் தெரிந்த அந்த மைக் கோல், கண் அருகே வந்ததும் மறைந்துவிட்டது! அப்போதுதான் கோணலான அட்டை மீசையோடு தேவ் தடுமாறித் திரையைத் தாண்டி வந்து, புதிதாகச் செய்த தங்கத் தாள் கிரீடத்தை நீட்டினான். ரோஹன் சிரித்துக்கொண்டே புகார் பலகையைக் கீழே போட்டான்—தேவ்வைப் பார்த்ததும் எந்தத் தவறும் கண்ணுக்குத் தெரியவில்லை!",
+          "kural_recitation": {
+            "tamil_text": "எழுதுங்கால் கோல்காணாக் கண்ணேபோல் கொண்கன்\nபழிகாணேன் கண்ட இடத்து.",
+            "native_pronunciation_guide": "எழு-துங்-கால் · கோல்-கா-ணாக் · கண்-ணே-போல் · கொண்-கன் | பழி-கா-ணேன் · கண்-ட · இடத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "கண்ணில் மை தீட்டும் நேரத்தில் அந்த மைக் கோலைக் கண்களால் பார்க்க முடியாமல் போவது போலவே, அன்பானவர் இல்லாத போது அவர் செய்த தவறுகளை நினைத்திருந்தாலும், அவரை நேரில் கண்ட இடத்திலேயே அந்தத் தவறுகள் எதுவுமே கண்ணுக்குத் தெரியாமல் மறைந்து போகும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "அன்பானவரை நேரில் கண்ட நொடியில் சிறிய தவறுகளின் பட்டியல் முழுவதும் மறைந்துவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மை தீட்டும் போது நம் கண்ணாலேயே அந்தக் கோலைப் பார்க்க முடியாது! 👀"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கிரீடம் நனைந்ததால் ரோஹன் பெரிய புகார் பட்டியல் எழுதினான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கோணல் மீசையோடு தேவ் புதுத் தங்கக் கிரீடத்துடன் வந்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தேவ்வை நேரில் பார்த்ததும் எல்லாப் புகாரும் மறைந்தது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எழுதுங்கால் கோல்காணாக் கண்ணேபோல் கொண்கன் / பழிகாணேன் கண்ட இடத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மைக் கோலைக் காணாத கண் போல் அன்பு தவறுகளை மறக்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "அன்பானவரைக் கண்ட நொடியில் சிறிய தவறுகள் மறைந்துவிடும்! 👑"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1285,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's famous simile of the eye unable to see the kohl-pencil ('ezhudhungaal kolkaanaak kan') to life through a playful backstage school folk-play mishap between twin brothers, making the optical metaphor instant and funny for ages 5–12.",
+          "hook_0_to_3s": "Hold a brass kohl-stick right up to your lashes, and strangely, your own eyes can't even see it.",
+          "story": "Backstage before the school folk-play, ten-year-old Rohan wrote a giant chalk list of complaints after his twin brother Dev tripped over a prop bucket and splashed yellow turmeric water all over Rohan's paper king crown! While waiting for curtain call, Rohan squinted into a mirror dabbing dark stage kohl near his lashes and paused in amusement—he could see the little stick clearly from afar, yet the instant it touched his eye, it vanished completely! Right then, Dev stumbled through the red curtain wearing a lopsided cardboard mustache, tripped over a velvet cushion, and popped up waving a brand-new golden foil crown. Rohan burst out laughing, dropped his complaint slate, and couldn't see a single fault left!",
+          "kural_recitation": {
+            "tamil_text": "எழுதுங்கால் கோல்காணாக் கண்ணேபோல் கொண்கன்\nபழிகாணேன் கண்ட இடத்து.",
+            "native_pronunciation_guide": "E-zhu-dhun-gaal KOL-kaa-naak KUN-nay-pol KON-kun / PUH-zhi-kaa-nen KUN-tuh i-TUTH-thu"
+          },
+          "meaning": "Thiruvalluvar uses a brilliant everyday observation! You can spot a dark kohl-pencil from across the room, yet the exact moment it paints your own eyelashes, your eye cannot see it at all. In the same way, we might grumble about a loved one's mistakes when they are away—yet the moment we see them right in front of us, every fault disappears!",
+          "closing_line": "True affection turns a long list of tiny faults completely invisible the moment you meet.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Right at your lashes, your own eye can't even see the kohl-stick! 👀"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Rohan wrote a huge complaint list after Dev splashed his crown!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then Dev tumbled in with a crooked mustache and a brand-new crown!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The moment Rohan saw Dev, every single fault vanished!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எழுதுங்கால் கோல்காணாக் கண்ணேபோல் கொண்கன் / பழிகாணேன் கண்ட இடத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Just like the eye misses the brush, love forgets faults when we meet!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "True affection turns tiny faults invisible the moment you meet! 👑"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1286,
+      "chapter_number": 129,
+      "chapter_name_tamil": "புணர்ச்சிவிதும்பல்",
+      "chapter_name_english": "Desire for Reunion",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "Why All Your Complaints Vanish the Second a Friend Returns",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When someone we care deeply about is far away, our minds easily magnify their tiny flaws, yet the moment we are together again, warmth and affection erase every complaint.",
+      "master_script": {
+        "hook_0_to_3s": "\"You're late again, and you forgot my blue marbles!\" Karthik muttered to an empty front gate.",
+        "story": "For three whole days while his best friend Arjun was away on a family trip, Karthik had been stacking up complaints in his head. Arjun always hogged the cricket bat, forgot to return his comic book, and hadn't even sent a postcard! Karthik stood by the courtyard gate rehearsing his grumpiest look. Yet the instant Arjun jogged down the lane waving a paper packet of sweet tamarind candies and grinning ear to ear, every single complaint evaporated. Karthik didn't mention the marbles or the comic book—he just tossed the rubber ball straight to Arjun and laughed.",
+        "kural_narration": {
+          "tamil_line1": "காணுங்கால் காணேன் தவறாய காணாக்கால்",
+          "tamil_line2": "காணேன் தவறல் லவை.",
+          "pronunciation_syllables": "Kaa-nun-gaal Kaa-nen Tha-va-raa-ya Kaa-naak-kaal | Kaa-nen Tha-va-ral La-vai",
+          "iso_15919": "kāṇuṅkāl kāṇēṉ tavaṟāya kāṇākkāl / kāṇēṉ tavaṟal lavai.",
+          "recitation_cadence_note": "Warm, playful, reflective tempo (~88 BPM). Contrast the bright, rhythmic opening 'Kaa-nun-gaal · kaa-nen · tha-va-raa-ya · kaa-naak-kaal' with a slight wistful pause before landing crisply on 'kaa-nen · tha-va-ral · la-vai' to highlight Thiruvalluvar's clever wordplay on seeing and not seeing."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar captures a funny truth about missing someone we love. When we are apart, our minds notice every tiny fault and complaint; yet the moment we see them face to face, affection takes over and we see no faults in them at all!",
+        "memorable_closing_line": "Distance magnifies tiny complaints, while being together makes friendship shine bright."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm hand-painted 2.5D storybook animation with sun-dappled South Indian neighborhood lanes, expressive character silhouettes, and playful thought-bubble doodles that pop like soap bubbles.",
+          "color_palette": [
+            "#F4A261 (Late-Afternoon Apricot)",
+            "#2A9D8F (Courtyard Gate Teal)",
+            "#E76F51 (Tamarind Candy Terracotta)",
+            "#264653 (Grumpy Cloud Slate)",
+            "#FFF8E7 (Warm Sunbeam Cream)"
+          ],
+          "character_design": "Karthik (age 9): tousled dark hair, striped cotton polo shirt, holding a scuffed red rubber ball, expressive eyebrows that shift from knotted frown to easy grin. Arjun (age 9): slightly taller, wearing a bright mustard backpack and waving a folded brown paper packet of candies.",
+          "motion_graphics_and_icons": "Floating doodle complaint-cards (missing marble, cricket bat, comic book) hovering like tiny storm clouds that burst into golden confetti the second Arjun arrives, plus a sunlit Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Playful plucked acoustic bass and marimba (100 BPM) during Karthik's grumpy countdown; shifts into upbeat acoustic guitar and tabla groove at 0:11 when Arjun jogs into view; softens to classical veena and flute at 0:24 for the Kural; resolves with a warm cheerful cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Creaky iron courtyard gate swing + rubber ball bounce"
+            },
+            {
+              "time": "0:06",
+              "cue": "Three quick comic 'bloop!' pops as complaint thought-bubbles appear"
+            },
+            {
+              "time": "0:12",
+              "cue": "Running footsteps on gravel + crinkling paper candy bag"
+            },
+            {
+              "time": "0:16",
+              "cue": "Soft sparkle-pop as all grumpy doodle clouds vanish into thin air"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm palm-leaf scroll unfurl + gentle tanpura hum"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crisp ball catch clap + lighthearted boys' laughter"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Friendly rounded sans-serif with deep slate outline, cream-white fill, and '#F4A261' apricot karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Karthik leans against an empty teal courtyard gate, arms crossed and cheeks puffed, rehearsing his grumpy speech to nobody while bouncing a red rubber ball off his shoe.",
+            "graphics_and_overlays": "Speech bubble doodle: 'LATE AGAIN! + BLUE MARBLES!' with a tiny grumpy cloud.",
+            "audio_and_sfx": "Gate creak + playful pizzicato plucks.",
+            "on_screen_caption_en": "\"You're late again, and you forgot my blue marbles!\" 😠"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Animated split-thought bubbles float above Karthik's head showing Arjun hogging a cricket bat, holding a comic book, and an empty mailbox with zero postcards.",
+            "graphics_and_overlays": "Mini checklist: 'Hogged bat ✓ · Kept comic ✓ · No postcard ✓'",
+            "audio_and_sfx": "Three comical 'bloop!' pops + rhythmic marimba.",
+            "on_screen_caption_en": "While Arjun was away, Karthik listed every tiny flaw..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Down the sunlit street, Arjun jogs into view waving a brown paper bag of tamarind candies; the instant their eyes meet, every floating complaint bubble pops into bright gold sparkles.",
+            "graphics_and_overlays": "Grumpy checklist dissolves into warm golden sunbeams.",
+            "audio_and_sfx": "Jogging footsteps + candy bag crinkle + bright sparkle pop.",
+            "on_screen_caption_en": "The second Arjun ran up waving candies, every complaint vanished!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Karthik tosses the red ball to Arjun with an easy laugh; both boys trade a quick high-five as the warm afternoon light swirls into a golden palm-leaf scroll.",
+            "graphics_and_overlays": "Split contrast icon: 'Apart = Only Flaws | Together = Only Joy!'",
+            "audio_and_sfx": "Warm acoustic guitar strum transitioning into soft flute.",
+            "on_screen_caption_en": "Apart, he saw only flaws. Together, he saw only his friend."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A sunlit Olai Chuvadi scroll unfurls across the warm sky above the lane. Each of the 7 Tamil seers lights up in crisp 4+3 rhythm as a glowing golden marble bounces along.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "காணுங்கால் காணேன் தவறாய காணாக்கால் / காணேன் தவறல் லவை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A playful telescope animation shows how looking from far away magnifies tiny speck-sized faults, then zooms right in to a warm side-by-side friendship scene where the specks disappear completely.",
+            "graphics_and_overlays": "Clean icon flow: 'Far Apart ➔ Tiny Faults Look Huge | Face-to-Face ➔ Warmth Wins!'",
+            "audio_and_sfx": "Gentle strings + cheerful xylophone chime.",
+            "on_screen_caption_en": "Apart, we spot every tiny fault. Together, affection erases them!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Karthik and Arjun toss the red ball back and forth down the glowing lane as the camera glides smoothly back toward the teal courtyard gate for a seamless loop.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1286 · Chapter 129: Desire for Reunion'",
+            "audio_and_sfx": "Bright acoustic-tabla finish + happy ball catch.",
+            "on_screen_caption_en": "Distance magnifies complaints; being together makes friendship shine! ☀️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1286,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "காதலர் பிரிந்திருக்கும்போது குறைகளே பெரிதாகத் தெரிவதும், நேரில் கண்டதும் அன்பினால் எந்தக் குறையும் தெரியாமல் போவதும் என்ற வள்ளுவரின் நயத்தை, சிறுவர்களுக்கு எளிதில் புரியும் நண்பர்களின் பாசக் கதையாக வடித்துள்ளது.",
+          "hook_0_to_3s": "\"இன்னைக்கும் லேட்டு, என் நீலக் கோலிக்காய்களையும் மறந்துட்டான்!\" என்று வெறும் வாசல் கேட்டைப் பார்த்து முணுமுணுத்தான் கார்த்திக்.",
+          "story": "தன் உயிர் நண்பன் அர்ஜுன் ஊருக்குப் போயிருந்த மூன்று நாட்களும், கார்த்திக் மனசுக்குள் புகார்களாக அடுக்கிக் கொண்டே இருந்தான். கிரிக்கெட் மட்டையைத் தர மாட்டான், கதைப் புத்தகத்தைத் திருப்பித் தரவில்லை, ஒரு கடிதம் கூட எழுதவில்லை! கோபமான முகத்துடன் வாசலில் காத்திருந்தான். ஆனால் தெரு முனையில் இனிப்புப் புளி மிட்டாய் பொட்டலத்தை ஆட்டியபடி சிரித்த முகத்துடன் அர்ஜுன் ஓடி வந்த நொடியே, கார்த்திக்கின் புகார்கள் எல்லாம் காற்றில் பறந்து போயின. கோலிக்காயை மறந்துவிட்டு, பந்தை அவனிடம் தூக்கிப் போட்டுச் சிரித்தான்!",
+          "kural_recitation": {
+            "tamil_text": "காணுங்கால் காணேன் தவறாய காணாக்கால்\nகாணேன் தவறல் லவை.",
+            "native_pronunciation_guide": "கா-ணுங்-கால் · கா-ணேன் · தவ-றாய · கா-ணாக்-கால் | கா-ணேன் · தவ-றல் · லவை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் மிகவும் நேசிப்பவர்களைப் பிரிந்திருக்கும்போது, அவர்கள் செய்த சின்னச் சின்னத் தவறுகள் மட்டுமே நம் கண்ணுக்குத் தெரியும். ஆனால் அவர்களை நேரில் பார்த்த அடுத்த நொடியே, அன்பு பெருகிக் குறைகள் எதுவுமே கண்ணுக்குத் தெரியாமல் போய்விடும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "பிரிவு சின்னக் குறைகளைப் பெரிதாக்கும்; சேர்ந்து நிற்கும் அன்பு நட்பை ஒளிர வைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"லேட்டா வர்றான், கோலிக்காயும் மறந்துட்டான்!\" 😠"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அர்ஜுன் இல்லாதபோது கார்த்திக் குறைகளை அடுக்கினான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மிட்டாயோடு அர்ஜுன் ஓடி வந்ததும் கோபம் காணாமல் போனது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பிரிந்தபோது குறைகள் மட்டும்; நேரில் அன்பு மட்டும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "காணுங்கால் காணேன் தவறாய காணாக்கால் / காணேன் தவறல் லவை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிரிவில் தவறுகள் தெரியும்; நேரில் கண்டால் குறையே தெரியாது!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "சேர்ந்து நிற்கும் அன்பு நட்பை எப்போதும் ஒளிர வைக்கும்! ☀️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1286,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's playful paradox of longing—spotting only faults in absence yet none in presence—into a relatable neighborhood friendship story for ages 5–12.",
+          "hook_0_to_3s": "\"You're late again, and you forgot my blue marbles!\" Karthik muttered to an empty front gate.",
+          "story": "For three whole days while his best friend Arjun was away on a family trip, Karthik had been stacking up complaints in his head. Arjun always hogged the cricket bat, forgot to return his comic book, and hadn't even sent a postcard! Karthik stood by the courtyard gate rehearsing his grumpiest look. Yet the instant Arjun jogged down the lane waving a paper packet of sweet tamarind candies and grinning ear to ear, every single complaint evaporated. Karthik didn't mention the marbles or the comic book—he just tossed the rubber ball straight to Arjun and laughed.",
+          "kural_recitation": {
+            "tamil_text": "காணுங்கால் காணேன் தவறாய காணாக்கால்\nகாணேன் தவறல் லவை.",
+            "native_pronunciation_guide": "KAA-nun-gaal KAA-nen THA-va-raa-ya KAA-naak-kaal / KAA-nen THA-va-ral LA-vai"
+          },
+          "meaning": "Poet Thiruvalluvar captures a funny truth about missing someone we love. When we are apart, our minds notice every tiny fault and complaint; yet the moment we see them face to face, affection takes over and we see no faults in them at all!",
+          "closing_line": "Distance magnifies tiny complaints, while being together makes friendship shine bright.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"You're late again, and you forgot my blue marbles!\" 😠"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "While Arjun was away, Karthik listed every tiny flaw..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The second Arjun ran up waving candies, every complaint vanished!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Apart, he saw only flaws. Together, he saw only his friend."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "காணுங்கால் காணேன் தவறாய காணாக்கால் / காணேன் தவறல் லவை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Apart, we spot every tiny fault. Together, affection erases them!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Distance magnifies complaints; being together makes friendship shine! ☀️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1287,
+      "chapter_number": 129,
+      "chapter_name_tamil": "புணர்ச்சிவிதும்பல்",
+      "chapter_name_english": "Desire for Reunion",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The River Otter Who Tried to Stay Grumpy for Five Minutes",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Holding onto pretend anger makes no sense when you already know your heart will melt the moment your loved one comes close.",
+      "master_script": {
+        "hook_0_to_3s": "A stubborn river otter vowed to stay mad for five whole minutes, and failed in three seconds flat.",
+        "story": "Along the rushing Kaveri river, young otter Neela crossed her paws on a mossy boulder. Her brother Kavi had splashed mud right over her favorite skipping stone, so she declared she would ignore him all morning. A clever blue kingfisher perched on a reed chuckled and nodded toward the swift rapids: \"Nobody leaps into a racing river knowing the current will sweep them right away, do they?\" Just then, Kavi bobbed out of the ripples balancing a shiny, polished pebble on his nose. Neela's grumpy scowl collapsed into a splashy giggle—why pretend to sulk when your own heart is already ready to forgive?",
+        "kural_narration": {
+          "tamil_line1": "உய்த்தல் அறிந்து புனல்பாய் பவரேபோல்",
+          "tamil_line2": "பொய்த்தல் அறிந்தென் புலந்து.",
+          "pronunciation_syllables": "Uyt-thal A-rin-dhu Pu-nal-paai Pa-va-re-pol | Poit-thal A-rin-dhen Pu-lan-dhu",
+          "iso_15919": "uyttal aṟintu puṉalpāy pavarēpōl / poyttal aṟinteṉ pulantu.",
+          "recitation_cadence_note": "Flowing, lively tempo (~90 BPM) mirroring a brisk river current. Let 'Uyt-thal · a-rin-dhu · pu-nal-paai · pa-va-re-pol' glide smoothly without rushing, pause cleanly, and give a knowing, lighthearted lift to 'poit-thal · a-rin-dhen · pu-lan-dhu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks a clever question with a river picture! Just as it is silly to jump into a rushing stream knowing it will sweep you right off your feet, what is the point of pretending to sulk when you already know your anger won't last a moment near someone you love?",
+        "memorable_closing_line": "Pretending to stay grumpy when you already want to forgive is like trying to stand still in a rushing river."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush watercolor-and-gouache 2.5D nature fable animation with sparkling turquoise river currents, dappled bamboo shadows, and expressive wildlife acting.",
+          "color_palette": [
+            "#0096C7 (Kaveri Rapids Blue)",
+            "#52B788 (Riverbank Moss Green)",
+            "#8D5B4C (Otter Fur Chestnut)",
+            "#FFB703 (Kingfisher Sun Gold)",
+            "#CAF0F8 (Splash Foam Mist)"
+          ],
+          "character_design": "Neela: sleek chestnut river otter with tiny whiskered cheeks and determined crossed paws. Kavi: slightly scruffier otter cub with a wet tuft of fur and a gleaming smooth pebble balanced on his snout. Wise kingfisher: vivid cobalt-and-amber feathers perched on a swaying river reed.",
+          "motion_graphics_and_icons": "Animated swirling current arrows showing the river's pull, a comic 5-minute sandglass timer that shatters at 0:03 seconds, and a golden palm-leaf scroll floating gently above sparkling water ripples."
+        },
+        "audio_direction": {
+          "bgm": "Lighthearted bamboo flute and gentle plucked harp over rippling water (96 BPM); picks up playful wooden percussion when Kavi pops up with the pebble; transitions to serene Tamil veena and soft river murmur at 0:24; ends with a bubbly orchestral flourish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft river babble + comic 'hmph!' otter snort"
+            },
+            {
+              "time": "0:05",
+              "cue": "Playful mud-splat sound + tiny annoyed paw-cross whoosh"
+            },
+            {
+              "time": "0:12",
+              "cue": "Bright kingfisher chirp + rushing rapids swell"
+            },
+            {
+              "time": "0:16",
+              "cue": "Bubbly water 'bloop-pop!' as Kavi surfaces with the shiny pebble"
+            },
+            {
+              "time": "0:24",
+              "cue": "Shimmering water-harp glissando + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful twin otter splash into the sunlit river"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded font with deep river-teal outline, crisp white fill, and '#FFB703' sun-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Neela the river otter sits puffing her whiskers on a mossy rock beside a tiny comic timer reading '5:00'—which immediately wobbles and cracks.",
+            "graphics_and_overlays": "Playful badge: 'GRUMPY GOAL: 5 MINUTES!'",
+            "audio_and_sfx": "River babble + comic otter 'hmph!' + timer wobble.",
+            "on_screen_caption_en": "A stubborn river otter vowed to stay mad for five minutes... 🦦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick flashback shows brother Kavi playfully cannonballing and splashing mud onto Neela's favorite flat skipping stone; back on the boulder, Neela turns her back with crossed paws.",
+            "graphics_and_overlays": "Mud-splash comic burst + 'NO TALKING ALL MORNING!'",
+            "audio_and_sfx": "Big water splash + light plucked harp.",
+            "on_screen_caption_en": "Her brother splashed mud on her favorite skipping stone!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A bright blue kingfisher leans from a reed, pointing its beak at the rushing river rapids, right as Kavi pops up from the water balancing a gleaming clean pebble on his nose.",
+            "graphics_and_overlays": "Glowing river-current arrows swirling gently around Kavi's pebble.",
+            "audio_and_sfx": "Kingfisher trill + bubbly water pop!",
+            "on_screen_caption_en": "Why jump into a swift stream—or sulk when your heart is melting?"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Neela's stiff frown dissolves into a giggle; she slides off the mossy rock into the water beside Kavi as sunlight ripples upward into a golden scroll.",
+            "graphics_and_overlays": "Floating ripple text: 'Pretend Anger Never Lasts!'",
+            "audio_and_sfx": "Happy otter splash + warm bamboo flute rise.",
+            "on_screen_caption_en": "Her grumpy scowl vanished in three seconds flat! 💧"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls above the sparkling Kaveri river. Each Tamil seer glows in 4+3 cadence as a bright water-droplet marker hops across the couplet.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing droplet highlight + phonetic guide.",
+            "audio_and_sfx": "Classical veena and soft river current accompanying clear Kural recitation.",
+            "on_screen_caption_en": "உய்த்தல் அறிந்து புனல்பாய் பவரேபோல் / பொய்த்தல் அறிந்தென் புலந்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A split-panel nature animation contrasts a leaf swept effortlessly downstream by a bright current with a grumpy cloud dissolving instantly into warm golden hearts.",
+            "graphics_and_overlays": "Clean icon flow: 'Fast River ➔ Sweeps You Along | Deep Love ➔ Melts Pretend Sulking!'",
+            "audio_and_sfx": "Uplifting harp and gentle strings.",
+            "on_screen_caption_en": "Why pretend to sulk when you know affection will sweep it away?"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Neela and Kavi skim shiny pebbles together across the golden river while the kingfisher winks from its reed, gliding smoothly back toward the mossy boulder.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1287 · Chapter 129: Desire for Reunion'",
+            "audio_and_sfx": "Skipping stone plinks + bright cheerful orchestral cadence.",
+            "on_screen_caption_en": "Pretending to stay grumpy is like standing still in a rushing river! 🌊"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1287,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "வெள்ளம் இழுத்துச் செல்லும் என்று தெரிந்தும் நீரில் பாய்வதைப் போல, நீடிக்காது என்று தெரிந்தும் ஊடல் கொள்வதால் பயனில்லை என்ற வள்ளுவரின் உவமையைக் காவிரிக் கரை நீர்நாய் கதையாகச் சிறுவர்களுக்கு ஏற்றபடி உருவாக்கியுள்ளது.",
+          "hook_0_to_3s": "பிடிவாதக்கார நீர்நாய் ஒன்று ஐந்து நிமிடம் கோபமாக இருக்கச் சபதம் போட்டு, மூன்றே நொடியில் தோற்றுப் போனது!",
+          "story": "காவிரி ஆற்றங்கரையில் பாசிப் பாறை மேல் கைகளைக் கட்டிக் கொண்டு உட்கார்ந்திருந்தாள் குட்டி நீர்நாய் நீலா. தன் தம்பி கவி, தனக்குப் பிடித்த கூழாங்கல்லில் சேற்றை வாரி இறைத்ததால், காலை முழுக்க அவனோடு பேசவே கூடாது என்று முடிவு செய்தாள். பக்கத்து நாணலில் அமர்ந்திருந்த மீன்கொத்திச் சிரித்தபடி ஓடும் வெள்ளத்தைக் காட்டி, \"வேகமாக இழுத்துச் செல்லும் ஆற்றில் தெரிந்தே குதிப்பது புத்திசாலித்தனமா?\" என்றது. அந்த நொடியே கவி தண்ணீரிலிருந்து எட்டிப் பார்த்து, மூக்கின் மேல் பளபளக்கும் புதிய கூழாங்கல்லை வைத்து நீட்டினான். நீலாவின் கோபம் பொய்த்துப் போய்ச் சிரிப்பு வெடித்தது!",
+          "kural_recitation": {
+            "tamil_text": "உய்த்தல் அறிந்து புனல்பாய் பவரேபோல்\nபொய்த்தல் அறிந்தென் புலந்து.",
+            "native_pronunciation_guide": "உய்த்-தல் · அறிந்-து · புனல்-பாய் · பவ-ரே-போல் | பொய்த்-தல் · அறிந்-தென் · புலந்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வேகமாக ஓடும் வெள்ளம் நம்மை இழுத்துச் சென்றுவிடும் என்று தெரிந்திருந்தும் ஆற்றில் குதிப்பதில் அர்த்தமில்லை. அதேபோல், நாம் நேசிப்பவர் அருகில் வந்ததும் நம் கோபம் நிலைக்காமல் கரைந்துவிடும் என்று தெரிந்திருந்தும் பொய்யாக ஊடல் கொள்வதால் என்ன பயன் என்று கேட்கிறார் திருவள்ளுவர்!",
+          "closing_line": "மன்னிக்கத் துடிக்கும் மனதை மறைத்துக் கோபப்படுவது, ஓடும் வெள்ளத்தில் அசையாமல் நிற்க முயல்வதைப் போன்றது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஐந்து நிமிடம் கோபப்பட நினைத்து மூன்றே நொடியில் தோற்ற நீர்நாய்! 🦦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பிடித்த கூழாங்கல்லில் சேறு பட்டதால் நீலா முகம் சுளித்தாள்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஓடும் வெள்ளத்தில் குதிப்பதும், நிலைக்காத ஊடலும் ஒன்றுதானே?"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "புதிய கூழாங்கல்லைப் பார்த்ததும் நீலாவின் கோபம் கரைந்தது! 💧"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உய்த்தல் அறிந்து புனல்பாய் பவரேபோல் / பொய்த்தல் அறிந்தென் புலந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நிலைக்காது என்று தெரிந்தும் ஊடல் கொள்வதால் பயனில்லை!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "மன்னிக்கத் துடிக்கும்போது கோபம் ஓடும் வெள்ளம் போல் கரையும்! 🌊"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1287,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's vivid river-current simile ('punalpaai pavarepol') to life through a lively Kaveri river otter fable tailored for ages 5–12.",
+          "hook_0_to_3s": "A stubborn river otter vowed to stay mad for five whole minutes, and failed in three seconds flat.",
+          "story": "Along the rushing Kaveri river, young otter Neela crossed her paws on a mossy boulder. Her brother Kavi had splashed mud right over her favorite skipping stone, so she declared she would ignore him all morning. A clever blue kingfisher perched on a reed chuckled and nodded toward the swift rapids: \"Nobody leaps into a racing river knowing the current will sweep them right away, do they?\" Just then, Kavi bobbed out of the ripples balancing a shiny, polished pebble on his nose. Neela's grumpy scowl collapsed into a splashy giggle—why pretend to sulk when your own heart is already ready to forgive?",
+          "kural_recitation": {
+            "tamil_text": "உய்த்தல் அறிந்து புனல்பாய் பவரேபோல்\nபொய்த்தல் அறிந்தென் புலந்து.",
+            "native_pronunciation_guide": "UYT-thal A-rin-dhu PU-nal-paai PA-va-re-pol / POIT-thal A-rin-dhen PU-lan-dhu"
+          },
+          "meaning": "Thiruvalluvar asks a clever question with a river picture! Just as it is silly to jump into a rushing stream knowing it will sweep you right off your feet, what is the point of pretending to sulk when you already know your anger won't last a moment near someone you love?",
+          "closing_line": "Pretending to stay grumpy when you already want to forgive is like trying to stand still in a rushing river.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A stubborn river otter vowed to stay mad for five minutes... 🦦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Her brother splashed mud on her favorite skipping stone!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Why jump into a swift stream—or sulk when your heart is melting?"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Her grumpy scowl vanished in three seconds flat! 💧"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உய்த்தல் அறிந்து புனல்பாய் பவரேபோல் / பொய்த்தல் அறிந்தென் புலந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Why pretend to sulk when you know affection will sweep it away?"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Pretending to stay grumpy is like standing still in a rushing river! 🌊"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1288,
+      "chapter_number": 129,
+      "chapter_name_tamil": "புணர்ச்சிவிதும்பல்",
+      "chapter_name_english": "Desire for Reunion",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Turmeric-Pawprint Disaster That Ended in a Giant Hug",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Deep, irresistible affection pulls our hearts back to the ones we love even after their playful mischief leaves us blushing or exasperated.",
+      "master_script": {
+        "hook_0_to_3s": "SPLAT! A zigzag trail of turmeric-yellow pawprints stamped straight across the fresh white kolam!",
+        "story": "Meenakshi had spent all morning carefully drawing a crisp festival kolam on the front porch—until her goofy golden puppy, Laddu, skidded straight through a bowl of turmeric water, bumped a brass pot, and splattered bright yellow polka dots across her skirt right in front of the giggling neighbors! Red-faced, Meenakshi marched indoors swearing she wouldn't pet him until sundown. Barely two minutes later, Laddu trotted up with one floppy ear folded back and rested his chin on her knee. Even after that hilarious disaster, she couldn't stay away and wrapped him in a big hug.",
+        "kural_narration": {
+          "tamil_line1": "இளித்தக்க இன்னா செயினும் களித்தார்க்குக்",
+          "tamil_line2": "கள்ளற்றே கள்வநின் மார்பு.",
+          "pronunciation_syllables": "I-lit-thak-ka In-naa Se-yi-num Ka-lit-thaark-kuk | Kal-lat-re Kal-va-nin Maar-pu",
+          "iso_15919": "iḷittakka iṉṉā ceyiṉum kaḷittārkkuk / kaḷḷaṟṟē kaḷvaniṉ mārpu.",
+          "recitation_cadence_note": "Expressive, dramatic-playful tempo (~88 BPM). Lean gently into the crisp consonants of 'I-lit-thak-ka · in-naa · se-yi-num · ka-lit-thaark-kuk', pause briefly, and deliver the playful alliteration 'kal-lat-re · kal-va-nin · maar-pu' with warm, teasing energy."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar uses a bold classical comparison here: just as someone swept away by a strong sweet brew keeps coming back to it even when it brings awkward embarrassment, a loving heart keeps longing for a warm embrace even after a mischievous loved one causes silly trouble!",
+        "memorable_closing_line": "True affection laughs past the awkward messes and pulls us right back into a warm hug."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bouncy, comic-timed 2.5D storybook animation with crisp rice-flour kolam patterns, bright splash effects, and expressive slapstick motion lines.",
+          "color_palette": [
+            "#FFB703 (Turmeric Splash Yellow)",
+            "#FB8500 (Brass Pot Marigold)",
+            "#9B2226 (Festival Border Crimson)",
+            "#FAF3E0 (Rice-Flour Kolam White)",
+            "#3D405B (Porch Shadow Indigo)"
+          ],
+          "character_design": "Meenakshi (age 11): neatly braided hair with a ribbon, wearing a crimson-bordered cotton pavadai now dotted with funny yellow splashes. Laddu: round, floppy-eared golden puppy with bright yellow paws and an irresistibly apologetic tail wag.",
+          "motion_graphics_and_icons": "Comic 'SPLAT!' burst bubble, animated yellow pawprint footsteps marching across the screen, a steaming-red embarrassment meter that melts into floating golden hearts, and a festive Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Lively mridangam and playful plucked guitar (108 BPM) with cartoon pizzicato during the domino mishap; shifts to warm, teasing veena and flute at 0:24 for the Kural; wraps up with a cheerful acoustic bounce at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical wet 'SPLAT!' + rapid puppy paw-patter"
+            },
+            {
+              "time": "0:05",
+              "cue": "Clanging brass pot wobble + playful splash + neighbors' chuckles"
+            },
+            {
+              "time": "0:12",
+              "cue": "Dramatic stomp indoors + soft puppy whine and tail thump"
+            },
+            {
+              "time": "0:17",
+              "cue": "Warm laugh + cozy hug whoosh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple bell shimmer + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Playful puppy bark + bright upbeat chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded comic-friendly lettering with deep indigo outline, crisp white fill, and '#FFB703' turmeric-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a spotless white geometric kolam on the porch—suddenly four dripping yellow puppy paws zoom straight across it, leaving a comical zigzag trail!",
+            "graphics_and_overlays": "Bold comic burst: 'SPLAT! KOLAM DISASTER!'",
+            "audio_and_sfx": "Wet splat + speedy paw-patter + pizzicato sting.",
+            "on_screen_caption_en": "SPLAT! Yellow pawprints stamped straight across the fresh kolam! 🐾"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Domino-effect slapstick: golden puppy Laddu skids through a turmeric bowl, bumps a brass pot, and dots Meenakshi's festival skirt yellow while two neighbors cover their mouths giggling.",
+            "graphics_and_overlays": "Playful slapstick arrows: 'Bowl ➔ Brass Pot ➔ Polka-Dot Skirt!'",
+            "audio_and_sfx": "Splash + brass pot clang + lighthearted chuckles.",
+            "on_screen_caption_en": "Goofy puppy Laddu turned her skirt into yellow polka dots!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Meenakshi sits indoors with crossed arms and puffed cheeks, until Laddu pads over with one floppy ear folded back and gently rests his yellow-dotted chin right on her knee.",
+            "graphics_and_overlays": "Grumpy red blush-meter drops to zero and pops into warm hearts.",
+            "audio_and_sfx": "Soft puppy sigh + rhythmic tail-thump on the floor.",
+            "on_screen_caption_en": "Two minutes later, one floppy-eared look melted her whole pout!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Meenakshi bursts out laughing and scoops Laddu into a warm hug, getting one tiny yellow smudge on her nose as golden sparkles swirl into the palm-leaf scroll.",
+            "graphics_and_overlays": "Warm ribbon banner: 'Irresistible Affection!'",
+            "audio_and_sfx": "Joyful giggle + warm flute melody rising.",
+            "on_screen_caption_en": "Even after the funniest mess, love pulls us right back! 💛"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A sunlit Olai Chuvadi scroll unrolls over the festive porch border. Each Tamil seer illuminates in 4+3 rhythm as a tiny golden pawprint marker bounces along.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden paw highlight + phonetic guide.",
+            "audio_and_sfx": "Classical veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இளித்தக்க இன்னா செயினும் களித்தார்க்குக் / கள்ளற்றே கள்வநின் மார்பு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful storybook magnet animation: even when little comic mishap clouds pop up, an unstoppable golden heart-magnet pulls two caring companions right back together.",
+            "graphics_and_overlays": "Clean icon flow: 'Silly Mischief & Blushes ➔ Yet Affection Pulls Us Back!'",
+            "audio_and_sfx": "Warm acoustic strings + cheerful bell chime.",
+            "on_screen_caption_en": "Deep affection pulls our hearts back even after awkward mischief!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Meenakshi washes Laddu's yellow paws in a brass basin while he happily shakes tiny droplets toward the camera, smoothly wiping back to the clean white porch kolam.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1288 · Chapter 129: Desire for Reunion'",
+            "audio_and_sfx": "Happy puppy bark + bright festive finish.",
+            "on_screen_caption_en": "True affection laughs past messes and pulls us into a hug! 🐶"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1288,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "சங்கப் புலவர் திருவள்ளுவர் கையாண்ட 'களித்தார்க்குக் கள்ளற்றே' என்ற வலுவான காதல் உவமையின் மையப் பொருளை—சிறு சங்கடங்கள் தந்தாலும் அன்பானவர் மேல் பாசம் குறையாமல் மீண்டும் ஈர்க்கும் என்பதை—சிறுவர்களுக்கு ஏற்ற நகைச்சுவை நிகழ்வாகப் படைத்துள்ளது.",
+          "hook_0_to_3s": "பளார்! புத்தம் புது வெள்ளைக் கோலத்தின் நடுவே மஞ்சள் கால் தடங்கள் வரிசையாகப் பதிந்தன!",
+          "story": "காலை முழுக்க மீனாட்சி வாசலில் அழகாகப் பண்டிகைக் கோலம் போட்டு முடித்தாள். அடுத்த நொடியே அவளுடைய செல்ல நாய்க்குட்டி லட்டு, மஞ்சள் நீர்க் கிண்ணத்தில் வழுக்கி, பித்தளைச் சொம்பைத் தட்டிவிட்டு, அக்கம்பக்கத்தார் சிரிக்கச் சிரிக்க அவள் பாவாடை முழுக்க மஞ்சள் புள்ளிகளைத் தெளித்துவிட்டது! வெட்கமும் கோபமுமாக உள்ளே சென்ற மீனாட்சி, மாலை வரை அதோடு பேச மாட்டேன் என்றாள். இரண்டே நிமிடத்தில் லட்டு தன் ஒரு காதை மடித்துக் கொண்டு வந்து அவள் முழங்காலில் முகம் சாய்த்தது. அந்தக் குறும்பையும் தாண்டிச் சிரித்தபடியே அதை அணைத்துக் கொண்டாள்!",
+          "kural_recitation": {
+            "tamil_text": "இளித்தக்க இன்னா செயினும் களித்தார்க்குக்\nகள்ளற்றே கள்வநின் மார்பு.",
+            "native_pronunciation_guide": "இளித்-தக்க · இன்-னா · செயி-னும் · களித்-தார்க்-குக் | கள்-ளற்-றே · கள்-வ-நின் · மார்-பு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இழிவும் சங்கடமும் தந்தாலும் கள்ளுண்டு மகிழ்பவர்க்கு அதன் மேல் மீண்டும் விருப்பம் வருவது போல, குறும்பான அன்புக்குரியவர் சிற்சில வருத்தங்களைத் தந்தாலும் நம் மனம் மீண்டும் மீண்டும் அவருடைய அன்பான அரவணைப்பையே விரும்பி ஈர்க்கப்படும் என்று திருவள்ளுவர் ஓர் ஆழமான உவமை கூறுகிறார்!",
+          "closing_line": "உண்மையான பாசம் சின்னச் சின்ன சங்கடங்களைச் சிரிப்பால் கடந்து, மீண்டும் அரவணைப்பில் சேர்க்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பளார்! புது வெள்ளைக் கோலத்தில் மஞ்சள் கால் தடங்கள்! 🐾"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "குறும்பு நாய்க்குட்டி லட்டு பாவாடையை மஞ்சளாக்கியது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "இரண்டே நிமிடத்தில் லட்டுவின் பார்வை கோபத்தைக் கரைத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எத்தனை குறும்பு செய்தாலும் பாசம் மீண்டும் இழுக்கிறது! 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இளித்தக்க இன்னா செயினும் களித்தார்க்குக் / கள்ளற்றே கள்வநின் மார்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சங்கடங்கள் நேர்ந்தாலும் அன்பான மனம் மீண்டும் சேரவே விரும்பும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "உண்மையான பாசம் குறும்பைக் கடந்து அரவணைப்பில் சேர்க்கும்! 🐶"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1288,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Preserves Thiruvalluvar's vivid classical hyperbole of irresistible longing—being drawn back despite embarrassment—through a lighthearted, age-appropriate festival kolam mishap with a lovable puppy for ages 5–12.",
+          "hook_0_to_3s": "SPLAT! A zigzag trail of turmeric-yellow pawprints stamped straight across the fresh white kolam!",
+          "story": "Meenakshi had spent all morning carefully drawing a crisp festival kolam on the front porch—until her goofy golden puppy, Laddu, skidded straight through a bowl of turmeric water, bumped a brass pot, and splattered bright yellow polka dots across her skirt right in front of the giggling neighbors! Red-faced, Meenakshi marched indoors swearing she wouldn't pet him until sundown. Barely two minutes later, Laddu trotted up with one floppy ear folded back and rested his chin on her knee. Even after that hilarious disaster, she couldn't stay away and wrapped him in a big hug.",
+          "kural_recitation": {
+            "tamil_text": "இளித்தக்க இன்னா செயினும் களித்தார்க்குக்\nகள்ளற்றே கள்வநின் மார்பு.",
+            "native_pronunciation_guide": "I-lit-THAK-ka IN-naa SE-yi-num KA-lit-thaark-kuk / KAL-lat-re KAL-va-nin MAAR-pu"
+          },
+          "meaning": "Thiruvalluvar uses a bold classical comparison here: just as someone swept away by a strong sweet brew keeps coming back to it even when it brings awkward embarrassment, a loving heart keeps longing for a warm embrace even after a mischievous loved one causes silly trouble!",
+          "closing_line": "True affection laughs past the awkward messes and pulls us right back into a warm hug.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SPLAT! Yellow pawprints stamped straight across the fresh kolam! 🐾"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Goofy puppy Laddu turned her skirt into yellow polka dots!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Two minutes later, one floppy-eared look melted her whole pout!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Even after the funniest mess, love pulls us right back! 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இளித்தக்க இன்னா செயினும் களித்தார்க்குக் / கள்ளற்றே கள்வநின் மார்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Deep affection pulls our hearts back even after awkward mischief!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "True affection laughs past messes and pulls us into a hug! 🐶"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1289,
+      "chapter_number": 129,
+      "chapter_name_tamil": "புணர்ச்சிவிதும்பல்",
+      "chapter_name_english": "Desire for Reunion",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Madurai Garland-Maker's Secret About Delicate Hearts",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "True affection is even more delicate than a fresh flower petal; only those who move with gentleness, patience, and right timing truly cherish its beauty.",
+      "master_script": {
+        "hook_0_to_3s": "What is softer than a fresh jasmine petal, yet bruises the instant someone rushes?",
+        "story": "In an ancient Madurai flower lane, master garland-maker Valliammai placed a single fragile pichipoo jasmine bud before her young apprentices. \"String this without bruising one petal,\" she challenged. Two hurried boys pinched the stem too tightly, turning its snowy tips brown in seconds. Ten-year-old Iniya paused, dipped her fingertips in cool water, and matched her breath to the courtyard breeze, looping the fine cotton thread with feather-light patience. The blossom stayed luminous and whole. Valliammai nodded quietly: deep love and friendship are even more tender than a flower, and only gentle hands know their true moment.",
+        "kural_narration": {
+          "tamil_line1": "மலரினும் மெல்லிது காமம் சிலர்அதன்",
+          "tamil_line2": "செவ்வி தலைப்படு வார்.",
+          "pronunciation_syllables": "Ma-la-ri-num Mel-li-dhu Kaa-mam Si-la-ra-dhan | Sev-vi Tha-laip-pa-du Vaar",
+          "iso_15919": "malariṉum mellitu kāmam cilarataṉ / cevvi talaippaṭu vār.",
+          "recitation_cadence_note": "Silky, unhurried, poetic tempo (~82 BPM). Let the liquid 'l' sounds in 'Ma-la-ri-num · mel-li-dhu · kaa-mam' float gently like drifting petals, pause softly after 'si-la-ra-dhan', and land with calm grace on 'sev-vi · tha-laip-pa-du · vaar'."
+        },
+        "kid_friendly_meaning": "In one of the most famous lines of the Thirukkural, poet Thiruvalluvar tells us that love is even more delicate than a flower! Just as rough hands can bruise a petal, rushing or being careless hurts close bonds—only a few truly gentle, attentive hearts know how to treasure its perfect beauty.",
+        "memorable_closing_line": "Handle the hearts you love with softer care than a newly opened blossom."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Luminous heritage-storybook 2.5D animation inspired by classical Tamil temple-town miniatures, with soft golden morning mist, floating jasmine blossoms, and delicate silk-thread motion.",
+          "color_palette": [
+            "#FDFBF7 (Pichipoo Jasmine White)",
+            "#E9C46A (Madurai Morning Gold)",
+            "#D4A373 (Woven Palm-Basket Sand)",
+            "#606C38 (Fresh Stem Olive)",
+            "#B56576 (Soft Lotus Rose)"
+          ],
+          "character_design": "Valliammai: graceful elder artisan in a muted rose-and-gold handloom saree with silver hair tied in a neat bun. Iniya (age 10): calm, attentive expression, dark eyes, simple olive-and-cream cotton dress, holding a fine white cotton thread with steady, delicate fingers.",
+          "motion_graphics_and_icons": "Slow-motion glowing jasmine bud unfurling in mid-air, soft petal-aura halos showing 'gentle touch' vs. 'hurried grip', and an ornate Olai Chuvadi scroll framed by floating white jasmine blossoms."
+        },
+        "audio_direction": {
+          "bgm": "Serene classical Tamil flute and gentle veena arpeggios (84 BPM) evocative of a quiet Madurai dawn; adds delicate wind-chime shimmers when Iniya strings the bud; deepens into warm resonant tanpura and veena at 0:24; fades on a peaceful harp harmonic at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Whisper-soft petal breeze + single crystalline chime"
+            },
+            {
+              "time": "0:06",
+              "cue": "Rustling woven flower baskets + quick hurried stem-pinch crunch"
+            },
+            {
+              "time": "0:13",
+              "cue": "Gentle fingertip dip in cool brass water bowl + soft silk-thread glide"
+            },
+            {
+              "time": "0:18",
+              "cue": "Luminous botanical shimmer as the unbruised jasmine glows"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm tanpura resonance + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft courtyard morning breeze + delicate temple bell chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Graceful rounded serif-sans hybrid font with warm olive-brown outline, ivory fill, and '#E9C46A' morning-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A single snowy white jasmine bud floats in slow motion through a golden sunbeam in a quiet Madurai flower lane while translucent petals shimmer softly.",
+            "graphics_and_overlays": "Delicate gold calligraphy question: 'SOFTER THAN A JASMINE PETAL?'",
+            "audio_and_sfx": "Soft morning breeze + single crystalline chime.",
+            "on_screen_caption_en": "What is softer than a jasmine petal, yet bruises if you rush? 🌸"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Master garland-maker Valliammai sets a fragile bud on a banana leaf; two hurried apprentices pinch the stem too fast and watch its delicate white tips turn dull brown.",
+            "graphics_and_overlays": "Gentle visual callout: 'Too Fast = Bruised Petals!'",
+            "audio_and_sfx": "Basket rustle + quick stem snap + soft descending flute note.",
+            "on_screen_caption_en": "Two hurried apprentices pinched the fragile bud too tightly..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Iniya calmly cools her fingertips in a small brass water bowl, breathes slowly, and loops the fine white thread around the stem with feather-light precision—the bud stays bright and spotless.",
+            "graphics_and_overlays": "Soft golden halo radiating around the unbruised jasmine blossom.",
+            "audio_and_sfx": "Cool water ripple + silky thread loop + luminous chime.",
+            "on_screen_caption_en": "Iniya cooled her hands and tied the thread with feather-light care!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Valliammai nods approvingly as the fresh jasmine bud lifts gently on a golden breeze, transforming into a radiant palm-leaf scroll.",
+            "graphics_and_overlays": "Floating banner: 'Even More Delicate Than a Flower!'",
+            "audio_and_sfx": "Warm classical veena chord swelling gently.",
+            "on_screen_caption_en": "Love is even more tender than a flower—only gentle hearts cherish it."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An ornate Olai Chuvadi scroll unfurls framed by drifting jasmine petals. Each Tamil seer glows in serene 4+3 cadence as a luminous white blossom glides across the words.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gliding jasmine highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil flute and veena accompanying clear Kural recitation.",
+            "on_screen_caption_en": "மலரினும் மெல்லிது காமம் சிலர்அதன் / செவ்வி தலைப்படு வார்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Two open palms gently cradle a glowing flower-shaped heart; warm sunlight beams down as kind words, patience, and listening float around it like golden pollen.",
+            "graphics_and_overlays": "Clean icon flow: 'Patience + Gentle Words + Right Timing = Thriving Love!'",
+            "audio_and_sfx": "Peaceful strings + soft wind-chime shimmer.",
+            "on_screen_caption_en": "Love is softer than a flower—few know how to care for it gently."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Iniya lays her finished snowy jasmine garland on a fresh green banana leaf as one loose petal drifts upward into the morning sunbeam, looping smoothly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1289 · Chapter 129: Desire for Reunion'",
+            "audio_and_sfx": "Peaceful harp harmonic + soft dawn breeze.",
+            "on_screen_caption_en": "Handle the hearts you love with softer care than a blossom. 🌼"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1289,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'மலரினும் மெல்லிது காமம்' என்ற புகழ்பெற்ற குறளின் மென்மையையும் செவ்வியையும், பழந்தமிழ் மதுரை பூக்கடைத் தெருவில் பிச்சிப்பூ தொடுக்கும் அழகிய கதை வழியே சிறுவர்களுக்கு உணர்த்துகிறது.",
+          "hook_0_to_3s": "புத்தம் புது பிச்சிப்பூ இதழை விட மென்மையானது, ஆனால் அவசரப்பட்டால் உடனே வாடிவிடுவது எது?",
+          "story": "பழைய மதுரை பூக்கடைத் தெருவில், பூத்தொடுக்கும் கலைஞர் வள்ளியம்மை தன் மாணவர்கள் முன் ஒரே ஒரு பிச்சிப்பூ மொட்டை வைத்தார். \"இதழ் கசங்காமல் இதை நூலில் கோருங்கள்\" என்றார். அவசரப்பட்ட இரு சிறுவர்கள் காம்பை இறுக்கமாகப் பிடித்ததால் வெள்ளை இதழ்கள் நொடியில் வாடின. பத்து வயது இனியா நிதானமாகக் குளிர்ந்த நீரில் விரல்களை நனைத்து, மெல்லிய காற்று போலப் பொறுமையாக நூலைச் சுற்றினாள். அந்த மலர் துளிக்கூட வாடாமல் ஒளிர்ந்தது. வள்ளியம்மை தலையசைத்தார்: ஆழமான அன்பு மலரை விட மென்மையானது; அதன் பக்குவத்தை அறிந்து போற்றுபவர்கள் சிலரே.",
+          "kural_recitation": {
+            "tamil_text": "மலரினும் மெல்லிது காமம் சிலர்அதன்\nசெவ்வி தலைப்படு வார்.",
+            "native_pronunciation_guide": "மல-ரி-னும் · மெல்-லி-து · கா-மம் · சில-ர-தன் | செவ்-வி · தலைப்-ப-டு · வார் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "திருக்குறளின் மிகப் புகழ்பெற்ற வரிகளில் ஒன்று இது! உண்மையான அன்பும் காதலும் மென்மையான மலரை விடவும் மென்மையானது; அதன் பக்குவத்தையும் நேரத்தையும் புரிந்து, மென்மையோடு அதைப் போற்றி மகிழத் தெரிந்தவர்கள் இந்த உலகத்தில் சிலரே என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நீங்கள் நேசிக்கும் இதயங்களைப் புதிதாக மலர்ந்த பூவை விட மென்மையாகக் கையாளுங்கள்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மலர் இதழை விட மென்மையானது, அவசரப்பட்டால் வாடுவது எது? 🌸"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அவசரப்பட்ட சிறுவர்கள் பிச்சிப்பூவை இறுக்கமாகப் பிடித்தார்கள்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "இனியா நிதானமாகப் பூவைக் கசங்காமல் மென்மையாகக் கோர்த்தாள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அன்பு மலரை விட மென்மையானது; மென்மை அறிந்தவரே போற்றுவார்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மலரினும் மெல்லிது காமம் சிலர்அதன் / செவ்வி தலைப்படு வார்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்பின் மென்மையைப் புரிந்து போற்றுபவர்கள் உலகில் சிலரே!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "நேசிக்கும் இதயங்களைப் பூவை விட மென்மையாகக் கையாளுங்கள். 🌼"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1289,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets Thiruvalluvar's celebrated flower-delicacy couplet ('malarinum mellidhu kaamam') in an ancient Madurai jasmine-garland lane, making tenderness and emotional timing vivid for ages 5–12.",
+          "hook_0_to_3s": "What is softer than a fresh jasmine petal, yet bruises the instant someone rushes?",
+          "story": "In an ancient Madurai flower lane, master garland-maker Valliammai placed a single fragile pichipoo jasmine bud before her young apprentices. \"String this without bruising one petal,\" she challenged. Two hurried boys pinched the stem too tightly, turning its snowy tips brown in seconds. Ten-year-old Iniya paused, dipped her fingertips in cool water, and matched her breath to the courtyard breeze, looping the fine cotton thread with feather-light patience. The blossom stayed luminous and whole. Valliammai nodded quietly: deep love and friendship are even more tender than a flower, and only gentle hands know their true moment.",
+          "kural_recitation": {
+            "tamil_text": "மலரினும் மெல்லிது காமம் சிலர்அதன்\nசெவ்வி தலைப்படு வார்.",
+            "native_pronunciation_guide": "MA-la-ri-num MEL-li-dhu KAA-mam SI-la-ra-dhan / SEV-vi THA-laip-pa-du VAAR"
+          },
+          "meaning": "In one of the most famous lines of the Thirukkural, poet Thiruvalluvar tells us that love is even more delicate than a flower! Just as rough hands can bruise a petal, rushing or being careless hurts close bonds—only a few truly gentle, attentive hearts know how to treasure its perfect beauty.",
+          "closing_line": "Handle the hearts you love with softer care than a newly opened blossom.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What is softer than a jasmine petal, yet bruises if you rush? 🌸"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Two hurried apprentices pinched the fragile bud too tightly..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Iniya cooled her hands and tied the thread with feather-light care!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Love is even more tender than a flower—only gentle hearts cherish it."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மலரினும் மெல்லிது காமம் சிலர்அதன் / செவ்வி தலைப்படு வார்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Love is softer than a flower—few know how to care for it gently."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Handle the hearts you love with softer care than a blossom. 🌼"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1290,
+      "chapter_number": 129,
+      "chapter_name_tamil": "புணர்ச்சிவிதும்பல்",
+      "chapter_name_english": "Desire for Reunion",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Tiny Pretend-Frown at the Rainy Bus Stop",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even when someone puts on a tiny pretend-frown with their eyes after being apart, their eagerness for a warm reunion often outpaces our own.",
+      "master_script": {
+        "hook_0_to_3s": "Raindrops drummed softly on the tin roof of the village bus shelter as the evening red bus hissed to a stop.",
+        "story": "Under the shelter umbrella beside her father, six-year-old Yazhini had missed her mother all week while Amma was away at a teachers' workshop. Crossing her small arms, Yazhini practiced a serious pretend-frown using just her eyes, determined to show how long the week had felt. When Amma stepped down the bus stairs carrying a cloth bag and caught that tiny side-glance, she braced for a quiet sulk. Yet before Amma could even take two steps forward, Yazhini's pretend-frown melted completely—she dashed straight through the puddles and wrapped both arms around her mother even faster than Amma could reach for her!",
+        "kural_narration": {
+          "tamil_line1": "கண்ணின் துனித்தே கலங்கினாள் புல்லுதல்",
+          "tamil_line2": "என்னினும் தான்விதுப் புற்று.",
+          "pronunciation_syllables": "Kan-nin Thu-nit-the Ka-lan-gi-naal Pul-lu-dhal | En-ni-num Thaan-vi-dhup Put-ru",
+          "iso_15919": "kaṇṇiṉ tuṉittē kalaṅkiṉāḷ pullutal / eṉṉiṉum tāṉvitup puṟṟu.",
+          "recitation_cadence_note": "Tender, warmly smiling tempo (~88 BPM). Give a gentle, playful pause on 'Kan-nin · thu-nit-the' (the brief eye-only frown), then let 'ka-lan-gi-naal · pul-lu-dhal' and 'en-ni-num · thaan-vi-dhup · put-ru' swell with heartfelt reunion joy."
+        },
+        "kid_friendly_meaning": "Closing Chapter 129 on Desire for Reunion, poet Thiruvalluvar paints a sweet moment: she showed just a tiny flash of pretend sulking in her eyes, yet when it came time to reunite, she rushed into a warm embrace even more eagerly than I did!",
+        "memorable_closing_line": "Sometimes the smallest pretend-frown hides the biggest rush for a reunion hug."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Cozy cinematic 2.5D slice-of-life animation with warm amber streetlights reflecting in rainy puddles, soft painterly textures, and tender close-ups on expressive eyes.",
+          "color_palette": [
+            "#D62828 (Evening Village Bus Red)",
+            "#F77F00 (Warm Streetlight Amber)",
+            "#457B9D (Monsoon Twilight Blue)",
+            "#EAE2B7 (Umbrella Glow Cream)",
+            "#1D3557 (Rainy Asphalt Navy)"
+          ],
+          "character_design": "Yazhini (age 6): bright eyes, two neat pigtails with yellow clips, wearing a cozy blue rain-jacket and little rubber boots. Amma: warm, tired-but-happy schoolteacher in a handloom cotton saree carrying a woven cloth tote bag.",
+          "motion_graphics_and_icons": "Subtle sparkle-ring zooming on Yazhini's tiny side-eye frown, golden puddle-ripples blooming under her running boots, and a warm lantern-lit Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Soft rainy-evening acoustic guitar and gentle piano (86 BPM) at the bus shelter; swells warmly with strings and flute at 0:14 when Yazhini dashes into her mother's arms; shifts to soulful classical veena and rain-patter at 0:24; closes on a tender lullaby-warm chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady rain drumming on tin roof + soft bus air-brake hiss"
+            },
+            {
+              "time": "0:06",
+              "cue": "Quiet umbrella rain-patter + tiny comical side-eye blink chime"
+            },
+            {
+              "time": "0:13",
+              "cue": "Bus door folding open + joyful rapid puddle-splashing footsteps"
+            },
+            {
+              "time": "0:17",
+              "cue": "Warm cloth-bag drop + heartfelt reunion hug hush"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle raindrop chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft evening rain + distant warm streetlight hum"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded font with deep twilight-navy outline, warm cream fill, and '#F77F00' streetlight-amber karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Warm amber headlights cut through gentle evening rain as a red village bus pulls up to a tin-roofed shelter, reflecting in shimmering puddles.",
+            "graphics_and_overlays": "Soft glowing scene title: 'EVENING BUS STOP · AFTER A LONG WEEK'",
+            "audio_and_sfx": "Tin-roof rain + gentle bus air-brake hiss.",
+            "on_screen_caption_en": "Rain drummed on the tin roof as the evening red bus hissed to a stop. 🚌🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Under the shelter umbrella, six-year-old Yazhini folds her arms and practices a tiny dramatic side-eye frown, missing her mother after a week apart.",
+            "graphics_and_overlays": "Playful dotted eye-line: 'Official Pretend-Frown Mode!'",
+            "audio_and_sfx": "Soft umbrella rain + delicate plucked guitar.",
+            "on_screen_caption_en": "Yazhini practiced a tiny pretend-frown with just her eyes..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Amma steps off the bus and braces for a sulk—only for Yazhini to splash straight through the glowing puddles and leap into Amma's arms even faster than Amma can reach out!",
+            "graphics_and_overlays": "Golden ripples blooming from every splashing boot step.",
+            "audio_and_sfx": "Joyful puddle splashes + swelling warm strings.",
+            "on_screen_caption_en": "Before Amma took two steps, Yazhini dashed into her arms first!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Amma laughs softly with her cheek against Yazhini's rain-hood as warm amber lantern light floats upward and unfurls into the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Warm glowing text: 'Even More Eager to Reunite!'",
+            "audio_and_sfx": "Tender flute melody over gentle rain.",
+            "on_screen_caption_en": "Her tiny frown melted—she wanted that hug even faster! 💛"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A lantern-lit Olai Chuvadi scroll unfurls above the rainy twilight street. Each Tamil seer glows in 4+3 cadence as a warm golden raindrop glides across the couplet.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing raindrop marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft rain accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கண்ணின் துனித்தே கலங்கினாள் புல்லுதல் / என்னினும் தான்விதுப் புற்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A gentle animated emblem shows a tiny pair of squinting eyes softening into bright crescents as two warm silhouettes rush toward each other in golden light.",
+            "graphics_and_overlays": "Clean icon flow: 'Tiny Eye-Only Sulk ➔ Rushes Faster Into a Warm Hug!'",
+            "audio_and_sfx": "Heartwarming piano and strings.",
+            "on_screen_caption_en": "A tiny sulk in her eyes, yet she rushed even faster to reunite!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Walking home together under one bright umbrella, Yazhini swings her mother's hand as the red bus drives softly into the rain, looping cleanly back to the tin-roofed shelter.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1290 · Chapter 129: Desire for Reunion'",
+            "audio_and_sfx": "Peaceful acoustic-piano resolve + soft rain.",
+            "on_screen_caption_en": "The smallest pretend-frown often hides the biggest reunion hug. ☂️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1290,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'கண்ணின் துனித்தே' என்ற கண்களால் மட்டும் காட்டும் சிறு ஊடலையும், அணைத்துக்கொள்ளத் தானே முந்தி வரும் பேராவலையும், மழைக்கால கிராமப் பேருந்து நிறுத்தத்தில் தாய்-மகள் சந்திப்பாக மென்மையாகக் காட்சிப்படுத்தியுள்ளது.",
+          "hook_0_to_3s": "கிராமப் பேருந்து நிறுத்தத்தின் தகரக் கூரையில் மழைத்துளிகள் மெல்லத் தாளமிட, மாலை சிவப்புப் பேருந்து வந்து நின்றது.",
+          "story": "ஆசிரியர் பயிற்சிக்காக ஒரு வாரம் வெளியூர் சென்றிருந்த அம்மாவை ஆறு வயது யாழினி மிகவும் தேடினாள். அப்பாவோடு குடைக்குள் நின்றபடி, ஒரு வாரம் பிரிந்திருந்த கோபத்தைக் காட்டக் கண்களால் மட்டுமே ஒரு குட்டிச் செல்லச் சிணுங்கலைப் பயிற்சி செய்தாள். துணிப்பையுடன் பேருந்திலிருந்து இறங்கிய அம்மா அந்த ஓரக்கண் பார்வையைப் பார்த்து ஊடல் கொள்ளப் போகிறாள் என நினைத்தார். ஆனால் அம்மா இரண்டு அடி எடுத்து வைப்பதற்குள்ளேயே, யாழினியின் செல்லக் கோபம் கரைந்து போனது—மழைத் தேக்கத்தில் ஓடிப் போய் அம்மாவை விட வேகமாக அவளே முதலில் அணைத்துக் கொண்டாள்!",
+          "kural_recitation": {
+            "tamil_text": "கண்ணின் துனித்தே கலங்கினாள் புல்லுதல்\nஎன்னினும் தான்விதுப் புற்று.",
+            "native_pronunciation_guide": "கண்-ணின் · துனித்-தே · கலங்-கி-னாள் · புல்-லு-தல் | என்-னி-னும் · தான்-வி-துப் · புற்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "புணர்ச்சிவிதும்பல் அதிகாரத்தின் நிறைவாகத் திருவள்ளுவர் ஓர் இனிய காட்சியைச் சொல்கிறார்: கண்களால் மட்டும் ஒரு சின்ன ஊடலைக் காட்டியவள், மீண்டும் சேர்ந்து அணைத்துக் கொள்வதில் என்னை விடத் தானே விரைந்து ஆர்வமாக ஓடி வந்து கலந்துவிட்டாள்!",
+          "closing_line": "சில நேரங்களில் சின்னச் செல்லக் கோபத்திற்குப் பின்னால் மிகப் பெரிய அணைப்பிற்கான ஆவலே ஒளிந்திருக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழை பெய்யும் மாலையில் சிவப்புப் பேருந்து வந்து நின்றது. 🚌🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "யாழினி கண்களால் மட்டும் ஒரு குட்டிச் செல்லக் கோபம் காட்டினாள்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அம்மா நடக்கும் முன்பே யாழினி ஓடிப் போய் அணைத்துக் கொண்டாள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "செல்லக் கோபம் கரைந்து அணைத்துக் கொள்ள அவளே முந்தினாள்! 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கண்ணின் துனித்தே கலங்கினாள் புல்லுதல் / என்னினும் தான்விதுப் புற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கண்ணளவில் ஊடி, அணைப்பதில் என்னை விட விரைந்து கலந்துவிட்டாள்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "சிறு செல்லக் கோபத்தின் பின்னால் பெரிய அன்பின் ஆவல் இருக்கும். ☂️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1290,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's tender eye-only sulk ('kannin thuniththe') and eager embrace into a relatable rainy-evening village bus-stop reunion between a mother and child for ages 5–12.",
+          "hook_0_to_3s": "Raindrops drummed softly on the tin roof of the village bus shelter as the evening red bus hissed to a stop.",
+          "story": "Under the shelter umbrella beside her father, six-year-old Yazhini had missed her mother all week while Amma was away at a teachers' workshop. Crossing her small arms, Yazhini practiced a serious pretend-frown using just her eyes, determined to show how long the week had felt. When Amma stepped down the bus stairs carrying a cloth bag and caught that tiny side-glance, she braced for a quiet sulk. Yet before Amma could even take two steps forward, Yazhini's pretend-frown melted completely—she dashed straight through the puddles and wrapped both arms around her mother even faster than Amma could reach for her!",
+          "kural_recitation": {
+            "tamil_text": "கண்ணின் துனித்தே கலங்கினாள் புல்லுதல்\nஎன்னினும் தான்விதுப் புற்று.",
+            "native_pronunciation_guide": "KAN-nin THU-nit-the KA-lan-gi-naal PUL-lu-dhal / EN-ni-num THAAN-vi-dhup PUT-ru"
+          },
+          "meaning": "Closing Chapter 129 on Desire for Reunion, poet Thiruvalluvar paints a sweet moment: she showed just a tiny flash of pretend sulking in her eyes, yet when it came time to reunite, she rushed into a warm embrace even more eagerly than I did!",
+          "closing_line": "Sometimes the smallest pretend-frown hides the biggest rush for a reunion hug.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rain drummed on the tin roof as the evening red bus hissed to a stop. 🚌🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Yazhini practiced a tiny pretend-frown with just her eyes..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Before Amma took two steps, Yazhini dashed into her arms first!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Her tiny frown melted—she wanted that hug even faster! 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கண்ணின் துனித்தே கலங்கினாள் புல்லுதல் / என்னினும் தான்விதுப் புற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A tiny sulk in her eyes, yet she rushed even faster to reunite!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "The smallest pretend-frown often hides the biggest reunion hug. ☂️"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
