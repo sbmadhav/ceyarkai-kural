@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 120,
+  "kural_range": [
+    1191,
+    1200
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 1191,
+      "chapter_number": 120,
+      "chapter_name_tamil": "தனிப்படர்மிகுதி",
+      "chapter_name_english": "The Solitary Anguish",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Legend of the Seedless Orchard Fruit",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Being deeply loved in return by the very person you hold dear is the sweetest gift in life—like a rare, luscious fruit with no hard stone inside.",
+      "master_script": {
+        "hook_0_to_3s": "In the old riverside orchard, every sweet mango hides a hard stone—except one.",
+        "story": "Ten-year-old Mallika spent all morning testing an elder's riddle about a legendary 'seedless fruit of pure sweetness.' She bit into a golden mango—hard pit! A pink guava—crunchy seeds! Even the plumpest plum hid a stone inside. At sunset, her childhood friend Kannan returned from his family's pottery kiln across the river, holding a tiny clay flute he had painted with her favorite peacocks. Mallika handed him the jar of wildflower honey she had guarded all month. Sitting on the low stone wall sharing both gifts, Mallika understood the riddle at last: when the friend you cherish treasures you right back, that shared love is the sweetest fruit of all, with no bitter core inside.",
+        "kural_narration": {
+          "tamil_line1": "தாம்வீழ்வார் தம்வீழப் பெற்றவர் பெற்றாரே",
+          "tamil_line2": "காமத்துக் காழில் கனி.",
+          "pronunciation_syllables": "Thaam-veezh-vaar Tham-vee-zhap Pet-ra-var Pet-raa-re | Kaa-math-thuk Kaa-zhil Ka-ni",
+          "iso_15919": "tāmvīḻvār tamvīḻap peṟṟavar peṟṟārē / kāmattuk kāḻil kaṉi.",
+          "recitation_cadence_note": "Warm, lyrical folk-tale cadence (~88 BPM). Let the echoing pair 'Thaamveezhvaar · thamveezhap' glide smoothly into the affirming double beat 'petravar · petraare', pause gently at the line break, and savor the soft, velvety phrase 'kaamaththuk kaazhil kani' like tasting ripe fruit."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar compares mutual love to a magical 'kaazhil kani'—a ripe, luscious fruit with no hard stone or bitter seed inside! When the people you care about most love and care for you just as deeply in return, you have found life's sweetest treasure.",
+        "memorable_closing_line": "Mutual love is the rarest orchard fruit, sweet from the first bite to the very center."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D South Indian folk-storybook animation with sun-dappled mango groves, terracotta accents, and glowing dusk amber light.",
+          "color_palette": [
+            "#F4A261 (Ripe Mango Gold)",
+            "#E76F51 (Terracotta Kiln Clay)",
+            "#2A9D8F (Orchard Leaf Teal)",
+            "#FFF3D6 (Honeycomb Cream)",
+            "#4A2C2A (Warm Bark Umber)"
+          ],
+          "character_design": "Mallika (age 10): braided dark hair woven with a green ribbon, ochre cotton pavadai, curious dark eyes, carrying a woven palm basket. Kannan (age 10): smudged clay dust on his fingertips, indigo kurta, carrying a painted terracotta flute. Lush riverside mango and guava orchard with a mossy stone wall.",
+          "motion_graphics_and_icons": "Cutaway fruit icons popping out tiny cartoon pits ('Pit!', 'Seeds!', 'Stone!'), transitioning into a glowing golden seedless fruit halo above the two friends and an ornate Olai Chuvadi scroll framed by mango leaves."
+        },
+        "audio_direction": {
+          "bgm": "Starts with gentle acoustic guitar and clay-flute melody (96 BPM) in the sunlit orchard; adds playful woodblock percussions during the fruit-tasting hunt; shifts at 0:24 into serene Tamil veena and bamboo flute for the Kural; blooms into a warm, glowing sunset finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Breeze rustling orchard leaves + soft wooden chime"
+            },
+            {
+              "time": "0:05",
+              "cue": "Three playful crisp fruit bites + cartoon 'clink!' of hard pits"
+            },
+            {
+              "time": "0:12",
+              "cue": "Footsteps on river gravel + sweet two-note clay flute trill"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm golden shimmer as the honey jar and flute meet"
+            },
+            {
+              "time": "0:24",
+              "cue": "Silk scroll unfurl + soft temple bell harmonic"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle river ripples + warm acoustic chord resolve"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded serif-sans hybrid font in warm cream with deep umber outline and '#F4A261' ripe-mango gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a sun-drenched mango branch swaying over a quiet river; one glowing golden fruit shimmers softly as Mallika reaches up with a puzzled grin.",
+            "graphics_and_overlays": "Painterly banner: 'THE SEEDLESS FRUIT RIDDLE'",
+            "audio_and_sfx": "Rustling orchard leaves + soft bamboo flute note.",
+            "on_screen_caption_en": "Every mango hides a hard stone—except one legendary fruit."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Mallika samples a mango, a pink guava, and a purple plum in her basket, setting down each pit and seed in a neat little row on the orchard wall with a wry frown.",
+            "graphics_and_overlays": "Pop-up cutaway tags: 'Mango: Big Pit · Guava: Crunchy Seeds · Plum: Hard Stone'",
+            "audio_and_sfx": "Crisp fruit crunches + playful wooden percussion.",
+            "on_screen_caption_en": "Mallika tested mangoes, guavas, and plums—every one had a pit!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Golden sunset light spills across the stone wall as Kannan arrives from the riverbank, handing Mallika a peacock-painted clay flute while she offers him her jar of wildflower honey.",
+            "graphics_and_overlays": "Soft glowing heart-shaped light tracing between the two handmade gifts.",
+            "audio_and_sfx": "Sweet clay flute trill + warm acoustic guitar strum.",
+            "on_screen_caption_en": "Then Kannan returned with a painted flute—and she shared her saved honey."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Sitting side by side on the wall, Mallika looks at the flute and smiles quietly as a luminous golden fruit icon without any core floats up toward the twilight sky.",
+            "graphics_and_overlays": "Label: 'Mutual Care = Sweet All the Way Through'",
+            "audio_and_sfx": "Warm veena swell leading into the scroll unfurl.",
+            "on_screen_caption_en": "Being loved back by the friend you cherish has no bitter core."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An ornate Olai Chuvadi unrolls across the amber orchard sky, framed by swaying mango leaves. Each Tamil seer illuminates in 4+3 rhythm with a glowing golden drop.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + syllable-synced highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear recitation.",
+            "on_screen_caption_en": "தாம்வீழ்வார் தம்வீழப் பெற்றவர் பெற்றாரே / காமத்துக் காழில் கனி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Warm vignettes float inside glowing fruit silhouettes: two friends sharing lunch, a parent and child hugging at a train station, and Mallika and Kannan playing notes on the clay flute.",
+            "graphics_and_overlays": "Clean icon flow: 'Care Given ⇄ Care Returned = Seedless Sweet Fruit'",
+            "audio_and_sfx": "Uplifting string harmony + gentle flute echoes.",
+            "on_screen_caption_en": "When those you love care for you just as deeply, it is life's sweetest gift."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Camera glides up from the smiling friends on the stone wall back into the sunlit mango boughs where the single golden fruit gleams, looping seamlessly into Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1191 · Chapter 120: The Solitary Anguish'",
+            "audio_and_sfx": "Warm acoustic guitar resolve + soft wind chime.",
+            "on_screen_caption_en": "Mutual love is sweet from the first bite to the very center. 🥭✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1191,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights Thiruvalluvar's classic Tamil phrase 'காழில் கனி' (விதையில்லாத இனிய பழம்) through a warm riverside mango orchard folk-riddle and handmade clay flute exchange suitable for Tamil children ages 5–12.",
+          "hook_0_to_3s": "ஆற்றங்கரைத் தோப்பில் பழுத்த ஒவ்வொரு மாம்பழத்திலும் கல் போன்ற கொட்டை இருக்கும்—ஒரே ஒரு பழத்தைத் தவிர.",
+          "story": "பத்து வயது மல்லிகா, 'விதையே இல்லாத இனிய பழம்' என்ற பாட்டியின் விடுகதையைத் தீர்க்கக் காலை முழுவதும் தோப்பில் தேடினாள். மாம்பழத்தில் பெரிய கொட்டை, கொய்யாவில் விதைகள், நாவல்பழத்திலும் கொட்டை! மாலை நேரத்தில், ஆற்றுக்கு அக்கரையில் மண்பாண்டம் செய்துவிட்டுத் திரும்பிய அவளது தோழன் கண்ணன், மயில் படம் வரைந்த சின்ன மண் புல்லாங்குழலை அவளிடம் நீட்டினான். மல்லிகாவும் ஒரு மாதமாக அவனுக்காகச் சேமித்த காட்டுத்தேன் ஜாடியைக் கொடுத்தாள். கல் சுவரில் அமர்ந்து இருவரும் பரிசுகளைப் பகிர்ந்தபோது விடுகதை புரிந்தது: நாம் நேசிப்பவர்களே நம்மையும் அதே ஆழமாக நேசிக்கும் அன்புதான், கசப்பும் கொட்டையும் இல்லாத இனிய கனி!",
+          "kural_recitation": {
+            "tamil_text": "தாம்வீழ்வார் தம்வீழப் பெற்றவர் பெற்றாரே\nகாமத்துக் காழில் கனி.",
+            "native_pronunciation_guide": "தாம்-வீழ்-வார் · தம்-வீ-ழப் · பெற்-ற-வர் · பெற்-றா-ரே | கா-மத்-துக் · கா-ழில் · கனி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் யாரை மனதார விரும்புகிறோமோ, அவர்களும் நம்மையும் அதே அன்புடன் திரும்ப நேசிக்கும் பேறு பெற்றவர்களே, காதல் அன்பின் 'காழில் கனி'—அதாவது விதையோ கசப்போ இல்லாத முழு இனிப்பான பழத்தைப் பெற்றவர்கள் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "இருபுறமும் பரிமாறும் தூய அன்பே, முழுக்க முழுக்க இனிக்கும் அரிய கனி.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "எல்லா மாம்பழத்திலும் கொட்டை இருக்கும்—ஒரே ஒரு பழத்தைத் தவிர."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மாம்பழம், கொய்யா, நாவல்—எல்லாவற்றிலும் விதை இருந்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கண்ணன் மண் புல்லாங்குழல் தர, மல்லிகா தேனைப் பகிர்ந்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நேசிக்கிறவர் திரும்ப நேசிப்பதே கொட்டையில்லா இனிய பழம்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தாம்வீழ்வார் தம்வீழப் பெற்றவர் பெற்றாரே / காமத்துக் காழில் கனி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நாம் விரும்புபவர் நம்மையும் நேசிப்பதே வாழ்வின் இனிய பேறு."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "இருபுற அன்பே முழுக்க இனிக்கும் அரிய கனி! 🥭✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1191,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's vivid metaphor 'kaazhil kani' (a stoneless, all-sweet fruit of mutual love) into a gentle riverside orchard riddle about loyal friendship, keeping the classical meaning crystal clear and age-appropriate for ages 5–12.",
+          "hook_0_to_3s": "In the old riverside orchard, every sweet mango hides a hard stone—except one.",
+          "story": "Ten-year-old Mallika spent all morning testing an elder's riddle about a legendary 'seedless fruit of pure sweetness.' She bit into a golden mango—hard pit! A pink guava—crunchy seeds! Even the plumpest plum hid a stone inside. At sunset, her childhood friend Kannan returned from his family's pottery kiln across the river, holding a tiny clay flute he had painted with her favorite peacocks. Mallika handed him the jar of wildflower honey she had saved all month. Sitting on the low stone wall sharing both gifts, Mallika understood the riddle at last: when the friend you cherish treasures you right back, that shared love is the sweetest fruit of all, with no bitter core inside.",
+          "kural_recitation": {
+            "tamil_text": "தாம்வீழ்வார் தம்வீழப் பெற்றவர் பெற்றாரே\nகாமத்துக் காழில் கனி.",
+            "native_pronunciation_guide": "THAAM-veezh-vaar THAM-vee-zhap PET-ra-var PET-raa-re / KAA-math-thuk KAA-zhil KUH-ni"
+          },
+          "meaning": "Thiruvalluvar compares mutual love to a magical 'kaazhil kani'—a ripe, luscious fruit with no hard stone or bitter seed inside! When the people you care about most love and care for you just as deeply in return, you have found life's sweetest treasure.",
+          "closing_line": "Mutual love is the rarest orchard fruit, sweet from the first bite to the very center.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Every mango hides a hard stone—except one legendary fruit."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Mallika tested mangoes, guavas, and plums—every one had a pit!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then Kannan returned with a painted flute—and she shared her saved honey."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Being loved back by the friend you cherish has no bitter core."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தாம்வீழ்வார் தம்வீழப் பெற்றவர் பெற்றாரே / காமத்துக் காழில் கனி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "When those you love care for you just as deeply, it is life's sweetest gift."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Mutual love is sweet from the first bite to the very center. 🥭✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1192,
+      "chapter_number": 120,
+      "chapter_name_tamil": "தனிப்படர்மிகுதி",
+      "chapter_name_english": "The Solitary Anguish",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Stork, the Heron, and the Timely Rain",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Timely tenderness and care from the one you love refreshes and sustains your heart, just as seasonal rain revives the living earth.",
+      "master_script": {
+        "hook_0_to_3s": "Crackling dry mud beneath her feet, a little painted stork stared at the empty sky.",
+        "story": "All through the parched summer, young painted stork Neel waited by the shrinking marsh while her closest flock-mate, a swift gray heron, flew beyond the hills to scout safe ponds. The reeds turned brittle, and Neel tucked her beak under her wing, wondering if her friend had forgotten the way back. One twilight, cool monsoon clouds finally rolled across the ridge—and gliding right ahead of the first silver raindrops came the gray heron, brushing Neel's feathers gently and dropping a fresh lotus bud at her feet. As rain woke every blade of grass in the marsh, Neel lifted her wings: gentle care from a cherished friend brings life back to the heart just as rain revives the earth.",
+        "kural_narration": {
+          "tamil_line1": "வாழ்வார்க்கு வானம் பயந்தற்றால் வீழ்வார்க்கு",
+          "tamil_line2": "வீழ்வார் அளிக்கும் அளி.",
+          "pronunciation_syllables": "Vaazh-vaark-ku Vaa-nam Pa-yan-dhat-raal Veezh-vaark-ku | Veezh-vaar A-lik-kum A-li",
+          "iso_15919": "vāḻvārkku vāṉam payantaṟṟāl vīḻvārkku / vīḻvār aḷikkum aḷi.",
+          "recitation_cadence_note": "Soothing, rhythmic monsoon cadence (~86 BPM). Let 'Vaazhvaarkku · vaanam · payandhatraal' rise gently like gathering rainclouds, pause softly after 'veezhvaarkku', and deliver the tender alliteration 'veezhvaar alikkum ali' with warm, comforting clarity."
+        },
+        "kid_friendly_meaning": "Just as timely rain from the sky keeps every plant, bird, and creature alive, the tender kindness shown by someone who truly loves you refreshes your whole spirit! Thiruvalluvar teaches that loving care is the rain our hearts depend on.",
+        "memorable_closing_line": "Kindness from the one you cherish falls on the heart like monsoon rain on thirsty earth."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Poetic 2.5D watercolor-and-gouache nature fable animation transitioning from dry dusty ochre marshlands into luminous monsoon-blue skies and emerald reeds.",
+          "color_palette": [
+            "#3A86FF (Monsoon Sky Cobalt)",
+            "#8ECAE6 (Silver Raindrop Mist)",
+            "#D4A373 (Parched Marsh Ochre)",
+            "#2D6A4F (Revived Reed Emerald)",
+            "#FFB5A7 (Painted Stork Rose)"
+          ],
+          "character_design": "Neel the painted stork: slender white-and-rose plumage, expressive amber eyes, gentle golden beak. Her friend the gray heron: sleek slate-blue wings, warm steady gaze, carrying a pale pink lotus bud. Wide South Indian wetland marsh framed by distant purple hills.",
+          "motion_graphics_and_icons": "Cracked dry earth ripples transforming into shimmering concentric water rings, floating lotus petals turning into soft light-particles, and an Olai Chuvadi scroll suspended amidst gentle silver rain streaks."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a sparse, longing bansuri flute over soft dry wind (84 BPM); swells at 0:12 with distant thunder rolls, harp arpeggios, and gentle rain patter; shifts at 0:24 into serene Tamil veena and flute; blossoms into a lush, hopeful orchestral swell at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft dry wind rustling brittle reeds + quiet mud crackle"
+            },
+            {
+              "time": "0:08",
+              "cue": "Distant gentle monsoon thunder rumble"
+            },
+            {
+              "time": "0:12",
+              "cue": "Graceful wingbeats descending + first silver raindrops splashing on water"
+            },
+            {
+              "time": "0:18",
+              "cue": "Soft feather-brush + shimmering water-bell chime as the lotus opens"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurling over steady soothing rainfall"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful twin bird calls + sparkling rain-cleared breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded storybook font in crisp white with deep slate-blue outline and '#8ECAE6' raindrop-silver karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Neel the painted stork stands on cracked ochre mud beside dry reeds, tilting her head upward toward a pale, cloudless summer sky.",
+            "graphics_and_overlays": "Subtle watercolor title: 'WAITING FOR THE RAIN'",
+            "audio_and_sfx": "Dry breeze in reeds + lone bansuri note.",
+            "on_screen_caption_en": "On cracked dry mud, a little stork watched the empty sky."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A quick flashback shows the gray heron flying over distant hills; back in the shrinking marsh, Neel droops quietly beside the last puddle as summer heat shimmers.",
+            "graphics_and_overlays": "Soft dotted flight path fading over purple hills.",
+            "audio_and_sfx": "Soft longing flute melody + faint cicada hum.",
+            "on_screen_caption_en": "Her flock-mate had flown beyond the hills, and the marsh grew silent."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Deep cobalt rainclouds sweep over the hills; just ahead of the first sparkling raindrops, the gray heron swoops down, brushing Neel's wing and placing a fresh lotus bud before her.",
+            "graphics_and_overlays": "Concentric silver rain ripples blooming into emerald greens across the marsh.",
+            "audio_and_sfx": "Wingbeats + soothing monsoon rain patter + harp glissando.",
+            "on_screen_caption_en": "With the first monsoon drops, her friend returned with gentle care!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Neel spreads her rose-tipped wings in the cool rain as thirsty reeds turn lush emerald around both birds, reflecting a glowing golden drop that rises into the scroll.",
+            "graphics_and_overlays": "Watercolor badge: 'Timely Kindness = Living Rain'",
+            "audio_and_sfx": "Warm flute and veena duet over soft rain.",
+            "on_screen_caption_en": "Loving tenderness revives the heart just as rain revives the marsh."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An Olai Chuvadi scroll unfurls gently beneath silver monsoon clouds. Each Tamil seer glows in 4+3 rhythm as a tiny crystal raindrop glides from word to word.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + bouncing raindrop highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear recitation.",
+            "on_screen_caption_en": "வாழ்வார்க்கு வானம் பயந்தற்றால் வீழ்வார்க்கு / வீழ்வார் அளிக்கும் அளி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split painterly frame: silver rain waking green fields on one side, and gentle moments of care—two birds preening, a parent tucking in a child, friends reuniting—glowing warmly on the other.",
+            "graphics_and_overlays": "Clean visual parallel: 'Rain ➔ Living Earth · Loving Care ➔ Living Heart'",
+            "audio_and_sfx": "Lush strings + crystalline water chimes.",
+            "on_screen_caption_en": "Just as timely rain sustains the world, tender love sustains the heart."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Neel and the gray heron glide together over the rain-filled marsh toward a soft rainbow on the horizon as the sky clears back toward the opening marsh view.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1192 · Chapter 120: The Solitary Anguish'",
+            "audio_and_sfx": "Bright hopeful chord + gentle bird call.",
+            "on_screen_caption_en": "Kindness from the one you cherish falls like monsoon rain on thirsty earth. 🌧️🪷"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1192,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a tender Tamil wetland nature fable (நாரையும் கொக்கும், பருவமழை, தாமரை மொட்டு) to bring alive Thiruvalluvar's simile comparing timely affection ('அளி') to life-giving rain ('வானம் பயந்தற்றால்') for ages 5–12.",
+          "hook_0_to_3s": "காய்ந்து வெடித்த சேற்றில் நின்றபடி, சின்ன நாரை ஒன்று வெற்று வானத்தைப் பார்த்துக் கொண்டிருந்தது.",
+          "story": "கோடை வெயிலில் ஏரி வற்றியபோது, இளம் நாரை நீலா தன் உயிர் தோழனான சாம்பல் கொக்கு மலைக்கு அப்பால் பாதுகாப்பான குளம் தேடிப் போனதை எண்ணி காத்திருந்தது. நாணல் புற்கள் காய்ந்தன; தன் தோழன் திரும்பி வருவானா என்ற ஏக்கத்தில் நீலா சிறகைத் தாழ்த்தி அமர்ந்தது. ஒரு மாலை, மலை உச்சியில் கருமேகங்கள் திரண்டு முதல் மழைத்துளி விழுந்த நொடியில், அந்தச் சாம்பல் கொக்கு இறங்கி வந்து நீலாவின் சிறகை மென்மையாக வருடி, ஒரு புதுத் தாமரை மொட்டை அதன் முன் வைத்தது! மழை நீரில் ஏரி முழுவதும் பசுமையாக மலர்ந்தது போலவே, நேசிப்பவர் காட்டும் அன்பு நீலாவின் மனதை உயிர்ப்பித்தது.",
+          "kural_recitation": {
+            "tamil_text": "வாழ்வார்க்கு வானம் பயந்தற்றால் வீழ்வார்க்கு\nவீழ்வார் அளிக்கும் அளி.",
+            "native_pronunciation_guide": "வாழ்-வார்க்-கு · வா-னம் · பயந்-தற்-றால் · வீழ்-வார்க்-கு | வீழ்-வா · ரளிக்-கு · மளி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மழையை நம்பி உயிர்வாழும் உலகத்து உயிர்களுக்கு வானம் உரிய நேரத்தில் மழை பொழிந்து காப்பது போல, தம்மை நேசிப்பவர்களுக்கு அவர்கள் விரும்பும் அன்புக்குரியவர் காட்டும் அருளும் அன்பும் உயிர் கொடுக்கும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "நேசிப்பவர் பொழியும் கனிவான அன்பு, காய்ந்த மண்ணில் பெய்யும் பருவமழை போன்றது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "காய்ந்த ஏரியில் சின்ன நாரை வெற்று வானத்தைப் பார்த்தது."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தோழன் மலைக்கு அப்பால் சென்றதால் ஏரி அமைதியானது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "முதல் மழைத்துளியுடன் தோழன் அன்போடு திரும்பி வந்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மழை பூமியைக் காப்பது போல அன்பு மனதை உயிர்ப்பிக்கும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வாழ்வார்க்கு வானம் பயந்தற்றால் வீழ்வார்க்கு / வீழ்வார் அளிக்கும் அளி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உரிய நேரத்தில் பெய்யும் மழை போன்றதே அன்புக்குரியவரின் அருள்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நேசிப்பவர் தரும் அன்பு காய்ந்த மண்ணில் பெய்யும் பருவமழை! 🌧️🪷"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1192,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Presents Thiruvalluvar's classic simile comparing a beloved's timely tenderness to seasonal monsoon rain through an evocative wetland bird fable suitable for children ages 5–12.",
+          "hook_0_to_3s": "Crackling dry mud beneath her feet, a little painted stork stared at the empty sky.",
+          "story": "All through the parched summer, young painted stork Neel waited by the shrinking marsh while her closest flock-mate, a swift gray heron, flew beyond the hills to scout safe ponds. The reeds turned brittle, and Neel tucked her beak under her wing, wondering if her friend had forgotten the way back. One twilight, cool monsoon clouds finally rolled across the ridge—and gliding right ahead of the first silver raindrops came the gray heron, brushing Neel's feathers gently and dropping a fresh lotus bud at her feet. As rain woke every blade of grass in the marsh, Neel lifted her wings: gentle care from a cherished friend brings life back to the heart just as rain revives the earth.",
+          "kural_recitation": {
+            "tamil_text": "வாழ்வார்க்கு வானம் பயந்தற்றால் வீழ்வார்க்கு\nவீழ்வார் அளிக்கும் அளி.",
+            "native_pronunciation_guide": "VAAZH-vaark-ku VAA-nam puh-YAN-dhat-raal VEEZH-vaark-ku / VEEZH-vaar uh-LIK-kum uh-LI"
+          },
+          "meaning": "Just as timely rain from the sky keeps every plant, bird, and creature alive, the tender kindness shown by someone who truly loves you refreshes your whole spirit! Thiruvalluvar teaches that loving care is the rain our hearts depend on.",
+          "closing_line": "Kindness from the one you cherish falls on the heart like monsoon rain on thirsty earth.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "On cracked dry mud, a little stork watched the empty sky."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Her flock-mate had flown beyond the hills, and the marsh grew silent."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "With the first monsoon drops, her friend returned with gentle care!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Loving tenderness revives the heart just as rain revives the marsh."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வாழ்வார்க்கு வானம் பயந்தற்றால் வீழ்வார்க்கு / வீழ்வார் அளிக்கும் அளி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Just as timely rain sustains the world, tender love sustains the heart."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Kindness from the one you cherish falls like monsoon rain on thirsty earth. 🌧️🪷"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1193,
+      "chapter_number": 120,
+      "chapter_name_tamil": "தனிப்படர்மிகுதி",
+      "chapter_name_english": "The Solitary Anguish",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Blue Envelope and the Quiet Pride of Being Loved",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Only those who are truly loved in return by the ones they love can carry the quiet, joyful confidence that says, 'Life is good, and we will thrive.'",
+      "master_script": {
+        "hook_0_to_3s": "'You're grinning way too much for someone whose best friend moved three towns away!'",
+        "story": "Nine-year-old Aarav flicked a glass marble across the courtyard, teasing his older sister Kavya because her closest classmate, Meera, had moved away for the school term. 'Aren't you supposed to be moping?' Aarav asked. Instead of arguing, Kavya pulled a thick sky-blue envelope from her satchel—Meera's third postcard that week, tucked with pressed bougainvillea petals and a hand-drawn countdown to the holiday train! 'I miss her loads,' Kavya said with steady confidence, 'but knowing she thinks of me just as much as I think of her makes every morning feel bright.' Aarav rolled his luckiest marble over to his sister and nodded; when love is answered with love, you can hold your head high and say, 'Life is wonderful.'",
+        "kural_narration": {
+          "tamil_line1": "வீழுநர் வீழப் படுவார்க்கு அமையுமே",
+          "tamil_line2": "வாழுநம் என்னும் செருக்கு.",
+          "pronunciation_syllables": "Vee-zhu-nar Vee-zhap Pa-du-vaark-ku A-mai-yu-me | Vaa-zhu-nam En-num Se-ruk-ku",
+          "iso_15919": "vīḻunar vīḻap paṭuvārkku amaiyumē / vāḻunam eṉṉum cerukku.",
+          "recitation_cadence_note": "Confident, buoyant cadence (~90 BPM). Give the twin openings 'Veezhunar · veezhap' an affectionate bounce, glide into 'paduvaarkku amaiyume', pause crisply at the line break, and lift 'vaazhunam ennum serukku' with warm, dignified joy."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar observes that even when loved ones are apart for a while, the happy confidence that says 'We will live joyfully!' belongs to those who know their love is truly returned. Being cherished back gives the heart quiet strength and pride.",
+        "memorable_closing_line": "Knowing you are loved right back turns even a long wait into quiet joy."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp 2.5D modern Indian courtyard storybook animation with warm sunlit terracotta tiles, vibrant bougainvillea magenta, and crisp sky-blue stationery accents.",
+          "color_palette": [
+            "#3D5A80 (Postcard Sky Blue)",
+            "#D81159 (Bougainvillea Magenta)",
+            "#F7B801 (Courtyard Sunbeam Gold)",
+            "#F4F1DE (Letter Paper Cream)",
+            "#293241 (Slate Ink Navy)"
+          ],
+          "character_design": "Aarav (age 9): messy dark curls, striped mustard tee, shorts, flicking glossy green-and-blue glass marbles. Kavya (age 11): neat ponytail, lilac cotton kurta, canvas school satchel holding sky-blue airmail envelopes. Sunlit red-oxide courtyard bordered by potted bougainvillea.",
+          "motion_graphics_and_icons": "Floating postcard stamps, animated hand-drawn train countdown calendar, pressed magenta petals drifting across the frame, and a crisp golden Olai Chuvadi scroll edged with postal stamp motifs."
+        },
+        "audio_direction": {
+          "bgm": "Starts with upbeat plucked acoustic guitar and playful tabla-tap rhythm (106 BPM) for sibling banter; softens at 0:12 into a warm piano and flute melody as the postcard opens; shifts at 0:24 into classical Tamil veena and bamboo flute; finishes with a cheerful acoustic-string lift at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Glass marble clinking on tiled floor + playful vocal chuckle"
+            },
+            {
+              "time": "0:07",
+              "cue": "Canvas satchel buckle unclipping + crisp paper envelope rustle"
+            },
+            {
+              "time": "0:12",
+              "cue": "Soft postcard unfold + gentle chime as pressed petals flutter out"
+            },
+            {
+              "time": "0:19",
+              "cue": "Glass marble rolling gently across tile and stopping with a light tap"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + warm veena chord"
+            },
+            {
+              "time": "0:43",
+              "cue": "Distant cheerful train whistle + bright acoustic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Crisp rounded sans-serif font in warm white with deep slate-navy outline and '#F7B801' sunbeam-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Aarav crouches on the sunlit courtyard floor squinting up in mock disbelief as Kavya strolls past humming softly with a bright smile.",
+            "graphics_and_overlays": "Playful comic speech-tag: 'WAIT—WHY SO HAPPY?!'",
+            "audio_and_sfx": "Clinking glass marble + upbeat guitar pluck.",
+            "on_screen_caption_en": "'You're grinning way too much for someone whose best friend moved away!'"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Aarav tosses a marble in the air, gesturing toward a tiny map doodle showing Meera's new town three stops down the railway line, expecting Kavya to sigh.",
+            "graphics_and_overlays": "Hand-drawn railway dotted line: 'Town 1 ➔ Town 2 ➔ Town 3'",
+            "audio_and_sfx": "Playful tabla taps + marble toss swoosh.",
+            "on_screen_caption_en": "Aarav teased Kavya—her closest classmate had moved for the term."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavya pulls out a thick sky-blue envelope; out flutter pressed magenta bougainvillea petals and a colorful countdown calendar marked 'Holiday Train!'",
+            "graphics_and_overlays": "Animated postcard pop-up with tiny heart-stamped calendar days.",
+            "audio_and_sfx": "Crisp paper rustle + warm piano chime.",
+            "on_screen_caption_en": "Kavya showed Meera's third postcard that week—with a holiday countdown!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Aarav's teasing grin softens; he rolls his luckiest swirling marble over to Kavya's shoe as she tucks the letter safely back over her heart.",
+            "graphics_and_overlays": "Soft glowing banner: 'Loved Back = Quiet Confidence'",
+            "audio_and_sfx": "Gentle marble roll + bamboo flute bridge.",
+            "on_screen_caption_en": "Knowing a friend thinks of you just as much makes every day bright."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An Olai Chuvadi scroll unfurls above the sunlit courtyard bordered by floating magenta petals. Each Tamil seer highlights in 4+3 rhythm with a warm golden seal.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + bouncing golden seal highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear recitation.",
+            "on_screen_caption_en": "வீழுநர் வீழப் படுவார்க்கு அமையுமே / வாழுநம் என்னும் செருக்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-screen illustration: Kavya writing a reply at her desk while three towns away Meera draws a star on the exact same countdown date, both smiling with quiet certainty.",
+            "graphics_and_overlays": "Clean icon flow: 'Love Given ⇄ Love Returned ➔ Joyful Confidence'",
+            "audio_and_sfx": "Uplifting acoustic strings + soft writing scratch.",
+            "on_screen_caption_en": "Only those loved in return carry the joyful pride that life is good."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kavya and Aarav play a quick round of marbles on the courtyard tiles as the blue envelope gleams beside her satchel, panning back to Kavya's opening smile.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1193 · Chapter 120: The Solitary Anguish'",
+            "audio_and_sfx": "Cheerful acoustic chord + faint happy train whistle.",
+            "on_screen_caption_en": "Knowing you are loved right back turns a long wait into quiet joy. ✉️🌸"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1193,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures the joyful assurance of 'வாழுநம் என்னும் செருக்கு' (perumitham / confident hope during separation, as noted by Mu. Varadarajan and Parimelazhagar) through warm Tamil sibling banter and holiday postcards for ages 5–12.",
+          "hook_0_to_3s": "'நெருங்கிய தோழி மூன்று ஊர் தள்ளிப் போயிட்டா, நீ ஏன் இவ்ளோ சிரிச்சுக்கிட்டே இருக்க?'",
+          "story": "ஒன்பது வயது ஆரவ் முற்றத்தில் கோலி உருட்டியபடி, தன் அக்கா காவியாவைக் கிண்டல் செய்தான். காவியாவின் உயிர் தோழி மீரா பள்ளிப் பருவத்திற்காக வெளியூர் சென்றிருந்தாள். 'நீ சோகமா உட்கார்ந்திருப்பேன்னு நினைச்சேனே!' என்றான் ஆரவ். காவியா தன் பையிலிருந்து நீல நிறக் கடித உறை ஒன்றை எடுத்தாள்—அந்த வாரத்தில் மீரா அனுப்பிய மூன்றாவது அஞ்சல் அட்டை! உள்ளே காகிதப்பூ இதழ்களும், விடுமுறை ரயிலுக்கு எத்தனை நாள் என்று வரைந்த நாட்காட்டியும் இருந்தன. 'அவளைப் பிரிந்த ஏக்கம் இருக்கு; ஆனா நான் நினைக்கிற மாதிரியே அவளும் என்னை நினைக்கிறாள் என்ற நம்பிக்கை என்னை மகிழ்ச்சியா வைக்குது!' என்றாள் காவியா. ஆரவ் தன் அதிர்ஷ்ட கோலியை அக்காவிடம் உருட்டித் தலையசைத்தான்.",
+          "kural_recitation": {
+            "tamil_text": "வீழுநர் வீழப் படுவார்க்கு அமையுமே\nவாழுநம் என்னும் செருக்கு.",
+            "native_pronunciation_guide": "வீ-ழு-நர் · வீ-ழப் · படு-வார்க் · கமை-யு-மே | வா-ழு-ந · மென்-னும் · செருக்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் விரும்பும் அன்புக்குரியவரால் நாமும் திரும்ப விரும்பப்படுகிறோம் என்ற உறுதி உள்ளவர்களுக்குத்தான், பிரிவு இருந்தாலும் 'விரைவில் சேர்ந்து மகிழ்ச்சியோடு வாழ்வோம்!' என்ற இனிய பெருமிதமும் நம்பிக்கையும் பொருந்தும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "நேசிக்கப்படுவதை உணரும் நம்பிக்கை, காத்திருக்கும் நாட்களையும் இனிமையாக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'தோழி வெளியூர் போயிட்டா, நீ ஏன் சிரிச்சுக்கிட்டே இருக்க?'"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆரவ் தன் அக்கா காவியாவை விளையாட்டாகக் கிண்டல் செய்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மீரா அனுப்பிய மூன்றாவது அஞ்சல் அட்டையைக் காவியா காட்டினாள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அவளும் என்னை நினைக்கிறாள் என்ற நம்பிக்கையே என் மகிழ்ச்சி."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வீழுநர் வீழப் படுவார்க்கு அமையுமே / வாழுநம் என்னும் செருக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "திரும்ப நேசிக்கப்படுபவர்க்கே 'மகிழ்வோடு வாழ்வோம்' என்ற பெருமிதம்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நேசிக்கப்படும் நம்பிக்கை காத்திருப்பையும் இனிமையாக்கும்! ✉️🌸"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1193,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Interprets Thiruvalluvar's 'vaazhunam ennum serukku' (the joyful pride/confidence of living well even through temporary separation) through playful sibling banter and pen-pal postcards for ages 5–12.",
+          "hook_0_to_3s": "'You're grinning way too much for someone whose best friend moved three towns away!'",
+          "story": "Nine-year-old Aarav flicked a glass marble across the courtyard, teasing his older sister Kavya because her closest classmate, Meera, had moved away for the school term. 'Aren't you supposed to be moping?' Aarav asked. Instead of arguing, Kavya pulled a thick sky-blue envelope from her satchel—Meera's third postcard that week, tucked with pressed bougainvillea petals and a hand-drawn countdown to the holiday train! 'I miss her loads,' Kavya said with steady confidence, 'but knowing she thinks of me just as much as I think of her makes every morning feel bright.' Aarav rolled his luckiest marble over to his sister and nodded; when love is answered with love, you can hold your head high and say, 'Life is wonderful.'",
+          "kural_recitation": {
+            "tamil_text": "வீழுநர் வீழப் படுவார்க்கு அமையுமே\nவாழுநம் என்னும் செருக்கு.",
+            "native_pronunciation_guide": "VEE-zhu-nar VEE-zhap puh-DU-vaark-ku uh-MAI-yu-me / VAA-zhu-nam EN-num se-RUK-ku"
+          },
+          "meaning": "Thiruvalluvar observes that even when loved ones are apart for a while, the happy confidence that says 'We will live joyfully!' belongs to those who know their love is truly returned. Being cherished back gives the heart quiet strength and pride.",
+          "closing_line": "Knowing you are loved right back turns even a long wait into quiet joy.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'You're grinning way too much for someone whose best friend moved away!'"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Aarav teased Kavya—her closest classmate had moved for the term."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Kavya showed Meera's third postcard that week—with a holiday countdown!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Knowing a friend thinks of you just as much makes every day bright."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வீழுநர் வீழப் படுவார்க்கு அமையுமே / வாழுநம் என்னும் செருக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Only those loved in return carry the joyful pride that life is good."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Knowing you are loved right back turns a long wait into quiet joy. ✉️🌸"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1194,
+      "chapter_number": 120,
+      "chapter_name_tamil": "தனிப்படர்மிகுதி",
+      "chapter_name_english": "The Solitary Anguish",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "Five Shiny Trophies and One Empty Gate",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even when everyone else praises and admires you, your heart still feels incomplete if you do not receive warm affection from the one person you truly hold dear.",
+      "master_script": {
+        "hook_0_to_3s": "CLANG! Five ribboned trophies tumbled off the shelf right onto Kabir's head!",
+        "story": "Eight-year-old Kabir was the undisputed star of the street kite festival—every neighbor cheered his name, the sweet-shop uncle slipped him extra jalebis, and three cousins pinned paper medals on his shirt. Trying to balance his whole tower of prizes at once, Kabir tripped over a kite spool and sent trophies, ribbons, and jalebis flying in a comical heap! Everyone burst out laughing and clapped again, yet Kabir stayed quiet on the floor, glancing toward the front gate. His older brother Dev—the one person Kabir admired most—had stayed away at practice all week and hadn't even come to watch him fly. All the cheers on the block couldn't fill the quiet ache of missing the affection of the one person he loved most.",
+        "kural_narration": {
+          "tamil_line1": "வீழப் படுவார் கெழீஇயிலர் தாம்வீழ்வார்",
+          "tamil_line2": "வீழப் படாஅர் எனின்.",
+          "pronunciation_syllables": "Vee-zhap Pa-du-vaar Ke-zhee-i-yi-lar Thaam-veezh-vaar | Vee-zhap Pa-daa-ar E-nin",
+          "iso_15919": "vīḻap paṭuvār keḻīiyilar tāmvīḻvār / vīḻap paṭāar eṉiṉ.",
+          "recitation_cadence_note": "Thoughtful, reflective tempo (~86 BPM). Give the elongated poetic vowels in 'kezheeiyilar' and 'padaaar' (இன்னிசை அளபெடை) their gentle, lingering classical stretch, pausing cleanly before the quiet, poignant ending 'veezhap padaaar enin'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar reminds us that being admired and praised by the whole world still leaves a person feeling unlucky if the one person they truly love does not love them back. Applause from a crowd can never replace real closeness with someone you cherish.",
+        "memorable_closing_line": "A hundred cheers from the crowd cannot replace warm affection from the one person your heart treasures."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive 2.5D stylized cartoon animation with lively festival colors that gently soften into warm twilight blues during Kabir's quiet realization.",
+          "color_palette": [
+            "#FFBE0B (Trophy Ribbon Gold)",
+            "#FB5607 (Festival Kite Tangerine)",
+            "#8338EC (Twilight Terrace Violet)",
+            "#FF006E (Paper Medal Magenta)",
+            "#E0E1DD (Soft Courtyard Chalk)"
+          ],
+          "character_design": "Kabir (age 8): tousled dark hair, oversized festival sash covered in colorful paper badges, bright teal shirt, holding a wooden kite firki (spool). Lively Indian rooftop-and-courtyard lane strung with diamond kites and paper bunting, with an empty wrought-iron front gate in the background.",
+          "motion_graphics_and_icons": "Bouncing comic sound-effect lettering ('CLANG!'), wobbling trophy stack arrows, floating applause-star icons that gently fade beside a single warm glowing heart silhouette, and an Olai Chuvadi scroll framed by drifting kite tails."
+        },
+        "audio_direction": {
+          "bgm": "Starts with bouncy brass-and-dholak comedy pizzicato (114 BPM) for the trophy tumble; slows and strips back at 0:13 to a solo wistful acoustic guitar and soft flute; shifts at 0:24 into classical Tamil veena and bamboo flute; resolves warmly with gentle strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Metallic trophy clang + comical xylophone tumble"
+            },
+            {
+              "time": "0:05",
+              "cue": "Neighborhood crowd cheers + cheerful kazoo/whistle"
+            },
+            {
+              "time": "0:09",
+              "cue": "Foot tangling in kite string + slapstick wobble and soft crash"
+            },
+            {
+              "time": "0:15",
+              "cue": "Gentle evening breeze creaking the empty iron gate"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurling + resonant veena pluck"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft kite fluttering in twilight breeze + warm closing chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold friendly rounded font in crisp white with deep violet-navy outline and '#FFBE0B' trophy-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Kabir balances a sky-high stack of shiny trophies and kite ribbons on his veranda shelf—until one wobbles and CLANG! Five cups bounce hilariously off his tousled hair.",
+            "graphics_and_overlays": "Bold comic pop-up: 'CLANG!! 🏆'",
+            "audio_and_sfx": "Comical trophy clang + xylophone cascade.",
+            "on_screen_caption_en": "CLANG! Five ribboned trophies tumbled right onto Kabir's head!"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Fast, funny montage: neighbors cheer Kabir, the sweet-shop uncle hands him golden jalebis, cousins pin badges on his shirt—then he trips on a kite spool and lands in a comical heap of prizes!",
+            "graphics_and_overlays": "Playful counter popping up: 'Cheers: 100 · Badges: 5 · Jalebis: 3!'",
+            "audio_and_sfx": "Bouncy dholak beat + crowd cheers + funny slip-and-tumble sound.",
+            "on_screen_caption_en": "Everyone cheered the kite champion—until he tripped over his own prizes!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The noisy cheers soften to a warm glow in the background; Kabir sits among his scattered trophies, looking quietly past the bunting toward the empty front gate where his older brother Dev never arrived.",
+            "graphics_and_overlays": "Soft spotlight dimming the trophies while framing the quiet empty gate.",
+            "audio_and_sfx": "Music fades to gentle acoustic guitar + soft creak of the iron gate.",
+            "on_screen_caption_en": "Yet Kabir kept watching the empty gate—his big brother hadn't come."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kabir sets the shinest trophy gently beside his kite spool; the floating crowd-applause stars fade as a single warm light pulses softly upward to unroll the golden scroll.",
+            "graphics_and_overlays": "Label: 'Crowd Praise ≠ Cherished Affection'",
+            "audio_and_sfx": "Wistful bamboo flute rising into the scroll transition.",
+            "on_screen_caption_en": "All the neighborhood cheers felt hollow without the one person he admired most."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An Olai Chuvadi scroll unfurls against a violet-amber dusk sky dotted with distant kites. Each Tamil seer glows in 4+3 rhythm with a luminous kite-shaped marker.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + bouncing kite-gold highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear recitation.",
+            "on_screen_caption_en": "வீழப் படுவார் கெழீஇயிலர் தாம்வீழ்வார் / வீழப் படாஅர் எனின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Clean visual balance scale: on one side a mountain of shiny medals and claps tips lightly upward, while on the other side a single warm hug between loved ones glows with deep golden weight.",
+            "graphics_and_overlays": "Clean icon visual: 'Many Admirers < One Loved Person's Care'",
+            "audio_and_sfx": "Warm, thoughtful string harmony + gentle bell chime.",
+            "on_screen_caption_en": "Even praise from everyone else feels empty if the one you love doesn't care back."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kabir neatly lines up his trophies back on the veranda shelf—leaving one spot open for a shared kite—looping smoothly back to the shelf of Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1194 · Chapter 120: The Solitary Anguish'",
+            "audio_and_sfx": "Warm acoustic guitar resolve + soft kite-string hum.",
+            "on_screen_caption_en": "A hundred cheers cannot replace warm affection from the one your heart treasures. 🪁💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1194,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Conveys Thiruvalluvar's teaching ('உலகத்தாரால் விரும்பப்பட்டாலும், தாம் விரும்பும் அன்புக்குரியவரால் விரும்பப்படாவிட்டால் நல்வினை உடையவர் அல்லர்') through a relatable comic kite-trophy tumble and sibling bond for Tamil children ages 5–12.",
+          "hook_0_to_3s": "டங்! அலமாரியிலிருந்து ஐந்து கோப்பைகளும் உருண்டு நேராகக் கபீரின் தலையில் விழுந்தன!",
+          "story": "எட்டு வயது கபீர் தெருப் பட்டத் திருவிழாவின் கதாநாயகன்—அக்கம்பக்கத்தினர் அனைவரும் கைதட்டினர், இனிப்புக் கடை மாமா ஜிலேபி கொடுத்தார், உறவுப் பிள்ளைகள் அவன் சட்டையில் பதக்கங்கள் குத்தினர். அத்தனை கோப்பைகளையும் ஒரே நேரத்தில் தூக்க முயன்ற கபீர், மாஞ்சா நூல் கட்டையில் தடுக்கி, கோப்பைகளும் இனிப்புகளும் சிதற வேடிக்கையாகக் கீழே விழுந்தான்! எல்லாரும் சிரித்துக் கைதட்டினார்கள்; ஆனால் கபீர் மட்டும் அமைதியாக வாசல் கதவையே பார்த்துக் கொண்டிருந்தான். அவன் மிக அதிகமாக நேசிக்கும் அண்ணன் தேவ், வாரம் முழுவதும் விளையாட்டுப் பயிற்சியில் இருந்ததால் அவன் பட்டம் விடுவதைப் பார்க்கவே வரவில்லை. ஊரே பாராட்டினாலும், மனதார நேசிக்கும் ஒருவரின் அன்பு இல்லாமல் அத்தனை பரிசுகளும் வெறுமையாகத் தெரிந்தன.",
+          "kural_recitation": {
+            "tamil_text": "வீழப் படுவார் கெழீஇயிலர் தாம்வீழ்வார்\nவீழப் படாஅர் எனின்.",
+            "native_pronunciation_guide": "வீ-ழப் · படு-வார் · கெழீ-இ-யி-லர் · தாம்-வீழ்-வார் | வீ-ழப் · படா-அ · ரெனின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உலகத்தார் எல்லாராலும் விரும்பப்பட்டுப் பாராட்டப்படும் நிலையில் இருப்பவர்கூட, தாம் மனதார விரும்பும் அன்புக்குரியவரால் விரும்பப்படவில்லை என்றால், உண்மையான நற்பேறு இல்லாதவரே என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "ஊரார் தரும் நூறு பாராட்டுகளும், நாம் நேசிக்கும் ஒருவரின் அன்புக்கு ஈடாகாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டங்! ஐந்து கோப்பைகளும் உருண்டு கபீரின் தலையில் விழுந்தன!"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஊரே பாராட்டிய பட்ட வீரன், தன் பரிசுகளிலேயே தடுக்கி விழுந்தான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆனால் கபீரின் கண்கள் வராத அண்ணனுக்காக வாசலையே தேடின."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நேசிக்கும் ஒருவரின் அன்பு இல்லாமல் ஊர் பாராட்டு வெறுமையானது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வீழப் படுவார் கெழீஇயிலர் தாம்வீழ்வார் / வீழப் படாஅர் எனின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "எல்லாரும் விரும்பினாலும், நாம் நேசிப்பவரின் அன்பே உண்மையான பேறு."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "ஊரார் பாராட்டும் நாம் நேசிப்பவரின் அன்புக்கு ஈடாகாது! 🪁💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1194,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Thiruvalluvar's insight that esteem from the wider world ('veezhappaduvaar') feels incomplete without the affection of the one you hold dear, using a humorous neighborhood kite-festival trophy tumble and an older sibling's absence for ages 5–12.",
+          "hook_0_to_3s": "CLANG! Five ribboned trophies tumbled off the shelf right onto Kabir's head!",
+          "story": "Eight-year-old Kabir was the undisputed star of the street kite festival—every neighbor cheered his name, the sweet-shop uncle slipped him extra jalebis, and three cousins pinned paper medals on his shirt. Trying to balance his whole tower of prizes at once, Kabir tripped over a kite spool and sent trophies, ribbons, and jalebis flying in a comical heap! Everyone burst out laughing and clapped again, yet Kabir stayed quiet on the floor, glancing toward the front gate. His older brother Dev—the one person Kabir admired most—had stayed away at practice all week and hadn't even come to watch him fly. All the cheers on the block couldn't fill the quiet ache of missing the affection of the one person he loved most.",
+          "kural_recitation": {
+            "tamil_text": "வீழப் படுவார் கெழீஇயிலர் தாம்வீழ்வார்\nவீழப் படாஅர் எனின்.",
+            "native_pronunciation_guide": "VEE-zhap puh-DU-vaar ke-ZHEE-i-yi-lar THAAM-veezh-vaar / VEE-zhap puh-DAA-ar e-NIN"
+          },
+          "meaning": "Thiruvalluvar reminds us that being admired and praised by the whole world still leaves a person feeling unlucky if the one person they truly love does not love them back. Applause from a crowd can never replace real closeness with someone you cherish.",
+          "closing_line": "A hundred cheers from the crowd cannot replace warm affection from the one person your heart treasures.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CLANG! Five ribboned trophies tumbled right onto Kabir's head!"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Everyone cheered the kite champion—until he tripped over his own prizes!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Yet Kabir kept watching the empty gate—his big brother hadn't come."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "All the neighborhood cheers felt hollow without the one person he admired most."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வீழப் படுவார் கெழீஇயிலர் தாம்வீழ்வார் / வீழப் படாஅர் எனின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even praise from everyone else feels empty if the one you love doesn't care back."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "A hundred cheers cannot replace warm affection from the one your heart treasures. 🪁💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1195,
+      "chapter_number": 120,
+      "chapter_name_tamil": "தனிப்படர்மிகுதி",
+      "chapter_name_english": "The Solitary Anguish",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Half-Shared Umbrella at the Rainy Bus Stop",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When affection flows only in one direction, you cannot expect real joy or comfort from someone who does not care for you in return.",
+      "master_script": {
+        "hook_0_to_3s": "What good is saving the dry spot under your umbrella for someone who never looks your way?",
+        "story": "Every rainy afternoon at the village bus stop, ten-year-old Ananya tilted her yellow umbrella halfway so her classmate Rohan could stay dry, and kept a paper cone of warm roasted peanuts tucked in her pocket for him. Day after day, Rohan dashed straight onto the bus laughing with other friends, barely glancing back at her. Listening to rain drum softly on the tin shelter roof, Ananya quietly brought her umbrella back over her own shoulders and shared her roasted peanuts with a damp stray puppy wagging by the bench. She felt a calm, honest clarity: when someone doesn't hold care for you in return, hoping they will bring you comfort only leaves your own heart tired.",
+        "kural_narration": {
+          "tamil_line1": "நாம்காதல் கொண்டார் நமக்கெவன் செய்பவோ",
+          "tamil_line2": "தாம்காதல் கொள்ளாக் கடை.",
+          "pronunciation_syllables": "Naam-kaa-dhal Kon-daar Na-mak-ke-van Sey-pa-vo | Thaam-kaa-dhal Kol-laak Ka-dai",
+          "iso_15919": "nāmkātal koṇṭār namakkevaṉ ceypavō / tāmkātal koḷḷāk kaṭai.",
+          "recitation_cadence_note": "Gentle, contemplative cadence (~85 BPM). Balance the mirrored openings 'Naamkaadhal kondaar' and 'Thaamkaadhal kollaak kadai' with clear contrast, letting the rhetorical question 'namakkevan seypavo' hang softly before the quiet, grounded resolution."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks a gentle, honest question: if we care deeply about someone, what real kindness or happiness can they give us if they do not care for us the same way? Real friendship and love need both hearts to care.",
+        "memorable_closing_line": "True warmth only blooms when care travels both ways."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Quiet, atmospheric 2.5D slice-of-life watercolor animation with soft monsoon greys, warm tin-roof shelter puddles, and a single bright buttercup-yellow umbrella.",
+          "color_palette": [
+            "#FFD166 (Umbrella Buttercup Yellow)",
+            "#5C6B73 (Monsoon Tin-Roof Slate)",
+            "#9DB4C0 (Rainy Mist Blue)",
+            "#C89F7B (Roasted Peanut Paper Kraft)",
+            "#253237 (Deep Puddle Charcoal)"
+          ],
+          "character_design": "Ananya (age 10): neat braided hair, teal raincoat over a school uniform, holding a bright yellow umbrella and a small paper cone of roasted peanuts. A small scruffy brown-and-white puppy sheltering under the wooden bus-stop bench. Rain-streaked rural South Indian bus shelter with a red-and-cream village bus pulling past.",
+          "motion_graphics_and_icons": "Gentle one-way arrow ripples fading in a rain puddle, shifting into a warm two-way glowing circle when Ananya shares with the grateful puppy, and an Olai Chuvadi scroll softly lit like a lantern beneath the rainy eaves."
+        },
+        "audio_direction": {
+          "bgm": "Begins with soft rain-on-tin-roof ambience and delicate solo piano notes (82 BPM); adds a quiet acoustic guitar countermelody at 0:14 when Ananya shares with the puppy; shifts at 0:24 into serene Tamil veena and bamboo flute; concludes with a warm, peaceful chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady rain drumming on tin bus-stop roof + umbrella click opening"
+            },
+            {
+              "time": "0:07",
+              "cue": "Village bus brakes hissing + splashing footsteps boarding quickly"
+            },
+            {
+              "time": "0:14",
+              "cue": "Paper peanut cone crinkling + gentle puppy whimper and happy tail thump"
+            },
+            {
+              "time": "0:20",
+              "cue": "Soft raindrop plink into a calm puddle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurling + mellow veena resonance"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle rain easing + peaceful acoustic guitar harmonic"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft clean rounded font in crisp white with deep charcoal-slate outline and '#FFD166' umbrella-yellow karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Under a rainy bus shelter, Ananya holds her bright yellow umbrella tilted slightly to the empty side beside her, raindrops glistening along the yellow fabric.",
+            "graphics_and_overlays": "Quiet storybook title: 'ONE-WAY CARE'",
+            "audio_and_sfx": "Steady rain on tin roof + soft piano chord.",
+            "on_screen_caption_en": "What good is saving the dry spot for someone who never looks your way?"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A village bus splashes up; Ananya lifts the yellow umbrella and holds out a paper cone of roasted peanuts, but Rohan dashes straight aboard chatting with other kids without glancing back.",
+            "graphics_and_overlays": "Subtle fading dotted arrow from Ananya's outstretched hand toward the departing bus.",
+            "audio_and_sfx": "Bus brakes hissing + quick footsteps + muffled laughter.",
+            "on_screen_caption_en": "Every afternoon Ananya saved her umbrella and peanuts—yet Rohan never glanced back."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The bus pulls away into the mist. Ananya calmly centers the yellow umbrella over her own head, sits on the bench, and offers warm peanuts to a damp little puppy whose tail starts wagging happily.",
+            "graphics_and_overlays": "Warm golden ripple spreading from the puppy's happy wagging tail.",
+            "audio_and_sfx": "Paper cone crinkle + happy puppy tail thump + gentle guitar melody.",
+            "on_screen_caption_en": "She brought her umbrella back over herself and shared with a grateful puppy."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ananya pets the dry puppy calmly while rain sparkles off the eaves; a glowing golden drop rises from the shelter roof to unfurl the scroll.",
+            "graphics_and_overlays": "Clean label: 'Care Needs Two Hearts'",
+            "audio_and_sfx": "Warm bamboo flute leading smoothly into the scroll transition.",
+            "on_screen_caption_en": "Hoping for warmth from one-sided care only leaves the heart tired."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An Olai Chuvadi scroll unfurls gently beneath the rain-streaked shelter eaves like a warm lantern. Each Tamil seer glows in 4+3 rhythm with a soft yellow raindrop marker.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + bouncing golden highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear recitation.",
+            "on_screen_caption_en": "நாம்காதல் கொண்டார் நமக்கெவன் செய்பவோ / தாம்காதல் கொள்ளாக் கடை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Simple visual contrast: a lone one-way arrow splashing weakly into rain fades away, replaced by two small umbrellas tilting toward each other to form one bright dry canopy.",
+            "graphics_and_overlays": "Clean icon flow: 'One-Way Care (Fades) · Two-Way Care (Blooms)'",
+            "audio_and_sfx": "Warm acoustic strings + gentle rain softening.",
+            "on_screen_caption_en": "What joy can someone give us if they do not care for us in return?"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ananya walks calmly down the glistening lane with the bright yellow umbrella centered above her and the puppy trotting happily beside her, looping smoothly back to the yellow umbrella of Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1195 · Chapter 120: The Solitary Anguish'",
+            "audio_and_sfx": "Peaceful guitar chord + soft raindrop chime.",
+            "on_screen_caption_en": "True warmth only blooms when care travels both ways. ☂️💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1195,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Reflects Thiruvalluvar's candid question ('நாம் அன்பு வைத்தவர் தாமும் நம்மிடம் அன்பு கொள்ளாவிடில் நமக்கு என்ன நன்மை செய்வார்?') through a gentle rainy village bus-stop moment (மஞ்சள் குடை, வறுத்த வேர்க்கடலை) for Tamil children ages 5–12.",
+          "hook_0_to_3s": "நம்மைத் திரும்பிக்கூடப் பார்க்காத ஒருவருக்காகக் குடையின் கீழ் இடம் ஒதுக்கி வைத்து என்ன பயன்?",
+          "story": "மழை பெய்யும் ஒவ்வொரு மாலையும் கிராமத்துப் பேருந்து நிறுத்தத்தில், பத்து வயது அனன்யா தன் மஞ்சள் குடையைப் பாதியாகச் சாய்த்துத் தன் வகுப்புத் தோழன் ரோஹனுக்காகக் காத்திருப்பாள்; பையில் சுடச்சுட வறுத்த வேர்க்கடலையும் எடுத்து வைத்திருப்பாள். ஆனால் தினமும் ரோஹன் மற்ற நண்பர்களோடு சிரித்தபடி நேராகப் பேருந்தில் ஏறிவிடுவான், அனன்யாவைத் திரும்பிக்கூடப் பார்க்க மாட்டான். தகரக் கூரையில் விழும் மழைச்சத்தத்தைக் கேட்டபடி, அனன்யா அமைதியாகக் குடையைத் தன் தலைக்கு நேராகப் பிடித்து, பெஞ்ச் அருகே நனைந்து நின்ற சின்ன நாய்க்குட்டிக்கு வேர்க்கடலையைப் பகிர்ந்தாள். நாம் வைக்கும் அன்பை எதிர்தரப்பும் திரும்பத் தராதபோது, அவர்களிடம் இனிமையை எதிர்பார்ப்பதில் பயனில்லை என்று அவள் அமைதியாகப் புரிந்துகொண்டாள்.",
+          "kural_recitation": {
+            "tamil_text": "நாம்காதல் கொண்டார் நமக்கெவன் செய்பவோ\nதாம்காதல் கொள்ளாக் கடை.",
+            "native_pronunciation_guide": "நாம்-கா-தல் · கொண்-டார் · நமக்-கெ-வன் · செய்-ப-வோ | தாம்-கா-தல் · கொள்-ளாக் · கடை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் ஆழமாக அன்பு வைத்துள்ள ஒருவர், தாமும் அதே அன்பை நம்மிடம் கொள்ளாமல் இருந்தால், அவரால் நமக்கு என்ன நன்மையோ மகிழ்ச்சியோ கிடைக்கப் போகிறது? உண்மையான அன்பு இருபுறமும் இருக்க வேண்டும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "இரு மனங்களிலும் பரிமாறும்போது மட்டுமே அன்பின் வெப்பம் மலரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "திரும்பிப் பார்க்காதவருக்காகக் குடை பிடித்து என்ன பயன்?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தினமும் அனன்யா காத்திருந்தும் ரோஹன் கவனிக்காமல் சென்றான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "குடையைத் தனக்காகப் பிடித்து, நாய்க்குட்டிக்குக் கடலை பகிர்ந்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஒருதலை அன்பில் இனிமையை எதிர்பார்ப்பது மனதைச் சோர்வாக்கும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாம்காதல் கொண்டார் நமக்கெவன் செய்பவோ / தாம்காதல் கொள்ளாக் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நாம் நேசிப்பவர் நம்மை நேசிக்காவிடில் நமக்கு என்ன இன்பம் தருவார்?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "இருபுறமும் பரிமாறும்போது மட்டுமே அன்பின் வெப்பம் மலரும்! ☂️💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1195,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's candid rhetorical question about unrequited care ('naamkaadhal kondaar namakkevan seypavo') through a quiet, dignified rainy bus-stop slice-of-life vignette appropriate for ages 5–12.",
+          "hook_0_to_3s": "What good is saving the dry spot under your umbrella for someone who never looks your way?",
+          "story": "Every rainy afternoon at the village bus stop, ten-year-old Ananya tilted her yellow umbrella halfway so her classmate Rohan could stay dry, and kept a paper cone of warm roasted peanuts tucked in her pocket for him. Day after day, Rohan dashed straight onto the bus laughing with other friends, barely glancing back at her. Listening to rain drum softly on the tin shelter roof, Ananya quietly brought her umbrella back over her own shoulders and shared her roasted peanuts with a damp stray puppy wagging by the bench. She felt a calm, honest clarity: when someone doesn't hold care for you in return, hoping they will bring you comfort only leaves your own heart tired.",
+          "kural_recitation": {
+            "tamil_text": "நாம்காதல் கொண்டார் நமக்கெவன் செய்பவோ\nதாம்காதல் கொள்ளாக் கடை.",
+            "native_pronunciation_guide": "NAAM-kaa-dhal KON-daar nuh-MAK-ke-van SEY-pa-vo / THAAM-kaa-dhal KOL-laak kuh-DAI"
+          },
+          "meaning": "Thiruvalluvar asks a gentle, honest question: if we care deeply about someone, what real kindness or happiness can they give us if they do not care for us the same way? Real friendship and love need both hearts to care.",
+          "closing_line": "True warmth only blooms when care travels both ways.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What good is saving the dry spot for someone who never looks your way?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Every afternoon Ananya saved her umbrella and peanuts—yet Rohan never glanced back."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "She brought her umbrella back over herself and shared with a grateful puppy."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Hoping for warmth from one-sided care only leaves the heart tired."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாம்காதல் கொண்டார் நமக்கெவன் செய்பவோ / தாம்காதல் கொள்ளாக் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "What joy can someone give us if they do not care for us in return?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "True warmth only blooms when care travels both ways. ☂️💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1196,
+      "chapter_number": 120,
+      "chapter_name_tamil": "தனிப்படர்மிகுதி",
+      "chapter_name_english": "The Solitary Anguish",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Wobbling Mango Pole That Taught a Lesson About Love!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Like a shoulder carrying pole that hurts when loaded on only one end, love and friendship feel heavy when one-sided, and light and joyful when shared equally by both hearts.",
+      "master_script": {
+        "hook_0_to_3s": "\"Tilt left! No—MY left! Everything's sliding!\"",
+        "story": "Karthik and his younger cousin Vikram volunteered to carry a festive bamboo carrying pole from the mango grove to the courtyard. Playing a prank, Karthik stacked all six heavy mangoes on Vikram's side and balanced just one tiny lemon on his own. Creak! Snap! The lopsided pole dipped hard, sent Vikram hopping on one foot, and launched a ripe mango straight into a water bucket, splashing both cousins from hair to sandals. Laughing through the spray, they split three mangoes onto each end—and the balanced pole glided across their shoulders as light as a feather.",
+        "kural_narration": {
+          "tamil_line1": "ஒருதலையான் இன்னாது காமம்காப் போல",
+          "tamil_line2": "இருதலை யானும் இனிது.",
+          "pronunciation_syllables": "O-ru-dha-lai-yaan In-naa-dhu Kaa-mam-kaap Po-la | I-ru-dha-lai Yaa-num I-ni-dhu",
+          "iso_15919": "orutalaiyāṉ iṉṉātu kāmamkāp pōla / irutalai yāṉum iṉitu.",
+          "recitation_cadence_note": "Balanced, rhythmic tempo (~88 BPM). Give a slightly heavier, deliberate weight to 'ஒருதலையான் இன்னாது' ('orudhalaiyaan innaadhu'), pause briefly after 'போல' ('pola'), and brighten into a smooth, harmonious lift on 'இருதலை யானும் இனிது' ('irudhalai yaanum inidhu')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar compares deep affection to a traditional shoulder carrying pole, called a kaavadi. If all the weight sits on only one end, it pulls and hurts; when both sides share the weight evenly, it feels steady and sweet. Love and friendship bring true joy only when both people care equally.",
+        "memorable_closing_line": "True affection works like a carrying pole: balanced on both sides, it turns weight into joy."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lively 2.5D storybook animation with warm sunlit orchard hues, expressive slapstick physics, and crisp hand-painted textures of woven baskets, bamboo poles, and splashing water droplets.",
+          "color_palette": [
+            "#F4A261 (Ripe Orchard Mango)",
+            "#2A9D8F (Bamboo Leaf Teal)",
+            "#E76F51 (Terracotta Courtyard Clay)",
+            "#E9C46A (Sunlit Carrying-Pole Gold)",
+            "#264653 (Deep Grove Indigo)"
+          ],
+          "character_design": "Karthik (age 10): lanky, mischievous grin, rolled-up mustard kurta sleeves and shorts. Vikram (age 8): tousled curly hair, bright teal tee, determined eyebrows. Sun-dappled Tamil mango grove with a brass water bucket and hand-woven bamboo kaavadi baskets.",
+          "motion_graphics_and_icons": "Bouncing balance-scale arc above the bamboo pole tipping red on one side and glowing teal-gold when centered, comic motion-lines on flying mangoes, and a golden Olai Chuvadi scroll framed by twin balanced baskets."
+        },
+        "audio_direction": {
+          "bgm": "Playful percussion with bouncy acoustic guitar and xylophone (110 BPM) during the wobbling mishap; softens into warm Tamil veena and mridangam pulse at 0:24 for the Kural; resolves into a cheerful, harmonious flute-and-string cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Creaking bamboo pole + comic slide-whistle wobble"
+            },
+            {
+              "time": "0:07",
+              "cue": "Heavy thud of mangoes piling into one basket + tiny plink of a single lemon"
+            },
+            {
+              "time": "0:12",
+              "cue": "Boingy hop + big splash of mango hitting water bucket + cousins laughing"
+            },
+            {
+              "time": "0:19",
+              "cue": "Crisp balance-chime as three mangoes settle evenly on each side"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple-bell resonance + golden palm-leaf scroll unfurling"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bright wooden xylophone flourish + warm footsteps in unison"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep grove indigo outline, clean cream fill, and '#F4A261' mango-gold active karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a curved bamboo carrying pole tilting wildly at a 45-degree angle as mangoes wobble toward the edge and two cousins scramble to steady it.",
+            "graphics_and_overlays": "Tilting comic arrow gauge: 'WAY TOO HEAVY ON ONE SIDE!'",
+            "audio_and_sfx": "Creaking bamboo + energetic xylophone run + playful yell.",
+            "on_screen_caption_en": "\"Tilt left! No—MY left! Everything's sliding!\" 🥭"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "In the sunlit mango grove, Karthik cheekily drops six big mangoes into Vikram's woven basket while tossing one tiny green lemon into his own end of the pole.",
+            "graphics_and_overlays": "Split counter pop-up: '6 Mangoes vs. 1 Tiny Lemon'",
+            "audio_and_sfx": "Mischievous plucked strings + six heavy thuds + one tiny plink.",
+            "on_screen_caption_en": "Karthik piled six mangoes on Vikram's side and one lemon on his!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The pole dips hard, Vikram hops wildly on one foot, and a flying mango plops into a brass water bucket, drenching both cousins in sparkling spray as they burst out laughing.",
+            "graphics_and_overlays": "Comic splash burst: 'SPLASH! One-sided weight = total tumble!'",
+            "audio_and_sfx": "Big water splash + cartoon wobble + joyful sibling laughter.",
+            "on_screen_caption_en": "SPLASH! The lopsided load soaked them both from head to toe!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Still dripping, the cousins place three mangoes on each side of the pole. Instantly the bamboo levels out and glows warm gold as they walk forward effortlessly in step.",
+            "graphics_and_overlays": "Balanced scale icon lighting up: '3 + 3 = Effortless & Joyful!'",
+            "audio_and_sfx": "Harmonic chime + smooth acoustic rhythm transitioning to flute.",
+            "on_screen_caption_en": "Three mangoes on each side made the load glide like a feather!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls above a serene silhouette of a balanced carrying pole. Each Tamil seer illuminates cleanly in 4+3 meter.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden balance-pearl + phonetic guide.",
+            "audio_and_sfx": "Warm Tamil veena and gentle mridangam backing clear Kural recitation.",
+            "on_screen_caption_en": "ஒருதலையான் இன்னாது காமம்காப் போல / இருதலை யானும் இனிது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated split-screen: on the left, one kid tugs a heavy rope alone looking tired; on the right, two friends carry a glowing heart-shaped basket together on a level pole, smiling easily.",
+            "graphics_and_overlays": "Clean visual equation: 'One-Sided = Heavy Pain · Both Sides = Sweet Joy'",
+            "audio_and_sfx": "Warm rising strings + gentle bamboo flute harmony.",
+            "on_screen_caption_en": "Affection hurts when one-sided, and feels sweet when shared by both!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Karthik and Vikram stride happily into the sunlit courtyard carrying the perfectly level mango pole, then grin back toward the orchard to loop cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1196 · Chapter 120: The Solitary Anguish'",
+            "audio_and_sfx": "Bright xylophone-and-flute finish + cheerful chime.",
+            "on_screen_caption_en": "Balanced on both sides, a carrying pole turns weight into joy! ⚖️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1196,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights the traditional Tamil காவடி (kaavadi / carrying pole) metaphor through a playful orchard scene with mangoes and a brass water bucket, making இருதலையானும் இனிது intuitive for young Tamil listeners.",
+          "hook_0_to_3s": "\"இடது பக்கம் சாயுது! ஐயோ, எல்லாம் உருண்டு விழுது!\"",
+          "story": "கார்த்திக்கும் அவன் தம்பி விக்ரமும் மாந்தோப்பிலிருந்து முற்றத்துக்குக் காவடிக் கோலில் பழம் எடுத்து வரக் கிளம்பினர். குறும்பாக கார்த்திக் ஆறு பெரிய மாம்பழங்களையும் விக்ரம் பக்கமே அடுக்கி, தன் பக்கம் ஒரே ஒரு எலுமிச்சையை வைத்தான். கிரீச்! பாரம் ஒரு பக்கம் இழுக்க, விக்ரம் ஒற்றைக் காலில் தத்தளிக்க, ஒரு மாம்பழம் பறந்து தண்ணீர் வாளியில் விழுந்து இருவரையும் நனைத்தது! சிரித்தபடியே இரு பக்கமும் மூன்று மூன்று மாம்பழங்களாகச் சமமாக வைத்ததும், காவடி இறகுபோல லேசாகத் தோளில் நடந்தது.",
+          "kural_recitation": {
+            "tamil_text": "ஒருதலையான் இன்னாது காமம்காப் போல\nஇருதலை யானும் இனிது.",
+            "native_pronunciation_guide": "ஒரு-தலை-யான் · இன்-னா-து · கா-மம்-காப் · போ-ல | இரு-தலை · யா-னும் · இனி-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "திருவள்ளுவர் அன்பைக் காவடியின் பாரத்தோடு ஒப்பிடுகிறார்! காவடியில் ஒரு பக்கம் மட்டும் எடை இருந்தால் தோளை அழுத்தித் துன்பம் தரும்; இரு பக்கமும் சமமாக இருந்தால்தான் சுமக்க இனிமையாக இருக்கும். அன்பும் நட்பும் இருவரிடமும் சமமாக மலர்ந்தால்தான் உண்மையான மகிழ்ச்சி கிடைக்கும்.",
+          "closing_line": "காவடி போல இரு பக்கமும் சமமாக இருக்கும் அன்பே பாரத்தை இனிமையாக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"இடது பக்கம் சாயுது! எல்லாம் உருண்டு விழுது!\" 🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஒரு பக்கம் ஆறு மாம்பழம், மறு பக்கம் ஒரு எலுமிச்சை!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பளார்! பாரம் சாய்ந்து தண்ணீர் வாளியில் பழம் விழுந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "இரு பக்கமும் சமமாக வைத்ததும் காவடி இறகுபோல லேசானது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒருதலையான் இன்னாது காமம்காப் போல / இருதலை யானும் இனிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஒருதலை அன்பு துன்பம்; இருவரிடமும் மலரும் அன்பே இனிமை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "இரு பக்கமும் சமமான அன்பே பாரத்தை இனிமையாக்கும்! ⚖️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1196,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's classic shoulder carrying-pole (kaa / kaavadi) simile into a slapstick mango-grove mishap between two cousins, making balanced mutual affection vivid for ages 5–12.",
+          "hook_0_to_3s": "\"Tilt left! No—MY left! Everything's sliding!\"",
+          "story": "Karthik and his younger cousin Vikram volunteered to carry a festive bamboo pole from the mango grove to the courtyard. Playing a prank, Karthik piled all six heavy mangoes on Vikram's side and balanced just one tiny lemon on his own. Creak! Snap! The lopsided pole dipped hard, sent Vikram hopping on one foot, and launched a mango straight into a water bucket, splashing both cousins head to toe. Laughing through the spray, they split three mangoes onto each end, and the balanced pole glided across their shoulders as light as a feather.",
+          "kural_recitation": {
+            "tamil_text": "ஒருதலையான் இன்னாது காமம்காப் போல\nஇருதலை யானும் இனிது.",
+            "native_pronunciation_guide": "O-ru-dha-lai-YAAN in-NAA-dhu kaa-mam-KAAP po-la / I-ru-dha-lai YAA-num i-NI-dhu"
+          },
+          "meaning": "Thiruvalluvar compares deep affection to a traditional shoulder carrying pole. If all the weight sits on only one end, it pulls and hurts; when both sides share the weight evenly, it feels steady and sweet. Love and friendship bring true joy only when both people care equally.",
+          "closing_line": "True affection works like a carrying pole: balanced on both sides, it turns weight into joy.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Tilt left! No—MY left! Everything's sliding!\" 🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Karthik piled six mangoes on Vikram's side and one lemon on his!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "SPLASH! The lopsided load soaked them both from head to toe!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Three mangoes on each side made the load glide like a feather!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒருதலையான் இன்னாது காமம்காப் போல / இருதலை யானும் இனிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Affection hurts when one-sided, and feels sweet when shared by both!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Balanced on both sides, a carrying pole turns weight into joy! ⚖️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1197,
+      "chapter_number": 120,
+      "chapter_name_tamil": "தனிப்படர்மிகுதி",
+      "chapter_name_english": "The Solitary Anguish",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Lonely Kingfisher and the Unfair Breeze",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "When the pull of longing touches only one heart while the other stays carefree, the lonely heart naturally wonders how love itself can ignore such quiet sorrow.",
+      "master_script": {
+        "hook_0_to_3s": "A lone blue kingfisher sat on the banyan branch, staring at the empty spot beside him.",
+        "story": "Neela and Kavi were twin river kingfishers who always dove into the Kaveri together at sunrise—until Kavi flew north with a traveling flock and forgot to call back. Every dawn, the mischievous South Wind drifted over the river, scattering flower petals that whispered memories only in Neela's ear while leaving Kavi carefree miles away. Neela's bright blue feathers lost their shimmer as he watched the empty water. Ruffling his wings at the breeze, he murmured that a spirit of love who tugs at only one bird must have closed its eyes to how deeply lonely waiting aches.",
+        "kural_narration": {
+          "tamil_line1": "பருவரலும் பைதலும் காணான்கொல் காமன்",
+          "tamil_line2": "ஒருவர்கண் நின்றொழுகு வான்.",
+          "pronunciation_syllables": "Pa-ru-va-ra-lum Pai-dha-lum Kaa-naan-kol Kaa-man | O-ru-var-kan Nin-dro-zhu-gu Vaan",
+          "iso_15919": "paruvaralum paitalum kāṇāṉkol kāmaṉ / oruvarkaṇ niṉṟoḻuku vāṉ.",
+          "recitation_cadence_note": "Tender, wistful tempo (~84 BPM). Let 'பருவரலும் பைதலும்' ('paruvaralum paidhalum') carry a gentle sigh, lift softly with questioning wonder on 'காணான்கொல் காமன்' ('kaanaankol kaaman'), and settle steadily on 'ஒருவர்கண் நின்றொழுகு வான்'."
+        },
+        "kid_friendly_meaning": "In classical Tamil poetry, Kaaman represents the powerful pull of love. Thiruvalluvar imagines a lonely heart asking: if Kaaman acts only inside one person instead of both, can he really not see the pale sadness and heavy ache he leaves behind?",
+        "memorable_closing_line": "When longing pulls at only one heart, even the brightest day feels quietly heavy."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Poetic watercolor-inspired 2.5D fable animation with misty river-dawn light, delicate floating flower petals, and expressive avian animation.",
+          "color_palette": [
+            "#1D6FA5 (Kingfisher Feather Blue)",
+            "#74C69D (Riverbank Banyan Green)",
+            "#F6BD60 (Soft Dawn Amber)",
+            "#F28482 (Drifting Blossom Coral)",
+            "#3D405B (Wistful Twilight Slate)"
+          ],
+          "character_design": "Neela: small, expressive cobalt-and-amber kingfisher with gently drooping crest feathers when sad. Kavi: twin kingfisher glimpsed far away soaring carefree over sunlit northern hills. Ancient Kaveri riverbank with overhanging banyan roots and drifting pink petals.",
+          "motion_graphics_and_icons": "Swirling wind-ribbons carrying tiny glowing blossom arrows that circle only one branch, subtle shimmer fade on Neela's feathers, and an Olai Chuvadi scroll floating over still river ripples."
+        },
+        "audio_direction": {
+          "bgm": "Gentle solo bamboo flute over soft rippling harp arpeggios (86 BPM) capturing morning river stillness; warms with classical veena and tanpura drone at 0:24 for the Kural; closes with a tender, reflective string sustain at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft morning river lapping + single quiet kingfisher chirp"
+            },
+            {
+              "time": "0:06",
+              "cue": "Distant fluttering wings fading into the sky"
+            },
+            {
+              "time": "0:12",
+              "cue": "Swirling breeze chime + rustling banyan leaves and drifting petals"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft feather-ruffle + gentle descending flute sigh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Silvery water-droplet chime + golden palm-leaf scroll unfurling"
+            },
+            {
+              "time": "0:43",
+              "cue": "Calm river breeze + warm distant sunrise chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded serif-storybook font with twilight slate outline, crisp white fill, and '#F6BD60' dawn-amber karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Neela, a small cobalt kingfisher, perches quietly on a mossy banyan branch over the misty river, glancing sideways at the empty spot beside him.",
+            "graphics_and_overlays": "Soft glowing dotted outline of a missing second bird on the branch.",
+            "audio_and_sfx": "Gentle river ripples + lone soft bird note.",
+            "on_screen_caption_en": "A lone kingfisher stared at the empty spot beside him. 🐦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Brief sunlit flashback of Neela and Kavi diving together in twin arcs, dissolving back to Kavi flying far away with a northern flock while Neela waits alone.",
+            "graphics_and_overlays": "Fading twin-ripple heart on the river surface.",
+            "audio_and_sfx": "Warm twin splash fading into quiet distant wingbeats.",
+            "on_screen_caption_en": "His twin friend Kavi flew north and forgot to call back."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A swirling South Wind ribbon carries glowing pink petals straight to Neela's branch, replaying memories in the air, while a small inset shows Kavi chirping carefree miles away.",
+            "graphics_and_overlays": "Swirling breeze label: 'Longing pulls at ONLY one heart'",
+            "audio_and_sfx": "Swirling wind chimes + wistful bamboo flute phrase.",
+            "on_screen_caption_en": "The morning breeze tugged memories only in Neela's ear."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Neela's bright feathers dim slightly in the morning light as he ruffles his wings toward the drifting breeze, wondering how the spirit of love could ignore his quiet ache.",
+            "graphics_and_overlays": "Soft floating petals forming a questioning curl toward the sky.",
+            "audio_and_sfx": "Gentle feather ruffle + tender veena pluck.",
+            "on_screen_caption_en": "Why does longing strike only one heart and ignore its ache?"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls gently above the calm Kaveri water as drifting flower petals highlight each Tamil seer in 4+3 cadence.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + drifting petal karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Serene veena and tanpura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "பருவரலும் பைதலும் காணான்கொல் காமன் / ஒருவர்கண் நின்றொழுகு வான்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Poetic storybook silhouette of classical flower-arrows drifting toward only one side of a glowing river, gently illustrating how one-sided longing brings pale sorrow.",
+            "graphics_and_overlays": "Clean visual cue: 'One-Sided Pull ➔ Unseen Sorrow & Quiet Ache'",
+            "audio_and_sfx": "Expressive flute and soft strings swelling empathetically.",
+            "on_screen_caption_en": "When love acts on only one person, it overlooks their quiet sorrow."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Warm dawn light touches the banyan leaves as Neela settles calmly on his branch overlooking the glistening river, framing cleanly back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1197 · Chapter 120: The Solitary Anguish'",
+            "audio_and_sfx": "Gentle river-harp cadence + soft morning chime.",
+            "on_screen_caption_en": "When longing pulls at one heart alone, even bright days feel heavy. 🌸"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1197,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses classic Tamil nature imagery—காவிரி ஆறு (Kaveri river), மீன்கொத்திப் பறவை (kingfisher), தென்றல் (south breeze)—to convey பருவரல் (sorrow) and பைதல் (wasting grief) gently for children.",
+          "hook_0_to_3s": "ஆலமரக் கிளையில் அமர்ந்த நீல மீன்கொத்தி, தன் பக்கத்துக் காலியான இடத்தையே பார்த்துக்கொண்டிருந்தது.",
+          "story": "நீலாவும் கவியும் தினமும் விடியற்காலை காவிரியில் ஒன்றாக மீன் பிடிக்கும் இரட்டை மீன்கொத்திகள். ஆனால் கவி ஒரு பறவைக் கூட்டத்தோடு வடக்கே பறந்து போன பிறகு திரும்பி அழைக்கவே இல்லை. தினமும் காலை வீசும் தென்றல், கவி கவலையின்றிப் பறக்கும்போது நீலாவின் காதில் மட்டும் பழைய நினைவுகளை மலர் இதழ்களோடு ஓதியது. தனிமையின் வருத்தத்தால் நீலாவின் சிறகுகளின் பளபளப்பே மங்கியது. ஒரு பக்கம் மட்டும் நின்று வாட்டும் அன்பின் தெய்வம் என் துயரத்தைக் காண மாட்டானோ என்று காற்றைப் பார்த்து முணுமுணுத்தது.",
+          "kural_recitation": {
+            "tamil_text": "பருவரலும் பைதலும் காணான்கொல் காமன்\nஒருவர்கண் நின்றொழுகு வான்.",
+            "native_pronunciation_guide": "பரு-வர-லும் · பை-த-லும் · கா-ணான்-கொல் · கா-மன் | ஒரு-வர்-கண் · நின்-றொழு-கு · வான் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இருவரிடமும் சமமாக இல்லாமல் ஒருவரிடத்தில் மட்டும் நின்று செயல்படும் காமன், அந்தத் தனிமையால் வரும் துன்பத்தையும் வாட்டத்தையும் பார்க்க மாட்டானோ என்று ஏங்கும் நெஞ்சம் திருவள்ளுவர் குறளில் கேட்கிறது.",
+          "closing_line": "ஏக்கம் ஒரு நெஞ்சை மட்டும் இழுக்கும்போது, விடியும் பகலும் மௌனமாகக் கனக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "நீல மீன்கொத்தி பக்கத்துக் காலியான இடத்தையே பார்த்தது. 🐦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நண்பன் கவி வடக்கே பறந்து போனான்; திரும்பி அழைக்கவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "காலைத் தென்றல் நீலாவின் காதில் மட்டும் நினைவுகளை ஓதியது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஒருவரிடம் மட்டும் வாட்டும் அன்பு அந்தத் துயரத்தைக் காணாதோ?"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பருவரலும் பைதலும் காணான்கொல் காமன் / ஒருவர்கண் நின்றொழுகு வான்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஒருவரிடம் மட்டும் நின்று வாட்டும் ஏக்கம் துயரத்தைக் காண்பதில்லையோ!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "ஏக்கம் ஒரு நெஞ்சை மட்டும் இழுத்தால் பகலும் மௌனமாகக் கனக்கும். 🌸"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1197,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts classical Tamil poetry's personification of Kaaman (the spirit of love's pull) into a gentle river-kingfisher fable, helping ages 5–12 empathize with one-sided longing.",
+          "hook_0_to_3s": "A lone blue kingfisher sat on the banyan branch, staring at the empty spot beside him.",
+          "story": "Neela and Kavi were twin river kingfishers who always dove into the Kaveri together at sunrise—until Kavi flew north with a traveling flock and forgot to call back. Every dawn, the mischievous South Wind drifted over the river, scattering flower petals that whispered memories only in Neela's ear while leaving Kavi carefree miles away. Neela's bright blue feathers lost their shimmer as he watched the empty water. Ruffling his wings at the breeze, he murmured that a spirit of love who tugs at only one bird must have closed its eyes to how deeply lonely waiting aches.",
+          "kural_recitation": {
+            "tamil_text": "பருவரலும் பைதலும் காணான்கொல் காமன்\nஒருவர்கண் நின்றொழுகு வான்.",
+            "native_pronunciation_guide": "Pa-ru-va-ra-LUM pai-dha-LUM kaa-naan-KOL kaa-man / O-ru-var-KAN nin-dro-zhu-gu VAAN"
+          },
+          "meaning": "In classical Tamil poetry, Kaaman represents the powerful pull of love. Thiruvalluvar imagines a lonely heart asking: if Kaaman acts only inside one person instead of both, can he really not see the pale sadness and heavy ache he leaves behind?",
+          "closing_line": "When longing pulls at only one heart, even the brightest day feels quietly heavy.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A lone kingfisher stared at the empty spot beside him. 🐦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "His twin friend Kavi flew north and forgot to call back."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The morning breeze tugged memories only in Neela's ear."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Why does longing strike only one heart and ignore its ache?"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பருவரலும் பைதலும் காணான்கொல் காமன் / ஒருவர்கண் நின்றொழுகு வான்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "When love acts on only one person, it overlooks their quiet sorrow."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "When longing pulls at one heart alone, even bright days feel heavy. 🌸"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1198,
+      "chapter_number": 120,
+      "chapter_name_tamil": "தனிப்படர்மிகுதி",
+      "chapter_name_english": "The Solitary Anguish",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "Waiting by the Red Postbox for One Kind Word",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "A single kind word from someone we love means the world; carrying on through long silence without even one warm message takes astonishing quiet toughness.",
+      "master_script": {
+        "hook_0_to_3s": "How strong do you have to be to wait every single day for one kind postcard that never arrives?",
+        "story": "Every afternoon at four, nine-year-old Ananya stood by the lane's red postbox, listening for the postman's bicycle bell. Her older brother Arjun had moved to a coastal boarding school months ago, and for weeks, not even one cheerful line arrived in the mail. Her classmates wondered how she still packed her schoolbag, watered Arjun's marigold pot, and walked home without complaining. Watching the empty brass mailbox slot close once more, Ananya realized that living on through silence without a single sweet word from someone you cherish takes an iron-strong heart.",
+        "kural_narration": {
+          "tamil_line1": "வீழ்வாரின் இன்சொல் பெறாஅது உலகத்து",
+          "tamil_line2": "வாழ்வாரின் வன்கணார் இல்.",
+          "pronunciation_syllables": "Veezh-vaa-rin In-sol Pe-raa-a-dhu U-la-kat-thu | Vaazh-vaa-rin Van-ka-naar Il",
+          "iso_15919": "vīḻvāriṉ iṉcol peṟāatu ulakattu / vāḻvāriṉ vaṉkaṇār il.",
+          "recitation_cadence_note": "Steady, poignant tempo (~86 BPM). Give gentle elongated music to 'பெறாஅது' ('peraaadhu' — classical alapedai), pause thoughtfully after 'உலகத்து' ('ulakaththu'), and land with firm, understated emotion on 'வாழ்வாரின் வன்கணார் இல்'."
+        },
+        "kid_friendly_meaning": "With bittersweet honesty, Thiruvalluvar says no one in the entire world has a tougher, more iron-hard heart than someone who manages to keep living day after day without receiving even a single kind word from the person they deeply love.",
+        "memorable_closing_line": "Never underestimate the quiet strength of a heart still waiting for one kind word."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, cinematic 2.5D slice-of-life animation with late-afternoon golden-hour shadows, hand-painted village courtyard textures, and tender everyday detail.",
+          "color_palette": [
+            "#C1121F (Postbox Crimson Red)",
+            "#F77F00 (Marigold Sunset Orange)",
+            "#EAE2B7 (Sun-Warmed Courtyard Cream)",
+            "#457B9D (Evening Lane Slate Blue)",
+            "#2B2D42 (Quiet Shadow Charcoal)"
+          ],
+          "character_design": "Ananya (age 9): neat single braid with a small ribbon, teal-and-cream cotton salwar, carrying a worn canvas satchel and a brass watering cup. A sunlit South Indian street corner with a classic red cylindrical postbox and potted marigolds on a stone veranda.",
+          "motion_graphics_and_icons": "Gentle ringing bicycle-bell ripples, a tiny glowing envelope silhouette that fades softly into warm light, and an Olai Chuvadi scroll resting beside a blooming marigold."
+        },
+        "audio_direction": {
+          "bgm": "Quiet acoustic piano and warm cello pizzicato (84 BPM) echoing afternoon stillness; transitions at 0:24 into classical Tamil veena and soft flute for the Kural; closes with a tender, steady string chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Distant postman bicycle bell + gentle afternoon breeze"
+            },
+            {
+              "time": "0:06",
+              "cue": "Soft metallic clink of an empty mailbox lid closing"
+            },
+            {
+              "time": "0:13",
+              "cue": "Gentle water pouring onto marigold soil + quiet footsteps"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm low cello note underscoring quiet resilience"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple chime + golden palm-leaf scroll unfurling"
+            },
+            {
+              "time": "0:43",
+              "cue": "Steady comforting piano arpeggio + distant evening sparrows"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded sans-serif font with shadow-charcoal outline, warm cream fill, and '#F77F00' marigold-orange active karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a weathered red village postbox bathed in four-o'clock sunlight as Ananya's hand pauses gently near the letter slot.",
+            "graphics_and_overlays": "Soft paper-plane doodle hovering over an empty postcard outline.",
+            "audio_and_sfx": "Gentle bicycle bell fading in the lane + quiet piano chord.",
+            "on_screen_caption_en": "How strong must you be to wait every day for one postcard? 📮"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "The postman rides past with a sympathetic nod and an empty hand. A brief memory frame shows Ananya's older brother Arjun waving goodbye on a coastal train months ago.",
+            "graphics_and_overlays": "Calendar pages flipping softly: 'Week 1... Week 2... Still no note'",
+            "audio_and_sfx": "Bicycle tires rolling away + soft rustle of turning calendar pages.",
+            "on_screen_caption_en": "For weeks, not a single note came from her brother away at school."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Back in the courtyard, Ananya calmly packs her schoolbooks and waters Arjun's bright orange marigold pot while two neighbors glance over in quiet admiration.",
+            "graphics_and_overlays": "Warm glowing heart-shield icon pulsing gently beside the marigold pot.",
+            "audio_and_sfx": "Gentle water pour + steady, calm acoustic guitar.",
+            "on_screen_caption_en": "Yet Ananya packed her bag, watered his flowers, and carried on."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ananya rests her chin on her palm by the doorway, watching the golden dust motes drift—realizing how extraordinarily tough a heart must be to endure complete silence.",
+            "graphics_and_overlays": "Soft calligraphy cue: 'Living without one kind word = Iron-Strong Heart'",
+            "audio_and_sfx": "Warm cello sustain bridging into classical veena.",
+            "on_screen_caption_en": "Living through silence without one sweet word takes iron strength."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls above the warm stone veranda beside blooming marigolds, illuminating each Tamil seer cleanly in 4+3 cadence.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + warm marigold-gold karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வீழ்வாரின் இன்சொல் பெறாஅது உலகத்து / வாழ்வாரின் வன்கணார் இல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle storybook illustration of a tiny glowing speech bubble ('One kind word') illuminating a dark evening courtyard, showing how precious a loving word is to someone who misses you.",
+            "graphics_and_overlays": "Clean visual takeaway: 'One Kind Word = Everything · Enduring Silence = Deep Grit'",
+            "audio_and_sfx": "Warm swelling strings + gentle evening chime.",
+            "on_screen_caption_en": "No one is tougher than someone who lives on without one kind word."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Evening light glows warmly across the courtyard as Ananya sets down the brass cup and glances back down the lane toward the red postbox, looping smoothly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1198 · Chapter 120: The Solitary Anguish'",
+            "audio_and_sfx": "Tender piano resolution + soft evening breeze.",
+            "on_screen_caption_en": "Never underestimate a heart still waiting for one kind word. 🌼"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1198,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds இன்சொல் (kind word) and வன்கணார் (astonishingly tough-hearted) in a relatable Tamil village-lane postbox vignette, helping children appreciate how deeply a single warm word matters.",
+          "hook_0_to_3s": "வரவே வராத ஒரே ஒரு அன்புக் கடிதத்துக்காக தினமும் காத்திருக்க எவ்வளவு மனவலிமை வேண்டும்?",
+          "story": "ஒன்பது வயது அனன்யா தினமும் மாலை நாலு மணிக்குத் தெருமுனை சிவப்புத் தபால் பெட்டி அருகே நின்று, தபால்காரரின் சைக்கிள் மணிக்காகக் காத்திருப்பாள். கடற்கரை விடுதிப் பள்ளியில் படிக்கும் அண்ணன் அர்ஜுனிடமிருந்து வாரக்கணக்கில் ஒரு சின்ன அன்பு வரி கூட வரவில்லை. ஆனாலும் பள்ளிப் பையை அடுக்கி, அண்ணனின் சாமந்திச் செடிக்குத் தண்ணீர் ஊற்றி அமைதியாகத் தன் நாளைத் தொடர்ந்தாள். அன்புக்குரியவரிடம் இருந்து ஓர் இன்சொல் கூட இல்லாமல் வாழ்வதற்கு எத்தனை கல்போன்ற மனஉறுதி வேண்டும் என்பது அவளுக்குப் புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "வீழ்வாரின் இன்சொல் பெறாஅது உலகத்து\nவாழ்வாரின் வன்கணார் இல்.",
+            "native_pronunciation_guide": "வீழ்-வா-ரின் · இன்-சொல் · பெறா-அ-து · உல-கத்-து | வாழ்-வா-ரின் · வன்-க-ணார் · இல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் உயிராக நேசிப்பவரிடமிருந்து ஒரே ஓர் இனிய சொல் கூடக் கிடைக்காத நிலையிலும், பிரிவுத் துன்பத்தைத் தாங்கி இவ்வுலகில் உயிர் வாழ்கின்றவரைப் போல மிக உறுதியான கல்நெஞ்சம் கொண்டவர் வேறு யாரும் இல்லை என்று திருவள்ளுவர் நெகிழ்வோடு கூறுகிறார்.",
+          "closing_line": "ஓர் இனிய சொல்லுக்காக அமைதியாகக் காத்திருக்கும் நெஞ்சின் வலிமையைக் குறைத்து மதிப்பிடாதே.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரு அன்புக் கடிதத்துக்காக தினமும் காத்திருக்க எவ்வளவு வலிமை வேண்டும்? 📮"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வாரக்கணக்கில் அண்ணனிடமிருந்து ஒரு சின்ன கடிதம் கூட வரவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆனாலும் அனன்யா செடிக்குத் தண்ணீர் ஊற்றித் தன் நாளைத் தொடர்ந்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஓர் இன்சொல் கூட இல்லாமல் வாழ கல்போன்ற மனஉறுதி வேண்டும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வீழ்வாரின் இன்சொல் பெறாஅது உலகத்து / வாழ்வாரின் வன்கணார் இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நேசிப்பவரின் இன்சொல் இன்றி வாழ்பவரை விட வன்கணார் உலகில் இல்லை."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "ஓர் இன்சொல்லுக்காகக் காத்திருக்கும் நெஞ்சின் வலிமை அளவற்றது. 🌼"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1198,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's poignant hyperbole about 'vankanaar' (hard-hearted / astonishingly tough people who endure without even one kind word) through a child patiently waiting for a letter from an absent older brother.",
+          "hook_0_to_3s": "How strong do you have to be to wait every single day for one kind postcard that never arrives?",
+          "story": "Every afternoon at four, nine-year-old Ananya stood by the lane's red postbox, listening for the postman's bicycle bell. Her older brother Arjun had moved to a coastal boarding school months ago, and for weeks, not even one cheerful line arrived in the mail. Her classmates wondered how she still packed her schoolbag, watered Arjun's marigold pot, and walked home without complaining. Watching the empty brass mailbox slot close once more, Ananya realized that living on through silence without a single sweet word from someone you cherish takes an iron-strong heart.",
+          "kural_recitation": {
+            "tamil_text": "வீழ்வாரின் இன்சொல் பெறாஅது உலகத்து\nவாழ்வாரின் வன்கணார் இல்.",
+            "native_pronunciation_guide": "Veezh-vaa-RIN in-SOL pe-RAA-a-dhu oo-la-kat-THU / Vaazh-vaa-RIN van-ka-NAAR il"
+          },
+          "meaning": "With bittersweet honesty, Thiruvalluvar says no one in the entire world has a tougher, more iron-hard heart than someone who manages to keep living day after day without receiving even a single kind word from the person they deeply love.",
+          "closing_line": "Never underestimate the quiet strength of a heart still waiting for one kind word.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How strong must you be to wait every day for one postcard? 📮"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "For weeks, not a single note came from her brother away at school."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Yet Ananya packed her bag, watered his flowers, and carried on."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Living through silence without one sweet word takes iron strength."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வீழ்வாரின் இன்சொல் பெறாஅது உலகத்து / வாழ்வாரின் வன்கணார் இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "No one is tougher than someone who lives on without one kind word."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Never underestimate a heart still waiting for one kind word. 🌼"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1199,
+      "chapter_number": 120,
+      "chapter_name_tamil": "தனிப்படர்மிகுதி",
+      "chapter_name_english": "The Solitary Anguish",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Ballad Singer's Song at the Weaver's Door",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even when someone we dearly love is distant or fails to show us kindness, hearing any good word or praise about them still sounds like sweet music to our ears.",
+      "master_script": {
+        "hook_0_to_3s": "A single brass bell chimed at the village crossroads, and the weaver's courtyard froze in silence.",
+        "story": "Long ago in a Chettinad weaving town, young apprentice Meena missed her master-weaver aunt, who had journeyed to a northern palace and grown far too busy to send even a letter home. One lantern-lit dusk, a traveling ballad singer paused outside the carved teak doorway, strumming a wooden lute and singing praise of a gifted silk weaver whose gold-bordered saris dazzled the royal court. Her aunt had sent no gift and made no visit—yet Meena leaned against the wooden pillar, soaking in every syllable, because even distant praise of someone you adore sounds like pure melody.",
+        "kural_narration": {
+          "tamil_line1": "நசைஇயார் நல்கார் எனினும் அவர்மாட்டு",
+          "tamil_line2": "இசையும் இனிய செவிக்கு.",
+          "pronunciation_syllables": "Na-sai-i-yaar Nal-kaar E-ni-num A-var-maat-tu | I-sai-yum I-ni-ya Se-vik-ku",
+          "iso_15919": "nacaiiyār nalkār eṉiṉum avarmāṭṭu / icaiyum iṉiya cevikku.",
+          "recitation_cadence_note": "Musical, lyrical tempo (~86 BPM). Give a soft, graceful glide to the classical alapedai in 'நசைஇயார்' ('nasaiiyaar'), pause gently after 'அவர்மாட்டு' ('avarmaattu'), and let 'இசையும் இனிய செவிக்கு' ('isaiyum iniya sevikku') ring sweetly like a lute chord."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar captures a gentle truth of the heart: even if the person we love deeply is far away or shows us no kindness right now, hearing even a single word of news or praise about them still feels sweet as music to our ears.",
+        "memorable_closing_line": "Even a distant whisper about someone you love rings like a sweet melody."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich, heritage-inspired 2.5D folktale animation with glowing brass oil lamps, hand-carved Chettinad teakwood pillars, and shimmering silk threads catching dusk light.",
+          "color_palette": [
+            "#9B2226 (Royal Silk Maroon)",
+            "#EE9B00 (Oil-Lamp Zari Gold)",
+            "#0A9396 (Peacock Loom Teal)",
+            "#E9D8A6 (Carved Teak Cream)",
+            "#1D1E2C (Lantern Dusk Indigo)"
+          ],
+          "character_design": "Meena (age 11): expressive dark eyes, maroon-and-gold handloom pavadai, nimble weaver's fingers holding a wooden shuttle. Traveling ballad singer: warm weathered face, woven shawl, holding a classic South Indian yazh/lute and small brass ankle-bell.",
+          "motion_graphics_and_icons": "Golden musical notes drifting like luminous silk threads from the singer's lute across the courtyard, and an Olai Chuvadi scroll woven with subtle zari-gold borders."
+        },
+        "audio_direction": {
+          "bgm": "Classical plucked yazh/lute and gentle brass ankle-bell shimmer (88 BPM) evoking an ancient Tamil town at dusk; blossoms at 0:24 into serene veena and soft bansuri flute for the Kural; resolves in a warm, lingering harp-and-lute cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Single resonant brass bell chime + rhythmic wooden loom clack stopping abruptly"
+            },
+            {
+              "time": "0:07",
+              "cue": "Soft oil-lamp crackle + distant footsteps on stone courtyard"
+            },
+            {
+              "time": "0:12",
+              "cue": "Warm lute strum + melodic humming phrase floating through evening air"
+            },
+            {
+              "time": "0:19",
+              "cue": "Shimmering musical-note sparkle swirling gently around Meena's ear"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple chime + golden zari-bordered palm-leaf scroll unfurling"
+            },
+            {
+              "time": "0:43",
+              "cue": "Lingering silk-soft lute harmonic + quiet dusk crickets"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Graceful storybook serif-rounded font with dusk-indigo outline, warm ivory fill, and '#EE9B00' zari-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A polished brass bell rings at a lantern-lit Chettinad crossroads; inside the courtyard, wooden handloom shuttles pause mid-motion as everyone listens.",
+            "graphics_and_overlays": "Golden sound-ripple rings expanding from the brass bell.",
+            "audio_and_sfx": "Clear brass bell chime + sudden stillness in the loom hall.",
+            "on_screen_caption_en": "A brass bell chimed, and the weaver's courtyard froze in silence. 🔔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Young apprentice Meena sits by a half-woven peacock-teal sari, glancing at an empty wooden loom seat where her master-weaver aunt once sat before leaving for the northern palace.",
+            "graphics_and_overlays": "Soft glowing memory vignette of the aunt weaving golden silk.",
+            "audio_and_sfx": "Quiet loom thread pluck + wistful solo flute note.",
+            "on_screen_caption_en": "Meena missed her aunt, who grew too busy at the palace to write."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "At the carved teak doorway, a traveling ballad singer strums a wooden lute and sings warmly of a brilliant weaver from this very town whose gold-bordered silk amazed the court.",
+            "graphics_and_overlays": "Luminous golden musical notes weaving into a silk-thread ribbon.",
+            "audio_and_sfx": "Melodic lute strumming + warm folk melody.",
+            "on_screen_caption_en": "A traveling singer praised her aunt's brilliant silk weaving!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Meena leans softly against the carved pillar with a quiet, comforted smile as golden musical notes drift past her ear—even without a visit, hearing her aunt's name feels sweet.",
+            "graphics_and_overlays": "Soft floating caption glow: 'Just hearing of them = Sweet Music'",
+            "audio_and_sfx": "Gentle lute harmonic melting into Tamil veena.",
+            "on_screen_caption_en": "No visit or gift came—yet hearing her praise felt like pure music."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll edged with silk-zari patterns unfurls under glowing brass lamps; each Tamil seer lights up in smooth 4+3 cadence.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing musical-note karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical veena and soft bansuri flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நசைஇயார் நல்கார் எனினும் அவர்மாட்டு / இசையும் இனிய செவிக்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Glowing golden musical ribbons float across distant hills from a palace courtyard straight to a listening heart, illustrating how any news or praise of a loved one delights the ear.",
+            "graphics_and_overlays": "Clean visual flow: 'Far Away ➔ A Single Word of Praise ➔ Sweet to the Ear'",
+            "audio_and_sfx": "Warm, uplifting classical strings + gentle lute chords.",
+            "on_screen_caption_en": "Even when a loved one is distant, news of them is sweet to the ear."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Meena lifts her wooden shuttle again with calm joy as the ballad singer's lantern fades down the crossroads, looping gracefully back to the brass bell in Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1199 · Chapter 120: The Solitary Anguish'",
+            "audio_and_sfx": "Soft lingering lute chord + distant single bell chime.",
+            "on_screen_caption_en": "Even a distant whisper about someone you love rings like melody. 🎶"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1199,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Evokes Tamil handloom heritage (கைத்தறிப் பட்டு, யாழ் பாணர், தேக்குத் தூண்) to mirror Mu. Varadarajan and Parimelazhagar's reading of 'இசையும் இனிய செவிக்கு' (even praise or mention of the beloved is music to the ear).",
+          "hook_0_to_3s": "ஊர் முச்சந்தியில் ஒரு பித்தளை மணி ஒலித்ததும், நெசவாளர் முற்றமே சட்டென அமைதியானது.",
+          "story": "முன்னொரு காலத்தில் பட்டு நெசவு ஊரில் வாழ்ந்த சிறிய மாணவி மீனா, அரண்மனை வேலைக்காக வடக்கே சென்ற தன் அத்தையை மிகவும் காணாமல் ஏங்கினாள். அத்தை வேலையில் மூழ்கி ஒரு கடிதம் கூட அனுப்பவில்லை. ஒரு மாலைப் பொழுதில், தேக்கு வாசலுக்கு வெளியே வந்த பாணர் ஒருவர் யாழை மீட்டி, அரசவையை வியக்க வைத்த தங்கச் சரிகை நெய்த திறமையான நெசவாளரைப் புகழ்ந்து பாடினார். அத்தை நேரில் வரவில்லை என்றாலும், அவரைப் பற்றிய புகழ் வார்த்தையைக் கேட்டதும் மீனாவின் காதில் அது தேனிசையாக ஒலித்தது.",
+          "kural_recitation": {
+            "tamil_text": "நசைஇயார் நல்கார் எனினும் அவர்மாட்டு\nஇசையும் இனிய செவிக்கு.",
+            "native_pronunciation_guide": "நசை-இ-யார் · நல்-கார் · எனி-னும் · அவர்-மாட்-டு | இசை-யும் · இனி-ய · செவிக்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் மிகவும் விரும்பும் ஒருவர் தொலைவில் இருந்து அன்பு காட்டாவிட்டாலும், அவரைப் பற்றி வரும் சிறிய செய்தியோ புகழோ கூட நம் செவிக்கு இனிமையான இசைபோலவே மகிழ்ச்சி தரும் என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "நாம் நேசிப்பவரைப் பற்றிய தூரத்துச் செய்திகூட செவிக்கு இனிய இசையாக ஒலிக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பித்தளை மணி ஒலித்ததும் நெசவாளர் முற்றம் அமைதியானது. 🔔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அரண்மனைக்குச் சென்ற அத்தையிடமிருந்து கடிதம் கூட வரவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வாசலில் பாடிய பாணர் அத்தையின் பட்டு நெசவைப் புகழ்ந்தார்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அவர் வரவில்லை என்றாலும் அந்தப் புகழ் தேனிசையாக ஒலித்தது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நசைஇயார் நல்கார் எனினும் அவர்மாட்டு / இசையும் இனிய செவிக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்பு காட்டாத போதும், நேசிப்பவரின் புகழ் செவிக்கு இனிமையானதே."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நேசிப்பவரைப் பற்றிய தூரத்துச் செய்திகூட செவிக்கு இனிய இசை! 🎶"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1199,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets Thiruvalluvar's tender image of 'isai' (word, report, and praise sounding like music to the ear) in a classic Chettinad silk-weaving folktale suitable for ages 5–12.",
+          "hook_0_to_3s": "A single brass bell chimed at the village crossroads, and the weaver's courtyard froze in silence.",
+          "story": "Long ago in a Chettinad weaving town, young apprentice Meena missed her master-weaver aunt, who had journeyed to a northern palace and grown far too busy to send even a letter home. One lantern-lit dusk, a traveling ballad singer paused outside the carved teak doorway, strumming a wooden lute and singing praise of a gifted silk weaver whose gold-bordered saris dazzled the royal court. Her aunt had sent no gift and made no visit—yet Meena leaned against the wooden pillar, soaking in every syllable, because even distant praise of someone you adore sounds like pure melody.",
+          "kural_recitation": {
+            "tamil_text": "நசைஇயார் நல்கார் எனினும் அவர்மாட்டு\nஇசையும் இனிய செவிக்கு.",
+            "native_pronunciation_guide": "Na-sai-i-YAAR nal-KAAR e-ni-NUM a-var-MAAT-tu / I-sai-YUM i-ni-YA se-VIK-ku"
+          },
+          "meaning": "Thiruvalluvar captures a gentle truth of the heart: even if the person we love deeply is far away or shows us no kindness right now, hearing even a single word of news or praise about them still feels sweet as music to our ears.",
+          "closing_line": "Even a distant whisper about someone you love rings like a sweet melody.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A brass bell chimed, and the weaver's courtyard froze in silence. 🔔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Meena missed her aunt, who grew too busy at the palace to write."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "A traveling singer praised her aunt's brilliant silk weaving!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "No visit or gift came—yet hearing her praise felt like pure music."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நசைஇயார் நல்கார் எனினும் அவர்மாட்டு / இசையும் இனிய செவிக்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even when a loved one is distant, news of them is sweet to the ear."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Even a distant whisper about someone you love rings like melody. 🎶"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1200,
+      "chapter_number": 120,
+      "chapter_name_tamil": "தனிப்படர்மிகுதி",
+      "chapter_name_english": "The Solitary Anguish",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "Can You Fill the Whole Ocean with One Sand Shovel?",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Pouring out your deepest hurt to someone who has no care for you is even more impossible than trying to fill up the endless ocean—save your heart's honesty for people who truly care.",
+      "master_script": {
+        "hook_0_to_3s": "You could scoop out the entire Indian Ocean with a seashell faster than you could make an uncaring listener care.",
+        "story": "On the breezy sand of Marina Beach, eleven-year-old Dev sat scribbling a fourth long note to a former teammate, Rohan, who had brushed him off twice without a glance. His twelve-year-old sister Tara tossed a tiny plastic sand-shovel onto his notebook and pointed at the rolling Bay of Bengal. \"Go on—fill up the whole ocean with sand,\" she teased. Dev frowned, \"That's impossible!\" Tara shrugged: \"So is pouring your whole heart out to someone who refuses to care.\" Laughing at himself, Dev folded the unfinished letter into a paper boat and launched it toward the surf, ready to save his feelings for friends who actually listen.",
+        "kural_narration": {
+          "tamil_line1": "உறாஅர்க்கு உறுநோய் உரைப்பாய் கடலைச்",
+          "tamil_line2": "செறாஅஅய் வாழிய நெஞ்சு.",
+          "pronunciation_syllables": "U-raa-ark-ku U-ru-noi U-rai-ppaai Ka-da-laich | Se-raa-a-ai Vaa-zhi-ya Nen-ju",
+          "iso_15919": "uṟāarkku uṟunōy uraippāy kaṭalaic / ceṟāaay vāḻiya neñcu.",
+          "recitation_cadence_note": "Witty, expressive, heartfelt tempo (~86 BPM). Honor the classical elongated alapedai in 'உறாஅர்க்கு' ('uraaarkku') and the rare triple-vowel stretch in 'செறாஅஅய்' ('seraaaai'), finishing with gentle, affectionate irony on 'வாழிய நெஞ்சு' ('vaazhiya nenju' — 'Bless you, my heart!')."
+        },
+        "kid_friendly_meaning": "With sharp wit and tenderness, Thiruvalluvar speaks straight to his own heart: 'Bless you, my foolish heart! If you want to pour out your deep sorrow to someone who has no affection for you, you might as well try to fill up the entire ocean—that would actually be easier!'",
+        "memorable_closing_line": "Filling the sea is easier than making an uncaring heart truly listen."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Breezy, crisp 2.5D coastal animation with sparkling sunlit ocean waves, warm golden Marina sand, and expressive sibling body language.",
+          "color_palette": [
+            "#0077B6 (Bay of Bengal Cobalt)",
+            "#48CAE4 (Foaming Surf Aqua)",
+            "#F4D35E (Marina Beach Sand Gold)",
+            "#EE6C4D (Plastic Shovel Coral)",
+            "#1D3557 (Deep Horizon Navy)"
+          ],
+          "character_design": "Dev (age 11): windswept dark hair, rolled-up blue denim shorts, striped cotton tee, holding a lined notebook and pencil. Tara (age 12): sporty ponytail, bright yellow kurta-top, amused sideways grin, tossing a small coral sand-shovel. Wide breezy Chennai shoreline with gentle waves and soaring seagulls.",
+          "motion_graphics_and_icons": "Playful comic gauge comparing 'Filling the Ocean' vs. 'Convincing an Uncaring Listener', paper boat gliding over sparkling waves, and an Olai Chuvadi scroll framed by gentle sea-foam curves."
+        },
+        "audio_direction": {
+          "bgm": "Light, breezy acoustic guitar with rhythmic coastal shaker and playful marimba (102 BPM) during the sibling banter; flows at 0:24 into classical Tamil veena over soft ocean waves for the Kural; lifts into a bright, liberating coastal string-and-flute resolution at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rolling ocean surf + bright seashell clink"
+            },
+            {
+              "time": "0:06",
+              "cue": "Fast pencil scribbling on paper + plastic shovel thumping lightly on notebook"
+            },
+            {
+              "time": "0:14",
+              "cue": "Playful wave splash + dry sibling chuckle"
+            },
+            {
+              "time": "0:19",
+              "cue": "Crisp paper-folding creases + gentle whoosh as paper boat launches"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft conch-shell shimmer + golden palm-leaf scroll unfurling over surf"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful seagull call + breezy acoustic chord fade"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Crisp bold rounded font with horizon-navy outline, bright white fill, and '#48CAE4' surf-aqua to '#F4D35E' sand-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Wide shot of the vast sparkling Indian Ocean; a tiny hand holds a single seashell trying to scoop up an enormous rolling wave in comical contrast.",
+            "graphics_and_overlays": "Playful scale label: '1 Tiny Seashell vs. 1 Giant Ocean'",
+            "audio_and_sfx": "Crashing surf + comical tiny splash sound.",
+            "on_screen_caption_en": "Scooping out the ocean is faster than making an uncaring heart care. 🌊"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Sitting on Marina Beach sand, Dev furiously writes a fourth long letter in his notebook while a quick thought-bubble shows his former teammate Rohan shrugging and walking away.",
+            "graphics_and_overlays": "Counter stamp: 'Long Letter #4 to Someone Who Doesn't Care'",
+            "audio_and_sfx": "Scratchy pencil writing + breezy ocean wind.",
+            "on_screen_caption_en": "Dev wrote a fourth long letter to a teammate who brushed him off."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "His sister Tara tosses a tiny coral sand-shovel onto his notebook and points dramatically at the endless Bay of Bengal with a teasing grin; Dev stares from the shovel to the sea.",
+            "graphics_and_overlays": "Speech pop-up: '\"Go on—fill up the whole ocean with sand!\"'",
+            "audio_and_sfx": "Playful plastic thump + upbeat acoustic guitar riff.",
+            "on_screen_caption_en": "Tara handed him a tiny shovel: \"Try filling the whole ocean!\""
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Catching Tara's witty point, Dev laughs at himself, crisply folds his unfinished letter into a white paper boat, and sets it sailing on the gentle foam.",
+            "graphics_and_overlays": "Paper boat gliding past glowing text: 'Save your heart for real listeners!'",
+            "audio_and_sfx": "Crisp paper folds + uplifting guitar transitioning into veena.",
+            "on_screen_caption_en": "Laughing, Dev folded the letter into a boat and let it sail away."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls above glistening turquoise waves; each Tamil seer illuminates smoothly in 4+3 rhythm with a tiny golden paper-boat marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden wave-pearl + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena over gentle ocean surf backing clear Kural recitation.",
+            "on_screen_caption_en": "உறாஅர்க்கு உறுநோய் உரைப்பாய் கடலைச் / செறாஅஅய் வாழிய நெஞ்சு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Whimsical split illustration: trying to shovel sand into a vast smiling ocean looks easier than shouting feelings at a turned-away stone statue—then shifts to a warm circle of friends listening kindly.",
+            "graphics_and_overlays": "Clean takeaway: 'Telling an Uncaring Heart > Harder Than Filling the Sea!'",
+            "audio_and_sfx": "Warm rising coastal strings + bright marimba sparkle.",
+            "on_screen_caption_en": "Telling grief to someone who doesn't care is harder than filling the sea!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Dev and Tara race playfully along the sunlit waterline as the tiny paper boat bobs happily over a rolling wave, framing back toward the vast ocean of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1200 · Chapter 120: The Solitary Anguish'",
+            "audio_and_sfx": "Bright coastal flute-and-guitar finale + cheerful wave splash.",
+            "on_screen_caption_en": "Filling the sea is easier than making an uncaring heart listen. ⛵"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1200,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets Thiruvalluvar's classic coastal simile 'கடலைச் செறாஅஅய் வாழிய நெஞ்சு' (filling up the sea is easier than pouring sorrow to the uncaring) right on Chennai's Marina Beach through playful sibling banter.",
+          "hook_0_to_3s": "அக்கறையே இல்லாதவரைப் புரிய வைப்பதை விட, ஒரு சிறிய கிளிஞ்சலால் கடலையே இறைத்து விடலாம்.",
+          "story": "மெரினா கடற்கரை மணலில் உட்கார்ந்த பதினொரு வயது தேவ், தன்னை இருமுறை கண்டுகொள்ளாமல் போன பழைய அணி நண்பன் ரோஹனுக்கு நாலாவது நீளமான கடிதம் எழுதிக்கொண்டிருந்தான். பன்னிரண்டு வயது அக்கா தாரா ஒரு சின்ன மணல் மண்வெட்டியை நோட்டில் போட்டு, வங்காள விரிகுடாவைக் காட்டி, \"முதலில் இந்தக் கடலை மணலால் தூர்த்துப் பார்!\" என்றாள். \"அது எப்படி முடியும்?\" என்று தேவ் முகம் சுளித்தான். \"அன்பில்லாதவரிடம் உன் துயரத்தைக் கொட்டுவதும் அப்படித்தான்!\" என்றாள் தாரா. சிரித்தபடியே தேவ் கடிதத்தைக் காகிதக் கப்பலாக மடித்து அலையில் விட்டான்.",
+          "kural_recitation": {
+            "tamil_text": "உறாஅர்க்கு உறுநோய் உரைப்பாய் கடலைச்\nசெறாஅஅய் வாழிய நெஞ்சு.",
+            "native_pronunciation_guide": "உறா-அர்க்-கு · உறு-நோய் · உரைப்-பாய் · கட-லைச் | செறா-அ-அய் · வா-ழி-ய · நெஞ்-சு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "திருவள்ளுவர் தன் நெஞ்சிடமே நகைச்சுவையும் இரக்கமும் கலந்து பேசுகிறார்: 'நெஞ்சமே நீ வாழ்க! உன்னிடம் அன்பு இல்லாதவரிடம் உன் பெருந்துன்பத்தைச் சொல்லிப் புரிய வைக்க முயல்வதை விட, பெரிய கடலை மணலால் தூர்த்து விடுவது கூட எளிதான வேலை!'",
+          "closing_line": "அக்கறையற்ற மனதைக் கேட்க வைப்பதை விட, கடலைத் தூர்ப்பதே எளிது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அக்கறையற்றவரைப் புரிய வைப்பதை விட கிளிஞ்சலால் கடலை இறைக்கலாம். 🌊"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கண்டுகொள்ளாத நண்பனுக்கு தேவ் நாலாவது கடிதம் எழுதினான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தாரா சின்ன மண்வெட்டியைக் கொடுத்து, \"கடலைத் தூர்!\" என்றாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சிரித்த தேவ் கடிதத்தைக் காகிதக் கப்பலாக்கி அலையில் விட்டான்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உறாஅர்க்கு உறுநோய் உரைப்பாய் கடலைச் / செறாஅஅய் வாழிய நெஞ்சு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்பில்லாதவரிடம் துயரம் சொல்வதை விட கடலைத் தூர்ப்பது எளிது!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "அக்கறையற்ற மனதைக் கேட்க வைப்பதை விட கடலைத் தூர்ப்பதே எளிது. ⛵"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1200,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's witty self-address ('Vaazhiya nenju!' — telling your sorrow to the uncaring is harder than filling the sea) into brisk Marina Beach sibling banter for ages 5–12.",
+          "hook_0_to_3s": "You could scoop out the entire Indian Ocean with a seashell faster than you could make an uncaring listener care.",
+          "story": "On the breezy sand of Marina Beach, eleven-year-old Dev sat scribbling a fourth long note to a former teammate, Rohan, who had brushed him off twice without a glance. His twelve-year-old sister Tara tossed a tiny plastic sand-shovel onto his notebook and pointed at the rolling Bay of Bengal. \"Go on—fill up the whole ocean with sand,\" she teased. Dev frowned, \"That's impossible!\" Tara shrugged: \"So is pouring your whole heart out to someone who refuses to care.\" Laughing at himself, Dev folded the unfinished letter into a paper boat and launched it toward the surf, ready to save his feelings for friends who actually listen.",
+          "kural_recitation": {
+            "tamil_text": "உறாஅர்க்கு உறுநோய் உரைப்பாய் கடலைச்\nசெறாஅஅய் வாழிய நெஞ்சு.",
+            "native_pronunciation_guide": "Oo-RAA-ark-ku oo-ru-NOI oo-rai-PPAAI ka-da-LAICH / Se-RAA-a-ai vaa-zhi-YA nen-JU"
+          },
+          "meaning": "With sharp wit and tenderness, Thiruvalluvar speaks straight to his own heart: 'Bless you, my foolish heart! If you want to pour out your deep sorrow to someone who has no affection for you, you might as well try to fill up the entire ocean—that would actually be easier!'",
+          "closing_line": "Filling the sea is easier than making an uncaring heart truly listen.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Scooping out the ocean is faster than making an uncaring heart care. 🌊"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Dev wrote a fourth long letter to a teammate who brushed him off."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Tara handed him a tiny shovel: \"Try filling the whole ocean!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Laughing, Dev folded the letter into a boat and let it sail away."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உறாஅர்க்கு உறுநோய் உரைப்பாய் கடலைச் / செறாஅஅய் வாழிய நெஞ்சு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Telling grief to someone who doesn't care is harder than filling the sea!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Filling the sea is easier than making an uncaring heart listen. ⛵"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

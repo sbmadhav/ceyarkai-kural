@@ -1,0 +1,133 @@
+{
+  "kural_number": 1197,
+  "chapter_number": 120,
+  "chapter_name_tamil": "தனிப்படர்மிகுதி",
+  "chapter_name_english": "The Solitary Anguish",
+  "book_name": "Inbam (Love) — காமத்துப்பால்",
+  "video_title": "The Lonely Kingfisher and the Unfair Breeze",
+  "target_duration_seconds": 49,
+  "target_age_group": "5–12 years",
+  "core_moral": "When the pull of longing touches only one heart while the other stays carefree, the lonely heart naturally wonders how love itself can ignore such quiet sorrow.",
+  "master_script": {
+    "hook_0_to_3s": "A lone blue kingfisher sat on the banyan branch, staring at the empty spot beside him.",
+    "story": "Neela and Kavi were twin river kingfishers who always dove into the Kaveri together at sunrise—until Kavi flew north with a traveling flock and forgot to call back. Every dawn, the mischievous South Wind drifted over the river, scattering flower petals that whispered memories only in Neela's ear while leaving Kavi carefree miles away. Neela's bright blue feathers lost their shimmer as he watched the empty water. Ruffling his wings at the breeze, he murmured that a spirit of love who tugs at only one bird must have closed its eyes to how deeply lonely waiting aches.",
+    "kural_narration": {
+      "tamil_line1": "பருவரலும் பைதலும் காணான்கொல் காமன்",
+      "tamil_line2": "ஒருவர்கண் நின்றொழுகு வான்.",
+      "pronunciation_syllables": "Pa-ru-va-ra-lum Pai-dha-lum Kaa-naan-kol Kaa-man | O-ru-var-kan Nin-dro-zhu-gu Vaan",
+      "iso_15919": "paruvaralum paitalum kāṇāṉkol kāmaṉ / oruvarkaṇ niṉṟoḻuku vāṉ.",
+      "recitation_cadence_note": "Tender, wistful tempo (~84 BPM). Let 'பருவரலும் பைதலும்' ('paruvaralum paidhalum') carry a gentle sigh, lift softly with questioning wonder on 'காணான்கொல் காமன்' ('kaanaankol kaaman'), and settle steadily on 'ஒருவர்கண் நின்றொழுகு வான்'."
+    },
+    "kid_friendly_meaning": "In classical Tamil poetry, Kaaman represents the powerful pull of love. Thiruvalluvar imagines a lonely heart asking: if Kaaman acts only inside one person instead of both, can he really not see the pale sadness and heavy ache he leaves behind?",
+    "memorable_closing_line": "When longing pulls at only one heart, even the brightest day feels quietly heavy."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Poetic watercolor-inspired 2.5D fable animation with misty river-dawn light, delicate floating flower petals, and expressive avian animation.",
+      "color_palette": [
+        "#1D6FA5 (Kingfisher Feather Blue)",
+        "#74C69D (Riverbank Banyan Green)",
+        "#F6BD60 (Soft Dawn Amber)",
+        "#F28482 (Drifting Blossom Coral)",
+        "#3D405B (Wistful Twilight Slate)"
+      ],
+      "character_design": "Neela: small, expressive cobalt-and-amber kingfisher with gently drooping crest feathers when sad. Kavi: twin kingfisher glimpsed far away soaring carefree over sunlit northern hills. Ancient Kaveri riverbank with overhanging banyan roots and drifting pink petals.",
+      "motion_graphics_and_icons": "Swirling wind-ribbons carrying tiny glowing blossom arrows that circle only one branch, subtle shimmer fade on Neela's feathers, and an Olai Chuvadi scroll floating over still river ripples."
+    },
+    "audio_direction": {
+      "bgm": "Gentle solo bamboo flute over soft rippling harp arpeggios (86 BPM) capturing morning river stillness; warms with classical veena and tanpura drone at 0:24 for the Kural; closes with a tender, reflective string sustain at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Soft morning river lapping + single quiet kingfisher chirp"
+        },
+        {
+          "time": "0:06",
+          "cue": "Distant fluttering wings fading into the sky"
+        },
+        {
+          "time": "0:12",
+          "cue": "Swirling breeze chime + rustling banyan leaves and drifting petals"
+        },
+        {
+          "time": "0:19",
+          "cue": "Soft feather-ruffle + gentle descending flute sigh"
+        },
+        {
+          "time": "0:24",
+          "cue": "Silvery water-droplet chime + golden palm-leaf scroll unfurling"
+        },
+        {
+          "time": "0:43",
+          "cue": "Calm river breeze + warm distant sunrise chord"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded serif-storybook font with twilight slate outline, crisp white fill, and '#F6BD60' dawn-amber karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Neela, a small cobalt kingfisher, perches quietly on a mossy banyan branch over the misty river, glancing sideways at the empty spot beside him.",
+        "graphics_and_overlays": "Soft glowing dotted outline of a missing second bird on the branch.",
+        "audio_and_sfx": "Gentle river ripples + lone soft bird note.",
+        "on_screen_caption_en": "A lone kingfisher stared at the empty spot beside him. 🐦"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Brief sunlit flashback of Neela and Kavi diving together in twin arcs, dissolving back to Kavi flying far away with a northern flock while Neela waits alone.",
+        "graphics_and_overlays": "Fading twin-ripple heart on the river surface.",
+        "audio_and_sfx": "Warm twin splash fading into quiet distant wingbeats.",
+        "on_screen_caption_en": "His twin friend Kavi flew north and forgot to call back."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "A swirling South Wind ribbon carries glowing pink petals straight to Neela's branch, replaying memories in the air, while a small inset shows Kavi chirping carefree miles away.",
+        "graphics_and_overlays": "Swirling breeze label: 'Longing pulls at ONLY one heart'",
+        "audio_and_sfx": "Swirling wind chimes + wistful bamboo flute phrase.",
+        "on_screen_caption_en": "The morning breeze tugged memories only in Neela's ear."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Neela's bright feathers dim slightly in the morning light as he ruffles his wings toward the drifting breeze, wondering how the spirit of love could ignore his quiet ache.",
+        "graphics_and_overlays": "Soft floating petals forming a questioning curl toward the sky.",
+        "audio_and_sfx": "Gentle feather ruffle + tender veena pluck.",
+        "on_screen_caption_en": "Why does longing strike only one heart and ignore its ache?"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi scroll unfurls gently above the calm Kaveri water as drifting flower petals highlight each Tamil seer in 4+3 cadence.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + drifting petal karaoke marker + phonetic guide.",
+        "audio_and_sfx": "Serene veena and tanpura accompanying clear Kural recitation.",
+        "on_screen_caption_en": "பருவரலும் பைதலும் காணான்கொல் காமன் / ஒருவர்கண் நின்றொழுகு வான்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Poetic storybook silhouette of classical flower-arrows drifting toward only one side of a glowing river, gently illustrating how one-sided longing brings pale sorrow.",
+        "graphics_and_overlays": "Clean visual cue: 'One-Sided Pull ➔ Unseen Sorrow & Quiet Ache'",
+        "audio_and_sfx": "Expressive flute and soft strings swelling empathetically.",
+        "on_screen_caption_en": "When love acts on only one person, it overlooks their quiet sorrow."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:49",
+        "visual_action": "Warm dawn light touches the banyan leaves as Neela settles calmly on his branch overlooking the glistening river, framing cleanly back into Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1197 · Chapter 120: The Solitary Anguish'",
+        "audio_and_sfx": "Gentle river-harp cadence + soft morning chime.",
+        "on_screen_caption_en": "When longing pulls at one heart alone, even bright days feel heavy. 🌸"
+      }
+    ]
+  }
+}

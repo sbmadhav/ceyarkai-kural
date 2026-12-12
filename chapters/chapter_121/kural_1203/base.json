@@ -1,0 +1,133 @@
+{
+  "kural_number": 1203,
+  "chapter_number": 121,
+  "chapter_name_tamil": "நினைந்தவர்புலம்பல்",
+  "chapter_name_english": "Sad Memories",
+  "book_name": "Inbam (Love) — காமத்துப்பால்",
+  "video_title": "The Case of the Vanishing Sneeze!",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "When you miss someone dearly, even a funny half-sneeze can make you wonder if they started thinking of you and got distracted midway.",
+  "master_script": {
+    "hook_0_to_3s": "Aaaah... aaaaah... nothing! Meera froze mid-tiptoe with a wobbling paint cup in each hand.",
+    "story": "Nine-year-old Meera had heard the old village saying: whenever you sneeze out of nowhere, someone far away is thinking of you! She was painting a welcome banner for her best friend Tara, who had moved to Madurai. Suddenly a giant tickle climbed her nose. Meera spun in slow motion, balancing a blue cup on her elbow, a yellow cup on her wrist, and a paintbrush in her teeth—bracing for a booming sneeze that would prove Tara missed her! She squeezed her eyes shut... and the sneeze just popped away like a soap bubble. Setting down the wobbly cups with a laugh, Meera grumbled, 'Hey! Did Tara start thinking of me and then get distracted by a street puppy?'",
+    "kural_narration": {
+      "tamil_line1": "நினைப்பவர் போன்று நினையார்கொல் தும்மல்",
+      "tamil_line2": "சினைப்பது போன்று கெடும்.",
+      "pronunciation_syllables": "Ni-naip-pa-var Pon-dru Ni-nai-yaar-kol Thum-mal | Si-naip-pa-dhu Pon-dru Ke-dum",
+      "iso_15919": "niṉaippavar pōṉṟu niṉaiyārkol tummal / ciṉaippatu pōṉṟu keṭum.",
+      "recitation_cadence_note": "Playful, expressive tempo (~92 BPM). Build a light, teasing curiosity across 'Ninaippavar · pondru · ninaiyaarkol · thummal', pause right after 'thummal' like a held breath, then let 'Sinaippadhu · pondru · kedum' land with a crisp, humorous drop."
+    },
+    "kid_friendly_meaning": "In ancient Tamil folklore, a sudden sneeze was a playful sign that someone far away was thinking of you! Thiruvalluvar captures that charming feeling: when a sneeze builds up and then vanishes, a longing heart playfully wonders, 'Did they almost think of me—and then stop?'",
+    "memorable_closing_line": "Missing a friend can turn even a runaway sneeze into a funny little telegram from the heart."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Bouncy, expressive 2.5D comic-storybook animation with exaggerated squash-and-stretch slapstick timing, sunlit art-corner clutter, and whimsical thought-bubbles.",
+      "color_palette": [
+        "#FF6B6B (Banner Coral Red)",
+        "#FFD166 (Paint Cup Marigold)",
+        "#118AB2 (Splash Cobalt Blue)",
+        "#06D6A0 (Playful Mint Green)",
+        "#FFFDF7 (Art Paper Cream)"
+      ],
+      "character_design": "Meera (age 9): braided pigtails with mismatched colorful clips, paint-smudged denim apron over a yellow tee, big comic eyebrows. Sunlit balcony art table with paint cups, paper banner, and a comical thought-bubble showing Tara spotting a fluffy puppy.",
+      "motion_graphics_and_icons": "Rising 'SNEEZE METER' bar that shoots to 99% and hilariously deflates with a tiny puff of confetti, followed by a playful thought-cloud and an unfurling golden Olai Chuvadi scroll."
+    },
+    "audio_direction": {
+      "bgm": "Starts with jaunty pizzicato strings, woodblock, and bassoon (112 BPM) for comic slapstick tension; drops to a funny silent beat right as the sneeze vanishes at 0:16; shifts to light, lilting veena and flute for the Kural at 0:24; ends with a cheerful marimba bounce at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Dramatic inhaled 'aaaah...' + wobbling cup rattle"
+        },
+        {
+          "time": "0:09",
+          "cue": "Rising slide-whistle tickle building up"
+        },
+        {
+          "time": "0:15",
+          "cue": "Tiny anticlimactic soap-bubble 'pop!' as sneeze disappears"
+        },
+        {
+          "time": "0:19",
+          "cue": "Playful puppy bark inside thought-bubble + cheeky chuckle"
+        },
+        {
+          "time": "0:24",
+          "cue": "Crisp palm-leaf scroll unfurl + gentle bell chime"
+        },
+        {
+          "time": "0:43",
+          "cue": "Bouncy marimba flourish + lighthearted twinkle"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold comic-rounded font with deep navy outline, crisp white text, and '#FFD166' marigold pop highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "9-year-old Meera freezes mid-tiptoe on one foot, balancing a wobbling blue paint cup on one hand and a yellow cup on the other, nose scrunched sky-high for a sneeze that won't come out.",
+        "graphics_and_overlays": "Comic tension lines + bouncing text: 'AAAAH... NOTHING?!'",
+        "audio_and_sfx": "Dramatic inhale + wobbling plastic cup rattle.",
+        "on_screen_caption_en": "Aaaah... aaaaah... nothing! Meera froze with wobbling paint cups! 🎨"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Flashback bubble of the old saying ('Sneeze = Someone far away is thinking of you!'), cutting back to Meera painting a banner for her faraway friend Tara as a huge nose-tickle builds.",
+        "graphics_and_overlays": "Rising neon 'SNEEZE METER: 30%... 75%... 99%!'",
+        "audio_and_sfx": "Jaunty pizzicato strings + rising slide-whistle tickle.",
+        "on_screen_caption_en": "An old saying claims a sneeze means a faraway friend is thinking of you!"
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Meera contorts into an absurd statue holding a paintbrush in her teeth and bracing for a mega-sneeze—only for the sneeze meter to deflate with a tiny soap-bubble 'pop!'",
+        "graphics_and_overlays": "Sneeze meter plunges to 0% with a comical puff of dust.",
+        "audio_and_sfx": "Sudden musical freeze + tiny soap-bubble 'pop!'",
+        "on_screen_caption_en": "She braced for a giant sneeze—and it popped away like a bubble! 🫧"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Setting the cups down safely with a grin, Meera points upward at a comic thought-bubble where Tara starts writing 'Meera' in a notebook, then turns to wave at a bouncy puppy.",
+        "graphics_and_overlays": "Thought-bubble caption: 'Almost thought of me... then puppy?!' morphing into scroll.",
+        "audio_and_sfx": "Playful puppy yip + warm chuckle + flute transition.",
+        "on_screen_caption_en": "Did Tara start thinking of her and then get distracted by a puppy? 🐶"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi unfurls across a cheerful painted sky. Each Tamil seer glows in 4+3 cadence with a bouncing golden paintbrush-tip marker.",
+        "graphics_and_overlays": "Exact Tamil couplet on scroll + bouncing karaoke glow + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+        "on_screen_caption_en": "நினைப்பவர் போன்று நினையார்கொல் தும்மல் / சினைப்பது போன்று கெடும்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Whimsical split-map linking two sunny Tamil towns with dotted paper-airplane trails: a tiny sneeze-spark starts flying across the map, loops playfully in midair, and giggles back home.",
+        "graphics_and_overlays": "Clean icon flow: 'Sneeze Almost Comes ➔ Did They Almost Think of Me?'",
+        "audio_and_sfx": "Lighthearted strings + playful marimba chimes.",
+        "on_screen_caption_en": "Thiruvalluvar playfully turns a vanished sneeze into a sweet riddle of missing someone!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "Meera picks up her two paint cups again, feels another tiny tickle on her nose, and freezes on tiptoe with a mischievous wink, looping cleanly back to Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1203 · Chapter 121: Sad Memories' + sparkle.",
+        "audio_and_sfx": "Bouncy marimba finale + cheeky twinkle.",
+        "on_screen_caption_en": "Missing a friend turns even a runaway sneeze into a telegram from the heart! 💌"
+      }
+    ]
+  }
+}
