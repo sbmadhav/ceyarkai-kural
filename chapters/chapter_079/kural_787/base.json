@@ -1,0 +1,133 @@
+{
+  "kural_number": 787,
+  "chapter_number": 79,
+  "chapter_name_tamil": "நட்பு",
+  "chapter_name_english": "Friendship",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Otter Who Guarded the River Bend",
+  "target_duration_seconds": 49,
+  "target_age_group": "5–12 years",
+  "core_moral": "A true friend steers you away from harmful paths, guides you onto the right road, and stays beside you to share the weight when trouble still strikes.",
+  "master_script": {
+    "hook_0_to_3s": "\"Step one paw onto that mossy ledge and you'll tumble straight into the rapids!\"",
+    "story": "By a rushing forest bend, young river otter Piko spotted shiny beetles crawling along a crumbling mud shelf above swirling white water. Before Piko could leap, his friend Nila nudged his shoulder firmly back and led him upstream to a calm reed pool brimming with safe, crunchy crayfish. Piko grumbled at first, then realized how slick that mud shelf had been. Two evenings later, a sudden mountain rain swelled the river anyway and washed away Piko's cozy pebble den. Nila didn't swim off to a drier bank—she curled right beside Piko on the damp roots, shivering through the same chill, and at dawn helped him stack every stone back in place.",
+    "kural_narration": {
+      "tamil_line1": "அழிவி னவைநீக்கி ஆறுய்த்து அழிவின்கண்",
+      "tamil_line2": "அல்லல் உழப்பதாம் நட்பு.",
+      "pronunciation_syllables": "A-zhi-vi Na-vai-neek-ki Aa-ruyth-thu A-zhi-vin-kan | Al-lal U-zhap-pa-dhaam Nat-pu",
+      "iso_15919": "aḻivi ṉavainīkki āṟuyttu aḻiviṉkaṇ / allal uḻappatām naṭpu.",
+      "recitation_cadence_note": "Steady, resolute tempo (~90 BPM). Give clear, protective emphasis to 'azhivi navaineekki' (turning away from harm) and 'aaruyththu' (guiding onto the right path), then soften with heartfelt loyalty on 'allal uzhappadhaam natpu'."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar says a true friend does three brave things: stops you from walking into harm, points you toward the good path, and if misfortune still hits, sits right beside you and shares the trouble.",
+    "memorable_closing_line": "A real friend is your compass before the storm and your shelter inside it."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Lush nature-fable 2.5D animation with sunlit river rapids, mossy stones, expressive woodland otters, and atmospheric twilight rain.",
+      "color_palette": [
+        "#1D7874 (Deep River Teal)",
+        "#679289 (Mossy Bank Sage)",
+        "#F4C095 (Warm Otter Fur Tan)",
+        "#EE2E31 (Warning Rapid Coral)",
+        "#FFE8D6 (Morning Pebble Cream)"
+      ],
+      "character_design": "Piko: sleek cinnamon-brown young river otter with curious upturned whiskers and a bright white chin patch. Nila: slightly sturdier chestnut otter with calm dark eyes and a tiny notched left ear.",
+      "motion_graphics_and_icons": "Three-step nature trail icons (Stop at Cliff ➔ Safe Upstream Path ➔ Two Otters Sharing One Shelter); Olai Chuvadi scroll floating over gentle river ripples."
+    },
+    "audio_direction": {
+      "bgm": "Opens with brisk acoustic folk percussion and rushing water (102 BPM); settles into a serene harp and woodwind groove at 0:11; deepens with warm low strings during the twilight rain at 0:18; transitions to classical veena and flute at 0:24; lifts into a hopeful sunrise theme at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Rushing river rapids + pebbles skittering off a wet ledge"
+        },
+        {
+          "time": "0:07",
+          "cue": "Soft otter chirp + gentle splash into calm reed water"
+        },
+        {
+          "time": "0:13",
+          "cue": "Distant mountain thunder + steady rain on river leaves"
+        },
+        {
+          "time": "0:19",
+          "cue": "Soft pebble clack as two otters rebuild side by side"
+        },
+        {
+          "time": "0:24",
+          "cue": "Water-bell chime + golden palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Morning bird trill + warm riverside chord"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep river-teal outline, crisp cream fill, and '#F4C095' warm gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Piko's front paw hovers over a crumbling, slick mossy ledge above churning rapids as Nila darts in to block him.",
+        "graphics_and_overlays": "Bold warning arrow curving back from the rapids.",
+        "audio_and_sfx": "Roaring water + slipping pebble clatter.",
+        "on_screen_caption_en": "\"One paw on that ledge and you'll tumble in!\""
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Nila firmly nudges Piko away from the shiny beetles on the cliff and guides him upstream to a peaceful sunlit reed pool filled with safe crayfish.",
+        "graphics_and_overlays": "Trail marker icon: 'Danger Blocked ➔ Safe Path Shown'",
+        "audio_and_sfx": "Playful otter chitter + calm bubbling stream.",
+        "on_screen_caption_en": "Nila steered Piko from danger to a safe reed pool."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "At dusk, mountain rain swells the river and washes away Piko's pebble den. Instead of leaving, Nila curls right beside Piko on the damp tree roots in the rain.",
+        "graphics_and_overlays": "Soft amber warmth glowing around both huddled otters.",
+        "audio_and_sfx": "Soft rainfall + tender cello phrase.",
+        "on_screen_caption_en": "When a flood washed out his den, Nila stayed right beside him."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "At sunrise, Piko and Nila stack smooth river stones together, side by side; golden ripples lift into the palm-leaf scroll.",
+        "graphics_and_overlays": "Label: 'Stop Harm · Guide Right · Share Hard Times'",
+        "audio_and_sfx": "Stone clacks + rising bamboo flute.",
+        "on_screen_caption_en": "True friends guide you right and share the storm with you."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A sunlit Olai Chuvadi unrolls over the calm forest river. Each Tamil seer glows in 4+3 cadence with a drifting golden river-leaf pointer.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + clear phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying recitation.",
+        "on_screen_caption_en": "அழிவி னவைநீக்கி ஆறுய்த்து அழிவின்கண் / அல்லல் உழப்பதாம் நட்பு."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Animated nature triptych: blocking a friend from a slippery drop, walking together along a bright trail, and sharing a leaf umbrella in the rain.",
+        "graphics_and_overlays": "Three crisp icons: '1. Stop Harm · 2. Show the Good Way · 3. Stand Together'",
+        "audio_and_sfx": "Warm strings + gentle riverside chimes.",
+        "on_screen_caption_en": "Stop harm, guide right, and stand together in hard times."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:49",
+        "visual_action": "Piko and Nila sit atop their newly rebuilt pebble den watching the sunlit river bend calmly below.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #787 · Chapter 79: Friendship'",
+        "audio_and_sfx": "Bright morning woodwind finish + gentle water shimmer.",
+        "on_screen_caption_en": "A real friend is your compass before the storm and shelter inside it."
+      }
+    ]
+  }
+}
