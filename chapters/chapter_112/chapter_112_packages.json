@@ -1,0 +1,2293 @@
+{
+  "chapter_number": 112,
+  "kural_range": [
+    1111,
+    1120
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 1111,
+      "chapter_number": 112,
+      "chapter_name_tamil": "நலம்புனைந்துரைத்தல்",
+      "chapter_name_english": "The Praise of her Beauty",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "Softer Than the Legendary Anicham Flower!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even the most delicate blossom in nature cannot outshine the tender, gentle heart of someone we deeply cherish.",
+      "master_script": {
+        "hook_0_to_3s": "A single sigh can bruise an Anicham petal, so the little sunbird hovered without flapping.",
+        "story": "In a misty valley garden, a crimson sunbird searched for the softest treasure to line a nest for his lifelong partner. He found the legendary Anicham flower, whose petals felt like spun moonlight and wilted if anyone even smelled them up close. The blossom rustled proudly, sure nothing on Earth was gentler. The sunbird bowed respectfully to the flower, then glanced back at his partner softly tucking a stray feather under a shivering chick. He chirped with quiet admiration: the Anicham was truly wondrous, yet his beloved companion's gentle nature was softer still.",
+        "kural_narration": {
+          "tamil_line1": "நன்னீரை வாழி அனிச்சமே நின்னினும்",
+          "tamil_line2": "மென்னீரள் யாம்வீழ் பவள்.",
+          "pronunciation_syllables": "Nan-nee-rai Vaa-zhi A-nich-cha-me Nin-ni-num | Men-nee-ral Yaam-veezh Pa-val",
+          "iso_15919": "naṉṉīrai vāḻi aṉiccamē niṉṉiṉum / meṉṉīraḷ yāmvīḻ pavaḷ.",
+          "recitation_cadence_note": "Tender, lyrical tempo (~88 BPM). Offer a warm, respectful greeting on 'Nanneerai Vaazhi Anichchame' (praising the blossom), pause lightly after 'Ninninum', and let 'Menneeral Yaamveezh Paval' land with velvety affection."
+        },
+        "kid_friendly_meaning": "In this famous opening verse of Chapter 112, Thiruvalluvar speaks directly to the mythical Anicham flower—said to be so delicate that even a sniff makes it droop! He blesses the flower for its rare softness, yet says the person he loves has an even gentler, more tender nature.",
+        "memorable_closing_line": "True gentleness outshines even nature's softest petal."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush painterly 2.5D storybook fable with morning valley mist, translucent silk-like blossom petals, and warm golden sunbeams filtering through emerald foliage.",
+          "color_palette": [
+            "#FDE2E4 (Anicham Silk Blush)",
+            "#E63946 (Sunbird Crimson)",
+            "#2A9D8F (Valley Moss Teal)",
+            "#F4A261 (Morning Sunbeam Gold)",
+            "#264653 (Deep Forest Indigo)"
+          ],
+          "character_design": "A tiny expressive crimson-and-emerald sunbird with shimmering iridescent wingtips and bright curious eyes; his partner, a warm olive-gold sunbird tending a woven moss nest; and the luminous pale-blush Anicham flower glowing on a slender dew-kissed stem.",
+          "motion_graphics_and_icons": "Floating feather-softness meter that tips gently past the glowing Anicham blossom, shimmering dewdrop ripples, and a golden Olai Chuvadi scroll framed by translucent blush petals."
+        },
+        "audio_direction": {
+          "bgm": "Opens with airy harp arpeggios and soft forest flute (88 BPM) as the sunbird glides through mist; warms with acoustic plucked strings at 0:11; flows into serene classical Tamil veena and bansuri at 0:24; resolves in a tender, uplifting string swell at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Delicate hummingbird-like wing hum fading into hushed stillness"
+            },
+            {
+              "time": "0:06",
+              "cue": "Silky petal shimmer chime + soft morning dewdrop plink"
+            },
+            {
+              "time": "0:13",
+              "cue": "Gentle bird chirp + cozy nest rustle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + crystal wind-chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm sunlit flute flourish + soft breeze through leaves"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded display font with deep forest-indigo outline, crisp cream fill, and '#F4A261' golden-blush karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Extreme close-up of a glowing, translucent Anicham blossom trembling slightly in morning mist as a tiny crimson sunbird freezes mid-hover inches away, holding his breath.",
+            "graphics_and_overlays": "Soft shimmering label: 'THE WORLD'S MOST DELICATE FLOWER'",
+            "audio_and_sfx": "Airy harp glissando + hushed wing-hover fade.",
+            "on_screen_caption_en": "One sigh can bruise an Anicham petal! 🌸"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "The crimson sunbird admires the Anicham flower's spun-moonlight petals while the blossom sways proudly on its stem, convinced nothing in the valley could be softer.",
+            "graphics_and_overlays": "Playful sparkle halo around the flower: 'Softness Level: 100%'",
+            "audio_and_sfx": "Silky chime + gentle forest flute melody.",
+            "on_screen_caption_en": "The proud Anicham thought nothing on Earth was softer..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The sunbird bows politely to the blossom, then glides over to a cozy woven branch where his partner gently tucks a downy feather around a tiny shivering chick.",
+            "graphics_and_overlays": "Warm golden heart-ripple glowing softly over the nest.",
+            "audio_and_sfx": "Tender bird chirp + warm plucked acoustic strings.",
+            "on_screen_caption_en": "Then he watched his partner's gentle, caring heart!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Side-by-side split shimmer: the luminous Anicham petal floats on one side while the loving sunbirds nuzzle on the other, merging into a ribbon of golden light.",
+            "graphics_and_overlays": "Callout banner: 'Anicham is soft... Loved one is softer still!'",
+            "audio_and_sfx": "Rising bamboo flute transition into classical veena.",
+            "on_screen_caption_en": "Even the Anicham couldn't match her tender nature!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls amidst drifting blush Anicham petals. Each Tamil seer illuminates in 4+3 cadence with a glowing dewdrop karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + dewdrop highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நன்னீரை வாழி அனிச்சமே நின்னினும் / மென்னீரள் யாம்வீழ் பவள்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated storybook vignette showing Thiruvalluvar gently blessing a glowing Anicham blossom, followed by warm scenes of family kindness and affectionate care.",
+            "graphics_and_overlays": "Icon flow: 'Anicham Blossom 🌸 ➔ Bless You! ➔ Cherished Heart = Even Gentler 💛'",
+            "audio_and_sfx": "Warm orchestral strings + soft celesta bells.",
+            "on_screen_caption_en": "Bless you, soft Anicham—yet my beloved is gentler still!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "The two sunbirds perch together beside the glowing Anicham flower in golden morning light as a single petal drifts toward the camera, looping smoothly to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1111 · Chapter 112: Praise of Beauty'",
+            "audio_and_sfx": "Gentle flute cadence + sparkling morning chime.",
+            "on_screen_caption_en": "True gentleness outshines even nature's softest petal. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1111,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தமிழ் இலக்கியத்தின் புகழ்பெற்ற 'அனிச்சம் பூவின்' மென்மையைச் சிட்டுத்தேன்சிட்டுப் பறவைகளின் அழகிய காட்டுக் கதையாகச் சொல்லி, காமத்துப்பால் நலம்புனைந்துரைத்தல் அதிகாரத்தைக் குழந்தைகளுக்கு இனிமையாக அறிமுகப்படுத்துகிறது.",
+          "hook_0_to_3s": "ஒரு சின்ன மூச்சுக்காற்று பட்டாலே அனிச்சம் பூ வாடிவிடும்; அதனால் தேன்சிட்டு இறக்கையைக் கூட அசைக்காமல் மிதந்தது!",
+          "story": "பனி படர்ந்த பள்ளத்தாக்குத் தோட்டத்தில் ஒரு சிவப்புத் தேன்சிட்டு தன் அன்புத் துணைக்காக உலகத்திலேயே மிகவும் மென்மையான பூவைத் தேடிப் பறந்தது. அங்கே நிலவொளி போல் ஜொலிக்கும் அனிச்சம் பூவைக் கண்டது. மோந்து பார்த்தாலே வாடிவிடும் தன் மென்மையை நினைத்து அந்தப் பூ பெருமையாக அசைந்தது. தேன்சிட்டு அந்தப் பூவை மதிப்புடன் வணங்கியது; பிறகு தன் துணை குளிரில் நடுங்கும் குஞ்சுக்கு மெல்லிய இறகை அன்போடு போர்த்துவதைப் பார்த்தது. அனிச்சம் பூவே, நீ மிகவும் மென்மையானவள் தான்; ஆனால் என் அன்புத் துணையின் மென்மை உன்னைவிட மேலானது என்று இனிமையாகக் கூவியது.",
+          "kural_recitation": {
+            "tamil_text": "நன்னீரை வாழி அனிச்சமே நின்னினும்\nமென்னீரள் யாம்வீழ் பவள்.",
+            "native_pronunciation_guide": "நன்-னீ-ரை · வா-ழி · அனிச்-ச-மே · நின்-னி-னும் | மென்-னீ-ரள் · யாம்-வீழ் · ப-வள் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அனிச்சம் பூவே, எல்லாப் பூக்களிலும் நீ மிகவும் நல்ல மென்மை இயல்பு கொண்டவள், நீ வாழ்க! ஆனாலும் நான் அன்பு கொள்ளும் என் துணையின் இயல்பு உன்னைவிடவும் மென்மையானது என்று திருவள்ளுவர் அழகாகப் பாராட்டுகிறார்.",
+          "closing_line": "உண்மையான அன்பின் மென்மை, இயற்கையின் மெல்லிய பூவையும் வென்றுவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரு மூச்சுக்காற்றில் வாடும் அனிச்சம் பூ! 🌸"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தன்னைவிட மென்மையானது எதுவுமில்லை என்றது அனிச்சம்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பின்னர் தன் துணையின் அன்பான மென்மையைப் பார்த்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அனிச்சம் பூவைவிட அவள் இயல்பு இன்னும் மென்மை!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நன்னீரை வாழி அனிச்சமே நின்னினும் / மென்னீரள் யாம்வீழ் பவள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அனிச்சமே நீ வாழ்க! என் அன்புக்குரியவள் உன்னைவிட மென்மையானவள்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உண்மையான அன்பின் மென்மை பூவையும் வென்றுவிடும். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1111,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Introduces the legendary Tamil 'Anicham' flower (famed for wilting from a mere scent) through a gentle forest sunbird fable, conveying classical poetic devotion in a warm, age-appropriate way for ages 5–12.",
+          "hook_0_to_3s": "A single sigh can bruise an Anicham petal, so the little sunbird hovered without flapping.",
+          "story": "In a misty valley garden, a crimson sunbird searched for the softest treasure to line a nest for his lifelong partner. He found the legendary Anicham flower, whose petals felt like spun moonlight and wilted if anyone even smelled them up close. The blossom rustled proudly, sure nothing on Earth was gentler. The sunbird bowed respectfully to the flower, then glanced back at his partner softly tucking a stray feather under a shivering chick. He chirped with quiet admiration: the Anicham was truly wondrous, yet his beloved companion's gentle nature was softer still.",
+          "kural_recitation": {
+            "tamil_text": "நன்னீரை வாழி அனிச்சமே நின்னினும்\nமென்னீரள் யாம்வீழ் பவள்.",
+            "native_pronunciation_guide": "NAN-nee-rai VAA-zhi UH-nich-cha-may NIN-ni-num / MEN-nee-ral YAAM-veezh PUH-val"
+          },
+          "meaning": "In this famous opening verse of Chapter 112, Thiruvalluvar speaks directly to the mythical Anicham flower—said to be so delicate that even a sniff makes it droop! He blesses the flower for its rare softness, yet says the person he loves has an even gentler, more tender nature.",
+          "closing_line": "True gentleness outshines even nature's softest petal.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "One sigh can bruise an Anicham petal! 🌸"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The proud Anicham thought nothing on Earth was softer..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then he watched his partner's gentle, caring heart!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Even the Anicham couldn't match her tender nature!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நன்னீரை வாழி அனிச்சமே நின்னினும் / மென்னீரள் யாம்வீழ் பவள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Bless you, soft Anicham—yet my beloved is gentler still!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "True gentleness outshines even nature's softest petal. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1112,
+      "chapter_number": 112,
+      "chapter_name_tamil": "நலம்புனைந்துரைத்தல்",
+      "chapter_name_english": "The Praise of her Beauty",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "Why No Park Flower Can Match Someone You Miss!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "When you love and miss someone dearly, your heart sees reminders of them everywhere—yet no ordinary sight seen by all can truly equal their one-of-a-kind warmth.",
+      "master_script": {
+        "hook_0_to_3s": "Stop chasing every blue flower in the park—none of them look like her!",
+        "story": "Ten-year-old Kavya tugged her friend Nikhil's sleeve as they walked home from school, painting a welcome-back card for Kavya's older sister Meera, who was returning after a year away. Every time they passed a pond lily or roadside lotus, Nikhil stopped dead in his tracks, insisting its bright petals matched Meera's laughing eyes. Kavya shook her head with a playful smirk: everyone who walked down the lane saw those pond flowers every single day! Nikhil paused, looked at his paintbrush, and chuckled. He wasn't really confusing flowers with Meera—he just missed his favorite storyteller so much that his heart kept spotting pieces of her everywhere.",
+        "kural_narration": {
+          "tamil_line1": "மலர்காணின் மையாத்தி நெஞ்சே இவள்கண்",
+          "tamil_line2": "பலர்காணும் பூவொக்கும் என்று.",
+          "pronunciation_syllables": "Ma-lar-kaa-nin Mai-yaath-thi Nen-je I-val-kan | Pa-lar-kaa-num Poo-vok-kum En-dru",
+          "iso_15919": "malarkāṇiṉ maiyātti neñcē ivaḷkaṇ / palarkāṇum pūvokkum eṉṟu.",
+          "recitation_cadence_note": "Playful, teasingly affectionate cadence (~92 BPM). Give a light, witty nudge to 'Malarkaanin Maiyaaththi Nenje' (gently scolding one's own heart), pause after 'Ivalkan', and land warmly on 'Palarkaanum Poovokkum Endru'."
+        },
+        "kid_friendly_meaning": "Here, Thiruvalluvar playfully teases his own heart! Whenever he sees a blooming lotus or lily, his heart gets distracted thinking it looks like his beloved's bright eyes. He reminds his heart: ordinary flowers are seen by everyone, so how could they ever match the one-of-a-kind sparkle of someone you truly love?",
+        "memorable_closing_line": "Love gives the heart its own lens, turning one cherished face into a wonder no garden can match."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant sunlit 2.5D storybook animation with lively park foliage, shimmering pond reflections, and expressive hand-painted watercolor sketchbook accents.",
+          "color_palette": [
+            "#3A86FF (Pond Lily Azure)",
+            "#FFBE0B (Afternoon Sun Gold)",
+            "#FB5607 (Watercolor Coral)",
+            "#8AC926 (Park Grass Green)",
+            "#1D3557 (Deep Sketchbook Navy)"
+          ],
+          "character_design": "Kavya (age 10): braided dark hair with a coral ribbon, carrying a rolled welcome banner and bright indigo backpack. Nikhil (age 10): tousled hair, paint-smudged denim vest, holding a pocket watercolor tin and brush. A lively neighborhood park with a stone lotus pond and wooden footbridge.",
+          "motion_graphics_and_icons": "Playful cartoon magnifying rings popping over pond flowers with a comical 'NOT QUITE!' stamp, a floating heart-shaped camera lens, and a golden Olai Chuvadi scroll bordered by blue lilies."
+        },
+        "audio_direction": {
+          "bgm": "Starts with bouncy acoustic guitar and marimba banter groove (106 BPM) as the two friends walk; softens into warm piano chords at 0:18; transitions at 0:24 to expressive Tamil flute and veena; finishes with an upbeat sunlit acoustic coda at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Playful footsteps halt + crisp backpack rustle"
+            },
+            {
+              "time": "0:06",
+              "cue": "Soft pond water ripple + cartoon pop as Nikhil points at a lily"
+            },
+            {
+              "time": "0:15",
+              "cue": "Warm chuckle + paintbrush swish on paper"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden scroll unfurl + delicate water-harp chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bright bell cadence + happy park bird trill"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold friendly rounded sans-serif with deep navy outline, crisp white fill, and '#FFBE0B' sunlit-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Kavya playfully pulls Nikhil's sleeve back from the edge of a blooming park pond while Nikhil leans way over, squinting intently at a bright blue water lily.",
+            "graphics_and_overlays": "Speech-bubble pop: 'STOP CHASING FLOWERS!'",
+            "audio_and_sfx": "Bouncy marimba pickup + quick sneaker skid.",
+            "on_screen_caption_en": "\"Stop chasing every blue flower in the park!\" 🪷"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Walking along the park path with a half-painted 'Welcome Home Meera!' card, Nikhil keeps stopping at every lotus and lily, insisting each flower matches Meera's bright eyes.",
+            "graphics_and_overlays": "Playful dotted comparison lines from flowers to a blank portrait sketch.",
+            "audio_and_sfx": "Lively acoustic guitar + soft pond splash.",
+            "on_screen_caption_en": "Nikhil kept thinking every pond lily matched Meera's eyes!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavya gestures toward joggers, cyclists, and ducks all strolling right past the everyday pond lilies. Nikhil blinks, looks at his brush, and laughs at his own daydreaming.",
+            "graphics_and_overlays": "Animated thought bubble: 'Everyone sees pond flowers—only we know her smile!'",
+            "audio_and_sfx": "Playful woodblock tap + friendly laugh.",
+            "on_screen_caption_en": "Kavya teased: everyone sees pond flowers every single day!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nikhil paints a warm, glowing portrait from memory on the card as floating flower petals swirl away into a golden ribbon unfurling a palm-leaf scroll.",
+            "graphics_and_overlays": "Shimmering phrase: 'When you miss someone, your heart spots them everywhere!'",
+            "audio_and_sfx": "Warm piano chord swelling into classical flute.",
+            "on_screen_caption_en": "His heart just missed her so much it saw her everywhere! 💛"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls over the sunlit lotus pond. Each Tamil seer glows in 4+3 rhythm with a bouncing azure-and-gold petal marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing petal karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "மலர்காணின் மையாத்தி நெஞ்சே இவள்கண் / பலர்காணும் பூவொக்கும் என்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful animation of a cartoon heart getting starry-eyed at a garden of flowers, while Thiruvalluvar gently taps the heart with a smile, showing how a loved one's warmth is truly unique.",
+            "graphics_and_overlays": "Icon flow: 'Everyday Flowers 🪷 ≠ One-of-a-Kind Loved One ✨'",
+            "audio_and_sfx": "Warm strings + light celesta twinkle.",
+            "on_screen_caption_en": "Why confuse ordinary flowers with someone so one-of-a-kind?"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavya and Nikhil hold up their finished vibrant welcome card together on the wooden bridge as a single blue lily petal drifts past the lens to loop back to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1112 · Chapter 112: Praise of Beauty'",
+            "audio_and_sfx": "Upbeat acoustic guitar chord + sparkling park chime.",
+            "on_screen_caption_en": "Love turns one cherished face into a wonder no garden can match. 🎨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1112,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "நெஞ்சோடு பேசும் திருவள்ளுவரின் நகைச்சுவையான நலம்புனைந்துரைத்தலை, வெளிநாட்டிலிருந்து திரும்பும் அக்காவிற்காக வரவேற்பு அட்டை வரையும் நண்பர்களின் உரையாடலாகக் குழந்தைகளுக்கு இயல்பாகப் புரியவைக்கிறது.",
+          "hook_0_to_3s": "பூங்காவில் பார்க்கிற நீலப் பூவை எல்லாம் துரத்தாதே—அவ எதுவுமே அவங்களைப் போல இல்லை!",
+          "story": "பத்து வயது காவியா தன் நண்பன் நிகிலின் சட்டையைப் பிடித்து இழுத்தாள். ஒரு வருடம் கழித்து ஊருக்குத் திரும்பும் காவியாவின் அக்கா மீராவுக்கு இருவரும் வரவேற்பு அட்டை வரைந்துகொண்டிருந்தனர். வழியில் எந்தக் குளத்து மலரைப் பார்த்தாலும் நிகில் நின்று, 'இதோ பார், மீரா அக்காவின் சிரிக்கும் கண்கள் போலவே இருக்கு!' என்றான். காவியா குறும்பாகச் சிரித்து, 'இந்தக் குளத்துப் பூக்களைத் தெருவில் போகிற எல்லாருமே தினமும் பார்க்கிறாங்க, அது எப்படி நம் அக்காவின் கண்களுக்கு இணையாகும்?' என்றாள். நிகிலும் சிரித்துக்கொண்டான்; அன்பும் ஏக்கமும் நிறைந்த மனதுக்குப் பார்க்கிற இடமெல்லாம் பிடித்தவர்களின் நினைவுதானே தோன்றும்!",
+          "kural_recitation": {
+            "tamil_text": "மலர்காணின் மையாத்தி நெஞ்சே இவள்கண்\nபலர்காணும் பூவொக்கும் என்று.",
+            "native_pronunciation_guide": "மலர்-கா-ணின் · மை-யாத்-தி · நெஞ்-சே · இவள்-கண் | பலர்-கா-ணும் · பூ-வொக்-கும் · என்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நெஞ்சே! எல்லாரும் பார்க்கும் சாதாரணப் பூக்கள் என் அன்புக்குரியவளின் கண்களைப் போல இருக்கும் என்று நினைத்து, மலரைக் கண்டதும் மயங்கி நிற்கிறாயே! அன்பால் நெஞ்சில் நிறைந்தவர்களின் தனி அழகுக்கு எந்தப் பூவும் இணையாகாது என்று திருவள்ளுவர் தன் நெஞ்சையே செல்லமாகக் கேலி செய்கிறார்.",
+          "closing_line": "உண்மையான அன்புக்கு, எந்தத் தோட்டத்து மலரையும் விட நேசிப்பவர்களின் முகமே தனி அழகு.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"பூங்காவின் பூக்களை எல்லாம் துரத்தாதே!\" 🪷"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஒவ்வொரு மலரும் அக்காவின் கண்கள் போலவே இருக்கு என்றான் நிகில்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "எல்லாரும் பார்க்கும் பூ எப்படி அவங்களுக்கு இணையாகும் என்றாள் காவியா!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அன்புள்ள மனதுக்குப் பார்க்கிற இடமெல்லாம் பிடித்தவர் நினைவே! 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மலர்காணின் மையாத்தி நெஞ்சே இவள்கண் / பலர்காணும் பூவொக்கும் என்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பலரும் காணும் பூவைக் கண்டு மயங்காதே நெஞ்சே!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நேசிப்பவர்களின் தனி அழகுக்கு எந்தத் தோட்டமும் இணையில்லை. 🎨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1112,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's witty self-address ('O my heart, you get confused whenever you see flowers!') into relatable friend banter about missing a traveling older sister, keeping the classical charm intact for ages 5–12.",
+          "hook_0_to_3s": "Stop chasing every blue flower in the park—none of them look like her!",
+          "story": "Ten-year-old Kavya tugged her friend Nikhil's sleeve as they walked home from school, painting a welcome-back card for Kavya's older sister Meera, who was returning after a year away. Every time they passed a pond lily or roadside lotus, Nikhil stopped dead in his tracks, insisting its bright petals matched Meera's laughing eyes. Kavya shook her head with a playful smirk: everyone who walked down the lane saw those pond flowers every single day! Nikhil paused, looked at his paintbrush, and chuckled. He wasn't really confusing flowers with Meera—he just missed his favorite storyteller so much that his heart kept spotting pieces of her everywhere.",
+          "kural_recitation": {
+            "tamil_text": "மலர்காணின் மையாத்தி நெஞ்சே இவள்கண்\nபலர்காணும் பூவொக்கும் என்று.",
+            "native_pronunciation_guide": "MUH-lar-kaa-nin MAI-yaath-thi NEN-jay EE-val-kan / PUH-lar-kaa-num POO-vok-kum EN-dru"
+          },
+          "meaning": "Here, Thiruvalluvar playfully teases his own heart! Whenever he sees a blooming lotus or lily, his heart gets distracted thinking it looks like his beloved's bright eyes. He reminds his heart: ordinary flowers are seen by everyone, so how could they ever match the one-of-a-kind sparkle of someone you truly love?",
+          "closing_line": "Love gives the heart its own lens, turning one cherished face into a wonder no garden can match.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Stop chasing every blue flower in the park!\" 🪷"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Nikhil kept thinking every pond lily matched Meera's eyes!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Kavya teased: everyone sees pond flowers every single day!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "His heart just missed her so much it saw her everywhere! 💛"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மலர்காணின் மையாத்தி நெஞ்சே இவள்கண் / பலர்காணும் பூவொக்கும் என்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Why confuse ordinary flowers with someone so one-of-a-kind?"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Love turns one cherished face into a wonder no garden can match. 🎨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1113,
+      "chapter_number": 112,
+      "chapter_name_tamil": "நலம்புனைந்துரைத்தல்",
+      "chapter_name_english": "The Praise of her Beauty",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Five-Clue Nature Portrait Riddle!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Classical Tamil poetry celebrates those we cherish by borrowing nature's purest treasures—graceful bamboo, fresh shoots, gleaming pearls, natural fragrance, and bright expressive eyes.",
+      "master_script": {
+        "hook_0_to_3s": "Can you paint someone's portrait using only bamboo, a mango leaf, and a single pearl?",
+        "story": "In an ancient riverside workshop, eleven-year-old woodcarver's apprentice Ilanko unrolled a curious riddle from a traveling singer: 'Carve a wooden medallion of my beloved wife, whom you have never met! Her shoulders are graceful bamboo, her glow is a tender new leaf, her smile holds sea pearls, the breeze carries her natural sweetness, and her bright eyes shine sharp as a ceremonial lance.' At first Ilanko scratched his head—how do you carve a leaf and a breeze into a face? Then he realized each clue wasn't literal; the singer was using nature's five finest wonders to describe the warmth and grace of someone he loved.",
+        "kural_narration": {
+          "tamil_line1": "முறிமேனி முத்தம் முறுவல் வெறிநாற்றம்",
+          "tamil_line2": "வேலுண்கண் வேய்த்தோ ளவட்கு.",
+          "pronunciation_syllables": "Mu-ri-me-ni Muth-tham Mu-ru-val Ve-ri-naat-ram | Ve-lun-kan Veyth-tho La-vat-ku",
+          "iso_15919": "muṟimēṉi muttam muṟuval veṟināṟṟam / vēluṇkaṇ vēyttō ḷavaṭku.",
+          "recitation_cadence_note": "Crisp, rhythmic storytelling cadence (~94 BPM). Let the musical alliteration of 'Murimeni · Muththam · Muruval' sparkle lightly, flow cleanly through 'Verinaatram', pause gently, and finish with poised elegance on 'Velunkan Veyththo Lavatku'."
+        },
+        "kid_friendly_meaning": "In just seven compact Tamil words, Thiruvalluvar paints a classic five-part word-portrait! He compares a cherished person's grace to slender bamboo, fresh young leaves, pearly smiles, natural floral sweetness, and bright lance-sharp eyes—showing how poetry turns nature into a mirror of affection.",
+        "memorable_closing_line": "When you treasure someone deeply, all of nature lends its finest colors to describe them."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm historical Chola-era 2.5D storybook animation with sunlit teakwood workshop dust motes, glowing palm-leaf riddle scrolls, and luminous nature-icon vignettes.",
+          "color_palette": [
+            "#606C38 (Bamboo & Tender Shoot Olive)",
+            "#DDA15E (Carved Teakwood Amber)",
+            "#FEFAE0 (Sea Pearl Ivory)",
+            "#283618 (Ancient Forest Moss)",
+            "#BC6C25 (Warm Terracotta Ochre)"
+          ],
+          "character_design": "Ilanko (age 11): nimble artisan apprentice wearing a handloom cream cotton tunic with an ochre sash, wooden mallet and chisel tucked into his apron, expressive dark eyes full of curiosity. Ancient riverside wooden workshop with hanging brass lamps and carved panels.",
+          "motion_graphics_and_icons": "Five floating riddle-tiles (slender bamboo, tender mango shoot, gleaming pearl, swirling jasmine breeze, shining golden lance) that magically assemble into a warm stylized portrait medallion, transitioning into an Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with intriguing mridangam pulse and plucked lute/veena motif (98 BPM) evoking an ancient village riddle; blooms with shimmering santoor arpeggios at 0:13; shifts at 0:24 into classical Tamil veena and flute; concludes with a celebratory folk-orchestral chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Parchment scroll unroll + mysterious wooden chime"
+            },
+            {
+              "time": "0:07",
+              "cue": "Five quick musical pops—bamboo tap, leaf rustle, pearl ping, breeze whoosh, metal shimmer"
+            },
+            {
+              "time": "0:16",
+              "cue": "Gentle chisel tap on teakwood + warm lightbulb-chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + classical temple bell resonance"
+            },
+            {
+              "time": "0:43",
+              "cue": "Triumphant veena flourish + warm riverside breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Crisp carved-storybook rounded font with deep moss-brown outline, ivory fill, and '#DDA15E' teak-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Young apprentice Ilanko holds up a wooden carving block while three glowing floating objects—a green bamboo stalk, a tender mango leaf, and a shimmering pearl—orbit around his chisel.",
+            "graphics_and_overlays": "Riddle title card: '5 NATURE CLUES ➔ 1 PORTRAIT!'",
+            "audio_and_sfx": "Scroll unroll + curious plucked veena riff.",
+            "on_screen_caption_en": "Paint a portrait using bamboo, a leaf, and a pearl? 🎋🐚"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Inside a sunlit ancient village workshop, Ilanko reads a traveling bard's riddle-scroll aloud as five animated nature emblems pop out of the parchment one by one.",
+            "graphics_and_overlays": "Clue checklist: '1. Bamboo · 2. Tender Leaf · 3. Pearl · 4. Sweet Breeze · 5. Bright Lance'",
+            "audio_and_sfx": "Five rhythmic nature chimes + lively mridangam pulse.",
+            "on_screen_caption_en": "A traveling bard sent Ilanko five nature clues to carve!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ilanko tilts his head, then sketches swiftly: the bamboo curve becomes graceful posture, the pearl becomes a joyful smile, and the lance becomes bright, expressive eyes.",
+            "graphics_and_overlays": "Glowing golden lines connecting each nature clue to a warm artistic sketch.",
+            "audio_and_sfx": "Crisp wood-carving shavings + sparkling santoor run.",
+            "on_screen_caption_en": "Every clue was poetry for warmth, grace, and bright eyes!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The finished carved teakwood medallion glows in the warm workshop light as its five golden nature motifs lift off the wood to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Caption ribbon: 'Tamil Poetry Paints Love with Nature's Best!'",
+            "audio_and_sfx": "Classical bamboo flute rising smoothly.",
+            "on_screen_caption_en": "Poets borrow nature's best treasures to praise loved ones! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls across the riverside workshop terrace. Each Tamil seer lights up in 4+3 cadence with a bouncing glowing pearl marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing pearl highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "முறிமேனி முத்தம் முறுவல் வெறிநாற்றம் / வேலுண்கண் வேய்த்தோ ளவட்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Five sunlit watercolor panels glide smoothly across the screen—swaying bamboo, fresh mango shoots, gleaming ocean pearls, fragrant blossoms, and sparkling expressive eyes.",
+            "graphics_and_overlays": "Clean five-icon frieze: '🎋 Bamboo · 🌿 Leaf · 🐚 Pearl · 🌸 Scent · ✨ Bright Eyes'",
+            "audio_and_sfx": "Warm lyrical orchestral strings + gentle bell chimes.",
+            "on_screen_caption_en": "In just 7 words, Thiruvalluvar paints a 5-part nature portrait!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Ilanko hands the finished wooden medallion to the delighted traveling bard by the river as bamboo leaves and a glowing pearl drift toward the camera to loop cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1113 · Chapter 112: Praise of Beauty'",
+            "audio_and_sfx": "Joyful veena cadence + crisp workshop chime.",
+            "on_screen_caption_en": "Nature lends its finest colors to describe those we treasure. 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1113,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மூங்கில் தோள், மாந்தளிர் மேனி, முத்துப் பல், இயற்கை மணம், வேல்விழி என்ற ஐந்து சங்கத் தமிழ் உவமைகளையும், பழந்தமிழ் மரச்சிற்பியின் புதிர்க் கதையாகக் குழந்தைகளுக்கு வண்ணமயமாக விளக்குகிறது.",
+          "hook_0_to_3s": "வெறும் மூங்கில், மாந்தளிர், ஒரு முத்து—இவற்றை மட்டும் வைத்து ஒருவரின் உருவத்தை வரைய முடியுமா?",
+          "story": "பழங்கால ஆற்றங்கரைச் சிற்பக் கூடத்தில் பதினொரு வயது மாணவன் இளங்கோவுக்குப் பாணர் ஒருவர் விநோதமான ஓலைச்சுவடி அனுப்பினார். 'நீ இதுவரை பார்க்காத என் அன்பு மனைவியின் உருவத்தை மரத்தில் செதுக்கு! அவளது தோள் அழகிய மூங்கில், மேனி இளந்தளிர், சிரிப்பு கடல் முத்து, மணம் இயற்கைப் பூந்தென்றல், கண்கள் கூர்மையான வேல்!' என்று அதில் எழுதியிருந்தது. முதலில் தலையைச் சொறிந்த இளங்கோவுக்குப் பின்னர்தான் புதிர் புரிந்தது: பாணர் தன் அன்புக்குரியவரின் நளினத்தையும் புன்னகையையும் இயற்கையின் ஐந்து அழகிய உவமைகளால் கவிதையாக வர்ணித்திருந்தார்!",
+          "kural_recitation": {
+            "tamil_text": "முறிமேனி முத்தம் முறுவல் வெறிநாற்றம்\nவேலுண்கண் வேய்த்தோ ளவட்கு.",
+            "native_pronunciation_guide": "முறி-மே-னி · முத்-தம் · முறு-வல் · வெறி-நாற்-றம் | வே-லுண்-கண் · வேய்த்-தோ · ளவட்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மூங்கில் போன்ற தோளை உடைய அன்புக்குரியவளுக்கு இளந்தளிர் போன்ற மேனி, முத்துப் போன்ற புன்னகைப் பல், இயற்கையான நறுமணம், வேல் போன்ற ஒளிரும் கண்கள் என்று வெறும் ஏழு சொற்களில் இயற்கையின் ஐந்து அழகுகளையும் திருவள்ளுவர் கோத்துப் பாடுகிறார்!",
+          "closing_line": "மனதார நேசிப்பவர்களைப் போற்றும்போது, இயற்கையின் அழகெல்லாம் கவிதையாகித் துணை நிற்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மூங்கில், மாந்தளிர், முத்து வைத்து ஓவியம் வரையலாமா? 🎋🐚"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பாணர் அனுப்பிய ஐந்து இயற்கைப் புதிர்கள்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஒவ்வொரு குறிப்பும் அழகிய கவிதை உவமை!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "இயற்கையின் அழகால் அன்பை வர்ணிக்கும் தமிழ் மரபு! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "முறிமேனி முத்தம் முறுவல் வெறிநாற்றம் / வேலுண்கண் வேய்த்தோ ளவட்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஏழு சொற்களில் ஐந்து இயற்கை அழகுகளின் ஓவியம்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "நேசிப்பவர்களைப் போற்ற இயற்கையின் அழகெல்லாம் கவிதையாகும். 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1113,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's dense five-metaphor Sangam portrait (bamboo, tender shoot, pearl, natural fragrance, lance-bright eyes) into an engaging historical woodcarver's riddle so ages 5–12 appreciate classical Tamil poetic imagery.",
+          "hook_0_to_3s": "Can you paint someone's portrait using only bamboo, a mango leaf, and a single pearl?",
+          "story": "In an ancient riverside workshop, eleven-year-old woodcarver's apprentice Ilanko unrolled a curious riddle from a traveling singer: 'Carve a wooden medallion of my beloved wife, whom you have never met! Her shoulders are graceful bamboo, her glow is a tender new leaf, her smile holds sea pearls, the breeze carries her natural sweetness, and her bright eyes shine sharp as a ceremonial lance.' At first Ilanko scratched his head—how do you carve a leaf and a breeze into a face? Then he realized each clue wasn't literal; the singer was using nature's five finest wonders to describe the warmth and grace of someone he loved.",
+          "kural_recitation": {
+            "tamil_text": "முறிமேனி முத்தம் முறுவல் வெறிநாற்றம்\nவேலுண்கண் வேய்த்தோ ளவட்கு.",
+            "native_pronunciation_guide": "MOO-ri-may-ni MUTH-tham MOO-ru-val VEH-ri-naat-ram / VAY-lun-kan VAYTH-tho LUH-vat-ku"
+          },
+          "meaning": "In just seven compact Tamil words, Thiruvalluvar paints a classic five-part word-portrait! He compares a cherished person's grace to slender bamboo, fresh young leaves, pearly smiles, natural floral sweetness, and bright lance-sharp eyes—showing how poetry turns nature into a mirror of affection.",
+          "closing_line": "When you treasure someone deeply, all of nature lends its finest colors to describe them.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Paint a portrait using bamboo, a leaf, and a pearl? 🎋🐚"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A traveling bard sent Ilanko five nature clues to carve!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Every clue was poetry for warmth, grace, and bright eyes!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Poets borrow nature's best treasures to praise loved ones! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "முறிமேனி முத்தம் முறுவல் வெறிநாற்றம் / வேலுண்கண் வேய்த்தோ ளவட்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "In just 7 words, Thiruvalluvar paints a 5-part nature portrait!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Nature lends its finest colors to describe those we treasure. 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1114,
+      "chapter_number": 112,
+      "chapter_name_tamil": "நலம்புனைந்துரைத்தல்",
+      "chapter_name_english": "The Praise of her Beauty",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "Why the Blue Water Lilies Bowed Their Heads",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Warm, radiant grace in someone's eyes shines so brightly that even the loveliest sky-blue blossom seems to bow in quiet admiration.",
+      "master_script": {
+        "hook_0_to_3s": "At dawn in the flower market, every blue water lily bowed its head toward the damp stone.",
+        "story": "Nine-year-old Aarav sat quietly beside his mother's flower stall while early morning mist drifted over baskets of deep-blue kuvalai water lilies. His mother wore a single gold bangle and wove garlands with swift, gentle fingers, her eyes twinkling warmly as she greeted every sleepy neighbor by name. Just then, a cool dawn breeze swept through the courtyard, tipping the heavy blue lily stems downward toward the wet paving stones. Watching the blossoms dip right in front of his mother, Aarav smiled to himself: it looked as if the flowers had glanced up at her kind, sparkling eyes and bowed in shy respect.",
+        "kural_narration": {
+          "tamil_line1": "காணின் குவளை கவிழ்ந்து நிலன்நோக்கும்",
+          "tamil_line2": "மாணிழை கண்ணொவ்வேம் என்று.",
+          "pronunciation_syllables": "Kaa-nin Ku-va-lai Ka-vizhn-dhu Ni-lan-nok-kum | Maa-ni-zhai Kan-nov-vem En-dru",
+          "iso_15919": "kāṇiṉ kuvaḷai kaviḻntu nilaṉnōkkum / māṇiḻai kaṇṇovvēm eṉṟu.",
+          "recitation_cadence_note": "Serene, poetic dawn cadence (~86 BPM). Let 'Kaanin Kuvalai Kavizhndhu Nilannokkum' arc gently downward like a bowing flower stem, pause softly, and deliver 'Maanizhai Kannovvem Endru' with quiet, tender wonder."
+        },
+        "kid_friendly_meaning": "In this graceful verse, Thiruvalluvar imagines what would happen if sky-blue kuvalai water lilies actually had eyes to see! The moment they looked at this finely adorned person's radiant eyes, the lilies would admit, 'We could never match that beauty,' and droop their heads shyly toward the ground.",
+        "memorable_closing_line": "Real grace shines so warmly that even the proudest blossom bows in quiet admiration."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric, peaceful 2.5D slice-of-life animation bathed in misty indigo-and-peach dawn light, with glistening water droplets, brass flower basins, and delicate blue kuvalai petals.",
+          "color_palette": [
+            "#3F51B5 (Kuvalai Blue Lily)",
+            "#FFD6A5 (Dawn Courtyard Peach)",
+            "#D4AF37 (Fine Gold Bangle)",
+            "#4A7C59 (Wet Banana-Leaf Green)",
+            "#22223B (Misty Morning Slate)"
+          ],
+          "character_design": "Aarav (age 9): cozy knit sweater over a cotton shirt, sitting on a low wooden stool resting his chin on his hands. His mother: serene, warm-eyed flower weaver in a soft mustard-and-indigo saree with a gleaming gold bangle, deftly knotting jasmine and blue lilies. A lively yet hushed South Indian dawn flower market.",
+          "motion_graphics_and_icons": "Gentle swirling dawn-breeze lines tilting animated blue kuvalai blossoms downward with tiny shy speech-wisps, rippling brass water reflections, and a golden Olai Chuvadi scroll framed in indigo lilies."
+        },
+        "audio_direction": {
+          "bgm": "Begins with soft tanpura drone and delicate morning piano notes (86 BPM) capturing dawn stillness; weaves in gentle bansuri flute at 0:11; transitions at 0:24 into serene Tamil veena and bamboo flute; ends on a warm, glowing sunrise chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft morning breeze chime + distant temple dawn bell"
+            },
+            {
+              "time": "0:06",
+              "cue": "Gentle splash of water sprinkled over fresh flowers + soft bangle clink"
+            },
+            {
+              "time": "0:13",
+              "cue": "Cool breeze rustling petals downward with a delicate downward harp glide"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + soft water-drop chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm sunrise string shimmer + gentle morning bird call"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Graceful rounded storybook font with deep slate-indigo outline, warm white fill, and '#FFD6A5' sunrise-peach karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Soft misty close-up of a brass basin filled with deep-blue kuvalai water lilies at a quiet dawn flower stall; a breeze makes every blossom dip gracefully toward the wet stone floor.",
+            "graphics_and_overlays": "Quiet title shimmer: 'DAWN AT THE FLOWER MARKET'",
+            "audio_and_sfx": "Soft morning breeze + distant dawn bell.",
+            "on_screen_caption_en": "At dawn, every blue water lily bowed toward the stone. 🪷"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nine-year-old Aarav sits on a small wooden stool watching his mother weave fresh garlands with calm skill, her eyes crinkling warmly as neighbors stop by.",
+            "graphics_and_overlays": "Soft golden shimmer around her gold bangle and twinkling eyes.",
+            "audio_and_sfx": "Gentle water sprinkle + delicate bangle clink.",
+            "on_screen_caption_en": "Aarav watched his mother tie garlands with warm, twinkling eyes."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A cool breeze glides past the stall, gently bowing the blue kuvalai stems downward in unison right beside his mother's hands. Aarav smiles quietly at the poetic sight.",
+            "graphics_and_overlays": "Playful whisper-curve beside a bowing lily: 'We cannot match those eyes...'",
+            "audio_and_sfx": "Soft downward harp glissando + gentle breeze.",
+            "on_screen_caption_en": "In the breeze, the blue lilies seemed to bow in shy respect!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "One blue kuvalai reflection shimmers in the brass water basin and transforms into golden ink ripples that unroll the palm-leaf scroll.",
+            "graphics_and_overlays": "Ribbon text: 'If flowers could see, they would bow in awe!'",
+            "audio_and_sfx": "Serene bamboo flute rising over tanpura.",
+            "on_screen_caption_en": "Thiruvalluvar imagined the exact same shy flower bow! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls above the misty blue water lilies. Each Tamil seer glows in 4+3 rhythm with a floating indigo-and-gold dewdrop marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing dewdrop highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bansuri accompanying clear Kural recitation.",
+            "on_screen_caption_en": "காணின் குவளை கவிழ்ந்து நிலன்நோக்கும் / மாணிழை கண்ணொவ்வேம் என்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Whimsical animated blue lilies open tiny storybook eyes, glance at a radiant, kind-eyed figure adorned with fine gold jewels, and politely dip their heads toward the earth.",
+            "graphics_and_overlays": "Icon flow: 'If Blue Lily Could See 👀 ➔ Admires Radiant Eyes ✨ ➔ Bows Shyly 🪷'",
+            "audio_and_sfx": "Warm dawn strings + soft celesta notes.",
+            "on_screen_caption_en": "If kuvalai lilies could see, they'd bow knowing they can't compare!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Golden sunrise light spills across the market courtyard as Aarav hands his mother a fresh blue lily, and the camera glides back to the bowing blossoms in the brass basin to loop to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1114 · Chapter 112: Praise of Beauty'",
+            "audio_and_sfx": "Warm sunrise flute resolve + soft morning chime.",
+            "on_screen_caption_en": "Real grace makes even the proudest blossom bow in quiet admiration. 🌅"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1114,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "குவளை மலர்களுக்குக் காணும் ஆற்றல் இருந்தால் நாணித் தலைகவிழும் என்ற திருவள்ளுவரின் நுட்பமான கற்பனையை, அதிகாலைப் பூக்கடையில் தாயின் மாலை தொடுக்கும் அழகைப் பார்க்கும் சிறுவனின் அமைதியான காட்சியாக வடிவமைத்துள்ளது.",
+          "hook_0_to_3s": "அதிகாலைப் பூக்கடையில் ஈரமான தரை நோக்கி எல்லா நீலக் குவளை மலர்களும் தலைகுனிந்து நின்றன.",
+          "story": "ஒன்பது வயது ஆரவ் தன் அம்மாவின் பூக்கடை அருகே அமைதியாக உட்கார்ந்திருந்தான். பித்தளைப் பாத்திரம் நிறைய நீலக் குவளை மலர்கள் பனித்துளிகளோடு மின்னின. கையில் பொன் வளையல் அணிந்த அம்மா, அன்பும் கருணையும் பொங்கும் கண்களால் வருபவர்களை எல்லாம் வரவேற்று அழகாக மாலை தொடுத்தார். அப்போது வீசிய மெல்லிய அதிகாலைக் காற்றில் குவளை மலர்களின் தண்டுகள் அனைத்தும் மெதுவாகக் கீழே சாய்ந்து தரையைப் பார்த்தன. அம்மாவின் ஒளிரும் கண்களைப் பார்த்து அந்த மலர்கள் நாணத்தால் தலைவணங்குவது போலவே ஆரவுக்குத் தோன்றியது.",
+          "kural_recitation": {
+            "tamil_text": "காணின் குவளை கவிழ்ந்து நிலன்நோக்கும்\nமாணிழை கண்ணொவ்வேம் என்று.",
+            "native_pronunciation_guide": "கா-ணின் · குவ-ளை · கவிழ்ந்-து · நிலன்-நோக்-கும் | மா-ணி-ழை · கண்-ணொவ்-வேம் · என்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நீலக் குவளை மலர்களுக்குப் பார்க்கும் திறன் மட்டும் இருந்தால், சிறந்த அணிகலன்கள் அணிந்த இவளுடைய கண்களுக்கு நாம் ஒருபோதும் இணையாக மாட்டோம் என்று எண்ணி நாணத்தால் தலைகவிழ்ந்து நிலத்தைப் பார்க்கும் என்று திருவள்ளுவர் கற்பனை நயத்தோடு பாடுகிறார்!",
+          "closing_line": "உண்மையான அன்பும் நளினமும் ஒளிரும்போது, அழகிய மலர்கள்கூட அமைதியாகத் தலைவணங்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அதிகாலையில் தரை நோக்கித் தலைகுனிந்த நீலக் குவளைகள். 🪷"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அன்பான கண்களோடு மாலை தொடுக்கும் அம்மாவைப் பார்த்தான் ஆரவ்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "காற்றில் சாய்ந்த மலர்கள் வணங்குவது போலவே இருந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "திருவள்ளுவரும் இதே அழகிய கற்பனையைப் பாடினார்! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "காணின் குவளை கவிழ்ந்து நிலன்நோக்கும் / மாணிழை கண்ணொவ்வேம் என்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "குவளைக்குக் கண் இருந்தால் நாணித் தலைகவிழ்ந்து நிலம் நோக்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உண்மையான நளினத்தின் முன் மலர்களும் அமைதியாக வணங்கும். 🌅"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1114,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's poetic conceit—blue kuvalai water lilies bowing to the ground if they had eyes to see—into a peaceful, sensory South Indian dawn flower-market scene relatable to ages 5–12.",
+          "hook_0_to_3s": "At dawn in the flower market, every blue water lily bowed its head toward the damp stone.",
+          "story": "Nine-year-old Aarav sat quietly beside his mother's flower stall while early morning mist drifted over baskets of deep-blue kuvalai water lilies. His mother wore a single gold bangle and wove garlands with swift, gentle fingers, her eyes twinkling warmly as she greeted every sleepy neighbor by name. Just then, a cool dawn breeze swept through the courtyard, tipping the heavy blue lily stems downward toward the wet paving stones. Watching the blossoms dip right in front of his mother, Aarav smiled to himself: it looked as if the flowers had glanced up at her kind, sparkling eyes and bowed in shy respect.",
+          "kural_recitation": {
+            "tamil_text": "காணின் குவளை கவிழ்ந்து நிலன்நோக்கும்\nமாணிழை கண்ணொவ்வேம் என்று.",
+            "native_pronunciation_guide": "KAA-nin KOO-vuh-lai KUH-vizhn-dhu NEE-lan-nok-kum / MAA-ni-zhai KUN-nov-vaym EN-dru"
+          },
+          "meaning": "In this graceful verse, Thiruvalluvar imagines what would happen if sky-blue kuvalai water lilies actually had eyes to see! The moment they looked at this finely adorned person's radiant eyes, the lilies would admit, 'We could never match that beauty,' and droop their heads shyly toward the ground.",
+          "closing_line": "Real grace shines so warmly that even the proudest blossom bows in quiet admiration.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "At dawn, every blue water lily bowed toward the stone. 🪷"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Aarav watched his mother tie garlands with warm, twinkling eyes."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "In the breeze, the blue lilies seemed to bow in shy respect!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Thiruvalluvar imagined the exact same shy flower bow! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "காணின் குவளை கவிழ்ந்து நிலன்நோக்கும் / மாணிழை கண்ணொவ்வேம் என்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "If kuvalai lilies could see, they'd bow knowing they can't compare!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Real grace makes even the proudest blossom bow in quiet admiration. 🌅"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1115,
+      "chapter_number": 112,
+      "chapter_name_tamil": "நலம்புனைந்துரைத்தல்",
+      "chapter_name_english": "The Praise of her Beauty",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Featherweight Flower Stem That Toppled the Stage!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Thiruvalluvar uses playful poetic exaggeration to show how extraordinarily delicate someone cherished can be—so even an unclipped flower stem feels like too heavy a burden!",
+      "master_script": {
+        "hook_0_to_3s": "Tink—wobble—BONK! One toothpick-sized flower stem just toppled the entire miniature dance stage!",
+        "story": "Twelve-year-old Ananya had spent all afternoon balancing a featherlight paper-petal crown on her wooden marionette dancer for the school puppet show. Her partner Dev hurried over and tucked one extra blossom onto the crown—forgetting to snip off its tiny green stem! Instantly, the dainty puppet tilted sideways, nudged a thimble of gold sequins, knocked over a stack of cardboard props, and sent a miniature toy drum rolling across the table with a comical thud-plonk! Both kids doubled over laughing. When something is balanced that delicately, even one tiny unclipped stem can tip the whole show.",
+        "kural_narration": {
+          "tamil_line1": "அனிச்சப்பூக் கால்களையாள் பெய்தாள் நுசுப்பிற்கு",
+          "tamil_line2": "நல்ல படாஅ பறை.",
+          "pronunciation_syllables": "A-nich-chap-pook Kaal-ka-lai-yaal Pey-dhaal Nu-sup-pir-ku | Nal-la Pa-taa-a Pa-rai",
+          "iso_15919": "aṉiccappūk kālkaḷaiyāḷ peytāḷ nucuppiṟku / nalla paṭāa paṟai.",
+          "recitation_cadence_note": "Lively, theatrical classical cadence (~94 BPM). Deliver 'Anichchappook Kaalkalaiyaal Peydhaal Nusuppirku' with playful dramatic suspense, pause cleanly, and give the elongated vowel in 'படாஅ' ('Pa-taa-a') its crisp classical Alapedai resonance before ending sharply on 'Parai'."
+        },
+        "kid_friendly_meaning": "In this wonderfully playful verse, Thiruvalluvar uses humorous poetic exaggeration! He says she wore ultra-light Anicham flowers without nipping off their tiny stems—and because she is so extraordinarily delicate, even that featherweight stem is too heavy for her slender waist, so no joyful celebration drums will sound!",
+        "memorable_closing_line": "Handle what is precious with care, because tiny details matter most."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive, bouncy 2.5D animated comedy in a sunlit craft-room puppet workshop with colorful cardboard scenery, shimmering sequins, and lively slapstick motion arcs.",
+          "color_palette": [
+            "#FF6B6B (Puppet Stage Velvet Red)",
+            "#4ECDC4 (Craft Table Mint)",
+            "#FFE66D (Sequin Star Gold)",
+            "#6A4C93 (Marionette Silk Plum)",
+            "#292F36 (Ink Outline Charcoal)"
+          ],
+          "character_design": "Ananya (age 12): hair tied up with a pencil, wearing a bright mint apron over a mustard tee, holding tiny craft scissors. Dev (age 11): energetic grin, rolled-up sleeves, holding a fresh flower with an unclipped stem. A charming tabletop puppet theater with a carved wooden dancer marionette and a miniature parai toy drum.",
+          "motion_graphics_and_icons": "Comic domino-chain arrows ('Tiny Stem ➔ Wobble ➔ Sequins ➔ Rolling Mini-Drum!'), exaggerated cartoon weight-scale tipping dramatically from a single petal stem, and a golden Olai Chuvadi scroll accented with playful drum ripples."
+        },
+        "audio_direction": {
+          "bgm": "Starts with bouncy pizzicato strings and quirky woodblock comedy rhythm (112 BPM) during the slapstick tumble; pauses playfully at 0:18; shifts at 0:24 into expressive classical Tamil veena and soft parai drum accents; closes with a cheerful, upbeat folk-marimba finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical tink, teeter-totter creak, and cartoonish bonk!"
+            },
+            {
+              "time": "0:08",
+              "cue": "Soft snip-free flower plop followed by rapid domino clatter and sparkling sequin shower"
+            },
+            {
+              "time": "0:14",
+              "cue": "Miniature toy drum rolling across wood with a funny 'thud-plonk!' + kids laughing"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + crisp classical parai beat"
+            },
+            {
+              "time": "0:43",
+              "cue": "Clean scissor snip + joyful mini-drum fanfare"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bouncy bold comic-storybook font with charcoal outline, bright white fill, and '#FFE66D' sequin-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Slow-motion slapstick freeze-frame: a single toothpick-sized green flower stem lands on a tiny wooden dancer puppet's crown as the whole miniature cardboard stage tilts wildly sideways!",
+            "graphics_and_overlays": "Comic impact starbursts: 'TINK! WOBBLE! BONK!'",
+            "audio_and_sfx": "Bouncy pizzicato sting + funny teeter-bonk sound.",
+            "on_screen_caption_en": "Tink—wobble—BONK! One tiny stem toppled the whole stage! 🎭"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rewind a few seconds: twelve-year-old Ananya carefully balances a featherlight paper-petal crown on the puppet, while Dev excitedly tucks on one extra flower without clipping its green stem.",
+            "graphics_and_overlays": "Flashing arrow pointing to the tiny unclipped stem: 'FORGOT TO SNIP!'",
+            "audio_and_sfx": "Quirky woodblock rhythm + playful flower plop.",
+            "on_screen_caption_en": "Dev added one flower—and forgot to snip its tiny stem!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Domino chaos! The puppet tips, flips a thimble of glittering gold sequins into the air, topples cardboard trees, and sends a miniature toy drum rolling right off the stage with a comical plonk. Ananya and Dev crack up laughing.",
+            "graphics_and_overlays": "Bouncing dotted trail following the rolling mini-drum: 'THUD-PLONK!'",
+            "audio_and_sfx": "Sparkling sequin cascade + rolling drum plonk + bright laughter.",
+            "on_screen_caption_en": "Sequins flew and the tiny toy drum went rolling away! 🥁"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ananya holds up the minuscule green stem beside a cartoon balance scale that tips dramatically like a boulder, morphing into a golden ribbon that unfurls the palm-leaf scroll.",
+            "graphics_and_overlays": "Playful badge: 'Poetic Exaggeration = Uyirvu Navirchi!'",
+            "audio_and_sfx": "Classical flute swoop transitioning to veena.",
+            "on_screen_caption_en": "When something is super delicate, even a tiny stem feels huge!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unrolls over the puppet theater arch. Each Tamil seer glows in 4+3 cadence with a bouncing golden Anicham-blossom karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing blossom highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena with gentle traditional parai rhythm accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அனிச்சப்பூக் கால்களையாள் பெய்தாள் நுசுப்பிற்கு / நல்ல படாஅ பறை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Whimsical storybook animation showing a dainty dancer wearing an Anicham blossom with its tiny stem still attached while comical miniature drums pause dramatically—illustrating Thiruvalluvar's witty hyperbole.",
+            "graphics_and_overlays": "Icon flow: 'Anicham Flower 🌸 + Unclipped Stem ➔ Too Heavy! ➔ Dramatic Drums Pause 🥁'",
+            "audio_and_sfx": "Playful orchestral pizzicato + light classical bell chime.",
+            "on_screen_caption_en": "Thiruvalluvar jokes: even an Anicham stem is too heavy for her!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Dev neatly snips the tiny green stem with craft scissors; the marionette balances gracefully on the restored miniature stage as a happy drumbeat sounds, looping cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1115 · Chapter 112: Praise of Beauty'",
+            "audio_and_sfx": "Crisp scissor snip + joyful folk-marimba finish.",
+            "on_screen_caption_en": "Handle what is precious with care—tiny details matter most. ✂️✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1115,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அனிச்சப் பூவின் காம்பைக் களையாமல் சூடியதால் அந்தச் சிறு காம்பின் பாரமே மென்மையான இடைக்கு அதிகமாகிவிட்டது என்ற திருவள்ளுவரின் நகைச்சுவையான உயர்வு நவிற்சி அணியை, பொம்மலாட்ட மேடையில் நிகழும் வேடிக்கையான கதையாகக் குழந்தைகளுக்கு வழங்குகிறது.",
+          "hook_0_to_3s": "டிங்—ஆட்டம்—டொம்! தீக்குச்சி அளவுள்ள ஒரே ஒரு பூக்காம்பு மொத்த பொம்மலாட்ட மேடையையும் சாய்த்துவிட்டது!",
+          "story": "பன்னிரண்டு வயது அனன்யா பள்ளிப் பொம்மலாட்ட நிகழ்ச்சிக்காக மரப் பொம்மையின் தலையில் இறகு போல் மென்மையான காகிதப் பூக்கிரீடத்தைச் சமமாகப் பொருத்தினாள். அவள் தோழன் தேவ் வேகமாக வந்து, கூடுதலாக ஒரு பூவை அதன் சின்னப் பச்சைக் காம்பைக் கிள்ளாமல் அப்படியே வைத்துவிட்டான்! உடனே அந்த மென்மையான பொம்மை ஒரு பக்கம் சாய்ந்து, ஜிகினா கிண்ணத்தைத் தட்டி, அட்டை மரங்களை உருட்டி, மேசை மேல் இருந்த குட்டிப் பறை பொம்மையைத் 'டொம்-டொம்' என உருள வைத்தது! இருவரும் விழுந்து விழுந்து சிரித்தனர்; மிக மென்மையான பொருளுக்கு ஒரு சின்னக் காம்பின் எடைகூட அதிகம்தான்!",
+          "kural_recitation": {
+            "tamil_text": "அனிச்சப்பூக் கால்களையாள் பெய்தாள் நுசுப்பிற்கு\nநல்ல படாஅ பறை.",
+            "native_pronunciation_guide": "அனிச்-சப்-பூக் · கால்-களை-யாள் · பெய்-தாள் · நுசுப்-பிற்-கு | நல்-ல · படா-அ · ப-றை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மிகவும் மென்மையானவளான இவள், அனிச்சம் பூவின் சிறிய காம்பைக்கூடக் கிள்ளாமல் சூடிவிட்டாள்; அந்தச் சின்னக் காம்பின் பாரமே அவள் மெல்லிய இடைக்குத் தாங்க முடியாத சுமையாகிவிடும், அதனால் இனி நல்ல மங்கலப் பறை ஒலிக்காது என்று திருவள்ளுவர் சுவையான நகைச்சுவை உயர்வு நவிற்சியோடு பாடுகிறார்!",
+          "closing_line": "மிக மென்மையானவற்றை அக்கறையோடு கையாள வேண்டும்; சின்ன விவரங்கள்தான் பெரிய மாற்றத்தைத் தரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டிங்—ஆட்டம்—டொம்! ஒரு சின்னக் காம்பு மேடையைச் சாய்த்தது! 🎭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தேவ் பூவின் சின்னக் காம்பைக் கிள்ளாமல் வைத்துவிட்டான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஜிகினா சிதறி, குட்டிப் பறை பொம்மை உருண்டு ஓடியது! 🥁"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மிக மென்மையானதற்குச் சின்னக் காம்பின் எடைகூட அதிகம்தான்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அனிச்சப்பூக் கால்களையாள் பெய்தாள் நுசுப்பிற்கு / நல்ல படாஅ பறை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "காம்பு நீக்காத அனிச்சப்பூவே அவள் இடைக்குப் பாரம் என்றார் வள்ளுவர்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "மென்மையானவற்றை அக்கறையோடு கையாள சின்ன விவரங்கள் முக்கியம். ✂️✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1115,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's famous poetic hyperbole (an unclipped Anicham flower stem being too heavy for a delicate waist, silencing celebratory drums) through a funny, age-appropriate puppet-theater slapstick mishap for ages 5–12.",
+          "hook_0_to_3s": "Tink—wobble—BONK! One toothpick-sized flower stem just toppled the entire miniature dance stage!",
+          "story": "Twelve-year-old Ananya had spent all afternoon balancing a featherlight paper-petal crown on her wooden marionette dancer for the school puppet show. Her partner Dev hurried over and tucked one extra blossom onto the crown—forgetting to snip off its tiny green stem! Instantly, the dainty puppet tilted sideways, nudged a thimble of gold sequins, knocked over a stack of cardboard props, and sent a miniature toy drum rolling across the table with a comical thud-plonk! Both kids doubled over laughing. When something is balanced that delicately, even one tiny unclipped stem can tip the whole show.",
+          "kural_recitation": {
+            "tamil_text": "அனிச்சப்பூக் கால்களையாள் பெய்தாள் நுசுப்பிற்கு\nநல்ல படாஅ பறை.",
+            "native_pronunciation_guide": "UH-nich-chap-pook KAAL-kuh-lai-yaal PAY-dhaal NOO-sup-pir-ku / NUL-luh PUH-taa-uh PUH-rai"
+          },
+          "meaning": "In this wonderfully playful verse, Thiruvalluvar uses humorous poetic exaggeration! He says she wore ultra-light Anicham flowers without nipping off their tiny stems—and because she is so extraordinarily delicate, even that featherweight stem is too heavy for her slender waist, so no joyful celebration drums will sound!",
+          "closing_line": "Handle what is precious with care, because tiny details matter most.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Tink—wobble—BONK! One tiny stem toppled the whole stage! 🎭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Dev added one flower—and forgot to snip its tiny stem!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Sequins flew and the tiny toy drum went rolling away! 🥁"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "When something is super delicate, even a tiny stem feels huge!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அனிச்சப்பூக் கால்களையாள் பெய்தாள் நுசுப்பிற்கு / நல்ல படாஅ பறை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Thiruvalluvar jokes: even an Anicham stem is too heavy for her!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Handle what is precious with care—tiny details matter most. ✂️✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1116,
+      "chapter_number": 112,
+      "chapter_name_tamil": "நலம்புனைந்துரைத்தல்",
+      "chapter_name_english": "The Praise of her Beauty",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Night the Stars Forgot Where the Moon Was!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Poet Thiruvalluvar playfully imagines even the stars losing their places in the sky because the radiant warmth of a beloved face shines just like the moon.",
+      "master_script": {
+        "hook_0_to_3s": "Clink, bump, tumble—half the stars in the sky just lost their places!",
+        "story": "Up on a tall neem branch, a sleepy barn owl named Uluka watched the tidy rows of evening stars suddenly drift out of line. One little star bumped into Orion; another spun in circles over the tiled roofs. Uluka tilted his round head and peered down into the moonlit courtyard below. There sat a gentle mother strumming a veena and singing a lullaby, her warm, joyful face glowing in the evening breeze. Uluka hooted softly in amusement: the bewildered stars genuinely could not tell which glow was the full moon above and which was her radiant face below!",
+        "kural_narration": {
+          "tamil_line1": "மதியும் மடந்தை முகனும் அறியா",
+          "tamil_line2": "பதியின் கலங்கிய மீன்.",
+          "pronunciation_syllables": "Ma-dhi-yum Ma-dan-dhai Mu-ga-num A-ri-yaa | Pa-dhi-yin Ka-lan-gi-ya Meen",
+          "iso_15919": "matiyum maṭantai mukaṉum aṟiyā / patiyiṉ kalaṅkiya mīṉ.",
+          "recitation_cadence_note": "Dreamy, twinkling nocturnal tempo (~88 BPM). Glide through the four opening seers ('Madhiyum · madandhai · muganum · ariyaa') with gentle wonder, pause lightly before line two, and give playful lift to 'பதியின் கலங்கிய மீன்' ('padhiyin kalangiya meen') as if stars are wobbling in delight."
+        },
+        "kid_friendly_meaning": "In this playful poetic compliment from Chapter 112, Thiruvalluvar imagines the stars in the night sky wandering off their orbits in pure confusion—because they cannot tell the difference between the bright full moon and the glowing face of someone deeply cherished!",
+        "memorable_closing_line": "When someone carries genuine warmth in their heart, even the night sky looks twice."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Luminous 2.5D storybook animation with velvety midnight indigo skies, pearlescent moonlight, delicate firefly-like star trails, and warm terracotta courtyard accents.",
+          "color_palette": [
+            "#1B263B (Velvet Midnight Indigo)",
+            "#415A77 (Starlight Slate Blue)",
+            "#F4E285 (Pearlescent Moon Gold)",
+            "#E0FBFC (Twinkling Star Silver)",
+            "#E07A5F (Warm Courtyard Terracotta)"
+          ],
+          "character_design": "Uluka the barn owl: tufted caramel-and-cream feathers, oversized curious amber eyes, perched on a swaying neem bough. Animated tiny stars with expressive blinking eyes and scarf-like comet tails. Below in the courtyard, a serene South Indian mother in a soft ivory-and-gold cotton saree playing a carved wooden veena.",
+          "motion_graphics_and_icons": "Dotted constellation lines snapping and curling into curly question marks, twin glowing moon-and-smile comparison rings, and a golden Olai Chuvadi scroll floating across the Milky Way."
+        },
+        "audio_direction": {
+          "bgm": "Opens with whimsical celesta and twinkling glockenspiel (96 BPM) as the stars bump around; softens at 0:11 into warm acoustic veena and gentle night crickets; deepens at 0:24 into classical Tamil bamboo flute and soft tanpura drone; finishes at 0:43 with a serene starry lullaby swell.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical crystalline chimes bumping together like tiny glass marbles"
+            },
+            {
+              "time": "0:05",
+              "cue": "Soft owl feather ruffle and curious double hoot"
+            },
+            {
+              "time": "0:12",
+              "cue": "Warm resonant veena string pluck drifting up from the courtyard"
+            },
+            {
+              "time": "0:18",
+              "cue": "Playful dizzy-star sparkle swirl as stars glance up and down"
+            },
+            {
+              "time": "0:24",
+              "cue": "Silvery stardust chime + golden palm-leaf scroll unfurling"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle twinkling chime cascade fading into a soft owl hoot"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded storybook sans-serif in crisp ivory with deep midnight-blue outline and '#F4E285' moon-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Tiny animated stars in a neat constellation suddenly wobble, bump elbows, and tumble sideways across the indigo sky in comical confusion.",
+            "graphics_and_overlays": "Curving dotted orbit lines snapping into sparkling '?' loops.",
+            "audio_and_sfx": "Playful glass-chime clinks + whimsical celesta run.",
+            "on_screen_caption_en": "Clink, bump—half the stars just lost their places! ✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Uluka the barn owl wakes on a swaying neem branch, blinking his big amber eyes as stars zigzag wildly past the moon instead of holding their usual spots.",
+            "graphics_and_overlays": "Floating constellation map shaking out of alignment.",
+            "audio_and_sfx": "Soft owl hoot + curious plucked strings + light star-whooshes.",
+            "on_screen_caption_en": "Uluka the owl watched the neat evening stars drift out of line."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Camera glides down from the neem branch into a serene courtyard where a mother strums a veena; her warm, joyful face glows softly in the moonlight as the stars peek down over the eaves.",
+            "graphics_and_overlays": "Gentle golden halo lines matching the curve of the moon above.",
+            "audio_and_sfx": "Warm veena melody + soft night breeze and cricket chorus.",
+            "on_screen_caption_en": "Down in the courtyard, a joyful face shone just like the moon!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Two tiny stars glance up at the full moon, then down at the glowing courtyard, scratching their sparkling heads while Uluka chuckles softly and spreads his wings toward a rising golden scroll.",
+            "graphics_and_overlays": "Playful split arrows: 'Moon up here? Or Moon down there?!'",
+            "audio_and_sfx": "Twinkling glockenspiel + warm bamboo flute transition.",
+            "on_screen_caption_en": "The stars couldn't tell which glow was the real moon! 🌙"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A glowing Olai Chuvadi unrolls across the starry sky. Each Tamil seer lights up in 4+3 rhythm as a tiny silver star hops along the syllables.",
+            "graphics_and_overlays": "Full Tamil couplet on golden scroll + hopping star karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and tanpura supporting clear Kural recitation.",
+            "on_screen_caption_en": "மதியும் மடந்தை முகனும் அறியா / பதியின் கலங்கிய மீன்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A wide poetic panorama shows the moon smiling softly on one side and warm family laughter glowing in courtyard windows below, while playful stars twinkle happily between both.",
+            "graphics_and_overlays": "Clean visual equation: 'Bright Moon + Beloved Warmth = Dazzled Stars!'",
+            "audio_and_sfx": "Warm orchestral strings + gentle harp arpeggios.",
+            "on_screen_caption_en": "Thiruvalluvar imagines stars wandering off course, dazzled by a cherished face!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Uluka settles comfortably on his neem branch and winks as the stars playfully try to line up again—one last star bumps its neighbor, looping seamlessly back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1116 · Chapter 112: The Praise of her Beauty'",
+            "audio_and_sfx": "Serene starry chime finale + soft owl hoot.",
+            "on_screen_caption_en": "Genuine warmth in the heart makes even the night sky look twice! ⭐"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1116,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Preserves Thiruvalluvar's vivid Sangam-style poetic imagination (மதியும் முகனும் அறியா விண்மீன்கள்) through a gentle nocturnal fable set above a traditional Tamil courtyard with a neem tree and veena lullaby, tailored for ages 5–12.",
+          "hook_0_to_3s": "டிங், டங், தடார்—வானத்து நட்சத்திரங்கள் எல்லாம் வரிசையை விட்டு இடிச்சுக்க ஆரம்பிச்சிட்டன!",
+          "story": "உயரமான வேப்பமரக் கிளையில் உட்கார்ந்திருந்த உலுகா என்ற ஆந்தை, ஒழுங்காக நின்ற விண்மீன்கள் திடீரென்று தடம் மாறிச் சுழல்வதைப் பார்த்தது. ஒரு நட்சத்திரம் பக்கத்து நட்சத்திரத்தில் மோதியது; இன்னொன்று ஓட்டுக்கூரைக்கு மேல் வட்டமடித்தது. உலுகா தலையைச் சாய்த்து கீழே நிலா முற்றத்தைப் பார்த்தது. அங்கே அன்பான அம்மா ஒருவர் வீணை மீட்டித் தாலாட்டுப் பாட, அவரது மலர்ந்த முகம் நிலவொளி போலப் பிரகாசித்தது! உலுகா மெதுவாகச் சிரித்தது: மேலே இருப்பது முழுமதியா, கீழே இருப்பது அந்தப் பொன்முகமா என்று தெரியாமல் விண்மீன்கள் குழம்பிப் போயின!",
+          "kural_recitation": {
+            "tamil_text": "மதியும் மடந்தை முகனும் அறியா\nபதியின் கலங்கிய மீன்.",
+            "native_pronunciation_guide": "மதி-யும் · மடந்-தை · முக-னு · மறி-யா | பதி-யின் · கலங்-கிய · மீன் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அன்பும் அழகும் நிறைந்த முகத்தைப் போற்றும் இக்குறளில் திருவள்ளுவர் ஒரு அழகிய கற்பனையைச் சொல்கிறார்: வானத்து நிலாவிற்கும் அன்புக்குரியவரின் மலர்ந்த முகத்திற்கும் வேறுபாடு தெரியாமல், விண்மீன்கள் தாம் இருக்கும் இடத்தை விட்டுக் கலங்கித் திரிகின்றனவாம்!",
+          "closing_line": "உள்ளத்தில் உண்மையான அன்பும் ஒளியும் இருந்தால், வானத்து நட்சத்திரங்களும் திரும்பிப் பார்க்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டிங், டங்—வானத்து நட்சத்திரங்கள் வரிசையை விட்டு இடிச்சுக்கிட்டன! ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வேப்பமரத்து ஆந்தை விண்மீன்கள் தடம் மாறுவதைப் பார்த்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கீழே முற்றத்தில் ஒரு மலர்ந்த முகம் நிலவு போல் ஒளிர்ந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எது நிலவு, எது முகம் என்று நட்சத்திரங்களுக்குக் குழப்பம்! 🌙"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மதியும் மடந்தை முகனும் அறியா / பதியின் கலங்கிய மீன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நிலவிற்கும் அன்பு முகத்திற்கும் வேறுபாடு தெரியாமல் விண்மீன்கள் கலங்குகின்றன!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உள்ளத்தில் ஒளியிருந்தால் வானத்து நட்சத்திரங்களும் திரும்பிப் பார்க்கும்! ⭐"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1116,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's classical poetic hyperbole (stars mistaking a beloved's face for the moon) into a charming nocturnal nature fable featuring a barn owl and bewildered stars, keeping Book 3 warmth completely age-appropriate for ages 5–12.",
+          "hook_0_to_3s": "Clink, bump, tumble—half the stars in the sky just lost their places!",
+          "story": "Up on a tall neem branch, a sleepy barn owl named Uluka watched the tidy rows of evening stars suddenly drift out of line. One little star bumped into Orion; another spun in circles over the tiled roofs. Uluka tilted his round head and peered down into the moonlit courtyard below. There sat a gentle mother strumming a veena and singing a lullaby, her warm, joyful face glowing in the evening breeze. Uluka hooted softly in amusement: the bewildered stars genuinely could not tell which glow was the full moon above and which was her radiant face below!",
+          "kural_recitation": {
+            "tamil_text": "மதியும் மடந்தை முகனும் அறியா\nபதியின் கலங்கிய மீன்.",
+            "native_pronunciation_guide": "MUH-dhi-yum MUH-dan-dhai MOO-ga-num UH-ri-yaa / PUH-dhi-yin KUH-lan-gi-ya MEEN"
+          },
+          "meaning": "In this playful poetic compliment from Chapter 112, Thiruvalluvar imagines the stars in the night sky wandering off their orbits in pure confusion—because they cannot tell the difference between the bright full moon and the glowing face of someone deeply cherished!",
+          "closing_line": "When someone carries genuine warmth in their heart, even the night sky looks twice.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Clink, bump—half the stars just lost their places! ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Uluka the owl watched the neat evening stars drift out of line."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Down in the courtyard, a joyful face shone just like the moon!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The stars couldn't tell which glow was the real moon! 🌙"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மதியும் மடந்தை முகனும் அறியா / பதியின் கலங்கிய மீன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Thiruvalluvar imagines stars wandering off course, dazzled by a cherished face!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Genuine warmth in the heart makes even the night sky look twice! ⭐"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1117,
+      "chapter_number": 112,
+      "chapter_name_tamil": "நலம்புனைந்துரைத்தல்",
+      "chapter_name_english": "The Praise of her Beauty",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Moon Has Spots—Does True Grace?",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even the bright full moon waxes, wanes, and carries dark spots, whereas the warmth and grace of someone we truly admire shine steady and unblemished.",
+      "master_script": {
+        "hook_0_to_3s": "'Look through this tube—the moon is covered in gray smudges!'",
+        "story": "Rohan snatched the cardboard telescope back from his friend Kavya on the rooftop mat. 'No way! Tonight is a full moon—it is completely spotless!' Kavya tapped the tube and grinned. 'Look closer! First, last week half of it was missing. Second, even when it fills back up, it still has dark craters!' Just then, Rohan's older sister Meera stepped onto the terrace carrying two mugs of warm turmeric milk, cheerful and patient even after a long day of studying. Rohan lowered the telescope and laughed—okay, Kavya had a point: the moon shrinks and wears shadows, but Meera's kind face never had a single grumpy spot.",
+        "kural_narration": {
+          "tamil_line1": "அறுவாய் நிறைந்த அவிர்மதிக்குப் போல",
+          "tamil_line2": "மறுவுண்டோ மாதர் முகத்து.",
+          "pronunciation_syllables": "A-ru-vaai Ni-rain-dha A-vir-ma-dhik-kup Po-la | Ma-ru-vun-do Maa-dhar Mu-gath-thu",
+          "iso_15919": "aṟuvāy niṟainta avirmatikkup pōla / maṟuvuṇṭō mātar mukattu.",
+          "recitation_cadence_note": "Crisp, witty poetic rhythm (~90 BPM). Deliver 'Aruvaai · niraindha · avirmadhikkup · pola' with bright curiosity, pause cleanly, and give a playful rhetorical lift to 'மறுவுண்டோ' ('maruvundo') before landing gracefully on 'maadhar mugaththu'."
+        },
+        "kid_friendly_meaning": "Building on the last Kural, Thiruvalluvar asks a clever question: why were the stars even confused? The bright moon shrinks every month and still keeps dark spots when it becomes full—yet there is not a single blemish on the radiant face of the one you truly cherish!",
+        "memorable_closing_line": "Even the brightest moon waxes and wears shadows, yet genuine grace shines without a single blemish."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp 2.5D animated rooftop slice-of-life with warm golden terrace string lights, cool lunar silver highlights, and expressive cartoon-storybook character acting.",
+          "color_palette": [
+            "#264653 (Evening Terrace Teal)",
+            "#E9C46A (Turmeric Milk Gold)",
+            "#F1FAEE (Lunar Chalk White)",
+            "#8D99AE (Moon Crater Gray)",
+            "#F4A261 (Warm String-Light Amber)"
+          ],
+          "character_design": "Kavya (age 10): braided hair, striped cotton kurta, holding a homemade star-stickered cardboard telescope. Rohan (age 9): messy hair, teal t-shirt, skeptical eyebrows. Meera (age 16): calm, kind older sister in a lavender salwar carrying a wooden tray with two steaming mugs.",
+          "motion_graphics_and_icons": "Telescope iris view zooming into comical gray moon craters, animated lunar-phase flipbook shrinking from crescent to full, and a shimmering spotless golden scroll."
+        },
+        "audio_direction": {
+          "bgm": "Playful acoustic guitar and light marimba banter rhythm (106 BPM) during the rooftop debate; warms at 0:16 with soft piano chords; shifts at 0:24 into classical Tamil veena and mridangam pulse; ends at 0:43 with a bright, upbeat acoustic cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Cardboard telescope extend-slide + playful lens zoom click"
+            },
+            {
+              "time": "0:06",
+              "cue": "Quick comic page-flip whoosh showing waning moon phases"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft terrace footsteps + gentle clink of ceramic mugs"
+            },
+            {
+              "time": "0:19",
+              "cue": "Lighthearted chuckle + sparkling shimmer chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant veena flourish + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm mug clink toast + starry bell chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded display font in bright white with deep teal outline and '#E9C46A' warm-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Telescope iris view snaps onto a bright full moon, then zooms right in on its bumpy gray craters while Kavya points enthusiastically at the lens.",
+            "graphics_and_overlays": "Chalk-white doodle arrows circling the moon's craters: 'SMUDGES!'",
+            "audio_and_sfx": "Telescope slide-click + playful marimba pop.",
+            "on_screen_caption_en": "'Look through this tube—the moon has gray smudges!' 🔭"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "On a woven rooftop mat, Rohan grabs the cardboard telescope with a stubborn frown, insisting the full moon is spotless, while Kavya counts off lunar phases on her fingers.",
+            "graphics_and_overlays": "Mini lunar-phase strip popping above Kavya's hand: Crescent ➔ Half ➔ Full + Craters.",
+            "audio_and_sfx": "Lively acoustic guitar plucking + comic phase-flip whoosh.",
+            "on_screen_caption_en": "Rohan claimed the full moon was flawless—Kavya disagreed!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Older sister Meera walks onto the glowing terrace with two steaming mugs of golden milk, greeting both kids with steady, cheerful kindness despite a long day.",
+            "graphics_and_overlays": "Soft amber warmth radiating gently around the steaming mugs.",
+            "audio_and_sfx": "Gentle footsteps + ceramic mug clink + warm piano chord.",
+            "on_screen_caption_en": "Meera arrived with warm milk and steady, unclouded kindness."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Rohan lowers the telescope, glances up at the cratered moon and back at Meera, and laughs in defeat as golden light lifts into an unfurling palm-leaf scroll.",
+            "graphics_and_overlays": "Side-by-side icons: 'Moon = Craters & Phases' vs 'True Grace = Spotless!'",
+            "audio_and_sfx": "Friendly laugh + shimmering harp transition.",
+            "on_screen_caption_en": "The moon wears shadows—true kindness stays spotless! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unrolls beneath the full moon over the terrace. Each Tamil seer glows in 4+3 rhythm with a golden crescent-to-star karaoke pointer.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing syllable highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அறுவாய் நிறைந்த அவிர்மதிக்குப் போல / மறுவுண்டோ மாதர் முகத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-screen poetic visual: on the left, the moon shrinks and grows with visible dark spots; on the right, a sunlit lotus and cheerful family warmth glow clear and unblemished.",
+            "graphics_and_overlays": "Clean comparison banner: 'Moon: Waxes, Wanes & Has Spots · Cherished Grace: Unblemished!'",
+            "audio_and_sfx": "Uplifting acoustic strings + light flute melody.",
+            "on_screen_caption_en": "Unlike the spotted, changing moon, cherished grace has no blemish!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavya and Rohan clink their warm mugs together on the mat and lift the cardboard telescope back toward the moon, smoothly resetting into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1117 · Chapter 112: The Praise of her Beauty'",
+            "audio_and_sfx": "Cheerful mug-clink + bright acoustic guitar finale.",
+            "on_screen_caption_en": "True grace shines steady without a single blemish! 🌕"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1117,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's sharp poetic contrast (தேய்ந்து வளரும் மதிக்குள்ள மறுவுண்டோ) through playful rooftop banter between two friends watching the full moon over a Tamil terrace, naturally connecting to warm family affection for ages 5–12.",
+          "hook_0_to_3s": "'இந்தக் குழாய் வழியா பாரு—நிலா முழுக்கச் சாம்பல் கறை இருக்கு!'",
+          "story": "மொட்டைமாடிப் பாயில் உட்கார்ந்திருந்த ரோஹன், தோழி காவியாவிடமிருந்து அட்டைத் தொலைநோக்கியைப் பறித்தான். 'வாய்ப்பே இல்லை! இன்னைக்குப் பௌர்ணமி—நிலவுல ஒரு கறைகூட இருக்காது!' காவியா சிரித்துக்கொண்டே சொன்னாள்: 'நல்லா பாரு! போன வாரம் பாதி நிலவு காணாமப் போயிருந்துச்சு; இன்னைக்கு முழுசா வளர்ந்தாலும் நடுவுல கறுப்புப் பள்ளம் இருக்கு!' அப்போது ரோஹனின் அக்கா மீரா, நாள் முழுவதும் படித்த களைப்பே தெரியாமல் இனிமையான புன்னகையுடன் இரண்டு டம்ளர் மஞ்சள் பால் கொண்டு வந்தாள். ரோஹன் தொலைநோக்கியைக் கீழே வைத்துச் சிரித்தான்—நிலாவுக்குக் கறையும் தேய்வும் உண்டு, ஆனால் அக்காவின் அன்பான முகத்தில் ஒரு களங்கமும் இல்லை!",
+          "kural_recitation": {
+            "tamil_text": "அறுவாய் நிறைந்த அவிர்மதிக்குப் போல\nமறுவுண்டோ மாதர் முகத்து.",
+            "native_pronunciation_guide": "அறு-வாய் · நிறைந்-த · அவிர்-மதிக்-குப் · போல | மறு-வுண்-டோ · மாதர் · முகத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "முந்தைய குறளின் தொடர்ச்சியாகத் திருவள்ளுவர் ஒரு புத்திசாலித்தனமான கேள்வி கேட்கிறார்: தேய்ந்து பின் படிப்படியாக நிறைந்து ஒளிவீசும் நிலவில்கூடக் கறுப்புக் கறை இருக்கிறது; ஆனால் நாம் பெரிதும் போற்றும் அன்புக்குரியவரின் முகத்தில் அப்படி எந்தக் களங்கமாவது உண்டோ? இல்லவே இல்லை!",
+          "closing_line": "மிகப் பிரகாசமான நிலவுக்கும் தேய்வும் கறையும் உண்டு; ஆனால் உண்மையான அன்பும் நலமும் எப்போதும் களங்கமற்று ஒளிரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'இந்தக் குழாய் வழியா பாரு—நிலாவுல கறை இருக்கு!' 🔭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நிலவு களங்கமற்றது என்றான் ரோஹன்—காவியா மறுத்தாள்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அக்கா மீரா இனிய புன்னகையுடன் சூடான பால் கொண்டு வந்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நிலாவுக்குக் கறை உண்டு—அன்பான முகத்திற்குக் களங்கமில்லை! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறுவாய் நிறைந்த அவிர்மதிக்குப் போல / மறுவுண்டோ மாதர் முகத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தேய்ந்து வளரும் நிலவு போல் அல்லாமல், போற்றும் நலம் களங்கமற்றது!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "உண்மையான அன்பும் நலமும் எப்போதும் களங்கமற்று ஒளிரும்! 🌕"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1117,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's witty contrast between the waxing, spotted moon and an unblemished cherished face into a lively rooftop telescope banter between two peers, keeping the appreciation warm and relatable for ages 5–12.",
+          "hook_0_to_3s": "'Look through this tube—the moon is covered in gray smudges!'",
+          "story": "Rohan snatched the cardboard telescope back from his friend Kavya on the rooftop mat. 'No way! Tonight is a full moon—it is completely spotless!' Kavya tapped the tube and grinned. 'Look closer! First, last week half of it was missing. Second, even when it fills back up, it still has dark craters!' Just then, Rohan's older sister Meera stepped onto the terrace carrying two mugs of warm turmeric milk, cheerful and patient even after a long day of studying. Rohan lowered the telescope and laughed—okay, Kavya had a point: the moon shrinks and wears shadows, but Meera's kind face never had a single grumpy spot.",
+          "kural_recitation": {
+            "tamil_text": "அறுவாய் நிறைந்த அவிர்மதிக்குப் போல\nமறுவுண்டோ மாதர் முகத்து.",
+            "native_pronunciation_guide": "UH-ru-vaai NI-rain-dha UH-vir-ma-dhik-kup PO-la / MUH-ru-vun-do MAA-dhar MOO-gath-thu"
+          },
+          "meaning": "Building on the last Kural, Thiruvalluvar asks a clever question: why were the stars even confused? The bright moon shrinks every month and still keeps dark spots when it becomes full—yet there is not a single blemish on the radiant face of the one you truly cherish!",
+          "closing_line": "Even the brightest moon waxes and wears shadows, yet genuine grace shines without a single blemish.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'Look through this tube—the moon has gray smudges!' 🔭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Rohan claimed the full moon was flawless—Kavya disagreed!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Meera arrived with warm milk and steady, unclouded kindness."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The moon wears shadows—true kindness stays spotless! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறுவாய் நிறைந்த அவிர்மதிக்குப் போல / மறுவுண்டோ மாதர் முகத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Unlike the spotted, changing moon, cherished grace has no blemish!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "True grace shines steady without a single blemish! 🌕"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1118,
+      "chapter_number": 112,
+      "chapter_name_tamil": "நலம்புனைந்துரைத்தல்",
+      "chapter_name_english": "The Praise of her Beauty",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Spinning Brass Moon That Lost the Talent Show!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Thiruvalluvar playfully teases the moon: if it could ever shine with the joyful warmth of a cherished face, it too would earn true affection.",
+      "master_script": {
+        "hook_0_to_3s": "A spinning brass plate, a bucket of marigolds, and one very humbled moon.",
+        "story": "Eleven-year-old Karthik wanted his backyard puppet show to have the brightest moon anyone had ever seen. He polished a giant brass plate until it gleamed, held it high to catch the porch bulb, and took one dramatic step forward—straight into a bucket of marigold petals! His foot skidded, the brass plate flew like a saucer into the clothesline, and a white shawl landed neatly over his head like a ghost. While everyone burst out laughing, his little sister Ananya stepped up holding a tiny clay lamp, her cheerful face lighting up the whole yard. Karthik poked his head out of the shawl, saluted the real moon overhead, and declared: 'Long live you, Moon—if you could glow half as warmly as the people we love, you would win my heart too!'",
+        "kural_narration": {
+          "tamil_line1": "மாதர் முகம்போல் ஒளிவிட வல்லையேல்",
+          "tamil_line2": "காதலை வாழி மதி.",
+          "pronunciation_syllables": "Maa-dhar Mu-gam-pol O-li-vi-da Val-lai-yel | Kaa-dha-lai Vaa-zhi Ma-dhi",
+          "iso_15919": "mātar mukampōl oḷiviṭa vallaiyēl / kātalai vāḻi mati.",
+          "recitation_cadence_note": "Playful, dramatic storytelling rhythm (~92 BPM). Give bright momentum to 'Maadhar · mugampol · olivida · vallaiyel', pause cheekily before line two, and land with warm theatrical charm on 'காதலை வாழி மதி' ('kaadhalai vaazhi madhi')."
+        },
+        "kid_friendly_meaning": "With playful wit, Thiruvalluvar speaks directly to the moon: 'Live long, O Moon! If you could ever shine with the same joyful radiance as the face of someone I cherish, then I would fall in love with you too!'",
+        "memorable_closing_line": "No bright object in the sky can rival the warmth of a face you truly love."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Energetic 2.5D slapstick storybook animation with festive marigold bursts, gleaming polished brass reflections, cozy backyard string lights, and expressive comic timing.",
+          "color_palette": [
+            "#FF9F1C (Festive Marigold Orange)",
+            "#FFD166 (Polished Brass Gold)",
+            "#2B2D42 (Backyard Dusk Indigo)",
+            "#EF476F (Playful Puppet Crimson)",
+            "#FFF8F0 (Cotton Shawl Cream)"
+          ],
+          "character_design": "Karthik (age 11): tousled hair, rolled-up kurta sleeves, overly theatrical grin, holding a huge gleaming brass thali plate. Ananya (age 6): cheerful younger sister with twin braids holding a small earthen diya lamp. Family members laughing on woven chairs under a backyard clothesline.",
+          "motion_graphics_and_icons": "Comic motion-swoosh arcs following the flying brass plate, exploding marigold petal confetti, a cheeky animated '1st Prize' ribbon, and a golden Olai Chuvadi scroll glowing under porch lanterns."
+        },
+        "audio_direction": {
+          "bgm": "Starts with bouncy pizzicato strings and quirky woodblock comedy beat (114 BPM) for Karthik's slapstick tumble; settles at 0:16 into warm acoustic guitar and bells; transitions at 0:24 into cheerful Tamil veena and light tabla; closes at 0:43 with a joyful festive flourish.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Metallic brass-plate spin zing + comic petal-bucket splash"
+            },
+            {
+              "time": "0:06",
+              "cue": "Squeaky slip sound + flying saucer whistle + clothesline twang"
+            },
+            {
+              "time": "0:11",
+              "cue": "Soft cloth swoosh landing + warm family laughter"
+            },
+            {
+              "time": "0:16",
+              "cue": "Gentle clay-lamp spark chime + cheerful acoustic chord"
+            },
+            {
+              "time": "0:24",
+              "cue": "Bright brass bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Playful salute drum-tap + warm chime finale"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold bouncy rounded font in crisp white with dark indigo outline and '#FFD166' marigold-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A gleaming brass plate cartwheels in slow motion past a tipped bucket of flying orange marigold petals while the real full moon peeks calmly over the fence.",
+            "graphics_and_overlays": "Comic action labels popping mid-air: 'BRASS MOON!' 'MARIGOLDS!'",
+            "audio_and_sfx": "Brass spin zing + playful woodblock rimshot.",
+            "on_screen_caption_en": "A spinning brass plate, flying marigolds, and one humbled moon! 🌼"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Karthik proudly hoists his polished brass plate for his backyard puppet show, steps straight into a petal bucket, skids, launches the plate into the laundry line, and gets draped in a white shawl.",
+            "graphics_and_overlays": "Curved slapstick domino arrows: 'Bucket ➔ Skid ➔ Clothesline ➔ Ghost!'",
+            "audio_and_sfx": "Squeak-slip + flying-plate whistle + cloth flap + family chuckles.",
+            "on_screen_caption_en": "Karthik's 'Super Moon' entrance turned into a laundry-line tumble!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Little sister Ananya calmly steps into the center of the yard holding a small clay lamp, her bright, cheerful face glowing warmly as the family applauds.",
+            "graphics_and_overlays": "Soft golden diya glow expanding warmly around Ananya.",
+            "audio_and_sfx": "Warm laughter settling into gentle acoustic guitar and chime.",
+            "on_screen_caption_en": "Ananya's warm, cheerful smile lit up the whole yard effortlessly!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Karthik pokes his face out of the white shawl, chuckles, and gives a grand mock-salute up to the real moon in the sky as golden sparkles swirl into an unfurling scroll.",
+            "graphics_and_overlays": "Cheeky speech bubble toward the moon: 'Glow like that and you win too!'",
+            "audio_and_sfx": "Playful flute trill + bright chime swell.",
+            "on_screen_caption_en": "Karthik saluted the moon: 'Glow that warmly and you'd win too!' 🌙"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A festive Olai Chuvadi unrolls framed by floating marigold petals and moonlight. Each Tamil seer highlights in 4+3 cadence with a bouncing golden diya-flame marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing flame highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and cheerful tabla supporting clear Kural recitation.",
+            "on_screen_caption_en": "மாதர் முகம்போல் ஒளிவிட வல்லையேல் / காதலை வாழி மதி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "The animated moon tries polishing itself with a little cloud-cloth to match the radiant warmth of a loving family scene below, earning a friendly wave and a heart icon.",
+            "graphics_and_overlays": "Playful banner: 'Shine Like a Cherished Face ➔ Win True Affection!'",
+            "audio_and_sfx": "Bright orchestral strings + cheerful santoor melody.",
+            "on_screen_caption_en": "Thiruvalluvar teases the moon: shine like a loved one to win my heart!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Karthik and Ananya bow together for their backyard audience; Karthik playfully picks up the brass plate one more time, looping cleanly back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1118 · Chapter 112: The Praise of her Beauty'",
+            "audio_and_sfx": "Festive clap + bright brass chime cadence.",
+            "on_screen_caption_en": "No sky-light can rival the warmth of a face you truly love! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1118,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Preserves the playful irony of 'வாழி மதி' (Live long, O Moon!) through a humorous backyard puppet-show mishap with a gleaming brass plate and marigold petals, celebrating warm family joy for ages 5–12.",
+          "hook_0_to_3s": "சுழன்று பறந்த பித்தளைத் தட்டு, சிதறிய செண்டுமல்லி, தோற்றுப்போன நிலா!",
+          "story": "பதினொரு வயது கார்த்திக், வீட்டுப் பின்புறப் பொம்மலாட்டத்திற்கு உலகிலேயே மிகப் பிரகாசமான நிலாவைச் செய்ய நினைத்தான். பெரிய பித்தளைத் தட்டைப் பளபளப்பாகத் தேய்த்து, விளக்கொளியில் உயர்த்திப் பிடித்துக் கம்பீரமாக ஒரு அடி எடுத்து வைத்தான்—நேராகச் செண்டுமல்லிப் பூ வாளிக்குள் கால் வழுக்கியது! பித்தளைத் தட்டு பறந்து கொடியில் மாட்ட, வெள்ளைத் துப்பட்டா அவன் தலையில் போர்வை போல் விழுந்தது! குடும்பமே விழுந்து விழுந்து சிரித்தபோது, தங்கை அனன்யா சின்ன அகல்விளக்குடன் வந்து நிற்க, அவளது மலர்ந்த புன்னகை முற்றம் முழுக்க ஒளி வீசியது. துப்பட்டாவிற்குள் இருந்து தலையை நீட்டிய கார்த்திக், வானத்து நிலாவைப் பார்த்துச் சிரித்தான்: 'வாழ்க நிலவே! அன்பானவர்களின் முகம் போல் நீயும் ஒளிவீச முடிந்தால், என் அன்பையும் பெறுவாய்!'",
+          "kural_recitation": {
+            "tamil_text": "மாதர் முகம்போல் ஒளிவிட வல்லையேல்\nகாதலை வாழி மதி.",
+            "native_pronunciation_guide": "மாதர் · முகம்-போ · லொளி-விட · வல்லை-யேல் | காத-லை · வாழி · மதி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "திருவள்ளுவர் நிலாவைப் பார்த்துச் செல்லமாகக் கேலி செய்கிறார்: 'நிலவே, நீ வாழ்க! நான் பெரிதும் போற்றும் அன்புக்குரியவரின் மலர்ந்த முகம் போல மகிழ்ச்சியூட்டும் ஒளியை உன்னால் வீச முடியுமானால், நீயும் என் அன்பிற்கு உரியவளாக ஆவாய்!'",
+          "closing_line": "நாம் உண்மையாக நேசிக்கும் முகத்தின் ஒளிக்கு வானத்து நிலாவாலும் ஈடுகொடுக்க முடியாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பறந்த பித்தளைத் தட்டு, சிதறிய செண்டுமல்லி, தோற்ற நிலா! 🌼"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கார்த்திக்கின் 'சூப்பர் நிலா' நாடகம் துணிக்கொடியில் போய் முடிந்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அனன்யாவின் மலர்ந்த புன்னகை முற்றம் முழுக்க ஒளி வீசியது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "'அப்படி ஒளிவீசினால் நீயும் என் அன்பைப் பெறுவாய் நிலவே!' 🌙"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மாதர் முகம்போல் ஒளிவிட வல்லையேல் / காதலை வாழி மதி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்புக்குரியவரின் முகம் போல் ஒளிவீசினால் நிலவையும் நேசிப்பேன்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நேசிக்கும் முகத்தின் ஒளிக்கு வானத்து ஒளியும் ஈடாகாது! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1118,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures the teasing, theatrical tone of Thiruvalluvar's address to the moon ('வாழி மதி' — live long, O Moon!) through a lighthearted backyard puppet-show mishap, keeping Book 3's praise of warmth and beauty joyful for ages 5–12.",
+          "hook_0_to_3s": "A spinning brass plate, a bucket of marigolds, and one very humbled moon.",
+          "story": "Eleven-year-old Karthik wanted his backyard puppet show to have the brightest moon anyone had ever seen. He polished a giant brass plate until it gleamed, held it high to catch the porch bulb, and took one dramatic step forward—straight into a bucket of marigold petals! His foot skidded, the brass plate flew like a saucer into the clothesline, and a white shawl landed neatly over his head like a ghost. While everyone burst out laughing, his little sister Ananya stepped up holding a tiny clay lamp, her cheerful face lighting up the whole yard. Karthik poked his head out of the shawl, saluted the real moon overhead, and declared: 'Long live you, Moon—if you could glow half as warmly as the people we love, you would win my heart too!'",
+          "kural_recitation": {
+            "tamil_text": "மாதர் முகம்போல் ஒளிவிட வல்லையேல்\nகாதலை வாழி மதி.",
+            "native_pronunciation_guide": "MAA-dhar MOO-gam-pol O-li-vi-da VUL-lai-yel / KAA-dha-lai VAA-zhi MUH-dhi"
+          },
+          "meaning": "With playful wit, Thiruvalluvar speaks directly to the moon: 'Live long, O Moon! If you could ever shine with the same joyful radiance as the face of someone I cherish, then I would fall in love with you too!'",
+          "closing_line": "No bright object in the sky can rival the warmth of a face you truly love.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A spinning brass plate, flying marigolds, and one humbled moon! 🌼"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Karthik's 'Super Moon' entrance turned into a laundry-line tumble!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Ananya's warm, cheerful smile lit up the whole yard effortlessly!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Karthik saluted the moon: 'Glow that warmly and you'd win too!' 🌙"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மாதர் முகம்போல் ஒளிவிட வல்லையேல் / காதலை வாழி மதி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Thiruvalluvar teases the moon: shine like a loved one to win my heart!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "No sky-light can rival the warmth of a face you truly love! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1119,
+      "chapter_number": 112,
+      "chapter_name_tamil": "நலம்புனைந்துரைத்தல்",
+      "chapter_name_english": "The Praise of her Beauty",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "The Secret Whisper to the Evening Moon",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Thiruvalluvar playfully tells the moon that if it wishes to match a beloved's flower-bright face, it should shine quietly for one admiring heart rather than showing off to everyone.",
+      "master_script": {
+        "hook_0_to_3s": "At dusk, lotus petals fold inward, keeping their brightest beauty for the few who sit close.",
+        "story": "After a whole week away on a work trip, Amma was finally home. Eight-year-old Nila sat quietly beside her on the cool stone bench of their courtyard garden, listening to the fountain trickle while jasmine vines scented the twilight air. In the clay basin, a blue lotus slowly curled its petals shut for the night. Nila leaned her head on Amma's shoulder and noticed the bright round moon rising above the compound wall, shining down on every street in town. Nila tucked a small grin against her sleeve and whispered up at the sky: 'Moon, if you want to be as special as Amma's flower-bright eyes, stop showing off to the whole neighborhood—shine just inside our little courtyard window!'",
+        "kural_narration": {
+          "tamil_line1": "மலரன்ன கண்ணாள் முகமொத்தி யாயின்",
+          "tamil_line2": "பலர்காணத் தோன்றல் மதி.",
+          "pronunciation_syllables": "Ma-la-ran-na Kan-naal Mu-ga-moth-thi Yaa-yin | Pa-lar-kaa-nath Thon-dral Ma-dhi",
+          "iso_15919": "malaraṉṉa kaṇṇāḷ mukamotti yāyiṉ / palarkāṇat tōṉṟal mati.",
+          "recitation_cadence_note": "Tender, hushed twilight cadence (~86 BPM). Let 'Malaranna · kannaal · mugamoththi · yaayin' bloom softly like petals opening, pause gently, and deliver 'பலர்காணத் தோன்றல் மதி' ('palarkaanath thondral madhi') like a playful, affectionate secret."
+        },
+        "kid_friendly_meaning": "In this tender poetic image, Thiruvalluvar tells the moon a secret: 'O Moon, if you truly want to match the face of the one whose eyes are as lovely as fresh flowers, do not appear out in the open for the whole world to stare at—shine quietly just for me!'",
+        "memorable_closing_line": "The deepest affection cherishes quiet moments meant just for two hearts."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Poetic, painterly 2.5D twilight storybook animation with soft watercolor shadows, luminous blue-lotus reflections, cool courtyard stone textures, and warm indoor window glow.",
+          "color_palette": [
+            "#2D3142 (Twilight Courtyard Slate)",
+            "#5C6B9C (Blue Lotus Dusk)",
+            "#F6E8B1 (Soft Window Moonlight)",
+            "#E8A598 (Warm Dusk Rose)",
+            "#84A98C (Jasmine Vine Sage)"
+          ],
+          "character_design": "Nila (age 8): soft wavy hair in a half-clip, pastel mint cotton frock, resting contentedly against her mother. Amma: gentle, expressive flower-bright eyes, wearing a handloom indigo-and-cream cotton saree, sitting peacefully on a carved stone garden bench beside a lotus water bowl.",
+          "motion_graphics_and_icons": "Slow-motion closing lotus petals glowing from within, a delicate window-frame vignette isolating the moon for just two silhouettes, and a serene golden Olai Chuvadi scroll floating over gentle water ripples."
+        },
+        "audio_direction": {
+          "bgm": "Begins with soft solo bamboo flute and gentle water-fountain ambience (84 BPM); weaves in delicate harp harmonics at 0:11; transitions at 0:24 into classical Tamil veena and soft tanpura; concludes at 0:43 with a hushed, lullaby-warm string resolution.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft water ripple + silky petal-folding chime"
+            },
+            {
+              "time": "0:06",
+              "cue": "Gentle courtyard fountain trickle + evening breeze through jasmine leaves"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft contented sigh + faint distant town evening hush"
+            },
+            {
+              "time": "0:19",
+              "cue": "Delicate whispered shimmer as a cloud playfully frames the moon"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm resonant veena chord + golden palm-leaf scroll unfurling over water"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle lotus-bell chime fading into soft night breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Graceful rounded storybook font in warm ivory with deep slate outline and '#F6E8B1' moonlight-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up on a serene blue lotus floating in a stone courtyard basin; its glowing petals fold gently inward as twilight settles over the water.",
+            "graphics_and_overlays": "Soft pearlescent shimmer curling inward with the petals.",
+            "audio_and_sfx": "Gentle water ripple + solo bamboo flute phrase.",
+            "on_screen_caption_en": "At dusk, lotus petals fold inward to keep their beauty close. 🪷"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nila sits closely beside her newly returned mother on a stone courtyard bench; jasmine vines frame them peacefully while a bright full moon rises high over the whole town beyond the wall.",
+            "graphics_and_overlays": "Subtle warm glow around the courtyard bench contrasting with the wide moonlit roofs outside.",
+            "audio_and_sfx": "Soft fountain trickle + delicate harp plucks.",
+            "on_screen_caption_en": "After a week apart, Nila treasured a quiet evening with Amma."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Nila rests her head on Amma's shoulder, admiring Amma's warm flower-bright eyes, then glances up at the round moon shining publicly over every rooftop.",
+            "graphics_and_overlays": "Tiny blooming lotus outline shimmering gently beside the moonlight reflection.",
+            "audio_and_sfx": "Warm harp harmonic + quiet evening breeze.",
+            "on_screen_caption_en": "Looking at the bright moon, Nila whispered a playful secret."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A soft silver cloud drifts playfully across the sky, framing the moon right inside their courtyard window as golden reflections rise from the lotus basin into a scroll.",
+            "graphics_and_overlays": "Delicate window-frame glow: 'Just for our quiet courtyard!'",
+            "audio_and_sfx": "Soft chime whisper + bamboo flute rising.",
+            "on_screen_caption_en": "'Don't show off to the whole town—shine just for us, Moon!' 🌙"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unrolls above the rippling lotus basin. Each Tamil seer glows in 4+3 cadence with a floating blue-lotus petal karaoke highlight.",
+            "graphics_and_overlays": "Full Tamil couplet on golden scroll + glowing petal highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft tanpura supporting clear Kural recitation.",
+            "on_screen_caption_en": "மலரன்ன கண்ணாள் முகமொத்தி யாயின் / பலர்காணத் தோன்றல் மதி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Poetic visual shows the moon peeking shyly behind a lacy jasmine vine so its soft light falls only onto a single tranquil garden bench and blooming flower.",
+            "graphics_and_overlays": "Gentle banner: 'Flower-Bright Warmth = Treasured Quietly, Not Shown Off to All!'",
+            "audio_and_sfx": "Warm muted strings + tender flute melody.",
+            "on_screen_caption_en": "To match a flower-eyed loved one, shine quietly—not for the whole crowd!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Amma gently wraps her shawl around Nila's shoulders as the blue lotus in the basin completes its peaceful dusk fold, looping smoothly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1119 · Chapter 112: The Praise of her Beauty'",
+            "audio_and_sfx": "Soft lotus-bell chime + serene string fade.",
+            "on_screen_caption_en": "Deep affection cherishes quiet moments meant just for two hearts. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1119,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Evokes quiet Tamil twilight imagery—குவளை மலர் (blue lotus), மல்லிகைப் பந்தல் (jasmine vine), and கல் திண்ணை (stone courtyard bench)—to convey Thiruvalluvar's tender whisper to the moon ('பலர்காணத் தோன்றல் மதி') in a warm family setting for ages 5–12.",
+          "hook_0_to_3s": "மாலை மயங்கும் வேளையில், நீலக் குவளை இதழ்கள் மெதுவாக மூடித் தம் அழகை உள்ளே பொத்தி வைக்கும்.",
+          "story": "ஒரு வாரம் வெளியூர்ப் பயணம் முடித்து அம்மா அன்றுதான் வீடு திரும்பியிருந்தார். எட்டு வயது நிலா, தோட்டத்துக் கல் திண்ணையில் அம்மா பக்கத்தில் அமைதியாக உட்கார்ந்திருந்தாள். மல்லிகை மணம் வீச, சின்னத் தொட்டியில் இருந்த நீலக் குவளை இரவுக்காக இதழ்களை மெல்ல மூடியது. அம்மாவின் தோளில் சாய்ந்த நிலா, மதில் சுவருக்கு மேல் ஊர் முழுக்க ஒளிவீசும் முழுமதியைப் பார்த்தாள். மெல்லிய சிரிப்புடன் வானத்தைப் பார்த்து இரகசியமாகச் சொன்னாள்: 'நிலவே! மலர் போன்ற அம்மாவின் கண்களுக்கும் முகத்திற்கும் நீ ஒப்பாக விரும்பினால், ஊரெல்லாம் காணும்படித் தோன்றாதே—நம் வீட்டு முற்றத்திற்குள் மட்டும் அமைதியாக ஒளிவீசு!'",
+          "kural_recitation": {
+            "tamil_text": "மலரன்ன கண்ணாள் முகமொத்தி யாயின்\nபலர்காணத் தோன்றல் மதி.",
+            "native_pronunciation_guide": "மல-ரன்ன · கண்-ணாள் · முக-மொத்தி · யாயின் | பலர்-காணத் · தோன்-றல் · மதி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இந்த மென்மையான குறளில் திருவள்ளுவர் நிலாவிடம் ஒரு அழகான நிபந்தனை வைக்கிறார்: 'மதியே! மலர் போன்ற கண்களையுடைய அன்புக்குரியவரின் முகத்திற்கு ஒப்பாக நீ திகழ விரும்பினால், எல்லோரும் காணும்படி வானில் தோன்றாமல், எனக்கு மட்டும் தெரியும்படி அமைதியாகத் தோன்று!'",
+          "closing_line": "ஆழமான அன்பு, இரு இதயங்களுக்கு மட்டுமே உரிய அமைதியான தருணங்களைப் பொக்கிஷமாகப் போற்றும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மாலையில் குவளை இதழ்கள் தம் அழகை உள்ளே பொத்தி வைக்கும். 🪷"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஒரு வாரத்திற்குப் பின் அம்மாவுடன் அமைதியான மாலைப் பொழுது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "முழுமதியைப் பார்த்த நிலா ஒரு செல்ல இரகசியம் சொன்னாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "'ஊரெல்லாம் காணத் தோன்றாதே—நமக்காக மட்டும் ஒளிவீசு நிலவே!' 🌙"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மலரன்ன கண்ணாள் முகமொத்தி யாயின் / பலர்காணத் தோன்றல் மதி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மலர்க்கண் முகத்திற்கு ஒப்பாக விரும்பினால் பலர் காணத் தோன்றாதே!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "ஆழமான அன்பு அமைதியான தருணங்களைப் பொக்கிஷமாகப் போற்றும். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1119,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's intimate poetic request to the moon ('பலர்காணத் தோன்றல் மதி' — do not appear for all to see) into a quiet, affectionate courtyard reunion between a child and her returning mother, keeping the sentiment warm and age-appropriate for ages 5–12.",
+          "hook_0_to_3s": "At dusk, lotus petals fold inward, keeping their brightest beauty for the few who sit close.",
+          "story": "After a whole week away on a work trip, Amma was finally home. Eight-year-old Nila sat quietly beside her on the cool stone bench of their courtyard garden, listening to the fountain trickle while jasmine vines scented the twilight air. In the clay basin, a blue lotus slowly curled its petals shut for the night. Nila leaned her head on Amma's shoulder and noticed the bright round moon rising above the compound wall, shining down on every street in town. Nila tucked a small grin against her sleeve and whispered up at the sky: 'Moon, if you want to be as special as Amma's flower-bright eyes, stop showing off to the whole neighborhood—shine just inside our little courtyard window!'",
+          "kural_recitation": {
+            "tamil_text": "மலரன்ன கண்ணாள் முகமொத்தி யாயின்\nபலர்காணத் தோன்றல் மதி.",
+            "native_pronunciation_guide": "MUH-la-ran-na KUN-naal MOO-ga-moth-thi YAA-yin / PUH-lar-kaa-nath THON-dral MUH-dhi"
+          },
+          "meaning": "In this tender poetic image, Thiruvalluvar tells the moon a secret: 'O Moon, if you truly want to match the face of the one whose eyes are as lovely as fresh flowers, do not appear out in the open for the whole world to stare at—shine quietly just for me!'",
+          "closing_line": "The deepest affection cherishes quiet moments meant just for two hearts.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "At dusk, lotus petals fold inward to keep their beauty close. 🪷"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "After a week apart, Nila treasured a quiet evening with Amma."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Looking at the bright moon, Nila whispered a playful secret."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "'Don't show off to the whole town—shine just for us, Moon!' 🌙"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மலரன்ன கண்ணாள் முகமொத்தி யாயின் / பலர்காணத் தோன்றல் மதி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "To match a flower-eyed loved one, shine quietly—not for the whole crowd!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Deep affection cherishes quiet moments meant just for two hearts. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1120,
+      "chapter_number": 112,
+      "chapter_name_tamil": "நலம்புனைந்துரைத்தல்",
+      "chapter_name_english": "The Praise of her Beauty",
+      "book_name": "Inbam (Love) — காமத்துப்பால்",
+      "video_title": "When a Swan's Feather Feels Like a Thorn!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Through vivid poetic exaggeration, Thiruvalluvar celebrates exquisite tenderness—saying even the softest anicham blossom and swan's down feel like prickly nerunji thorns beneath delicate feet.",
+      "master_script": {
+        "hook_0_to_3s": "How could a fluffy swan feather and a tiny petal ever feel as sharp as a thorn?",
+        "story": "In an ancient Chola garden town, a skilled royal weaver named Ilanko received a puzzling task: craft the softest garden walkway in the entire kingdom for a gentle young dancer whose footsteps barely bent a blade of grass. First, Ilanko stitched a cushion of snow-white swan down. Still not satisfied, he scattered fresh anicham blossoms on top—flowers so delicate they wilt at a single whiff! When the wise court poet inspected the path, he shook his head and placed a spiky nerunji seed-bur right beside the petals. Ilanko blinked in surprise until the poet explained: to feet that exquisitely tender, even soft petals and swan feathers feel prickly as thorns!",
+        "kural_narration": {
+          "tamil_line1": "அனிச்சமும் அன்னத்தின் தூவியும் மாதர்",
+          "tamil_line2": "அடிக்கு நெருஞ்சிப் பழம்.",
+          "pronunciation_syllables": "A-nich-cha-mum An-nath-thin Thoo-vi-yum Maa-dhar | A-dik-ku Ne-run-jip Pa-zham",
+          "iso_15919": "aṉiccamum aṉṉattiṉ tūviyum mātar / aṭikku neruñcip paḻam.",
+          "recitation_cadence_note": "Feather-light, lyrical storytelling cadence (~88 BPM). Float delicately through 'Anichchamum · annaththin · thooviyum · maadhar', pause gently after line one, and give crisp contrast to 'அடிக்கு நெருஞ்சிப் பழம்' ('adikku nerunjip pazham') so the thorn imagery pops playfully."
+        },
+        "kid_friendly_meaning": "Ending Chapter 112 with a famous Tamil poetic image, Thiruvalluvar praises extraordinary gentleness: even the world's two softest things—the delicate anicham flower and a swan's downy feather—would feel like prickly nerunji thorns beneath the tender feet of someone deeply cherished!",
+        "memorable_closing_line": "When you care deeply for someone, even the softest touch calls for extra gentleness."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich classical Tamil folktale 2.5D animation with hand-painted temple-garden sandstone, floating luminous white swan feathers, pale blush anicham petals, and warm golden sunlight.",
+          "color_palette": [
+            "#FFFDF7 (Swan Down Ivory)",
+            "#F4ACB7 (Anicham Petal Blush)",
+            "#D4A373 (Chola Courtyard Sandstone)",
+            "#588157 (Garden Moss Green)",
+            "#BC4749 (Nerunji Thorn Crimson)"
+          ],
+          "character_design": "Ilanko (royal weaver): earnest young Chola artisan in an ochre dhoti and shoulder angavastram holding a woven basket of feathers. Wise court poet: silver-streaked hair tied in a traditional kudumi, palm-leaf stylus in hand, expressive twinkling eyes. Classical temple garden walkway lined with carved lotus pillars and a serene white swan near a pond.",
+          "motion_graphics_and_icons": "Floating feather-and-petal balance scale tipping playfully against a spiky nerunji bur icon, gentle concentric footprints glowing on soft grass, and a golden Olai Chuvadi scroll framed by anicham blossoms."
+        },
+        "audio_direction": {
+          "bgm": "Opens with airy harp glissandos and gentle santoor plucks (90 BPM) evoking ancient Chola gardens; adds warm tabla rhythm at 0:11 as Ilanko crafts the path; transitions at 0:24 into classical Tamil veena and bamboo flute; resolves at 0:43 with a graceful, tender folk cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Airy feather flutter + sharp comic thorn-prick 'ping!'"
+            },
+            {
+              "time": "0:06",
+              "cue": "Soft silk-weaving rustle + gentle swan wing flap by the pond"
+            },
+            {
+              "time": "0:12",
+              "cue": "Delicate shimmering chime as anicham petals drift down"
+            },
+            {
+              "time": "0:17",
+              "cue": "Crisp dry seed-bur tap on sandstone + puzzled woodblock beat"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant veena strum + golden palm-leaf scroll unfurling"
+            },
+            {
+              "time": "0:43",
+              "cue": "Feather-soft harp arpeggio + gentle temple-bell chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic storybook rounded font in warm ivory with deep forest-brown outline and '#F4ACB7' / '#FFD166' petal-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A snow-white swan feather and a tiny blush anicham petal float slowly down, then magically cast the silhouette shadow of a spiky nerunji thorn on the sandstone!",
+            "graphics_and_overlays": "Playful illustrated contrast: 'Soft Feather + Petal = Sharp Thorn?!'",
+            "audio_and_sfx": "Airy harp glissando + crisp thorn-prick ping.",
+            "on_screen_caption_en": "How could a swan feather and a petal feel like a thorn? 🦢🌸"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "In an ancient Chola garden, royal weaver Ilanko painstakingly arranges a cushion of fluffy white swan down and delicate blush anicham petals along a carved stone path.",
+            "graphics_and_overlays": "Scroll checklist: '1. Swan Down · 2. Delicate Anicham Petals = Softest Path!'",
+            "audio_and_sfx": "Light santoor melody + soft fabric rustle + gentle swan call.",
+            "on_screen_caption_en": "Weaver Ilanko built the softest path of swan down and anicham petals."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The wise court poet inspects the walkway, gently shakes his head, and sets a spiky little nerunji fruit right next to the petals while Ilanko blinks in total surprise.",
+            "graphics_and_overlays": "Magnified inset showing the spiky nerunji bur beside the fluffy feather.",
+            "audio_and_sfx": "Dry bur tap on stone + curious tabla beat.",
+            "on_screen_caption_en": "The court poet placed a spiky nerunji thorn right beside them!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The poet points to delicate footprints that barely bend a single blade of grass; Ilanko nods in wonder as floating petals lift into an unfurling golden palm-leaf scroll.",
+            "graphics_and_overlays": "Shimmering poetic callout: 'To truly tender feet, even petals feel prickly!'",
+            "audio_and_sfx": "Warm bamboo flute phrase + soft shimmering chimes.",
+            "on_screen_caption_en": "To feet that tender, even soft feathers feel like thorns! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An ornate Olai Chuvadi unrolls above the sunlit Chola garden pond. Each Tamil seer glows in 4+3 cadence as a drifting white swan feather glides over every syllable.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + drifting feather karaoke pointer + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அனிச்சமும் அன்னத்தின் தூவியும் மாதர் / அடிக்கு நெருஞ்சிப் பழம்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A charming animated balance scale shows an anicham flower and swan feather on one pan and a nerunji bur on the other, gently dissolving into a warm scene of kindness and gentle care.",
+            "graphics_and_overlays": "Clean poetic visual: 'Anicham + Swan Down ➔ Like Nerunji Thorns = Ultimate Gentleness!'",
+            "audio_and_sfx": "Graceful orchestral strings + soothing santoor harmony.",
+            "on_screen_caption_en": "Thiruvalluvar's classic metaphor celebrates extraordinary softness and care!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Ilanko sweeps the garden path with feather-light care as a single white swan feather and anicham petal drift downward again, looping smoothly back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1120 · Chapter 112: The Praise of her Beauty'",
+            "audio_and_sfx": "Tender harp cascade + gentle temple bell.",
+            "on_screen_caption_en": "Deep care means bringing extra gentleness to every touch! 🌸"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1120,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights classic Tamil literary imagery—அனிச்ச மலர் (anicham flower that wilts when smelled), அன்னத்தின் தூவி (swan's down), and நெருஞ்சிப் பழம் (thorny nerunji fruit)—in a timeless Chola garden folktale for ages 5–12.",
+          "hook_0_to_3s": "பஞ்சு போன்ற அன்னப்பறவை இறகும் மெல்லிய பூவிதழும் எப்படி முள் போலக் குத்தும்?",
+          "story": "பண்டைய சோழ நாட்டுப் பூந்தோட்ட நகரில் இளங்கோ என்ற கைவினைஞருக்கு ஒரு புதிரான பணி வந்தது: புல்நுனிகூட வளையாமல் நடக்கும் மென்மையான நாட்டியக் கலைஞருக்காக, நாட்டிலேயே மிக மிருதுவான நடைபாதையை உருவாக்க வேண்டும்! முதலில் இளங்கோ வெண்மையான அன்னப்பறவையின் இளஞ்சிறகுகளைப் பரப்பினான். போதாதென்று, முகர்ந்தாலே வாடிவிடும் மென்மையான அனிச்ச மலர்களை அதன் மேல் தூவினான். அதைப் பார்வையிட்ட அரசவைப் புலவர் தலையாட்டிவிட்டு, பூக்களின் பக்கத்தில் முட்கள் நிறைந்த நெருஞ்சிப் பழத்தை வைத்தார்! திகைத்த இளங்கோவுக்குப் புலவர் விளக்கினார்: அவ்வளவு மெல்லிய பாதங்களுக்கு அனிச்ச மலரும் அன்னத் தூவியும்கூட நெருஞ்சி முள் போலத்தான் தோன்றும்!",
+          "kural_recitation": {
+            "tamil_text": "அனிச்சமும் அன்னத்தின் தூவியும் மாதர்\nஅடிக்கு நெருஞ்சிப் பழம்.",
+            "native_pronunciation_guide": "அனிச்-சமு · மன்னத்-தின் · தூவி-யும் · மாத | ரடிக்-கு · நெருஞ்-சிப் · பழம் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இந்த அதிகாரத்தின் நிறைவாகத் திருவள்ளுவர் ஓர் அழகிய கவித்துவ உவமையைச் சொல்கிறார்: உலகில் மிக மென்மையானவை என்று போற்றப்படும் அனிச்ச மலரும், அன்னப்பறவையின் இளஞ்சிறகும் கூட, அன்புக்குரியவரின் மெல்லிய பாதங்களுக்கு நெருஞ்சி முள் போல வருத்தம் தருமாம்!",
+          "closing_line": "நாம் ஆழமாகப் போற்றும் அன்புக்குரியவர்களிடம், மிக மெல்லிய செயலிலும் கூடுதல் மென்மை தேவை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அன்ன இறகும் பூவிதழும் எப்படி முள் போலக் குத்தும்? 🦢🌸"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இளங்கோ அன்னத் தூவியாலும் அனிச்ச மலராலும் பாதை அமைத்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அரசவைப் புலவர் அதன் அருகே முள் நெருஞ்சிப் பழத்தை வைத்தார்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மிக மெல்லிய பாதங்களுக்குப் பூவும் இறகும் முள் போலத் தோன்றும்! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அனிச்சமும் அன்னத்தின் தூவியும் மாதர் / அடிக்கு நெருஞ்சிப் பழம்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அனிச்சமும் அன்னத் தூவியும் நெருஞ்சி முள் போன்றவை—மென்மையின் உச்சம்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "ஆழமான அன்பு ஒவ்வொரு செயலிலும் கூடுதல் மென்மையைத் தரும்! 🌸"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1120,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Introduces young global listeners to two iconic classical Tamil nature symbols—the ultra-delicate anicham blossom and the prickly nerunji fruit—through an ancient Chola artisan folktale celebrating gentleness and poetic imagination for ages 5–12.",
+          "hook_0_to_3s": "How could a fluffy swan feather and a tiny petal ever feel as sharp as a thorn?",
+          "story": "In an ancient Chola garden town, a skilled royal weaver named Ilanko received a puzzling task: craft the softest garden walkway in the entire kingdom for a gentle young dancer whose footsteps barely bent a blade of grass. First, Ilanko stitched a cushion of snow-white swan down. Still not satisfied, he scattered fresh anicham blossoms on top—flowers so delicate they wilt at a single whiff! When the wise court poet inspected the path, he shook his head and placed a spiky nerunji seed-bur right beside the petals. Ilanko blinked in surprise until the poet explained: to feet that exquisitely tender, even soft petals and swan feathers feel prickly as thorns!",
+          "kural_recitation": {
+            "tamil_text": "அனிச்சமும் அன்னத்தின் தூவியும் மாதர்\nஅடிக்கு நெருஞ்சிப் பழம்.",
+            "native_pronunciation_guide": "UH-nich-cha-mum UN-nath-thin THOO-vi-yum MAA-dhar / UH-dik-ku NE-run-jip PUH-zham"
+          },
+          "meaning": "Ending Chapter 112 with a famous Tamil poetic image, Thiruvalluvar praises extraordinary gentleness: even the world's two softest things—the delicate anicham flower and a swan's downy feather—would feel like prickly nerunji thorns beneath the tender feet of someone deeply cherished!",
+          "closing_line": "When you care deeply for someone, even the softest touch calls for extra gentleness.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How could a swan feather and a petal feel like a thorn? 🦢🌸"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Weaver Ilanko built the softest path of swan down and anicham petals."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The court poet placed a spiky nerunji thorn right beside them!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "To feet that tender, even soft feathers feel like thorns! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அனிச்சமும் அன்னத்தின் தூவியும் மாதர் / அடிக்கு நெருஞ்சிப் பழம்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Thiruvalluvar's classic metaphor celebrates extraordinary softness and care!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Deep care means bringing extra gentleness to every touch! 🌸"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

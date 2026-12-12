@@ -1,0 +1,133 @@
+{
+  "kural_number": 1194,
+  "chapter_number": 120,
+  "chapter_name_tamil": "தனிப்படர்மிகுதி",
+  "chapter_name_english": "The Solitary Anguish",
+  "book_name": "Inbam (Love) — காமத்துப்பால்",
+  "video_title": "Five Shiny Trophies and One Empty Gate",
+  "target_duration_seconds": 49,
+  "target_age_group": "5–12 years",
+  "core_moral": "Even when everyone else praises and admires you, your heart still feels incomplete if you do not receive warm affection from the one person you truly hold dear.",
+  "master_script": {
+    "hook_0_to_3s": "CLANG! Five ribboned trophies tumbled off the shelf right onto Kabir's head!",
+    "story": "Eight-year-old Kabir was the undisputed star of the street kite festival—every neighbor cheered his name, the sweet-shop uncle slipped him extra jalebis, and three cousins pinned paper medals on his shirt. Trying to balance his whole tower of prizes at once, Kabir tripped over a kite spool and sent trophies, ribbons, and jalebis flying in a comical heap! Everyone burst out laughing and clapped again, yet Kabir stayed quiet on the floor, glancing toward the front gate. His older brother Dev—the one person Kabir admired most—had stayed away at practice all week and hadn't even come to watch him fly. All the cheers on the block couldn't fill the quiet ache of missing the affection of the one person he loved most.",
+    "kural_narration": {
+      "tamil_line1": "வீழப் படுவார் கெழீஇயிலர் தாம்வீழ்வார்",
+      "tamil_line2": "வீழப் படாஅர் எனின்.",
+      "pronunciation_syllables": "Vee-zhap Pa-du-vaar Ke-zhee-i-yi-lar Thaam-veezh-vaar | Vee-zhap Pa-daa-ar E-nin",
+      "iso_15919": "vīḻap paṭuvār keḻīiyilar tāmvīḻvār / vīḻap paṭāar eṉiṉ.",
+      "recitation_cadence_note": "Thoughtful, reflective tempo (~86 BPM). Give the elongated poetic vowels in 'kezheeiyilar' and 'padaaar' (இன்னிசை அளபெடை) their gentle, lingering classical stretch, pausing cleanly before the quiet, poignant ending 'veezhap padaaar enin'."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar reminds us that being admired and praised by the whole world still leaves a person feeling unlucky if the one person they truly love does not love them back. Applause from a crowd can never replace real closeness with someone you cherish.",
+    "memorable_closing_line": "A hundred cheers from the crowd cannot replace warm affection from the one person your heart treasures."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Expressive 2.5D stylized cartoon animation with lively festival colors that gently soften into warm twilight blues during Kabir's quiet realization.",
+      "color_palette": [
+        "#FFBE0B (Trophy Ribbon Gold)",
+        "#FB5607 (Festival Kite Tangerine)",
+        "#8338EC (Twilight Terrace Violet)",
+        "#FF006E (Paper Medal Magenta)",
+        "#E0E1DD (Soft Courtyard Chalk)"
+      ],
+      "character_design": "Kabir (age 8): tousled dark hair, oversized festival sash covered in colorful paper badges, bright teal shirt, holding a wooden kite firki (spool). Lively Indian rooftop-and-courtyard lane strung with diamond kites and paper bunting, with an empty wrought-iron front gate in the background.",
+      "motion_graphics_and_icons": "Bouncing comic sound-effect lettering ('CLANG!'), wobbling trophy stack arrows, floating applause-star icons that gently fade beside a single warm glowing heart silhouette, and an Olai Chuvadi scroll framed by drifting kite tails."
+    },
+    "audio_direction": {
+      "bgm": "Starts with bouncy brass-and-dholak comedy pizzicato (114 BPM) for the trophy tumble; slows and strips back at 0:13 to a solo wistful acoustic guitar and soft flute; shifts at 0:24 into classical Tamil veena and bamboo flute; resolves warmly with gentle strings at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Metallic trophy clang + comical xylophone tumble"
+        },
+        {
+          "time": "0:05",
+          "cue": "Neighborhood crowd cheers + cheerful kazoo/whistle"
+        },
+        {
+          "time": "0:09",
+          "cue": "Foot tangling in kite string + slapstick wobble and soft crash"
+        },
+        {
+          "time": "0:15",
+          "cue": "Gentle evening breeze creaking the empty iron gate"
+        },
+        {
+          "time": "0:24",
+          "cue": "Golden palm-leaf scroll unfurling + resonant veena pluck"
+        },
+        {
+          "time": "0:43",
+          "cue": "Soft kite fluttering in twilight breeze + warm closing chord"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold friendly rounded font in crisp white with deep violet-navy outline and '#FFBE0B' trophy-gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Kabir balances a sky-high stack of shiny trophies and kite ribbons on his veranda shelf—until one wobbles and CLANG! Five cups bounce hilariously off his tousled hair.",
+        "graphics_and_overlays": "Bold comic pop-up: 'CLANG!! 🏆'",
+        "audio_and_sfx": "Comical trophy clang + xylophone cascade.",
+        "on_screen_caption_en": "CLANG! Five ribboned trophies tumbled right onto Kabir's head!"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Fast, funny montage: neighbors cheer Kabir, the sweet-shop uncle hands him golden jalebis, cousins pin badges on his shirt—then he trips on a kite spool and lands in a comical heap of prizes!",
+        "graphics_and_overlays": "Playful counter popping up: 'Cheers: 100 · Badges: 5 · Jalebis: 3!'",
+        "audio_and_sfx": "Bouncy dholak beat + crowd cheers + funny slip-and-tumble sound.",
+        "on_screen_caption_en": "Everyone cheered the kite champion—until he tripped over his own prizes!"
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "The noisy cheers soften to a warm glow in the background; Kabir sits among his scattered trophies, looking quietly past the bunting toward the empty front gate where his older brother Dev never arrived.",
+        "graphics_and_overlays": "Soft spotlight dimming the trophies while framing the quiet empty gate.",
+        "audio_and_sfx": "Music fades to gentle acoustic guitar + soft creak of the iron gate.",
+        "on_screen_caption_en": "Yet Kabir kept watching the empty gate—his big brother hadn't come."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Kabir sets the shinest trophy gently beside his kite spool; the floating crowd-applause stars fade as a single warm light pulses softly upward to unroll the golden scroll.",
+        "graphics_and_overlays": "Label: 'Crowd Praise ≠ Cherished Affection'",
+        "audio_and_sfx": "Wistful bamboo flute rising into the scroll transition.",
+        "on_screen_caption_en": "All the neighborhood cheers felt hollow without the one person he admired most."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "An Olai Chuvadi scroll unfurls against a violet-amber dusk sky dotted with distant kites. Each Tamil seer glows in 4+3 rhythm with a luminous kite-shaped marker.",
+        "graphics_and_overlays": "Exact Tamil couplet on scroll + bouncing kite-gold highlight + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear recitation.",
+        "on_screen_caption_en": "வீழப் படுவார் கெழீஇயிலர் தாம்வீழ்வார் / வீழப் படாஅர் எனின்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Clean visual balance scale: on one side a mountain of shiny medals and claps tips lightly upward, while on the other side a single warm hug between loved ones glows with deep golden weight.",
+        "graphics_and_overlays": "Clean icon visual: 'Many Admirers < One Loved Person's Care'",
+        "audio_and_sfx": "Warm, thoughtful string harmony + gentle bell chime.",
+        "on_screen_caption_en": "Even praise from everyone else feels empty if the one you love doesn't care back."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:49",
+        "visual_action": "Kabir neatly lines up his trophies back on the veranda shelf—leaving one spot open for a shared kite—looping smoothly back to the shelf of Scene 1.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #1194 · Chapter 120: The Solitary Anguish'",
+        "audio_and_sfx": "Warm acoustic guitar resolve + soft kite-string hum.",
+        "on_screen_caption_en": "A hundred cheers cannot replace warm affection from the one your heart treasures. 🪁💛"
+      }
+    ]
+  }
+}

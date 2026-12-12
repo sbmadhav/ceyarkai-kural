@@ -1,0 +1,133 @@
+{
+  "kural_number": 1228,
+  "chapter_number": 123,
+  "chapter_name_tamil": "பொழுதுகண்டிரங்கல்",
+  "chapter_name_english": "Lamentations at Eventide",
+  "book_name": "Inbam (Love) — காமத்துப்பால்",
+  "video_title": "The Mystery of the Shepherd's Sweet Flute at Dusk",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "When we miss someone dear, even a gentle, familiar sound—like a shepherd's evening flute—can feel unexpectedly sharp because it announces the lonely hour of dusk.",
+  "master_script": {
+    "hook_0_to_3s": "How can the sweetest bamboo flute in the village suddenly sound sharp as a thorn?",
+    "story": "Twelve-year-old Maran, a flute-maker's apprentice in a hillside village, was puzzled. Every dusk, old cowherd Kandan played a gentle bamboo tune as his cattle trotted home, and everyone hummed along. Yet ever since eight-year-old Meena's best friend Surya moved away to music school in the city, Meena covered her ears the second that melody drifted down the lane. Maran checked Kandan's bamboo flute—no crack, no sour note! Then he watched Meena glance at the empty swing beside the banyan tree. The flute hadn't changed at all; its notes simply announced sunset, the exact hour she missed Surya most.",
+    "kural_narration": {
+      "tamil_line1": "அழல்போலும் மாலைக்குத் தூதாகி ஆயன்",
+      "tamil_line2": "குழல்போலும் கொல்லும் படை.",
+      "pronunciation_syllables": "A-zhal-po-lum Maa-laik-kuth Thoo-dhaa-ki Aa-yan | Ku-zhal-po-lum Kol-lum Pa-tai",
+      "iso_15919": "aḻalpōlum mālaikkut tūtāki āyaṉ / kuḻalpōlum kollum paṭai.",
+      "recitation_cadence_note": "Evocative, pastoral tempo (~86 BPM) paired with a delicate distant bamboo flute. Give gentle crispness to 'Azhalpolum maalaikkuth thoodhaaki aayan', pause at the breath break, and let 'kuzhalpolum kollum patai' land with poetic poignancy."
+    },
+    "kid_friendly_meaning": "In ancient Tamil villages, a cowherd's flute meant cattle were returning home at sunset. Thiruvalluvar writes that when someone you love is away, that gentle flute feels like a sharp messenger announcing the fiery ache of evening.",
+    "memorable_closing_line": "When you miss a dear friend, even the gentlest evening song can tug at your heart."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Rich folkloric 2.5D animated vignette with terracotta-roofed hillside cottages, dusty golden cowherd trails, glowing embers of sunset, and drifting musical note ribbons.",
+      "color_palette": [
+        "#E65100 (Fiery Sunset Ember)",
+        "#D4A373 (Bamboo Flute Ochre)",
+        "#3E2723 (Banyan Bark Umber)",
+        "#FFD54F (Golden Scroll Sunlight)",
+        "#4A148C (Dusk Hillside Plum)"
+      ],
+      "character_design": "Maran (age 12): nimble flute-maker's apprentice in a woven cotton vest holding a smooth carved bamboo flute. Kandan: weathered village cowherd with a white turban walking beside gentle white bulls. Meena (age 8): wearing a blue pavadai, sitting near a quiet rope swing under a banyan tree.",
+      "motion_graphics_and_icons": "Floating golden musical notes that briefly morph into tiny glowing sparks at twilight, a magnifying-clue circle inspecting the bamboo flute, and a luminous Olai Chuvadi scroll floating over the village path."
+    },
+    "audio_direction": {
+      "bgm": "Begins with a curious solo bamboo flute motif and soft mridangam pulse (92 BPM); shifts at 0:11 into warm acoustic strings as Maran investigates; transitions at 0:24 into classical Tamil flute and veena for the Kural; closes with a tender, comforting melody at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Sweet bamboo flute phrase ending on a tiny sharp shimmer"
+        },
+        {
+          "time": "0:06",
+          "cue": "Soft cowbells jingling along a dusty village path"
+        },
+        {
+          "time": "0:13",
+          "cue": "Wooden tap as Maran inspects the bamboo flute + gentle rope swing creak"
+        },
+        {
+          "time": "0:19",
+          "cue": "Soft ember-glow whoosh as sunset deepens"
+        },
+        {
+          "time": "0:24",
+          "cue": "Palm-leaf scroll unfurl + resonant classical flute call"
+        },
+        {
+          "time": "0:43",
+          "cue": "Warm flute duet fading softly into evening crickets"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Storybook serif-rounded hybrid font with deep umber outline, warm cream fill, and '#E65100' / '#FFD54F' ember-gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Golden musical notes drift from a carved bamboo flute across a glowing orange hillside; as they float past a banyan tree, one note briefly flickers like a tiny bright spark.",
+        "graphics_and_overlays": "Playful mystery tag: 'VILLAGE SOUND MYSTERY'.",
+        "audio_and_sfx": "Sweet bamboo flute phrase + crisp mystery chime.",
+        "on_screen_caption_en": "How can the sweetest flute suddenly sound sharp as a thorn? 🪈✨"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Cowherd Kandan walks his cattle home playing his flute while villagers smile—except eight-year-old Meena, who quietly covers her ears beside the banyan tree as apprentice Maran watches in surprise.",
+        "graphics_and_overlays": "Clue bubble over Maran: 'Is the flute out of tune?'",
+        "audio_and_sfx": "Gentle cowbells + mellow flute melody.",
+        "on_screen_caption_en": "Everyone loved Kandan's evening flute—except Meena, who covered her ears."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Maran inspects the bamboo flute closely—no cracks! Looking up, he sees Meena gazing at the empty rope swing where her best friend Surya used to sit before moving away.",
+        "graphics_and_overlays": "Soft memory outline of two friends laughing on the swing at sunset.",
+        "audio_and_sfx": "Light bamboo tap + quiet rope swing creak.",
+        "on_screen_caption_en": "The flute wasn't broken—it simply announced sunset without her best friend."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Fiery orange sunset clouds drift over the hills as the flute's golden notes curl upward to unroll the glowing palm-leaf scroll.",
+        "graphics_and_overlays": "Poetic ribbon: 'Flute Notes ➔ Herald of Sunset ➔ Tug on the Heart'.",
+        "audio_and_sfx": "Warm bamboo flute rising into classical tanpura.",
+        "on_screen_caption_en": "The gentle tune felt sharp because it heralded lonely twilight."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi scroll unfurls above the hillside lane, illuminated by warm lantern glow. Each Tamil seer lights up in 4+3 cadence with a gliding musical note marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + glowing flute-note highlight + phonetic guide.",
+        "audio_and_sfx": "Classical Tamil flute and veena accompanying clear Kural recitation.",
+        "on_screen_caption_en": "அழல்போலும் மாலைக்குத் தூதாகி ஆயன் / குழல்போலும் கொல்லும் படை."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Illustrated pastoral scroll panel showing cattle returning at dusk as the cowherd's flute plays, contrasted with a glowing heart gently aching in the twilight.",
+        "graphics_and_overlays": "Clean icon flow: 'Shepherd's Flute ➔ Announces Fiery Dusk ➔ Stings a Missing Heart'.",
+        "audio_and_sfx": "Expressive strings + gentle bamboo flute echo.",
+        "on_screen_caption_en": "When someone is far away, the evening flute feels like a sharp reminder of dusk."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "Maran sits quietly on the banyan root and hands Meena a tiny wooden whistle so they can play a cheerful duet together as fireflies rise around the tree.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1228 · Chapter 123: Lamentations at Eventide'.",
+        "audio_and_sfx": "Hopeful twin-flute phrase + soft evening crickets.",
+        "on_screen_caption_en": "When you miss a dear friend, even a gentle song tugs at your heart. 🎶"
+      }
+    ]
+  }
+}
