@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 91,
+  "kural_range": [
+    901,
+    910
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 901,
+      "chapter_number": 91,
+      "chapter_name_tamil": "பெண்வழிச்சேறல்",
+      "chapter_name_english": "Being led by Women",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Beaver Who Forgot the Autumn Dam!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Losing oneself in blind doting and indulgence pulls a person away from noble goals; those committed to meaningful work stay focused on their duty.",
+      "master_script": {
+        "hook_0_to_3s": "Click-clack went the dam sticks, while Barnaby the beaver sat daydreaming on a mossy log.",
+        "story": "Autumn clouds were gathering over the river, and the beaver colony needed a sturdy dam before the rains hit. Barnaby, however, abandoned his timber pile every afternoon to fetch shiny river pebbles and sweet willow bark just to please his fussy partner, Bramble. High above, Kestrel the hawk ignored every distraction and wove her cliff nest branch by branch. When the first heavy downpour rolled in, Barnaby's half-finished wall tumbled downstream, while Kestrel's nest stood dry and firm.",
+        "kural_narration": {
+          "tamil_line1": "மனைவிழைவார் மாண்பயன் எய்தார் வினைவிழையார்",
+          "tamil_line2": "வேண்டாப் பொருளும் அது.",
+          "pronunciation_syllables": "Ma-nai-vi-zhai-vaar Maan-pa-yan Ey-dhaar Vi-nai-vi-zhai-yaar | Ven-daap Po-ru-lum A-dhu",
+          "iso_15919": "maṉaiviḻaivār māṇpayaṉ eytār viṉaiviḻaiyār / vēṇṭāp poruḷum atu.",
+          "recitation_cadence_note": "Steady, reflective tempo (~88 BPM). Deliver the four opening seers ('Manaivizhaivaar · maanpayan · eydhaar · vinaivizhaiyaar') with crisp contrast between 'manai-vizhaivaar' and 'vinai-vizhaiyaar', pause briefly after 'vinaivizhaiyaar', and conclude cleanly on 'vendaap porulum adhu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar explains that people who spend all their energy doting blindly on a spouse and forgetting their responsibilities will never reach great achievements. Those who truly love doing meaningful, noble work steer clear of that kind of distraction.",
+        "memorable_closing_line": "Great work belongs to those who guard their purpose above blind distraction."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm handcrafted 2.5D woodland fable illustration with soft watercolor river textures, crisp autumn foliage, and expressive animal silhouettes.",
+          "color_palette": [
+            "#2A6F97 (Autumn River Blue)",
+            "#D97706 (Amber Maple Leaf)",
+            "#4D7C0F (Mossy Bank Green)",
+            "#FDE68A (Golden Scroll Parchment)",
+            "#5C4033 (Cedar Timber Brown)"
+          ],
+          "character_design": "Barnaby: plump brown river beaver with bright eyes, holding shiny pebbles instead of twigs. Bramble: neat beaver lounging on a sunlit flat rock. Kestrel: sleek russet-winged hawk with focused amber eyes building a tidy nest atop a cliff pine.",
+          "motion_graphics_and_icons": "Split-screen comparison icon (pebble pile vs. finished nest), swirling autumn leaves transitioning into an Olai Chuvadi palm-leaf scroll, and a glowing compass needle locking onto 'Purpose'."
+        },
+        "audio_direction": {
+          "bgm": "Playful wooden marimba and gentle acoustic bass (100 BPM) for the riverbank scenes; swelling cello and wind chime tension as clouds roll in at 0:18; serene Tamil bamboo flute and veena at 0:24; warm, resolved acoustic guitar cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rhythmic wood-stick click-clack + gentle river babble"
+            },
+            {
+              "time": "0:06",
+              "cue": "Pebbles clinking together + playful splash"
+            },
+            {
+              "time": "0:13",
+              "cue": "Hawk wing whoosh + crisp twig snap"
+            },
+            {
+              "time": "0:19",
+              "cue": "Rolling autumn thunder + wooden logs tumbling in rushing water"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crisp compass-lock chime + warm acoustic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep cedar-brown outline, crisp cream fill, and '#D97706' amber-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Busy beavers stack branches in rhythm along a shimmering stream while Barnaby sits idly on a mossy log, staring dreamily at a shiny pebble.",
+            "graphics_and_overlays": "Animated wooden sound-waves: 'CLICK-CLACK!' beside the dam, floating daydream bubbles over Barnaby.",
+            "audio_and_sfx": "Rhythmic stick clacking + gentle river flow.",
+            "on_screen_caption_en": "Click-clack went the dam sticks—while Barnaby daydreamed! 🦫"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Dark autumn clouds gather upstream as Barnaby ignores his half-built timber wall to deliver gleaming river stones and willow bark to Bramble on a flat rock.",
+            "graphics_and_overlays": "Small progress bar over the dam stuck at 20 percent while pebble icons stack up.",
+            "audio_and_sfx": "Playful marimba + clinking pebbles + distant autumn wind.",
+            "on_screen_caption_en": "Instead of building the dam, he chased pebbles all afternoon."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Camera sweeps upward to Kestrel the hawk steadily weaving branches into a strong cliffside nest, completely undistracted by the swirling leaves below.",
+            "graphics_and_overlays": "Clean focus-ring highlight around Kestrel's sturdy nest.",
+            "audio_and_sfx": "Hawk wing whoosh + purposeful string pluck.",
+            "on_screen_caption_en": "High above, Kestrel stayed focused and finished her nest."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Rain pours down; Barnaby's unfinished stick wall splashes apart downstream while he watches Kestrel's dry, safe nest on the cliff.",
+            "graphics_and_overlays": "Soft water ripples morphing into a golden leaf unfurling the scroll.",
+            "audio_and_sfx": "Rushing water + warm bamboo flute rising.",
+            "on_screen_caption_en": "When the rain hit, his unfinished dam washed away! 🌧️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls over the sunlit autumn river valley. Each Tamil seer lights up in 4+3 rhythm with a glowing amber leaf cursor.",
+            "graphics_and_overlays": "Full canonical Tamil couplet on scroll + bouncing amber-gold highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying Kural recitation.",
+            "on_screen_caption_en": "மனைவிழைவார் மாண்பயன் எய்தார் வினைவிழையார் / வேண்டாப் பொருளும் அது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Illustrated split panel: on one side, tangled vines of distraction stall a builder; on the other, a clear golden path leads steady workers to a completed bridge and bright sunrise.",
+            "graphics_and_overlays": "Icon flow: 'Blind Distraction ➔ Missed Goals · Steady Purpose ➔ Great Results!'",
+            "audio_and_sfx": "Uplifting acoustic strings + soft bell chimes.",
+            "on_screen_caption_en": "Blind doting costs great goals; purposeful people stay focused!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Barnaby picks up a sturdy cedar branch with new resolve and joins the colony at the riverbank as the sticks click-clack back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #901 · Chapter 91: Being led by Women' + golden compass star.",
+            "audio_and_sfx": "Warm acoustic guitar finale + crisp wood-stick click-clack.",
+            "on_screen_caption_en": "Great work belongs to those who guard their purpose! 🧭"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 901,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "கடமையையும் (வினை) அதீத மோகத்தையும் ஒப்பிடும் நீர்நாய்-பருந்து நீதிக்கதையின் மூலம், சிறுவர்களுக்கு எளிதில் புரியும்படி திருவள்ளுவரின் பொருட்பால் அறிவுரையை விளக்குகிறது.",
+          "hook_0_to_3s": "டக்-டக் என்று மரக்குச்சிகள் அடுக்கப்படும் சத்தம் ஆற்றங்கரையில் கேட்டது; ஆனால் பர்னபி நீர்நாய் மட்டும் பாசி படர்ந்த மரத்தில் கனவு கண்டபடி அமர்ந்திருந்தது.",
+          "story": "மழைக்காலம் வருவதற்குள் ஆற்றில் வலுவான அணை கட்ட மற்ற நீர்நாய்கள் சுறுசுறுப்பாக உழைத்தன. ஆனால் பர்னபி தன் கடமையை மறந்து, தன் துணையை மகிழ்விக்க மட்டுமே பளபளக்கும் கூழாங்கற்களையும் இனிப்பு மரப்பட்டைகளையும் தேடி நேரத்தைக் கழித்தது. மேலே மலை உச்சியில் இருந்த பருந்து எந்தக் கவனச்சிதறலும் இன்றித் தன் கூட்டை உறுதியாகக் கட்டி முடித்தது. பலத்த மழை பெய்தபோது பர்னபியின் அரைகுறை அணை வெள்ளத்தில் அடித்துச் செல்லப்பட்டது; பருந்தின் கூடு பாதுகாப்பாக நின்றது.",
+          "kural_recitation": {
+            "tamil_text": "மனைவிழைவார் மாண்பயன் எய்தார் வினைவிழையார்\nவேண்டாப் பொருளும் அது.",
+            "native_pronunciation_guide": "மனை-விழை-வார் · மாண்-பயன் · எய்-தார் · வினை-விழை-யார் | வேண்-டாப் · பொரு-ளும் · அது (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "கடமையை மறந்து தன் துணையின் விருப்பத்திலேயே மூழ்கிக் கிடப்பவர்கள் வாழ்க்கையில் உயர்ந்த பயனை அடைய மாட்டார்கள் என்கிறார் திருவள்ளுவர். சிறந்த செயல்களைச் செய்ய விரும்புபவர்கள் அத்தகைய கவனச்சிதறலை எப்போதும் தவிர்த்து விடுவார்கள்.",
+          "closing_line": "கவனச்சிதறலைத் தாண்டி கடமையைக் காப்பவர்களுக்கே உயர்ந்த வெற்றி சொந்தமாகும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மற்றவர்கள் அணை கட்ட, பர்னபி கனவு கண்டது! 🦫"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கடமையை மறந்து கூழாங்கற்கள் தேடி நேரத்தை வீணடித்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மேலே பருந்து முழு கவனத்துடன் தன் கூட்டைக் கட்டியது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மழை வந்ததும் அரைகுறை அணை அடித்துச் செல்லப்பட்டது! 🌧️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மனைவிழைவார் மாண்பயன் எய்தார் வினைவிழையார் / வேண்டாப் பொருளும் அது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கடமையை மறந்தால் உயர்ந்த பயன் கிடைக்காது!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "கடமையைக் காப்பவர்களுக்கே உயர்ந்த வெற்றி! 🧭"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 901,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic woodland animal fable (beaver vs. hawk) to convey Thiruvalluvar's Porutpal teaching on how blind indulgence derails meaningful work, keeping the theme clear and age-appropriate for ages 5–12.",
+          "hook_0_to_3s": "Click-clack went the dam sticks, while Barnaby the beaver sat daydreaming on a mossy log.",
+          "story": "Autumn clouds were gathering over the river, and the beaver colony needed a sturdy dam before the rains hit. Barnaby, however, abandoned his timber pile every afternoon to fetch shiny pebbles and sweet bark just to please his fussy partner, Bramble. High above, Kestrel the hawk ignored every distraction and wove her cliff nest branch by branch. When the heavy downpour rolled in, Barnaby's half-finished wall tumbled downstream, while Kestrel's nest stood dry and firm.",
+          "kural_recitation": {
+            "tamil_text": "மனைவிழைவார் மாண்பயன் எய்தார் வினைவிழையார்\nவேண்டாப் பொருளும் அது.",
+            "native_pronunciation_guide": "MA-nai-vi-zhai-vaar MAAN-pa-yan EY-dhaar VI-nai-vi-zhai-yaar / VEN-daap PO-ru-lum A-dhu"
+          },
+          "meaning": "Thiruvalluvar explains that people who spend all their energy doting blindly on a spouse and forgetting their responsibilities will never reach great achievements. Those who truly love doing meaningful, noble work steer clear of that kind of distraction.",
+          "closing_line": "Great work belongs to those who guard their purpose above blind distraction.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Click-clack went the dam sticks—while Barnaby daydreamed! 🦫"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Instead of building the dam, he chased pebbles all afternoon."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "High above, Kestrel stayed focused and finished her nest."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "When the rain hit, his unfinished dam washed away! 🌧️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மனைவிழைவார் மாண்பயன் எய்தார் வினைவிழையார் / வேண்டாப் பொருளும் அது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Blind doting costs great goals; purposeful people stay focused!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Great work belongs to those who guard their purpose! 🧭"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 902,
+      "chapter_number": 91,
+      "chapter_name_tamil": "பெண்வழிச்சேறல்",
+      "chapter_name_english": "Being led by Women",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Silk Merchant's Blushing Treasury!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Wealth and success cannot protect your dignity if you abandon your principles to blindly chase someone's passing whims—such prosperity only brings shame.",
+      "master_script": {
+        "hook_0_to_3s": "A chest full of gold coins can still make its owner blush bright red.",
+        "story": "In an old Chola market town, silk merchant Sundaram owned the finest looms and a gleaming treasury. Yet he stopped checking his ledgers, skipped guild meetings, and broke weaving promises just to chase his wife's newest passing fancies—even trading rare temple silk for a jeweled peacock cage. At the annual merchants' hall, when the elders asked how he managed his workshop, Sundaram had no honest answer and stared at his sandals while the whole hall murmured. All his wealth only spotlighted his lack of self-discipline.",
+        "kural_narration": {
+          "tamil_line1": "பேணாது பெண்விழைவான் ஆக்கம் பெரியதோர்",
+          "tamil_line2": "நாணாக நாணுத் தரும்.",
+          "pronunciation_syllables": "Pe-naa-dhu Pen-vi-zhai-vaan Aak-kam Pe-ri-ya-dhor | Naa-naa-ga Naa-nuth Tha-rum",
+          "iso_15919": "pēṇātu peṇviḻaivāṉ ākkam periyatōr / nāṇāka nāṇut tarum.",
+          "recitation_cadence_note": "Measured, storytelling cadence (~86 BPM). Emphasize the crisp alliteration of 'Penaadhu · penvizhaivaan', pause gently after 'periyadhor', and let the echoed 'naanaaga naanuth tharum' land with quiet gravity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns that when someone stops caring for their own duty and self-respect just to blindly indulge a spouse's whims, even their wealth and prosperity turn into a source of deep embarrassment before everyone.",
+        "memorable_closing_line": "A golden crown cannot hide a spine that bends to every passing whim."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich classical Tamil heritage storybook art with hand-woven silk textures, warm oil-lamp shadows, carved teak pillars, and sunlit courtyard stone.",
+          "color_palette": [
+            "#9B2226 (Kanchipuram Crimson Silk)",
+            "#CA6702 (Burnished Gold Coin)",
+            "#0A9396 (Peacock Teal)",
+            "#E9D8A6 (Sandstone Hall Cream)",
+            "#3D2B1F (Carved Teak Umber)"
+          ],
+          "character_design": "Sundaram: prosperous Chola-era merchant in a cream angavastram with a gold border, looking sheepish when questioned. Guild elders: dignified weavers and traders in neat cotton veshtis seated in a colonnaded hall.",
+          "motion_graphics_and_icons": "Gleaming coin chest tipping into a comical blushing-cheek icon, silk threads unraveling off a ledger, and an ornate Olai Chuvadi framed by woven gold zari borders."
+        },
+        "audio_direction": {
+          "bgm": "Classical South Indian tambura drone with light mridangam and plucked veena (96 BPM) for the bustling market; hushed low strings at 0:18 in the merchants' hall; dignified flute and veena at 0:24; steady, resolute melodic cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Heavy wooden treasure chest lid opening + gold coin clink"
+            },
+            {
+              "time": "0:06",
+              "cue": "Loom shuttle stopping abruptly + fluttering ledger pages"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft metallic jingle of a jeweled cage"
+            },
+            {
+              "time": "0:18",
+              "cue": "Quiet murmur of an assembly hall + gentle wooden staff tap"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm bronze bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crisp loom shuttle resuming + bright veena flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean heritage serif-rounded hybrid font with deep teak outline, warm ivory fill, and '#CA6702' burnished-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A carved wooden chest brimming with shimmering gold coins pops open, and the reflection on a polished coin shows its owner blushing bright red.",
+            "graphics_and_overlays": "Sparkling gold coins with a playful tag: 'RICHES... YET SHAME?'",
+            "audio_and_sfx": "Chest creak + bright gold coin clink.",
+            "on_screen_caption_en": "A chest of gold can still make its owner blush red! 🪙"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "In a lively Chola market town, Sundaram leaves his silk ledgers collecting dust and waves off waiting weavers to chase shiny trinkets down the bazaar.",
+            "graphics_and_overlays": "Unread ledger scrolls piling up with tiny cobwebs.",
+            "audio_and_sfx": "Bustling market ambience + abrupt loom stop.",
+            "on_screen_caption_en": "Merchant Sundaram ignored his looms to chase every passing whim."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Sundaram trades a folded bolt of rare crimson temple silk for an extravagant jeweled peacock cage, while his loyal weaver shakes his head quietly.",
+            "graphics_and_overlays": "Balance scale tipping wildly from 'Duty' down to 'Whim'.",
+            "audio_and_sfx": "Jeweled cage chime + soft sighing flute.",
+            "on_screen_caption_en": "He even traded rare temple silk for a jeweled cage."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Inside the pillared merchants' hall, guild elders look expectantly at Sundaram; he stares down at his sandals, cheeks crimson, unable to answer for his workshop.",
+            "graphics_and_overlays": "Warm spotlight dimming softly into a golden zari scroll.",
+            "audio_and_sfx": "Quiet hall murmurs + gentle wooden staff tap.",
+            "on_screen_caption_en": "Before the guild, his wealth only brought deep embarrassment."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An Olai Chuvadi scroll bordered with crimson-and-gold silk motifs unrolls across the courtyard. Each Tamil seer glows in 4+3 cadence.",
+            "graphics_and_overlays": "Full canonical Tamil couplet on scroll + burnished-gold highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying Kural recitation.",
+            "on_screen_caption_en": "பேணாது பெண்விழைவான் ஆக்கம் பெரியதோர் / நாணாக நாணுத் தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated illustration shows a gleaming treasure chest propped up by two pillars labeled 'Principles' and 'Self-Respect'; when those pillars bend, the chest wobbles awkwardly.",
+            "graphics_and_overlays": "Clean icon flow: 'Neglected Duty + Blind Indulgence ➔ Wealth Becomes Shame!'",
+            "audio_and_sfx": "Steady mridangam pulse + bright harp arpeggio.",
+            "on_screen_caption_en": "Without self-respect and duty, even great wealth brings shame."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Sundaram opens his dusty ledger at dawn, straightens his shoulders, and restarts the rhythm of his silk loom as a golden coin glints back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #902 · Chapter 91: Being led by Women' + golden crown icon.",
+            "audio_and_sfx": "Crisp loom shuttle + warm veena resolution.",
+            "on_screen_caption_en": "A golden crown cannot hide a spine that bends to every whim. 👑"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 902,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "சோழர் காலப் பட்டு வணிகர் கதையின் மூலம், தன் கொள்கையையும் கடமையையும் பேணாமல் ஆடம்பர விருப்பங்களுக்குப் பணிந்தால் செல்வமும் வெட்கத்தையே தரும் என்ற திருவள்ளுவரின் கருத்தைச் சிறுவர்களுக்குப் புரியவைக்கிறது.",
+          "hook_0_to_3s": "பொற்காசுகள் நிறைந்த பெட்டிகூட, அதன் சொந்தக்காரரை வெட்கப்பட வைக்க முடியும்.",
+          "story": "பழைய சோழ நகரத்தில் வாழ்ந்த பட்டு வணிகர் சுந்தரத்திடம் சிறந்த தறிகளும் நிறைந்த செல்வமும் இருந்தன. ஆனால் அவர் தன் கணக்குகளையும் வணிகக் கடமைகளையும் கவனிக்காமல், மனைவியின் ஒவ்வொரு ஆடம்பர ஆசையையும் நிறைவேற்றவே அலைந்தார்; கோயிலுக்காக நெய்த அரிய பட்டையும் ஒரு மணிக்கூண்டிற்காக மாற்றிக் கொடுத்தார். ஆண்டு வணிகர் சபையில் பெரியவர்கள் கேள்வி கேட்டபோது, பதில் சொல்ல முடியாமல் சுந்தரம் தலைகுனிந்து நின்றார். அவரிடம் இருந்த செல்வமே அவருக்குப் பெரிய வெட்கத்தைத் தந்தது.",
+          "kural_recitation": {
+            "tamil_text": "பேணாது பெண்விழைவான் ஆக்கம் பெரியதோர்\nநாணாக நாணுத் தரும்.",
+            "native_pronunciation_guide": "பேணா-து · பெண்-விழை-வான் · ஆக்-கம் · பெரி-ய-தோர் | நாணா-க · நாணுத் · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தன் கடமையையும் கொள்கையையும் காக்காமல் மனைவியின் விருப்பத்தையே கண்மூடித்தனமாகப் பின்பற்றுபவனிடம் இருக்கும் செல்வம், அவனுக்கும் மற்றவர்களுக்கும் பெரிய வெட்கத்தையே தரும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "ஒவ்வொரு ஆசைக்கும் வளையும் முதுகெலும்பைத் தங்கக் கிரீடத்தால் மறைக்க முடியாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பொற்காசுப் பெட்டிகூட வெட்கத்தைத் தரலாம்! 🪙"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வணிகர் சுந்தரம் கடமையை மறந்து ஆடம்பர ஆசைகளைப் பின்பற்றினார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அரிய கோயில் பட்டையும் மணிக்கூண்டிற்காக மாற்றினார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வணிகர் சபையில் அவர் தலைகுனிந்து நிற்க நேர்ந்தது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பேணாது பெண்விழைவான் ஆக்கம் பெரியதோர் / நாணாக நாணுத் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கடமையைப் பேணாவிட்டால் செல்வமும் வெட்கத்தையே தரும்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "கொள்கை இல்லாத செல்வம் பெருமை தராது. 👑"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 902,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a Chola-era silk merchant folktale to illustrate how abandoning personal principles and responsibility for blind indulgence turns prosperity itself into public embarrassment.",
+          "hook_0_to_3s": "A chest full of gold coins can still make its owner blush bright red.",
+          "story": "In an old Chola market town, silk merchant Sundaram owned the finest looms and a gleaming treasury. Yet he stopped checking his ledgers, skipped guild meetings, and broke weaving promises just to chase his wife's newest passing fancies—even trading rare temple silk for a jeweled peacock cage. At the annual merchants' hall, when the elders asked how he managed his workshop, Sundaram had no honest answer and stared at his sandals while the whole hall murmured. All his wealth only spotlighted his lack of self-discipline.",
+          "kural_recitation": {
+            "tamil_text": "பேணாது பெண்விழைவான் ஆக்கம் பெரியதோர்\nநாணாக நாணுத் தரும்.",
+            "native_pronunciation_guide": "PE-naa-dhu PEN-vi-zhai-vaan AAK-kam PE-ri-ya-dhor / NAA-naa-ga NAA-nuth THA-rum"
+          },
+          "meaning": "Thiruvalluvar warns that when someone stops caring for their own duty and self-respect just to blindly indulge a spouse's whims, even their wealth and prosperity turn into a source of deep embarrassment before everyone.",
+          "closing_line": "A golden crown cannot hide a spine that bends to every passing whim.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A chest of gold can still make its owner blush red! 🪙"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Merchant Sundaram ignored his looms to chase every passing whim."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He even traded rare temple silk for a jeweled cage."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Before the guild, his wealth only brought deep embarrassment."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பேணாது பெண்விழைவான் ஆக்கம் பெரியதோர் / நாணாக நாணுத் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Without self-respect and duty, even great wealth brings shame."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "A golden crown cannot hide a spine that bends to every whim. 👑"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 903,
+      "chapter_number": 91,
+      "chapter_name_tamil": "பெண்வழிச்சேறல்",
+      "chapter_name_english": "Being led by Women",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why Did the Solar Fan Spin Backward?",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Shrinking yourself in timid submission instead of standing with calm self-respect in a partnership makes you feel ashamed whenever you stand among wise, worthy people.",
+      "master_script": {
+        "hook_0_to_3s": "'You didn't even tell him your own idea!' Meera tossed her badminton shuttlecock into the air.",
+        "story": "Ten-year-old Karthik and his older sister Meera were walking home from the neighborhood science club. Karthik had designed a clever solar fan, yet whenever his loud project partner Dev frowned, Karthik shrank back, apologized, and let Dev rewire the whole circuit backward. When the club mentors asked why the fan blew hot air the wrong way, Karthik stared at his sneakers, too embarrassed to speak. Meera nudged his elbow: 'Real partners respect each other as equals—shrinking in fear helps nobody.' Karthik nodded, ready to speak up calmly next week.",
+        "kural_narration": {
+          "tamil_line1": "இல்லாள்கண் தாழ்ந்த இயல்பின்மை எஞ்ஞான்றும்",
+          "tamil_line2": "நல்லாருள் நாணுத் தரும்.",
+          "pronunciation_syllables": "Il-laal-kan Thaazhn-dha I-yal-pin-mai En-gnyaan-drum | Nal-laa-rul Naa-nuth Tha-rum",
+          "iso_15919": "illāḷkaṇ tāḻnta iyalpiṉmai eññāṉṟum / nallāruḷ nāṇut tarum.",
+          "recitation_cadence_note": "Clear, conversational rhythm (~86 BPM). Articulate 'Illaalkan · thaazhndha · iyalpinmai · engnyaandrum' steadily with crisp consonant clarity on 'engnyaandrum', pause briefly, and deliver 'nallaarul naanuth tharum' with warm dignity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that timidly humbling oneself and losing self-respect before one's spouse will always make a person feel awkward and ashamed when standing among wise, honorable people. Healthy partnership thrives on equal respect, never fearful shrinking.",
+        "memorable_closing_line": "Stand as an equal in every partnership, and you can meet the wise with your head held high."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright contemporary 2.5D neighborhood animation with golden late-afternoon sunlight, crisp geometric science-club props, and lively sibling expressiveness.",
+          "color_palette": [
+            "#1D4ED8 (Science Notebook Cobalt)",
+            "#F59E0B (Late Afternoon Sun Gold)",
+            "#10B981 (Banyan Avenue Green)",
+            "#F97316 (Badminton Racquet Tangerine)",
+            "#F8FAFC (Chalkboard Cloud White)"
+          ],
+          "character_design": "Karthik (age 10): neat glasses, navy t-shirt with a tiny solar-panel pin, holding a cardboard-and-wire mini fan. Meera (age 12): braided hair, carrying a badminton racquet and bouncing a shuttlecock on the strings as they walk.",
+          "motion_graphics_and_icons": "Spinning fan blades reversing direction with comic red arrows, equal-height balance scale symbolizing mutual respect, and a crisp golden Olai Chuvadi scroll framed by sunlit banyan leaves."
+        },
+        "audio_direction": {
+          "bgm": "Upbeat acoustic guitar and light finger-snaps (106 BPM) during the sibling walk; playful muted trombone slide during the backward-fan flashback at 0:11; calm Tamil flute and veena at 0:24; confident, warm piano-and-strings resolution at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp badminton racquet 'pop!' tossing a shuttlecock"
+            },
+            {
+              "time": "0:07",
+              "cue": "Tiny electric motor whirr sputtering backward + paper rustle"
+            },
+            {
+              "time": "0:14",
+              "cue": "Soft sneaker scuff on sidewalk + gentle sigh"
+            },
+            {
+              "time": "0:19",
+              "cue": "Friendly elbow nudge + bright realization chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear bell tone + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Smooth solar fan humming forward + warm guitar chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean modern rounded sans-serif font with deep cobalt outline, crisp white fill, and '#F59E0B' sun-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Meera bounces a shuttlecock off her racquet mid-stride and turns to Karthik on a sunlit tree-lined sidewalk while he clutches a crooked mini solar fan.",
+            "graphics_and_overlays": "Speech-bubble pop-up: 'You didn't even share YOUR idea!'",
+            "audio_and_sfx": "Badminton racquet pop + lively afternoon birdsong.",
+            "on_screen_caption_en": "'You didn't even tell him your own idea!' 🏸"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flashback to the science club table: Karthik holds a neat wiring sketch, then shrinks down in his chair and hands over the pliers as his loud partner Dev frowns and swaps the wires.",
+            "graphics_and_overlays": "Comic dotted arrow showing the fan blades spinning backward!",
+            "audio_and_sfx": "Tiny motor whirring backward + paper papers fluttering.",
+            "on_screen_caption_en": "Karthik shrank back and let his partner wire the fan backward."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Club mentors lean in curiously as the fan blows paper scraps the wrong way; Karthik stares at his sneakers, shoulders hunched, unable to meet their eyes.",
+            "graphics_and_overlays": "Awkward heat-ripple lines beside Karthik's cap.",
+            "audio_and_sfx": "Soft sneaker scuff + subdued acoustic pluck.",
+            "on_screen_caption_en": "When mentors asked why, Karthik felt too ashamed to look up."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Back on the sidewalk, Meera gently nudges Karthik's elbow; he straightens his posture, adjusts his glasses, and looks forward with quiet resolve.",
+            "graphics_and_overlays": "Two equal-height star badges glowing side by side, morphing into the golden scroll.",
+            "audio_and_sfx": "Friendly chime + warm bamboo flute rising.",
+            "on_screen_caption_en": "Real partners stand as equals—never shrinking in fear."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls across the golden afternoon sky above the banyan lane. Each Tamil seer highlights in 4+3 cadence.",
+            "graphics_and_overlays": "Full canonical Tamil couplet on scroll + sun-gold karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying Kural recitation.",
+            "on_screen_caption_en": "இல்லாள்கண் தாழ்ந்த இயல்பின்மை எஞ்ஞான்றும் / நல்லாருள் நாணுத் தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Clean storyboard panel shows a balanced seesaw labeled 'Mutual Respect' lifting two partners evenly so they greet a circle of wise elders with calm confidence.",
+            "graphics_and_overlays": "Icon flow: 'Fearful Shrinking ➔ Shame Among the Wise · Equal Respect ➔ Dignity!'",
+            "audio_and_sfx": "Warm piano chords + gentle string swell.",
+            "on_screen_caption_en": "Timidly bowing in fear brings shame before the wise; keep self-respect!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Karthik flips the two wires cleanly, the solar fan whirs forward blowing cool confetti, and Meera tosses her shuttlecock high to loop back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #903 · Chapter 91: Being led by Women' + golden balance scale.",
+            "audio_and_sfx": "Smooth fan hum + upbeat acoustic guitar finish.",
+            "on_screen_caption_en": "Stand as an equal, and meet the wise with your head held high. 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 903,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அறிவியல் மன்றத் திட்டத்தில் அக்கா-தம்பி உரையாடல் மூலம், தன் சுயமரியாதையை இழந்து பயந்து பணிந்து நடப்பது நல்லோர் முன்னிலையில் வெட்கத்தைத் தரும் என்ற குறள் கருத்தைச் சிறுவர்களுக்கு எளிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "'உன் சொந்த யோசனையைக் கூட நீ அவன்கிட்ட சொல்லலையே!' என்று மீரா தன் இறகுப்பந்தை மேலே தூக்கிப் போட்டாள்.",
+          "story": "பத்து வயது கார்த்திக்கும் அவனது அக்கா மீராவும் அறிவியல் மன்றத்திலிருந்து வீடு திரும்பிக் கொண்டிருந்தனர். கார்த்திக் சூரிய ஒளி மின்விசிறி செய்திருந்தான்; ஆனால் அவனோடு சேர்ந்து வேலை செய்த தேவ் கோபமாகப் பார்த்ததும், கார்த்திக் பயந்து பின்வாங்கி, தவறாகக் கம்பிகளை இணைக்க விட்டுவிட்டான். மின்விசிறி பின்னோக்கிச் சுற்றியபோது ஆசிரியர்கள் கேட்ட கேள்விக்குப் பதில் சொல்ல முடியாமல் கார்த்திக் தலைகுனிந்து நின்றான். 'நல்ல கூட்டாளிகள் சமமாக மதிக்க வேண்டும்; பயந்து சுருங்கக் கூடாது' என்றாள் மீரா. அடுத்த முறை அமைதியாகத் தன் கருத்தைச் சொல்ல கார்த்திக் முடிவு செய்தான்.",
+          "kural_recitation": {
+            "tamil_text": "இல்லாள்கண் தாழ்ந்த இயல்பின்மை எஞ்ஞான்றும்\nநல்லாருள் நாணுத் தரும்.",
+            "native_pronunciation_guide": "இல்-லாள்-கண் · தாழ்ந்-த · இயல்-பின்-மை · எஞ்-ஞான்-றும் | நல்-லா-ருள் · நாணுத் · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தன் மனைவியிடம் சுயமரியாதையை இழந்து பயந்து தாழ்ந்து நடக்கும் இயல்பு, நல்லவர்களின் முன்னிலையில் எப்போதும் ஒருவருக்கு வெட்கத்தையே தரும் என்கிறார் திருவள்ளுவர். உண்மையான துணையில் சமமான மரியாதையே அழகு.",
+          "closing_line": "எந்தத் துணையிலும் சமமான மரியாதையோடு நின்றால், நல்லோர் முன் தலைநிமிர்ந்து நிற்கலாம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'உன் யோசனையைக் கூட சொல்லலையே!' 🏸"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பயந்து பின்வாங்கியதால் மின்விசிறி பின்னோக்கிச் சுற்றியது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆசிரியர்கள் கேட்டபோது கார்த்திக் வெட்கப்பட்டு நின்றான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நல்ல துணையில் பயம் வேண்டாம், சம மரியாதை வேண்டும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இல்லாள்கண் தாழ்ந்த இயல்பின்மை எஞ்ஞான்றும் / நல்லாருள் நாணுத் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பயந்து தாழ்ந்து நடப்பது நல்லோர் முன் வெட்கம் தரும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "சுயமரியாதையோடு நின்றால் தலைநிமிர்ந்து வாழலாம். 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 903,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses lively sibling banter over a science-club project to help kids aged 5–12 grasp Thiruvalluvar's teaching on how losing self-respect in timid submission brings shame before wise, honorable company.",
+          "hook_0_to_3s": "'You didn't even tell him your own idea!' Meera tossed her badminton shuttlecock into the air.",
+          "story": "Ten-year-old Karthik and his older sister Meera were walking home from the neighborhood science club. Karthik had designed a clever solar fan, yet whenever his loud project partner Dev frowned, Karthik shrank back, apologized, and let Dev rewire the whole circuit backward. When the club mentors asked why the fan blew air the wrong way, Karthik stared at his sneakers, too embarrassed to speak. Meera nudged his elbow: 'Real partners respect each other as equals—shrinking in fear helps nobody.' Karthik nodded, ready to speak up calmly next week.",
+          "kural_recitation": {
+            "tamil_text": "இல்லாள்கண் தாழ்ந்த இயல்பின்மை எஞ்ஞான்றும்\nநல்லாருள் நாணுத் தரும்.",
+            "native_pronunciation_guide": "IL-laal-kan THAAZHN-dha I-yal-pin-mai EN-gnyaan-drum / NAL-laa-rul NAA-nuth THA-rum"
+          },
+          "meaning": "Thiruvalluvar teaches that timidly humbling oneself and losing self-respect before one's spouse will always make a person feel awkward and ashamed when standing among wise, honorable people. Healthy partnership thrives on equal respect, never fearful shrinking.",
+          "closing_line": "Stand as an equal in every partnership, and you can meet the wise with your head held high.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'You didn't even tell him your own idea!' 🏸"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Karthik shrank back and let his partner wire the fan backward."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "When mentors asked why, Karthik felt too ashamed to look up."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Real partners stand as equals—never shrinking in fear."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இல்லாள்கண் தாழ்ந்த இயல்பின்மை எஞ்ஞான்றும் / நல்லாருள் நாணுத் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Timidly bowing in fear brings shame before the wise; keep self-respect!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Stand as an equal, and meet the wise with your head held high. 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 904,
+      "chapter_number": 91,
+      "chapter_name_tamil": "பெண்வழிச்சேறல்",
+      "chapter_name_english": "Being led by Women",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Master Carpenter and the Flying Mangoes!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Living in constant fear of displeasing one's spouse steals confidence and poise, so even genuine talent and hard work fail to win respect.",
+      "master_script": {
+        "hook_0_to_3s": "How does a master carpenter end up balancing three wobbling chairs on one toe?",
+        "story": "Master carpenter Velan could carve a festival chariot with his eyes shut. One morning, he was carrying a freshly polished reading desk to the village school when he spotted his strict wife, Valli, striding down the lane. Panicking that he might be five minutes late for lunch, Velan tried to sprint with the desk, tripped over a dozing goat, sent a basket of yellow mangoes sailing into a mud puddle, and landed flat beside three tumbling stools! The whole lane burst out laughing—his real craftsmanship never got a single cheer because sheer panic ruled his feet.",
+        "kural_narration": {
+          "tamil_line1": "மனையாளை அஞ்சும் மறுமையி லாளன்",
+          "tamil_line2": "வினையாண்மை வீறெய்த லின்று.",
+          "pronunciation_syllables": "Ma-nai-yaa-lai An-jum Ma-ru-mai-yi Laa-lan | Vi-nai-yaan-mai Vee-rey-dha Lin-dru",
+          "iso_15919": "maṉaiyāḷai añcum maṟumaiyi lāḷaṉ / viṉaiyāṇmai vīṟeyta liṉṟu.",
+          "recitation_cadence_note": "Crisp, rhythmic tempo (~88 BPM). Keep the four opening seers ('Manaiyaalai · anjum · marumaiyi · laalan') smooth without breaking the flow between 'marumaiyi' and 'laalan', pause gently, and give resonant weight to 'vinaiyaanmai veereydha lindru'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says that a person who trembles in constant fear of their spouse and loses sight of higher purpose will never earn true praise or glory for their skills, no matter how talented they are.",
+        "memorable_closing_line": "Fear steals the shine from even the brightest talent."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Energetic slapstick 2.5D village comedy animation with sunlit ochre lanes, exaggerated physics arcs, warm woodgrain textures, and lively cartoon expressions.",
+          "color_palette": [
+            "#E07A5F (Terracotta Village Lane)",
+            "#F2CC8F (Ripe Mango Gold)",
+            "#3D405B (Workshop Slate Indigo)",
+            "#81B29A (Banana Leaf Sage)",
+            "#8B5A2B (Carved Rosewood Brown)"
+          ],
+          "character_design": "Velan: wiry, expressive village carpenter with a pencil tucked behind his ear and wood shavings on his shoulder. Dozing goat: plump white-and-brown village goat blinking lazily in the shade. Valli: brisk, stern silhouette walking down the far end of the lane.",
+          "motion_graphics_and_icons": "Comic dotted trajectory arc of flying mangoes, wobbling speed-lines around Velan's sandals, and a wood-shaving curl unrolling into the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Bouncy pizzicato strings and quirky woodblock groove (116 BPM) for the slapstick chain reaction; cartoonish slide-whistle freeze at 0:18; serene Tamil veena and bamboo flute at 0:24; bright, upbeat folk-acoustic finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comedic wooden wobble + springy boing"
+            },
+            {
+              "time": "0:08",
+              "cue": "Startled goat 'bleat!' + rapid sandal scramble"
+            },
+            {
+              "time": "0:13",
+              "cue": "Mangoes whistling through the air + triple mud-puddle 'plop-plop-plop!'"
+            },
+            {
+              "time": "0:18",
+              "cue": "Wooden stools clattering + cheerful crowd chuckle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Crisp wood-chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Confident mallet tap + sparkling carpenter's plane whoosh"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bouncy bold cartoon font with deep slate-indigo outline, crisp cream fill, and '#F2CC8F' mango-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze-frame mid-tumble: master carpenter Velan balances three wobbling wooden stools on one upturned toe while a ripe mango hovers inches above his nose.",
+            "graphics_and_overlays": "Playful doodle arrow pointing at Velan: 'MASTER CARPENTER?!'",
+            "audio_and_sfx": "Comedic wobble + springy woodblock boing.",
+            "on_screen_caption_en": "How did a master carpenter end up like THIS?! 🪑🥭"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rewind two minutes: Velan proudly carries a gleaming carved reading desk down the sunny lane—then spots Valli ahead, checks the sun nervously, and breaks into a frantic sprint.",
+            "graphics_and_overlays": "Ticking sundial icon flashing '5 MIN LATE!' over Velan's head.",
+            "audio_and_sfx": "Bouncy pizzicato + frantic sandal footsteps.",
+            "on_screen_caption_en": "Panicking about being late, Velan tried to sprint with a desk!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Domino-effect slapstick: Velan trips over a snoozing goat, nudges a fruit cart, launches a rainbow arc of yellow mangoes into a mud puddle, and skids beside three stools.",
+            "graphics_and_overlays": "Comic impact stars and dotted mango flight paths.",
+            "audio_and_sfx": "Goat bleat + triple mud plop + tumbling stools.",
+            "on_screen_caption_en": "One tripped goat later—mangoes flew straight into the mud!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Villagers chuckle kindly at the muddy tumble; Velan sighs, realizing nobody even noticed his exquisite woodcarving because fear turned his walk into chaos.",
+            "graphics_and_overlays": "Curled golden wood-shaving spiraling upward into the Olai Chuvadi.",
+            "audio_and_sfx": "Gentle crowd chuckle fading into warm bamboo flute.",
+            "on_screen_caption_en": "Nobody cheered his skill—because panic ruled his feet."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls over a sunlit carpenter's workbench dusted with fine rosewood shavings. Each Tamil seer glows in 4+3 rhythm.",
+            "graphics_and_overlays": "Full canonical Tamil couplet on scroll + mango-gold highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying Kural recitation.",
+            "on_screen_caption_en": "மனையாளை அஞ்சும் மறுமையி லாளன் / வினையாண்மை வீறெய்த லின்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated trophy labeled 'True Craftsmanship' sits dim behind a shaky cloud of fear; as calm courage clears the cloud, the trophy gleams brightly before an admiring village.",
+            "graphics_and_overlays": "Icon flow: 'Constant Fear ➔ Talent Loses Shine · Calm Courage ➔ True Respect!'",
+            "audio_and_sfx": "Uplifting acoustic strings + bright wood-chime.",
+            "on_screen_caption_en": "Living in constant fear keeps even great talent from earning glory."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Velan brushes off his tunic, walks calmly with the restored desk past the waking goat, and gives a cheerful wave as a playful stool wobble loops cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #904 · Chapter 91: Being led by Women' + shining chisel icon.",
+            "audio_and_sfx": "Bright acoustic finale + confident mallet tap.",
+            "on_screen_caption_en": "Fear steals the shine from even the brightest talent. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 904,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திறமையான தச்சர் வேலனின் நகைச்சுவையான தடுமாற்றக் கதை மூலம், மனைவிக்கு அஞ்சித் தடுமாறுபவனின் செயல்திறன் எவ்வளவு உயர்ந்ததாக இருந்தாலும் பாராட்டைப் பெறாது என்ற குறள் கருத்தைச் சிறுவர்களுக்குச் சுவையாக விளக்குகிறது.",
+          "hook_0_to_3s": "ஒரு திறமையான தச்சர் எப்படி ஒரு கால் விரலில் மூன்று நாற்காலிகளைத் தாங்கி நிற்கும் நிலைக்கு வந்தார்?",
+          "story": "தச்சர் வேலன் கண்மூடிக் கொண்டுகூடத் தேர் செதுக்கும் திறமைசாலி. ஒருநாள் பள்ளிக்கு அழகான மேசை கொண்டு சென்றபோது, எதிரே தன் கண்டிப்பான மனைவி வள்ளி வருவதைப் பார்த்தார். மதிய உணவுக்கு ஐந்து நிமிடம் தாமதமாகிவிடுமோ என்ற பயத்தில் வேகமாக ஓட முயன்ற வேலன், தூங்கிக்கொண்டிருந்த ஆட்டின் மேல் தடுக்கி, மாம்பழக் கூடையைச் சேற்றில் பறக்கவிட்டு, மூன்று முக்காலிகளோடு கீழே விழுந்தார்! தெருவே சிரித்தது; பயத்தால் அவரது அருமையான கைத்திறனுக்கு ஒரு பாராட்டுகூடக் கிடைக்கவில்லை.",
+          "kural_recitation": {
+            "tamil_text": "மனையாளை அஞ்சும் மறுமையி லாளன்\nவினையாண்மை வீறெய்த லின்று.",
+            "native_pronunciation_guide": "மனை-யாளை · அஞ்-சும் · மறு-மையி · லாளன் | வினை-யாண்-மை · வீறெய்-த · லின்று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தன் மனைவிக்குப் பயந்து நடந்து, உயர்ந்த நோக்கத்தை இழந்துவிட்ட ஒருவனிடம் எவ்வளவு திறமை இருந்தாலும், அவனது செயல்திறன் நல்லவர்களால் பாராட்டப்பட்டுப் பெருமை அடையாது என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "மிகச்சிறந்த திறமையின் ஒளியையும்கூட பயம் திருடிவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "திறமையான தச்சர் எப்படி இப்படித் தடுமாறினார்?! 🪑🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தாமதமாகும் பயத்தில் மேசையோடு ஓட முயன்றார் வேலன்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆட்டில் தடுக்கி மாம்பழங்கள் சேற்றில் பறந்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பயத்தால் அவரது கைத்திறனுக்குப் பாராட்டே கிடைக்கவில்லை."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மனையாளை அஞ்சும் மறுமையி லாளன் / வினையாண்மை வீறெய்த லின்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மனைவிக்கு அஞ்சி வாழ்பவரின் திறமை பெருமை பெறாது."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பயம் மிகச்சிறந்த திறமையின் ஒளியையும் திருடிவிடும். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 904,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses lighthearted village slapstick (a talented carpenter, a dozing goat, and flying mangoes) to make Thiruvalluvar's insight on how fearful timidity undermines genuine ability memorable and fun for kids aged 5–12.",
+          "hook_0_to_3s": "How does a master carpenter end up balancing three wobbling chairs on one toe?",
+          "story": "Master carpenter Velan could carve a festival chariot with his eyes shut. One morning, he was carrying a freshly polished reading desk to the village school when he spotted his strict wife, Valli, striding down the lane. Panicking that he might be five minutes late for lunch, Velan tried to sprint with the desk, tripped over a dozing goat, sent a basket of yellow mangoes sailing into a mud puddle, and landed flat beside three tumbling stools! The whole lane burst out laughing—his real craftsmanship never got a single cheer because sheer panic ruled his feet.",
+          "kural_recitation": {
+            "tamil_text": "மனையாளை அஞ்சும் மறுமையி லாளன்\nவினையாண்மை வீறெய்த லின்று.",
+            "native_pronunciation_guide": "MA-nai-yaa-lai AN-jum MA-ru-mai-yi LAA-lan / VI-nai-yaan-mai VEE-rey-dha LIN-dru"
+          },
+          "meaning": "Thiruvalluvar says that a person who trembles in constant fear of their spouse and loses sight of higher purpose will never earn true praise or glory for their skills, no matter how talented they are.",
+          "closing_line": "Fear steals the shine from even the brightest talent.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How did a master carpenter end up like THIS?! 🪑🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Panicking about being late, Velan tried to sprint with a desk!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One tripped goat later—mangoes flew straight into the mud!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Nobody cheered his skill—because panic ruled his feet."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மனையாளை அஞ்சும் மறுமையி லாளன் / வினையாண்மை வீறெய்த லின்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Living in constant fear keeps even great talent from earning glory."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Fear steals the shine from even the brightest talent. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 905,
+      "chapter_number": 91,
+      "chapter_name_tamil": "பெண்வழிச்சேறல்",
+      "chapter_name_english": "Being led by Women",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Rainy Courtyard and the Unshared Cup of Tea",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Someone who lives in constant fear of displeasing their spouse becomes too timid to do even simple, generous good deeds for worthy people in need.",
+      "master_script": {
+        "hook_0_to_3s": "Rain drummed steadily on the courtyard tiles as a drenched traveler paused by the wooden gate.",
+        "story": "From the veranda, householder Rajan spotted the elderly village teacher shivering in the sudden downpour with a bundle of wet notebooks under his shawl. Rajan reached for a dry cotton towel and a warm brass tumbler of ginger tea—then froze, glancing nervously toward the kitchen door. Worried his wife might scold him for muddy footprints on the clean veranda, he slowly set the tumbler back on the ledge and watched the teacher trudge away into the gray rain. The courtyard stayed spotless, yet the quiet inside felt strangely heavy.",
+        "kural_narration": {
+          "tamil_line1": "இல்லாளை அஞ்சுவான் அஞ்சுமற் றெஞ்ஞான்றும்",
+          "tamil_line2": "நல்லார்க்கு நல்ல செயல்.",
+          "pronunciation_syllables": "Il-laa-lai An-ju-vaan An-ju-mar Reng-nyaan-drum | Nal-laark-ku Nal-la Se-yal",
+          "iso_15919": "illāḷai añcuvāṉ añcumaṟ ṟeññāṉṟum / nallārkku nalla ceyal.",
+          "recitation_cadence_note": "Gentle, contemplative tempo (~84 BPM). Give clear echoed emphasis to 'anjuvaan anjumar' across the first four seers ('Illaalai · anjuvaan · anjumar · rengnyaandrum'), pause softly, and let 'nallaarkku nalla seyal' resonate with warm sincerity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar cautions that a person who lives in fear of their spouse will always hesitate and feel too afraid to perform good, generous deeds—even for worthy, kind people who truly deserve help.",
+        "memorable_closing_line": "Courage in the heart keeps the door open for kindness."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Poetic, atmospheric 2.5D slice-of-life watercolor animation with silver monsoon rain streaks, warm brass-tumbler steam, and quiet Chettinad veranda light.",
+          "color_palette": [
+            "#334155 (Monsoon Slate Rain)",
+            "#D97706 (Warm Brass Tumbler Gold)",
+            "#92400E (Teak Veranda Wood)",
+            "#94A3B8 (Mist Courtyard Stone)",
+            "#FEF3C7 (Porch Lantern Glow)"
+          ],
+          "character_design": "Rajan: gentle-faced householder in a simple cotton shirt on a swept tiled veranda, holding a steaming brass davara-tumbler. Village teacher: kind elderly scholar in spectacles clutching cloth-wrapped notebooks under a dripping palm-leaf umbrella.",
+          "motion_graphics_and_icons": "Rising curls of ginger-tea steam drifting into quiet rain ripples, a wooden gate latch glowing softly as it opens, and a golden Olai Chuvadi scroll illuminated by warm porch-lantern light."
+        },
+        "audio_direction": {
+          "bgm": "Soft solo piano and distant monsoon rain ambience (80 BPM) establishing the quiet veranda mood; gentle hesitant cello pluck at 0:12; serene Tamil bamboo flute and veena at 0:24; warm, hopeful acoustic strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady rain drumming on clay courtyard tiles + wooden gate creak"
+            },
+            {
+              "time": "0:08",
+              "cue": "Soft clink of a brass tumbler + gentle steam hiss"
+            },
+            {
+              "time": "0:14",
+              "cue": "Brass tumbler set quietly back on wooden ledge + footsteps fading in rain"
+            },
+            {
+              "time": "0:19",
+              "cue": "Still courtyard raindrops echoing softly"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Wooden courtyard gate swinging open warmly + bright flute note"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft clean rounded serif-sans font with deep slate outline, warm cream fill, and '#D97706' lantern-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Silver rain drums on red clay courtyard tiles while a drenched traveler pauses hopefully beside the carved wooden front gate.",
+            "graphics_and_overlays": "Soft translucent rain-ripple title shimmer over the gate.",
+            "audio_and_sfx": "Steady monsoon rain on clay tiles + quiet gate creak.",
+            "on_screen_caption_en": "Rain drummed on the tiles as a drenched traveler paused... 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "On the dry veranda, Rajan spots the shivering village teacher protecting his notebooks and picks up a dry towel and a steaming brass tumbler of ginger tea.",
+            "graphics_and_overlays": "Warm golden steam curls rising from the brass tumbler.",
+            "audio_and_sfx": "Soft piano chord + gentle brass tumbler clink.",
+            "on_screen_caption_en": "Rajan reached for a dry towel and warm ginger tea..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Rajan freezes, glances nervously at the spotless floor and closed kitchen door, and quietly sets the brass tumbler back down as the teacher walks on into the rain.",
+            "graphics_and_overlays": "Subtle gray shadow falling across the untouched brass cup.",
+            "audio_and_sfx": "Cup placed softly on wood + fading footsteps in rain.",
+            "on_screen_caption_en": "Afraid of being scolded for muddy prints, he set the cup down."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The veranda stays gleaming clean, yet Rajan looks down at the cooling tea with quiet regret as warm lantern light unfurls into the golden scroll.",
+            "graphics_and_overlays": "Lantern glow expanding into a palm-leaf scroll ribbon.",
+            "audio_and_sfx": "Gentle raindrops + warm bamboo flute rising.",
+            "on_screen_caption_en": "The floor stayed clean—yet the silence felt strangely heavy."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An Olai Chuvadi scroll unfurls beneath the warm glow of a brass veranda lamp while gentle rain falls beyond the pillars. Each Tamil seer lights up in 4+3 rhythm.",
+            "graphics_and_overlays": "Full canonical Tamil couplet on scroll + lantern-gold karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying Kural recitation.",
+            "on_screen_caption_en": "இல்லாளை அஞ்சுவான் அஞ்சுமற் றெஞ்ஞான்றும் / நல்லார்க்கு நல்ல செயல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Warm illustrated contrast: a timid shadow keeps a courtyard gate latched shut, then a steady heart-light opens the gate wide to welcome a teacher, neighbor, and traveler.",
+            "graphics_and_overlays": "Icon flow: 'Fearful Heart ➔ Hesitates to Help · Brave Heart ➔ Welcomes Kindness!'",
+            "audio_and_sfx": "Gentle swelling strings + warm wooden latch click.",
+            "on_screen_caption_en": "Living in fear makes us afraid to do good—even for worthy people."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Rajan steps out with an umbrella and fresh steaming tea, swinging the wooden gate open into the soft rain to loop gently back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #905 · Chapter 91: Being led by Women' + glowing lantern icon.",
+            "audio_and_sfx": "Warm acoustic resolution + gentle rain patter.",
+            "on_screen_caption_en": "Courage in the heart keeps the door open for kindness. 🏮"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 905,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மழைக்கால முற்றத்தில் நனைந்த ஆசிரியருக்கும் சூடான இஞ்சித் தேநீருக்கும் இடையிலான அமைதியான காட்சி மூலம், மனைவிக்கு அஞ்சி வாழ்பவர் நல்லவர்களுக்கு நல்லது செய்யவும்கூடத் தயங்குவார் என்ற குறள் கருத்தை உணர்த்துகிறார்.",
+          "hook_0_to_3s": "முற்றத்து ஓடுகளில் மழை சீராகப் பெய்து கொண்டிருந்தபோது, நனைந்த வழிப்போக்கர் ஒருவர் மரக் கதவின் அருகே நின்றார்.",
+          "story": "திண்ணையில் நின்ற ராஜன், நனைந்த நோட்டுப் புத்தகங்களோடு குளிரில் நடுங்கும் ஊர் முதிய ஆசிரியரைக் கண்டார். உலர்ந்த துண்டையும் சூடான பித்தளைக் குவளை இஞ்சித் தேநீரையும் எடுத்தவர், சமையலறைக் கதவைப் பார்த்ததும் அப்படியே உறைந்து நின்றார். சுத்தமான திண்ணையில் சேற்றுக் காலடி பட்டால் மனைவி திட்டுவாரோ என்ற பயத்தில், தேநீரை மெதுவாகத் திண்ணையில் வைத்துவிட்டார்; ஆசிரியர் மழையில் நடந்து சென்றார். முற்றம் சுத்தமாக இருந்தது, ஆனால் வீட்டிற்குள் அமைதி கனமாக இருந்தது.",
+          "kural_recitation": {
+            "tamil_text": "இல்லாளை அஞ்சுவான் அஞ்சுமற் றெஞ்ஞான்றும்\nநல்லார்க்கு நல்ல செயல்.",
+            "native_pronunciation_guide": "இல்-லாளை · அஞ்-சு-வான் · அஞ்-சு-மற் · றெஞ்-ஞான்-றும் | நல்-லார்க்-கு · நல்-ல · செயல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தன் மனைவிக்கு எப்போதும் அஞ்சி வாழ்கின்ற ஒருவர், உதவி தேவைப்படும் நல்ல மனிதர்களுக்குக் கூட நல்ல செயல் செய்ய எப்போதும் பயந்து தயங்குவார் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "மனதில் துணிவு இருந்தால்தான் அன்பிற்கும் உதவிக்கும் கதவு திறந்திருக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழையில் நனைந்த ஆசிரியர் கதவருகே நின்றார்... 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ராஜன் துண்டும் சூடான இஞ்சித் தேநீரும் எடுத்தார்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "திட்டு விழும் பயத்தில் தேநீரைத் திரும்ப வைத்துவிட்டார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "திண்ணை சுத்தமாக இருந்தது; மனம் கனமாக இருந்தது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இல்லாளை அஞ்சுவான் அஞ்சுமற் றெஞ்ஞான்றும் / நல்லார்க்கு நல்ல செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அஞ்சி வாழ்பவர் நல்லவர்க்கும் நல்லது செய்யத் தயங்குவார்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "துணிவான மனமே உதவிக்குக் கதவைத் திறக்கும். 🏮"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 905,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a quiet monsoon courtyard slice-of-life vignette (with a brass tumbler of ginger tea and a drenched village teacher) to gently illuminate Thiruvalluvar's teaching on how domestic fear blocks everyday generosity toward worthy people.",
+          "hook_0_to_3s": "Rain drummed steadily on the courtyard tiles as a drenched traveler paused by the wooden gate.",
+          "story": "From the veranda, householder Rajan spotted the elderly village teacher shivering in the sudden downpour with a bundle of wet notebooks under his shawl. Rajan reached for a dry cotton towel and a warm brass tumbler of ginger tea—then froze, glancing nervously toward the kitchen door. Worried his wife might scold him for muddy footprints on the clean veranda, he slowly set the tumbler back on the ledge and watched the teacher trudge away into the gray rain. The courtyard stayed spotless, yet the quiet inside felt strangely heavy.",
+          "kural_recitation": {
+            "tamil_text": "இல்லாளை அஞ்சுவான் அஞ்சுமற் றெஞ்ஞான்றும்\nநல்லார்க்கு நல்ல செயல்.",
+            "native_pronunciation_guide": "IL-laa-lai AN-ju-vaan AN-ju-mar RENG-nyaan-drum / NAL-laark-ku NAL-la SE-yal"
+          },
+          "meaning": "Thiruvalluvar cautions that a person who lives in fear of their spouse will always hesitate and feel too afraid to perform good, generous deeds—even for worthy, kind people who truly deserve help.",
+          "closing_line": "Courage in the heart keeps the door open for kindness.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rain drummed on the tiles as a drenched traveler paused... 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Rajan reached for a dry towel and warm ginger tea..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Afraid of being scolded for muddy prints, he set the cup down."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The floor stayed clean—yet the silence felt strangely heavy."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இல்லாளை அஞ்சுவான் அஞ்சுமற் றெஞ்ஞான்றும் / நல்லார்க்கு நல்ல செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Living in fear makes us afraid to do good—even for worthy people."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Courage in the heart keeps the door open for kindness. 🏮"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 906,
+      "chapter_number": 91,
+      "chapter_name_tamil": "பெண்வழிச்சேறல்",
+      "chapter_name_english": "Being led by Women",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Peacock King Who Hid Behind a Leaf",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even if someone lives in heavenly splendor, they lose true dignity and respect the moment they let timid fear of another's displeasure rule their choices.",
+      "master_script": {
+        "hook_0_to_3s": "A crown of gleaming gold means nothing if one tiny glare makes you hide behind a leaf.",
+        "story": "In a sunlit banyan grove, Peacock King Mayil lived like a prince of the clouds, fanning his jewel-bright turquoise tail while the whole valley watched. Yet whenever his bossy mate Shenbagam ruffled one slender wing and tapped her foot, Mayil trembled, tucked his crest behind a banyan leaf, and agreed to every whim—even canceling the morning chorus for the forest birds! Soon the sparrows and squirrels stopped listening to him. Living in dazzling splendor could not protect his dignity once timid fear took charge of his heart.",
+        "kural_narration": {
+          "tamil_line1": "இமையாரின் வாழினும் பாடிலரே இல்லாள்",
+          "tamil_line2": "அமையார்தோள் அஞ்சு பவர்.",
+          "pronunciation_syllables": "I-mai-yaa-rin Vaa-zhi-num Paa-ti-la-rae Il-laal | A-mai-yaar-thol An-ju Pa-var",
+          "iso_15919": "imaiyāriṉ vāḻiṉum pāṭilarē illāḷ / amaiyārtōḷ añcu pavar.",
+          "recitation_cadence_note": "Stately, resonant classical cadence (~88 BPM). Glide smoothly across the first four seers ('Imaiyaarin · vaazhinum · paatilare · illaal'), pause briefly at the line break, and deliver 'amaiyaardhol anju pavar' with clear, poised dignity."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar teaches that even if a leader lives as grandly as the celestial beings above, they earn no true respect if they live in timid fear of their spouse's every frown. Real dignity comes from steady courage, not from looking grand on the outside.",
+        "memorable_closing_line": "Grand living cannot buy respect when timid fear rules your heart."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush painterly 2.5D storybook fable with sunlit forest canopy shafts, iridescent peacock feathers, and warm golden-hour rim lighting.",
+          "color_palette": [
+            "#0E7C7B (Peacock Feather Teal)",
+            "#F4A261 (Sunlit Banyan Amber)",
+            "#2A9D8F (Canopy Jade Green)",
+            "#E9C46A (Celestial Crown Gold)",
+            "#264653 (Deep Grove Indigo)"
+          ],
+          "character_design": "Peacock King Mayil: tall, gleaming turquoise plumage with a tiny golden feather-crest and expressive eyebrows. Peahen Shenbagam: graceful cream-and-bronze feathers with a sharp, commanding wing-flick. Supporting forest audience: curious squirrels, weaver birds, and tiny sparrows perched along banyan roots.",
+          "motion_graphics_and_icons": "Floating golden crown icon that tilts and shrinks whenever Mayil hides behind a leaf, gentle breeze ripples across emerald foliage, and an Olai Chuvadi scroll framed by delicate bamboo leaves."
+        },
+        "audio_direction": {
+          "bgm": "Opens with regal acoustic flute and soft tanpura drone (96 BPM); shifts at 0:08 to playful tiptoeing pizzicato strings when Mayil ducks behind the leaf; transitions at 0:24 into serene classical veena and mridangam pulse for the Kural; concludes at 0:43 with warm, resolute strings.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Shimmering feather-fan whoosh + bright brass-bell shimmer"
+            },
+            {
+              "time": "0:06",
+              "cue": "Sharp wing-flick snap + rustling banyan leaf duck"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft disappointed chirps from sparrows fluttering away"
+            },
+            {
+              "time": "0:19",
+              "cue": "Gentle wooden wind-chime + golden crest glow"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + resonant veena pluck"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm sunlit chord + confident wing spread"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded sans-serif bold white text with deep indigo outline and '#E9C46A' golden syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Peacock King Mayil struts proudly on a sunlit banyan branch with a glowing feather crown, then instantly ducks behind a single broad leaf at a sharp shadow.",
+            "graphics_and_overlays": "Gleaming crown icon tilting playfully with bold text: 'GRAND OUTSIDE, TIMID INSIDE'",
+            "audio_and_sfx": "Regal flute note interrupted by a quick leaf-rustle.",
+            "on_screen_caption_en": "A golden crown means nothing if one glare makes you hide."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "In a sparkling forest clearing, Mayil fans his magnificent turquoise tail like a heavenly prince, while sparrows and squirrels gather below in admiration.",
+            "graphics_and_overlays": "Soft golden light-rays swirling around Mayil's feathers.",
+            "audio_and_sfx": "Lively morning forest birdsong + gentle flute melody.",
+            "on_screen_caption_en": "Peacock King Mayil lived like a prince in the banyan grove."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Peahen Shenbagam flicks one slender wing and frowns; Mayil shrinks back behind a leaf and waves off the morning bird chorus, causing the squirrels and sparrows to sigh and hop away.",
+            "graphics_and_overlays": "A glowing 'Respect' meter quietly dimming as the forest birds disperse.",
+            "audio_and_sfx": "Crisp wing-flick + tiptoeing pizzicato + soft sparrow sighs.",
+            "on_screen_caption_en": "One frown made him tremble and cancel the birds' song."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Mayil looks at his reflection in a quiet forest puddle, noticing that dazzling feathers mean little without steady courage, as golden light rises toward a palm-leaf scroll.",
+            "graphics_and_overlays": "Water ripples transforming into golden Tamil calligraphy flourishes.",
+            "audio_and_sfx": "Warm mellow flute rising into classical veena.",
+            "on_screen_caption_en": "Splendor fades fast when timid fear guides your choices."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls across the emerald canopy, lighting up each Tamil seer in 4+3 cadence with a drifting golden feather pointer.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam backing clear Kural recitation.",
+            "on_screen_caption_en": "இமையாரின் வாழினும் பாடிலரே இல்லாள் / அமையார்தோள் அஞ்சு பவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook vignette: on one side, a palace-like perch feels hollow when ruled by fear; on the other, a calm, courageous leader stands tall and earns genuine respect from the whole grove.",
+            "graphics_and_overlays": "Clean icon flow: 'Grand Life + Timid Fear = No Respect · Steady Courage = True Dignity'",
+            "audio_and_sfx": "Uplifting acoustic strings + clear bamboo flute.",
+            "on_screen_caption_en": "Even grand living brings no respect if timid fear rules you."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Mayil steps calmly out from behind the leaf, standing tall on the banyan branch as sunlight illuminates the grove, seamlessly framing back to the opening perch.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #906 · Chapter 91: Being led by Women'",
+            "audio_and_sfx": "Warm resolute chord + gentle breeze chime.",
+            "on_screen_caption_en": "Grand living cannot buy respect when timid fear rules your heart."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 906,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic Tamil woodland fable of a majestic peacock (மயில்) in an ஆலமரத் தோப்பு to convey 'இமையாரின் வாழினும் பாடிலரே' clearly and respectfully for children ages 5–12.",
+          "hook_0_to_3s": "ஒரு சின்ன முறைப்புக்குப் பயந்து இலையின் பின்னால் ஒளிந்தால், தங்கக் கிரீடத்திற்கு என்ன மதிப்பு?",
+          "story": "வெயில் படர்ந்த ஆலமரத் தோப்பில் மயில் அரசன் மயிலன் தேவர்களைப் போல ஆடம்பரமாக வாழ்ந்தான். நீலப் பச்சைத் தோகையை விரித்ததும் காடே வியந்து பார்த்தது. ஆனால் அவனது துணைவி செண்பகம் தன் மெல்லிய இறக்கையைச் சிலுப்பி ஒரு பார்வை பார்த்தாலே போதும்; மயிலன் நடுங்கி இலையின் பின்னால் ஒளிந்துகொண்டு, பறவைகளின் காலைப் பாடலையே நிறுத்திவிடுவான். சீக்கிரமே சிட்டுக்குருவிகளும் அணில்களும் அவனை மதிப்பதை நிறுத்திவிட்டன. எவ்வளவு உயரத்தில் வாழ்ந்தாலும் பயம் ஆட்சி செய்தால் பெருமை நிலைக்காது.",
+          "kural_recitation": {
+            "tamil_text": "இமையாரின் வாழினும் பாடிலரே இல்லாள்\nஅமையார்தோள் அஞ்சு பவர்.",
+            "native_pronunciation_guide": "இமை-யா-ரின் · வா-ழி-னும் · பா-டி-ல-ரே · இல்-லாள் | அமை-யார்-தோள் · அஞ்-சு · ப-வர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தேவர்களைப் போல எவ்வளவு சிறப்பான நிலையில் வாழ்ந்தாலும், மனைவியின் மெல்லிய தோளுக்குப் பயந்து தன் சுயமரியாதையை இழப்பவர்களுக்கு உலகில் உண்மையான பெருமை இல்லை என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "மனதில் பயம் குடியிருந்தால், எவ்வளவு பெரிய வாழ்வும் பெருமை தராது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சின்ன முறைப்புக்குப் பயந்து ஒளிந்தால் கிரீடத்திற்கு என்ன மதிப்பு?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆலமரத் தோப்பில் மயிலன் அரசனைப் போல வாழ்ந்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஒரு பார்வைக்கே நடுங்கிப் பறவைகளின் பாடலை நிறுத்தினான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பயம் ஆட்சி செய்தால் வெளி ஆடம்பரம் மதிப்பைக் காக்காது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இமையாரின் வாழினும் பாடிலரே இல்லாள் / அமையார்தோள் அஞ்சு பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தேவர் போல் வாழ்ந்தாலும் பயந்து நடப்பவருக்குப் பெருமை இல்லை."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "மனதில் பயம் குடியிருந்தால் பெரிய வாழ்வும் பெருமை தராது."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 906,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's classical image of living like celestial beings (இமையார்) yet fearing a spouse's slender bamboo-like arms (அமையார்தோள்) into a vivid Indian forest fable about Peacock King Mayil, teaching children ages 5–12 that true dignity comes from inner courage.",
+          "hook_0_to_3s": "A crown of gleaming gold means nothing if one tiny glare makes you hide behind a leaf.",
+          "story": "In a sunlit banyan grove, Peacock King Mayil lived like a prince of the clouds, fanning his jewel-bright turquoise tail while the whole valley watched. Yet whenever his bossy mate Shenbagam ruffled one slender wing and tapped her foot, Mayil trembled, tucked his crest behind a banyan leaf, and agreed to every whim—even canceling the morning chorus for the forest birds! Soon the sparrows and squirrels stopped listening to him. Living in dazzling splendor could not protect his dignity once timid fear took charge of his heart.",
+          "kural_recitation": {
+            "tamil_text": "இமையாரின் வாழினும் பாடிலரே இல்லாள்\nஅமையார்தோள் அஞ்சு பவர்.",
+            "native_pronunciation_guide": "I-mai-YAA-rin VAA-zhi-num PAA-ti-la-rae IL-laal / A-mai-yaar-THOL AN-ju PA-var"
+          },
+          "meaning": "Poet Thiruvalluvar teaches that even if someone lives as grandly as the celestial beings above, they earn no true respect if they live in timid fear of their spouse's every frown. Real dignity comes from steady courage, not from looking grand on the outside.",
+          "closing_line": "Grand living cannot buy respect when timid fear rules your heart.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A golden crown means nothing if one glare makes you hide."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Peacock King Mayil lived like a prince in the banyan grove."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One frown made him tremble and cancel the birds' song."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Splendor fades fast when timid fear guides your choices."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இமையாரின் வாழினும் பாடிலரே இல்லாள் / அமையார்தோள் அஞ்சு பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even grand living brings no respect if timid fear rules you."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Grand living cannot buy respect when timid fear rules your heart."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 907,
+      "chapter_number": 91,
+      "chapter_name_tamil": "பெண்வழிச்சேறல்",
+      "chapter_name_english": "Being led by Women",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Kite Terrace Showdown",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Quiet, modest self-respect holds far greater dignity than throwing away your own judgment to jump at someone else's every command.",
+      "master_script": {
+        "hook_0_to_3s": "'Drop that brush and tie three tails on my kite right now!'",
+        "story": "Up on the breezy rooftop terrace, ten-year-old Kavin had already changed his kite design four times because his bossy older cousin Meera kept snapping her fingers with new orders. Across the mat, nine-year-old Ananya quietly shook her head when Meera tried bossing her too, and calmly glued her own crisp blue diamond kite. Kavin finally set down the scissors and muttered, 'You never even raised your voice, Ananya, yet everyone respects your work.' Ananya tucked a stray ribbon behind the frame. 'Keeping your own self-respect always beats jumping at every command.'",
+        "kural_narration": {
+          "tamil_line1": "பெண்ணேவல் செய்தொழுகும் ஆண்மையின் நாணுடைப்",
+          "tamil_line2": "பெண்ணே பெருமை உடைத்து.",
+          "pronunciation_syllables": "Pen-nae-val Sey-dho-zhu-kum Aan-mai-yin Naa-nu-taip | Pen-nae Pe-ru-mai U-tait-thu",
+          "iso_15919": "peṇṇēval ceytoḻukum āṇmaiyiṉ nāṇuṭaip / peṇṇē perumai uṭaittu.",
+          "recitation_cadence_note": "Crisp, balanced classical cadence (~90 BPM). Give clear articulation to 'Penneval seydhozhukum aanmaiyin naanutaip', pause gently, then lift 'Penne perumai utaiththu' with dignified warmth."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar points out that the quiet dignity of modest womanhood is far more admirable than a man who throws away his own judgment just to carry out his wife's every whim. True strength is grounded in self-respect, never blind servitude.",
+        "memorable_closing_line": "Quiet self-respect always shines brighter than blind obedience."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant contemporary 2.5D storybook animation set on a sunlit South Indian rooftop terrace during kite season, with fluttering paper tails and warm terracotta walls.",
+          "color_palette": [
+            "#1D3557 (Diamond Kite Cobalt)",
+            "#E63946 (Festival Spool Crimson)",
+            "#F4A261 (Terracotta Parapet Warmth)",
+            "#A8DADC (Afternoon Sky Breeze)",
+            "#FFF8E7 (Rice-Paper Cream)"
+          ],
+          "character_design": "Kavin (age 10): messy dark hair, rolled-up mustard shirt sleeves, holding glue and colorful paper strips. Ananya (age 9): braided hair with a blue ribbon, composed posture, calmly assembling a neat cobalt diamond kite. Meera (age 12): dramatic hand gestures, pointing at kite tails.",
+          "motion_graphics_and_icons": "Crisp comic speech-bubbles for Meera's rapid-fire orders, a calm glowing balance scale tilting toward Ananya's steady blue kite, and a golden Olai Chuvadi unfurling across the open sky."
+        },
+        "audio_direction": {
+          "bgm": "Starts with upbeat acoustic percussion and cheerful plucked mandolin (108 BPM); softens at 0:12 into a calm, confident guitar and flute motif around Ananya; shifts at 0:24 into classical veena and bamboo flute for the Kural; rises into a breezy rooftop finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Snappy finger-snap + fluttering kite-paper rustle"
+            },
+            {
+              "time": "0:07",
+              "cue": "Quick scissor snip + paintbrush clatter on mat"
+            },
+            {
+              "time": "0:13",
+              "cue": "Gentle breeze chime + neat tape-press sound"
+            },
+            {
+              "time": "0:20",
+              "cue": "Blue diamond kite catching the wind cleanly"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + clear veena chord"
+            },
+            {
+              "time": "0:43",
+              "cue": "Two kites soaring upward + bright wind-chime flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded white caption text with deep cobalt stroke and '#F4A261' warm terracotta karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of Meera snapping her fingers on a breezy terrace while Kavin freezes mid-brushstroke over a messy pile of kite paper.",
+            "graphics_and_overlays": "Comic pop-up text: 'FOURTH REDESIGN ALREADY!'",
+            "audio_and_sfx": "Sharp finger-snap + fluttering kite paper.",
+            "on_screen_caption_en": "'Drop that brush and tie three tails right now!'"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavin scrambles to repaint and re-tie his kite over and over at Meera's rapid orders, leaving his own kite crooked and tangled.",
+            "graphics_and_overlays": "Spinning arrows around Kavin's kite: 'Orange! · Glue! · Three Tails!'",
+            "audio_and_sfx": "Hurried mandolin plucks + rustling paper.",
+            "on_screen_caption_en": "Kavin changed his kite four times at Meera's every snap."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Across the woven mat, nine-year-old Ananya calmly declines Meera's orders and tapes her own neat cobalt-blue diamond kite with quiet focus.",
+            "graphics_and_overlays": "Soft azure glow outlining Ananya's steady hands and crisp kite.",
+            "audio_and_sfx": "Gentle breeze + calm acoustic guitar chord.",
+            "on_screen_caption_en": "Ananya quietly kept her own plan and built a crisp kite."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin sets down his scissors and talks with Ananya as her blue kite rises smoothly into the afternoon sky, leading into the golden scroll.",
+            "graphics_and_overlays": "Floating banner: 'Self-Respect > Blind Obedience'",
+            "audio_and_sfx": "Warm flute melody lifting into the sky.",
+            "on_screen_caption_en": "Knowing your own mind earns more respect than blind obedience."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls against the sunlit blue terrace sky, lighting each Tamil seer in 4+3 rhythm with a gliding mini-kite marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "பெண்ணேவல் செய்தொழுகும் ஆண்மையின் நாணுடைப் / பெண்ணே பெருமை உடைத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A balanced storybook scale rises: the side representing quiet, modest self-respect glows brightly and outweighs the side showing someone blindly running errands on command.",
+            "graphics_and_overlays": "Clean icon flow: 'Modest Self-Respect > Servile Obedience'",
+            "audio_and_sfx": "Warm orchestral strings + crisp chime.",
+            "on_screen_caption_en": "Modest self-respect holds far more dignity than blind obedience."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavin fixes his own kite the way he likes and launches it right beside Ananya's blue diamond kite against the golden afternoon breeze.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #907 · Chapter 91: Being led by Women'",
+            "audio_and_sfx": "Joyful breezy strings + soaring kite-string hum.",
+            "on_screen_caption_en": "Quiet self-respect always shines brighter than blind obedience."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 907,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets a relatable Tamil rooftop kite-making (பட்டம்) peer conversation to highlight how quiet dignity and self-respect (நாணுடைப் பெண்மை) outshine servile compliance.",
+          "hook_0_to_3s": "'அந்தப் பிரஷை கீழே வை, என் பட்டத்துக்கு இப்பவே மூணு வால் கட்டு!'",
+          "story": "காற்றடிக்கும் மொட்டைமாடியில் பத்து வயது கவின், தன் அக்கா மீரா சொடக்குப் போட்டுக் கட்டளையிட்டதாலேயே தன் பட்டத்தின் வடிவத்தை நாலு தடவை மாற்றிக்கொண்டிருந்தான். எதிரில் இருந்த ஒன்பது வயது அனன்யா, மீராவின் வீண் கட்டளைக்கு அமைதியாகத் தலையாட்டி மறுத்துவிட்டு, தன் நீல நிற வைரப் பட்டத்தை நேர்த்தியாக ஒட்டினாள். கத்திரிக்கோலைக் கீழே வைத்த கவின், 'நீ சத்தமே போடலை அனன்யா, ஆனா எல்லோரும் உன் வேலையை மதிக்கிறாங்க' என்றான். 'சுயமரியாதையோடு நடப்பதே மற்றவர் கட்டளைக்குக் கண்மூடி ஓடுவதை விடச் சிறந்தது' என்றாள் அனன்யா.",
+          "kural_recitation": {
+            "tamil_text": "பெண்ணேவல் செய்தொழுகும் ஆண்மையின் நாணுடைப்\nபெண்ணே பெருமை உடைத்து.",
+            "native_pronunciation_guide": "பெண்-ணே-வல் · செய்-தொழு-கும் · ஆண்-மை-யின் · நா-ணு-டைப் | பெண்-ணே · பெரு-மை · உடைத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தன் சுய அறிவை விட்டுவிட்டு மனைவியின் கட்டளைகளை மட்டும் கண்மூடித்தனமாகச் செய்யும் ஆண்மையை விட, நாணமும் சுயமரியாதையும் கொண்ட பெண்மையே மிகவும் பெருமை உடையது என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "கண்மூடித்தனமான அடிபணிதலை விட அமைதியான சுயமரியாதையே எப்போதும் உயர்ந்தது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'அந்தப் பிரஷை கீழே வை, இப்பவே மூணு வால் கட்டு!'"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மீராவின் கட்டளைக்காகக் கவின் பட்டத்தை நாலு முறை மாற்றினான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அனன்யா அமைதியாகத் தன் நீலப் பட்டத்தை நேர்த்தியாகச் செய்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சுயமரியாதையோடு செயல்படுவதுதான் உண்மையான மதிப்பைத் தரும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பெண்ணேவல் செய்தொழுகும் ஆண்மையின் நாணுடைப் / பெண்ணே பெருமை உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கண்மூடி ஏவல் செய்வதை விட நாணுடைப் பெண்மையே பெருமையானது."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "அமைதியான சுயமரியாதையே எப்போதும் உயர்ந்து ஒளிரும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 907,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights Thiruvalluvar's admiration for dignified, modest self-respect (நாணுடைப் பெண்) over servile obedience through relatable peer banter on a rooftop kite terrace, making the classical contrast clear and empowering for ages 5–12.",
+          "hook_0_to_3s": "'Drop that brush and tie three tails on my kite right now!'",
+          "story": "Up on the breezy rooftop terrace, ten-year-old Kavin had already changed his kite design four times because his bossy older cousin Meera kept snapping her fingers with new orders. Across the mat, nine-year-old Ananya quietly shook her head when Meera tried bossing her too, and calmly glued her own crisp blue diamond kite. Kavin finally set down the scissors and muttered, 'You never even raised your voice, Ananya, yet everyone respects your work.' Ananya tucked a stray ribbon behind the frame. 'Keeping your own self-respect always beats jumping at every command.'",
+          "kural_recitation": {
+            "tamil_text": "பெண்ணேவல் செய்தொழுகும் ஆண்மையின் நாணுடைப்\nபெண்ணே பெருமை உடைத்து.",
+            "native_pronunciation_guide": "Pen-NAE-val Sey-dho-ZHU-kum AAN-mai-yin NAA-nu-taip / Pen-NAE Pe-ru-mai U-tait-thu"
+          },
+          "meaning": "Thiruvalluvar points out that the quiet dignity of modest womanhood is far more admirable than a man who throws away his own judgment just to carry out his wife's every whim. True strength is grounded in self-respect, never blind servitude.",
+          "closing_line": "Quiet self-respect always shines brighter than blind obedience.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'Drop that brush and tie three tails right now!'"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin changed his kite four times at Meera's every snap."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Ananya quietly kept her own plan and built a crisp kite."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Knowing your own mind earns more respect than blind obedience."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பெண்ணேவல் செய்தொழுகும் ஆண்மையின் நாணுடைப் / பெண்ணே பெருமை உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Modest self-respect holds far more dignity than blind obedience."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Quiet self-respect always shines brighter than blind obedience."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 908,
+      "chapter_number": 91,
+      "chapter_name_tamil": "பெண்வழிச்சேறல்",
+      "chapter_name_english": "Being led by Women",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Baker Velan's Flying Marigolds!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "When you let someone's every passing whim steer your actions, you fail to help your friends in need and miss out on doing good deeds.",
+      "master_script": {
+        "hook_0_to_3s": "Plop! Twenty yellow marigolds landed straight on Baker Velan's turban.",
+        "story": "Velan had two big promises that morning: help his friend Muthu fix a broken cartwheel and deliver warm laddus to the village school. Instead, his pampered spouse Valli kept calling out sudden whims—'Fetch twenty marigolds! Grab that pink silk ribbon from the far lane!' Balancing trays, ribbons, and flowers all at once, Velan tripped over a sleepy goat, showered himself in petals, missed Muthu's cart completely, and reached the school after the bell had already rung. Chasing every whim had cost him both a friend's rescue and a good deed.",
+        "kural_narration": {
+          "tamil_line1": "நட்டார் குறைமுடியார் நன்றாற்றார் நன்னுதலாள்",
+          "tamil_line2": "பெட்டாங்கு ஒழுகு பவர்.",
+          "pronunciation_syllables": "Nat-taar Ku-rai-mu-ti-yaar Nan-draat-raar Nan-nu-dha-laal | Pet-taan-gu O-zhu-ku Pa-var",
+          "iso_15919": "naṭṭār kuṟaimuṭiyār naṉṟāṟṟār naṉṉutalāḷ / peṭṭāṅku oḻuku pavar.",
+          "recitation_cadence_note": "Clear, rhythmic classical delivery (~90 BPM). Articulate the emphatic paired verbs 'Nattaar kuraimutiyaar · nandraatraar' cleanly, pause after 'nannudhalaal', and land steadily on 'pettaangu ozhuku pavar'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns that people who live only to satisfy their spouse's every passing wish cannot step up when their friends need help, nor do they find the focus to perform good, charitable deeds.",
+        "memorable_closing_line": "Chasing someone else's every whim leaves your friends and good deeds waiting at the door."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lively, bouncy 2.5D animated comedy set in a bustling South Indian village market lane with marigold stalls, brass trays, and playful slapstick timing.",
+          "color_palette": [
+            "#FF9F1C (Festival Marigold Orange)",
+            "#E76F51 (Terracotta Market Tile)",
+            "#2A9D8F (Banana Leaf Green)",
+            "#F4D35E (Sweet Laddu Gold)",
+            "#2B2D42 (Ink Outline Charcoal)"
+          ],
+          "character_design": "Baker Velan: cheerful, round-faced village baker with a neat white cotton turban, mustard apron, and arms overloaded with trays and ribbons. Valli: expressive, stylishly draped in a bright magenta sari, waving enthusiastically from a balcony. Friend Muthu: sturdy cart-driver sitting beside a wobbly wooden wheel. Comic sidekick: a blinking, unbothered sleepy goat.",
+          "motion_graphics_and_icons": "Bouncing checklist bubbles ('Help Muthu!' and 'School Laddus!') getting bumped off-screen by popping 'Marigolds!' and 'Silk Ribbon!' icons, followed by a golden Olai Chuvadi scroll wreathed in calm marigold petals."
+        },
+        "audio_direction": {
+          "bgm": "Opens with bouncy, comical xylophone and tabla groove (114 BPM) for the slapstick juggling; slows into a gentle acoustic hum at 0:18 as Velan notices the empty lane; transitions at 0:24 into classical veena and flute; closes at 0:43 with warm, upbeat village folk strings.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical 'boing-plop!' + cascading flower-petal rustle"
+            },
+            {
+              "time": "0:07",
+              "cue": "Wobbling brass tray rattle + ribbon flutter"
+            },
+            {
+              "time": "0:13",
+              "cue": "Sleepy goat 'baa!' + slapstick tumble thud"
+            },
+            {
+              "time": "0:17",
+              "cue": "Distant school bell 'ring-ring!' echoing down the lane"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + clear veena pluck"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful cartwheel clack + warm chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded white font with charcoal outline and '#FF9F1C' marigold-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Baker Velan freezes wide-eyed in the market lane as a whole shower of bright yellow marigolds plops right onto his white turban.",
+            "graphics_and_overlays": "Playful comic burst: 'PLOP! MARIGOLD TOWER!'",
+            "audio_and_sfx": "Bouncy xylophone tumble + petal-shower whoosh.",
+            "on_screen_caption_en": "Plop! Twenty marigolds landed on Baker Velan's turban."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Velan sets out with a warm laddu basket and a wrench for his friend Muthu's broken cart, until Valli calls from the balcony asking for marigolds and pink silk ribbons.",
+            "graphics_and_overlays": "Two helpful icons ('Friend's Cart' & 'School Laddus') nudged aside by ribbon doodles.",
+            "audio_and_sfx": "Lively tabla beat + bustling market chatter.",
+            "on_screen_caption_en": "Velan promised to help a friend and bring school laddus..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Juggling flowers, ribbons, and trays, Velan trips over a sleepy goat, tumbles in a puff of petals, and hears the distant school bell ring while Muthu's lane sits empty.",
+            "graphics_and_overlays": "Comic 'DING-DONG! TOO LATE!' stamp over the quiet school gate.",
+            "audio_and_sfx": "Goat 'baa!' + playful tumble + echoing school bell.",
+            "on_screen_caption_en": "Chasing every whim made him miss both his friend and school!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Dusting marigolds off his apron, Velan realizes that obeying every whim crowds out real friendship and kindness, as golden petals drift upward to form the scroll.",
+            "graphics_and_overlays": "Drifting petals coalescing into a glowing palm-leaf border.",
+            "audio_and_sfx": "Mellow acoustic guitar shifting into serene flute.",
+            "on_screen_caption_en": "Obeying every whim leaves friends and good deeds behind."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls above the village lane, illuminating each Tamil seer in 4+3 cadence with a bouncing golden marigold marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நட்டார் குறைமுடியார் நன்றாற்றார் நன்னுதலாள் / பெட்டாங்கு ஒழுகு பவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook split-frame: someone running in circles after whims misses a friend's outstretched hand and a charity basket, while a steady-minded helper happily aids both.",
+            "graphics_and_overlays": "Clean icon flow: 'Steady Priorities ➔ Help Friends + Do Good Deeds!'",
+            "audio_and_sfx": "Warm folk strings + bright bell chime.",
+            "on_screen_caption_en": "Living only for whims stops you from helping friends or doing good."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The next morning, Velan cheerfully helps Muthu tighten his cartwheel while handing out fresh laddus—with one single marigold tucked neatly behind his ear.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #908 · Chapter 91: Being led by Women'",
+            "audio_and_sfx": "Upbeat village finale + cheerful goat chime.",
+            "on_screen_caption_en": "Chasing whims leaves friends and good deeds waiting at the door."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 908,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings lively Tamil village humor (சாமந்திப் பூ, லட்டு, வண்டிச்சக்கரம்) to illustrate how yielding to every whim blocks both helping friends (நட்டார் குறை) and doing good deeds (நன்றாற்றல்).",
+          "hook_0_to_3s": "படார்! இருபது மஞ்சள் சாமந்திப் பூக்கள் பலகாரக்காரர் வேலனின் தலைப்பாகையில் விழுந்தன.",
+          "story": "அன்று காலை நண்பர் முத்துவின் உடைந்த வண்டிச்சக்கரத்தைச் சரிசெய்யவும், ஊர்ப் பள்ளிக்குச் சூடான லட்டுகள் கொடுக்கவும் வேலன் வாக்கு கொடுத்திருந்தார். ஆனால் மனைவி வள்ளி ஆசைப்பட்டதெல்லாம் செய்ய ஓடினார்—'இருபது சாமந்தி வாங்குங்கள்! அடுத்த தெருவிலிருந்து இளஞ்சிவப்பு ரிப்பன் கொண்டு வாருங்கள்!' பூ, ரிப்பன், தட்டு எல்லாவற்றையும் சுமந்தபடி தூங்கும் ஆட்டின் மேல் தடுமாறி விழுந்த வேலன், முத்துவையும் தவறவிட்டார், பள்ளி மணி அடித்த பின்புதான் போய்ச் சேர்ந்தார். வீண் ஆசைகளுக்கு ஓடியதால் நட்பையும் நற்செயலையும் இழந்தார்.",
+          "kural_recitation": {
+            "tamil_text": "நட்டார் குறைமுடியார் நன்றாற்றார் நன்னுதலாள்\nபெட்டாங்கு ஒழுகு பவர்.",
+            "native_pronunciation_guide": "நட்-டார் · குறை-முடி-யார் · நன்-றாற்-றார் · நன்-னுத-லாள் | பெட்-டாங்-கு · ஒழு-கு · ப-வர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மனைவி விரும்பியபடியெல்லாம் கண்மூடித்தனமாக நடப்பவர்கள், தங்கள் நண்பர்களின் துன்பத்தைப் போக்கவும் மாட்டார்கள்; நல்ல அறச்செயல்களையும் செய்ய மாட்டார்கள் என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "மற்றவர் வீண் விருப்பங்களுக்கே ஓடிக்கொண்டிருந்தால், நண்பர்களும் நற்செயல்களும் கைநழுவிப் போய்விடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்! இருபது சாமந்திப் பூக்கள் வேலனின் தலைப்பாகையில் விழுந்தன."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நண்பருக்கும் பள்ளிக்கும் உதவ வேலன் வாக்கு கொடுத்திருந்தார்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வீண் விருப்பங்களுக்கு ஓடி, இரண்டையுமே தவறவிட்டார்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எல்லா ஆசைகளுக்கும் தலையாட்டினால் கடமைகள் பின்னுக்குப் போகும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நட்டார் குறைமுடியார் நன்றாற்றார் நன்னுதலாள் / பெட்டாங்கு ஒழுகு பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மனைவி விருப்பத்திற்கே நடப்பவர் நண்பருக்கும் உதவார், அறமும் செய்யார்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "வீண் விருப்பங்களுக்கு ஓடினால் நட்பும் நற்செயலும் கைநழுவும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 908,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses lighthearted village-market slapstick (Baker Velan, a broken cartwheel, laddus, and marigolds) to illustrate Thiruvalluvar's paired warning that yielding to every whim prevents aiding friends (நட்டார் குறைமுடியார்) and doing good deeds (நன்றாற்றார்).",
+          "hook_0_to_3s": "Plop! Twenty yellow marigolds landed straight on Baker Velan's turban.",
+          "story": "Velan had two big promises that morning: help his friend Muthu fix a broken cartwheel and deliver warm laddus to the village school. Instead, his pampered spouse Valli kept calling out sudden whims—'Fetch twenty marigolds! Grab that pink silk ribbon from the far lane!' Balancing trays, ribbons, and flowers all at once, Velan tripped over a sleepy goat, showered himself in petals, missed Muthu's cart completely, and reached the school after the bell had already rung. Chasing every whim had cost him both a friend's rescue and a good deed.",
+          "kural_recitation": {
+            "tamil_text": "நட்டார் குறைமுடியார் நன்றாற்றார் நன்னுதலாள்\nபெட்டாங்கு ஒழுகு பவர்.",
+            "native_pronunciation_guide": "Nat-TAAR Ku-rai-mu-ti-YAAR Nan-DRAAT-raar Nan-nu-dha-LAAL / Pet-TAAN-gu O-zhu-ku PA-var"
+          },
+          "meaning": "Thiruvalluvar warns that people who live only to satisfy their spouse's every passing wish cannot step up when their friends need help, nor do they find the focus to perform good, charitable deeds.",
+          "closing_line": "Chasing someone else's every whim leaves your friends and good deeds waiting at the door.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Plop! Twenty marigolds landed on Baker Velan's turban."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Velan promised to help a friend and bring school laddus..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Chasing every whim made him miss both his friend and school!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Obeying every whim leaves friends and good deeds behind."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நட்டார் குறைமுடியார் நன்றாற்றார் நன்னுதலாள் / பெட்டாங்கு ஒழுகு பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Living only for whims stops you from helping friends or doing good."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Chasing whims leaves friends and good deeds waiting at the door."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 909,
+      "chapter_number": 91,
+      "chapter_name_tamil": "பெண்வழிச்சேறல்",
+      "chapter_name_english": "Being led by Women",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Riddle of the Three Empty Chests",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Neither virtuous deeds, nor earned prosperity, nor genuine joy can stay with someone who surrenders all independent judgment to obey another's whims.",
+      "master_script": {
+        "hook_0_to_3s": "How could a wealthy chieftain open three grand treasure chests and find nothing inside?",
+        "story": "In an old Chola riverside town, villagers puzzled over Chieftain Sengan's three carved teak chests—labeled Virtue, Prosperity, and Joy—standing completely empty on harvest day. A traveling chronicler solved the mystery by sunset. All season long, Sengan had skipped the irrigation repairs, ignored the grain market, and canceled the evening village music—simply because he spent every hour obeying his lady's passing whims in the courtyard without thinking for himself. When you hand over your own judgment, virtue, prosperity, and joy all quietly walk out the door.",
+        "kural_narration": {
+          "tamil_line1": "அறவினையும் ஆன்ற பொருளும் பிறவினையும்",
+          "tamil_line2": "பெண்ஏவல் செய்வார்கண் இல்.",
+          "pronunciation_syllables": "A-ra-vi-nai-yum Aan-dra Po-ru-lum Pi-ra-vi-nai-yum | Pen-ae-val Sey-vaar-kan Il",
+          "iso_15919": "aṟaviṉaiyum āṉṟa poruḷum piṟaviṉaiyum / peṇēval ceyvārkaṇ il.",
+          "recitation_cadence_note": "Measured, storytelling classical cadence (~86 BPM). Give distinct weight to each of the three treasures ('Aravinaiyum · Aandra porulum · Piravinaiyum'), pause thoughtfully, and close cleanly on 'Peneval seyvaarkan il'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that life's three great pillars—virtuous deeds, honest wealth, and true joy—cannot be found in people who abandon their own wisdom just to carry out their spouse's every command.",
+        "memorable_closing_line": "Virtue, honest prosperity, and lasting joy belong only to those who steer their own conscience."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich classical South Indian folktale illustration in warm 2.5D parallax, featuring carved teakwood courtyards, brass oil lamps, and Kaveri riverside stone pillars.",
+          "color_palette": [
+            "#6D3B22 (Carved Teakwood Umber)",
+            "#D4A373 (Ancient Parchment Sand)",
+            "#E9C46A (Temple Lamp Gold)",
+            "#264653 (Twilight Courtyard Slate)",
+            "#2A9D8F (Kaveri Canal Emerald)"
+          ],
+          "character_design": "Chieftain Sengan: dignified middle-aged Chola town leader in a woven angavastram, looking perplexed over three open wooden chests. Traveling Chronicler: curious scholar with a brass stylus and palm-leaf notebook. Villagers gathered near a dry canal and silent veena stage.",
+          "motion_graphics_and_icons": "Three ornate glowing emblems—a Lotus (Virtue), a Golden Sheaf (Prosperity), and a Musical Veena (Joy)—fading out of the three chests like fireflies before re-illuminating around the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with intriguing solo veena plucks and subtle ghatam rhythm (88 BPM) to build mystery; softens at 0:14 into reflective bamboo flute; shifts at 0:24 into classical Carnatic veena and tanpura for the Kural; concludes at 0:43 with warm, luminous orchestral strings.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Heavy wooden chest lid creak + hollow echo"
+            },
+            {
+              "time": "0:06",
+              "cue": "Soft stylus scratching on palm leaf + curious chime"
+            },
+            {
+              "time": "0:12",
+              "cue": "Quiet dry canal wind + muted musical string"
+            },
+            {
+              "time": "0:19",
+              "cue": "Three soft golden firefly sparkles lifting upward"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + deep resonant veena chord"
+            },
+            {
+              "time": "0:43",
+              "cue": "Flowing canal water + harmonious final chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Crisp bold white text with deep slate outline and '#E9C46A' lamp-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Three ornate carved teak chests swing open in a lamp-lit hall, revealing only swirling dust motes while villagers lean in with puzzled faces.",
+            "graphics_and_overlays": "Glowing brass labels above each chest: 'VIRTUE · PROSPERITY · JOY'",
+            "audio_and_sfx": "Heavy wooden lid creak + hollow mysterious chime.",
+            "on_screen_caption_en": "How could three grand treasure chests stand totally empty?"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A traveling chronicler walks through the Chola riverside town, noting the neglected water canal, quiet grain market, and silent music pavilion in his palm-leaf notebook.",
+            "graphics_and_overlays": "Sketch-style checkmarks turning into question marks over the town map.",
+            "audio_and_sfx": "Gentle stylus scratch + curious veena plucks.",
+            "on_screen_caption_en": "A traveling chronicler traced why Sengan's chests were empty."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Flashback vignette: Sengan leaves the village council and canal work behind, spending every hour running courtyard errands at every passing whim.",
+            "graphics_and_overlays": "Three glowing emblems—Lotus, Grain Sheaf, and Veena—drifting gently out of the chests.",
+            "audio_and_sfx": "Reflective bamboo flute + fading chime.",
+            "on_screen_caption_en": "Blindly obeying every whim meant skipping duty, work, and music."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The chronicler closes his notebook as the three glowing emblems rise into the twilight sky and unfurl a golden palm-leaf scroll.",
+            "graphics_and_overlays": "Floating triad icon: 'Aram (Virtue) · Porul (Wealth) · Inbam (Joy)'",
+            "audio_and_sfx": "Warm tanpura drone swelling into classical veena.",
+            "on_screen_caption_en": "Without self-command, virtue, wealth, and joy cannot stay."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls across the warm twilight hall, lighting each Tamil seer in 4+3 cadence with a glowing brass-lamp spark.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical veena and tanpura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அறவினையும் ஆன்ற பொருளும் பிறவினையும் / பெண்ஏவல் செய்வார்கண் இல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "When Sengan returns to clear-headed leadership, water flows through the repaired canal, farmers harvest golden grain, and music fills the evening courtyard.",
+            "graphics_and_overlays": "Clean icon flow: 'Own Wisdom ➔ Virtue + Honest Wealth + True Joy!'",
+            "audio_and_sfx": "Flowing water ambience + uplifting strings.",
+            "on_screen_caption_en": "Virtue, worthy wealth, and joy stay only with steady judgment."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "The three carved teak chests glow softly with warm golden light in the peaceful Chola hall, framing cleanly back to the opening shot.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #909 · Chapter 91: Being led by Women'",
+            "audio_and_sfx": "Warm symphonic resolution + gentle temple bell.",
+            "on_screen_caption_en": "Virtue, prosperity, and joy belong to those who steer their conscience."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 909,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Weaves a Chola-era riverside mystery (மூன்று தேக்குப் பெட்டிகள்—அறம், பொருள், இன்பம்) to teach Thiruvalluvar's triad of virtue, worthy wealth, and joy clearly to children ages 5–12.",
+          "hook_0_to_3s": "ஒரு செல்வந்தத் தலைவனின் மூன்று பெரிய பெட்டிகளும் அறுவடை நாளில் வெறுமையாக இருந்தது எப்படி?",
+          "story": "பழைய சோழ நாட்டு ஆற்றங்கரை ஊரில், தலைவர் செங்கனின் அறம், பொருள், இன்பம் என்று எழுதப்பட்ட மூன்று தேக்குப் பெட்டிகளும் அறுவடை நாளில் காலியாக இருந்தன. ஊருக்கு வந்த வரலாற்று எழுத்தாளர் மாலைக்குள் புதிரை விடுவித்தார். பருவம் முழுவதும் செங்கன் வாய்க்கால் பணியை மறந்தார், தானியச் சந்தையைப் புறக்கணித்தார், மாலை இசை விழாவையும் நிறுத்தினார்—மனைவியின் ஒவ்வொரு வீண் கட்டளையையும் சிந்திக்காமல் செய்துகொண்டிருந்ததால் மட்டுமே! சுய அறிவை இழந்தால் அறமும் பொருளும் இன்பமும் வீட்டில் தங்காது.",
+          "kural_recitation": {
+            "tamil_text": "அறவினையும் ஆன்ற பொருளும் பிறவினையும்\nபெண்ஏவல் செய்வார்கண் இல்.",
+            "native_pronunciation_guide": "அற-வினை-யும் · ஆன்-ற · பொரு-ளும் · பிற-வினை-யும் | பெண்-ஏ-வல் · செய்-வார்-கண் · இல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மனைவியின் கட்டளைகளை மட்டுமே கண்மூடித்தனமாகச் செய்பவரிடம் அறச்செயல்களும், சிறந்த பொருள் முயற்சியும், மற்ற இன்பச் செயல்களும் இருக்கமாட்டா என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "சுய அறிவோடு வழிநடத்துபவரிடமே அறமும் செல்வமும் உண்மையான மகிழ்ச்சியும் நிலைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மூன்று பெரிய பெட்டிகளும் வெறுமையாக இருந்தது எப்படி?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஊருக்கு வந்த எழுத்தாளர் அந்தப் புதிரை ஆராய்ந்தார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வீண் கட்டளைகளுக்கே ஓடியதால் கடமை, தொழில், இசை எல்லாம் நின்றன."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சுய அறிவை இழந்தால் அறமும் பொருளும் இன்பமும் தங்காது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறவினையும் ஆன்ற பொருளும் பிறவினையும் / பெண்ஏவல் செய்வார்கண் இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கண்மூடி ஏவல் செய்வோரிடம் அறம், பொருள், இன்பம் எதுவும் இராது."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "சுய அறிவோடு நடப்பவரிடமே அறமும் செல்வமும் மகிழ்ச்சியும் நிலைக்கும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 909,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's classic triad—அறவினை (virtue), ஆன்ற பொருள் (worthy wealth), and பிறவினை (true joy)—as a Chola-era folktale mystery of three empty treasure chests, making the philosophical point vivid and memorable for ages 5–12.",
+          "hook_0_to_3s": "How could a wealthy chieftain open three grand treasure chests and find nothing inside?",
+          "story": "In an old Chola riverside town, villagers puzzled over Chieftain Sengan's three carved teak chests—labeled Virtue, Prosperity, and Joy—standing completely empty on harvest day. A traveling chronicler solved the mystery by sunset. All season long, Sengan had skipped the irrigation repairs, ignored the grain market, and canceled the evening village music—simply because he spent every hour obeying his lady's passing whims in the courtyard without thinking for himself. When you hand over your own judgment, virtue, prosperity, and joy all quietly walk out the door.",
+          "kural_recitation": {
+            "tamil_text": "அறவினையும் ஆன்ற பொருளும் பிறவினையும்\nபெண்ஏவல் செய்வார்கண் இல்.",
+            "native_pronunciation_guide": "A-ra-vi-nai-YUM AAN-dra Po-ru-LUM Pi-ra-vi-nai-YUM / Pen-AE-val Sey-VAAR-kan IL"
+          },
+          "meaning": "Thiruvalluvar teaches that life's three great pillars—virtuous deeds, honest wealth, and true joy—cannot be found in people who abandon their own wisdom just to carry out their spouse's every command.",
+          "closing_line": "Virtue, honest prosperity, and lasting joy belong only to those who steer their own conscience.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How could three grand treasure chests stand totally empty?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A traveling chronicler traced why Sengan's chests were empty."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Blindly obeying every whim meant skipping duty, work, and music."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Without self-command, virtue, wealth, and joy cannot stay."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறவினையும் ஆன்ற பொருளும் பிறவினையும் / பெண்ஏவல் செய்வார்கண் இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Virtue, worthy wealth, and joy stay only with steady judgment."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Virtue, prosperity, and joy belong to those who steer their conscience."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 910,
+      "chapter_number": 91,
+      "chapter_name_tamil": "பெண்வழிச்சேறல்",
+      "chapter_name_english": "Being led by Women",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Boatbuilder's Quiet Plan",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "People who cultivate a thoughtful, reflective mind and steady inner strength will never slip into the folly of being blindly led by another's whims.",
+      "master_script": {
+        "hook_0_to_3s": "Fresh cedar shavings curled quietly onto the rainy boatyard floor at dawn.",
+        "story": "Twelve-year-old Harish sat on an upturned bucket watching his uncle, Master Boatbuilder Selvam, plane a thick hull plank. Just then, a wealthy merchant's wife hurried under the eaves and coaxed Selvam to stop reinforcing the fishing boat and carve a fragile, glittery swan-prow instead. Selvam listened politely, poured her a cup of hot ginger tea, and gently declined—explaining that a storm-ready hull matters far more than showy ornaments. Watching the cedar curls fall, Harish saw how a thoughtful mind and steady heart keep foolishness far away.",
+        "kural_narration": {
+          "tamil_line1": "எண்சேர்ந்த நெஞ்சத் திடனுடையார்க்கு எஞ்ஞான்றும்",
+          "tamil_line2": "பெண்சேர்ந்தாம் பேதைமை இல்.",
+          "pronunciation_syllables": "En-saern-dha Nen-jath Thi-ta-nu-tai-yaark-ku Egng-ngaan-drum | Pen-saern-dhaam Pae-dhai-mai Il",
+          "iso_15919": "eṇcērnta neñcat tiṭaṉuṭaiyārkku eññāṉṟum / peṇcērntām pētaimai il.",
+          "recitation_cadence_note": "Calm, grounded classical cadence (~88 BPM). Let 'Enserndha nenjath thitanutaiyaarkku egngnaandrum' flow with steady poise, pause gently at the line break, and finish resolutely on 'penserndhaam pedhaimai il'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar concludes the chapter with a reassuring truth: those who build a reflective, well-reasoned mind and steady inner strength will never fall into the folly of blindly obeying a spouse's whims—at any time in life.",
+        "memorable_closing_line": "A thoughtful mind and steady heart never drift into foolish obedience."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, tactile 2.5D slice-of-life watercolor-inspired animation in a coastal Tamil boatbuilding shed at dawn, with gentle rain streaks, glowing brass lanterns, and rich cedar woodgrain.",
+          "color_palette": [
+            "#8D5524 (Warm Cedar Woodgrain)",
+            "#457B9D (Dawn Monsoon Coastal Blue)",
+            "#F4A261 (Workshop Lantern Glow)",
+            "#E9ECEF (Rain-Mist Silver)",
+            "#1D3557 (Deep Harbor Navy)"
+          ],
+          "character_design": "Harish (age 12): observant, calm expression, cotton kurta with rolled sleeves, resting his chin on his hand while seated on a wooden bucket. Uncle Selvam: seasoned craftsman with silver-streaked temples, steady calloused hands guiding a wooden hand-plane, wearing a simple lungi and crisp shirt. Visitor: finely dressed merchant's wife holding a lacy parasol and gesturing toward a sketch of a glittery swan.",
+          "motion_graphics_and_icons": "Delicate architectural chalk-lines glowing on the boat hull representing a thoughtful plan ('எண் சேர்ந்த நெஞ்சம்'), steady compass needle pointing true north, and an Olai Chuvadi scroll framed by gentle rain ripples."
+        },
+        "audio_direction": {
+          "bgm": "Opens with soft coastal rain ambience and gentle acoustic fingerstyle guitar (84 BPM); warms at 0:15 with mellow cello and flute as Selvam politely declines; shifts at 0:24 into serene Tamil bamboo flute and veena for the Kural; closes at 0:43 with peaceful harbor strings.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft wood-plane 'shhhk!' curling a cedar shaving + light tin-roof rain"
+            },
+            {
+              "time": "0:07",
+              "cue": "Parasol folding shut + footsteps on damp timber floor"
+            },
+            {
+              "time": "0:13",
+              "cue": "Warm ginger tea pouring into a brass tumbler"
+            },
+            {
+              "time": "0:19",
+              "cue": "Steady chalk line gliding cleanly along the curved hull"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + resonant bamboo flute note"
+            },
+            {
+              "time": "0:43",
+              "cue": "Calm wooden tap on sturdy hull + soft dawn harbor breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean bold white text with deep harbor-navy outline and '#F4A261' lantern-amber karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro close-up of a wooden hand-plane gliding over warm cedar wood, sending a delicate golden-brown ribbon curl onto the workshop floor while dawn rain shimmers outside.",
+            "graphics_and_overlays": "Soft glowing text fading in: 'QUIET CRAFT, STEADY MIND'",
+            "audio_and_sfx": "Crisp wood-plane 'shhhk!' + gentle rain patter.",
+            "on_screen_caption_en": "Fresh cedar shavings curled onto the rainy boatyard floor."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Twelve-year-old Harish watches Uncle Selvam shape a sturdy fishing-boat hull as a merchant's wife steps inside, holding up a glittery swan-prow sketch and coaxing him to switch plans.",
+            "graphics_and_overlays": "Contrasting chalk blueprints: 'Sturdy Sea Hull' vs. 'Fragile Glitter Swan'.",
+            "audio_and_sfx": "Soft rain + parasol fold + polite chatter.",
+            "on_screen_caption_en": "A visitor urged Selvam to swap his sturdy hull for a glittery swan."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Selvam listens courteously, pours her a steaming tumbler of ginger tea, and calmly declines—pointing to the strong curved ribs that keep fishermen safe in rough seas.",
+            "graphics_and_overlays": "Steady golden compass needle locking gently onto true north.",
+            "audio_and_sfx": "Pouring tea sound + warm mellow flute chord.",
+            "on_screen_caption_en": "Selvam offered warm tea and calmly stood by his seaworthy plan."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Harish watches another smooth cedar curl fall, understanding how a clear, reflective mind stays grounded, as warm lantern light rises to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing phrase: 'Reflective Mind + Steady Heart = True Wisdom'",
+            "audio_and_sfx": "Acoustic guitar transitioning smoothly into classical veena.",
+            "on_screen_caption_en": "A thoughtful mind and steady heart keep foolishness far away."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls against the misty dawn harbor, lighting each Tamil seer in 4+3 cadence with a drifting golden compass-star.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing highlight + phonetic guide below.",
+            "audio_and_sfx": "Serene Tamil bamboo flute and veena accompanying clear Kural recitation.",
+            "on_screen_caption_en": "எண்சேர்ந்த நெஞ்சத் திடனுடையார்க்கு எஞ்ஞான்றும் / பெண்சேர்ந்தாம் பேதைமை இல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "The finished cedar boat glides smoothly across calm morning harbor waters while a golden compass glows steadily at its helm, unshaken by passing gusts.",
+            "graphics_and_overlays": "Clean icon flow: 'Thoughtful Mind + Inner Strength ➔ Never Blindly Swayed!'",
+            "audio_and_sfx": "Peaceful harbor waves + uplifting strings.",
+            "on_screen_caption_en": "Those with thoughtful minds and steady strength never fall into folly."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Back in the cozy workshop, Harish picks up a small cedar curl and places it beside Selvam's hand-plane as dawn sunlight breaks through the rain clouds.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #910 · Chapter 91: Being led by Women'",
+            "audio_and_sfx": "Warm acoustic finish + gentle rain-chime.",
+            "on_screen_caption_en": "A thoughtful mind and steady heart never drift into foolish obedience."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 910,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets a calm coastal Tamil boatyard morning (படகுத் தொழில், தேவதாரு மரச்சீவல்கள், இஞ்சித் தேநீர்) to illustrate how a thoughtful mind and firm resolve (எண்சேர்ந்த நெஞ்சமும் திடனும்) guard against foolish compliance.",
+          "hook_0_to_3s": "அதிகாலை மழையில் படகுக் கொட்டகையின் தரையில் புதிய மரச்சீவல்கள் அமைதியாகச் சுருண்டு விழுந்தன.",
+          "story": "பன்னிரண்டு வயது ஹரீஷ் தன் மாமா செல்வம் படகின் அடிப்பலகையை இழைப்பதைப் பார்த்துக்கொண்டிருந்தான். அப்போது வந்த வணிகரின் மனைவி, வலுவான மீன்பிடிப் படகை விட்டுவிட்டு, மின்னும் அன்னப்பறவை முகப்பு செதுக்கச் சொல்லி வற்புறுத்தினார். செல்வம் மரியாதையாகக் கேட்டு, அவருக்குச் சூடான இஞ்சித் தேநீர் கொடுத்துவிட்டு, கடல் புயலைத் தாங்கும் உறுதிதான் முக்கியம் என்று மென்மையாக மறுத்தார். சிந்திக்கும் மனமும் நெஞ்சுறுதியும் இருந்தால் வீண் அறியாமை நெருங்காது என்பதை ஹரீஷ் உணர்ந்தான்.",
+          "kural_recitation": {
+            "tamil_text": "எண்சேர்ந்த நெஞ்சத் திடனுடையார்க்கு எஞ்ஞான்றும்\nபெண்சேர்ந்தாம் பேதைமை இல்.",
+            "native_pronunciation_guide": "எண்-சேர்ந்-த · நெஞ்-சத் · திட-னுடை-யார்க்கு · எஞ்-ஞான்-றும் | பெண்-சேர்ந்-தாம் · பேதை-மை · இல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நன்றாகச் சிந்திக்கும் அறிவும் நெஞ்சுறுதியும் செல்வ நிலையும் உடையவர்களுக்கு, எக்காலத்திலும் மனைவியின் வீண் ஏவலுக்குக் கண்மூடி இணங்கும் அறியாமை ஒருபோதும் ஏற்படாது என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "சிந்திக்கும் மனமும் உறுதியான நெஞ்சமும் எப்போதும் அறியாமைப் பாதையில் தடுமாறாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழைக் காலையில் படகுக் கொட்டகையில் மரச்சீவல்கள் சுருண்டு விழுந்தன."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வலுவான படகுக்குப் பதில் மின்னும் அன்னம் செதுக்க வற்புறுத்தினர்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "செல்வம் மரியாதையாகத் தேநீர் தந்து உறுதியான திட்டத்தைக் காத்தார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சிந்திக்கும் மனமும் உறுதியும் அறியாமையைத் தள்ளி வைக்கும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எண்சேர்ந்த நெஞ்சத் திடனுடையார்க்கு எஞ்ஞான்றும் / பெண்சேர்ந்தாம் பேதைமை இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சிந்திக்கும் மனமும் திடமும் கொண்டோருக்கு வீண் பேதைமை இராது."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "சிந்திக்கும் மனமும் உறுதியான நெஞ்சமும் அறியாமையில் தடுமாறாது."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 910,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's closing insight—that a reflective mind (எண்சேர்ந்த நெஞ்சம்) and steady strength/prosperity (திடனுடையார்) prevent foolish subservience—through a quiet dawn scene in a coastal Tamil boatbuilder's workshop.",
+          "hook_0_to_3s": "Fresh cedar shavings curled quietly onto the rainy boatyard floor at dawn.",
+          "story": "Twelve-year-old Harish sat on an upturned bucket watching his uncle, Master Boatbuilder Selvam, plane a thick hull plank. Just then, a wealthy merchant's wife hurried under the eaves and coaxed Selvam to stop reinforcing the fishing boat and carve a fragile, glittery swan-prow instead. Selvam listened politely, poured her a cup of hot ginger tea, and gently declined—explaining that a storm-ready hull matters far more than showy ornaments. Watching the cedar curls fall, Harish saw how a thoughtful mind and steady heart keep foolishness far away.",
+          "kural_recitation": {
+            "tamil_text": "எண்சேர்ந்த நெஞ்சத் திடனுடையார்க்கு எஞ்ஞான்றும்\nபெண்சேர்ந்தாம் பேதைமை இல்.",
+            "native_pronunciation_guide": "En-SAERN-dha Nen-jath Thi-ta-nu-tai-YAARK-ku Egng-NGAAN-drum / Pen-SAERN-dhaam Pae-dhai-mai IL"
+          },
+          "meaning": "Thiruvalluvar concludes the chapter with a reassuring truth: those who build a reflective, well-reasoned mind and steady inner strength will never fall into the folly of blindly obeying a spouse's whims—at any time in life.",
+          "closing_line": "A thoughtful mind and steady heart never drift into foolish obedience.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Fresh cedar shavings curled onto the rainy boatyard floor."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A visitor urged Selvam to swap his sturdy hull for a glittery swan."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Selvam offered warm tea and calmly stood by his seaworthy plan."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "A thoughtful mind and steady heart keep foolishness far away."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எண்சேர்ந்த நெஞ்சத் திடனுடையார்க்கு எஞ்ஞான்றும் / பெண்சேர்ந்தாம் பேதைமை இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Those with thoughtful minds and steady strength never fall into folly."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A thoughtful mind and steady heart never drift into foolish obedience."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

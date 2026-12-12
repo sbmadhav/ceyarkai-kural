@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 89,
+  "kural_range": [
+    881,
+    890
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 881,
+      "chapter_number": 89,
+      "chapter_name_tamil": "உட்பகை",
+      "chapter_name_english": "Enmity within",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "When Cool Shade and Clear Water Hide a Sneaky Sting",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Just as refreshing shade and cool water lose their goodness if they bring sickness, even close companions or relatives become harmful when they secretly try to hurt you.",
+      "master_script": {
+        "hook_0_to_3s": "Cool banyan shade and sparkling pond water sound like paradise, until they make you sick.",
+        "story": "On a blazing afternoon, a herd of spotted deer trots toward a shady tamarind grove with a glassy, green-rimmed pond. Young fawn Kavi bends to sip, then pauses—a sour smell rises from the stagnant edge, and buzzing gnats hover over mossy leaves. Last summer, that same inviting pond gave half the herd awful bellyaches! Kavi nudges the older deer and leads them past the shady trap to a bright, tumbling brook in the open sun. Even shade and water turn sour when they cause harm, just like close pals who secretly wish you trouble.",
+        "kural_narration": {
+          "tamil_line1": "நிழல்நீரும் இன்னாத இன்னா தமர்நீரும்",
+          "tamil_line2": "இன்னாவாம் இன்னா செயின்.",
+          "pronunciation_syllables": "Ni-zhal-nee-rum In-naa-dha In-naa Tha-mar-nee-rum | In-naa-vaam In-naa Se-yin",
+          "iso_15919": "niḻalnīrum iṉṉāta iṉṉā tamarnīrum / iṉṉāvām iṉṉā ceyiṉ.",
+          "recitation_cadence_note": "Clear, reflective fable tempo (~88 BPM). Let the rhythmic echo of 'innaadha innaa' and 'innaavaam innaa' chime distinctly across the 4+3 seer pause after 'thamarneerum', landing softly and firmly on 'seyin'."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar points out something surprising: shade and water are normally two of life's sweetest comforts, yet if they breed sickness, we stay away from them. In the exact same way, even relatives or close companions who look friendly become harmful if their actions bring you pain.",
+        "memorable_closing_line": "Sweet looks never excuse harmful actions, whether in a pond or in a pal."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painted-storybook 2.5D wildlife animation with dappled sunlit forest canopy, rich mossy shadows, and crystalline flowing river highlights.",
+          "color_palette": [
+            "#2D6A4F (Deep Tamarind Shade)",
+            "#74C69D (Algae Pond Green)",
+            "#F4A261 (Sunlit Meadow Ochre)",
+            "#38B6FF (Fresh Brook Blue)",
+            "#FFE6A7 (Golden Scroll Cream)"
+          ],
+          "character_design": "Kavi the spotted fawn: large curious amber eyes, twitching ears, warm chestnut coat with cream spots. Accompanied by two graceful adult chital deer in a lush South Indian dry-deciduous forest clearing.",
+          "motion_graphics_and_icons": "Wavy sour-scent green wisps drifting off the stagnant pond, a gentle red X badge over the mossy pool versus a bright blue checkmark over the sparkling stream, and a golden Olai Chuvadi scroll framed by tamarind leaves."
+        },
+        "audio_direction": {
+          "bgm": "Opens with lazy afternoon acoustic flute and soft shaker (96 BPM); shifts into a subtle, cautionary marimba pulse at 0:11; swells into a serene Tamil veena and bamboo flute cadence at 0:24; brightens into a breezy acoustic-guitar stream melody at 0:33.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft breeze through leaves + gentle water ripple"
+            },
+            {
+              "time": "0:08",
+              "cue": "Fawn sniff + tiny gnat buzz + hollow bubble pop"
+            },
+            {
+              "time": "0:15",
+              "cue": "Light hoofsteps trotting over sunlit pebbles"
+            },
+            {
+              "time": "0:19",
+              "cue": "Crisp, babbling brook splash"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Refreshing stream sparkle + warm wood-flute trill"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded sans-serif with deep forest-green outline, crisp white fill, and '#F4A261' / '#38B6FF' word-highlight accents.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A wide shot of a cool, leafy banyan and tamarind grove beside a glassy pond shimmers invitingly—then a tiny green bubble pops on the surface with a faint sour wisp.",
+            "graphics_and_overlays": "Soft label 'Cool Shade + Pond = Safe?' tilting into a cautious '?' icon.",
+            "audio_and_sfx": "Gentle forest breeze + single comic pond-bubble 'bloop!'",
+            "on_screen_caption_en": "Cool shade and pond water sound great, until they make you sick!"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Spotted fawn Kavi trots with the deer herd into the shady grove. As Kavi leans toward the green-rimmed water, ears perked, tiny mossy gnats rise from the still edge.",
+            "graphics_and_overlays": "Curly sage-green scent lines curling upward near Kavi's nose.",
+            "audio_and_sfx": "Curious flute notes + gentle sniff + faint gnat hum.",
+            "on_screen_caption_en": "Fawn Kavi smelled something sour in the shady pond..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A quick soft thought-bubble shows the herd clutching sore tummies from last summer; Kavi shakes his head, nudges an older deer, and trots out toward a sunny, flowing stream.",
+            "graphics_and_overlays": "Split comparison icon: stagnant green pool (X) vs. clear flowing brook (check).",
+            "audio_and_sfx": "Light hoof taps + uplifting marimba riff + rushing brook sound.",
+            "on_screen_caption_en": "Kavi led the herd past the trap to a clean, flowing brook!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The deer sip happily from the sparkling stream as sunlight dances on the water, transitioning smoothly into golden ripples that form a palm-leaf scroll.",
+            "graphics_and_overlays": "Clean badge: 'Looks Sweet ≠ Truly Safe!'",
+            "audio_and_sfx": "Warm bamboo flute phrase gliding over babbling water.",
+            "on_screen_caption_en": "Even shade and water turn bad when they bring harm!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls above the sunlit stream. Each Tamil seer illuminates in 4+3 rhythm with a bouncing dewdrop highlight.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing dewdrop marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நிழல்நீரும் இன்னாத இன்னா தமர்நீரும் / இன்னாவாம் இன்னா செயின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side storybook vignettes: on the left, a deer steps away from murky shade; on the right, a child calmly steps back from a smiling classmate who is hiding a prank behind their back.",
+            "graphics_and_overlays": "Icon bridge: 'Harmful Water ➔ Avoid · Harmful Insider ➔ Guard Yourself'",
+            "audio_and_sfx": "Clear acoustic guitar + warm chime accent.",
+            "on_screen_caption_en": "Even close people become harmful if their actions hurt you."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kavi leaps playfully across a sunlit stepping-stone in the clear brook, glancing back toward the shady grove to loop smoothly into Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #881 · Chapter 89: Enmity Within'",
+            "audio_and_sfx": "Bright acoustic flourish + gentle water sparkle.",
+            "on_screen_caption_en": "Sweet looks never excuse harmful actions, in a pond or a pal."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 881,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "புளியந்தோப்பு நிழலும் பாசி படிந்த குட்டையும் என்ற இயற்கை நீதிக்கதையின் வழியாக, 'நிழல்நீரும்' மற்றும் 'தமர்நீரும்' என்ற திருவள்ளுவரின் அழகிய ஒப்புமையை 5–12 வயது குழந்தைகளுக்கு எளிமையாகப் புரியவைக்கிறது.",
+          "hook_0_to_3s": "குளிர்ச்சியான மரநிழலும் பளபளக்கும் குளத்து நீரும் பார்க்க இனிமையா இருக்கும்; ஆனா நோய் தந்தா?",
+          "story": "கொளுத்தும் வெயிலில் ஒரு புள்ளிமான் கூட்டம் குளிர்ச்சியான புளியந்தோப்புக் குட்டையை நோக்கி ஓடியது. குட்டி மான் கவி தண்ணீர் குடிக்கக் குனிந்ததும் சட்டென நின்றது. தேங்கிய நீரிலிருந்து புளிப்பு வாசனையும் பாசிப் பூச்சிகளும் கிளம்பின! போன கோடையில் இதே குட்டைதான் பல மான்களுக்கு வயிற்றுவலி தந்தது. உடனே கவி பெரிய மான்களைத் தட்டி அழைத்து, வெயிலில் ஓடும் தெளிவான சிற்றோடைக்குக் கூட்டிச் சென்றது. இனிமையாத் தெரிந்தாலும் தீங்கு செய்யும் நிழலும் நீரும் வேண்டாம்; அப்படித்தான் துன்பம் தரும் நெருங்கியவர்களின் செயலும்!",
+          "kural_recitation": {
+            "tamil_text": "நிழல்நீரும் இன்னாத இன்னா தமர்நீரும்\nஇன்னாவாம் இன்னா செயின்.",
+            "native_pronunciation_guide": "நிழல்-நீ-ரும் · இன்-னாத · இன்-னா · தமர்-நீ-ரும் | இன்-னா-வாம் · இன்-னா · செ-யின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வெயிலில் இன்பம் தரும் நிழலும் நீரும் நோய் உண்டாக்குவதாக இருந்தால் அவற்றை நாம் தீயவையாகவே தவிர்ப்போம். அதுபோலவே, நம்முடன் நெருக்கமாக இருக்கும் உறவினரோ நண்பரோ உள்ளே பகை வைத்து நமக்குத் துன்பம் செய்தால், அவர்களின் உறவும் தீயதே என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "வெளியில் இனிமையாகத் தெரிந்தாலும், தீங்கு தரும் நீரும் உறவும் ஒருபோதும் நல்லதல்ல.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "குளிர் நிழலும் நீரும் நோய் தந்தால் அது நல்லதா?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "குட்டி மான் கவி பாசிப் குட்டையில் கெட்ட வாசனையை உணர்ந்தது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மான் கூட்டத்தைத் தெளிவான சிற்றோடைக்கு அழைத்துச் சென்றது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நோய் தரும் நிழலும் நீரும் இனிமையானவை அல்ல!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நிழல்நீரும் இன்னாத இன்னா தமர்நீரும் / இன்னாவாம் இன்னா செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நெருங்கியவர்களும் துன்பம் செய்தால் அது தீயதே."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "வெளியில் இனித்தாலும், தீங்கு தரும் எதுவும் நல்லதல்ல."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 881,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a spotted deer fable in a sunlit South Indian grove to make Thiruvalluvar's classic pairing of 'shade and water' (நிழல்நீர்) with 'close companions' (தமர்நீர்) concrete and intuitive for ages 5–12.",
+          "hook_0_to_3s": "Cool banyan shade and sparkling pond water sound like paradise, until they make you sick.",
+          "story": "On a blazing afternoon, a herd of spotted deer trots toward a shady tamarind grove with a glassy, green-rimmed pond. Young fawn Kavi bends to sip, then pauses—a sour smell rises from the stagnant edge, and buzzing gnats hover over mossy leaves. Last summer, that same inviting pond gave half the herd awful bellyaches! Kavi nudges the older deer and leads them past the shady trap to a bright, tumbling brook in the open sun. Even shade and water turn sour when they cause harm, just like close pals who secretly wish you trouble.",
+          "kural_recitation": {
+            "tamil_text": "நிழல்நீரும் இன்னாத இன்னா தமர்நீரும்\nஇன்னாவாம் இன்னா செயின்.",
+            "native_pronunciation_guide": "NI-zhal-nee-rum IN-naa-dha IN-naa THA-mar-nee-rum / IN-naa-vaam IN-naa SE-yin"
+          },
+          "meaning": "Poet Thiruvalluvar points out something surprising: shade and water are normally two of life's sweetest comforts, yet if they breed sickness, we stay away from them. In the exact same way, even relatives or close companions who look friendly become harmful if their actions bring you pain.",
+          "closing_line": "Sweet looks never excuse harmful actions, whether in a pond or in a pal.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Cool shade and pond water sound great, until they make you sick!"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Fawn Kavi smelled something sour in the shady pond..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Kavi led the herd past the trap to a clean, flowing brook!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Even shade and water turn bad when they bring harm!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நிழல்நீரும் இன்னாத இன்னா தமர்நீரும் / இன்னாவாம் இன்னா செயின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even close people become harmful if their actions hurt you."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Sweet looks never excuse harmful actions, in a pond or a pal."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 882,
+      "chapter_number": 89,
+      "chapter_name_tamil": "உட்பகை",
+      "chapter_name_english": "Enmity within",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Loud Rival vs. the Smiling Saboteur",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "You do not need to fear an open rival who shows their opposition clearly, because you can prepare; instead, stay alert around a hidden enemy who pretends to be a close friend.",
+      "master_script": {
+        "hook_0_to_3s": "\"At least Rohan tells us to our face he wants to beat our team!\"",
+        "story": "Eleven-year-old Ananya and her twin Karthik are taping up a cardboard marble coaster for their school science fair. Loud rival Rohan marches by, bragging that his track will win first prize—so the twins chuckle and double-check every ramp. Minutes later, smiling classmate Dev strolls over offering to help tape the final loop, while quietly folding a hidden flap inward so their marble will jam! Karthik notices the crooked corner before the judges arrive and peels it flat. Facing an honest rival is straightforward; spotting a smiling trickster takes real awareness.",
+        "kural_narration": {
+          "tamil_line1": "வாள்போல் பகைவரை அஞ்சற்க அஞ்சுக",
+          "tamil_line2": "கேள்போல் பகைவர் தொடர்பு.",
+          "pronunciation_syllables": "Vaal-pol Pa-kai-va-rai An-jar-ka An-ju-ka | Kel-pol Pa-kai-var Tho-dar-pu",
+          "iso_15919": "vāḷpōl pakaivarai añcaṟka añcuka / kēḷpōl pakaivar toṭarpu.",
+          "recitation_cadence_note": "Crisp, alert tempo (~92 BPM). Highlight the sharp contrast between 'Vaalpol' (like a sword) and 'Kelpol' (like a kinsman), pausing briefly after 'anjuka' before delivering 'kelpol pakaivar thodarpu' with thoughtful caution."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar compares an open enemy to a shining sword you can clearly see coming—so you know how to protect yourself. The real danger is a hidden enemy who acts like a warm friend or relative while secretly working against you.",
+        "memorable_closing_line": "You can guard against a loud rival, but stay extra sharp around a fake friend."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 2.5D school-craft animation with tactile cardboard textures, bright classroom banners, expressive peer comedy, and crisp graphic callouts.",
+          "color_palette": [
+            "#E63946 (Science-Fair Ribbon Red)",
+            "#1D3557 (Chalkboard Navy)",
+            "#FFB703 (Craft Tape Amber)",
+            "#457B9D (Steel Marble Blue)",
+            "#F1FAEE (Poster Board White)"
+          ],
+          "character_design": "Ananya and Karthik (age 11 twins): wearing matching teal robotics-club tees, smudges of marker on their fingers. Rohan: dramatic rival carrying a giant blue blueprint roll. Dev: overly sweet grin, sneaking a piece of masking tape behind his hand.",
+          "motion_graphics_and_icons": "Comic-book split screen showing a visible wooden-toy sword icon ('Open Rival') versus a smiling paper mask hiding a tiny scissors icon ('Fake Friend'), plus a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Upbeat playful funk-marimba and snare brush groove (108 BPM) during science-fair prep; sneaky pizzicato cello tiptoe at 0:11 when Dev arrives; focused Tamil veena and mridangam pulse at 0:24; confident upbeat guitar wrap-up at 0:33.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Marble clacking down cardboard ramp + tape rip"
+            },
+            {
+              "time": "0:06",
+              "cue": "Confident footsteps + blueprint unroll whoosh"
+            },
+            {
+              "time": "0:12",
+              "cue": "Sneaky tiptoe pluck + quiet tape-fold crinkle"
+            },
+            {
+              "time": "0:18",
+              "cue": "Sharp eagle-eye 'ping!' + clean tape peel"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:44",
+              "cue": "Marble zooming cleanly into finish bell 'ding!'"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold comic-clean sans-serif with navy outline, crisp white fill, and '#FFB703' / '#E63946' emphasis highlights.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Ananya points thumb-over-shoulder at loud rival Rohan marching past their science-fair table, speaking straight to her twin Karthik with a knowing grin.",
+            "graphics_and_overlays": "Speech-bubble tag: 'Open Rival = Easy to Spot!'",
+            "audio_and_sfx": "Lively classroom hum + crisp tape-tear snap.",
+            "on_screen_caption_en": "\"At least Rohan tells us to our face he wants to beat us!\""
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ananya and Karthik laugh off Rohan's loud boast and reinforce their cardboard marble coaster. Just then, classmate Dev glides up with a huge smile, offering to tape the last curve.",
+            "graphics_and_overlays": "Friendly sparkles around Dev that briefly flicker into a crooked grin.",
+            "audio_and_sfx": "Upbeat marimba beat shifting to sneaky pizzicato plucks.",
+            "on_screen_caption_en": "Smiling Dev offered to 'help' tape their marble track..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Close-up of Dev quietly folding a cardboard flap inward to block the marble path. Karthik catches the tilted tape out of the corner of his eye, taps Ananya, and smooths it right back.",
+            "graphics_and_overlays": "Magnifying spotlight on the hidden bent flap + crisp 'CAUGHT!' stamp.",
+            "audio_and_sfx": "Quiet crinkle + bright discovery chime + clean tape peel.",
+            "on_screen_caption_en": "Karthik spotted the sneaky jam-flap just in time!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The marble zips cleanly through the fixed loop while the twins fist-bump. A stylized split icon compares an open challenger to a masked trickster, opening into the golden scroll.",
+            "graphics_and_overlays": "Visual contrast: 'Visible Rival (Prepare) vs. Hidden Trickster (Beware!)'",
+            "audio_and_sfx": "Satisfying marble roll + rising flute chord.",
+            "on_screen_caption_en": "An open rival is easy to handle; a fake friend is the real trap."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls across a deep navy chalkboard backdrop. Each Tamil seer glows in 4+3 rhythm as a gleaming blue marble hops from word to word.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing marble marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வாள்போல் பகைவரை அஞ்சற்க அஞ்சுக / கேள்போல் பகைவர் தொடர்பு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated storybook metaphor: a bright visible toy-sword shield pops up easily against a loud opponent, while a magnifying glass reveals a frown behind a smiling paper mask.",
+            "graphics_and_overlays": "Clean flow: 'Open Foe ➔ Stay Ready · Smiling Foe ➔ Stay Guarded!'",
+            "audio_and_sfx": "Confident acoustic guitar + crisp bell chime.",
+            "on_screen_caption_en": "Don't fear an open foe—watch out for an enemy acting like a friend."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The twins' marble rings the finish bell cleanly as Rohan gives a grudging thumbs-up from the next table, looping smoothly back to the science-fair hustle.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #882 · Chapter 89: Enmity Within'",
+            "audio_and_sfx": "Finish-bell 'ding!' + upbeat rhythmic resolve.",
+            "on_screen_caption_en": "Guard against a loud rival, and stay extra sharp around a fake friend."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 882,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளி அறிவியல் கண்காட்சியில் நடக்கும் சிறுவர் போட்டியின் வழியாக, 'வாள்போல் பகைவர்' (வெளிப்படைப் பகை) மற்றும் 'கேள்போல் பகைவர்' (நண்பர் போல் நடிக்கும் உட்பகை) இடையேயான வேறுபாட்டைத் தெளிவாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "\"பரவாயில்ல, ரோஹன் நம்மளத் தோற்கடிப்பேன்னு நேருக்கு நேராவாவது சொல்றான்!\"",
+          "story": "பதினொரு வயது அனன்யாவும் அவள் இரட்டைச் சகோதரன் கார்த்திக்கும் பள்ளி அறிவியல் கண்காட்சிக்கு அட்டை கோலிக்குண்டு பாதை செய்துகொண்டிருந்தார்கள். போட்டி மாணவன் ரோஹன் வந்து, 'என் மாடல்தான் முதல் பரிசு பெறும்!' என்று சத்தமாகச் சவால் விட்டான்; இருவரும் சிரித்தபடி தங்கள் பாதையை இன்னும் உறுதியாக்கினார்கள். ஆனால் சிரித்துக்கொண்டே 'உதவி செய்கிறேன்' என்று வந்த தேவ், கோலிக்குண்டு சிக்கிக்கொள்ளும்படி ஒரு மூலையை ரகசியமாக மடித்து ஒட்டினான்! கார்த்திக் அதைச் சட்டெனப் பார்த்துச் சரிசெய்தான். வெளிப்படைப் போட்டியாளரைச் சமாளிப்பது சுலபம்; சிரித்துக்கொண்டே கெடுப்பவரிடம்தான் கவனம் தேவை.",
+          "kural_recitation": {
+            "tamil_text": "வாள்போல் பகைவரை அஞ்சற்க அஞ்சுக\nகேள்போல் பகைவர் தொடர்பு.",
+            "native_pronunciation_guide": "வாள்-போல் · பகை-வரை · அஞ்-சற்க · அஞ்-சுக | கேள்-போல் · பகை-வர் · தொடர்-பு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வாளைப் போல வெளிப்படையாகத் தெரியும் பகைவரைக் கண்டு பயப்பட வேண்டாம், ஏனென்றால் அவர்களிடமிருந்து நம்மைக் காத்துக்கொள்ள முடியும். ஆனால் உறவினரோ நண்பரோ போல நடித்து மனதுக்குள் பகை வைத்திருப்பவர்களின் தொடர்புக்குத்தான் மிகவும் எச்சரிக்கையாக இருக்க வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நேருக்கு நேர் வரும் போட்டியாளரை விட, நண்பனாக நடிக்கும் பகைவரிடம் அதிகக் கவனம் வேண்டும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"ரோஹன் நேருக்கு நேராவாவது சவால் விடுறான்!\""
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "சிரித்துக்கொண்டே தேவ் 'உதவி' செய்ய வந்தான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ரகசியமாக மடித்த அட்டையை கார்த்திக் கண்டுபிடித்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வெளிப்படைப் போட்டியை விட போலி நட்பே பெரிய ஆபத்து."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வாள்போல் பகைவரை அஞ்சற்க அஞ்சுக / கேள்போல் பகைவர் தொடர்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வாள் போன்ற பகையை விட நண்பன் போல் நடிக்கும் பகைக்கு அஞ்சுக."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "போலி நண்பர்களின் தொடர்பில் எப்போதும் எச்சரிக்கையாக இருங்கள்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 882,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's vivid metaphor of a drawn sword (வாள்போல்) versus a feigned kinsman (கேள்போல்) into a relatable school science-fair rivalry between peers ages 5–12, keeping the tone sharp yet age-appropriate.",
+          "hook_0_to_3s": "\"At least Rohan tells us to our face he wants to beat our team!\"",
+          "story": "Eleven-year-old Ananya and her twin Karthik are taping up a cardboard marble coaster for their school science fair. Loud rival Rohan marches by, bragging that his track will win first prize—so the twins chuckle and double-check every ramp. Minutes later, smiling classmate Dev strolls over offering to help tape the final loop, while quietly folding a hidden flap inward so their marble will jam! Karthik notices the crooked corner before the judges arrive and peels it flat. Facing an honest rival is straightforward; spotting a smiling trickster takes real awareness.",
+          "kural_recitation": {
+            "tamil_text": "வாள்போல் பகைவரை அஞ்சற்க அஞ்சுக\nகேள்போல் பகைவர் தொடர்பு.",
+            "native_pronunciation_guide": "VAAL-pol PA-kai-va-rai AN-jar-ka AN-ju-ka / KEL-pol PA-kai-var THO-dar-pu"
+          },
+          "meaning": "Thiruvalluvar compares an open enemy to a shining sword you can clearly see coming—so you know how to protect yourself. The real danger is a hidden enemy who acts like a warm friend or relative while secretly working against you.",
+          "closing_line": "You can guard against a loud rival, but stay extra sharp around a fake friend.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"At least Rohan tells us to our face he wants to beat us!\""
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Smiling Dev offered to 'help' tape their marble track..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Karthik spotted the sneaky jam-flap just in time!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "An open rival is easy to handle; a fake friend is the real trap."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வாள்போல் பகைவரை அஞ்சற்க அஞ்சுக / கேள்போல் பகைவர் தொடர்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Don't fear an open foe—watch out for an enemy acting like a friend."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Guard against a loud rival, and stay extra sharp around a fake friend."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 883,
+      "chapter_number": 89,
+      "chapter_name_tamil": "உட்பகை",
+      "chapter_name_english": "Enmity within",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Potter's Wire: Guarding Against a Hidden Cut",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Guard yourself early against hidden enmity within, because during a weak or stressful moment it will slice through you as cleanly as a potter's cutting tool slices soft wet clay.",
+      "master_script": {
+        "hook_0_to_3s": "Zzzip! One hair-thin brass wire sliced a tall wet clay pot cleanly off the spinning wheel.",
+        "story": "In a quiet terracotta workshop, ten-year-old Meera watches the potter lift a soft, damp pitcher using a thin cutting wire called a matpakai. While the clay is wet and wobbly, that slender tool glides straight through its base without a sound. Two days later, Meera's neighborhood kite club hits a gusty tangle right before the festival launch—and one teammate who had been silently sulking all week picks that exact shaky moment to snip the spare kite reel and walk away. Remembering the potter's wire, Meera ties an emergency knot and realizes hidden resentment always waits for your wobbliest moment to cut deepest.",
+        "kural_narration": {
+          "tamil_line1": "உட்பகை அஞ்சித்தற் காக்க உலைவிடத்து",
+          "tamil_line2": "மட்பகையின் மாணத் தெறும்.",
+          "pronunciation_syllables": "Ut-pa-kai An-jith-thar Kaak-ka U-lai-vi-dath-thu | Mat-pa-kai-yin Maa-nath The-rum",
+          "iso_15919": "uṭpakai añcittaṟ kākka ulaiviṭattu / maṭpakaiyiṉ māṇat teṟum.",
+          "recitation_cadence_note": "Steady, grounded craft-workshop tempo (~88 BPM). Give crisp clarity to the parallel words 'utpakai' (inner enmity) and 'matpakaiyin' (like the clay-cutting wire), pausing gently after 'ulaividaththu' before landing firmly on 'maanath therum'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar uses a striking potter's workshop image: a thin tool called a matpakai slices soft clay effortlessly. In the same way, if you ignore hidden enmity inside your circle, it will strike right when you are already facing trouble and break things apart.",
+        "memorable_closing_line": "Spot the hidden wire early, before a wobbly moment lets it slice your work in half."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Tactile, sunlit 2.5D artisan-storybook animation with rich terracotta clay textures, swirling dust motes, warm workshop timber, and breezy rooftop kite-festival skies.",
+          "color_palette": [
+            "#C85A32 (Wet Terracotta Clay)",
+            "#E9C46A (Brass Cutting Wire Gold)",
+            "#264653 (Workshop Shadow Teal)",
+            "#2A9D8F (Festival Kite Turquoise)",
+            "#FAF3E0 (Sunlit Courtyard Cream)"
+          ],
+          "character_design": "Meera (age 10): neat single braid, rolled-up mustard cotton sleeves dusted with clay specks, focused observant eyes. A calm village potter at a wooden kick-wheel, plus rooftop kite-club teammates holding colorful diamond kites.",
+          "motion_graphics_and_icons": "Slow-motion gleaming gold line tracing the potter's wire slice, animated wind-gust ribbons around a tangled kite string, and a terracotta-framed golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with rhythmic wooden wheel hum and gentle solo acoustic guitar (92 BPM); shifts into breezy percussion and swirling woodwind at 0:11 during the windy kite snag; transitions into meditative Tamil veena and ghatam (clay pot percussion!) at 0:24; resolves warmly at 0:33.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Spinning potter's wheel hum + crisp metallic wire 'zzzip!'"
+            },
+            {
+              "time": "0:07",
+              "cue": "Soft wet clay squelch as finished pot lifts cleanly"
+            },
+            {
+              "time": "0:12",
+              "cue": "Gusty rooftop wind + fluttering kite paper + sharp scissor 'snip!'"
+            },
+            {
+              "time": "0:19",
+              "cue": "Quick taut string-knot pull + steady breeze"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant ghatam clay-pot tap + golden scroll unfurl"
+            },
+            {
+              "time": "0:44",
+              "cue": "Kite soaring smoothly into sky + warm chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Warm rounded sans-serif with deep terracotta-brown outline, crisp cream-white fill, and '#E9C46A' / '#2A9D8F' syllable accents.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro close-up of a spinning terracotta pot on a wooden wheel; a gleaming brass wire glides straight under its wet base with a crisp 'zzzip!', lifting it clean.",
+            "graphics_and_overlays": "Curved motion-spark trace along the wire: 'Matpakai = Clay Cutter!'",
+            "audio_and_sfx": "Wheel whir + crisp wire 'zzzip!' + soft clay thud.",
+            "on_screen_caption_en": "Zzzip! One thin brass wire sliced a wet clay pot clean off!"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ten-year-old Meera watches quietly from a wooden stool in the sunlit pottery shed, noting how easily the thin wire slices clay while it is soft and unsteady.",
+            "graphics_and_overlays": "Soft callout: 'Soft, wobbly moment ➔ Easy to slice!'",
+            "audio_and_sfx": "Gentle acoustic guitar + steady potter's wheel hum.",
+            "on_screen_caption_en": "Meera saw how easily a thin wire cuts soft, wobbly clay."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Cut to a breezy terrace: Meera's kite club battles a sudden wind tangle. A silently sulking teammate uses that exact chaotic second to snip the spare reel string and stroll away.",
+            "graphics_and_overlays": "Brief golden-wire flash overlaying the snipped kite string.",
+            "audio_and_sfx": "Whooshing wind + sharp 'snip!' + tense plucked string.",
+            "on_screen_caption_en": "During a windy snag, a sulking teammate snipped the spare reel!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Meera swiftly ties a sturdy rescue knot and steadies the kite, remembering the potter's wire as a swirling golden thread transforms into the palm-leaf scroll.",
+            "graphics_and_overlays": "Clean parallel badge: 'Hidden Resentment = Waiting for a Wobbly Moment'",
+            "audio_and_sfx": "Confident knot tug + warm ghatam rhythm entering.",
+            "on_screen_caption_en": "Hidden enmity waits for your wobbliest moment to cut deepest."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls over a warm terracotta-and-sky backdrop. Each Tamil seer glows in 4+3 rhythm with a gliding golden clay-bead marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gliding bead highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft ghatam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "உட்பகை அஞ்சித்தற் காக்க உலைவிடத்து / மட்பகையின் மாணத் தெறும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A clear visual sequence: a clay vessel is kiln-fired solid and protected early, standing firm against a storm, paired with a team calmly spotting and addressing hidden tension early.",
+            "graphics_and_overlays": "Icon flow: 'Notice Inner Enmity Early ➔ Stay Protected When Trouble Hits'",
+            "audio_and_sfx": "Warm acoustic strings + gentle bell chime.",
+            "on_screen_caption_en": "Guard against hidden enmity before tough moments let it break you."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Meera's bright turquoise kite climbs smoothly above the terracotta roofs while the potter's wheel spins peacefully below, looping cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #883 · Chapter 89: Enmity Within'",
+            "audio_and_sfx": "Breezy flute flourish + soft ghatam resolve.",
+            "on_screen_caption_en": "Spot the hidden wire early, before a wobbly moment slices your work."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 883,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "குயவரின் சக்கரத்தில் ஈர மண்பானையை அறுக்கும் 'மட்பகை' கம்பியை நேரடியாகக் காட்டி, பட்டம் விடும் குழுவில் சிக்கல் வரும்போது உட்பகை எப்படித் தாக்கும் என்பதை 5–12 வயது குழந்தைகளுக்கு இயல்பாக விளக்குகிறது.",
+          "hook_0_to_3s": "சுர்ர்ர்! மெல்லிய பித்தளைக் கம்பி ஒரே இழுப்பில் ஈர மண்பானையைச் சக்கரத்திலிருந்து அறுத்து எடுத்தது.",
+          "story": "அமைதியான மண்பாண்டக் கூடத்தில் பத்து வயது மீரா, குயவர் 'மட்பகை' என்ற மெல்லிய கம்பியால் ஈரமான பானையை அறுப்பதைக் கவனித்தாள். களிமண் ஈரமாகத் தளர்ந்திருக்கும்போது அந்தக் கம்பி சத்தமில்லாமல் அடியோடு அறுத்துவிடும்! இரண்டு நாள் கழித்து, பட்டம் விடும் திருவிழாவில் பலத்த காற்றில் மீராவின் குழு நூல் சிக்கிக்கொண்டது. அப்போது வாரம் முழுக்க உள்ளுக்குள் கோபத்தை மறைத்து வைத்திருந்த ஒரு நண்பன், அந்தத் தளர்ச்சியான நேரத்தைப் பார்த்து மாற்று நூலை வெட்டிவிட்டுப் போய்விட்டான்! உடனே மீரா அவசர முடிச்சுப் போட்டுப் பட்டத்தைக் காப்பாற்றினாள்—உட்பகை எப்போதும் நம் சோதனையான நேரத்தைப் பார்த்தே தாக்கும்!",
+          "kural_recitation": {
+            "tamil_text": "உட்பகை அஞ்சித்தற் காக்க உலைவிடத்து\nமட்பகையின் மாணத் தெறும்.",
+            "native_pronunciation_guide": "உட்-பகை · அஞ்-சித்-தற் · காக்-க · உலை-விடத்-து | மட்-பகை-யின் · மாணத் · தெ-றும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உள்ளுக்குள் மறைந்திருக்கும் உட்பகைக்கு அஞ்சி, முன்கூட்டியே நம்மைப் பாதுகாத்துக்கொள்ள வேண்டும். இல்லாவிட்டால் நமக்குத் தளர்ச்சியோ சோதனையோ வரும் நேரத்தில், பச்சை மண்பாண்டத்தை அறுக்கும் கருவிபோல அந்த உட்பகை நம்மைத் தவறாமல் அழித்துவிடும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "தளர்ச்சியான நேரம் வரும் முன்பே, உள்ளிருக்கும் பகைக்கம்பியைக் கவனித்துத் தற்காத்துக்கொள்ளுங்கள்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சுர்ர்ர்! மெல்லிய கம்பி ஈர மண்பானையைச் சுத்தமாக அறுத்தது!"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "களிமண் தளர்ந்திருக்கும்போது மட்பகை எளிதாக அறுக்கும்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "காற்றில் சிக்கல் வந்ததும் கோபமாயிருந்த நண்பன் நூலை வெட்டினான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உட்பகை எப்போதும் நம் தளர்ச்சியான நேரத்தையே தேடும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உட்பகை அஞ்சித்தற் காக்க உலைவிடத்து / மட்பகையின் மாணத் தெறும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சோதனையான நேரத்தில் மட்பகைபோல் அழிக்கும் உட்பகையிலிருந்து காத்துக்கொள்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "தளர்ச்சி வரும் முன்பே மறைந்திருக்கும் பகையைக் கவனித்துக் காத்துக்கொள்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 883,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Preserves Thiruvalluvar's iconic Tamil craft metaphor 'matpakai' (மட்பகை — the potter's clay-cutting wire/tool) through a quiet pottery workshop observation paired with a rooftop kite-festival setback for ages 5–12.",
+          "hook_0_to_3s": "Zzzip! One hair-thin brass wire sliced a tall wet clay pot cleanly off the spinning wheel.",
+          "story": "In a quiet terracotta workshop, ten-year-old Meera watches the potter lift a soft, damp pitcher using a thin cutting wire called a matpakai. While the clay is wet and wobbly, that slender tool glides straight through its base without a sound. Two days later, Meera's neighborhood kite club hits a gusty tangle right before the festival launch—and one teammate who had been silently sulking all week picks that exact shaky moment to snip the spare kite reel and walk away. Remembering the potter's wire, Meera ties an emergency knot and realizes hidden resentment always waits for your wobbliest moment to cut deepest.",
+          "kural_recitation": {
+            "tamil_text": "உட்பகை அஞ்சித்தற் காக்க உலைவிடத்து\nமட்பகையின் மாணத் தெறும்.",
+            "native_pronunciation_guide": "UT-pa-kai AN-jith-thar KAAK-ka OO-lai-vi-dath-thu / MAT-pa-kai-yin MAA-nath THE-rum"
+          },
+          "meaning": "Thiruvalluvar uses a striking potter's workshop image: a thin tool called a matpakai slices soft clay effortlessly. In the same way, if you ignore hidden enmity inside your circle, it will strike right when you are already facing trouble and break things apart.",
+          "closing_line": "Spot the hidden wire early, before a wobbly moment lets it slice your work in half.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Zzzip! One thin brass wire sliced a wet clay pot clean off!"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Meera saw how easily a thin wire cuts soft, wobbly clay."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "During a windy snag, a sulking teammate snipped the spare reel!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Hidden enmity waits for your wobbliest moment to cut deepest."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உட்பகை அஞ்சித்தற் காக்க உலைவிடத்து / மட்பகையின் மாணத் தெறும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Guard against hidden enmity before tough moments let it break you."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Spot the hidden wire early, before a wobbly moment slices your work."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 884,
+      "chapter_number": 89,
+      "chapter_name_tamil": "உட்பகை",
+      "chapter_name_english": "Enmity within",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Great Sunday Dosai Domino Disaster!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "When an insincere, unreformed person harbors hidden enmity inside a group, they spark a chain of troubles that turns even close family and friends against each other.",
+      "master_script": {
+        "hook_0_to_3s": "How can one sneaky whisper turn a joyful dosai breakfast into a batter-splattered circus?",
+        "story": "Four cousins are teaming up to surprise their aunt with crispy Sunday dosais. Sulky cousin Vikram, annoyed he wasn't picked to flip first, pretends to cheer while whispering different 'secret tips' to each cousin: he tells Priya the batter needs two extra cups of water, tells Arjun the griddle needs double oil, and tells Nila the salt jar is actually sugar! Seconds later, watery batter hits hot oil with a dramatic SPLAT, metal bowls clatter like cymbals, and all three cousins start blaming each other under a shower of white polka-dots. Once the giggles settle, they trace every mishap to Vikram's whispers—one bitter insider can tangle up the whole team.",
+        "kural_narration": {
+          "tamil_line1": "மனமாணா உட்பகை தோன்றின் இனமாணா",
+          "tamil_line2": "ஏதம் பலவும் தரும்.",
+          "pronunciation_syllables": "Ma-na-maa-naa Ut-pa-kai Thon-drin I-na-maa-naa | E-dham Pa-la-vum Tha-rum",
+          "iso_15919": "maṉamāṇā uṭpakai tōṉṟiṉ iṉamāṇā / ētam palavum tarum.",
+          "recitation_cadence_note": "Lively, rhythmic cautionary tempo (~90 BPM). Let the echoing rhyme of 'manamaanaa' (unreformed mind) and 'inamaanaa' (fractured kin/circle) ring clearly across the 4+3 seer pause, finishing briskly on 'edham palavum tharum'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns that when hidden enmity grows in someone whose heart isn't honest and kind, it doesn't just cause one small problem—it creates a whole chain of troubles that divides friends, family, and teammates from one another.",
+        "memorable_closing_line": "One insincere voice inside a circle can turn the happiest team upside down."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bouncy, expressive 2.5D comic-slapstick kitchen animation with sunny tiled walls, sizzling cast-iron dosai tawa steam, flying white batter polka-dots, and lively character timing.",
+          "color_palette": [
+            "#FF7F50 (Sunny Kitchen Coral)",
+            "#FFE066 (Golden Dosai Butter)",
+            "#2B2D42 (Cast-Iron Tawa Slate)",
+            "#4EA8DE (Steel Bowl Sky Blue)",
+            "#FFFDF7 (Crisp Batter Cream)"
+          ],
+          "character_design": "Four energetic cousins (ages 8–12) in colorful mismatched aprons: Priya holding a big ladle, Arjun with a wooden spatula, Nila clutching a spice tin, and Vikram leaning casually with a sly sideways grin.",
+          "motion_graphics_and_icons": "Snaky purple whisper-ribbons zigzagging from Vikram to each cousin's ear, comic domino tiles labeled 'Blame · Mess · Fight' toppling in sequence, and a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with bouncy cartoon xylophone and playful bassoon (114 BPM) for the kitchen prep; speeds into comical chase-style percussion during the batter splat domino chaos at 0:11; settles into clear Tamil veena and flute at 0:24; ends with warm acoustic groove at 0:33.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical whisper 'psst-psst!' + pan sizzle"
+            },
+            {
+              "time": "0:07",
+              "cue": "Water glug-glug + oil splash + jar rattle"
+            },
+            {
+              "time": "0:12",
+              "cue": "Big cartoon 'SPLAT-FIZZ!' + tumbling steel bowls clatter"
+            },
+            {
+              "time": "0:18",
+              "cue": "Record-scratch pause + synchronized finger-point 'Boing!'"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:44",
+              "cue": "Crispy dosai flip sizzle + cheerful group laugh"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Playful bold rounded sans-serif with dark slate outline, crisp cream fill, and '#FFE066' / '#FF7F50' comic highlight accents.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze-frame comic snapshot of a bright kitchen: three cousins stand frozen with white dosai-batter polka-dots on their noses while a ladle spins mid-air.",
+            "graphics_and_overlays": "Pop-up comic burst: 'HOW DID THIS HAPPEN?!'",
+            "audio_and_sfx": "Playful pan-clatter + bouncy xylophone sting.",
+            "on_screen_caption_en": "How did one whisper turn breakfast into a batter circus?"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rewind two minutes: sulking cousin Vikram grins falsely and zips from Priya to Arjun to Nila, whispering sneaky 'tips' about extra water, double oil, and swapped salt.",
+            "graphics_and_overlays": "Three zig-zag whisper bubbles: 'More water! · More oil! · That's sugar!'",
+            "audio_and_sfx": "Tip-toe bassoon + three comical 'psst-psst!' whispers.",
+            "on_screen_caption_en": "Sulky Vikram whispered sneaky bad tips to every cousin..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Watery batter hits the super-oily tawa—WHOOSH! A funny polka-dot splash coats the ceiling and bowls clatter down; the cousins point fingers at each other until Nila spots Vikram snickering.",
+            "graphics_and_overlays": "Domino-effect arrows bouncing between cousins, then pointing straight at Vikram.",
+            "audio_and_sfx": "Comic 'SPLAT-FIZZ!' + rattling stainless-steel bowls + sudden silence.",
+            "on_screen_caption_en": "SPLAT! Everyone blamed each other until they traced Vikram's whispers!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The three cousins wipe off batter spots, team up calmly, and watch how one insincere insider sparked five separate messes—swirling into the golden scroll.",
+            "graphics_and_overlays": "Clean graphic: '1 Bitter Insider ➔ Many Team Troubles!'",
+            "audio_and_sfx": "Warm flute glide replacing the comic chaos.",
+            "on_screen_caption_en": "One bitter insider can turn a whole circle against itself."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls against a warm coral kitchen-tile backdrop. Each Tamil seer glows in 4+3 rhythm with a hopping golden ladle-drop marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "மனமாணா உட்பகை தோன்றின் இனமாணா / ஏதம் பலவும் தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A circle of linked paper-doll friends spins harmoniously until one sneaky frown inside the circle tugs a thread, tangling everyone—then untangles once honesty is restored.",
+            "graphics_and_overlays": "Icon bridge: 'Unreformed Inner Enmity ➔ Fractured Circle + Many Troubles'",
+            "audio_and_sfx": "Upbeat acoustic guitar + clean chime.",
+            "on_screen_caption_en": "Hidden enmity from an insincere heart divides friends and sparks troubles."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "A crisp golden dosai flips smoothly onto a plate as the cousins high-five (with a sheepish Vikram handing over napkins), looping neatly back to the sunny kitchen.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #884 · Chapter 89: Enmity Within'",
+            "audio_and_sfx": "Happy sizzle + crisp xylophone finish.",
+            "on_screen_caption_en": "One insincere voice inside a circle can turn a happy team upside down."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 884,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஞாயிற்றுக்கிழமை தோசை சமையலில் நடக்கும் நகைச்சுவை குழப்பத்தின் மூலம், 'மனமாணா உட்பகை' எப்படிச் சுற்றத்தையும் நண்பர்களையும் பிளவுபடுத்திப் பல சிக்கல்களை உண்டாக்கும் என்பதைக் குழந்தைகளுக்குப் புரியவைக்கிறது.",
+          "hook_0_to_3s": "ஒரே ஒரு ரகசியக் குசுகுசுப்பு, சந்தோஷமான தோசை சமையலை எப்படி மாவுத் திருவிழாவாக மாற்றும்?",
+          "story": "நான்கு அத்தை-மாமா பிள்ளைகள் சேர்ந்து மொறுமொறு தோசை சுட்டுக் கொடுக்கத் திட்டமிட்டார்கள். முதல் தோசை ஊற்ற வாய்ப்பு கிடைக்காததால் உள்ளுக்குள் கோபமடைந்த விக்ரம், வெளியில் சிரித்தபடி ஒவ்வொருவரிடமும் தப்பான 'ரகசிய டிப்ஸ்' சொன்னான்! பிரியாவிடம் மாவில் நிறையத் தண்ணீர் ஊற்றச் சொன்னான், அர்ஜுனிடம் கல்லில் இரட்டிப்பு எண்ணெய் விடச் சொன்னான், நிலாவிடம் உப்பு டப்பாவைச் சர்க்கரை என்று மாற்றினான். அடுத்த விநாடியே தண்ணீர் மாவு சூடான எண்ணெயில் பட்டுப் 'படார்!' என்று தெறித்து, பாத்திரங்கள் உருண்டு, எல்லாரும் ஒருவரை ஒருவர் குற்றம் சாட்ட ஆரம்பித்தார்கள்! பிறகுதான் எல்லாச் சிக்கலுக்கும் காரணம் விக்ரமின் உள்ளுறையும் பகை என்று புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "மனமாணா உட்பகை தோன்றின் இனமாணா\nஏதம் பலவும் தரும்.",
+            "native_pronunciation_guide": "மன-மாணா · உட்-பகை · தோன்-றின் · இன-மாணா | ஏ-தம் · பல-வும் · த-ரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வெளியில் நல்லவர் போல் தோன்றி, உள்ளே மனம் திருந்தாத உட்பகை ஒரு குழுவிலோ குடும்பத்திலோ தோன்றினால், அது நம்மைச் சேர்ந்த உறவினர்களையும் நண்பர்களையும் பிளவுபடுத்திப் பல துன்பங்களை உண்டாக்கிவிடும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "குழுவுக்குள் இருக்கும் ஒரே ஒரு நேர்மையற்ற குரல், ஒற்றுமையான கூட்டத்தையும் தலைகீழாக்கிவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரு ரகசியக் குசுகுசுப்பு சமையலை எப்படி குழப்பமாக்கியது?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "விக்ரம் ஒவ்வொருவரிடமும் தப்பான 'ரகசிய டிப்ஸ்' சொன்னான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மாவு தெறித்து எல்லாரும் சண்டை போட்டதும் உண்மை தெரிந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உள்ளே இருக்கும் ஒரு பொறாமைக்காரர் ஒற்றுமையைக் குலைப்பார்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மனமாணா உட்பகை தோன்றின் இனமாணா / ஏதம் பலவும் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மனம் திருந்தாத உட்பகை சுற்றத்தைப் பிரித்துப் பல கேடு தரும்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நேர்மையற்ற ஒரு குரல் முழு குழுவின் ஒற்றுமையையும் கெடுக்கும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 884,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's teaching on how an unreformed mind's hidden enmity fractures one's own circle (இனமாணா ஏதம்) into a funny, kid-friendly Sunday dosai kitchen domino-mishap for ages 5–12.",
+          "hook_0_to_3s": "How can one sneaky whisper turn a joyful dosai breakfast into a batter-splattered circus?",
+          "story": "Four cousins are teaming up to surprise their aunt with crispy Sunday dosais. Sulky cousin Vikram, annoyed he wasn't picked to flip first, pretends to cheer while whispering different 'secret tips' to each cousin: he tells Priya the batter needs two extra cups of water, tells Arjun the griddle needs double oil, and tells Nila the salt jar is actually sugar! Seconds later, watery batter hits hot oil with a dramatic SPLAT, metal bowls clatter like cymbals, and all three cousins start blaming each other under a shower of white polka-dots. Once the giggles settle, they trace every mishap to Vikram's whispers—one bitter insider can tangle up the whole team.",
+          "kural_recitation": {
+            "tamil_text": "மனமாணா உட்பகை தோன்றின் இனமாணா\nஏதம் பலவும் தரும்.",
+            "native_pronunciation_guide": "MA-na-maa-naa UT-pa-kai THON-drin I-na-maa-naa / E-dham PA-la-vum THA-rum"
+          },
+          "meaning": "Thiruvalluvar warns that when hidden enmity grows in someone whose heart isn't honest and kind, it doesn't just cause one small problem—it creates a whole chain of troubles that divides friends, family, and teammates from one another.",
+          "closing_line": "One insincere voice inside a circle can turn the happiest team upside down.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How did one whisper turn breakfast into a batter circus?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Sulky Vikram whispered sneaky bad tips to every cousin..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "SPLAT! Everyone blamed each other until they traced Vikram's whispers!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "One bitter insider can turn a whole circle against itself."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மனமாணா உட்பகை தோன்றின் இனமாணா / ஏதம் பலவும் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Hidden enmity from an insincere heart divides friends and sparks troubles."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "One insincere voice inside a circle can turn a happy team upside down."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 885,
+      "chapter_number": 89,
+      "chapter_name_tamil": "உட்பகை",
+      "chapter_name_english": "Enmity within",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Missing Wedge Inside the Harbor Gate",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When hidden enmity arises right among one's own closest circle or household, it brings severe, ruinous dangers that threaten the very heart of what keeps you safe.",
+      "master_script": {
+        "hook_0_to_3s": "No monsoon storm ever cracked the great harbor gate, yet one missing wooden wedge nearly flooded the whole granary.",
+        "story": "Long ago in a coastal Tamil town, sturdy teak floodgates protected the village rice granary from high tides. Every dusk, the elders inspected the outer stone wall and found not a single crack. Yet one misty night, seawater began rushing across the granary floor! Young apprentice lantern-keeper Velan lowered his brass lamp and spotted wet footprints leading not from the sea, but from the inner courtyard—straight to a jealous cousin-keeper who had quietly pulled out the locking wedge from inside. Velan jammed a spare timber bar into the slot just in time. When betrayal hides inside your own house, danger strikes straight at the heart.",
+        "kural_narration": {
+          "tamil_line1": "உறல்முறையான் உட்பகை தோன்றின் இறல்முறையான்",
+          "tamil_line2": "ஏதம் பலவும் தரும்.",
+          "pronunciation_syllables": "U-ral-mu-rai-yaan Ut-pa-kai Thon-drin I-ral-mu-rai-yaan | E-dham Pa-la-vum Tha-rum",
+          "iso_15919": "uṟalmuṟaiyāṉ uṭpakai tōṉṟiṉ iṟalmuṟaiyāṉ / ētam palavum tarum.",
+          "recitation_cadence_note": "Resonant, classic folktale tempo (~86 BPM). Emphasize the poetic chime between 'uralmuraiyaan' (through close kinship) and 'iralmuraiyaan' (bringing ruinous danger), pausing briefly before delivering 'edham palavum tharum' with quiet gravity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that when secret hostility grows right inside your own close circle or family, it doesn't stay small—it opens the door to serious, destructive troubles that can topple everything you worked hard to protect.",
+        "memorable_closing_line": "Strong outer walls mean nothing if someone inside is quietly pulling out the lock."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric 2.5D classical Tamil folktale animation with lantern-lit carved teak gates, misty monsoon harbor skies, shimmering wet flagstones, and warm brass highlights.",
+          "color_palette": [
+            "#1B263B (Misty Harbor Indigo)",
+            "#E09F3E (Brass Lantern Gold)",
+            "#5C3A21 (Carved Teak Gate Brown)",
+            "#48CAE4 (Moonlit Tide Cyan)",
+            "#F8EDEB (Granary Rice-Sack Cream)"
+          ],
+          "character_design": "Velan (age 12): alert young lantern-keeper wearing a simple cotton veshti and indigo shoulder-cloth, carrying a glowing brass oil lamp. Classical Chola-era coastal harbor granary with massive wooden floodgates and stacked rice sacks.",
+          "motion_graphics_and_icons": "Glowing golden lantern-beam tracing wet footprints on stone tiles, a diagram overlay of a fortified wall with an unlocked inner latch, and a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with atmospheric distant ocean waves and low plucked tanpura/veena (88 BPM); builds mystery with soft rhythmic tabla/mridangam footsteps at 0:11; swells into dignified classical Tamil veena and flute at 0:24; settles into calm, watchful dawn strings at 0:33.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Distant monsoon thunder rumble + heavy wooden gate creak"
+            },
+            {
+              "time": "0:08",
+              "cue": "Water rushing under timber door + echoing footsteps"
+            },
+            {
+              "time": "0:13",
+              "cue": "Brass lantern clink + mystery discovery shimmer"
+            },
+            {
+              "time": "0:19",
+              "cue": "Solid wooden beam 'THUNK!' slamming into lock slot"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle harbor dawn bell + calm ocean tide"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic clean rounded sans-serif with deep indigo outline, warm cream-white fill, and '#E09F3E' / '#48CAE4' lantern-gold accents.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A towering carved-teak harbor gate stands solid against crashing misty waves—then the camera pushes through a keyhole to show an empty wooden lock-slot inside.",
+            "graphics_and_overlays": "Glowing spotlight circle around the missing wedge: 'UNLOCKED FROM INSIDE!'",
+            "audio_and_sfx": "Ocean swell + dramatic hollow wood-latch echo.",
+            "on_screen_caption_en": "No storm cracked the gate, yet one missing wedge nearly flooded it!"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Village elders inspect the strong outer stone wall at dusk and nod safely. Hours later, foamy seawater suddenly seeps under the gate toward the stacked rice sacks.",
+            "graphics_and_overlays": "Map-style arrows: 'Outer Wall = Strong ✓ · Floodwater = Entering Inside!'",
+            "audio_and_sfx": "Quiet evening waves shifting to urgent rushing water.",
+            "on_screen_caption_en": "The outer walls were solid, yet water rushed into the granary!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Young apprentice Velan lowers his glowing brass lantern, tracing glistening wet footprints back from the lock—not to the sea, but toward a shadowy cousin-keeper in the inner courtyard.",
+            "graphics_and_overlays": "Golden dotted trail highlighting the footprints leading inside.",
+            "audio_and_sfx": "Lantern creak + tense mridangam pulse + mystery chime.",
+            "on_screen_caption_en": "Velan traced wet footprints straight to an insider in the courtyard!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Velan slides a fresh teak bar firmly into the lock, halting the tide as his lantern glow blooms upward into the unfurling golden palm-leaf scroll.",
+            "graphics_and_overlays": "Clean badge: 'Betrayal Inside = Danger at the Heart!'",
+            "audio_and_sfx": "Heavy reassuring 'THUNK!' + warm flute cadence.",
+            "on_screen_caption_en": "When betrayal hides inside your own house, danger hits the heart."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls beneath a misty moonlit harbor arch. Each Tamil seer glows in 4+3 rhythm with a warm lantern-spark karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + lantern-spark highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "உறல்முறையான் உட்பகை தோன்றின் இறல்முறையான் / ஏதம் பலவும் தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A stylized animated fort with glowing golden walls cracks only when a tiny red shadow loosens its inner keystone, then shines strong once trust and vigilance guard the inside too.",
+            "graphics_and_overlays": "Icon flow: 'Hidden Enmity Among Close Kin ➔ Deep, Ruinous Danger'",
+            "audio_and_sfx": "Steady strings + resonant temple-bell chime.",
+            "on_screen_caption_en": "Secret enmity inside your closest circle brings deep, serious danger."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Dawn breaks softly over the safe harbor granary as Velan checks the locked inner bolt one last time, looping smoothly back toward the great teak gate.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #885 · Chapter 89: Enmity Within'",
+            "audio_and_sfx": "Calm harbor bell + gentle wave resolve.",
+            "on_screen_caption_en": "Strong outer walls mean nothing if someone inside pulls out the lock."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 885,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "கடலோரத் தமிழக நெற்களஞ்சியக் கதவின் மர்மக் கதையின் மூலம், 'உறல்முறையான் உட்பகை' (நெருங்கிய உறவினரிடையே தோன்றும் உட்பகை) எவ்வளவு பெரிய அழிவுத் துன்பங்களைத் தரும் என்பதைக் குழந்தைகளுக்குப் பொருத்தமாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "பெரும் புயலாலும் உடையாத துறைமுகக் கதவு, உள்ளிருந்து எடுத்த ஒரே ஒரு மர ஆப்பால் மூழ்கப் போனது!",
+          "story": "முன்னொரு காலத்தில் கடலோரத் தமிழக ஊரின் நெற்களஞ்சியத்தை உறுதியான தேக்கு மரக் கதவுகள் கடல் அலையிலிருந்து காத்தன. தினமும் மாலை பெரியவர்கள் வெளிச்சுவரைச் சோதித்து ஒரு விரிசலும் இல்லை என்று நிம்மதியடைந்தார்கள். ஆனால் ஒரு பனி இரவில், கடல் நீர் திடீரெனக் களஞ்சியத்திற்குள் புகுந்தது! இளம் விளக்குக் காவலன் வேலன் தன் பித்தளை விளக்கைத் தாழ்த்திப் பார்த்தபோது, ஈரக் கால்தடங்கள் கடலிலிருந்து அல்ல—உள் முற்றத்திலிருந்தே வந்திருந்தன! பொறாமை கொண்ட உறவினர் ஒருவரே உள்ளிருந்து தாழ்ப்பாள் ஆப்பை உருவியிருந்தார். வேலன் உடனே மாற்று மரக்கட்டையைச் செருகி நெல்லைக் காப்பாற்றினான். வீட்டுக்குள்ளேயே பகை இருந்தால், ஆபத்து நேராக மையத்தையே தாக்கும்.",
+          "kural_recitation": {
+            "tamil_text": "உறல்முறையான் உட்பகை தோன்றின் இறல்முறையான்\nஏதம் பலவும் தரும்.",
+            "native_pronunciation_guide": "உறல்-முறை-யான் · உட்-பகை · தோன்-றின் · இறல்-முறை-யான் | ஏ-தம் · பல-வும் · த-ரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நெருங்கிய உறவுமுறையுடன் இருப்பவர்களிடமே உட்பகை தோன்றிவிட்டால், அது சாதாரண சிக்கலாக நில்லாமல் உயிருக்கும் பாதுகாப்பிற்கும் பேராபத்து விளைவிக்கும் பல பெரிய துன்பங்களை உண்டாக்கும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "உள்ளிருப்பவரே தாழ்ப்பாளைத் திறந்தால், எவ்வளவு வலுவான வெளிச்சுவரும் நம்மைக் காக்காது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "புயலால் உடையாத கதவு, ஒரு மர ஆப்பால் ஆபத்தில் சிக்கியது!"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வெளிச்சுவர் உறுதியாக இருந்தும் கடல் நீர் உள்ளே புகுந்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஈரக் கால்தடங்கள் உள் முற்றத்து உறவினரிடமே சென்றன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வீட்டுக்குள்ளேயே பகை இருந்தால் ஆபத்து மையத்தையே தாக்கும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உறல்முறையான் உட்பகை தோன்றின் இறல்முறையான் / ஏதம் பலவும் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நெருங்கிய உறவில் தோன்றும் உட்பகை பேராபத்துகளைத் தரும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உள்ளிருப்பவரே தாழ்ப்பாளை எடுத்தால் வெளிச்சுவரால் பயனில்லை."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 885,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's solemn warning about fatal danger from close-kin betrayal (உறல்முறையான் உட்பகை -> இறல்முறையான் ஏதம்) into a gripping, age-appropriate coastal Tamil granary-gate mystery for ages 5–12.",
+          "hook_0_to_3s": "No monsoon storm ever cracked the great harbor gate, yet one missing wooden wedge nearly flooded the whole granary.",
+          "story": "Long ago in a coastal Tamil town, sturdy teak floodgates protected the village rice granary from high tides. Every dusk, the elders inspected the outer stone wall and found not a single crack. Yet one misty night, seawater began rushing across the granary floor! Young apprentice lantern-keeper Velan lowered his brass lamp and spotted wet footprints leading not from the sea, but from the inner courtyard—straight to a jealous cousin-keeper who had quietly pulled out the locking wedge from inside. Velan jammed a spare timber bar into the slot just in time. When betrayal hides inside your own house, danger strikes straight at the heart.",
+          "kural_recitation": {
+            "tamil_text": "உறல்முறையான் உட்பகை தோன்றின் இறல்முறையான்\nஏதம் பலவும் தரும்.",
+            "native_pronunciation_guide": "OO-ral-mu-rai-yaan UT-pa-kai THON-drin I-ral-mu-rai-yaan / E-dham PA-la-vum THA-rum"
+          },
+          "meaning": "Thiruvalluvar teaches that when secret hostility grows right inside your own close circle or family, it doesn't stay small—it opens the door to serious, destructive troubles that can topple everything you worked hard to protect.",
+          "closing_line": "Strong outer walls mean nothing if someone inside is quietly pulling out the lock.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "No storm cracked the gate, yet one missing wedge nearly flooded it!"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The outer walls were solid, yet water rushed into the granary!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Velan traced wet footprints straight to an insider in the courtyard!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "When betrayal hides inside your own house, danger hits the heart."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உறல்முறையான் உட்பகை தோன்றின் இறல்முறையான் / ஏதம் பலவும் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Secret enmity inside your closest circle brings deep, serious danger."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Strong outer walls mean nothing if someone inside pulls out the lock."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 886,
+      "chapter_number": 89,
+      "chapter_name_tamil": "உட்பகை",
+      "chapter_name_english": "Enmity within",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The River Otters' Mighty Dam That Cracked from Inside",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When discord and secret treachery take root among one's own trusted circle, even the strongest protection cannot prevent ruin.",
+      "master_script": {
+        "hook_0_to_3s": "No monsoon flood could ever crack the river otters' mighty dam—only a secret grudge inside it could.",
+        "story": "Along the Cauvery bend, a clever colony of river otters wove logs, reeds, and smooth river stones into the sturdiest dam for miles. Outside storms bounced right off it! Yet inside the cozy burrow, two tunnel-guard otters began nursing a quiet rivalry over who led the morning patrol. Each night, one otter secretly tugged loose a branch the other had wedged tight, just to make him look careless. When the next steady rain arrived, water slipped straight through the loosened core, and the whole dam tumbled into foam. The colony shook off the spray and learned a hard truth: outer walls fail the moment teammates inside start working against each other.",
+        "kural_narration": {
+          "tamil_line1": "ஒன்றாமை ஒன்றியார் கட்படின் எஞ்ஞான்றும்",
+          "tamil_line2": "பொன்றாமை ஒன்றல் அரிது.",
+          "pronunciation_syllables": "On-draa-mai On-dri-yaar Kat-pa-tin Eng-ngnaan-drum | Pon-draa-mai On-dral A-ri-dhu",
+          "iso_15919": "oṉṟāmai oṉṟiyār kaṭpaṭiṉ eññāṉṟum / poṉṟāmai oṉṟal aritu.",
+          "recitation_cadence_note": "Steady, resonant fable tempo (~88 BPM). Let the echoing alliteration of 'ஒன்றாமை · ஒன்றியார்' ('Ondraamai · Ondriyaar') ring clearly with crisp contrast, pause gently after 'எஞ்ஞான்றும்', and deliver 'பொன்றாமை ஒன்றல் அரிது' with calm, unmistakable gravity."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar warns that if secret hatred or rivalry springs up among the very people who are supposed to stand together as one team, it becomes almost impossible to stay safe from downfall—no matter how strong you look on the outside.",
+        "memorable_closing_line": "Outer walls stand tall only when the hearts inside stand together."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D woodland-river animation with richly textured river stones, dappled emerald foliage, expressive wildlife characters, and dynamic water foam.",
+          "color_palette": [
+            "#1B4965 (Deep Cauvery Slate Blue)",
+            "#5FA8D3 (River Ripple Sky)",
+            "#8D5B4C (Woven Driftwood Umber)",
+            "#E9C46A (Sunlit Reed Gold)",
+            "#2A9D8F (Mossy Bank Teal)"
+          ],
+          "character_design": "A lively colony of sleek brown-furred smooth-coated river otters with cream bellies, expressive whiskers, and leaf-woven patrol badges; two rival guard otters wear distinct river-pebble charms.",
+          "motion_graphics_and_icons": "Cross-section glowing blueprint of the sturdy dam turning from solid teal to pulsing amber as inner branches are tugged loose, transitioning into a sunlit golden Olai Chuvadi floating above calm water."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a brisk, rhythmic woodland percussion and acoustic flute groove (102 BPM); shifts into sneaky plucked bass and muted marimba at 0:11; swells with rushing water strings at 0:18; settles into serene Tamil veena and bamboo flute at 0:24; closes with warm, grounded folk strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Deep river rush + solid wooden log thud"
+            },
+            {
+              "time": "0:06",
+              "cue": "Playful otter chirps + splashing pebbles"
+            },
+            {
+              "time": "0:12",
+              "cue": "Sneaky twig creak + stealthy tug under water"
+            },
+            {
+              "time": "0:18",
+              "cue": "Trickling leak turning into dramatic bubbling splash and timber tumble"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle river chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Hopeful flute trill + otters locking paws together"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep river-slate outline, crisp white fill, and '#E9C46A' reed-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A towering wave of monsoon water crashes against a masterfully woven otter dam and bounces back cleanly—then the camera zooms straight into a dark inner tunnel where a single twig snaps.",
+            "graphics_and_overlays": "Bold wood-carved stamp: 'UNBREAKABLE OUTSIDE... CRACKED INSIDE!'",
+            "audio_and_sfx": "Mighty river wave crash + sudden crisp twig snap.",
+            "on_screen_caption_en": "No flood could crack the otters' dam—only a secret grudge inside! 🦦🌊"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "The river otter colony proudly packs smooth stones and driftwood into their fortress dam, while two tunnel-guard otters glare sideways at each other over who leads the morning watch.",
+            "graphics_and_overlays": "Split-screen rivalry icon showing crossed sticks between the two guards.",
+            "audio_and_sfx": "Upbeat woodland percussion + irritable otter huffs.",
+            "on_screen_caption_en": "Two guard otters started a quiet rivalry inside their own burrow."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Under moonlight, each rival otter sneaks into the inner core and tugs loose a support branch placed by the other; thin silver streams of water begin threading through the center.",
+            "graphics_and_overlays": "Glowing X-ray view of the dam's center weakening with pulsing amber cracks.",
+            "audio_and_sfx": "Sneaky pizzicato bass + creaking wood + rising water trickle.",
+            "on_screen_caption_en": "Each night, they secretly loosened the other's branches out of spite!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A mild rain pushes through the weakened center and topples the dam into harmless splashes; soaked on the riverbank, the two otters look at the floating logs with quiet regret.",
+            "graphics_and_overlays": "Water droplets swirl upward to form a shimmering golden palm-leaf scroll.",
+            "audio_and_sfx": "Timber splash + soft, reflective bamboo flute.",
+            "on_screen_caption_en": "When teammates undo each other, even the strongest walls fall!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls over the calm Cauvery stream. Each Tamil seer lights up in 4+3 cadence as a golden water-bead glides across the text.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden karaoke highlight + readable phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft river breeze accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஒன்றாமை ஒன்றியார் கட்படின் எஞ்ஞான்றும் / பொன்றாமை ஒன்றல் அரிது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "An illustrated diagram shows a sturdy castle and a sports huddle: when everyone inside works as one, storms stay out; when inner rivalry creeps in, cracks open from the core.",
+            "graphics_and_overlays": "Clean icon flow: 'Discord Inside Circle ➔ Lost Protection ➔ Hard to Escape Ruin'",
+            "audio_and_sfx": "Warm storytelling strings + clear wooden chime.",
+            "on_screen_caption_en": "When hidden rivalry grows inside your own circle, staying safe is hard!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "At sunrise, the two guard otters bump noses, carry one heavy driftwood log together, and lock it firmly into a brand-new dam as the river sparkles.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #886 · Chapter 89: Enmity Within'",
+            "audio_and_sfx": "Uplifting acoustic-flute resolution + cheerful water shimmer.",
+            "on_screen_caption_en": "Outer walls stand tall only when hearts inside stand together. 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 886,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the fable along the Cauvery riverbank with நீர்நாய்கள் (river otters), using natural spoken Tamil to make 'ஒன்றாமை ஒன்றியார் கட்படின்' (discord arising within one's united circle) vivid and memorable for kids.",
+          "hook_0_to_3s": "எந்தப் பெருவெள்ளத்தாலும் உடைக்க முடியாத அந்த அணை, உள்ளே இருந்த ஒரு ரகசியப் போட்டியால் உடைந்து போனது!",
+          "story": "காவிரிக் கரையில் வாழ்ந்த நீர்நாய்கள் எல்லாம் சேர்ந்து மரக்கிளைகளையும் கூழாங்கற்களையும் வைத்து மிக வலிமையான அணையைக் கட்டின. வெளியே எவ்வளவு பெரிய வெள்ளம் வந்தாலும் அது அசையவே இல்லை! ஆனால், காவலுக்கு இருந்த இரண்டு நீர்நாய்களுக்குள் யார் தலைவன் என்ற ரகசியப் போட்டி வளர்ந்தது. ஒவ்வொரு இரவும் ஒருவர் பொருத்திய கிளையை மற்றவர் யாருக்கும் தெரியாமல் தளர்த்திவிட்டனர். அடுத்த மழை வந்ததும், தளர்ந்த நடுப்பகுதி வழியே தண்ணீர் புகுந்து முழு அணையும் சரிந்து போனது! கரையில் நின்று ஈரத்தை உதறிய நீர்நாய்கள் உணர்ந்தன: உள்ளே ஒற்றுமை இல்லாவிட்டால் வெளிப்பாதுகாப்பு நிலைக்காது.",
+          "kural_recitation": {
+            "tamil_text": "ஒன்றாமை ஒன்றியார் கட்படின் எஞ்ஞான்றும்\nபொன்றாமை ஒன்றல் அரிது.",
+            "native_pronunciation_guide": "ஒன்-றா-மை · ஒன்-றி-யார் · கட்-ப-டி · னெஞ்-ஞான்-றும் | பொன்-றா-மை · ஒன்-ற · ல-ரி-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நம்முடன் ஒன்றி இருப்பவர்களிடத்திலேயே பகைமையும் போட்டி மனப்பான்மையும் தோன்றிவிட்டால், எவ்வளவு வலிமையாக இருந்தாலும் அழிவிலிருந்து தப்பிப்பது எப்போதும் அரிதாகும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "உள்ளே இருக்கும் மனங்கள் ஒன்றாய் நின்றால்தான், வெளிச்சுவர்கள் உறுதியாக நிற்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "வெள்ளத்தால் உடையாத அணை, உள்ளே இருந்த போட்டியால் உடைந்தது! 🦦🌊"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "காவல் இருந்த இரு நீர்நாய்களுக்குள் ரகசியப் போட்டி வளர்ந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "இரவில் ஒருவர் வைத்த கிளையை மற்றவர் யாருக்கும் தெரியாமல் தளர்த்தினர்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உள்ளே ஒற்றுமை சிதைந்தால், வலிமையான அணையும் சரிந்துவிடும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒன்றாமை ஒன்றியார் கட்படின் எஞ்ஞான்றும் / பொன்றாமை ஒன்றல் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஒன்றி இருந்தவரிடையே உட்பகை வந்தால் அழிவைத் தடுப்பது அரிது!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உள்ளே மனங்கள் ஒன்றாய் நின்றாலே வெளிச்சுவர்கள் நிலைக்கும். 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 886,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's royal statecraft warning about treachery inside a ruler's own circle into a vivid river-otter dam fable that children ages 5–12 grasp immediately.",
+          "hook_0_to_3s": "No monsoon flood could ever crack the river otters' mighty dam—only a secret grudge inside it could.",
+          "story": "Along the river bend, a clever colony of otters wove logs, reeds, and smooth stones into the sturdiest dam for miles. Outside storms bounced right off it! Yet inside the burrow, two guard otters began nursing a quiet rivalry over who led the morning watch. Each night, one otter secretly tugged loose a branch the other had wedged tight, just to make him look careless. When the next steady rain arrived, water slipped straight through the loosened core, and the whole dam tumbled into foam. Shaking off the spray on the bank, the colony learned a hard truth: outer walls fail the moment teammates inside start working against each other.",
+          "kural_recitation": {
+            "tamil_text": "ஒன்றாமை ஒன்றியார் கட்படின் எஞ்ஞான்றும்\nபொன்றாமை ஒன்றல் அரிது.",
+            "native_pronunciation_guide": "ON-draa-mai ON-dri-yaar KAT-pa-tin ENG-ngnaan-drum / PON-draa-mai ON-dral A-ri-dhu"
+          },
+          "meaning": "Poet Thiruvalluvar warns that if secret rivalry or disloyalty springs up among the very people who are meant to stand together as one circle, it becomes almost impossible to avoid downfall—no matter how strong you look from the outside.",
+          "closing_line": "Outer walls stand tall only when the hearts inside stand together.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "No flood could crack the otters' dam—only a secret grudge inside! 🦦🌊"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Two guard otters started a quiet rivalry inside their own burrow."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Each night, they secretly loosened the other's branches out of spite!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "When teammates undo each other, even the strongest walls fall!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒன்றாமை ஒன்றியார் கட்படின் எஞ்ஞான்றும் / பொன்றாமை ஒன்றல் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "When hidden rivalry grows inside your own circle, staying safe is hard!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Outer walls stand tall only when hearts inside stand together. 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 887,
+      "chapter_number": 89,
+      "chapter_name_tamil": "உட்பகை",
+      "chapter_name_english": "Enmity within",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Snug Tin Lid and the Pretend Team",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "A group or family harboring hidden enmity may look joined on the surface like a casket fitted with its lid, yet it will never truly become one in heart.",
+      "master_script": {
+        "hook_0_to_3s": "\"Smile for the team photo!\" clicked the camera—while two teammates secretly stepped on each other's shoes.",
+        "story": "Classmates Arjun and Nila were paired to build a cardboard puppet theater for Friday's school fair. Whenever anyone walked past their desk, they stood shoulder-to-shoulder wearing polite grins. The moment nobody looked, Arjun hid the glitter tape and Nila painted over his castle turrets without asking. \"We look like a great team, right?\" muttered Arjun, tapping a round brass craft tin on the table. Nila lifted the snug lid right off with one finger. \"Sure—just like this box and its lid! Fitted together on the outside, completely separate inside.\" Both of them paused, let out a sheepish laugh, and finally sat down to trade honest ideas.",
+        "kural_narration": {
+          "tamil_line1": "செப்பின் புணர்ச்சிபோல் கூடினும் கூடாதே",
+          "tamil_line2": "உட்பகை உற்ற குடி.",
+          "pronunciation_syllables": "Sep-pin Pu-narch-chi-pol Koo-ti-num Koo-taa-dhe | Ut-pa-kai Ut-ra Ku-ti",
+          "iso_15919": "ceppiṉ puṇarccipōl kūṭiṉum kūṭātē / uṭpakai uṟṟa kuṭi.",
+          "recitation_cadence_note": "Crisp, observant cadence (~90 BPM). Give bright clarity to the vivid simile 'செப்பின் புணர்ச்சிபோல்' ('Seppin punarchchipol'), highlight the sharp contrast between 'கூடினும்' and 'கூடாதே', and land firmly on 'உட்பகை உற்ற குடி'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar compares a household or team with hidden grudges to a brass casket and its tight-fitting lid: from the outside they look neatly joined as one piece, yet inside they never truly connect or belong together.",
+        "memorable_closing_line": "A snapped-on lid can fool the eye, yet only warm trust seals a real team."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright, expressive 2.5D classroom-craft animation with tactile cardboard textures, warm brass highlights, watercolor paint splatters, and playful comic framing.",
+          "color_palette": [
+            "#D4A373 (Cardboard Craft Ochre)",
+            "#E76F51 (Puppet Curtain Coral)",
+            "#264653 (Chalkboard Indigo)",
+            "#F4A261 (Burnished Brass Gold)",
+            "#F1FAEE (Art Paper Cream)"
+          ],
+          "character_design": "Arjun (age 10) in a teal rolled-sleeve shirt with paint smudges on his cheek, and Nila (age 10) with twin braids and a bright coral apron, working across a cluttered craft desk with a shiny round brass button-tin between them.",
+          "motion_graphics_and_icons": "Animated camera flash freeze-frame contrasting fake smiles with sneaky shoe-stepping below, plus a sparkling cross-section of a round brass casket whose lid lifts cleanly away to reveal the hollow gap."
+        },
+        "audio_direction": {
+          "bgm": "Starts with jaunty marimba and snappy finger-snaps (108 BPM) for cheeky peer banter; shifts to playful muted trombone slides at 0:11; softens into thoughtful acoustic guitar at 0:18; flows into classical Tamil veena and flute at 0:24; ends with warm, upbeat hand-clap percussion at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Camera shutter click + cheeky shoe-squeak"
+            },
+            {
+              "time": "0:06",
+              "cue": "Tape roll zipping out of sight + wet paintbrush swipe"
+            },
+            {
+              "time": "0:13",
+              "cue": "Metallic 'tink-pop!' as the brass tin lid lifts cleanly off"
+            },
+            {
+              "time": "0:19",
+              "cue": "Light sheepish chuckle + paper sketchbook sliding across desk"
+            },
+            {
+              "time": "0:24",
+              "cue": "Brass bell resonance + golden Olai Chuvadi scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crisp high-five + cheerful puppet curtain bell"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded classroom-poster font with chalkboard-indigo outline, crisp white fill, and '#F4A261' brass-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A camera flash freezes Arjun and Nila grinning widely side-by-side behind their puppet theater—then the frame pans down to show them covertly nudging each other's sneakers under the desk.",
+            "graphics_and_overlays": "Polaroid frame stamp: 'BEST TEAM?!' with a comical arrow pointing down to their shoes.",
+            "audio_and_sfx": "Camera click + cheeky sneaker squeak.",
+            "on_screen_caption_en": "\"Smile for the team photo!\"—while stepping on each other's shoes! 📸👟"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "As soon as the hallway clears, Arjun slips the glitter tape behind his elbow while Nila briskly paints bright coral stripes right over Arjun's sketched cardboard castle towers.",
+            "graphics_and_overlays": "Speech-cloud icons showing mismatched blueprints colliding above the desk.",
+            "audio_and_sfx": "Playful marimba + tape zip + brisk brush swoosh.",
+            "on_screen_caption_en": "Up front they smiled—behind backs, they undid each other's work."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Arjun taps a round brass craft tin on the table; Nila smoothly lifts its snug lid with one finger, holding the two separate pieces up between them with a knowing eyebrow raise.",
+            "graphics_and_overlays": "Glowing highlight line showing the thin seam between the brass casket and its lifted lid.",
+            "audio_and_sfx": "Crisp metallic 'tink-pop!' + light acoustic guitar chord.",
+            "on_screen_caption_en": "\"Just like this tin and its lid—joined outside, separate inside!\""
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Both kids share a quiet laugh, set the tin aside, and push their two sketches together into one combined castle-and-curtain design as golden dust rises into the scroll.",
+            "graphics_and_overlays": "Brass shimmer swirling upward into a sunlit palm-leaf scroll.",
+            "audio_and_sfx": "Warm chuckle + gentle bamboo flute.",
+            "on_screen_caption_en": "Pretending to get along never makes a real team!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unrolls beside an etched illustration of a traditional Tamil brass box (Cheppu) and its lid. Each Tamil seer glows in 4+3 cadence.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + brass-gold karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and gentle tanpura drone accompanying clear Kural recitation.",
+            "on_screen_caption_en": "செப்பின் புணர்ச்சிபோல் கூடினும் கூடாதே / உட்பகை உற்ற குடி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Visual split comparison: a tightly shut brass box pops apart at the slightest bump, whereas a group of friends sharing tools and listening genuinely locks together with warm golden light.",
+            "graphics_and_overlays": "Clean icon flow: 'Snug Lid Outside ➔ Hidden Grudge Inside ➔ Never Truly United'",
+            "audio_and_sfx": "Warm strings + soft bell chime.",
+            "on_screen_caption_en": "Hidden grudges make a group look joined outside, yet never truly one!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "At the school fair, Arjun works the cardboard dragon puppet while Nila pulls the coral curtains, both laughing freely as the real team photo snaps with genuine grins.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #887 · Chapter 89: Enmity Within'",
+            "audio_and_sfx": "Upbeat hand-claps + cheerful fairground chime.",
+            "on_screen_caption_en": "A snapped-on lid fools the eye—only warm trust seals a real team. 🎭"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 887,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the familiar Tamil household செப்பு (brass casket/box and its fitted lid) right on a school craft desk so young viewers immediately connect peer banter to 'செப்பின் புணர்ச்சிபோல் கூடினும் கூடாதே'.",
+          "hook_0_to_3s": "\"அணிப் புகைப்படத்துக்குச் சிரிங்க!\" என்றது கேமரா—ஆனால் இரு நண்பர்கள் கீழே ஒருவரையொருவர் கால் மிதித்துக் கொண்டிருந்தார்கள்!",
+          "story": "பள்ளி விழாவுக்காக அட்டைப் பொம்மலாட்ட மேடை செய்ய அர்ஜுனும் நிலாவும் ஒரே அணியில் சேர்ந்தார்கள். மற்றவர்கள் பார்க்கும்போது இருவரும் தோளோடு தோள் நின்று சிரித்தார்கள். யாரும் பார்க்காதபோது அர்ஜுன் ஒட்டும் நாடாவை ஒளித்து வைத்தான்; நிலா கேட்காமலே அவன் வரைந்த கோபுரத்தின் மேல் வண்ணம் பூசினாள். \"பார்க்க நாம சூப்பர் அணி மாதிரி இருக்கோம்ல?\" என்று அர்ஜுன் மேசையிலிருந்த பித்தளைச் செப்பைத் தட்டினான். நிலா அதன் மூடியை ஒரு விரலால் எடுத்தாள். \"ஆமாம்—இந்தச் செப்பும் மூடியும் போல! வெளியே ஒன்றாகத் தெரிந்தாலும் உள்ளே தனித்தனியாகத்தான் இருக்கோம்.\" இருவரும் ஒருவரை ஒருவர் பார்த்துச் சிரித்துவிட்டு, மனம் விட்டுப் பேசி ஒன்றாக வேலை செய்யத் தொடங்கினார்கள்.",
+          "kural_recitation": {
+            "tamil_text": "செப்பின் புணர்ச்சிபோல் கூடினும் கூடாதே\nஉட்பகை உற்ற குடி.",
+            "native_pronunciation_guide": "செப்-பின் · பு-ணர்ச்-சி-போல் · கூ-டி-னும் · கூ-டா-தே | உட்-ப-கை · உற்-ற · கு-டி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பித்தளைச் செப்பும் அதன் மூடியும் வெளியே பொருந்தி இருப்பதுபோலத் தோன்றினாலும் உண்மையில் ஒன்றல்ல; அதுபோல உட்பகை கொண்ட குடும்பமோ அணியோ வெளியே சேர்ந்திருப்பதுபோல் காட்டினாலும் உள்ளத்தால் ஒருபோதும் ஒன்றுபடாது என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "வெளிமூடி கண்ணை ஏமாற்றலாம், ஆனால் உண்மையான நம்பிக்கையே ஒரு அணியை இணைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"சிரிங்க!\" என்றது கேமரா—கீழே இருவரும் கால் மிதித்தார்கள்! 📸👟"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வெளியே சிரிப்பு—உள்ளே ஒருவரின் வேலையை மற்றவர் கெடுத்தார்கள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"செப்பும் மூடியும் போல வெளியே சேர்ந்தாலும் உள்ளே தனித்தனி!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நடிப்பதால் மட்டும் உண்மையான ஒற்றுமை பிறக்காது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செப்பின் புணர்ச்சிபோல் கூடினும் கூடாதே / உட்பகை உற்ற குடி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உட்பகை கொண்டவர்கள் வெளியே சேர்ந்திருந்தாலும் மனதால் கூடமாட்டார்கள்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "வெளிமூடி கண்ணை ஏமாற்றும்—நம்பிக்கையே அணியை இணைக்கும். 🎭"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 887,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's classic 'Cheppu' (brass casket and snug lid) simile to life through two classmates working out a fake-polite school-project feud on their own.",
+          "hook_0_to_3s": "\"Smile for the team photo!\" clicked the camera—while two teammates secretly stepped on each other's shoes.",
+          "story": "Classmates Arjun and Nila were paired to build a cardboard puppet theater for Friday's school fair. Whenever anyone walked past their desk, they stood shoulder-to-shoulder wearing polite grins. The moment nobody looked, Arjun hid the glitter tape and Nila painted right over his castle towers without asking. \"We look like a great team, right?\" muttered Arjun, tapping a round brass craft tin on the table. Nila lifted its snug lid off with one finger. \"Sure—just like this tin and its lid! Fitted together on the outside, completely separate inside.\" Both of them paused, let out a sheepish laugh, and finally sat down to trade honest ideas.",
+          "kural_recitation": {
+            "tamil_text": "செப்பின் புணர்ச்சிபோல் கூடினும் கூடாதே\nஉட்பகை உற்ற குடி.",
+            "native_pronunciation_guide": "SEP-pin PU-narch-chi-pol KOO-ti-num KOO-taa-dhe / UT-pa-kai UT-ra KU-ti"
+          },
+          "meaning": "Thiruvalluvar compares a household or team carrying hidden grudges to a brass box and its tight-fitting lid: on the outside they look neatly joined as one piece, yet inside they never truly connect or stand together.",
+          "closing_line": "A snapped-on lid can fool the eye, yet only warm trust seals a real team.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Smile for the team photo!\"—while stepping on each other's shoes! 📸👟"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Up front they smiled—behind backs, they undid each other's work."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"Just like this tin and its lid—joined outside, separate inside!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Pretending to get along never makes a real team!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செப்பின் புணர்ச்சிபோல் கூடினும் கூடாதே / உட்பகை உற்ற குடி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Hidden grudges make a group look joined outside, yet never truly one!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "A snapped-on lid fools the eye—only warm trust seals a real team. 🎭"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 888,
+      "chapter_number": 89,
+      "chapter_name_tamil": "உட்பகை",
+      "chapter_name_english": "Enmity within",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Soapbox Cart That Filed Itself to Pieces!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Just as an iron bar is steadily ground away by a metal file, a household or team harboring hidden enmity wears down its own strength until nothing sturdy remains.",
+      "master_script": {
+        "hook_0_to_3s": "SCREECH—clank—BOING! There went the left wheel, right before the soapbox race even began!",
+        "story": "The Maple Street Flyers built the sleekest wooden push-cart in town—until teammates Dev and Tara started a silent tug-of-war over the driver's seat. Every evening after practice, Dev sneaked in to loosen the bolt on Tara's footrest, and Tara slyly shaved down Dev's wooden brake wedge with a metal file. By Saturday morning, the whistle blew! The cart rolled three glorious feet—clattered—popped its steering handle like a jack-in-the-box—dropped both front wheels—and slid its seat neatly into a pile of hay bales! Covered in straw, Dev and Tara looked at the metal file still sitting in the toolbox. No rival beat them; their own inner friction had filed their cart down to sawdust!",
+        "kural_narration": {
+          "tamil_line1": "அரம்பொருத பொன்போலத் தேயும் உரம்பொருது",
+          "tamil_line2": "உட்பகை உற்ற குடி.",
+          "pronunciation_syllables": "A-ram-po-ru-dha Pon-po-lath The-yum U-ram-po-ru-dhu | Ut-pa-kai Ut-ra Ku-ti",
+          "iso_15919": "aramporuta poṉpōlat tēyum uramporutu / uṭpakai uṟṟa kuṭi.",
+          "recitation_cadence_note": "Rhythmic, percussive cadence (~92 BPM) echoing the steady back-and-forth rasp of a file. Accent the crisp parallel sound of 'அரம்பொருத' and 'உரம்பொருது', pause briefly before line 2, and close cleanly on 'உட்பகை உற்ற குடி'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar explains that when secret spite lives inside a family or group, it grinds away their strength bit by bit—just like a rough metal file slowly wearing down solid iron into dust.",
+        "memorable_closing_line": "Hidden friction files down the strongest team faster than any rival ever could."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "High-energy 2.5D comic-slapstick cartoon animation with exaggerated motion smears, flying wood shavings, bright racing stripes, and sunny neighborhood garage warmth.",
+          "color_palette": [
+            "#E63946 (Soapbox Racing Red)",
+            "#FFB703 (Checkered Flag Amber)",
+            "#457B9D (Steel File Blue)",
+            "#A8DADC (Garage Skylight Mist)",
+            "#1D3557 (Axle Grease Navy)"
+          ],
+          "character_design": "Dev (age 11) in oversized racing goggles and a red hoodie, and Tara (age 11) with a striped visor and wrench-filled overalls, surrounded by a quirky homemade wooden push-cart decorated with lightning decals.",
+          "motion_graphics_and_icons": "Comic sound-effect bubbles ('SCREECH!', 'CLANK!', 'BOING!'), an animated strength-meter bar getting shaved down by a tiny cartoon metal file, and a golden Olai Chuvadi unrolling over sparkling iron filings."
+        },
+        "audio_direction": {
+          "bgm": "Starts with bouncy ragtime-banjo and snare-brush percussion (116 BPM) for slapstick energy; shifts to comical cartoon slide-whistle and bassoon at 0:11; transitions at 0:24 to crisp Tamil veena and mridangam pulse; finishes with cheerful brass-and-acoustic groove at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Metallic screech + clanking bolt + comical springy 'boing!' of a rolling wheel"
+            },
+            {
+              "time": "0:07",
+              "cue": "Wrench ratchet click + raspy metal-file scrape on wood"
+            },
+            {
+              "time": "0:13",
+              "cue": "Race whistle + rattling wood + steering wheel pop + soft poof into hay bales"
+            },
+            {
+              "time": "0:20",
+              "cue": "Gentle straw rustle + quiet realization chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Iron-bell resonance + golden scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crisp bolt-tightening click + cheerful checkered-flag cheer"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Punchy comic-poster bold font with axle-navy outline, bright white fill, and '#FFB703' racing-amber karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A shiny red wooden soapbox cart sits at the starting line—suddenly a bolt pings off and the left wheel bounces right past the camera in hilarious slow motion!",
+            "graphics_and_overlays": "Pop-art comic bursts: 'SCREECH!' · 'CLANK!' · 'BOING!'",
+            "audio_and_sfx": "Tire screech + metallic clank + springy wheel boing.",
+            "on_screen_caption_en": "SCREECH—clank—BOING! There went the wheel before the race began! 🏎️💨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "In the sunlit garage, Dev sneaks behind the cart to loosen a footrest bolt with a wrench, while later Tara slyly rasps a wooden brake wedge thinner and thinner with a steel file.",
+            "graphics_and_overlays": "Animated 'TEAM STRENGTH' bar shrinking notch by notch with each sneaky scrape.",
+            "audio_and_sfx": "Playful bassoon + ratchet clicks + rasping file sound.",
+            "on_screen_caption_en": "Dev and Tara kept secretly tampering with each other's parts."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The race whistle blows! The cart zooms three feet, shudders wildly, pops its steering wheel upward, drops both front wheels, and slides the drivers gently into a fluffy haystack.",
+            "graphics_and_overlays": "Domino-effect comic arrows tracing each flying part in slapstick rhythm.",
+            "audio_and_sfx": "Whistle blow + cartoonish rattle + steering pop + soft haystack 'poof!'",
+            "on_screen_caption_en": "Three feet in, the whole cart rattled apart into the hay!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Straw poking out of their helmets, Dev and Tara spot the steel file resting beside sawdust and loose bolts, realizing their own hidden friction defeated them.",
+            "graphics_and_overlays": "Glinting metal filings rise into a golden palm-leaf scroll.",
+            "audio_and_sfx": "Soft flute sigh + warm harp sweep.",
+            "on_screen_caption_en": "No rival beat them—their own inner friction filed their strength away!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unrolls beside a crisp animated silhouette of a file grinding an iron bar into fine sparkles. Each Tamil seer glows in 4+3 rhythm.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + amber-gold karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena with gentle rhythmic pulse accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அரம்பொருத பொன்போலத் தேயும் உரம்பொருது / உட்பகை உற்ற குடி."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A glowing iron bar steadily thins under a rasping file, morphing into a team trophy that weakens whenever members bicker in secret—then gleams solid again when they pull together.",
+            "graphics_and_overlays": "Clean icon flow: 'File Grinds Iron ➔ Enmity Within ➔ Wears Down Strength'",
+            "audio_and_sfx": "Bright acoustic strings + steady chime.",
+            "on_screen_caption_en": "Like iron ground by a file, secret spite wears away a team's strength!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Dev tightens the bolts while Tara holds the axle steady, and their rebuilt two-seater cart zooms smoothly down Maple Street to a roaring neighborhood cheer.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #888 · Chapter 89: Enmity Within'",
+            "audio_and_sfx": "Upbeat brass flourish + happy crowd cheer.",
+            "on_screen_caption_en": "Hidden friction files down a strong team faster than any rival. 🏁"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 888,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings the Tamil craft tool அரம் (metal file) into a funny neighborhood push-cart race mishap so kids laugh at the slapstick while absorbing how 'அரம்பொருத பொன்போலத் தேயும்' works.",
+          "hook_0_to_3s": "கீச்—டங்—டொய்ங்! போட்டி தொடங்கும் முன்னரே தள்ளுவண்டியின் இடது சக்கரம் எகிறி ஓடியது!",
+          "story": "தெரு நண்பர்கள் சேர்ந்து அழகான மரத் தள்ளுவண்டி செய்தார்கள்—ஆனால் ஓட்டுநர் இருக்கைக்காக தேவும் தாராவும் ரகசியப் போட்டி போட்டார்கள். தினமும் மாலையில் தேவ் தாரா பொருத்திய திருகைத் தளர்த்திவிட்டான்; தாரா தேவ் செய்த மரக் கட்டையை அரத்தால் தேய்த்துக் குறைத்தாள். சனிக்கிழமை விசில் ஊதியதும் வண்டி மூன்றடி ஓடி—கடகடவென ஆடி—கைப்பிடி எகிறி—சக்கரங்கள் கழன்று—இருவரும் நேராக வைக்கோல் குவியலில் பொத்தென்று விழுந்தார்கள்! வைக்கோலைத் தட்டிக்கொண்டே பெட்டியிலிருந்த அரத்தைப் பார்த்ததும் இருவருக்கும் புரிந்தது: எதிரணி இல்லை, அவர்களின் உள்பகையே வண்டியின் வலிமையைத் தேய்த்துவிட்டது!",
+          "kural_recitation": {
+            "tamil_text": "அரம்பொருத பொன்போலத் தேயும் உரம்பொருது\nஉட்பகை உற்ற குடி.",
+            "native_pronunciation_guide": "அ-ரம்-பொ-ரு-த · பொன்-போ-லத் · தே-யு · மு-ரம்-பொ-ரு | துட்-ப-கை · உற்-ற · கு-டி (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அரத்தால் தேய்க்கப்படும் இரும்பு கொஞ்சம் கொஞ்சமாக வலிமை இழந்து தேய்வதுபோல, உள்ளுக்குள்ளேயே பகைமை கொண்ட குடும்பமோ அணியோ தன் பலத்தை இழந்து தேய்ந்து போகும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "எந்தப் போட்டியாளரையும் விட வேகமாக ஒரு அணியைத் தேய்ப்பது உள்ளே இருக்கும் உரசலே.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கீச்—டங்—டொய்ங்! போட்டி தொடங்கும் முன்பே சக்கரம் கழன்று ஓடியது! 🏎️💨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தேவும் தாராவும் ஒருவரின் பாகத்தை மற்றவர் ரகசியமாகத் தேய்த்தனர்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மூன்றடி ஓடியதும் வண்டி கழன்று வைக்கோல் குவியலில் விழுந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எதிரணி இல்லை—அவர்களின் உள்பகையே வலிமையைத் தேய்த்துவிட்டது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அரம்பொருத பொன்போலத் தேயும் உரம்பொருது / உட்பகை உற்ற குடி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அரம் தேய்க்கும் இரும்புபோல உட்பகை கொண்ட அணி வலிமை இழக்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உள்ளே இருக்கும் உரசலே அணியை வேகமாகத் தேய்த்துவிடும். 🏁"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 888,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's vivid metaphor of a metal file wearing down iron ('Aram porudha pon') into a slapstick soapbox-cart comedy that shows how secret inner friction ruins team strength.",
+          "hook_0_to_3s": "SCREECH—clank—BOING! There went the left wheel, right before the soapbox race even began!",
+          "story": "The Maple Street Flyers built the sleekest wooden push-cart in town—until teammates Dev and Tara started a silent tug-of-war over the driver's seat. Every evening after practice, Dev sneaked in to loosen a bolt on Tara's footrest, and Tara slyly shaved down Dev's wooden brake wedge with a steel file. Saturday morning, the whistle blew! The cart rolled three glorious feet—clattered—popped its steering handle like a jack-in-the-box—dropped both front wheels—and slid its seat neatly into a haystack! Covered in straw, Dev and Tara spotted the metal file sitting in the toolbox. No rival beat them; their own inner friction had filed their cart down to sawdust!",
+          "kural_recitation": {
+            "tamil_text": "அரம்பொருத பொன்போலத் தேயும் உரம்பொருது\nஉட்பகை உற்ற குடி.",
+            "native_pronunciation_guide": "A-ram-po-ru-dha PON-po-lath THE-yum U-ram-po-ru-dhu / UT-pa-kai UT-ra KU-ti"
+          },
+          "meaning": "Thiruvalluvar explains that when secret spite lives inside a family or group, it wears away their strength bit by bit—just like a rough metal file slowly grinding solid iron down to dust.",
+          "closing_line": "Hidden friction files down the strongest team faster than any rival ever could.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SCREECH—clank—BOING! There went the wheel before the race began! 🏎️💨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Dev and Tara kept secretly tampering with each other's parts."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Three feet in, the whole cart rattled apart into the hay!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "No rival beat them—their own inner friction filed their strength away!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அரம்பொருத பொன்போலத் தேயும் உரம்பொருது / உட்பகை உற்ற குடி."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Like iron ground by a file, secret spite wears away a team's strength!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Hidden friction files down a strong team faster than any rival. 🏁"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 889,
+      "chapter_number": 89,
+      "chapter_name_tamil": "உட்பகை",
+      "chapter_name_english": "Enmity within",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Tiny Split in a Sesame Seed",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even if internal enmity seems as tiny as the split in a sesame seed, great ruin lurks within it and must never be brushed aside.",
+      "master_script": {
+        "hook_0_to_3s": "How much trouble can hide inside a crack smaller than a single sesame seed?",
+        "story": "On a quiet rainy afternoon, twelve-year-old Ananya sat by the kitchen window rolling warm sesame laddoos while feeling a tiny pinch of annoyance at her best friend Priya, who had forgotten to return her watercolor brush. \"It's too small to mention,\" Ananya thought, deciding to simply stay chilly toward Priya all week. Just then, she noticed a thin, dark puddle spreading slowly across the red oxide floor beneath the clay water pot. Leaning closer, she saw the culprit: a hairline crack no wider than the split in one toasted sesame seed! Left alone, that almost-invisible slit was emptying the whole pot. Ananya wiped her hands and picked up the phone to talk warmly with Priya before her tiny grudge could soak their whole friendship.",
+        "kural_narration": {
+          "tamil_line1": "எட்பக வன்ன சிறுமைத்தே ஆயினும்",
+          "tamil_line2": "உட்பகை உள்ளதாங் கேடு.",
+          "pronunciation_syllables": "Et-pa-ka Van-na Si-ru-maith-the Aa-yi-num | Ut-pa-kai Ul-la-dhaang Ke-tu",
+          "iso_15919": "eṭpaka vaṉṉa ciṟumaittē āyiṉum / uṭpakai uḷḷatāṅ kēṭu.",
+          "recitation_cadence_note": "Gentle, reflective tempo (~86 BPM). Let 'எட்பக வன்ன சிறுமைத்தே' ('Etpaka vanna sirumaiththe') sound delicate and small, pause thoughtfully after 'ஆயினும்', and give clear, resonant weight to 'உட்பகை உள்ளதாங் கேடு'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that we should never brush off a hidden grudge just because it looks tiny. Even if secret enmity is as microscopic as the split inside a sesame seed, it still carries the power to bring big harm.",
+        "memorable_closing_line": "Mend a hairline grudge today before it widens into a storm tomorrow."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Serene, tactile 2.5D slice-of-life watercolor animation with warm sunlit kitchen textures, polished red-oxide floors, glistening terracotta clay, and delicate macro close-ups.",
+          "color_palette": [
+            "#9B2226 (Red Oxide Courtyard Floor)",
+            "#CA6702 (Toasted Sesame Jaggery)",
+            "#E9D8A6 (Warm Terracotta Cream)",
+            "#005F73 (Monsoon Window Slate)",
+            "#EE9B00 (Brass Lamp Ochre)"
+          ],
+          "character_design": "Ananya (age 12) in a soft cotton kurta with a braided ponytail, seated beside a brass tray of sesame seeds and jaggery in a cozy South Indian kitchen with rain mist outside the wooden window bars.",
+          "motion_graphics_and_icons": "Extreme macro zoom onto a single toasted sesame seed splitting in two, cross-fading into a glowing hairline crack along a clay water pot, then unfurling into a warm golden Olai Chuvadi."
+        },
+        "audio_direction": {
+          "bgm": "Opens with delicate solo acoustic harp and soft rain-on-tiles ambience (84 BPM); adds gentle cello hum at 0:11 as the puddle spreads; shifts at 0:24 into serene Tamil veena and soft bansuri flute; closes with warm acoustic guitar harmonics at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft toasted sesame seeds rustling in a brass plate + tiny crisp crack"
+            },
+            {
+              "time": "0:06",
+              "cue": "Gentle monsoon drizzle outside + quiet kitchen kettle hum"
+            },
+            {
+              "time": "0:12",
+              "cue": "Slow rhythmic water drip ('plip... plip...') spreading on smooth stone"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft cloth wipe + friendly phone keypad chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Delicate tanpura swell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm sunlit window breeze + gentle bell harmonic"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded literary sans-serif with deep terracotta-slate outline, crisp cream-white fill, and '#EE9B00' jaggery-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro close-up of a single golden-brown sesame seed resting on a fingertip—a microscopic hairline split glows right down its center.",
+            "graphics_and_overlays": "Delicate magnifying circle callout: 'TINIER THAN A SESAME SPLIT!'",
+            "audio_and_sfx": "Soft harp harmonic + whisper-light seed crack.",
+            "on_screen_caption_en": "How much trouble can hide in a crack smaller than a sesame seed? 🌾"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "By a rainy kitchen window, Ananya rolls sesame laddoos while glancing at her empty paint cup, choosing to stay silently cross with her friend Priya instead of speaking up.",
+            "graphics_and_overlays": "Quiet thought bubble showing a tiny icy cloud labeled 'Too small to mention...'",
+            "audio_and_sfx": "Gentle rain patter + soft rolling of sesame sweets.",
+            "on_screen_caption_en": "Ananya kept a tiny, silent sulk toward her friend instead of talking."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ananya notices a dark sheen of water creeping across the red-oxide floor; kneeling by the clay water pot, she spots a hairline crack no wider than a sesame split dripping steadily.",
+            "graphics_and_overlays": "Side-by-side macro comparison: sesame split = clay pot hairline crack.",
+            "audio_and_sfx": "Slow echoing 'plip... plip...' of water drops + gentle cello.",
+            "on_screen_caption_en": "A hairline crack in the clay pot was quietly emptying the whole jar!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Understanding clicks quietly in Ananya's eyes; she dries her hands and dials Priya to clear the air kindly, while golden droplets rise into an unfurling scroll.",
+            "graphics_and_overlays": "Warm water droplets transforming into a glowing golden Olai Chuvadi.",
+            "audio_and_sfx": "Soft cloth rustle + warm flute melody.",
+            "on_screen_caption_en": "Tiny unspoken grudges leak away trust if left unmended!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unrolls over a sunlit brass tray of sesame seeds. Each Tamil seer lights up smoothly in 4+3 cadence with a tiny golden seed-spark marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + jaggery-gold karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft bansuri flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "எட்பக வன்ன சிறுமைத்தே ஆயினும் / உட்பகை உள்ளதாங் கேடு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "An illustrated seed-sized crack in a wooden boat slowly widens under waves until patched early with care, showing why small hidden enmity must never be ignored.",
+            "graphics_and_overlays": "Clean icon flow: 'Tiny Sesame-Sized Grudge ➔ Left Unmended ➔ Big Harm Inside'",
+            "audio_and_sfx": "Reflective strings + gentle chime.",
+            "on_screen_caption_en": "Even a sesame-seed-sized grudge carries big harm if ignored!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Sunbeams break through the rain as Priya arrives at the doorway holding the washed watercolor brush, and both friends share warm sesame laddoos by the window.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #889 · Chapter 89: Enmity Within'",
+            "audio_and_sfx": "Warm acoustic guitar chord + bright raindrop sparkle.",
+            "on_screen_caption_en": "Mend a hairline grudge today before it widens into a storm. 🌤️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 889,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds Thiruvalluvar's 'எட்பகவு' (split of a sesame seed) in a familiar Tamil kitchen scene making எள்ளுருண்டை (sesame laddoos) beside a leaking மண்பானை (earthen water pot).",
+          "hook_0_to_3s": "ஒரே ஒரு எள்ளின் பிளவைவிடச் சிறிய விரிசலில் எவ்வளவு பெரிய சிக்கல் ஒளிந்திருக்க முடியும்?",
+          "story": "மழை பெய்யும் அமைதியான மாலையில் பன்னிரண்டு வயது அனன்யா சமையலறை ஜன்னல் ஓரத்தில் எள்ளுருண்டை உருட்டிக்கொண்டிருந்தாள். தன் வண்ணத் தூரிகையைத் திருப்பித் தர மறந்த தோழி பிரியா மீது அவளுக்குச் சிறிய கோபம் இருந்தது. \"இது சின்ன விஷயம்தான், பேசாமல் இருந்திடலாம்\" என்று நினைத்தாள். அப்போது மண்பானையின் அடியில் செம்மண் தரையில் மெல்லத் தண்ணீர் பரவுவதைக் கவனித்தாள். குனிந்து பார்த்தால்—ஒரு எள்ளின் பிளவைவிடச் சிறிய மெல்லிய விரிசல்! கவனிக்காமல் விட்ட அந்தச் சின்ன கீறல் முழுப் பானையையும் காலி செய்துகொண்டிருந்தது. உடனே கையைத் துடைத்துவிட்டு, சின்ன மனக்கசப்பு பெரிதாகும் முன்பே பிரியாவை அழைத்து அன்பாகப் பேசினாள்.",
+          "kural_recitation": {
+            "tamil_text": "எட்பக வன்ன சிறுமைத்தே ஆயினும்\nஉட்பகை உள்ளதாங் கேடு.",
+            "native_pronunciation_guide": "எட்-ப-க · வன்-ன · சி-று-மைத்-தே · ஆ-யி-னு | முட்-ப-கை · உள்-ள-தாங் · கே-டு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "எள்ளின் பிளவைப்போல மிகச் சிறிய அளவாக இருந்தாலும், உள்ளுக்குள்ளே இருக்கும் பகையைச் சாதாரணமாக நினைக்கக் கூடாது; பெரிய கேடு அதற்குள்ளேயே மறைந்திருக்கும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "சின்ன விரிசலாக இருக்கும்போதே மனக்கசப்பைச் சீர்செய்துவிடுங்கள், நாளை அது புயலாக மாறாமல் தடுக்கலாம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரு எள்ளின் பிளவைவிடச் சிறிய விரிசலில் எவ்வளவு சிக்கல் ஒளிந்திருக்கும்? 🌾"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தோழி மீது வந்த சின்ன கோபத்தை அனன்யா பேசாமல் மறைத்து வைத்தாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மண்பானையில் இருந்த எள்ளளவு விரிசல் முழு நீரையும் வெளியேற்றியது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சின்ன மனக்கசப்பை அப்படியே விட்டால் நட்பின் நம்பிக்கை கசிந்துவிடும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எட்பக வன்ன சிறுமைத்தே ஆயினும் / உட்பகை உள்ளதாங் கேடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "எள்ளின் பிளவளவு சிறிதானாலும் உட்பகையில் பெரிய கேடு மறைந்துள்ளது!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "சின்ன விரிசலை இன்றே சீர்செய்தால் நாளை புயலைத் தடுக்கலாம். 🌤️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 889,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Pairs Thiruvalluvar's vivid simile of a split sesame seed ('Etpaka vanna') with an everyday rainy-day kitchen observation of a hairline crack leaking a clay water pot.",
+          "hook_0_to_3s": "How much trouble can hide inside a crack smaller than a single sesame seed?",
+          "story": "On a quiet rainy afternoon, twelve-year-old Ananya sat by the kitchen window rolling warm sesame treats while feeling a pinch of annoyance at her best friend Priya, who had forgotten to return her watercolor brush. \"It's too small to mention,\" Ananya thought, deciding to stay chilly toward Priya all week. Just then, she noticed a thin puddle creeping across the floor beneath the clay water pitcher. Leaning closer, she spotted the culprit: a hairline crack no wider than the split in one toasted sesame seed! Left alone, that almost-invisible slit was emptying the whole pitcher. Ananya wiped her hands and called Priya warmly to clear the air before a tiny grudge could soak their friendship.",
+          "kural_recitation": {
+            "tamil_text": "எட்பக வன்ன சிறுமைத்தே ஆயினும்\nஉட்பகை உள்ளதாங் கேடு.",
+            "native_pronunciation_guide": "ET-pa-ka VAN-na SI-ru-maith-the AA-yi-num / UT-pa-kai UL-la-dhaang KE-tu"
+          },
+          "meaning": "Thiruvalluvar teaches that we should never shrug off a hidden grudge just because it looks small. Even if internal enmity is as tiny as the split inside a sesame seed, real ruin still lurks inside it.",
+          "closing_line": "Mend a hairline grudge today before it widens into a storm tomorrow.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How much trouble can hide in a crack smaller than a sesame seed? 🌾"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ananya kept a tiny, silent sulk toward her friend instead of talking."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "A hairline crack in the clay pot was quietly emptying the whole jar!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Tiny unspoken grudges leak away trust if left unmended!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எட்பக வன்ன சிறுமைத்தே ஆயினும் / உட்பகை உள்ளதாங் கேடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even a sesame-seed-sized grudge carries big harm if ignored!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Mend a hairline grudge today before it widens into a storm. 🌤️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 890,
+      "chapter_number": 89,
+      "chapter_name_tamil": "உட்பகை",
+      "chapter_name_english": "Enmity within",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Flute-Maker's Hut and the Hidden Hiss",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Living or working closely under one roof with someone who lacks harmony of heart is as uneasy and perilous as sharing a small hut with a cobra.",
+      "master_script": {
+        "hook_0_to_3s": "Every evening in the little thatched workshop, the oil lamp flickered and the floorboards creaked with an uneasy hush.",
+        "story": "Long ago in a Tamil river village, a gentle bamboo flute-maker named Velan welcomed a new helper into his cozy thatched hut. Yet the helper never shared Velan's goodwill. Whenever Velan stepped out for water, a tuned bamboo flute turned up nicked or a bundle of reeds vanished behind the firewood basket. Soon Velan found himself watching every shadow and listening to every rustle in his own home—just as if a coiled cobra were living beneath his woven mat! One dusk, Velan saw the helper quietly snapping a finished reed in two. Calmly, Velan set down his carving knife and parted ways with the unharmonious helper, welcoming peaceful music back under his roof.",
+        "kural_narration": {
+          "tamil_line1": "உடம்பாடு இலாதவர் வாழ்க்கை குடங்கருள்",
+          "tamil_line2": "பாம்போடு உடனுறைந் தற்று.",
+          "pronunciation_syllables": "U-tam-paa-tu I-laa-dha-var Vaazhk-kai Ku-tan-ga-rul | Paam-po-tu U-ta-nu-rain That-ru",
+          "iso_15919": "uṭampāṭu ilātavar vāḻkkai kuṭaṅkaruḷ / pāmpōṭu uṭaṉuṟain taṟṟu.",
+          "recitation_cadence_note": "Atmospheric, folktale cadence (~86 BPM). Let line 1 ('உடம்பாடு இலாதவர் வாழ்க்கை குடங்கருள்') glide with thoughtful clarity, pause deliberately before line 2, and deliver 'பாம்போடு உடனுறைந் தற்று' with quiet, unforgettable resonance."
+        },
+        "kid_friendly_meaning": "Closing Chapter 89, Thiruvalluvar paints an unforgettable picture: sharing your daily life with people whose hearts are not in harmony with yours is just like living inside a tiny hut with a cobra—you can never truly relax or feel safe.",
+        "memorable_closing_line": "Peace under one roof asks for honest hearts, never a hidden hiss in the dark."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich, atmospheric 2.5D classical South Indian folktale illustration with warm oil-lamp chiaroscuro, woven palm thatch, carved bamboo textures, and stylized shadow-puppet silhouettes.",
+          "color_palette": [
+            "#3D2C2E (Thatched Timber Shadow)",
+            "#E09F3E (Clay Oil-Lamp Amber)",
+            "#335C67 (Twilight Village Teal)",
+            "#9E2A2B (Terracotta Hearth Red)",
+            "#FFF3B0 (Warm Bamboo Glow)"
+          ],
+          "character_design": "Velan: a calm, silver-streaked village flute-maker in a simple cream veshti and shoulder cloth, carving bamboo beside glowing clay lamps; his restless helper wears a furrowed brow and dark indigo shawl. A stylized, non-gory shadow-puppet cobra silhouette illustrates the classic proverb.",
+          "motion_graphics_and_icons": "Shadow-puppet silhouette of a coiled cobra projected briefly on the hut wall by lamplight, dissolving into golden musical notes and an unfurling Olai Chuvadi."
+        },
+        "audio_direction": {
+          "bgm": "Opens with solitary, resonant bamboo flute notes over soft evening crickets (82 BPM); adds low mysterious tanpura and hushed woodblock ticks at 0:11; transitions at 0:24 into classical Tamil veena and serene flute; blooms into joyful, airy village bansuri melody at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft oil-lamp flicker + quiet wooden floorboard creak + evening crickets"
+            },
+            {
+              "time": "0:07",
+              "cue": "Gentle bamboo carving shave + suspicious rustle near firewood basket"
+            },
+            {
+              "time": "0:14",
+              "cue": "Subtle dry-leaf rustle + stylized shadow-puppet hiss echo"
+            },
+            {
+              "time": "0:19",
+              "cue": "Sharp dry bamboo reed snap + calm wooden door closing"
+            },
+            {
+              "time": "0:24",
+              "cue": "Deep temple-bell harmonic + golden Olai Chuvadi scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Pure, sweet bamboo flute scale floating out into the sunlit village"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic warm storybook font with timber-shadow outline, cream-white fill, and '#E09F3E' oil-lamp-amber karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Inside a cozy thatched village workshop at dusk, a clay oil lamp flickers gently as long bamboo shadows stretch across the floorboard with a mysterious hush.",
+            "graphics_and_overlays": "Warm parchment title vignette: 'AN UNEASY HUSH UNDER ONE ROOF...'",
+            "audio_and_sfx": "Soft lamp crackle + subtle floorboard creak + evening crickets.",
+            "on_screen_caption_en": "Every evening in the little hut, the floorboards creaked with an uneasy hush. 🪔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flute-maker Velan kindly shares his workbench with a new helper, yet whenever Velan steps out, the helper secretly nicks a bamboo flute and hides reeds behind a basket.",
+            "graphics_and_overlays": "Warm lantern spotlight contrasting Velan's open hands with the helper's sideways glance.",
+            "audio_and_sfx": "Bamboo carving + quiet rustle behind woven basket.",
+            "on_screen_caption_en": "Velan's new helper lived in his hut yet secretly damaged his flutes."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Velan pauses by his mat, glancing nervously at every shadow; a stylized shadow-puppet silhouette of a coiled cobra ripples gently on the mud wall beside the firewood.",
+            "graphics_and_overlays": "Artistic shadow-puppet motif: 'LIVING WITH DISTRUST = SHARING A HUT WITH A COBRA'",
+            "audio_and_sfx": "Hushed tanpura drone + soft rustle of dry thatch.",
+            "on_screen_caption_en": "Every step felt tense—like sharing a tiny hut with a hidden cobra!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Catching the helper snapping a finished reed, Velan calmly asks him to leave; as the doorway clears, warm golden lamplight fills the hut and rises into a palm-leaf scroll.",
+            "graphics_and_overlays": "Golden lantern light swirling upward into an unfurling Olai Chuvadi.",
+            "audio_and_sfx": "Crisp reed snap + gentle wooden door latch + warm flute breath.",
+            "on_screen_caption_en": "Velan calmly parted ways with the distrustful helper to restore peace."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls beside glowing village oil lamps and carved bamboo flutes. Each Tamil seer lights up in 4+3 cadence with a warm amber glow.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + amber-gold karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and serene bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "உடம்பாடு இலாதவர் வாழ்க்கை குடங்கருள் / பாம்போடு உடனுறைந் தற்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A storybook split-panel contrasts a tense, shadowed hut with an unharmonious companion against a bright, open courtyard where sincere friends craft and share music freely.",
+            "graphics_and_overlays": "Clean icon flow: 'No Harmony of Heart ➔ Constant Fear ➔ Like a Cobra in One's Hut'",
+            "audio_and_sfx": "Expressive folk strings + clear temple-bell chime.",
+            "on_screen_caption_en": "Living closely with people who lack true harmony feels like sharing a hut with a cobra!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "At sunrise, Velan plays a joyful bamboo melody on his doorstep while village children gather safely around, and the oil lamp glows peacefully inside.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #890 · Chapter 89: Enmity Within'",
+            "audio_and_sfx": "Pure, uplifting bamboo flute cadence + warm morning birdsong.",
+            "on_screen_caption_en": "Peace under one roof asks for honest hearts, never a hidden hiss. 🎶"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 890,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Tells a classic Tamil village புல்லாங்குழல் (bamboo flute) artisan tale in a small குடில் (thatched hut), making 'குடங்கருள் பாம்போடு உடனுறைந்தற்று' vivid and natural for young Tamil listeners.",
+          "hook_0_to_3s": "ஒவ்வொரு மாலையும் அந்தச் சின்ன ஓலைக் குடிலில் அகல்விளக்கு அசையும்போதெல்லாம் அமைதியில்லாத சலசலப்பு கேட்டது.",
+          "story": "முன்னொரு காலத்தில் ஆற்றங்கரை ஊரில் வேலன் என்ற புல்லாங்குழல் கலைஞர் தன் சின்னக் குடிலில் ஒரு உதவியாளரைச் சேர்த்துக்கொண்டார். ஆனால் அந்த உதவியாளரின் மனதில் நல்லெண்ணம் இல்லை. வேலன் வெளியே சென்ற போதெல்லாம் செதுக்கிய மூங்கில் குழல்களில் கீறல் விழுந்தது; நாணல் கட்டுகள் விறகுக் கூடைக்குப் பின்னால் மறைந்தன. தன் சொந்த வீட்டுக்குள்ளேயே ஒவ்வொரு நிழலையும் பார்த்து வேலன் தவித்தார்—ஒரு சின்னக் குடிலுக்குள் பாம்போடு சேர்ந்து வாழ்வதுபோலவே இருந்தது! ஒரு மாலை அந்த உதவியாளர் குழலை உடைப்பதைப் பார்த்த வேலன், அமைதியாக அவரிடம் விடைகொடுத்து அனுப்பிவிட்டு, தன் குடிலில் மீண்டும் இனிமையான இசையை வரவேற்றார்.",
+          "kural_recitation": {
+            "tamil_text": "உடம்பாடு இலாதவர் வாழ்க்கை குடங்கருள்\nபாம்போடு உடனுறைந் தற்று.",
+            "native_pronunciation_guide": "உ-டம்-பா · டி-லா-த-வர் · வாழ்க்-கை · கு-டங்-க-ருள் | பாம்-போ · டு-ட-னு-றைந் · தற்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மனப் பொருத்தமும் நேர்மையும் இல்லாதவர்களோடு சேர்ந்து வாழ்வது, ஒரு சிறிய குடிசைக்குள் பாம்போடு சேர்ந்து வாழ்வதற்குச் சமம்; அங்கே ஒவ்வொரு நொடியும் அச்சமே மிஞ்சும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "ஒரே கூரையின் கீழ் நிம்மதி நிலைக்க நேர்மையான மனங்களே வேண்டும், இருளில் ஒளிந்திருக்கும் பகை அல்ல.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அந்தச் சின்ன ஓலைக் குடிலில் மாலைதோறும் அமைதியில்லாத சலசலப்பு கேட்டது. 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வேலனின் புதிய உதவியாளர் ரகசியமாகப் புல்லாங்குழல்களைச் சேதப்படுத்தினார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஒவ்வொரு அடியும் சின்னக் குடிலில் பாம்போடு வாழ்வதுபோலவே தவிப்பு தந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மனப்பொருத்தமில்லாத உதவியாளரை அனுப்பி வேலன் அமைதியை மீட்டார்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உடம்பாடு இலாதவர் வாழ்க்கை குடங்கருள் / பாம்போடு உடனுறைந் தற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மனப்பொருத்தம் இல்லாதவருடன் வாழ்வது குடிலில் பாம்போடு வாழ்வதுபோலாகும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "ஒரே கூரையின் கீழ் நிம்மதி நிலைக்க நேர்மையான மனங்களே வேண்டும். 🎶"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 890,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Presents Thiruvalluvar's famous hut-and-cobra simile ('Kudangarul paampodu udanuraindhatru') as a gentle South Indian village flute-maker folktale using stylized shadow-puppetry so it stays vivid yet age-appropriate for ages 5–12.",
+          "hook_0_to_3s": "Every evening in the little thatched workshop, the oil lamp flickered and the floorboards creaked with an uneasy hush.",
+          "story": "Long ago in a river village, a gentle bamboo flute-maker named Velan welcomed a new helper into his small thatched hut. Yet the helper never shared Velan's goodwill. Whenever Velan stepped out for water, a tuned flute turned up nicked or a bundle of reeds vanished behind the firewood basket. Soon Velan found himself watching every shadow and listening to every rustle in his own home—just as if a coiled cobra were living beneath his woven mat! One dusk, Velan saw the helper quietly snapping a finished reed in two. Calmly, Velan set down his carving knife and parted ways with the unharmonious helper, welcoming peaceful music back under his roof.",
+          "kural_recitation": {
+            "tamil_text": "உடம்பாடு இலாதவர் வாழ்க்கை குடங்கருள்\nபாம்போடு உடனுறைந் தற்று.",
+            "native_pronunciation_guide": "U-tam-PAA-tu I-laa-dha-var VAAZHK-kai Ku-tan-ga-rul / PAAM-po-tu U-ta-nu-rain THAT-ru"
+          },
+          "meaning": "Closing Chapter 89, Thiruvalluvar paints an unforgettable picture: sharing your daily life with people whose hearts are not in harmony with yours is just like living inside a tiny hut with a cobra—you can never truly relax or feel safe.",
+          "closing_line": "Peace under one roof asks for honest hearts, never a hidden hiss in the dark.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Every evening in the little hut, the floorboards creaked with an uneasy hush. 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Velan's new helper lived in his hut yet secretly damaged his flutes."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Every step felt tense—like sharing a tiny hut with a hidden cobra!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Velan calmly parted ways with the distrustful helper to restore peace."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உடம்பாடு இலாதவர் வாழ்க்கை குடங்கருள் / பாம்போடு உடனுறைந் தற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Living closely with people who lack harmony is like sharing a hut with a cobra!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Peace under one roof asks for honest hearts, never a hidden hiss. 🎶"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

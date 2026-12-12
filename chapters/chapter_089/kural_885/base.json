@@ -1,0 +1,133 @@
+{
+  "kural_number": 885,
+  "chapter_number": 89,
+  "chapter_name_tamil": "உட்பகை",
+  "chapter_name_english": "Enmity within",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Missing Wedge Inside the Harbor Gate",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "When hidden enmity arises right among one's own closest circle or household, it brings severe, ruinous dangers that threaten the very heart of what keeps you safe.",
+  "master_script": {
+    "hook_0_to_3s": "No monsoon storm ever cracked the great harbor gate, yet one missing wooden wedge nearly flooded the whole granary.",
+    "story": "Long ago in a coastal Tamil town, sturdy teak floodgates protected the village rice granary from high tides. Every dusk, the elders inspected the outer stone wall and found not a single crack. Yet one misty night, seawater began rushing across the granary floor! Young apprentice lantern-keeper Velan lowered his brass lamp and spotted wet footprints leading not from the sea, but from the inner courtyard—straight to a jealous cousin-keeper who had quietly pulled out the locking wedge from inside. Velan jammed a spare timber bar into the slot just in time. When betrayal hides inside your own house, danger strikes straight at the heart.",
+    "kural_narration": {
+      "tamil_line1": "உறல்முறையான் உட்பகை தோன்றின் இறல்முறையான்",
+      "tamil_line2": "ஏதம் பலவும் தரும்.",
+      "pronunciation_syllables": "U-ral-mu-rai-yaan Ut-pa-kai Thon-drin I-ral-mu-rai-yaan | E-dham Pa-la-vum Tha-rum",
+      "iso_15919": "uṟalmuṟaiyāṉ uṭpakai tōṉṟiṉ iṟalmuṟaiyāṉ / ētam palavum tarum.",
+      "recitation_cadence_note": "Resonant, classic folktale tempo (~86 BPM). Emphasize the poetic chime between 'uralmuraiyaan' (through close kinship) and 'iralmuraiyaan' (bringing ruinous danger), pausing briefly before delivering 'edham palavum tharum' with quiet gravity."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar teaches that when secret hostility grows right inside your own close circle or family, it doesn't stay small—it opens the door to serious, destructive troubles that can topple everything you worked hard to protect.",
+    "memorable_closing_line": "Strong outer walls mean nothing if someone inside is quietly pulling out the lock."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Atmospheric 2.5D classical Tamil folktale animation with lantern-lit carved teak gates, misty monsoon harbor skies, shimmering wet flagstones, and warm brass highlights.",
+      "color_palette": [
+        "#1B263B (Misty Harbor Indigo)",
+        "#E09F3E (Brass Lantern Gold)",
+        "#5C3A21 (Carved Teak Gate Brown)",
+        "#48CAE4 (Moonlit Tide Cyan)",
+        "#F8EDEB (Granary Rice-Sack Cream)"
+      ],
+      "character_design": "Velan (age 12): alert young lantern-keeper wearing a simple cotton veshti and indigo shoulder-cloth, carrying a glowing brass oil lamp. Classical Chola-era coastal harbor granary with massive wooden floodgates and stacked rice sacks.",
+      "motion_graphics_and_icons": "Glowing golden lantern-beam tracing wet footprints on stone tiles, a diagram overlay of a fortified wall with an unlocked inner latch, and a golden Olai Chuvadi scroll."
+    },
+    "audio_direction": {
+      "bgm": "Opens with atmospheric distant ocean waves and low plucked tanpura/veena (88 BPM); builds mystery with soft rhythmic tabla/mridangam footsteps at 0:11; swells into dignified classical Tamil veena and flute at 0:24; settles into calm, watchful dawn strings at 0:33.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Distant monsoon thunder rumble + heavy wooden gate creak"
+        },
+        {
+          "time": "0:08",
+          "cue": "Water rushing under timber door + echoing footsteps"
+        },
+        {
+          "time": "0:13",
+          "cue": "Brass lantern clink + mystery discovery shimmer"
+        },
+        {
+          "time": "0:19",
+          "cue": "Solid wooden beam 'THUNK!' slamming into lock slot"
+        },
+        {
+          "time": "0:24",
+          "cue": "Golden palm-leaf scroll unfurl chime"
+        },
+        {
+          "time": "0:43",
+          "cue": "Gentle harbor dawn bell + calm ocean tide"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic clean rounded sans-serif with deep indigo outline, warm cream-white fill, and '#E09F3E' / '#48CAE4' lantern-gold accents.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "A towering carved-teak harbor gate stands solid against crashing misty waves—then the camera pushes through a keyhole to show an empty wooden lock-slot inside.",
+        "graphics_and_overlays": "Glowing spotlight circle around the missing wedge: 'UNLOCKED FROM INSIDE!'",
+        "audio_and_sfx": "Ocean swell + dramatic hollow wood-latch echo.",
+        "on_screen_caption_en": "No storm cracked the gate, yet one missing wedge nearly flooded it!"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Village elders inspect the strong outer stone wall at dusk and nod safely. Hours later, foamy seawater suddenly seeps under the gate toward the stacked rice sacks.",
+        "graphics_and_overlays": "Map-style arrows: 'Outer Wall = Strong ✓ · Floodwater = Entering Inside!'",
+        "audio_and_sfx": "Quiet evening waves shifting to urgent rushing water.",
+        "on_screen_caption_en": "The outer walls were solid, yet water rushed into the granary!"
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Young apprentice Velan lowers his glowing brass lantern, tracing glistening wet footprints back from the lock—not to the sea, but toward a shadowy cousin-keeper in the inner courtyard.",
+        "graphics_and_overlays": "Golden dotted trail highlighting the footprints leading inside.",
+        "audio_and_sfx": "Lantern creak + tense mridangam pulse + mystery chime.",
+        "on_screen_caption_en": "Velan traced wet footprints straight to an insider in the courtyard!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Velan slides a fresh teak bar firmly into the lock, halting the tide as his lantern glow blooms upward into the unfurling golden palm-leaf scroll.",
+        "graphics_and_overlays": "Clean badge: 'Betrayal Inside = Danger at the Heart!'",
+        "audio_and_sfx": "Heavy reassuring 'THUNK!' + warm flute cadence.",
+        "on_screen_caption_en": "When betrayal hides inside your own house, danger hits the heart."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi scroll unfurls beneath a misty moonlit harbor arch. Each Tamil seer glows in 4+3 rhythm with a warm lantern-spark karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + lantern-spark highlight + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+        "on_screen_caption_en": "உறல்முறையான் உட்பகை தோன்றின் இறல்முறையான் / ஏதம் பலவும் தரும்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "A stylized animated fort with glowing golden walls cracks only when a tiny red shadow loosens its inner keystone, then shines strong once trust and vigilance guard the inside too.",
+        "graphics_and_overlays": "Icon flow: 'Hidden Enmity Among Close Kin ➔ Deep, Ruinous Danger'",
+        "audio_and_sfx": "Steady strings + resonant temple-bell chime.",
+        "on_screen_caption_en": "Secret enmity inside your closest circle brings deep, serious danger."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "Dawn breaks softly over the safe harbor granary as Velan checks the locked inner bolt one last time, looping smoothly back toward the great teak gate.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #885 · Chapter 89: Enmity Within'",
+        "audio_and_sfx": "Calm harbor bell + gentle wave resolve.",
+        "on_screen_caption_en": "Strong outer walls mean nothing if someone inside pulls out the lock."
+      }
+    ]
+  }
+}
