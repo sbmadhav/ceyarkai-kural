@@ -1,0 +1,133 @@
+{
+  "kural_number": 1038,
+  "chapter_number": 104,
+  "chapter_name_tamil": "உழவு",
+  "chapter_name_english": "Farming",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Great School Pumpkin Patch Stampede",
+  "target_duration_seconds": 49,
+  "target_age_group": "5–12 years",
+  "core_moral": "Nourishing soil with manure matters even more than ploughing, and after weeding a crop, guarding it carefully matters even more than watering it.",
+  "master_script": {
+    "hook_0_to_3s": "CRUNCH! CRUNCH! MOO! Three mischievous goats and a bouncy calf marched straight through the school garden gate!",
+    "story": "Fifth-grader Velan had spent an entire month tending his class pumpkin patch. He dug neat rows, mixed in rich compost, tugged out every spiky weed, and watered the vines twice a day until plump orange pumpkins glowed among the leaves. Exhausted, he tossed the broken gate latch into the grass and muttered, 'The hard part is done!' The very next morning, a parade of neighborhood goats, a curious calf, and two bold rabbits trotted right through the open gap—nibbling tender shoots, tipping the watering can, and rolling his prize pumpkin across the yard like a soccer ball! Velan chased them in mismatched slippers, then hammered the latch tight with a laugh: growing a crop is only half the job if you forget to guard it.",
+    "kural_narration": {
+      "tamil_line1": "ஏரினும் நன்றால் எருவிடுதல் கட்டபின்",
+      "tamil_line2": "நீரினும் நன்றதன் காப்பு.",
+      "pronunciation_syllables": "E-ri-num Nan-draal E-ru-vi-du-dhal Kat-ta-pin | Nee-ri-num Nan-dra-dhan Kaap-pu",
+      "iso_15919": "ēriṉum naṉṟāl eruviṭutal kaṭṭapiṉ / nīriṉum naṉṟataṉ kāppu.",
+      "recitation_cadence_note": "Lively, rhythmic teaching tempo (~94 BPM). Emphasize the paired comparisons—'ஏரினும்' (than ploughing) against 'எருவிடுதல்' (manuring), pause crisply after 'கட்டபின்' (after weeding), then contrast 'நீரினும்' (than watering) with a sturdy, decisive landing on 'காப்பு' (guarding)."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar maps out the five essential steps of farming: ploughing, adding manure, weeding, watering, and protecting. Feeding the soil with good manure helps even more than ploughing, and once weeds are cleared, guarding the field from harm matters even more than watering!",
+    "memorable_closing_line": "Plough, feed, weed, water, and always lock the garden gate!"
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Energetic, expressive 2.5D comic storybook animation with bouncy slapstick motion, warm schoolyard sunlight, bright pumpkin oranges, and lush vine greens.",
+      "color_palette": [
+        "#E76F51 (Prize Pumpkin Orange)",
+        "#386641 (Garden Vine Green)",
+        "#F4A261 (Wooden Fence Honey)",
+        "#219EBC (Watering Can Blue)",
+        "#FFF8F0 (Chalky Schoolyard Cream)"
+      ],
+      "character_design": "Velan (age 10): energetic fifth-grader with messy hair, rolled-up khaki shorts, green school vest, wearing one red and one blue slipper during the chase. Supporting cast: three expressive speckled goats, a wide-eyed brown-and-white calf, and two cheeky grey rabbits.",
+      "motion_graphics_and_icons": "Comic sound-effect bursts ('CRUNCH!', 'MOO!'), a 5-step farming checklist badge (Plough -> Manure -> Weed -> Water -> Guard!), golden Olai Chuvadi scroll bordered by pumpkin vines, and a sturdy padlock icon snapping shut."
+    },
+    "audio_direction": {
+      "bgm": "Starts with bouncy pizzicato strings and quirky woodblock percussion (114 BPM) for the comic stampede; switches to upbeat acoustic banjo and handclaps during Velan's gardening montage; transitions at 0:24 to crisp Tamil veena and mridangam; wraps up at 0:43 with a cheerful brass-and-guitar cadence.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Loud leafy crunch + playful goat bleat + cheerful calf moo"
+        },
+        {
+          "time": "0:06",
+          "cue": "Spade dig + compost scoop + weed-pluck pop + watering can sprinkle"
+        },
+        {
+          "time": "0:12",
+          "cue": "Creaking broken wooden gate swinging wide open"
+        },
+        {
+          "time": "0:16",
+          "cue": "Tin watering can clatter + bouncy pumpkin rolling boing"
+        },
+        {
+          "time": "0:24",
+          "cue": "Wooden clapper + golden palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Crisp hammer tap-tap + sturdy gate latch click"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Playful bold rounded font with deep forest-green outline, bright white fill, and '#E76F51' pumpkin-orange karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Three speckled goats and a bouncy calf burst right through an unlatched wooden schoolyard gate into a sunny pumpkin patch, chomping big green leaves!",
+        "graphics_and_overlays": "Bold comic action bursts: 'CRUNCH!' · 'MOO!'",
+        "audio_and_sfx": "Leafy crunching + goat bleat + lively pizzicato sting.",
+        "on_screen_caption_en": "CRUNCH! MOO! Goats and a calf marched into the school garden! 🐐"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Quick montage of Velan digging tidy rows, spreading compost, pulling weeds, and watering glowing pumpkins—then tossing the broken gate latch aside with a tired sigh.",
+        "graphics_and_overlays": "Checklist ticks: 'Plough ✅ · Manure ✅ · Weed ✅ · Water ✅ · Latch ❌'",
+        "audio_and_sfx": "Rhythmic garden tool sounds + hollow clunk of dropped latch.",
+        "on_screen_caption_en": "Velan did all the garden work—except fixing the broken gate latch."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Total comic chaos: a goat knocks over the blue watering can, two rabbits hop over vines, and the calf nudges Velan's biggest orange pumpkin rolling across the grass like a soccer ball.",
+        "graphics_and_overlays": "Dotted motion trail following the rolling pumpkin across the yard.",
+        "audio_and_sfx": "Clattering can + cartoon hoofbeats + rolling thump.",
+        "on_screen_caption_en": "Goats, rabbits, and a calf turned his prize pumpkin into a soccer ball!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Velan shoos the giggling animals out in mismatched slippers, rescues the dusty pumpkin, and hammers a sturdy wooden bolt onto the gate with a grin.",
+        "graphics_and_overlays": "Sturdy golden shield icon clicking onto the garden gate.",
+        "audio_and_sfx": "Crisp hammer taps + triumphant latch snap.",
+        "on_screen_caption_en": "Growing a crop is only half the job if you forget to guard it!"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A glowing Olai Chuvadi unfurls above the neatly fenced pumpkin patch. Each Tamil seer highlights in crisp 4+3 cadence with a bouncing golden leaf marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + karaoke highlight + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+        "on_screen_caption_en": "ஏரினும் நன்றால் எருவிடுதல் கட்டபின் / நீரினும் நன்றதன் காப்பு."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Animated five-step farm wheel turning smoothly: Plough -> Manure (bigger glow!) -> Weed -> Water -> Guard Fence (biggest protective glow around thriving crops!).",
+        "graphics_and_overlays": "Icon comparison: 'Manure > Ploughing · Guarding > Watering!'",
+        "audio_and_sfx": "Upbeat acoustic strings + crisp bell chimes for each step.",
+        "on_screen_caption_en": "Manuring beats ploughing, and guarding crops beats even watering!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:49",
+        "visual_action": "Velan gives the locked gate a confident double-pat while the three goats peek politely over the fence from outside, framing smoothly back toward Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1038 · Chapter 104: Farming'",
+        "audio_and_sfx": "Cheerful guitar finish + playful friendly goat bleat.",
+        "on_screen_caption_en": "Plough, feed, weed, water, and always lock the garden gate! 🔒🎃"
+      }
+    ]
+  }
+}

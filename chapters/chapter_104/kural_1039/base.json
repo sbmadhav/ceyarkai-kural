@@ -1,0 +1,133 @@
+{
+  "kural_number": 1039,
+  "chapter_number": 104,
+  "chapter_name_tamil": "உழவு",
+  "chapter_name_english": "Farming",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Mango Orchard That Sulked",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "A field needs its owner's personal visits and loving care; if the owner stays home and neglects it, the land will sulk like a hurt loved one and withhold its harvest.",
+  "master_script": {
+    "hook_0_to_3s": "Day one, I waited for his footsteps. Day ten, I crossed my roots and hid every last sweet mango.",
+    "story": "A proud little mango orchard sat on the edge of a quiet village, listening every sunrise for the crunch of its owner's sandals. Seasons ago, the owner walked between the trunks daily, brushing off beetles, clearing dry twigs, and watering each tree himself. Lately, though, he stayed on his shady porch playing board games and only called out instructions from afar. Feeling completely forgotten, the orchard turned grumpy. One by one, the trees drooped their branches, tucked their blossoms tight, and refused to drop a single golden fruit. Only when the owner finally stepped barefoot onto the dusty soil, checked every tangled limb with his own hands, and poured fresh water did the orchard forgive him and fill the breeze with sweet mango scent.",
+    "kural_narration": {
+      "tamil_line1": "செல்லான் கிழவன் இருப்பின் நிலம்புலந்து",
+      "tamil_line2": "இல்லாளின் ஊடி விடும்.",
+      "pronunciation_syllables": "Sel-laan Ki-zha-van I-rup-pin Ni-lam-pu-lan-dhu | Il-laa-lin Oo-di Vi-dum",
+      "iso_15919": "cellāṉ kiḻavaṉ iruppiṉ nilampulantu / illāḷiṉ ūṭi viṭum.",
+      "recitation_cadence_note": "Expressive, gentle storytelling cadence (~88 BPM). Give slightly wistful emphasis to 'செல்லான் கிழவன் இருப்பின்' (if the owner stays away), pause softly after 'நிலம்புலந்து', and deliver 'இல்லாளின் ஊடி விடும்' with playful, affectionate charm."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar uses a clever, heartfelt comparison: if a farmer stays at home instead of visiting and tending the field in person, the land feels neglected—just like a loved one who sulks when ignored—and stops giving its rich harvest!",
+    "memorable_closing_line": "Fields, like friendships, only bloom when you actually show up."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Lush, whimsical 2.5D animated nature fable where mango trees have subtle expressive silhouettes in their swaying canopies and tangled roots, painted in warm mango golds and deep orchard greens.",
+      "color_palette": [
+        "#FFB703 (Ripe Mango Gold)",
+        "#3A5A40 (Orchard Canopy Green)",
+        "#BC6C25 (Warm Orchard Earth)",
+        "#E07A5F (Porch Terracotta Tile)",
+        "#F2E8CF (Morning Breeze Cream)"
+      ],
+      "character_design": "The Mango Orchard (narrator): a lively cluster of five expressive mango trees whose drooping twigs look like crossed arms when pouting and lift like welcoming branches when happy. The Owner: a friendly middle-aged villager in a crisp cotton shirt and veshti who shifts from distracted porch lounging to barefoot hands-on care.",
+      "motion_graphics_and_icons": "Flipping wooden calendar leaves ('Day 1... Day 10'), playful grumpy puff-clouds curling off pouting tree crowns, golden Olai Chuvadi scroll cradled by mango leaves, and floating golden scent ribbons."
+    },
+    "audio_direction": {
+      "bgm": "Begins with playful solo flute and muted strings (90 BPM) capturing the orchard's witty pout; slows gently with wistful acoustic guitar as the trees droop; transitions at 0:24 to warm Tamil veena and soft ghatam; blooms at 0:43 into a joyful, breezy folk melody.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Rustling dry mango leaves + playful wooden creak of crossing roots"
+        },
+        {
+          "time": "0:07",
+          "cue": "Distant wooden board-game dice rattle from the porch"
+        },
+        {
+          "time": "0:13",
+          "cue": "Soft sighing wind as leafy branches droop downward"
+        },
+        {
+          "time": "0:19",
+          "cue": "Barefoot footsteps crunching on orchard soil + splash of cool water"
+        },
+        {
+          "time": "0:24",
+          "cue": "Sweet wind-chime flutter + golden palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Gentle thump of ripe golden mangoes + cheerful bird chirp"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded serif-sans hybrid with deep orchard-green outline, warm cream fill, and '#FFB703' mango-gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Low-angle view from inside a mango grove: thick roots fold playfully over each other while leafy branches tuck bright golden mangoes out of sight as an empty footpath stretches to a distant house.",
+        "graphics_and_overlays": "Hand-lettered counter flipping: 'Day 1 ➔ Day 10 · Still no footsteps!'",
+        "audio_and_sfx": "Rustling leaves + playful woody root creak.",
+        "on_screen_caption_en": "Day ten with no footsteps—so I hid every last mango! 🥭"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "In the background, the owner lounges on his cool veranda playing a wooden board game and waving vaguely toward the grove, while weeds creep around the mango trunks.",
+        "graphics_and_overlays": "Soft thought bubble above a tree: 'Does he even remember us?'",
+        "audio_and_sfx": "Rattling game pieces + distant breezy flute.",
+        "on_screen_caption_en": "The owner stayed on his porch instead of visiting his orchard."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "The orchard trees visibly sulk—canopies drooping like pouty shoulders, blossoms closing tight, leaving the harvest baskets sitting completely empty.",
+        "graphics_and_overlays": "Playful little sulk-cloud puff floating above the drooping trees.",
+        "audio_and_sfx": "Sighing orchard wind + wistful plucked string note.",
+        "on_screen_caption_en": "Feeling forgotten, the orchard sulked and hid all its fruit."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "The owner walks out barefoot onto the warm dirt, gently trims tangled dry twigs with his own hands, and pours water around the roots—making the branches perk up in bright blossoms!",
+        "graphics_and_overlays": "Golden blossom sparkles swirling from his hands into the unfurling scroll.",
+        "audio_and_sfx": "Barefoot crunch + refreshing water pour + bright chime.",
+        "on_screen_caption_en": "When he finally showed up himself, the orchard bloomed again!"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A sunlit Olai Chuvadi unfurls beneath swaying mango boughs. Each Tamil seer glows in 4+3 rhythm with a bouncing golden mango-blossom marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + syllable highlight + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and gentle ghatam accompanying clear Kural recitation.",
+        "on_screen_caption_en": "செல்லான் கிழவன் இருப்பின் நிலம்புலந்து / இல்லாளின் ஊடி விடும்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Split contrast: an ignored field turning dry and shy versus a personally visited field bursting with ripe mangoes, butterflies, and smiling care.",
+        "graphics_and_overlays": "Warm icon note: 'Personal Care ➔ Happy, Generous Earth!'",
+        "audio_and_sfx": "Warm acoustic strings + cheerful orchard birdsong.",
+        "on_screen_caption_en": "Neglect your field and it sulks like a hurt friend—visit it daily!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "A ripe golden mango drops gently into the owner's outstretched hands as the orchard sways happily in morning sunlight, framing cleanly back to the grove path.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1039 · Chapter 104: Farming'",
+        "audio_and_sfx": "Breezy flute finale + gentle chime.",
+        "on_screen_caption_en": "Fields, like friendships, only bloom when you show up. 🌳✨"
+      }
+    ]
+  }
+}
