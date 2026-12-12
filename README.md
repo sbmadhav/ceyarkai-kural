@@ -18,8 +18,7 @@
 
 ---
 
-> **அகர முதல எழுத்தெல்லாம் ஆதி**
-> **பகவன் முதற்றே உலகு.**
+> ### அகர முதல எழுத்தெல்லாம் ஆதி<br>பகவன் முதற்றே உலகு.
 >
 > *"Every word begins with 'A', and every wonder in our universe begins from One Great Source!"*
 > Kural 1, closing line of the English kids' script
