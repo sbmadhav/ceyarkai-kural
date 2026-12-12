@@ -1,0 +1,133 @@
+{
+  "kural_number": 1010,
+  "chapter_number": 101,
+  "chapter_name_tamil": "நன்றியில்செல்வம்",
+  "chapter_name_english": "Wealth without Benefaction",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Mystery of the Village Baker's Empty Grain Chest",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "When generous, noble people temporarily run short after helping others, their hardship is as brief as a rain cloud resting dry before filling up and pouring again.",
+  "master_script": {
+    "hook_0_to_3s": "An empty wooden grain chest in the village baker's house had the whole street puzzled.",
+    "story": "After a fierce river flood, village grain-keeper and baker Chellappa handed out sack after sack of millet and warm flatbreads until his own storeroom echoed hollow. Younger neighbors worried he had given away his livelihood for good, whispering by the well. Then a seasoned farmer pointed up at the pale afternoon sky: after pouring rain over thirsty rice fields, a monsoon cloud drifts thin and empty for a short spell—never forever. Sure enough, grateful traders and villagers soon filled Chellappa's courtyard with fresh harvests and bakery orders, and his generous chest brimmed once more.",
+    "kural_narration": {
+      "tamil_line1": "சீருடைச் செல்வர் சிறுதுனி மாரி",
+      "tamil_line2": "வறங்கூர்ந் தனையது உடைத்து.",
+      "pronunciation_syllables": "See-ru-taich Chel-var Si-ru-dhu-ni Maa-ri | Va-ran-goorn Tha-nai-ya-dhu U-tait-hthu",
+      "iso_15919": "cīruṭaic celvar ciṟutuṉi māri / vaṟaṅkūrn taṉaiyatu uṭaittu.",
+      "recitation_cadence_note": "Hopeful, lyrical folktale cadence (~88 BPM). Give warm dignity to 'சீருடைச் செல்வர்' ('seerutaich chelvar'), pause cleanly after 'மாரி' ('maari'—rain cloud), and let 'வறங்கூர்ந் தனையது உடைத்து' ('varangoorn thanaiyadhu utaiththu') resolve with reassuring calm."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar closes this chapter with a comforting promise: when generous people who share their wealth run low for a short while, it is only like a rain cloud temporarily running dry after watering the earth. Just as the cloud fills up and rains again, their goodness brings plenty right back.",
+    "memorable_closing_line": "A generous heart running low is just a rain cloud resting before its next shower."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Warm, timeless 2.5D folktale animation with golden earthen village courtyards, softly glowing monsoon clouds shifting from pale dry white to deep silver-blue rain, and rich hand-painted wood and grain textures.",
+      "color_palette": [
+        "#0284C7 (Monsoon Cloud Blue)",
+        "#F59E0B (Harvest Millet Gold)",
+        "#9A3412 (Earthen Oven Terracotta)",
+        "#E2E8F0 (Resting Cloud Silver)",
+        "#166534 (Revived Paddy Green)"
+      ],
+      "character_design": "Chellappa (age 50s): calm, sturdy village baker and grain-keeper with flour-dusted forearms and a clean cotton dhoti; curious neighbors peeking past a carved wooden doorway; a weathered village farmer gesturing gently toward the sky above lush green paddy fields.",
+      "motion_graphics_and_icons": "Subtle echo rings inside the empty wooden grain chest, a graceful time-lapse sky arc showing a thin white cloud gathering ocean mist into a lush raincloud, and a golden Olai Chuvadi scroll bordered by silver raindrop motifs."
+    },
+    "audio_direction": {
+      "bgm": "Curious plucked santoor and soft tabla folktale pulse (96 BPM) opening the mystery of the empty chest; swells at 0:11 into airy flute harmonics as the camera tilts to the sky; shifts at 0:24 to serene classical Tamil veena; finishes at 0:43 with an uplifting symphonic flute and strings resolution.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Hollow wooden lid knock + soft mysterious echo inside the empty chest"
+        },
+        {
+          "time": "0:06",
+          "cue": "Soft village murmurs + rustling burlap grain sacks"
+        },
+        {
+          "time": "0:12",
+          "cue": "Gentle high-altitude wind whoosh + shimmering mist gathering into clouds"
+        },
+        {
+          "time": "0:18",
+          "cue": "Joyful wooden cart wheels + cascading golden millet pouring into baskets"
+        },
+        {
+          "time": "0:24",
+          "cue": "Crystalline water-bell chime + golden palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Soft refreshing rain-patter fade + warm concluding chord"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic rounded storybook font with deep indigo outline, crisp white fill, and '#0284C7' to '#F59E0B' syllable karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Inside a cozy terracotta village bakery, the lid of a grand carved wooden grain chest lifts open to reveal it completely empty, while puzzled neighbors peek in through the sunlit doorway.",
+        "graphics_and_overlays": "Soft mystery vignette: 'WHERE DID ALL THE GRAIN GO?'",
+        "audio_and_sfx": "Hollow wooden knock + curious santoor pluck.",
+        "on_screen_caption_en": "An empty grain chest in the baker's house puzzled the whole street."
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Brief warm flashback of baker Chellappa handing sacks of millet and warm flatbreads to flood-hit families, cutting back to younger neighbors whispering worriedly by the village well.",
+        "graphics_and_overlays": "Warm glow trail connecting Chellappa's sacks to grateful neighbors.",
+        "audio_and_sfx": "Gentle tabla pulse + soft murmured chatter.",
+        "on_screen_caption_en": "Chellappa shared every sack after the flood—neighbors feared he'd stay empty."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "A seasoned farmer points upward: high above green rice fields, a thin, pale white cloud slowly gathers golden ocean mist, swelling once more into a rich blue rain cloud.",
+        "graphics_and_overlays": "Smooth sky animation: 'Empty Cloud ➔ Refills ➔ Pours Again!'",
+        "audio_and_sfx": "Airy bamboo flute + soft gathering-cloud breeze.",
+        "on_screen_caption_en": "Look up—even a rain cloud drifts thin for a while after watering fields!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Grateful villagers and traders arrive in Chellappa's courtyard with carts of fresh harvest millet and bakery orders, filling his wooden chest to the brim as a silver cloud ribbon unrolls the scroll.",
+        "graphics_and_overlays": "Golden grain shimmer transforming into the Olai Chuvadi scroll.",
+        "audio_and_sfx": "Cascading grain rustle + warm veena entrance.",
+        "on_screen_caption_en": "Soon grateful neighbors filled Chellappa's courtyard and chest again!"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A radiant Olai Chuvadi unfurls across a sunlit monsoon sky above emerald rice fields. Each Tamil seer glows in 4+3 rhythm with a bouncing silver-gold raindrop marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing raindrop marker + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+        "on_screen_caption_en": "சீருடைச் செல்வர் சிறுதுனி மாரி / வறங்கூர்ந் தனையது உடைத்து."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Poetic split visual: a generous rain cloud pours, rests briefly pale, then fills again with rainbow mist, mirrored below by Chellappa's bakery lamps glowing warmly for the whole village.",
+        "graphics_and_overlays": "Clean icon flow: 'Brief Dip of the Generous = Rain Cloud Resting Dry'",
+        "audio_and_sfx": "Uplifting orchestral strings + crystalline water-bell chime.",
+        "on_screen_caption_en": "When generous hearts run low, it's brief—like a rain cloud refilling."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "Chellappa lifts the lid of his overflowing millet chest and shares a warm flatbread with a passing child as gentle silver rain sparkles across the courtyard beyond.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1010 · Chapter 101: Wealth without Benefaction'",
+        "audio_and_sfx": "Warm acoustic-flute finale + gentle rain shimmer.",
+        "on_screen_caption_en": "A generous heart running low is just a rain cloud resting. 🌧️💛"
+      }
+    ]
+  }
+}

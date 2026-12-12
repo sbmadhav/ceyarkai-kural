@@ -1,0 +1,133 @@
+{
+  "kural_number": 1058,
+  "chapter_number": 106,
+  "chapter_name_tamil": "இரவு",
+  "chapter_name_english": "Mendicancy",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Village of Wooden Marionettes",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "Without people who sometimes need help and others who share with them, the whole wide world would be as lifeless as wooden puppets pulled on strings.",
+  "master_script": {
+    "hook_0_to_3s": "'Stop pulling the strings for one second!' called puppet-maker Velan.",
+    "story": "In an old Tamil courtyard workshop, master artisan Velan carved a miniature town of painted wooden puppets—merchants, farmers, and palace guards—that marched briskly back and forth whenever his apprentice Kavi tugged their cords. Kavi stared at the gleaming wooden stage: every figure walked in neat rows, yet not one ever needed a hand, asked for a drink of water, or paused to share a handful of grain. Velan laid the wooden crossbars down. Without real people needing help and caring for one another, even our vast, green earth would be nothing more than wooden puppets clicking back and forth.",
+    "kural_narration": {
+      "tamil_line1": "இரப்பாரை இல்லாயின் ஈர்ங்கண்மா ஞாலம்",
+      "tamil_line2": "மரப்பாவை சென்றுவந் தற்று.",
+      "pronunciation_syllables": "I-rap-paa-rai Il-laa-yin Eern-gan-maa Gnaa-lam | Ma-rap-paa-vai Sen-dru-van That-ru",
+      "iso_15919": "irappārai illāyiṉ īrṅkaṇmā ñālam / marappāvai ceṉṟuvan taṟṟu.",
+      "recitation_cadence_note": "Reflective, storytelling tempo (~88 BPM). Let 'eernganmaa gnaalam' (the cool, wide earth) sound spacious and grand, pause clearly after 'gnaalam', and give crisp, wooden-clack articulation to 'marappaavai · sendruvan · thatru'."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar imagines a world where nobody ever needs help or asks for anything. Without the chance to give, care, and look out for one another, all our busy comings and goings across this cool, wide Earth would be as hollow as wooden marionettes moving on strings.",
+    "memorable_closing_line": "Helping one another is the heartbeat that turns wooden puppets into a living world."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Rich folk-art 2.5D animated vignette inspired by traditional Tamil Bommalattam (string puppetry), with carved teakwood grain, warm oil-lamp shadows, and hand-painted mineral pigments.",
+      "color_palette": [
+        "#6F4E37 (Carved Teakwood Brown)",
+        "#D4A373 (Oil-Lamp Ochre)",
+        "#2A9D8F (Cool Earth Jade)",
+        "#C1121F (Puppet Paint Vermilion)",
+        "#FDF0D5 (Courtyard Parchment)"
+      ],
+      "character_design": "Velan: seasoned village puppet-maker with wood-shavings on his cotton veshti and nimble hands. Kavi (age 11): observant apprentice holding a wooden string-control crossbar. Painted wooden marionettes with hinged elbows and blank, glossy smiles marching mechanically on a miniature stage.",
+      "motion_graphics_and_icons": "Visible golden puppet-strings fading away as painted wooden figures transition into lively, warm-hearted neighbors sharing water and fruit across a lush green globe."
+    },
+    "audio_direction": {
+      "bgm": "Opens with rhythmic wooden xylophone and clacking castanets (100 BPM) mimicking marionettes; halts suddenly into thoughtful silence at 0:15; blossoms into warm Tamil mridangam-free bamboo flute and veena at 0:24; expands into a lively folk-orchestra finale at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Sharp wooden marionette clack + taut string snap"
+        },
+        {
+          "time": "0:06",
+          "cue": "Mechanical rhythmic click-clack of wooden puppet feet marching"
+        },
+        {
+          "time": "0:15",
+          "cue": "Soft wooden thud as control crossbars are set down on the workbench"
+        },
+        {
+          "time": "0:20",
+          "cue": "Gentle heartbeat pulse transforming into warm courtyard breeze"
+        },
+        {
+          "time": "0:24",
+          "cue": "Golden palm-leaf scroll unfurl + classical veena chord"
+        },
+        {
+          "time": "0:44",
+          "cue": "Cheerful village laughter + bright flute flourish"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical lower-middle safe zone. Bold folk-storybook typeface in parchment cream with deep teakwood outline and '#D4A373' ochre syllable highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Master puppet-maker Velan raises a hand toward a miniature Bommalattam stage as rows of painted wooden figures freeze mid-step on their strings.",
+        "graphics_and_overlays": "Bold dialogue burst: 'STOP PULLING THE STRINGS!'",
+        "audio_and_sfx": "Crisp wooden clack + sudden string halt.",
+        "on_screen_caption_en": "'Stop pulling the strings for one second!' called Velan."
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Apprentice Kavi tugs wooden crossbars as painted merchants, farmers, and guards march mechanically back and forth without ever looking at one another.",
+        "graphics_and_overlays": "Subtle dotted motion-arrows showing stiff back-and-forth puppet paths.",
+        "audio_and_sfx": "Rhythmic wooden xylophone + mechanical click-clack footsteps.",
+        "on_screen_caption_en": "Every wooden puppet marched neatly, never needing or helping anyone."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Kavi pauses and notices the puppets' hollow, frozen smiles—not one pauses to share water or lend a hand. Velan gently sets the strings down on the table.",
+        "graphics_and_overlays": "Puppet strings softly fading into mist.",
+        "audio_and_sfx": "Wooden crossbar thud + quiet thoughtful pause.",
+        "on_screen_caption_en": "Nobody ever paused to ask for help—or to share."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "The camera pans from the silent puppet stage out through the courtyard arch to real villagers greeting, helping, and sharing baskets in warm sunlight.",
+        "graphics_and_overlays": "Glowing ribbon: 'Caring & Sharing = A Living World!'",
+        "audio_and_sfx": "Gentle heartbeat pulse + rising bamboo flute.",
+        "on_screen_caption_en": "Without helping one another, the world is just wood on strings."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi unrolls above the sunlit courtyard. Each Tamil seer glows in 4+3 cadence as a miniature carved wooden bird hops across the words.",
+        "graphics_and_overlays": "Full Tamil couplet on golden scroll + clear phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and flute accompanying crisp Kural recitation.",
+        "on_screen_caption_en": "இரப்பாரை இல்லாயின் ஈர்ங்கண்மா ஞாலம் / மரப்பாவை சென்றுவந் தற்று."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Split comparison: on the left, stiff wooden marionettes pacing alone; on the right, a vibrant green Earth full of kids and neighbors lending helping hands.",
+        "graphics_and_overlays": "Clean icon flow: 'No Asking & Giving ➔ Wooden Puppets | Mutual Care ➔ Living Earth'",
+        "audio_and_sfx": "Warm folk strings + gentle chime shimmer.",
+        "on_screen_caption_en": "Without asking and giving, even our wide Earth feels like a puppet show."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "Velan and Kavi step outside to share cool water with a passing traveler while the wooden stage sits quietly behind them, looping neatly to Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1058 · Chapter 106: Mendicancy'",
+        "audio_and_sfx": "Uplifting flute cadence + warm wooden chime.",
+        "on_screen_caption_en": "Helping one another turns wooden puppets into a living world."
+      }
+    ]
+  }
+}

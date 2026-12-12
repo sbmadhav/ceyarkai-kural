@@ -1,0 +1,2293 @@
+{
+  "chapter_number": 102,
+  "kural_range": [
+    1011,
+    1020
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 1011,
+      "chapter_number": 102,
+      "chapter_name_tamil": "நாணுடைமை",
+      "chapter_name_english": "Shame",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Two Kinds of Blushing: Shyness vs. Conscience",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "True moral shame is shrinking back from unworthy actions, which is completely different from ordinary bashfulness or shyness.",
+      "master_script": {
+        "hook_0_to_3s": "\"You blushed on stage, so you must be shy about everything!\"",
+        "story": "Nithin teased Kavya after the school craft fair, where her cheeks had turned pink during the applause for her clay lantern. Minutes later, while packing up the classroom, Nithin spotted an unguarded jar of extra gold-star stickers on the teacher's desk. Nobody was looking. His fingers hovered over the lid, then suddenly curled back as his ears turned bright red. Kavya caught the moment and laughed softly. \"See? Getting bashful in front of a crowd is one thing. Pulling your hand back from taking what isn't yours—that's real conscience.\"",
+        "kural_narration": {
+          "tamil_line1": "கருமத்தால் நாணுதல் நாணுத் திருநுதல்",
+          "tamil_line2": "நல்லவர் நாணுப் பிற.",
+          "pronunciation_syllables": "Ka-ru-mat-thaal Naa-nu-dhal Naa-nuth Thi-ru-nu-dhal | Nal-la-var Naa-nup Pi-ra",
+          "iso_15919": "karumattāl nāṇutal nāṇut tirunutal / nallavar nāṇup piṟa.",
+          "recitation_cadence_note": "Clear, thoughtful, conversational cadence (~88 BPM). Emphasize 'கருமத்தால்' ('karumaththaal' — by one's deeds) and 'நாணுதல் நாணுத்' cleanly, pause lightly after 'திருநுதல்', then deliver 'நல்லவர் நாணுப் பிற' with a crisp, distinguishing lift."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar draws a sharp line between two kinds of blushing. Ordinary shyness—like feeling bashful on a stage—is just a natural, gentle habit. Real 'Naanam' is the inner brake that makes a good person shrink away from doing something wrong!",
+        "memorable_closing_line": "Shyness fades in a crowd, but a good conscience stops a wrong hand in the dark."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, expressive 2.5D storybook animation with crisp classroom daylight, soft pastel paper-craft textures, and playful expressive blush glows.",
+          "color_palette": [
+            "#E76F51 (Honest Blush Coral)",
+            "#2A9D8F (Classroom Teal)",
+            "#E9C46A (Gold-Star Amber)",
+            "#264653 (Chalkboard Slate)",
+            "#FAF3E0 (Craft Paper Cream)"
+          ],
+          "character_design": "Kavya (age 10): braided hair with a teal ribbon, paint-smudged apron over a cotton kurti, carrying a miniature terracotta lantern. Nithin (age 9): wavy hair, striped t-shirt, expressive eyebrows and oversized backpack. Sunlit school craft room with wooden desks, paper garlands, and a glass sticker jar.",
+          "motion_graphics_and_icons": "Split-screen comparison badges ('Stage Shyness' vs. 'Moral Brake'), glowing gold-star sparkles, subtle conscience-compass icon above Nithin's hand, and an Olai Chuvadi scroll framed in warm terracotta borders."
+        },
+        "audio_direction": {
+          "bgm": "Playful marimba and acoustic guitar banter (106 BPM) during the teasing; dips to a quiet plucked-bass suspense beat at 0:11; warms into Tamil bamboo flute and veena at 0:24; resolves with bright, confident strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft auditorium applause fading into playful school-bell chime"
+            },
+            {
+              "time": "0:07",
+              "cue": "Glass jar lid clink + tiny sparkle shimmer"
+            },
+            {
+              "time": "0:13",
+              "cue": "Gentle comic 'halt' pluck + warm blush whoosh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + resonant veena chord"
+            },
+            {
+              "time": "0:43",
+              "cue": "Clean wooden clap + warm marimba cadence"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif with '#264653' slate outline, crisp white fill, and '#E9C46A' gold-amber syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Nithin grins and playfully pokes the air while walking beside Kavya out of the craft hall; Kavya holds her painted clay lantern with lightly rosy cheeks.",
+            "graphics_and_overlays": "Comic speech bubble popping in: 'Blushed on stage = shy about EVERYTHING?!'",
+            "audio_and_sfx": "Fading applause + bouncy marimba riff.",
+            "on_screen_caption_en": "\"You blushed on stage, so you must be shy about everything!\""
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Inside the empty craft room, Nithin spots a tall glass jar brimming with shiny gold-star stickers on the teacher's desk. He glances left, glances right, and reaches toward the lid.",
+            "graphics_and_overlays": "Sparkling star-jar glint + subtle arrow pointing to the unattended desk.",
+            "audio_and_sfx": "Ti-ptoe pizzicato bass + faint glass shimmer.",
+            "on_screen_caption_en": "Nobody was looking at the extra gold-star stickers..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Just inches from the lid, Nithin's fingers curl back on their own and his ears turn bright coral-pink. Kavya peeks from the doorway and smiles knowingly.",
+            "graphics_and_overlays": "Soft glowing 'STOP' conscience-compass icon appearing over Nithin's hand.",
+            "audio_and_sfx": "Clean plucked-string halt + warm blush chime.",
+            "on_screen_caption_en": "Nithin pulled his hand back on his own—ears turning red!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavya sets her lantern on a desk as two illustrated cards float between them: a shy smile on stage on the left, and an honest hand stepping back on the right.",
+            "graphics_and_overlays": "Split card graphic: 'Stage Shyness ≠ Moral Conscience (Naanam)'.",
+            "audio_and_sfx": "Warm bamboo flute rising smoothly.",
+            "on_screen_caption_en": "Shrinking from a wrong deed is real conscience!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An Olai Chuvadi golden palm-leaf scroll unfurls across the sunlit classroom window, illuminating each Tamil seer in 4+3 cadence.",
+            "graphics_and_overlays": "Full canonical Tamil couplet + bouncing gold-star syllable marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear recitation.",
+            "on_screen_caption_en": "கருமத்தால் நாணுதல் நாணுத் திருநுதல் / நல்லவர் நாணுப் பிற."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A lively visual contrast shows a child feeling bashful at a birthday song, then transitions to a child returning an extra eraser and refusing to cheat in a game.",
+            "graphics_and_overlays": "Clean badge flow: 'Ordinary Shyness (Natural)' vs. 'True Naanam (Refusing Wrong Deeds)'.",
+            "audio_and_sfx": "Uplifting acoustic guitar + gentle chime accents.",
+            "on_screen_caption_en": "Real Naanam is the inner brake that stops us from doing wrong."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Nithin neatly straightens the sticker jar on the teacher's desk and walks out laughing with Kavya, holding the classroom door open.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #1011 · Chapter 102: Shame (Naanudaimai)'.",
+            "audio_and_sfx": "Warm marimba-and-strings resolution.",
+            "on_screen_caption_en": "A good conscience stops a wrong hand in the dark."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1011,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Distinguishes natural bashfulness (இயல்பான கூச்சம்) from ethical conscience (தகாத செயலுக்கு நாணுதல்) in crisp, lively child-friendly Tamil grounded in Mu. Varadarajan and Parimelazhagar's commentary.",
+          "hook_0_to_3s": "\"மேடையில வெட்கப்பட்டியே, நீ எல்லாத்துக்கும் கூச்சப்படுவ போல!\"",
+          "story": "பள்ளி கைவினைக் கண்காட்சியில் தன் மண் விளக்குக்குக் கைதட்டல் கிடைத்ததும் காவியாவின் கன்னம் சிவந்தது. அதைப் பார்த்து நிதின் கிண்டல் செய்தான். கொஞ்ச நேரத்தில் வகுப்பறையை அடுக்கும்போது, ஆசிரியர் மேசையில் தங்க நட்சத்திர ஸ்டிக்கர் ஜாடி திறந்திருப்பதை நிதின் பார்த்தான். யாரும் இல்லை. எடுப்பதற்காக நீண்ட அவன் கை சட்டெனப் பின்வாங்கியது; காதுகள் சிவந்தன. அதைப் பார்த்த காவியா மெல்லச் சிரித்தாள். \"பார்த்தியா? கூட்டத்தில் கூச்சப்படுவது வேறு. தவறான செயலைச் செய்யத் தயங்கிப் பின்வாங்குவதுதான் நிஜமான நாணம்!\"",
+          "kural_recitation": {
+            "tamil_text": "கருமத்தால் நாணுதல் நாணுத் திருநுதல்\nநல்லவர் நாணுப் பிற.",
+            "native_pronunciation_guide": "கரு-மத்-தால் · நா-ணு-தல் · நா-ணுத் · திரு-நு-தல் | நல்-ல-வர் · நா-ணுப் · பி-ற (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இரண்டு விதமான நாணத்தைத் திருவள்ளுவர் பிரித்துக் காட்டுகிறார். மேடையிலோ புது இடத்திலோ வரும் இயல்பான கூச்சம் வேறு வகையானது. ஆனால் செய்யத் தகாத தவறான செயலை நினைத்தாலே வெட்கப்பட்டு ஒதுங்குவதுதான் உண்மையான நாணுடைமை!",
+          "closing_line": "கூச்சம் கூட்டத்தில் மறையும்; நல்ல நாணம் இருட்டிலும் தவறான கையைத் தடுக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"மேடையில வெட்கப்பட்டியே, எல்லாத்துக்கும் கூச்சப்படுவ போல!\""
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "யாரும் இல்லாதபோது தங்க ஸ்டிக்கர் ஜாடியை நிதின் பார்த்தான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தானாகவே கை பின்வாங்கியது; நிதினின் காதுகள் சிவந்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தவறான செயலைத் தவிர்ப்பதுதான் நிஜமான நாணம்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கருமத்தால் நாணுதல் நாணுத் திருநுதல் / நல்லவர் நாணுப் பிற."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தகாத செயலுக்கு வெட்கப்பட்டு ஒதுங்குவதே உண்மையான நாணம்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நல்ல நாணம் இருட்டிலும் தவறான கையைத் தடுக்கும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1011,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Clarifies Thiruvalluvar's distinction between ordinary bashfulness (natural shyness) and principled moral shame (shrinking from unworthy deeds) using an everyday school craft-fair moment relatable to ages 5–12.",
+          "hook_0_to_3s": "\"You blushed on stage, so you must be shy about everything!\"",
+          "story": "Nithin teased Kavya after the school craft fair, where her cheeks had turned pink during the applause for her clay lantern. Minutes later, while packing up the classroom, Nithin spotted an unguarded jar of extra gold-star stickers on the teacher's desk. Nobody was looking. His fingers hovered over the lid, then curled right back as his ears turned bright red. Kavya caught the moment and laughed softly. \"See? Getting bashful in front of a crowd is one thing. Pulling your hand back from taking what isn't yours—that's real conscience.\"",
+          "kural_recitation": {
+            "tamil_text": "கருமத்தால் நாணுதல் நாணுத் திருநுதல்\nநல்லவர் நாணுப் பிற.",
+            "native_pronunciation_guide": "KUH-ru-mat-thaal NAA-nu-dhal NAA-nuth THI-ru-nu-dhal / NUL-la-var NAA-nup PI-ra"
+          },
+          "meaning": "Thiruvalluvar draws a clear line between two kinds of blushing. Ordinary shyness—like feeling bashful on a stage—is just a gentle, everyday habit. True 'Naanam' is the inner brake that makes a worthy person shrink away from doing something wrong!",
+          "closing_line": "Shyness fades in a crowd, but a good conscience stops a wrong hand in the dark.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"You blushed on stage, so you must be shy about everything!\""
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Nobody was looking at the extra gold-star stickers..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Nithin pulled his hand back on his own—ears turning red!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Shrinking from a wrong deed is real conscience!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கருமத்தால் நாணுதல் நாணுத் திருநுதல் / நல்லவர் நாணுப் பிற."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Real Naanam is the inner brake that stops us from doing wrong."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A good conscience stops a wrong hand in the dark."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1012,
+      "chapter_number": 102,
+      "chapter_name_tamil": "நாணுடைமை",
+      "chapter_name_english": "Shame",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "What Makes Humans Different from a Clever Monkey?",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Food, warmth, and basic life needs are shared by all living creatures; what truly sets noble humans apart is a living sense of moral shame.",
+      "master_script": {
+        "hook_0_to_3s": "A sleek forest macaque once boasted that he lived just like a king.",
+        "story": "Perched in a banyan tree above the village lane, Madan the macaque munched a sweet mango, wrapped a fallen crimson scarf around his furry shoulders, and patted his cozy nest. \"See, Weaverbird?\" he chattered to Chittu. \"Good food, warm cover, a family to guard—we animals have everything people have!\" Just then, Madan swung down and kicked over a squirrel's neat pile of nuts purely for mischief, laughing loudly. Below them, a village boy accidentally bumped a potter's clay bowl, flushed with regret, and hurried to set it safely upright. Chittu tilted her head. \"Every creature eats and stays warm, Madan. Stopping yourself from doing wrong—that is the special mark of true humanity.\"",
+        "kural_narration": {
+          "tamil_line1": "ஊணுடை எச்சம் உயிர்க்கெல்லாம் வேறல்ல",
+          "tamil_line2": "நாணுடைமை மாந்தர் சிறப்பு.",
+          "pronunciation_syllables": "Oo-nu-dai Ech-cham U-yirk-kel-laam Vae-ral-la | Naa-nu-dai-mai Maan-dhar Si-rap-pu",
+          "iso_15919": "ūṇuṭai eccam uyirkkellām vēṟalla / nāṇuṭaimai māntar ciṟappu.",
+          "recitation_cadence_note": "Lively, fable-like poise (~88 BPM). Group the everyday list ('Oonudai · echcham · uyirkkellaam · veralla') with steady even beats, pause briefly, then lift warmly into 'Naanudaimai · maandhar · sirappu' to spotlight the human distinction."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar points out that eating meals, staying clothed or sheltered, sleeping, and raising young are common to every living being. What truly makes a human being stand out as noble is having 'Naanudaimai'—a conscience that cares about right and wrong.",
+        "memorable_closing_line": "Every creature needs dinner and a cozy coat, yet conscience is the crown that makes us truly human."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant Panchatantra-inspired 2.5D storybook animation with dappled banyan-leaf sunlight, warm terracotta village paths, and expressive wildlife characters.",
+          "color_palette": [
+            "#386641 (Banyan Canopy Green)",
+            "#BC4749 (Fallen Scarf Crimson)",
+            "#F2CC8F (Ripe Mango Gold)",
+            "#6D597A (Dusk Plum Shadow)",
+            "#FFF8F0 (Clay Courtyard Cream)"
+          ],
+          "character_design": "Madan the macaque: agile brown-and-tan monkey with expressive amber eyes, dramatically draping a bright crimson cotton scarf over his shoulders. Chittu the baya weaverbird: bright golden-yellow crown, neat woven nest hanging from a banyan twig. Terracotta village lane below with a squirrel and a potter's stall.",
+          "motion_graphics_and_icons": "Playful checklist icons floating beside the banyan ('Food ✓ · Warmth ✓ · Shelter ✓'), contrasting with a radiant golden conscience-crown emblem in the second half."
+        },
+        "audio_direction": {
+          "bgm": "Mischievous tabla and plucked sitar groove (108 BPM) for Madan's boasting; pauses on a soft bamboo flute sigh at 0:18; flows into classical veena and mridangam at 0:24; ends with bright, uplifting acoustic strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rustling banyan leaves + crisp mango crunch"
+            },
+            {
+              "time": "0:08",
+              "cue": "Playful scarf-swoosh + weaverbird chirp"
+            },
+            {
+              "time": "0:13",
+              "cue": "Scattering acorns/nuts clatter + gentle terracotta bowl tap"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + clear veena resonance"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm flute trill + cheerful village bell chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold storybook rounded font with '#386641' forest-green outline, crisp white fill, and '#F2CC8F' mango-gold highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Madan the macaque strikes a royal pose on a sunlit banyan branch with a crimson scarf draped like a cape and a ripe mango held like a scepter.",
+            "graphics_and_overlays": "Hand-drawn doodle crown tilting comically over Madan's head.",
+            "audio_and_sfx": "Banyan breeze + playful sitar flourish.",
+            "on_screen_caption_en": "A forest macaque boasted he lived just like a king."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Madan gestures proudly at his mango, scarf, and leafy branch while Chittu the weaverbird listens calmly from her hanging woven nest.",
+            "graphics_and_overlays": "Floating leaf-checklist: 'Food ✓ · Warmth ✓ · Home ✓'.",
+            "audio_and_sfx": "Lively tabla rhythm + crisp bird chirps.",
+            "on_screen_caption_en": "\"Food, warmth, shelter—we share all of that with humans!\""
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Madan swings down and kicks a little squirrel's nut pile everywhere, cackling; nearby, a village boy bumps a potter's clay bowl, looks genuinely sorry, and carefully sets it upright.",
+            "graphics_and_overlays": "Subtle split highlight comparing careless mischief vs. quiet care.",
+            "audio_and_sfx": "Clattering nuts + soft clay-bowl tap + gentle flute note.",
+            "on_screen_caption_en": "Madan wrecked a squirrel's stash; the boy fixed his mistake."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Chittu glides down to a sunlit twig beside Madan, who scratches his head as the fallen scarf slips off his shoulder.",
+            "graphics_and_overlays": "Glowing icon appearing above the village lane: 'Conscience = Human Excellence'.",
+            "audio_and_sfx": "Warm bamboo flute melody lifting into transition.",
+            "on_screen_caption_en": "Stopping yourself from wrong is what truly sets humans apart."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls across the dappled banyan canopy while each Tamil seer glows in 4+3 cadence.",
+            "graphics_and_overlays": "Full canonical Tamil couplet + bouncing golden-leaf marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear recitation.",
+            "on_screen_caption_en": "ஊணுடை எச்சம் உயிர்க்கெல்லாம் வேறல்ல / நாணுடைமை மாந்தர் சிறப்பு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A warm montage shows birds eating berries, deer resting under trees, and children sharing meals—then highlights a child choosing honesty and kindness even when unseen.",
+            "graphics_and_overlays": "Clean graphic: 'Shared by All Life: Food & Shelter' ➔ 'Human Crown: Moral Conscience'.",
+            "audio_and_sfx": "Uplifting acoustic strings + soft temple-bell chimes.",
+            "on_screen_caption_en": "All creatures eat and rest; conscience is what makes humans noble."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Sheepishly, Madan hops down and begins gathering the scattered nuts back for the surprised squirrel while Chittu nods approvingly from above.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #1012 · Chapter 102: Shame (Naanudaimai)'.",
+            "audio_and_sfx": "Cheerful flute trill + bright acoustic finish.",
+            "on_screen_caption_en": "Conscience is the crown that makes us truly human."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1012,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the fable in a familiar Tamil banyan-tree (ஆலமரம்) and weaverbird (தூக்கணாங்குருவி) world, faithfully reflecting Mu. Varadarajan and Parimelazhagar's emphasis that food, cover, and basic needs belong to all life while நாணுடைமை is humanity's hallmark.",
+          "hook_0_to_3s": "ஒரு காட்டுக் குரங்கு தானும் ராஜா மாதிரிதான் வாழ்கிறேன்னு பெருமை பேசியது.",
+          "story": "ஆலமரக் கிளையில் உட்கார்ந்த மதன் குரங்கு, இனிப்பான மாம்பழத்தைக் கடித்தபடி கீழே கிடந்த சிவப்புத் துண்டைத் தோளில் போட்டுக்கொண்டது. \"பார்த்தியா தூக்கணாங்குருவி? உணவு, வெதுவெதுப்பான போர்வை, கூடு—மனிதர்களுக்கு இருக்கும் எல்லாம் எனக்கும் இருக்கு!\" என்றது. அடுத்த நொடியே கீழே குதித்து, அணில் சேர்த்து வைத்த கொட்டைகளை விளையாட்டாகத் தட்டிவிட்டுச் சிரித்தது. பக்கத்தில் ஒரு கிராமத்துச் சிறுவன் தெரியாமல் குயவரின் மண்கலயத்தைத் தட்டிவிட்டான்; உடனே முகம் வாடி, பதறி எடுத்துப் பத்திரமாக வைத்தான். தூக்கணாங்குருவி சொன்னது: \"உணவும் உடையும் எல்லா உயிருக்கும் பொது, மதன். தவறு செய்ய வெட்கப்படுவதுதான் மனிதனுக்குத் தனிச் சிறப்பு.\"",
+          "kural_recitation": {
+            "tamil_text": "ஊணுடை எச்சம் உயிர்க்கெல்லாம் வேறல்ல\nநாணுடைமை மாந்தர் சிறப்பு.",
+            "native_pronunciation_guide": "ஊ-ணு-டை · எச்-சம் · உயிர்க்-கெல்-லாம் · வே-றல்-ல | நா-ணு-டை-மை · மாந்-தர் · சிறப்-பு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உணவு, உடை, உறக்கம் போன்ற அடிப்படைத் தேவைகள் உலகத்து எல்லா உயிர்களுக்கும் பொதுவானவை. ஆனால் மனிதர்களை உண்மையில் உயர்த்திக் காட்டும் தனிச்சிறப்பு எதுவென்றால், தவறான செயல்களைத் தவிர்த்து வாழும் நாணுடைமைதான்!",
+          "closing_line": "உணவும் உடையும் எல்லா உயிருக்கும் தேவை; ஆனால் மனிதனை உயர்த்தும் மகுடம் நாணுடைமைதான்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரு குரங்கு தானும் ராஜா போல வாழ்கிறேன் என்றது."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"உணவு, போர்வை, கூடு—மனிதரைப் போல எனக்கும் எல்லாம் இருக்கு!\""
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "குரங்கு அணில் கொட்டைகளைத் தட்டியது; சிறுவனோ தவறைத் திருத்தினான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தவறு செய்யத் தயங்குவதுதான் மனிதனின் தனிச்சிறப்பு."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊணுடை எச்சம் உயிர்க்கெல்லாம் வேறல்ல / நாணுடைமை மாந்தர் சிறப்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உணவும் உடையும் பொதுவானவை; நாணுடைமையே மனிதரின் சிறப்பு."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "மனிதனை உயர்த்தும் மகுடம் நாணுடைமைதான்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1012,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a lively banyan-tree fable with a macaque and weaverbird to bring Thiruvalluvar's contrast between universal biological needs and uniquely human moral conscience (Naanudaimai) to life for ages 5–12.",
+          "hook_0_to_3s": "A sleek forest macaque once boasted that he lived just like a king.",
+          "story": "Perched in a banyan tree above the village lane, Madan the macaque munched a sweet mango, wrapped a fallen crimson scarf around his shoulders, and patted his cozy branch. \"See, Weaverbird?\" he chattered to Chittu. \"Good food, warm cover, a family to guard—we animals have everything people have!\" Just then, Madan swung down and kicked over a squirrel's neat pile of nuts purely for mischief, laughing loudly. Below them, a village boy accidentally bumped a potter's clay bowl, flushed with regret, and hurried to set it safely upright. Chittu tilted her head. \"Every creature eats and stays warm, Madan. Stopping yourself from doing wrong—that is the special mark of true humanity.\"",
+          "kural_recitation": {
+            "tamil_text": "ஊணுடை எச்சம் உயிர்க்கெல்லாம் வேறல்ல\nநாணுடைமை மாந்தர் சிறப்பு.",
+            "native_pronunciation_guide": "OO-nu-dai ECH-cham OO-yirk-kel-laam VAE-ral-la / NAA-nu-dai-mai MAAN-dhar SI-rap-pu"
+          },
+          "meaning": "Thiruvalluvar points out that eating meals, staying sheltered, sleeping, and raising young are common to every living creature. What truly makes a human being stand out as noble is having 'Naanudaimai'—a conscience that cares about right and wrong.",
+          "closing_line": "Every creature needs dinner and a cozy coat, yet conscience is the crown that makes us truly human.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A forest macaque boasted he lived just like a king."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"Food, warmth, shelter—we share all of that with humans!\""
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Madan wrecked a squirrel's stash; the boy fixed his mistake."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Stopping yourself from wrong is what truly sets humans apart."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊணுடை எச்சம் உயிர்க்கெல்லாம் வேறல்ல / நாணுடைமை மாந்தர் சிறப்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "All creatures eat and rest; conscience is what makes humans noble."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Conscience is the crown that makes us truly human."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1013,
+      "chapter_number": 102,
+      "chapter_name_tamil": "நாணுடைமை",
+      "chapter_name_english": "Shame",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Where Does True Greatness Live?",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Just as every living spirit dwells inside a body, true nobility and excellence (Saalpu) makes its home inside the virtue of moral shame.",
+      "master_script": {
+        "hook_0_to_3s": "Where does a flute's music live before anyone blows a single note?",
+        "story": "In an old riverside workshop, young apprentice Mani asked master flute-maker Kuzhalar how to recognize 'Saalpu'—true greatness of character—in a crowded market. \"Is it in silk robes or grand speeches?\" Mani wondered. Kuzhalar held up a carved bamboo flute. \"Just as a melody lives inside hollow bamboo, every living spirit needs a body to breathe and act.\" Outside the window, a hurried spice trader dropped a silver coin into the dust. A barefoot basket-weaver noticed it first, picked it up, and jogged after the trader to return it—cheeks warm at the very thought of keeping what wasn't his. Kuzhalar tapped the flute gently. \"Watch closely, Mani. Just as life dwells in the body, true greatness dwells inside a heart that shrinks from wrong.\"",
+        "kural_narration": {
+          "tamil_line1": "ஊனைக் குறித்த உயிரெல்லாம் நாண்என்னும்",
+          "tamil_line2": "நன்மை குறித்தது சால்பு.",
+          "pronunciation_syllables": "Oo-naik Ku-rith-tha U-yi-rel-laam Naan-en-num | Nan-mai Ku-rith-tha-dhu Saal-pu",
+          "iso_15919": "ūṉaik kuṟitta uyirellām nāṇeṉṉum / naṉmai kuṟittatu cālpu.",
+          "recitation_cadence_note": "Reflective, luminous classical tempo (~86 BPM). Balance the parallel structure: 'Oonaik · kuriththa · uyirellaam' (first image), bridge smoothly through 'Naan-ennum', and let 'Nanmai · kuriththadhu · saalpu' land with warm, resonant stillness."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar uses a simple, unforgettable comparison: every living soul makes its home inside a physical body. In the exact same way, 'Saalpu'—true perfection and nobility of character—always makes its home inside 'Naanam', a fine sense of conscience.",
+        "memorable_closing_line": "Life lives inside a body, and true greatness lives inside a heart that refuses to do wrong."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Poetic, handcrafted 2.5D storybook animation inspired by classical South Indian riverside towns, warm sunlit bamboo dust motes, and gentle watercolor market textures.",
+          "color_palette": [
+            "#C9A227 (Carved Bamboo Gold)",
+            "#3D5A80 (Riverside Indigo)",
+            "#EE6C4D (Terracotta Market Roof)",
+            "#98C1D9 (Morning Mist Blue)",
+            "#FDF8EC (Palm-Leaf Parchment)"
+          ],
+          "character_design": "Kuzhalar (age 50s): calm bamboo-flute artisan with grey-streaked hair, simple handloom veshti and angavastram, slender wooden carving tool in hand. Mani (age 11): curious apprentice in a cotton tunic with bamboo shavings on his sleeve. Barefoot basket-weaver outside in a busy sunlit Tamil riverside bazaar.",
+          "motion_graphics_and_icons": "Glowing musical ribbons drifting from a bamboo flute, gentle twin-home diagram ('Body ⇄ Life' paired with 'Conscience ⇄ True Greatness'), and an Olai Chuvadi scroll bordered with delicate bamboo-leaf motifs."
+        },
+        "audio_direction": {
+          "bgm": "Airy solo bamboo flute mystery phrase (92 BPM) over light tanpura drone; adds gentle tabla pulse as the bazaar scene unfolds at 0:11; blooms into rich veena and flute duet at 0:24; settles into a peaceful, warm chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Single breathy bamboo-flute note echoing softly"
+            },
+            {
+              "time": "0:07",
+              "cue": "Light wood-shaving scrape + distant market murmur"
+            },
+            {
+              "time": "0:12",
+              "cue": "Crisp silver coin clink on packed earth"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + resonant flute-veena chord"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm finishing bamboo flute phrase"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean serif-rounded storybook font with '#3D5A80' indigo outline, ivory white fill, and '#C9A227' bamboo-gold syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a freshly carved golden bamboo flute resting on a sunlit workbench as faint glowing musical swirls hover inside its hollow bore.",
+            "graphics_and_overlays": "Soft floating question ribbon: 'Where does a flute's music live?'",
+            "audio_and_sfx": "Single airy bamboo-flute note + tanpura hum.",
+            "on_screen_caption_en": "Where does a flute's music live before a single note is blown?"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Apprentice Mani leans over the workshop window looking out at silk-clad merchants in the riverside bazaar while Kuzhalar holds up the bamboo flute beside him.",
+            "graphics_and_overlays": "Subtle thought-bubbles showing a silk robe and a megaphone fading out.",
+            "audio_and_sfx": "Gentle tabla beat + soft market ambience.",
+            "on_screen_caption_en": "Mani wondered how to spot true greatness in a crowded market."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Below the window, a hurried spice trader drops a glinting silver coin. A barefoot basket-weaver scoops it up and jogs right after him to hand it back, declining any reward.",
+            "graphics_and_overlays": "Soft golden shimmer circling the returned silver coin.",
+            "audio_and_sfx": "Crisp coin clink + gentle footsteps + warm harp swell.",
+            "on_screen_caption_en": "A barefoot weaver ran to return a dropped silver coin."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kuzhalar lightly taps the bamboo flute; glowing light lines link a heartbeat silhouette to a glowing heart-house labeled 'Naanam'.",
+            "graphics_and_overlays": "Parallel visual equation: 'Life → Body' | 'True Greatness → Conscience'.",
+            "audio_and_sfx": "Lyrical bamboo flute rising into classical cadence.",
+            "on_screen_caption_en": "True greatness makes its home inside a conscientious heart."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An Olai Chuvadi golden scroll unfurls over the sunlit riverside town as each Tamil seer illuminates in 4+3 cadence.",
+            "graphics_and_overlays": "Full canonical Tamil couplet + bouncing golden-note marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear recitation.",
+            "on_screen_caption_en": "ஊனைக் குறித்த உயிரெல்லாம் நாண்என்னும் / நன்மை குறித்தது சால்பு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Warm illustrated vignettes show a bird's heartbeat inside its wings, then a young person choosing fairness and modesty as a quiet golden glow fills their chest.",
+            "graphics_and_overlays": "Clean emblem flow: 'Body = Home of Life' ➔ 'Naanam = Home of Saalpu (Nobility)'.",
+            "audio_and_sfx": "Rich strings + soft flute melody.",
+            "on_screen_caption_en": "Just as life lives in a body, nobility lives inside conscience."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Mani lifts the newly carved bamboo flute and plays one clear, sweet note as warm river light streams across the workshop.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #1013 · Chapter 102: Shame (Naanudaimai)'.",
+            "audio_and_sfx": "Clear solo bamboo-flute note fading into gentle resonance.",
+            "on_screen_caption_en": "True greatness lives inside a heart that refuses to do wrong."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1013,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Evokes a classic Tamil riverside flute-maker (புல்லாங்குழல் கலைஞர்) and bazaar scene to make Parimelazhagar and Mu. Varadarajan's explanation of சால்பு (noble perfection) residing in நாணம் vivid for young listeners.",
+          "hook_0_to_3s": "யாரும் ஊதுவதற்கு முன்பு புல்லாங்குழலின் இசை எங்கே வாழ்கிறது?",
+          "story": "ஆற்றங்கரைப் பட்டறையில் சிறுவன் மணி, மூங்கில் குழல் செய்யும் கலைஞர் குழலரிடம் கேட்டான்: \"சந்தைக் கூட்டத்தில் 'சால்பு' என்கிற உண்மையான மாண்பை எப்படி அடையாளம் காண்பது? பட்டு உடையிலா, பெரிய பேச்சிலா?\" குழலர் ஒரு புல்லாங்குழலைக் காட்டினார். \"மூங்கிலில் இசை தங்குவது போல், எல்லா உயிர்களும் உடம்பை இருப்பிடமாகக் கொண்டுள்ளன.\" அப்போது வெளியில் அவசரமாகச் சென்ற வணிகரின் பையிலிருந்து வெள்ளி நாணயம் மண்ணில் விழுந்தது. வெறுங்காலுடன் சென்ற கூடை முடைபவர் அதை எடுத்து ஓடிச் சென்று திருப்பிக் கொடுத்தார்—பிறர் பொருளை வைத்துக்கொள்ளும் எண்ணமே அவருக்கு நாணத்தைத் தந்தது. குழலர் மெல்லச் சொன்னார்: \"உயிர் உடலில் வாழ்வது போல், சால்பு என்கிற மாண்பு நாணம் உள்ள இதயத்தில்தான் வாழும்.\"",
+          "kural_recitation": {
+            "tamil_text": "ஊனைக் குறித்த உயிரெல்லாம் நாண்என்னும்\nநன்மை குறித்தது சால்பு.",
+            "native_pronunciation_guide": "ஊ-னைக் · குறித்-த · உயி-ரெல்-லாம் · நாண்-என்-னும் | நன்-மை · குறித்-த-து · சால்-பு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உலகத்து உயிர்கள் அனைத்தும் உடம்பையே தமக்கு இருப்பிடமாகக் கொண்டு வாழ்கின்றன. அதுபோலவே, 'சால்பு' என்று சொல்லப்படும் சிறந்த மாண்பு, 'நாணம்' என்கிற உயர்ந்த நற்குணத்தையே தன் இருப்பிடமாகக் கொண்டு வாழும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "உயிர் உடலில் வாழ்கிறது; உண்மையான மாண்பு தவறு செய்யத் தயங்கும் இதயத்தில் வாழ்கிறது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஊதுவதற்கு முன்பு புல்லாங்குழலின் இசை எங்கே வாழ்கிறது?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "சந்தையில் உண்மையான மாண்பை எப்படி அறிவது என மணி கேட்டான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கூடை முடைபவர் விழுந்த வெள்ளி நாணயத்தை ஓடித் திருப்பிக் கொடுத்தார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உண்மையான மாண்பு நாணம் உள்ள இதயத்தில்தான் வாழும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊனைக் குறித்த உயிரெல்லாம் நாண்என்னும் / நன்மை குறித்தது சால்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உயிருக்கு உடல் போல், சால்புக்கு இருப்பிடம் நாணம் என்னும் நற்குணம்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "உண்மையான மாண்பு தவறு செய்யத் தயங்கும் இதயத்தில் வாழ்கிறது."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1013,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's classic body-and-life analogy for Saalpu (perfection of character) dwelling in Naanam (moral shame) through a riverside flute-maker vignette tailored for ages 5–12.",
+          "hook_0_to_3s": "Where does a flute's music live before anyone blows a single note?",
+          "story": "In an old riverside workshop, young apprentice Mani asked master flute-maker Kuzhalar how to recognize 'Saalpu'—true greatness of character—in a crowded market. \"Is it in silk robes or grand speeches?\" Mani wondered. Kuzhalar held up a carved bamboo flute. \"Just as a melody lives inside hollow bamboo, every living spirit needs a body to breathe and act.\" Outside the window, a hurried spice trader dropped a silver coin into the dust. A barefoot basket-weaver noticed it first, picked it up, and jogged after the trader to return it—cheeks warm at the very thought of keeping what wasn't his. Kuzhalar tapped the flute gently. \"Watch closely, Mani. Just as life dwells in the body, true greatness dwells inside a heart that shrinks from wrong.\"",
+          "kural_recitation": {
+            "tamil_text": "ஊனைக் குறித்த உயிரெல்லாம் நாண்என்னும்\nநன்மை குறித்தது சால்பு.",
+            "native_pronunciation_guide": "OO-naik KU-rith-tha OO-yi-rel-laam NAAN-en-num / NUN-mai KU-rith-tha-dhu SAAL-pu"
+          },
+          "meaning": "Thiruvalluvar uses a simple, unforgettable comparison: every living soul makes its home inside a physical body. In the exact same way, 'Saalpu'—true perfection and nobility of character—always makes its home inside 'Naanam', a fine sense of conscience.",
+          "closing_line": "Life lives inside a body, and true greatness lives inside a heart that refuses to do wrong.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Where does a flute's music live before a single note is blown?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Mani wondered how to spot true greatness in a crowded market."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "A barefoot weaver ran to return a dropped silver coin."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "True greatness makes its home inside a conscientious heart."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊனைக் குறித்த உயிரெல்லாம் நாண்என்னும் / நன்மை குறித்தது சால்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Just as life lives in a body, nobility lives inside conscience."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "True greatness lives inside a heart that refuses to do wrong."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1014,
+      "chapter_number": 102,
+      "chapter_name_tamil": "நாணுடைமை",
+      "chapter_name_english": "Shame",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Champion Strut That Tripped Over a Garden Hose",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Moral shame is the finest jewel of noble people; without it, a proud, haughty swagger becomes an awkward affliction to behold.",
+      "master_script": {
+        "hook_0_to_3s": "CLACK-CLACK-CLACK! Into the courtyard marched Praveen, chin tilted so high he could count the clouds.",
+        "story": "Wearing a shiny cardboard 'Race Champion' sash, Praveen strutted down the lane like a parade peacock. Only one tiny problem: he had won by secretly cutting straight through the gardener's marigold bed! Too busy puffing out his chest to look down, Praveen hooked his sneaker on a coiled garden hose. WHOOSH! The nozzle spun wild, soaking his shiny sash. SPLASH! He skidded into a puddle, leaving a neat trail of muddy marigold footprints pointing straight back to his shortcut. Every neighbor winced at the messy show. Cheeks finally burning with real regret, Praveen stood up, handed back the soggy sash, and went to help replant the flowers.",
+        "kural_narration": {
+          "tamil_line1": "அணிஅன்றோ நாணுடைமை சான்றோர்க்கு அஃதின்றேல்",
+          "tamil_line2": "பிணிஅன்றோ பீடு நடை.",
+          "pronunciation_syllables": "A-ni-an-dro Naa-nu-dai-mai Saan-drork-ku Aq-dhin-drel | Pi-ni-an-dro Pee-du Na-dai",
+          "iso_15919": "aṇiaṉṟō nāṇuṭaimai cāṉṟōrkku aḵtiṉṟēl / piṇiaṉṟō pīṭu naṭai.",
+          "recitation_cadence_note": "Crisp, witty rhetorical bounce (~90 BPM). Let the echoing rhyme of 'அணிஅன்றோ' ('ani-andro' — is it not a jewel?) and 'பிணிஅன்றோ' ('pini-andro' — is it not an affliction?) ring clearly, with a humorous, stately pause right before 'பீடு நடை' ('peedu nadai' — proud swagger)."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar pairs two rhyming Tamil words: 'Ani' means a precious jewel, and 'Pini' means an illness or eyesore! Having a good conscience is the brightest jewel a noble person can wear. Without conscience, a proud, boastful swagger isn't cool at all—it is painful to watch!",
+        "memorable_closing_line": "Conscience is a noble jewel; a shameless strut is just a loud stumble waiting to happen."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Energetic, expressive 2.5D slapstick comedy animation with bright sunlit neighborhood courtyards, lively squash-and-stretch motion, and vivid marigold petals.",
+          "color_palette": [
+            "#F77F00 (Marigold Shortcut Orange)",
+            "#D62828 (Champion Sash Red)",
+            "#003049 (Courtyard Slate Blue)",
+            "#4CC9F0 (Garden Hose Splash Cyan)",
+            "#FCBF49 (Jewel Sparkle Gold)"
+          ],
+          "character_design": "Praveen (age 10): energetic boy with spiky hair, oversized red-and-gold paper 'Champion' sash, sneakers caked with bright orange petals and brown mud. Sunlit neighborhood lane with potted marigolds, a coiled green garden hose, and amused neighbors watching from verandas.",
+          "motion_graphics_and_icons": "Comic sound-effect bursts ('CLACK!', 'WHOOSH!', 'SPLASH!'), glowing diamond-jewel icon for 'Ani (அணி)' contrasting with a comical bandaged-foot icon for 'Pini (பிணி)', and a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Pompous brass-and-snare mock-march (112 BPM) for Praveen's strut; tumbles into zippy pizzicato slide-whistle comedy at 0:11; transitions to dignified classical veena and mridangam at 0:24; ends with upbeat, warm acoustic guitar at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rhythmic proud sneaker clacks + comical trumpet fanfare"
+            },
+            {
+              "time": "0:11",
+              "cue": "Rubber hose snag boing + pressurized water spray WHOOSH!"
+            },
+            {
+              "time": "0:14",
+              "cue": "Cartoon puddle SPLASH + collective gentle neighbor wince"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + crisp veena strum"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft trowel digging soil + bright jewel chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Punchy comic-friendly bold rounded font with '#003049' navy outline, white fill, and '#FCBF49' gold highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Praveen marches exaggeratedly across the sunny courtyard with his chin sky-high and a big cardboard 'Champion' sash puffing across his chest.",
+            "graphics_and_overlays": "Bold comic sound stamps: 'CLACK! CLACK! CLACK!'",
+            "audio_and_sfx": "Mock-royal trumpet fanfare + loud marching steps.",
+            "on_screen_caption_en": "CLACK-CLACK-CLACK! Praveen marched in with his chin sky-high."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A quick comic flashback shows Praveen cutting right through the marigold bed during the race; back in the present, muddy orange footprints trail behind his proud strut.",
+            "graphics_and_overlays": "Dotted comic arrow tracing the muddy footprints from the flowerbed.",
+            "audio_and_sfx": "Bouncy march beat + tiny squishy mud-step pops.",
+            "on_screen_caption_en": "He won by cutting right through the marigold bed!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Too proud to look down, Praveen snags his shoe on a garden hose—WHOOSH! Water drenches his sash and he splashes into a puddle as neighbors wince at the muddy trail.",
+            "graphics_and_overlays": "Comic action bursts: 'WHOOSH!' and 'SPLASH!'",
+            "audio_and_sfx": "Slide whistle + hose spray + big puddle splash.",
+            "on_screen_caption_en": "WHOOSH! One hose snag soaked his sash and exposed the shortcut!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Drenched and genuinely embarrassed, Praveen pulls off the soggy sash, hands it back, and walks quietly toward the gardener with a small trowel.",
+            "graphics_and_overlays": "Text badge: 'Without Conscience, Swagger Hurts to Watch'.",
+            "audio_and_sfx": "Comedy brass fades into warm bamboo flute.",
+            "on_screen_caption_en": "Without conscience, a proud strut isn't impressive at all."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls above the sunlit courtyard as each Tamil seer glows in 4+3 cadence, highlighting the rhyming pair 'அணிஅன்றோ' and 'பிணிஅன்றோ'.",
+            "graphics_and_overlays": "Full canonical Tamil couplet + bouncing golden-jewel marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear recitation.",
+            "on_screen_caption_en": "அணிஅன்றோ நாணுடைமை சான்றோர்க்கு அஃதின்றேல் / பிணிஅன்றோ பீடு நடை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side icons show a sparkling jewel labeled 'Ani = Conscience' shining on a humble, honest walker, contrasted with a wobbly, puff-chested cartoon strut labeled 'Pini = Eyesore'.",
+            "graphics_and_overlays": "Rhyme comparison card: 'அணி (Jewel) vs. பிணி (Affliction)'.",
+            "audio_and_sfx": "Crisp chime on 'Ani' + playful wobble sound on 'Pini'.",
+            "on_screen_caption_en": "Conscience is a jewel (Ani); shameless swagger is an eyesore (Pini)!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Praveen kneels beside the gardener replanting fresh marigolds, then stands up walking with a relaxed, honest stride.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #1014 · Chapter 102: Shame (Naanudaimai)'.",
+            "audio_and_sfx": "Upbeat acoustic guitar + bright sparkle chime.",
+            "on_screen_caption_en": "Conscience is a noble jewel; shameless swagger is a stumble."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1014,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights Thiruvalluvar's vivid rhyme between அணி (அணிகலன்/jewel) and பிணி (நோய்/affliction) through a humorous neighborhood race-shortcut slip-up suited for Tamil-speaking children ages 5–12.",
+          "hook_0_to_3s": "டக்-டக்-டக்! மேகத்தை எண்ணுவது போலத் தலையைத் தூக்கிக்கொண்டு முற்றத்திற்குள் நடந்தான் பிரவீன்.",
+          "story": "'ஓட்டப்பந்தய வெற்றியாளர்' அட்டையை மாட்டிக்கொண்டு பிரவீன் மயில் மாதிரி பெருமிதமாக நடந்து வந்தான். ஆனால் ஒரு சின்ன விஷயம்—அவன் தோட்டக்காரரின் சாமந்திப் பூப்பாத்தியை மிதித்துக் குறுக்குவழியில் ஓடித்தான் ஜெயித்திருந்தான்! கீழே பார்க்காமல் கர்வமாக நடந்தவன் கால் தண்ணீர்க் குழாயில் சிக்கியது. சரேல்! தண்ணீர் பீய்ச்சியடித்து அவனது வெற்றியாளர் அட்டை நனைந்தது. சளக்! சேற்றுக் குட்டையில் வழுக்கி விழுந்தான்; அவன் காலடித் தடம் நேராகச் சாமந்திப் பாத்தியைக் காட்டிக் கொடுத்தது. பார்த்த அக்கம் பக்கத்தினர் முகத்தைச் சுளித்தனர். அப்போதான் நிஜமான வெட்கம் வந்த பிரவீன், அட்டையைத் திருப்பிக் கொடுத்துவிட்டுச் செடிகளை நட்டுவைக்க உதவச் சென்றான்.",
+          "kural_recitation": {
+            "tamil_text": "அணிஅன்றோ நாணுடைமை சான்றோர்க்கு அஃதின்றேல்\nபிணிஅன்றோ பீடு நடை.",
+            "native_pronunciation_guide": "அணி-அன்-றோ · நா-ணு-டை-மை · சான்-றோர்க்-கு · அஃ-தின்-றேல் | பிணி-அன்-றோ · பீ-டு · ந-டை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இரண்டு அழகான சொற்களைத் திருவள்ளுவர் பொருத்திக் காட்டுகிறார்: 'அணி' என்றால் அழகிய அணிகலன்; 'பிணி' என்றால் நோய்! சான்றோர்களுக்கு நாணுடைமைதான் சிறந்த அணிகலன். அந்த நாணம் மட்டும் இல்லையென்றால், எவ்வளவு பெருமிதமாக நடந்தாலும் அது பார்ப்பவர்களுக்கு நோயைப் போல அருவருப்பாகவே இருக்கும்!",
+          "closing_line": "நாணுடைமை அழகிய அணிகலன்; நாணமில்லாத கர்வ நடை தடுமாறி விழக் காத்திருக்கும் தவற்றின் அடையாளம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டக்-டக்-டக்! தலைநிமிர்ந்து கர்வமாக நடந்தான் பிரவீன்."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பூப்பாத்தியை மிதித்துக் குறுக்குவழியில் ஓடித்தான் ஜெயித்தான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சரேல்! குழாயில் தடுக்கி விழுந்து குறுக்குவழி மாட்டிக்கொண்டது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நாணம் இல்லாத பெருமித நடை பார்ப்பவர்க்கு அருவருப்பே."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அணிஅன்றோ நாணுடைமை சான்றோர்க்கு அஃதின்றேல் / பிணிஅன்றோ பீடு நடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நாணுடைமை அணிகலன் (அணி); நாணமில்லாத கர்வ நடை நோய் (பிணி)!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நாணுடைமையே அணிகலன்; நாணமற்ற கர்வ நடை தடுமாற்றமே."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1014,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's witty wordplay between 'Ani' (ornament/jewel) and 'Pini' (affliction/eyesore) into a slapstick neighborhood race mishap that teaches humility through humor for ages 5–12.",
+          "hook_0_to_3s": "CLACK-CLACK-CLACK! Into the courtyard marched Praveen, chin tilted so high he could count the clouds.",
+          "story": "Wearing a shiny cardboard 'Race Champion' sash, Praveen strutted down the lane like a parade peacock. Only one tiny problem: he had won by secretly cutting straight through the gardener's marigold bed! Too busy puffing out his chest to look down, Praveen hooked his sneaker on a coiled garden hose. WHOOSH! The nozzle spun wild, soaking his shiny sash. SPLASH! He skidded into a puddle, leaving a neat trail of muddy marigold footprints pointing straight back to his shortcut. Every neighbor winced at the messy show. Cheeks finally burning with real regret, Praveen stood up, handed back the soggy sash, and went to help replant the flowers.",
+          "kural_recitation": {
+            "tamil_text": "அணிஅன்றோ நாணுடைமை சான்றோர்க்கு அஃதின்றேல்\nபிணிஅன்றோ பீடு நடை.",
+            "native_pronunciation_guide": "UH-ni-an-dro NAA-nu-dai-mai SAAN-drork-ku AQ-dhin-drel / PI-ni-an-dro PEE-du NUH-dai"
+          },
+          "meaning": "Thiruvalluvar pairs two rhyming Tamil words: 'Ani' means a precious jewel, and 'Pini' means an illness or eyesore! Having a good conscience is the brightest jewel a noble person can wear. Without conscience, a proud, boastful swagger isn't cool at all—it is painful to watch!",
+          "closing_line": "Conscience is a noble jewel; a shameless strut is just a loud stumble waiting to happen.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CLACK-CLACK-CLACK! Praveen marched in with his chin sky-high."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "He won by cutting right through the marigold bed!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "WHOOSH! One hose snag soaked his sash and exposed the shortcut!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Without conscience, a proud strut isn't impressive at all."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அணிஅன்றோ நாணுடைமை சான்றோர்க்கு அஃதின்றேல் / பிணிஅன்றோ பீடு நடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Conscience is a jewel (Ani); shameless swagger is an eyesore (Pini)!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Conscience is a noble jewel; shameless swagger is a stumble."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1015,
+      "chapter_number": 102,
+      "chapter_name_tamil": "நாணுடைமை",
+      "chapter_name_english": "Shame",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Bus-Stop Moment That Protected Someone's Dignity",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Those who feel as deeply pained by another person's disgrace as by their own are hailed by the world as the very home of moral delicacy.",
+      "master_script": {
+        "hook_0_to_3s": "Rain tapped softly on the tin roof of the bus shelter as an elderly man fumbled with a torn paper bag.",
+        "story": "Six bright oranges rolled across the wet curb, and two older kids near the bench began snickering and pointing at the man's splashed sandals. Twelve-year-old Ananya felt a sudden, quiet flush warm her own cheeks—not because she had dropped anything, but because watching someone else be put down hurt as if it were happening to her. Without a word, she crouched down, gathered every orange into her spare cloth tote, and handed it over with a steady nod, stepping neatly between the snickering kids and the man so he could catch his breath in peace.",
+        "kural_narration": {
+          "tamil_line1": "பிறர்பழியும் தம்பழியும் நாணுவார் நாணுக்கு",
+          "tamil_line2": "உறைபதி என்னும் உலகு.",
+          "pronunciation_syllables": "Pi-rar-pa-zhi-yum Tham-pa-zhi-yum Naa-nu-vaar Naa-nuk-ku | U-rai-pa-dhi En-num U-la-gu",
+          "iso_15919": "piṟarpaḻiyum tampaḻiyum nāṇuvār nāṇukku / uṟaipati eṉṉum ulaku.",
+          "recitation_cadence_note": "Warm, empathetic, dignified tempo (~86 BPM). Give equal, tender weight to 'பிறர்பழியும்' ('pirar-pazhiyum' — others' disgrace) and 'தம்பழியும்' ('tham-pazhiyum' — one's own disgrace), pause gently after 'நாணுக்கு', and let 'உறைபதி என்னும் உலகு' ('uraipadhi ennum ulagu' — the world calls them the very home) glow with quiet honor."
+        },
+        "kid_friendly_meaning": "Most people only worry about avoiding embarrassment for themselves. Thiruvalluvar praises someone even rarer: a person who shrinks from seeing others put to shame just as deeply as they shrink from their own disgrace. The whole world calls that kind of person the true dwelling place of 'Naanam'!",
+        "memorable_closing_line": "When you guard another person's dignity as closely as your own, your heart becomes the home of true honor."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Tender, cinematic slice-of-life 2.5D storybook animation with soft monsoon twilight reflections, warm bus-shelter lantern light, and bright splashes of orange citrus against cool rain-washed blues.",
+          "color_palette": [
+            "#3A506B (Monsoon Shelter Slate)",
+            "#FF9F1C (Bright Citrus Orange)",
+            "#F4D35E (Bus-Stop Lantern Amber)",
+            "#5BC0BE (Rain-Puddle Teal)",
+            "#F7F9FB (Mist Cloud White)"
+          ],
+          "character_design": "Ananya (age 12): neat shoulder-length hair in a low clip, navy school sweater over a kurta, carrying a folded cotton tote bag. Elderly neighborhood grandfather in a simple cotton shirt and dhoti holding a damp brown paper bag. Rain-streaked South Indian town bus shelter with a glowing yellow overhead bulb.",
+          "motion_graphics_and_icons": "Gentle rain-ripple rings around rolling oranges, a warm glowing miniature house-heart icon labeled 'Uraipadhi (Home of Conscience)', and a luminous Olai Chuvadi scroll under soft monsoon light."
+        },
+        "audio_direction": {
+          "bgm": "Soft solo acoustic piano over gentle tin-roof rain ambience (84 BPM); warms with subtle cello and bamboo flute as Ananya steps in at 0:11; swells gracefully into classical Tamil veena at 0:24; ends on a serene, hopeful chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady soft rain patter on a tin roof + paper bag tear"
+            },
+            {
+              "time": "0:05",
+              "cue": "Soft muffled thuds of oranges rolling on wet pavement"
+            },
+            {
+              "time": "0:14",
+              "cue": "Gentle rustle of a cotton cloth tote + quiet thankful sigh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + warm veena resonance"
+            },
+            {
+              "time": "0:43",
+              "cue": "Distant bus bell + peaceful piano and flute resolution"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded clean font with '#3A506B' twilight-slate outline, crisp white fill, and '#F4D35E' lantern-gold highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Soft monsoon rain taps a weathered tin bus-shelter roof while an elderly man tries to catch the bottom of his damp, tearing paper bag.",
+            "graphics_and_overlays": "Delicate falling raindrops catching the warm amber bus-stop light.",
+            "audio_and_sfx": "Gentle tin-roof rain patter + soft piano note.",
+            "on_screen_caption_en": "Rain tapped the bus shelter as an elderly man's paper bag tore."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Six bright oranges roll across the wet sidewalk. Two older kids on the bench start snickering and pointing, while twelve-year-old Ananya watches with a quiet flush rising on her own cheeks.",
+            "graphics_and_overlays": "Soft amber empathy halo gently pulsing around Ananya's eyes.",
+            "audio_and_sfx": "Rolling fruit taps + subdued cello swell.",
+            "on_screen_caption_en": "Two kids snickered—and Ananya felt the sting as if it were hers."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ananya crouches calmly, scoops every orange into her spare cloth tote, hands it to the elderly man with a respectful nod, and steps quietly between him and the teasing kids.",
+            "graphics_and_overlays": "Warm lantern light brightening around the shared cloth bag.",
+            "audio_and_sfx": "Soft cotton rustle + gentle bamboo flute entrance.",
+            "on_screen_caption_en": "Quietly, she gathered every orange into her own cloth bag."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The teasing kids fall quiet and look down; the elderly man holds the cloth tote gratefully as a warm golden home-emblem forms in the rainlight.",
+            "graphics_and_overlays": "Glowing icon label: 'Uraipadhi = The True Home of Conscience'.",
+            "audio_and_sfx": "Warm flute and strings lifting smoothly.",
+            "on_screen_caption_en": "She protected his dignity just as carefully as her own."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls beneath the rain-washed twilight sky, lighting up each Tamil seer in 4+3 cadence.",
+            "graphics_and_overlays": "Full canonical Tamil couplet + bouncing lantern-gold marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft bamboo flute accompanying clear recitation.",
+            "on_screen_caption_en": "பிறர்பழியும் தம்பழியும் நாணுவார் நாணுக்கு / உறைபதி என்னும் உலகு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Warm scenes show kids shielding a classmate from teasing, quietly returning a forgotten lunchbox without making a scene, and caring about others' honor as much as their own.",
+            "graphics_and_overlays": "Clean graphic: 'Care for Own Honor + Care for Others' Honor = Home of Naanam'.",
+            "audio_and_sfx": "Serene strings + warm acoustic piano melody.",
+            "on_screen_caption_en": "Caring for others' dignity as your own makes you the home of Naanam."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "A bright yellow town bus glides up through the rain; Ananya lets the elderly man board first under the warm shelter lamp as the rain keeps tapping softly.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #1015 · Chapter 102: Shame (Naanudaimai)'.",
+            "audio_and_sfx": "Soft rain ambience + warm resolving piano chord.",
+            "on_screen_caption_en": "Guard another's dignity like your own—your heart becomes honor's home."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1015,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Parimelazhagar and Mu. Varadarajan's reading of பிறர் பழியும் தம் பழியும் நாணுவார் (feeling another's disgrace as one's own) into an understated, deeply relatable rainy bus-stop moment for Tamil children ages 5–12.",
+          "hook_0_to_3s": "பேருந்து நிழற்குடையின் தகரக் கூரையில் மழை மெல்லத் தட்டிக்கொண்டிருக்க, ஒரு பெரியவரின் காகிதப் பை கிழிந்தது.",
+          "story": "ஆறு ஆரஞ்சுப் பழங்கள் ஈரத் தரையில் உருண்டு ஓடின. பெஞ்சில் உட்கார்ந்திருந்த இரண்டு பெரிய பிள்ளைகள் பெரியவரின் சேறு படிந்த செருப்பைக் காட்டி நமுட்டுச் சிரிப்பு சிரித்தார்கள். பன்னிரண்டு வயது அனன்யாவின் கன்னம் தானாகவே சூடானது—தவறவிட்டது அவள் அல்ல, ஆனாலும் இன்னொருவர் சங்கடப்படுவதைப் பார்க்க அவளுக்கே வெட்கமாகவும் வருத்தமாகவும் இருந்தது. ஒரு வார்த்தை கூடப் பேசாமல் கீழே குனிந்து, எல்லாப் பழங்களையும் தன் துணிப்பையில் எடுத்துப் பெரியவரிடம் மரியாதையாகக் கொடுத்தாள்; கேலி செய்தவர்களுக்கும் அவருக்கும் நடுவில் அமைதியாக நின்று அவருக்குத் துணையாக இருந்தாள்.",
+          "kural_recitation": {
+            "tamil_text": "பிறர்பழியும் தம்பழியும் நாணுவார் நாணுக்கு\nஉறைபதி என்னும் உலகு.",
+            "native_pronunciation_guide": "பி-றர்-பழி-யும் · தம்-பழி-யும் · நா-ணு-வார் · நா-ணுக்-கு | உறை-ப-தி · என்-னும் · உல-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தமக்கு வரும் பழிக்காக மட்டும் எல்லோரும் வருந்துவார்கள். ஆனால் தமக்கு வரும் பழியைப் போலவே, பிறருக்கு வரும் பழிக்காகவும் சங்கடப்பட்டு நாணுகிற உயர்ந்த மனிதர்களைத்தான், 'நாணம் வாழும் உறைவிடம்' என்று உலகம் போற்றும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "மற்றவர்களின் மரியாதையையும் உன் மரியாதை போலக் காக்கும்போது, உன் இதயமே நாணத்தின் உறைவிடமாகிறது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழையில் பேருந்து நிறுத்தத்தில் பெரியவரின் காகிதப் பை கிழிந்தது."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இருவர் கேலி செய்ய, அனன்யாவுக்குத் தனக்கே நடந்தாற்போல வருத்தமானது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அமைதியாகப் பழங்களைத் தன் துணிப்பையில் எடுத்துக் கொடுத்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பெரியவரின் மரியாதையைத் தன் மரியாதை போலக் காத்தாள்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிறர்பழியும் தம்பழியும் நாணுவார் நாணுக்கு / உறைபதி என்னும் உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிறர் பழிக்கும் தம் பழிக்கும் நாணுவோரே நாணத்தின் உறைவிடம்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பிறர் மரியாதையையும் காக்கும் இதயமே நாணத்தின் உறைவிடம்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1015,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's elevated vision of 'Naanukku Uraipadhi' (the dwelling place of moral delicacy)—feeling pained by another's embarrassment as deeply as one's own—through a quiet rainy bus-stop moment for ages 5–12.",
+          "hook_0_to_3s": "Rain tapped softly on the tin roof of the bus shelter as an elderly man fumbled with a torn paper bag.",
+          "story": "Six bright oranges rolled across the wet curb, and two older kids near the bench began snickering and pointing at the man's splashed sandals. Twelve-year-old Ananya felt a sudden, quiet flush warm her own cheeks—not because she had dropped anything, but because watching someone else be put down hurt as if it were happening to her. Without a word, she crouched down, gathered every orange into her spare cloth tote, and handed it over with a steady nod, stepping neatly between the snickering kids and the man so he could catch his breath in peace.",
+          "kural_recitation": {
+            "tamil_text": "பிறர்பழியும் தம்பழியும் நாணுவார் நாணுக்கு\nஉறைபதி என்னும் உலகு.",
+            "native_pronunciation_guide": "PI-rar-pa-zhi-yum THUM-pa-zhi-yum NAA-nu-vaar NAA-nuk-ku / OO-rai-pa-dhi EN-num OO-la-gu"
+          },
+          "meaning": "Most people only worry about avoiding embarrassment for themselves. Thiruvalluvar praises someone even rarer: a person who shrinks from seeing others put to shame just as deeply as they shrink from their own disgrace. The whole world calls that kind of person the true dwelling place of 'Naanam'!",
+          "closing_line": "When you guard another person's dignity as closely as your own, your heart becomes the home of true honor.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rain tapped the bus shelter as an elderly man's paper bag tore."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Two kids snickered—and Ananya felt the sting as if it were hers."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Quietly, she gathered every orange into her own cloth bag."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "She protected his dignity just as carefully as her own."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிறர்பழியும் தம்பழியும் நாணுவார் நாணுக்கு / உறைபதி என்னும் உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Caring for others' dignity as your own makes you the home of Naanam."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Guard another's dignity like your own—your heart becomes honor's home."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1016,
+      "chapter_number": 102,
+      "chapter_name_tamil": "நாணுடைமை",
+      "chapter_name_english": "Shame",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Stag Who Refused a Whole Valley of Mangoes",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Truly noble people will not seek even the widest kingdom on Earth unless they can keep their protective fence of conscience and modesty unbroken.",
+      "master_script": {
+        "hook_0_to_3s": "\"Jump that broken hedge and the whole mango valley is yours!\"",
+        "story": "At dusk, a sly jackal pointed his snout toward a gap in the farmer's thorn fence. Inside stretched rows of golden mangoes heavy on low branches. \"Every sweet fruit in this valley is ours for the taking,\" the jackal whispered. The young spotted stag paused at the gap, ears flicking. He smelled the ripe fruit, then stepped calmly back onto the forest trail. \"A stolen orchard leaves a stain no rain can wash off,\" the stag answered. \"My own fence of conscience guards me better than any valley of riches.\"",
+        "kural_narration": {
+          "tamil_line1": "நாண்வேலி கொள்ளாது மன்னோ வியன்ஞாலம்",
+          "tamil_line2": "பேணலர் மேலா யவர்.",
+          "pronunciation_syllables": "Naan-ve-li Kol-laa-dhu Man-no Vi-yan-gnaa-lam | Pe-na-lar Me-laa Ya-var",
+          "iso_15919": "nāṇvēli koḷḷātu maṉṉō viyaṉñālam / pēṇalar mēlā yavar.",
+          "recitation_cadence_note": "Dignified, steady tempo (~88 BPM). Give firm, clear articulation to 'Naan-veli' (fence of conscience) and 'Viyan-gnaalam' (wide world), pause cleanly after line 1, and land with calm majesty on 'Penalar melaa yavar'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar compares a healthy sense of shame to a sturdy garden fence called 'Naanveli.' Noble people guard that fence of conscience first—they would rather walk away from the whole wide world than win anything in a way that makes them feel ashamed!",
+        "memorable_closing_line": "A conscience is the finest fence any noble heart can keep."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D storybook fable with twilight amber skies, lush emerald mango leaves, and soft firefly-lit forest paths.",
+          "color_palette": [
+            "#E09F3E (Ripe Mango Gold)",
+            "#386641 (Orchard Canopy Green)",
+            "#540B0E (Twilight Plum Shadow)",
+            "#FFF3B0 (Firefly Conscience Glow)",
+            "#9E2A2B (Terracotta Trail Clay)"
+          ],
+          "character_design": "A graceful spotted chital stag with gentle dark eyes and small branched antlers, contrasted with a wiry, quick-eyed jackal with a crooked grin. Setting: a weathered thorn hedge bordering a glowing golden mango grove beside a peaceful forest path.",
+          "motion_graphics_and_icons": "A soft golden woven-fence silhouette ('Naanveli') shimmering gently around the stag's path, contrasting with a tempting swirling map of the wide world that fades away when the stag turns back."
+        },
+        "audio_direction": {
+          "bgm": "Starts with sneaky plucked oud and light bass (100 BPM) for the jackal; shifts at 0:11 into warm acoustic strings and soft flute as the stag stands firm; transitions at 0:24 into classical Tamil veena and mridangam; concludes with a serene, noble woodwind chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Dry twigs rustling + sly jackal whisper swoosh"
+            },
+            {
+              "time": "0:07",
+              "cue": "Soft breeze shaking ripe mangoes on branches"
+            },
+            {
+              "time": "0:12",
+              "cue": "Crisp hoofsteps stepping cleanly backward onto the forest trail"
+            },
+            {
+              "time": "0:19",
+              "cue": "Gentle golden chime as a glowing fence aura forms along the path"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + warm veena resonance"
+            },
+            {
+              "time": "0:43",
+              "cue": "Peaceful evening crickets + warm harp resolution"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded serif-sans hybrid with deep forest-brown outline, warm cream fill, and '#E09F3E' golden karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A sly jackal crouches by a broken gap in a thorn hedge, gesturing eagerly toward rows of glowing golden mangoes under a sunset sky.",
+            "graphics_and_overlays": "Curved speech banner: 'THE WHOLE MANGO VALLEY!'",
+            "audio_and_sfx": "Sneaky plucked strings + rustling leaves.",
+            "on_screen_caption_en": "\"Jump that broken hedge—the whole mango valley is yours!\" 🥭"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "The spotted stag peers through the gap at the ripe fruit while the jackal nudges him forward, whispering excitedly about an easy feast.",
+            "graphics_and_overlays": "Tempting golden sparkles drifting from the orchard toward the stag.",
+            "audio_and_sfx": "Soft orchard breeze + mischievous woodblock rhythm.",
+            "on_screen_caption_en": "A sly jackal tempted the stag to raid the farmer's orchard."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The stag lifts his head, steps calmly back onto the quiet forest path, and leaves the astonished jackal staring through the thorn gap.",
+            "graphics_and_overlays": "A luminous golden fence outline gently appears between the stag and the gap.",
+            "audio_and_sfx": "Steady hoofsteps + warm bamboo flute motif.",
+            "on_screen_caption_en": "The stag stepped back—he wouldn't trade honor for stolen fruit."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Fireflies weave along the golden fence of conscience ('Naanveli') as the stag walks proudly down the moonlit forest trail, leading into the scroll.",
+            "graphics_and_overlays": "Label glow: 'Naanveli = Protective Fence of Conscience'.",
+            "audio_and_sfx": "Shimmering chime + rising veena swell.",
+            "on_screen_caption_en": "His own fence of conscience guarded him better than riches! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls against the twilight canopy. Each Tamil seer illuminates in 4+3 rhythm as a tiny golden firefly glides word by word.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + firefly karaoke tracker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நாண்வேலி கொள்ளாது மன்னோ வியன்ஞாலம் / பேணலர் மேலா யவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook panels show kids and travelers choosing honesty over shiny shortcuts—returning a found coin, playing fair in a race—guarded by a warm golden fence icon.",
+            "graphics_and_overlays": "Simple icon flow: 'Fence of Conscience First ➔ True Greatness'.",
+            "audio_and_sfx": "Uplifting acoustic strings + gentle bell chimes.",
+            "on_screen_caption_en": "Noble people won't seek even the whole world without conscience!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "The stag stands silhouetted on a peaceful hilltop overlooking the starlit valley, calm and free, as a falling mango leaf sweeps back toward the hedge.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1016 · Chapter 102: Shame (நாணுடைமை)'.",
+            "audio_and_sfx": "Warm harp resolution + gentle evening breeze.",
+            "on_screen_caption_en": "A conscience is the finest fence any noble heart can keep. 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1016,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights the classical Tamil image 'நாண்வேலி' (நாணமாகிய வேலி — fence of conscience) using a forest fable of a புள்ளிமான் (spotted stag) and தந்திர நரி (sly jackal) outside a mango grove.",
+          "hook_0_to_3s": "\"உடைந்த வேலியைத் தாண்டினா, இந்த மாந்தோப்பு முழுக்க நம்மளோடதுதான்!\"",
+          "story": "மாலை நேரத்தில் ஒரு தந்திர நரி, விவசாயியின் முள்வேலியில் இருந்த ஓட்டையைக் காட்டியது. உள்ளே கிளை நிறையப் பழுத்த மாம்பழங்கள் தொங்கின. \"யாருக்கும் தெரியாது, உள்ளே வா!\" என்று நரி கிசுகிசுத்தது. புள்ளிமான் ஒரு கணம் நின்று யோசித்தது; பின் அமைதியாகக் காட்டுப் பாதைக்கே திரும்பி நடந்தபடி சொன்னது: \"திருடித் தின்னும் பழம் மனசுக்கு நிம்மதி தராது. என்னுடைய நாணம் என்கிற வேலிதான் எனக்கு உண்மையான காவல்!\"",
+          "kural_recitation": {
+            "tamil_text": "நாண்வேலி கொள்ளாது மன்னோ வியன்ஞாலம்\nபேணலர் மேலா யவர்.",
+            "native_pronunciation_guide": "நாண்-வே-லி · கொள்-ளா-து · மன்-னோ · வி-யன்-ஞா-லம் | பே-ண-லர் · மே-லா · ய-வர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தவறு செய்யத் தயங்கும் நாணத்தைத் திருவள்ளுவர் ஒரு பாதுகாப்பு வேலி என்கிறார். உயர்ந்த பண்பு கொண்டவர்கள் அந்த 'நாண்வேலி'யை விட்டுவிட்டு, இந்தப் பரந்த உலகம் முழுவதையும் கொடுத்தாலும் அதை ஏற்றுக்கொள்ள மாட்டார்கள்!",
+          "closing_line": "மனசாட்சி என்னும் நாண்வேலியே உயர்ந்த உள்ளத்தின் சிறந்த காவல்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"வேலியைத் தாண்டினா, மாந்தோப்பு முழுக்க நம்மளோடது!\" 🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தந்திர நரி புள்ளிமானைத் திருட்டுத் தோப்புக்கு அழைத்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "புள்ளிமான் அமைதியாகக் காட்டுப் பாதைக்கே திரும்பிவிட்டது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நாணம் என்கிற வேலியே தனக்கு உண்மையான காவல் என்றது! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாண்வேலி கொள்ளாது மன்னோ வியன்ஞாலம் / பேணலர் மேலா யவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நாணத்தை விட்டுவிட்டுப் பரந்த உலகையும் மேலோர் விரும்பார்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "மனசாட்சி என்னும் நாண்வேலியே உயர்ந்த உள்ளத்தின் காவல். 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1016,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's vivid metaphor 'நாண்வேலி' (fence of conscience/shame) to life through an animal fable of a spotted stag refusing a stolen mango orchard, making noble self-restraint concrete for ages 5–12.",
+          "hook_0_to_3s": "\"Jump that broken hedge and the whole mango valley is yours!\"",
+          "story": "At dusk, a sly jackal pointed toward a gap in the farmer's thorn fence. Inside hung rows of ripe golden mangoes. \"Every fruit in this valley is ours for the taking,\" the jackal whispered. The young spotted stag paused at the gap, listening. He smelled the sweet fruit, then stepped calmly back onto the forest trail. \"A stolen orchard leaves a stain no rain can wash off,\" the stag replied. \"My own fence of conscience guards me better than any valley of riches.\"",
+          "kural_recitation": {
+            "tamil_text": "நாண்வேலி கொள்ளாது மன்னோ வியன்ஞாலம்\nபேணலர் மேலா யவர்.",
+            "native_pronunciation_guide": "NAAN-veh-li KOL-laa-dhu MAN-noh VI-yan-gnaa-lam / PEH-na-lar MEH-laa YA-var"
+          },
+          "meaning": "Thiruvalluvar compares a healthy sense of shame to a protective garden fence called 'Naanveli.' Truly noble people guard that fence of conscience first—they would rather turn down the whole wide world than gain anything in a way that makes them feel ashamed!",
+          "closing_line": "A conscience is the finest fence any noble heart can keep.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Jump that broken hedge—the whole mango valley is yours!\" 🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A sly jackal tempted the stag to raid the farmer's orchard."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The stag stepped back—he wouldn't trade honor for stolen fruit."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "His own fence of conscience guarded him better than riches! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாண்வேலி கொள்ளாது மன்னோ வியன்ஞாலம் / பேணலர் மேலா யவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Noble people won't seek even the whole world without conscience!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A conscience is the finest fence any noble heart can keep. 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1017,
+      "chapter_number": 102,
+      "chapter_name_tamil": "நாணுடைமை",
+      "chapter_name_english": "Shame",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Weaver Who Would Never Sign a Lie",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "People who truly live by honor and conscience value their integrity even more than their own lives, and will never give up their sense of shame just to save themselves.",
+      "master_script": {
+        "hook_0_to_3s": "Not even a royal threat could make Weaver Kandan sign a lie.",
+        "story": "In an old Tamil weaving town, a greedy royal clerk brought Kandan a bolt of weak, half-cotton cloth dyed to look like pure silk. \"Stamp your master seal on this for the king's festival,\" the clerk demanded, \"or I will shut down your loom and take everything you own!\" Kandan laid his wooden seal quietly on the table. He knew losing his loom could cost him his livelihood, even his life. Still, his voice stayed steady: \"Take my workshop if you must, sir. I will never sell my honor just to keep myself safe.\"",
+        "kural_narration": {
+          "tamil_line1": "நாணால் உயிரைத் துறப்பர் உயிர்ப்பொருட்டால்",
+          "tamil_line2": "நாண்துறவார் நாணாள் பவர்.",
+          "pronunciation_syllables": "Naa-naal U-yi-raith Thu-rap-par U-yirp-po-rut-taal | Naan-dhu-ra-vaar Naa-naal Pa-var",
+          "iso_15919": "nāṇāl uyirait tuṟappar uyirpporuṭṭāl / nāṇtuṟavār nāṇāḷ pavar.",
+          "recitation_cadence_note": "Courageous, resonant tempo (~86 BPM). Emphasize the crisp contrast between 'Naanaal uyiraith thurappar' (would give up life for honor) and 'Uyirpporuttaal naandhuravaar' (never give up honor for life's sake), closing firmly on 'Naanaal pavar'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar praises people who live guided by true honor and conscience. When forced to choose between doing something shameful or losing everything—even life itself—they choose honor every single time, because a life without integrity isn't worth trading for!",
+        "memorable_closing_line": "True honor is worth more than any price the world can offer."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich classical Tamil folktale illustration in 2.5D animation, featuring handloom textures, sunlit courtyard dust motes, deep indigo silks, and warm brass lamp light.",
+          "color_palette": [
+            "#1D3557 (Handloom Indigo)",
+            "#D4A373 (Teak Loom Warmth)",
+            "#E63946 (Royal Wax-Seal Crimson)",
+            "#F4D35E (Pure Silk Gold)",
+            "#FAF3E0 (Courtyard Limestone)"
+          ],
+          "character_design": "Master Weaver Kandan: calm, dignified craftsman in a clean cotton veshti with steady hands and silver-streaked hair; the royal clerk: tall, fidgety official in a flashy crimson sash clutching a cheap bolt of cloth. Setting: a traditional South Indian handloom workshop with wooden shuttles and hanging threads.",
+          "motion_graphics_and_icons": "A glowing balance scale where a golden emblem of honor outweighs a stack of coins and threats, flowing silk threads weaving into the Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with rhythmic wooden handloom clack blended with tense tanpura drone (92 BPM); deepens at 0:13 into dignified cello and Tamil flute as Kandan stands his ground; shifts at 0:24 into noble veena and mridangam for the Kural; resolves with a warm heroic chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Firm wooden loom shuttle clack stopping abruptly"
+            },
+            {
+              "time": "0:06",
+              "cue": "Heavy bolt of cloth slapped onto a teak workbench"
+            },
+            {
+              "time": "0:14",
+              "cue": "Soft, deliberate thud as Kandan sets down his carved wooden seal"
+            },
+            {
+              "time": "0:20",
+              "cue": "Steady golden resonance as sunlight illuminates the loom"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + clear veena pluck"
+            },
+            {
+              "time": "0:43",
+              "cue": "Rhythmic handloom resuming with a bright flute flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold storybook sans-serif with deep indigo outline, crisp ivory fill, and '#F4D35E' golden silk karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of Weaver Kandan's steady hands holding a carved wooden master seal above a glowing handloom as a stern shadow falls across his workbench.",
+            "graphics_and_overlays": "Bold ink stamp effect: 'HONOR OVER FEAR'.",
+            "audio_and_sfx": "Loom shuttle stops cleanly + deep tanpura chord.",
+            "on_screen_caption_en": "Not even a royal threat could make Weaver Kandan sign a lie."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A boastful royal clerk slaps cheap dyed cloth onto the table and waves a warning scroll, threatening to close Kandan's loom if he refuses to stamp it as pure silk.",
+            "graphics_and_overlays": "Split label comparing 'Fake Silk' vs. 'Master's Seal'.",
+            "audio_and_sfx": "Cloth thump + tense plucked strings.",
+            "on_screen_caption_en": "\"Stamp this fake silk—or lose your loom and everything!\""
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kandan calmly sets his carved seal down and folds his arms, looking the startled clerk straight in the eye without flinching.",
+            "graphics_and_overlays": "Warm sunbeam breaking through the courtyard window onto Kandan's face.",
+            "audio_and_sfx": "Gentle wooden seal tap + dignified bamboo flute entry.",
+            "on_screen_caption_en": "Kandan set his seal down. He refused to trade his honor."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A golden balance scale rises above the loom: the glowing symbol of conscience outweighs threats and comfort, transforming into silk threads that unroll the scroll.",
+            "graphics_and_overlays": "Glowing banner: 'Honor First — Never Sold'.",
+            "audio_and_sfx": "Warm rising strings + resonant brass bell.",
+            "on_screen_caption_en": "He would rather lose everything than live without integrity! ⚖️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unrolls woven with golden silk borders. Each Tamil seer highlights in 4+3 cadence as a miniature golden shuttle glides beneath the words.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden shuttle tracker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear recitation.",
+            "on_screen_caption_en": "நாணால் உயிரைத் துறப்பர் உயிர்ப்பொருட்டால் / நாண்துறவார் நாணாள் பவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Illustrated vignettes show everyday courage—a student refusing to copy on a test, a player admitting a foul—paired with a steady golden heart emblem.",
+            "graphics_and_overlays": "Clear icon flow: 'True Conscience > Any Shortcut or Threat'.",
+            "audio_and_sfx": "Uplifting strings + gentle flute counter-melody.",
+            "on_screen_caption_en": "Honor-led people treasure integrity even more than life itself!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Kandan weaves a shimmering thread of pure gold across his loom as village children watch in admiration from the sunlit doorway.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1017 · Chapter 102: Shame (நாணுடைமை)'.",
+            "audio_and_sfx": "Steady loom rhythm + warm heroic orchestral finish.",
+            "on_screen_caption_en": "True honor is worth more than any price the world can offer. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1017,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets Thiruvalluvar's noble message on placing மானம்/நாணம் above உயிர் in a classic Tamil கைத்தறி (handloom) folktale, keeping the courage inspiring and accessible for children ages 5–12.",
+          "hook_0_to_3s": "அரசாங்க மிரட்டல்கூட நெசவாளர் கந்தனின் கையை நடுங்க வைக்க முடியவில்லை.",
+          "story": "பழைய நெசவு ஊரில் ஒரு பேராசை அதிகாரி, மலிவான துணிக்குப் பட்டுச் சாயம் பூசி கந்தனிடம் கொண்டுவந்தான். \"இது தூய பட்டுன்னு உன் முத்திரையைப் போடு, இல்லாட்டி உன் தறியையும் வாழ்வையும் பறிச்சுடுவேன்!\" என்று மிரட்டினான். கந்தன் தன் மர முத்திரையை அமைதியாக மேசையில் வைத்தார். தறி போனால் வாழ்வாதாரமே போகும் என்று தெரிந்தும் உறுதியாகச் சொன்னார்: \"உயிரைக் காப்பாத்திக்கணும்னு பொய்க்குக் கையெழுத்துப் போட்டு என் மானத்தை இழக்க மாட்டேன்!\"",
+          "kural_recitation": {
+            "tamil_text": "நாணால் உயிரைத் துறப்பர் உயிர்ப்பொருட்டால்\nநாண்துறவார் நாணாள் பவர்.",
+            "native_pronunciation_guide": "நா-ணால் · உயி-ரைத் · துறப்-பர் · உயிர்ப்-பொருட்-டால் | நாண்-துற-வார் · நா-ணாள் · ப-வர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாணமும் நேர்மையும் வாழ்வின் உயர்ந்த பண்பு என்று நடப்பவர்கள், மானமா உயிரா என்ற நெருக்கடி வந்தால் உயிரையும் கொடுக்கத் தயங்க மாட்டார்கள்; ஆனால் உயிரைக் காப்பாற்றிக்கொள்வதற்காக ஒருபோதும் தங்கள் நாணத்தை விட்டுக்கொடுக்க மாட்டார்கள்!",
+          "closing_line": "உண்மையான மானமும் நேர்மையும் உலகின் எந்த விலையைவிடவும் உயர்ந்தவை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அரசாங்க மிரட்டலுக்கும் நெசவாளர் கந்தன் அசரவில்லை."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"போலிப் பட்டுக்கு முத்திரை போடு, இல்லாட்டி தறி போகும்!\""
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கந்தன் முத்திரையை வைத்துவிட்டுப் பொய்க்கு மறுத்துவிட்டார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வாழ்வைக் காக்க மானத்தை விற்க மாட்டேன் என்றார்! ⚖️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாணால் உயிரைத் துறப்பர் உயிர்ப்பொருட்டால் / நாண்துறவார் நாணாள் பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நாணத்தைக் காக்க உயிரையும் விடுவர்; நாணத்தை விடார்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "உண்மையான மானம் உலகின் எந்த விலையைவிடவும் உயர்ந்தது. ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1017,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's heroic standard ('giving up life for honor, never honor for life') through an age-appropriate Tamil handloom folktale about a master weaver refusing to stamp fake silk under threat.",
+          "hook_0_to_3s": "Not even a royal threat could make Weaver Kandan sign a lie.",
+          "story": "In an old Tamil weaving town, a greedy clerk brought Kandan a bolt of weak cloth dyed to look like pure silk. \"Stamp your master seal on this for the king's festival,\" the clerk barked, \"or I will shut down your loom and take everything you own!\" Kandan laid his wooden seal quietly on the table. Losing his loom could cost him his livelihood, even his life. Still, his voice stayed calm: \"Take my workshop if you must, sir. I will never give up my honor just to keep myself safe.\"",
+          "kural_recitation": {
+            "tamil_text": "நாணால் உயிரைத் துறப்பர் உயிர்ப்பொருட்டால்\nநாண்துறவார் நாணாள் பவர்.",
+            "native_pronunciation_guide": "NAA-naal OO-yi-raith THOO-rap-par OO-yirp-po-rut-taal / NAAN-dhoo-ra-vaar NAA-naal PA-var"
+          },
+          "meaning": "Thiruvalluvar celebrates people who live guided by true honor and conscience. When forced to choose between doing something shameful or losing everything—even life itself—they stand by their honor every single time, never trading away their integrity just to stay safe!",
+          "closing_line": "True honor is worth more than any price the world can offer.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Not even a royal threat could make Weaver Kandan sign a lie."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"Stamp this fake silk—or lose your loom and everything!\""
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Kandan set his seal down. He refused to trade his honor."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "He would rather lose everything than live without integrity! ⚖️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாணால் உயிரைத் துறப்பர் உயிர்ப்பொருட்டால் / நாண்துறவார் நாணாள் பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Honor-led people treasure integrity even more than life itself!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "True honor is worth more than any price the world can offer. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1018,
+      "chapter_number": 102,
+      "chapter_name_tamil": "நாணுடைமை",
+      "chapter_name_english": "Shame",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "When Even the Fair-Play Banner Hid Its Face!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "If someone feels no shame when doing something that makes everyone else blush, then Goodness and Virtue itself will feel ashamed and turn away from them.",
+      "master_script": {
+        "hook_0_to_3s": "Snap! Zip! Three bright kites tumbled out of the sky in five seconds flat!",
+        "story": "On the rooftop kite terrace, nine-year-old Bala grinned and waved his secret trick spool—coated with gritty sand to saw through everyone else's strings during a friendly kids' match. Younger children stared at their fallen kites, and every spectator winced in embarrassment for him. Bala didn't blush a bit! He strutted backward cheering—tripped over a bucket, launched his own cap into the lemonade jug, and yanked the rooftop rope so hard that the painted 'Fair Play' banner flopped right over its own face like it couldn't bear to look!",
+        "kural_narration": {
+          "tamil_line1": "பிறர்நாணத் தக்கது தான்நாணா னாயின்",
+          "tamil_line2": "அறம்நாணத் தக்கது உடைத்து.",
+          "pronunciation_syllables": "Pi-rar-naa-nath Thak-ka-dhu Thaan-naa-naa Naa-yin | A-ram-naa-nath Thak-ka-dhu U-tait-hthu",
+          "iso_15919": "piṟarnāṇat takkatu tāṉnāṇā ṉāyiṉ / aṟamnāṇat takkatu uṭaittu.",
+          "recitation_cadence_note": "Crisp, expressive tempo (~90 BPM). Highlight the echoing rhyme of 'Pirar-naanath thakkadhu' (what makes others blush) against 'Thaan-naanaa naayin' (if one does not blush), pause briefly, and deliver 'Aram-naanath thakkadhu utaiththu' with wry, clear finality."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar paints a vivid picture: when someone shamelessly does something unfair that makes everybody watching cringe with embarrassment, then 'Aram'—Righteousness and Goodness itself—blushes for them and walks right away!",
+        "memorable_closing_line": "When you refuse to blush at a wrong, goodness itself hides its face."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Energetic, expressive 2.5D cartoon comedy set on a breezy South Indian terrace with colorful diamond kites, bright afternoon clouds, and snappy squash-and-stretch slapstick timing.",
+          "color_palette": [
+            "#3A86FF (Breezy Rooftop Sky)",
+            "#FF006E (Diamond Kite Magenta)",
+            "#FFBE0B (Lemonade Splash Yellow)",
+            "#8338EC (Spool Ribbon Violet)",
+            "#FB5607 (Terracotta Parapet Orange)"
+          ],
+          "character_design": "Bala (age 9): spiky hair, backwards baseball cap, cheeky overconfident smirk, holding a chunky wooden kite reel. Neighbors and younger kids on the terrace with expressive secondhand-embarrassment winces. A cheerful painted cloth 'Fair Play' banner with a little smiley sun emblem.",
+          "motion_graphics_and_icons": "Comic 'SNAP!' and 'ZIP!' action bursts, rosy embarrassment clouds around onlookers contrasted with Bala's blank brag bubble, and a glowing icon of 'Aram (Goodness)' gently covering its eyes."
+        },
+        "audio_direction": {
+          "bgm": "Starts with bouncy xylophone and playful brass-band pizzicato (116 BPM) for the kite slapstick; pauses for a comical slide-whistle tumble at 0:15; shifts at 0:24 into clear classical veena and flute for the Kural; finishes with a bright, thoughtful acoustic groove at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Three crisp string 'snap! zip! twang!' pops + fluttering paper kites"
+            },
+            {
+              "time": "0:08",
+              "cue": "Collective awkward 'oooh...' wince from terrace onlookers"
+            },
+            {
+              "time": "0:14",
+              "cue": "Bucket clang + comical splash into lemonade jug + banner cloth flop"
+            },
+            {
+              "time": "0:20",
+              "cue": "Gentle brass-bell sigh as the 'Fair Play' banner drapes face-down"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + crisp veena melody"
+            },
+            {
+              "time": "0:43",
+              "cue": "Friendly kite whoosh rising cleanly into a sunny sky"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold bouncy cartoon font with deep navy outline, bright white fill, and '#FFBE0B' / '#FF006E' energetic karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Three colorful paper kites suddenly snap off their strings and spiral downward across a bright blue sky while a wooden spool spins furiously in the foreground.",
+            "graphics_and_overlays": "Pop-art comic bursts: 'SNAP!' 'ZIP!' 'WHOOSH!'",
+            "audio_and_sfx": "Snappy string-pop effects + upbeat xylophone run.",
+            "on_screen_caption_en": "Snap! Zip! Three bright kites tumbled down in five seconds! 🪁"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Bala grins proudly holding his sneaky grit-coated spool while younger kids look sadly at their fallen kites and neighbors wince in embarrassment.",
+            "graphics_and_overlays": "Everyone else shows tiny blushing clouds; Bala has a 'Zero Guilt!' arrow.",
+            "audio_and_sfx": "Playful bassoon strut + awkward crowd groan.",
+            "on_screen_caption_en": "Everyone winced at Bala's sneaky trick—except Bala!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Strutting backward while bragging, Bala trips over a water bucket, sends his cap splashing into the lemonade jug, and pulls down the painted 'Fair Play' banner right over its own smiley face.",
+            "graphics_and_overlays": "Domino-effect arrow trail: 'Trip ➔ Splash ➔ Banner Facepalm!'",
+            "audio_and_sfx": "Comical clatter + splash + fabric flop.",
+            "on_screen_caption_en": "Splash! Even the 'Fair Play' banner flopped over its face! 🙈"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Sitting soggy beside the overturned bucket, Bala finally notices the folded banner and quiet terrace, as a glowing golden kite carries the Olai Chuvadi scroll into frame.",
+            "graphics_and_overlays": "Soft caption ribbon: 'Even Goodness Blushes at Shamelessness'.",
+            "audio_and_sfx": "Gentle flute sigh transitioning to warm veena.",
+            "on_screen_caption_en": "When you don't blush at unfairness, Goodness blushes for you!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls against bright clouds. Each Tamil seer lights up in 4+3 cadence as a tiny golden kite glides beneath each word.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden kite tracker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "பிறர்நாணத் தக்கது தான்நாணா னாயின் / அறம்நாணத் தக்கது உடைத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "An animated golden figure representing 'Aram (Goodness)' gently turns away from a boasting cheater, then turns warmly toward kids sharing a fair game on the terrace.",
+            "graphics_and_overlays": "Clear icon flow: 'No Shame in Wrong ➔ Virtue Turns Away'.",
+            "audio_and_sfx": "Warm acoustic guitar + gentle chimes.",
+            "on_screen_caption_en": "If you feel no shame for a wrong, Virtue itself turns away!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Bala hands a fresh regular spool to a younger kid and re-ties the 'Fair Play' banner straight as colorful kites soar cleanly back into the sky.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1018 · Chapter 102: Shame (நாணுடைமை)'.",
+            "audio_and_sfx": "Bright breezy kite whoosh + cheerful chord finish.",
+            "on_screen_caption_en": "When you refuse to blush at a wrong, goodness hides its face. 🪁"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1018,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a lively Tamil மொட்டைமாடி காற்றாடி (rooftop kite-flying) comedy to show how shameless cheating makes onlookers cringe—and makes அறம் (Virtue) itself turn away.",
+          "hook_0_to_3s": "படார்! சர்ர்ர்! அஞ்சே விநாடியில மூணு காற்றாடிகள் வானத்திலிருந்து கீழே விழுந்தன!",
+          "story": "மொட்டைமாடி நட்புப் போட்டியில ஒன்பது வயசு பாலா, ரகசியமா சொரசொரப்பான நூலைப் போட்டு மத்த பிள்ளைங்க காற்றாடிகளை அறுத்துத் தள்ளினான். பார்க்கிற எல்லாரும் 'ச்சீ, என்ன செயல் இது!'ன்னு வெட்கப்பட்டாங்க. ஆனா பாலாவுக்குக் கொஞ்சம்கூட வெட்கமே இல்லை! கையைத் தட்டிக்கிட்டே பின்னாடி நடந்தான்—வாளியில தடுக்கி, தொப்பி எலுமிச்சை ஜூஸுக்குள்ள விழுந்து, 'நேர்மைப் போட்டி' பேனரே முகத்தை மூடிக்கிட்ட மாதிரி சுருண்டு விழுந்தது!",
+          "kural_recitation": {
+            "tamil_text": "பிறர்நாணத் தக்கது தான்நாணா னாயின்\nஅறம்நாணத் தக்கது உடைத்து.",
+            "native_pronunciation_guide": "பி-றர்-நா-ணத் · தக்-க-து · தான்-நா-ணா · னா-யின் | அ-றம்-நா-ணத் · தக்-க-து · உ-டைத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மற்றவர்கள் பார்த்து வெட்கப்படும் அளவுக்குத் தவறான செயலை ஒருவன் கொஞ்சம்கூட வெட்கப்படாமல் செய்தால், 'அறம்' என்கிற நன்மையே அவனைப் பார்த்து வெட்கப்பட்டு அவனை விட்டு விலகிப் போய்விடும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "தவறுக்கு நீ வெட்கப்படாவிட்டால், அறமே உன்னைக் கண்டு முகத்தை மூடிக்கொள்ளும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்! அஞ்சே விநாடியில மூணு காற்றாடிகள் கீழே விழுந்தன! 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பாலாவின் ஏமாற்றுச் செயலைப் பார்த்து ஊரே வெட்கப்பட்டது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தடுக்கி விழுந்ததில் 'நேர்மைப் போட்டி' பேனரே முகத்தை மூடியது! 🙈"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தவறுக்கு வெட்கப்படாவிட்டால் நன்மையே வெட்கப்பட்டு விலகும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிறர்நாணத் தக்கது தான்நாணா னாயின் / அறம்நாணத் தக்கது உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிறர் வெட்கப்படும் தவறுக்கு நாணாதவரை அறம் கைவிடும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "தவறுக்கு நீ நாணாவிட்டால், அறமே முகத்தை மூடிக்கொள்ளும். 🪁"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1018,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's sharp insight ('Virtue itself blushes for the shameless') into a lively rooftop kite-match slapstick comedy that kids ages 5–12 immediately recognize and laugh at.",
+          "hook_0_to_3s": "Snap! Zip! Three bright kites tumbled out of the sky in five seconds flat!",
+          "story": "On the rooftop kite terrace, nine-year-old Bala grinned and waved his secret trick spool—coated with gritty sand to cut everyone else's strings during a friendly match. Younger kids stared at their fallen kites, and every neighbor winced in embarrassment for him. Bala didn't blush a bit! He strutted backward cheering—tripped over a bucket, sent his cap splashing into the lemonade jug, and yanked the rope so hard that the painted 'Fair Play' banner flopped right over its own face!",
+          "kural_recitation": {
+            "tamil_text": "பிறர்நாணத் தக்கது தான்நாணா னாயின்\nஅறம்நாணத் தக்கது உடைத்து.",
+            "native_pronunciation_guide": "PI-rar-naa-nath THAK-ka-dhu THAAN-naa-naa NAA-yin / A-ram-naa-nath THAK-ka-dhu OO-tait-hthu"
+          },
+          "meaning": "Thiruvalluvar gives us a vivid warning: if someone shamelessly does things that make everyone else blush with embarrassment, then 'Aram'—Righteousness and Goodness itself—feels ashamed of them and walks away!",
+          "closing_line": "When you refuse to blush at a wrong, goodness itself hides its face.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Snap! Zip! Three bright kites tumbled down in five seconds! 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Everyone winced at Bala's sneaky trick—except Bala!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Splash! Even the 'Fair Play' banner flopped over its face! 🙈"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "When you don't blush at unfairness, Goodness blushes for you!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிறர்நாணத் தக்கது தான்நாணா னாயின் / அறம்நாணத் தக்கது உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "If you feel no shame for a wrong, Virtue itself turns away!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "When you refuse to blush at a wrong, goodness hides its face. 🪁"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1019,
+      "chapter_number": 102,
+      "chapter_name_tamil": "நாணுடைமை",
+      "chapter_name_english": "Shame",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Blue Paint Streak on the Street Library",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Slipping up on good rules or manners harms your family's or group's good name, but letting shamelessness settle permanently into your heart burns away every single good quality you have.",
+      "master_script": {
+        "hook_0_to_3s": "A single streak of wet blue paint dripped right down the library signboard.",
+        "story": "Ten-year-olds Nila and Tariq froze beside the neighborhood street-library box they had promised to care for. Tariq had swung his brush without laying down newspaper first. \"Relax, Nila,\" he muttered, reaching for a giant sticker. \"Who cares about the cleanup rule? Let's slap this over the stain and ditch the rest of the rules too!\" Nila grabbed a damp rag and tossed him another. \"Forgetting one rule only dings our club's good name,\" she said firmly. \"Stopping caring altogether wrecks every good thing we've built.\" Tariq paused, sighed, and started scrubbing beside her.",
+        "kural_narration": {
+          "tamil_line1": "குலஞ்சுடும் கொள்கை பிழைப்பின் நலஞ்சுடும்",
+          "tamil_line2": "நாணின்மை நின்றக் கடை.",
+          "pronunciation_syllables": "Ku-lan-ju-dum Kol-kai Pi-zhaip-pin Na-lan-ju-dum | Naa-nin-mai Nin-drak Ka-dai",
+          "iso_15919": "kulañcuṭum koḷkai piḻaippiṉ nalañcuṭum / nāṇiṉmai niṉṟak kaṭai.",
+          "recitation_cadence_note": "Balanced, rhythmic tempo (~90 BPM). Bring out the parallel pair 'Kulan-judum' (scorches family honor) and 'Nalan-judum' (scorches all goodness), pause crisply after 'Nalanjudum', and emphasize 'Naaninmai nindrak kadai' with clear, thoughtful weight."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar shows an important difference: if you slip up on good manners or rules, it hurts your family's or group's good name. Even worse, if you let shamelessness settle permanently into your heart, it burns away every single good quality you possess!",
+        "memorable_closing_line": "Fix a small slip fast before shamelessness burns away your best self."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, tactile 2.5D neighborhood slice-of-life animation with sunlit wooden textures, bright craft paints, dappled neem-tree shadows, and authentic peer-to-peer expressions.",
+          "color_palette": [
+            "#219EBC (Cobalt Paint Drip Blue)",
+            "#FFB703 (Neem-Sunlit Marigold)",
+            "#FB8500 (Warm Cedar Library Box)",
+            "#023047 (Signboard Deep Slate)",
+            "#F1FAEE (Clean Cotton Rag White)"
+          ],
+          "character_design": "Nila (age 10): braided hair with yellow ribbon, paint-speckled denim apron, practical and steady. Tariq (age 10): curly dark hair, rolled-up sleeves, holding a dripping blue paintbrush and a giant sticker. Setting: a cozy neighborhood street-library wooden stand under a shady neem tree.",
+          "motion_graphics_and_icons": "A small repairable crack icon ('One Rule Slip') contrasted with a spreading ember-spark icon ('Permanent Shamelessness') that Nila's clean rag wipes away."
+        },
+        "audio_direction": {
+          "bgm": "Begins with playful acoustic ukulele and light marimba (102 BPM) as the paint drips; shifts at 0:13 into grounded, friendly guitar and soft percussion as the friends talk it out; moves at 0:24 into classical veena and flute for the Kural; brightens into a warm cooperative rhythm at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Distinct liquid 'bloop—drip!' of wet blue paint sliding down wood"
+            },
+            {
+              "time": "0:08",
+              "cue": "Peeling sticker sound + hurried brush clatter"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft cloth toss + brisk soapy scrubbing sound"
+            },
+            {
+              "time": "0:20",
+              "cue": "Squeaky-clean sparkle wipe across the wooden signboard"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + clear veena pluck"
+            },
+            {
+              "time": "0:43",
+              "cue": "Satisfying wooden library door click + cheerful birdsong"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded modern sans-serif with deep slate outline, white fill, and '#FFB703' / '#219EBC' karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro close-up of a bright blue paint droplet rolling slowly down a freshly lettered wooden 'Street Library' signboard.",
+            "graphics_and_overlays": "Small hand-drawn arrow pointing to the drip: 'UH-OH...'",
+            "audio_and_sfx": "Wet paint 'bloop-drip' + quiet ukulele pluck.",
+            "on_screen_caption_en": "A streak of wet blue paint dripped down the library signboard. 🎨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Tariq peels a huge sticker to cover the mess and shrugs off the cleanup rule, while Nila looks at the smudged sign with raised eyebrows.",
+            "graphics_and_overlays": "Pop-up thought bubble over Tariq: 'Cover it up & forget the rules?'",
+            "audio_and_sfx": "Sticker peel + quick marimba banter rhythm.",
+            "on_screen_caption_en": "\"Let's just hide it and forget the rules,\" Tariq shrugged."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Nila tosses Tariq a damp cloth and explains calmly: one mistake hurts their club's good name, but not caring at all ruins everything good they've built.",
+            "graphics_and_overlays": "Split visual: small smudge vs. whole colorful library box.",
+            "audio_and_sfx": "Cloth toss + warm acoustic guitar chord.",
+            "on_screen_caption_en": "\"One slip dings our name—not caring wrecks everything!\""
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Tariq nods, puts the sticker away, and scrubs alongside Nila until the wooden letters gleam clean—opening smoothly into the golden scroll.",
+            "graphics_and_overlays": "Sparkling clean wipe revealing 'Care + Conscience = Every Good Preserved'.",
+            "audio_and_sfx": "Squeaky scrub + rising bamboo flute.",
+            "on_screen_caption_en": "Tariq grabbed the rag and scrubbed right beside her! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls beneath dappled neem leaves. Each Tamil seer highlights in 4+3 cadence as a glowing golden paintbrush tip glides across the text.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden brush tracker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear recitation.",
+            "on_screen_caption_en": "குலஞ்சுடும் கொள்கை பிழைப்பின் நலஞ்சுடும் / நாணின்மை நின்றக் கடை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Two side-by-side icons show how breaking a rule hurts a group's reputation, while permanent shamelessness dims a whole constellation of good habits (honesty, kindness, learning).",
+            "graphics_and_overlays": "Clean comparison: 'Rule Slip ➔ Hurts Name' | 'No Shame ➔ Burns All Good'.",
+            "audio_and_sfx": "Steady, uplifting strings + crisp chime.",
+            "on_screen_caption_en": "Breaking rules hurts your name; shamelessness burns every good!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Nila and Tariq lay newspaper neatly on the ground, finish the bright blue trim cleanly, and stock the spotless street library with colorful storybooks.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1019 · Chapter 102: Shame (நாணுடைமை)'.",
+            "audio_and_sfx": "Cheerful guitar strum + warm neighborhood birdsong.",
+            "on_screen_caption_en": "Fix a small slip fast before shamelessness burns your best self. 📚"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1019,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures the crisp classical parallel 'குலஞ்சுடும் / நலஞ்சுடும்' through two 10-year-old friends maintaining a neighborhood street library, showing naturally why shamelessness destroys every virtue.",
+          "hook_0_to_3s": "ஒரு சொட்டு ஈர நீலப் பெயிண்ட் தெரு நூலகப் பலகையில் வழிந்துகொண்டிருந்தது.",
+          "story": "தெரு நூலகப் பெட்டிக்கு வண்ணம் பூசிக் கொண்டிருந்த பத்து வயது நிலாவும் தாரிக்கும் அப்படியே நின்றுவிட்டார்கள். கீழே செய்தித்தாள் விரிக்காமல் தாரிக் தூரிகையை வீசியதில் பலகையில் கறை பட்டுவிட்டது. \"விடு நிலா, மேல ஒரு ஸ்டிக்கர் ஒட்டிட்டு விதிமுறைகளையே மறந்துடுவோம்!\" என்றான் தாரிக். நிலா ஈரத் துணியை அவனிடம் வீசி, \"ஒரு ஒழுக்கத் தவறு நம்ம குழுப் பெயரைத்தான் கெடுக்கும்; வெட்கமே இல்லாம போயிட்டா நம்மகிட்ட இருக்கிற எல்லா நல்ல குணமும் அழிஞ்சுடும்!\" என்றாள். தாரிக் உடனே துணியை எடுத்து அவளுடன் துடைக்கத் தொடங்கினான்.",
+          "kural_recitation": {
+            "tamil_text": "குலஞ்சுடும் கொள்கை பிழைப்பின் நலஞ்சுடும்\nநாணின்மை நின்றக் கடை.",
+            "native_pronunciation_guide": "கு-லஞ்-சு-டும் · கொள்-கை · பி-ழைப்-பின் · ந-லஞ்-சு-டும் | நா-ணின்-மை · நின்-றக் · க-டை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவர் நல்ல ஒழுக்க நெறியில் தவறினால் அது அவருடைய குடும்பப் பெருமையைக் கெடுக்கும்; ஆனால் தவறுக்கு வெட்கப்படாத 'நாணின்மை' மனதில் நிலைத்துவிட்டால், அவரிடம் உள்ள அத்தனை நலன்களையும் நல்ல குணங்களையும் அது சுட்டெரித்துவிடும்!",
+          "closing_line": "சின்னத் தவறை உடனே திருத்து; நாணின்மை உன் நலன்கள் அனைத்தையும் அழிக்க விடாதே.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "நீலப் பெயிண்ட் தெரு நூலகப் பலகையில் வழிந்தது. 🎨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"ஸ்டிக்கர் ஒட்டி மறைச்சிட்டு விதியை விடுவோம்!\" என்றான் தாரிக்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"ஒழுக்கத் தவறு பெயரைக் கெடுக்கும்; நாணின்மை எல்லாம் அழிக்கும்!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தாரிக் துணியை எடுத்து நிலாவுடன் கறையைத் துடைத்தான்! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குலஞ்சுடும் கொள்கை பிழைப்பின் நலஞ்சுடும் / நாணின்மை நின்றக் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஒழுக்கம் தவறின் குலம் கெடும்; நாணின்மை நலம் எல்லாம் சுடும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "சின்னத் தவறைத் திருத்து; நாணின்மை நலனை அழிக்க விடாதே. 📚"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1019,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates the classical contrast between 'குலஞ்சுடும்' (harming family/group reputation through a lapse in conduct) and 'நலஞ்சுடும்' (burning away all goodness through permanent shamelessness) into an authentic peer-to-peer moment between two friends caring for a street library.",
+          "hook_0_to_3s": "A single streak of wet blue paint dripped right down the library signboard.",
+          "story": "Ten-year-olds Nila and Tariq froze beside the neighborhood street-library box they had promised to maintain. Tariq had swung his brush without laying down newspaper first. \"Relax, Nila,\" he muttered, reaching for a giant sticker. \"Who cares about the cleanup rule? Let's cover the stain and skip the rest of the rules too!\" Nila tossed him a damp rag. \"Forgetting one rule only dings our club's good name,\" she answered. \"Stopping caring altogether ruins every good thing we've built.\" Tariq sighed and started scrubbing right beside her.",
+          "kural_recitation": {
+            "tamil_text": "குலஞ்சுடும் கொள்கை பிழைப்பின் நலஞ்சுடும்\nநாணின்மை நின்றக் கடை.",
+            "native_pronunciation_guide": "KOO-lan-joo-dum KOL-kai PI-zhaip-pin NA-lan-joo-dum / NAA-nin-mai NIN-drak KA-dai"
+          },
+          "meaning": "Thiruvalluvar highlights a big difference: slipping up on good rules or manners hurts your family's or group's good name. Even worse, letting shamelessness settle permanently into your heart burns away every single good quality you have!",
+          "closing_line": "Fix a small slip fast before shamelessness burns away your best self.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A streak of wet blue paint dripped down the library signboard. 🎨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"Let's just hide it and forget the rules,\" Tariq shrugged."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "\"One slip dings our name—not caring wrecks everything!\""
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Tariq grabbed the rag and scrubbed right beside her! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குலஞ்சுடும் கொள்கை பிழைப்பின் நலஞ்சுடும் / நாணின்மை நின்றக் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Breaking rules hurts your name; shamelessness burns every good!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Fix a small slip fast before shamelessness burns your best self. 📚"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1020,
+      "chapter_number": 102,
+      "chapter_name_tamil": "நாணுடைமை",
+      "chapter_name_english": "Shame",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Wooden Puppet With No Conscience Inside",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "People who move through the world without a sense of conscience or shame inside their hearts are just like wooden puppets moved by strings—only pretending to be truly alive.",
+      "master_script": {
+        "hook_0_to_3s": "What walks, waves, and bows on stage—yet has no living heartbeat inside?",
+        "story": "In a quiet lamp-lit courtyard during an evening drizzle, eleven-year-old Meera sat watching a Bommalattam puppeteer rehearse. A carved wooden prince strutted across the tiny stage, saluting, turning, and nodding as if he were truly alive. When the puppeteer set the wooden crossbar down, the prince collapsed instantly into still timber. Watching the thin strings go slack, Meera understood something deep: moving your arms and legs isn't what makes a person truly alive—having a living conscience inside your heart does.",
+        "kural_narration": {
+          "tamil_line1": "நாண்அகத் தில்லார் இயக்கம் மரப்பாவை",
+          "tamil_line2": "நாணால் உயிர்மருட்டி யற்று.",
+          "pronunciation_syllables": "Naan-a-gath Thil-laar I-yak-kam Ma-rap-paa-vai | Naa-naal U-yir-ma-rut-ti Yat-ru",
+          "iso_15919": "nāṇakat tillār iyakkam marappāvai / nāṇāl uyirmaruṭṭi yaṟṟu.",
+          "recitation_cadence_note": "Wonder-filled, rhythmic tempo (~88 BPM). Highlight Thiruvalluvar's clever Tamil wordplay: 'Naan-agath' (conscience inside) in line 1 echoing 'Naanaal' (by strings) in line 2, pausing gently after 'Marappaavai' (wooden puppet) before landing crisply on 'Uyirmarutti yatru'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar closes Chapter 102 with clever wordplay! In Tamil, 'Naan' means both conscience and a puppet's string. People who walk around with no conscience ('Naan') inside their hearts are just like wooden puppets ('Marappaavai') pulled by strings ('Naanaal')—only fooling others into thinking they are truly alive!",
+        "memorable_closing_line": "Real life shines from an honest conscience, not from strings pulled outside."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric, poetic 2.5D storybook animation inspired by traditional Tamil Bommalattam marionette theater, with warm brass oil-lamp glow, carved painted teakwood textures, and soft rain-mist in a quiet courtyard.",
+          "color_palette": [
+            "#2B2D42 (Rainy Courtyard Indigo)",
+            "#D90429 (Bommalattam Crimson)",
+            "#F77F00 (Brass Oil-Lamp Amber)",
+            "#EAE2B7 (Carved Sandalwood Cream)",
+            "#4CC9F0 (Evening Drizzle Mist)"
+          ],
+          "character_design": "Meera (age 11): observant, thoughtful eyes, dark hair tied in a low bun, wearing a simple cotton kurta, resting her chin on her knees on a courtyard bench. A traditional Tamil wooden marionette prince painted in crimson and gold with visible wooden joints and delicate cotton strings.",
+          "motion_graphics_and_icons": "Subtle glowing strings connecting the marionette's joints that dissolve into golden Tamil letters showing the double meaning of 'நாண்' (Conscience vs. Puppet String), transitioning seamlessly into the Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with delicate wooden marimba and soft rain ambience (94 BPM) matching the puppet's lifelike steps; slows into a contemplative, still flute note at 0:12 as the puppet rests; shifts at 0:24 into classical Tamil veena and mridangam; concludes with a warm, luminous string chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft rhythmic wooden clack-clack of marionette footsteps on a mini stage"
+            },
+            {
+              "time": "0:06",
+              "cue": "Gentle brass oil-lamp crackle + distant rain patter on courtyard tiles"
+            },
+            {
+              "time": "0:12",
+              "cue": "Quiet wooden rattle as the puppet slumps still when strings relax"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm resonant heartbeat pulse + soft chime glow"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + expressive veena chord"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle flute cadence fading cleanly into evening rain"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Elegant rounded storybook font with deep indigo outline, warm sandalwood-white fill, and '#F77F00' amber lamp-glow karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Spotlight on a miniature wooden stage: a painted marionette prince strides forward, waves gracefully, and bows low—with fine cotton strings barely glinting in the lamp light above.",
+            "graphics_and_overlays": "Playful riddle card: 'WALKS · WAVES · BOWS — ALIVE?'",
+            "audio_and_sfx": "Clacking wooden footsteps + curious marimba melody.",
+            "on_screen_caption_en": "What walks, waves, and bows—yet has no heartbeat inside? 🎭"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "In a rainy lamp-lit courtyard, Meera watches intently as the Bommalattam puppeteer's deft hands make the carved wooden prince look completely alive.",
+            "graphics_and_overlays": "Soft amber spotlight framing the puppet's lifelike dance.",
+            "audio_and_sfx": "Gentle rain patter + rhythmic theatrical woodblocks.",
+            "on_screen_caption_en": "In a rainy courtyard, Meera watched a wooden puppet dance."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The puppeteer lowers the wooden crossbar onto a hook; instantly the prince's arms drop and he becomes lifeless carved wood hanging from slack strings.",
+            "graphics_and_overlays": "Strings fade from gold to dull gray as the puppet stills.",
+            "audio_and_sfx": "Soft wooden clatter + sudden quiet flute note.",
+            "on_screen_caption_en": "Set the strings down, and it's just still, lifeless wood."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Close-up of Meera's thoughtful eyes reflecting the warm brass lamp as a gentle golden heart-glow rises from the courtyard into the Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Wordplay card: 'நாண் = Conscience Inside · நாண் = Puppet String'.",
+            "audio_and_sfx": "Warm heartbeat chime + rising veena swell.",
+            "on_screen_caption_en": "Moving isn't living—an honest conscience inside is! 💡"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls beside the glowing brass oil lamp. Each Tamil seer lights up in 4+3 cadence as a warm golden spark dances across the words.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + lamp-spark tracker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear recitation.",
+            "on_screen_caption_en": "நாண்அகத் தில்லார் இயக்கம் மரப்பாவை / நாணால் உயிர்மருட்டி யற்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split comparison: on the left, a shameless wooden marionette pulled by strings merely mimics life; on the right, a warm glowing heart guides a real child making kind, honest choices.",
+            "graphics_and_overlays": "Icon flow: 'No Conscience = String Puppet | True Conscience = Truly Alive'.",
+            "audio_and_sfx": "Warm expressive strings + gentle bell chimes.",
+            "on_screen_caption_en": "Without conscience inside, we're just wooden puppets on strings!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Meera sketches a glowing heart beside the wooden puppet in her notebook as rain sparkles outside the archway, looping smoothly back to the lamp-lit stage.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #1020 · Chapter 102: Shame (நாணுடைமை)'.",
+            "audio_and_sfx": "Serene flute resolution + soft evening rain.",
+            "on_screen_caption_en": "Real life shines from an honest conscience, not outside strings. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1020,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Celebrates Tamil பொம்மலாட்டம் (marionette theater) and Thiruvalluvar's classic சிலேடை (wordplay) on 'நாண்' (மனசாட்சி/வெட்கம் vs. கயிறு) in a quiet, evocative rainy courtyard scene.",
+          "hook_0_to_3s": "மேடையில் நடக்கும், கையசைக்கும், வணங்கும்—ஆனால் உள்ளே உயிர்த்துடிப்பே இல்லாதது எது?",
+          "story": "மழை தூறிய மாலை நேரத்தில், விளக்கு வெளிச்சம் நிறைந்த முற்றத்தில் பதினொரு வயது மீரா பொம்மலாட்ட ஒத்திகையைப் பார்த்துக்கொண்டிருந்தாள். மரத்தால் செய்த இளவரசன் பொம்மை உயிரோடு இருப்பதுபோலவே நடந்து, வணங்கி ஆடியது. கலைஞர் கயிற்றுச் சட்டத்தைக் கீழே வைத்ததும் அந்தப் பொம்மை சடாரென்று அசைவற்ற மரக்கட்டையானது. தளர்ந்த கயிறுகளைப் பார்த்த மீராவுக்குப் புரிந்தது—வெளியே நடமாடுவது மட்டுமே உயிரல்ல, உள்ளே இருக்கும் நேர்மையான மனசாட்சிதான் உண்மையான உயிர்!",
+          "kural_recitation": {
+            "tamil_text": "நாண்அகத் தில்லார் இயக்கம் மரப்பாவை\nநாணால் உயிர்மருட்டி யற்று.",
+            "native_pronunciation_guide": "நாண்-அ-கத் · தில்-லார் · இயக்-கம் · ம-ரப்-பா-வை | நா-ணால் · உயிர்-ம-ருட்-டி · யற்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இங்கே திருவள்ளுவர் 'நாண்' என்ற சொல்லில் அழகான இரட்டைப் பொருள் வைக்கிறார்! மனதில் நாணம் (மனசாட்சி) இல்லாமல் உலகில் நடமாடுபவர்கள், கயிற்றால் ('நாணால்') ஆட்டிவைக்கப்படும் மரப்பொம்மை உயிரோடு இருப்பதுபோல ஏமாற்றுவதற்குச் சமம் என்கிறார்!",
+          "closing_line": "உண்மையான வாழ்வு என்பது உள்ளிருக்கும் மனசாட்சியில் ஒளிர்வது, வெளிப்புறக் கயிறுகளில் அல்ல.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "நடக்கும், வணங்கும்—ஆனால் உள்ளே உயிரில்லாதது எது? 🎭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மழை மாலையில் மீரா பொம்மலாட்ட ஒத்திகையைப் பார்த்தாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கயிற்றை வைத்ததும் அது அசைவற்ற மரக்கட்டையானது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வெளியே ஆடுவது உயிரல்ல; உள்ளிருக்கும் மனசாட்சியே உயிர்! 💡"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாண்அகத் தில்லார் இயக்கம் மரப்பாவை / நாணால் உயிர்மருட்டி யற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மனதில் நாணம் இல்லாதவர் கயிற்றால் ஆடும் மரப்பொம்மை போல்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "உண்மையான வாழ்வு உள்ளிருக்கும் மனசாட்சியில் ஒளிர்வது. ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1020,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Showcases traditional Tamil Bommalattam (wooden string-puppet theater) to unpack Thiruvalluvar's brilliant pun on 'நாண்' (meaning both 'conscience/shame' and 'puppet string') for curious ages 5–12.",
+          "hook_0_to_3s": "What walks, waves, and bows on stage—yet has no living heartbeat inside?",
+          "story": "In a quiet lamp-lit courtyard during an evening drizzle, eleven-year-old Meera watched a Bommalattam puppeteer rehearse. A carved wooden prince strode across the tiny stage, bowing and waving as if he were truly alive. When the puppeteer set the crossbar down, the prince collapsed instantly into still timber. Seeing the thin strings go slack, Meera understood something deep: moving around on the outside isn't what makes a person truly alive—having a living conscience inside your heart does.",
+          "kural_recitation": {
+            "tamil_text": "நாண்அகத் தில்லார் இயக்கம் மரப்பாவை\nநாணால் உயிர்மருட்டி யற்று.",
+            "native_pronunciation_guide": "NAAN-a-gath THIL-laar I-yak-kam MA-rap-paa-vai / NAA-naal OO-yir-ma-rut-ti YAT-roo"
+          },
+          "meaning": "Thiruvalluvar finishes Chapter 102 with clever Tamil wordplay! The word 'Naan' means both conscience and a string. People who walk through life with no conscience inside their hearts are just like wooden puppets moved by strings—only pretending to be alive!",
+          "closing_line": "Real life shines from an honest conscience, not from strings pulled outside.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What walks, waves, and bows—yet has no heartbeat inside? 🎭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "In a rainy courtyard, Meera watched a wooden puppet dance."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Set the strings down, and it's just still, lifeless wood."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Moving isn't living—an honest conscience inside is! 💡"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாண்அகத் தில்லார் இயக்கம் மரப்பாவை / நாணால் உயிர்மருட்டி யற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Without conscience inside, we're just wooden puppets on strings!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Real life shines from an honest conscience, not outside strings. ✨"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

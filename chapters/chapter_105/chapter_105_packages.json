@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 105,
+  "kural_range": [
+    1041,
+    1050
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 1041,
+      "chapter_number": 105,
+      "chapter_name_tamil": "நல்குரவு",
+      "chapter_name_english": "Poverty",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Forest Riddle Nobody Could Beat",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Nothing hurts quite like poverty itself—recognizing how heavy real want feels teaches us to work wisely, save steadily, and help anyone in need.",
+      "master_script": {
+        "hook_0_to_3s": "What stings harder than a thorn, weighs more than a boulder, and has no twin in the whole forest?",
+        "story": "After a dry summer, a young palm squirrel named Chinnu complained all morning about a scratched paw, a prickly berry bush, and a crooked branch. Beside him, an old weaverbird quietly nudged open her woven nest. Inside lay not a single grain of millet for the coming rains. Chinnu peered into the bare hollow and felt his own empty stomach rumble. A thorn heals by sunset and a crooked branch can be mended, he realized, yet having nothing at all aches like nothing else in the world.",
+        "kural_narration": {
+          "tamil_line1": "இன்மையின் இன்னாதது யாதெனின் இன்மையின்",
+          "tamil_line2": "இன்மையே இன்னா தது.",
+          "pronunciation_syllables": "In-mai-yin In-naa-dha-dhu Yaa-dhe-nin In-mai-yin | In-mai-ye In-naa Tha-dhu",
+          "iso_15919": "iṉmaiyiṉ iṉṉātatu yāteṉiṉ iṉmaiyiṉ / iṉmaiyē iṉṉā tatu.",
+          "recitation_cadence_note": "Reflective, steady venba cadence (~84 BPM). Give gentle questioning lift to 'யாதெனின்' ('yaadhenin'), pause briefly after the fourth seer 'இன்மையின்', and let the echoed answer 'இன்மையே இன்னா தது' land with calm, resonant clarity."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar opens Chapter 105 with a sharp riddle: if someone asks what is more painful than poverty, the answer is simple—nothing else comes close except poverty itself! Because going without basic needs is so hard, we should respect hard work, save thoughtfully, and always lend a helping hand to others.",
+        "memorable_closing_line": "Nothing aches quite like having nothing, so treasure what you earn and share with those in need."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D storybook fable animation with sunlit dry-season amber light, textured bark and woven-grass details, and gentle watercolor shadows.",
+          "color_palette": [
+            "#D97706 (Sunbaked Amber Gold)",
+            "#8C5A3C (Tree Bark Umber)",
+            "#5B8C5A (Banyan Leaf Sage)",
+            "#F4E8C1 (Woven Millet Cream)",
+            "#2B3A4A (Dusk Indigo Shadow)"
+          ],
+          "character_design": "Chinnu: a nimble striped South Indian palm squirrel with expressive dark eyes and a tiny bandaged paw. Old weaverbird (Thookkanangkuruvi): warm golden-brown plumage, wise calm eyes, perched beside her hanging teardrop grass nest in a sunlit banyan tree.",
+          "motion_graphics_and_icons": "Floating riddle icons (thorn, boulder, empty grain bowl) tipping a wooden balance scale, golden Olai Chuvadi palm-leaf scroll framed by woven grass motifs, and soft glowing grain seeds sprouting at the finale."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a gentle plucked veena riddle motif (86 BPM) and warm rustling leaves; softens at 0:11 into a tender acoustic cello and bamboo flute duet; shifts at 0:24 into classical Tamil veena and mridangam pulse; finishes at 0:43 with a hopeful, warm flute and acoustic guitar cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft woody chime + fluttering breeze through banyan leaves"
+            },
+            {
+              "time": "0:06",
+              "cue": "Quick squirrel chatter + tiny branch creak"
+            },
+            {
+              "time": "0:13",
+              "cue": "Gentle rustle of dry woven grass opening + hollow echo"
+            },
+            {
+              "time": "0:19",
+              "cue": "Quiet tummy rumble + distant calm wind"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm golden palm-leaf scroll unfurl + soft temple bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft clink of shared millet seeds dropping into a nest + bright flute trill"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded storybook font with deep indigo outline, warm cream fill, and '#D97706' / '#F4E8C1' karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "High in a golden banyan canopy, a wooden balance scale holds a sharp thorn and a heavy boulder on one side while a tiny glowing empty bowl dips the other side right down.",
+            "graphics_and_overlays": "Animated riddle banner: 'HEAVIER THAN A BOULDER?!'",
+            "audio_and_sfx": "Plucked veena riddle motif + soft woody chime.",
+            "on_screen_caption_en": "What weighs more than a boulder and has no twin in the forest? 🌰"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Striped palm squirrel Chinnu hops along a banyan limb pointing at a tiny thorn scratch on his paw and frowning at a prickly bush and crooked twig.",
+            "graphics_and_overlays": "Small comic thought-icons: thorn, berry bush, crooked branch.",
+            "audio_and_sfx": "Playful squirrel chatter + light pizzicato strings.",
+            "on_screen_caption_en": "Chinnu grumbled about a thorn, a prickly bush, and a crooked branch."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "An old weaverbird quietly parts the doorway of her hanging grass nest; the camera peeks inside to show a completely bare, dusty hollow with not a single millet seed left.",
+            "graphics_and_overlays": "Soft spotlight ring highlighting the empty nest interior.",
+            "audio_and_sfx": "Rustle of dry grass + tender bamboo flute note.",
+            "on_screen_caption_en": "Then the old weaverbird showed him her completely empty winter nest."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Chinnu's ears lower thoughtfully as he looks from his tiny scratch to the bare hollow; golden sunlight traces the outline of the empty bowl into a palm-leaf scroll.",
+            "graphics_and_overlays": "Gentle visual fade: 'Scratches heal · Having nothing hurts deepest.'",
+            "audio_and_sfx": "Warm cello swell transitioning into classical veena.",
+            "on_screen_caption_en": "A thorn heals by sunset, yet having nothing aches like nothing else."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unrolls across the sunlit banyan branch. Each Tamil seer glows in 4+3 venba rhythm with a bouncing golden millet-seed karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing seed highlight + readable pronunciation guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இன்மையின் இன்னாதது யாதெனின் இன்மையின் / இன்மையே இன்னா தது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated split-panel: on one side, squirrels and birds work together gathering fallen grains before the rains; on the other, Chinnu gently drops half his acorn stash into the weaverbird's nest.",
+            "graphics_and_overlays": "Clean icon flow: 'Understand Want ➔ Work Wisely ➔ Share Kindly'",
+            "audio_and_sfx": "Hopeful acoustic guitar and warm bamboo flute.",
+            "on_screen_caption_en": "Nothing hurts like poverty, so work wisely and help those in need!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Chinnu and the weaverbird sit side by side above the refilled nest as golden leaves drift past the balance scale, looping smoothly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1041 · Chapter 105: Poverty' + warm leaf sparkle.",
+            "audio_and_sfx": "Bright flute trill + gentle acoustic chord resolve.",
+            "on_screen_caption_en": "Treasure what you earn and share with those in need! 🌾"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1041,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses familiar Tamil nature imagery—அணில் (palm squirrel), தூக்கணாங்குருவி (weaverbird), and கம்பு தானியம் (millet grain)—to make Thiruvalluvar's vivid self-comparison of வறுமை (inmai) gentle and clear for young listeners.",
+          "hook_0_to_3s": "முள்ளை விடக் குத்துவதும், பாறையை விடக் கனப்பதும், இந்தக் காட்டிலேயே இணை இல்லாததும் எது தெரியுமா?",
+          "story": "காய்ந்த கோடைக்குப் பிறகு சின்னு என்ற அணில் குட்டி காலையில் இருந்து தன் பாதத்து முள் கீறலையும், முள் செடியையும், கோணல் கிளையையும் சொல்லிப் புலம்பியது. அருகில் இருந்த வயதான தூக்கணாங்குருவி அமைதியாகத் தன் கூட்டைத் திறந்து காட்டியது. வரப்போகும் மழைக்காலத்திற்கு உள்ளே ஒரு தானியம்கூட இல்லை! வெறும் கூட்டைப் பார்த்ததும் சின்னுவின் வயிறும் பசியால் குறுகுறுத்தது. முள் கீறல் மாலைக்குள் ஆறிவிடும், கிளையைச் சரிசெய்யலாம்; ஆனால் ஒன்றும் இல்லாத வறுமையின் வலிக்கு நிகராக உலகில் வேறு எதுவுமே இல்லை என்று சின்னுவுக்குப் புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "இன்மையின் இன்னாதது யாதெனின் இன்மையின்\nஇன்மையே இன்னா தது.",
+            "native_pronunciation_guide": "இன்-மை-யின் · இன்-னா-த-து · யா-தெ-னின் · இன்-மை-யின் | இன்-மை-யே · இன்-னா · த-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வறுமையைப் போலத் துன்பம் தருவது எது என்று கேட்டால், வறுமையைத் தவிர அதற்கு இணையான துன்பம் வேறு எதுவுமே இல்லை என்கிறார் திருவள்ளுவர்! அதனால் இல்லாமையின் வலியைப் புரிந்துகொண்டு, உழைத்துச் சேமிக்கவும் இல்லாதவர்க்கு உதவவும் நாம் பழக வேண்டும்.",
+          "closing_line": "இல்லாமையின் வலிக்கு நிகர் எதுவுமில்லை; உழைத்துச் சேமிப்போம், இருப்பதைப் பகிர்வோம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பாறையை விடக் கனத்து, இணை இல்லாத துன்பம் எது? 🌰"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "சின்னு அணில் முள் கீறலையும் கிளையையும் பற்றிப் புலம்பியது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தூக்கணாங்குருவி தன் தானியமில்லாத வெறும் கூட்டைக் காட்டியது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கீறல் ஆறிவிடும்; ஆனால் ஒன்றும் இல்லாத வலிக்கு நிகரில்லை."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்மையின் இன்னாதது யாதெனின் இன்மையின் / இன்மையே இன்னா தது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வறுமையைப் போல் கொடியது வறுமை ஒன்றே; உழைத்துப் பகிர்வோம்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உழைத்துச் சேமிப்போம், இருப்பதை அன்புடன் பகிர்வோம்! 🌾"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1041,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's famous poetic riddle—'what hurts more than poverty? Only poverty itself'—into a gentle forest fable with a palm squirrel and weaverbird, teaching empathy and thrift for ages 5–12.",
+          "hook_0_to_3s": "What stings harder than a thorn, weighs more than a boulder, and has no twin in the whole forest?",
+          "story": "After a dry summer, a young palm squirrel named Chinnu complained all morning about a scratched paw, a prickly berry bush, and a crooked branch. Beside him, an old weaverbird quietly nudged open her woven nest. Inside lay not a single grain of millet for the coming rains. Chinnu peered into the bare hollow and felt his own empty stomach rumble. A thorn heals by sunset and a crooked branch can be mended, he realized, yet having nothing at all aches like nothing else in the world.",
+          "kural_recitation": {
+            "tamil_text": "இன்மையின் இன்னாதது யாதெனின் இன்மையின்\nஇன்மையே இன்னா தது.",
+            "native_pronunciation_guide": "IN-mai-yin IN-naa-dha-dhu YAA-dhe-nin IN-mai-yin / IN-mai-yeh IN-naa THA-dhu"
+          },
+          "meaning": "Poet Thiruvalluvar begins Chapter 105 with a sharp riddle: if someone asks what is more painful than poverty, the answer is simple—nothing else comes close except poverty itself! Because going without basic needs is so hard, we should respect honest work, save thoughtfully, and always share with anyone in need.",
+          "closing_line": "Nothing aches quite like having nothing, so treasure what you earn and share with those in need.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What weighs more than a boulder and has no twin in the forest? 🌰"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Chinnu grumbled about a thorn, a prickly bush, and a crooked branch."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Then the old weaverbird showed him her empty winter nest."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "A thorn heals by sunset, yet having nothing hurts like nothing else."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்மையின் இன்னாதது யாதெனின் இன்மையின் / இன்மையே இன்னா தது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Nothing hurts like poverty—work wisely and help those in need!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Treasure what you earn and share with those in need! 🌾"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1042,
+      "chapter_number": 105,
+      "chapter_name_tamil": "நல்குரவு",
+      "chapter_name_english": "Poverty",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Empty Tin That Stole Two Joys at Once",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Poverty steals two joys at once: the comfort of enjoying today and the happiness of sharing with others for tomorrow.",
+      "master_script": {
+        "hook_0_to_3s": "Put that brass coin back in the jar, Arun—we still need rice for dinner!",
+        "story": "Ten-year-old Meena and her brother Arun stood beside their painted tin savings box, debating over one shiny five-rupee coin. Arun wanted to buy sweet sesame balls for the street festival and also drop a coin into the temple sharing bowl. Meena tipped the tin upside down; only a single loose button rolled across the mat. Arun went quiet as the double sting sank in: when the tin is empty, you cannot enjoy a simple treat today, and you have nothing left to share with anyone else tomorrow. Without another word, both siblings grabbed their watering cans to tend their backyard curry-leaf patch together.",
+        "kural_narration": {
+          "tamil_line1": "இன்மை எனவொரு பாவி மறுமையும்",
+          "tamil_line2": "இம்மையும் இன்றி வரும்.",
+          "pronunciation_syllables": "In-mai E-na-vo-ru Paa-vi Ma-ru-mai-yum | Im-mai-yum In-dri Va-rum",
+          "iso_15919": "iṉmai eṉavoru pāvi maṟumaiyum / immaiyum iṉṟi varum.",
+          "recitation_cadence_note": "Firm, clear venba pacing (~86 BPM). Emphasize 'இன்மை எனவொரு பாவி' with dramatic storytelling weight, link 'மறுமையும்' across the pause to 'இம்மையும்' so children hear both 'tomorrow' and 'today' paired together, and finish crisply on 'இன்றி வரும்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar calls poverty a ruthless trouble-maker because it arrives taking away two kinds of happiness at once: the joy of this present life—having enough to enjoy today—and the lasting joy of the future—being able to give kindly to others. That is why steady effort and smart saving matter so much!",
+        "memorable_closing_line": "Empty pockets steal both today's simple comfort and tomorrow's chance to be generous."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive 2.5D hand-painted domestic animation with sunlit terracotta courtyard tones, tactile brass and painted-tin textures, and lively sibling body language.",
+          "color_palette": [
+            "#C85A32 (Terracotta Courtyard)",
+            "#E09F3E (Brass Coin Gold)",
+            "#335C67 (Painted Tin Teal)",
+            "#FFF3B0 (Warm Sunlight Cream)",
+            "#4A6B3E (Curry Leaf Green)"
+          ],
+          "character_design": "Meena (age 10): neat braided hair with a maroon ribbon, cotton kurta, practical and observant. Arun (age 8): tousled hair, rolled-up sleeves, holding a five-rupee coin and a striped tin box on a woven reed mat in a sunlit veranda.",
+          "motion_graphics_and_icons": "Split-screen bubble showing 'Today's Treat' vs. 'Tomorrow's Gift' fading when the tin tips empty, golden Olai Chuvadi scroll with twin lantern icons, and lush sprouting curry-leaf icons."
+        },
+        "audio_direction": {
+          "bgm": "Starts with lively plucked acoustic guitar and light tabla banter (100 BPM); drops into a quiet, thoughtful harmonium and soft cello chord at 0:12 when the button rolls out; shifts at 0:24 into classical Tamil veena and bamboo flute; rises at 0:43 into an upbeat, determined percussion-and-flute groove.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Metallic clink of a brass coin dropping onto a tin lid"
+            },
+            {
+              "time": "0:08",
+              "cue": "Hollow rattle of an empty tin box flipped upside down"
+            },
+            {
+              "time": "0:12",
+              "cue": "Single plastic button rolling and spinning to a stop on a reed mat"
+            },
+            {
+              "time": "0:20",
+              "cue": "Watering cans sloshing softly + footsteps onto garden soil"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + gentle temple bell"
+            },
+            {
+              "time": "0:43",
+              "cue": "Refreshing garden water sprinkle + bright acoustic strum"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif font with deep teal outline, crisp ivory fill, and '#E09F3E' brass-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of ten-year-old Meena gently holding her brother Arun's wrist over a painted tin savings box as a single gleaming five-rupee coin hovers above the slot.",
+            "graphics_and_overlays": "Bold speech-pop banner: 'PUT THAT COIN BACK!'",
+            "audio_and_sfx": "Crisp metallic coin clink + lively guitar riff.",
+            "on_screen_caption_en": "Put that coin back—we still need rice for dinner! 🪙"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Arun gestures excitedly toward two thought-clouds: sweet sesame balls at the street stall and a bright brass charity bowl at the temple archway.",
+            "graphics_and_overlays": "Dual floating bubbles: 'Festival Treat' + 'Sharing Bowl'",
+            "audio_and_sfx": "Playful tabla banter + light acoustic strings.",
+            "on_screen_caption_en": "Arun wanted a festival treat AND a coin to share with others."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Meena flips the painted tin upside down and shakes it; out tumbles only a single blue shirt button, spinning slowly across the woven mat while both thought-clouds dim.",
+            "graphics_and_overlays": "Hollow tin echo lines + both bubbles fading gently to gray.",
+            "audio_and_sfx": "Hollow tin rattle + lone button spin + soft harmonium chord.",
+            "on_screen_caption_en": "Meena tipped the tin—only a single loose button rolled out."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Arun sets the coin safely back inside; without arguing, both siblings pick up green watering cans and step out to their backyard curry-leaf patch as sunlight sweeps into a golden scroll.",
+            "graphics_and_overlays": "Soft caption ribbon: 'No treat today · No gift tomorrow.'",
+            "audio_and_sfx": "Watering-can slosh + warm bamboo flute rising.",
+            "on_screen_caption_en": "An empty box steals today's treat and tomorrow's gift."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An ornate Olai Chuvadi scroll unfurls between two glowing brass lamps representing present and future. Each Tamil seer lights up in 4+3 rhythm with a bouncing golden coin marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing gold highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இன்மை எனவொரு பாவி மறுமையும் / இம்மையும் இன்றி வரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Two side-by-side panels blossom from muted gray into warm color as Meena and Arun harvest fresh curry leaves, earn honest coins, share a warm family meal, and drop a coin in the sharing bowl.",
+            "graphics_and_overlays": "Clean icon flow: 'Steady Effort ➔ Enjoy Today + Share Tomorrow!'",
+            "audio_and_sfx": "Uplifting acoustic guitar + gentle bell chimes.",
+            "on_screen_caption_en": "Poverty takes away today's comfort and tomorrow's joy of giving."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Meena and Arun clink fresh coins into their painted tin together on the sunlit veranda, transitioning smoothly back to the gleaming coin hover of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1042 · Chapter 105: Poverty' + brass sparkle.",
+            "audio_and_sfx": "Bright acoustic strum + cheerful coin clink.",
+            "on_screen_caption_en": "Empty pockets steal both today's comfort and tomorrow's giving! 🌱"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1042,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds 'இம்மை' (enjoying today's needs) and 'மறுமை' (future joy earned through giving, following Parimelazhagar and Solomon Pappaiya) in a warm sibling scene with a painted savings tin (உண்டியல்) and backyard curry-leaf garden.",
+          "hook_0_to_3s": "அருண், அந்த அஞ்சு ரூபாய் நாணயத்தை டப்பாவிலேயே போடு—இராத்திரிக்கு அரிசி வாங்கணும்!",
+          "story": "பத்து வயது மீனாவும் அவள் தம்பி அருணும் தகர உண்டியல் பக்கத்தில் நின்று ஒரு பளபளக்கும் நாணயத்திற்காகப் பேசிக்கொண்டிருந்தார்கள். திருவிழாவில் எள்ளுருண்டை வாங்கவும் கோவில் அன்னதானப் பெட்டியில் போடவும் அருண் ஆசைப்பட்டான். மீனா உண்டியலைத் தலைகீழாகத் தட்டினாள்; உள்ளிருந்து ஒரு பழைய சட்டை பொத்தான் மட்டுமே உருண்டு வந்தது. அருண் அமைதியானான். கையில் ஒன்றும் இல்லாவிட்டால் இன்று நமக்கே மகிழ்ச்சி இல்லை, நாளை பிறருக்குக் கொடுக்கவும் முடியாது என்பது அவனுக்குப் புரிந்தது. பேச்சில்லாமல் இருவரும் பூவாளிகளை எடுத்துக்கொண்டு கொல்லைப்புறக் கறிவேப்பிலைத் தோட்டத்திற்குத் தண்ணீர் ஊற்றக் கிளம்பினார்கள்.",
+          "kural_recitation": {
+            "tamil_text": "இன்மை எனவொரு பாவி மறுமையும்\nஇம்மையும் இன்றி வரும்.",
+            "native_pronunciation_guide": "இன்-மை · என-வொரு · பா-வி · மறு-மை-யும் | இம்-மை-யும் · இன்-றி · வரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வறுமை என்ற கொடிய பாவி ஒருவரிடம் வந்துவிட்டால், தானே அனுபவிக்கும் இந்தப் பிறவியின் இன்பத்தையும், பிறருக்குக் கொடுத்துப் பெறும் மறுமை இன்பத்தையும் சேர்த்தே பறித்துவிடும் என்கிறார் திருவள்ளுவர்! அதனால் உழைப்பும் சேமிப்பும் மிக அவசியம்.",
+          "closing_line": "காலியான கை இன்றைய நிம்மதியையும் நாளைய கொடை மகிழ்ச்சியையும் சேர்த்தே பறித்துவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அந்த நாணயத்தை டப்பாவிலேயே போடு—அரிசி வாங்கணும்! 🪙"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "எள்ளுருண்டை வாங்கவும் பகிர்ந்து கொடுக்கவும் அருண் ஆசைப்பட்டான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "உண்டியலைத் தட்டியதும் பழைய பொத்தான் மட்டுமே உருண்டது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஒன்றும் இல்லாவிட்டால் இன்றைய இன்பமும் நாளைய கொடையும் இல்லை."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்மை எனவொரு பாவி மறுமையும் / இம்மையும் இன்றி வரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வறுமை இம்மை இன்பத்தையும் மறுமை இன்பத்தையும் சேர்த்துப் பறிக்கும்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "உழைப்பும் சேமிப்பும் இன்றையும் நாளையும் காக்கும்! 🌱"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1042,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates classical Tamil 'immai' (joy of this life) and 'marumai' (joy of the next/future through generosity, per Parimelazhagar and Solomon Pappaiya) into a relatable sibling moment over a tin savings box.",
+          "hook_0_to_3s": "Put that brass coin back in the jar, Arun—we still need rice for dinner!",
+          "story": "Ten-year-old Meena and her brother Arun stood beside their painted tin savings box, debating over one shiny five-rupee coin. Arun wanted to buy sweet sesame balls for the street festival and also drop a coin into the temple sharing bowl. Meena tipped the tin upside down; only a single loose button rolled across the mat. Arun went quiet as the double sting sank in: when the tin is empty, you cannot enjoy a simple treat today, and you have nothing left to share with anyone else tomorrow. Without another word, both siblings grabbed their watering cans to tend their backyard curry-leaf patch together.",
+          "kural_recitation": {
+            "tamil_text": "இன்மை எனவொரு பாவி மறுமையும்\nஇம்மையும் இன்றி வரும்.",
+            "native_pronunciation_guide": "IN-mai E-na-vo-ru PAA-vi MA-ru-mai-yum / IM-mai-yum IN-dri VA-rum"
+          },
+          "meaning": "Thiruvalluvar calls poverty a ruthless trouble-maker because it arrives taking away two kinds of happiness at once: the joy of this present life—having enough to enjoy today—and the lasting joy of the future—being able to give kindly to others. That is why steady effort and smart saving matter so much!",
+          "closing_line": "Empty pockets steal both today's simple comfort and tomorrow's chance to be generous.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Put that coin back—we still need rice for dinner! 🪙"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Arun wanted a festival treat AND a coin to share with others."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Meena tipped the tin—only a single loose button rolled out."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "An empty box steals today's treat and tomorrow's gift."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்மை எனவொரு பாவி மறுமையும் / இம்மையும் இன்றி வரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Poverty takes away today's comfort and tomorrow's joy of giving."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Empty pockets steal both today's comfort and tomorrow's giving! 🌱"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1043,
+      "chapter_number": 105,
+      "chapter_name_tamil": "நல்குரவு",
+      "chapter_name_english": "Poverty",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Master Potter and the Snapped Clay Flute",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "The restless craving of poverty can wipe out both an honored family heritage and graceful, dignified speech in a single sweep.",
+      "master_script": {
+        "hook_0_to_3s": "Crack! The finest clay flute in the whole village snapped right on the workshop floor.",
+        "story": "In an old riverside town, potter Velan came from four generations of artisans famous for velvet-smooth clay and courteous, gentle words. One harsh drought left his kiln cold and his rice pot bare. Desperate for coins, Velan began rushing cracked bowls to the market and snapping sharply at buyers who noticed the flaws. Within a month, townsfolk forgot his family's proud craft and his once-kind voice. Staring at the broken clay flute by his wheel, Velan saw how the restless hunger of poverty can sweep away both an ancient good name and graceful speech together.",
+        "kural_narration": {
+          "tamil_line1": "தொல்வரவும் தோலும் கெடுக்கும் தொகையாக",
+          "tamil_line2": "நல்குரவு என்னும் நசை.",
+          "pronunciation_syllables": "Thol-va-ra-vum Tho-lum Ke-duk-kum Tho-kai-yaa-ka | Nal-ku-ra-vu En-num Na-sai",
+          "iso_15919": "tolvaravum tōlum keṭukkum tokaiyāka / nalkuravu eṉṉum nacai.",
+          "recitation_cadence_note": "Storyteller folktale cadence (~84 BPM). Give clear, stately weight to 'தொல்வரவும்' (ancient heritage) and 'தோலும்' (graceful speech/fame), sweep smoothly through 'கெடுக்கும் தொகையாக', and let 'நல்குரவு என்னும் நசை' land with quiet gravitas."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar explains that the constant, aching want called poverty does not just empty a purse—it can destroy two precious treasures all at once: a family's long-honored good standing and the beauty of polite, respected words. Staying diligent and supporting one another protects both our craft and our kindness.",
+        "memorable_closing_line": "Hard want can wear down even a proud heritage and gentle words if we let it take hold."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich classical Tamil folktale 2.5D animation with warm terracotta kiln tones, hand-painted river-clay textures, and dramatic golden-hour rim lighting.",
+          "color_palette": [
+            "#B5482B (Kiln Terracotta Red)",
+            "#D4A373 (Wet River Clay)",
+            "#264653 (Evening River Slate)",
+            "#E9C46A (Heirloom Brass Gold)",
+            "#F6EFE6 (Chalk Limestone Cream)"
+          ],
+          "character_design": "Velan: a weathered village potter in his thirties with clay-dusted forearms, a white cotton veshti, and a woven shoulder towel, working at a heavy stone potter's wheel in a thatched riverside shed decorated with heirloom clay lamps.",
+          "motion_graphics_and_icons": "Crisp hairline fracture lines radiating from the snapped clay flute, twin heirloom crest and speech-ribbon icons dimming together, and an ornate golden Olai Chuvadi scroll bordered with traditional pottery patterns."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a crisp terracotta snap over a low, resonant tanpura drone (82 BPM); transitions at 0:04 into a melodic folk flute and soft pot-percussion (ghatam) rhythm; turns tense with dry bowed strings at 0:11; shifts at 0:24 into classical Tamil veena and ghatam; concludes at 0:43 with a warm, steadying flute reprise.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp ceramic crack + tumbling clay flute shards on packed earth"
+            },
+            {
+              "time": "0:05",
+              "cue": "Smooth spinning potter's wheel + gentle river breeze"
+            },
+            {
+              "time": "0:12",
+              "cue": "Dry crackling dust in a cold kiln + bustling market murmur"
+            },
+            {
+              "time": "0:19",
+              "cue": "Quiet stone wheel slowing to a halt + soft sigh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + resonant ghatam tap"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm newly fired clay flute playing three clear notes"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic warm storybook serif-rounded font with deep slate outline, limestone cream fill, and '#E9C46A' heirloom-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Slow-motion close-up: a finely carved clay flute tumbles from a wooden shelf and snaps cleanly in two on the dusty earthen floor of a potter's workshop.",
+            "graphics_and_overlays": "Crisp sound-effect stamp: 'CRACK!' over terracotta dust puff.",
+            "audio_and_sfx": "Sharp ceramic snap + resonant tanpura drone.",
+            "on_screen_caption_en": "Crack! The finest clay flute in the village snapped in two."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Warm flashback of potter Velan shaping silky clay pots on his spinning wheel while smiling villagers admire his work; four generations of glowing heirloom lamps line the shelf behind him.",
+            "graphics_and_overlays": "Golden banner icons: 'Proud Heritage · Gentle Words'",
+            "audio_and_sfx": "Spinning potter's wheel + melodic folk flute and ghatam.",
+            "on_screen_caption_en": "Potter Velan came from four generations of admired, gentle artisans."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Drought dries the river to cracked mud; at the crowded market stall, an anxious Velan holds out hurried, lopsided pots and speaks harshly to a startled customer, who walks away.",
+            "graphics_and_overlays": "Cracked clay lines sweeping across both the heritage lamp and speech-ribbon icons.",
+            "audio_and_sfx": "Dry wind + tense bowed strings + hushed market murmur.",
+            "on_screen_caption_en": "Desperate in a drought, he rushed cracked pots and snapped at buyers."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Back in the quiet twilight shed, Velan kneels beside the broken clay flute; warm amber lantern light rises from the shards and unfurls into a golden palm-leaf scroll.",
+            "graphics_and_overlays": "Subtle caption ribbon: 'Good Name + Graceful Speech — Both at Risk'",
+            "audio_and_sfx": "Stone wheel slowing + warm classical veena entrance.",
+            "on_screen_caption_en": "Restless want swept away both his family's pride and his kind voice."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unrolls above the still potter's wheel, bordered with delicate clay-lamp carvings. Each Tamil seer glows in 4+3 rhythm with a bouncing golden ember marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing gold highlight + readable phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and ghatam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "தொல்வரவும் தோலும் கெடுக்கும் தொகையாக / நல்குரவு என்னும் நசை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Visual triptych: neighbors bring fresh river clay and grain to help rebuild the kiln; Velan carefully shapes a smooth new pot with steady hands and speaks kindly to a young apprentice.",
+            "graphics_and_overlays": "Clean icon flow: 'Steady Craft + Community Care ➔ Protects Pride & Kindness'",
+            "audio_and_sfx": "Warm folk flute and gentle ghatam percussion.",
+            "on_screen_caption_en": "Poverty can erode heritage and grace—steady effort protects both!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Velan places a newly finished, gleaming clay flute gently on the workshop shelf as evening sunlight washes over the wheel, looping cleanly back to the shelf of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1043 · Chapter 105: Poverty' + warm ember glow.",
+            "audio_and_sfx": "Three clear clay-flute notes + gentle tanpura resolve.",
+            "on_screen_caption_en": "Hard want can wear down proud heritage and gentle words alike. 🏺"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1043,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses classic Tamil village-artisan storytelling (குயவர் வேலன், மண் புல்லாங்குழல், சூளை) to clarify பரிமேலழகர் and மு.வரதராசனார்'s explanation of தொல்வரவு (குடிப்பெருமை) and தோல் (இனிய சொல், புகழ்).",
+          "hook_0_to_3s": "படார்! ஊரிலேயே சிறந்த மண் புல்லாங்குழல் பட்டறைத் தரையில் விழுந்து இரண்டாக உடைந்தது.",
+          "story": "ஆற்றங்கரை ஊரில் நான்கு தலைமுறையாகப் புகழ்பெற்ற குயவர் குடும்பத்தில் பிறந்தவர் வேலன். அவருடைய மெல்லிய மண் பாண்டங்களும் இனிமையான பேச்சும் ஊருக்கே பிடிக்கும். ஒரு கொடிய வறட்சியில் சூளை அணைந்து அரிசிப் பானை காலியானது. காசுக்காகப் பதறிய வேலன் விரிசல் விட்ட பானைகளை அவசரமாகச் சந்தைக்கு எடுத்துச் சென்று, குறை கேட்டவர்களிடம் எரிந்து விழுந்தார். ஒரே மாதத்தில் அவருடைய குடும்பப் பெருமையையும் இனிய சொல்லையும் ஊர் மறந்தது. உடைந்த புல்லாங்குழலைப் பார்த்த வேலனுக்குப் புரிந்தது—வறுமை என்ற ஆசைநிலை பழம் பெருமையையும் புகழையும் ஒருசேரக் கெடுத்துவிடும்.",
+          "kural_recitation": {
+            "tamil_text": "தொல்வரவும் தோலும் கெடுக்கும் தொகையாக\nநல்குரவு என்னும் நசை.",
+            "native_pronunciation_guide": "தொல்-வர-வும் · தோ-லும் · கெடுக்-கும் · தொகை-யா-க | நல்-குர-வு · என்-னும் · நசை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வறுமை என்று சொல்லப்படும் இல்லாமையின் ஏக்கம் ஒருவரைப் பற்றினால், அவருடைய பழமையான குடும்பப் பெருமையையும் இனிய சொல் மற்றும் புகழையும் மொத்தமாகக் கெடுத்துவிடும் என்கிறார் திருவள்ளுவர்! அதனால் விடாமுயற்சியும் ஒருவருக்கொருவர் உதவும் பண்பும் மிக முக்கியம்.",
+          "closing_line": "வறுமையின் ஏக்கம் பழம் பெருமையையும் இனிய சொல்லையும் ஒருசேரத் தேய்த்துவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்! ஊரின் சிறந்த மண் புல்லாங்குழல் உடைந்தது."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "குயவர் வேலன் குடும்பப் பெருமைக்கும் இனிய பேச்சுக்கும் பெயர் பெற்றவர்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வறட்சியின் பதற்றத்தில் விரிசல் பானை விற்றுக் கோபமாகப் பேசினார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வறுமையின் ஏக்கம் பழம் பெருமையையும் புகழையும் சேர்த்துக் கெடுத்தது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தொல்வரவும் தோலும் கெடுக்கும் தொகையாக / நல்குரவு என்னும் நசை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வறுமை குடிப்பண்பையும் புகழையும் அழிக்கும்; உழைப்பும் உதவியும் காக்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "விடாமுயற்சியும் அன்பும் நம் பெருமையையும் பண்பையும் காக்கும். 🏺"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1043,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Faithfully brings out Parimelazhagar's classical reading of 'tholvaravu' (honored family heritage) and 'thol' (refined, dignified speech and fame) through a timeless riverside potter folktale for ages 5–12.",
+          "hook_0_to_3s": "Crack! The finest clay flute in the whole village snapped right on the workshop floor.",
+          "story": "In an old riverside town, potter Velan came from four generations of artisans famous for velvet-smooth clay and courteous, gentle words. One harsh drought left his kiln cold and his rice pot bare. Desperate for coins, Velan began rushing cracked bowls to the market and snapping sharply at buyers who noticed the flaws. Within a month, townsfolk forgot his family's proud craft and his once-kind voice. Staring at the broken clay flute by his wheel, Velan saw how the restless hunger of poverty can sweep away both an ancient good name and graceful speech together.",
+          "kural_recitation": {
+            "tamil_text": "தொல்வரவும் தோலும் கெடுக்கும் தொகையாக\nநல்குரவு என்னும் நசை.",
+            "native_pronunciation_guide": "THOL-va-ra-vum THO-lum KE-duk-kum THO-kai-yaa-ka / NAL-ku-ra-vu EN-num NA-sai"
+          },
+          "meaning": "Thiruvalluvar explains that the constant, aching want called poverty does not just empty a purse—it can destroy two precious treasures all at once: a family's long-honored good standing and the beauty of polite, respected words. Staying diligent and supporting one another protects both our craft and our kindness.",
+          "closing_line": "Hard want can wear down even a proud heritage and gentle words if we let it take hold.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Crack! The finest clay flute in the village snapped in two."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Potter Velan came from four generations of admired, gentle artisans."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Desperate in a drought, he rushed cracked pots and snapped at buyers."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Restless want swept away both his family's pride and his kind voice."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தொல்வரவும் தோலும் கெடுக்கும் தொகையாக / நல்குரவு என்னும் நசை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Poverty can erode heritage and grace—steady effort protects both!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Hard want can wear down proud heritage and gentle words alike. 🏺"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1044,
+      "chapter_number": 105,
+      "chapter_name_tamil": "நல்குரவு",
+      "chapter_name_english": "Poverty",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Rain on the Blue Tarpaulin",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Poverty can weigh so heavily on even the most principled, well-raised people that weariness causes humbling words to slip out—so we should meet hardship with quiet kindness and dignity.",
+      "master_script": {
+        "hook_0_to_3s": "Rain tapped softly on the blue tarpaulin of the vegetable stall as the evening crowd hurried past.",
+        "story": "Eleven-year-old Kavya waited under the awning with her folded umbrella, noticing the retired schoolteacher from down her lane. Everyone in the neighborhood admired his upright posture and thoughtful, dignified speech. That evening, after weeks of unpaid medical bills, he lingered at the edge of the banana cart with drooping shoulders and murmured a hesitant plea for bruised leftovers he would never have asked for in brighter days. Kavya looked down at her shoes, quietly understanding why his voice trembled: deep hardship can tire out even the finest spirit until humbling words slip out.",
+        "kural_narration": {
+          "tamil_line1": "இற்பிறந்தார் கண்ணேயும் இன்மை இளிவந்த",
+          "tamil_line2": "சொற்பிறக்கும் சோர்வு தரும்.",
+          "pronunciation_syllables": "Ir-pi-ran-dhaar Kan-ney-yum In-mai I-li-van-dha | Sor-pi-rak-kum Sor-vu Tha-rum",
+          "iso_15919": "iṟpiṟantār kaṇṇēyum iṉmai iḷivanta / coṟpiṟakkum cōrvu tarum.",
+          "recitation_cadence_note": "Gentle, empathetic venba cadence (~82 BPM). Let 'இற்பிறந்தார் கண்ணேயும்' carry quiet respect, linger softly on 'இன்மை இளிவந்த', and pause lightly before delivering 'சொற்பிறக்கும் சோர்வு தரும்' with compassionate steadiness."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar observes with deep compassion that even people raised in the noblest, most self-respecting families can feel worn down by severe poverty until they speak words that feel beneath their dignity. That is why we must never judge someone who is struggling—instead, we should protect their dignity and help quietly.",
+        "memorable_closing_line": "When hardship weighs heavy, even the noblest heart can grow too weary to guard its pride."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Cinematic, tender 2.5D slice-of-life watercolor animation inspired by monsoon-evening South Indian streetscapes, glowing tungsten stall bulbs, and soft rain-slicked reflections.",
+          "color_palette": [
+            "#2B59C3 (Monsoon Tarpaulin Blue)",
+            "#F4A261 (Warm Stall Bulb Amber)",
+            "#1D3557 (Evening Rain Indigo)",
+            "#E9ECEF (Raindrop Mist Silver)",
+            "#6A994E (Banana Leaf Green)"
+          ],
+          "character_design": "Kavya (age 11): observant dark eyes, neat half-up hair, burgundy rain jacket, holding a striped umbrella and cloth shopping bag. Retired teacher: silver-haired elder in a clean ironed white cotton shirt and spectacles, carrying a worn cloth pouch.",
+          "motion_graphics_and_icons": "Soft raindrop ripples turning into warm tungsten bokeh lights, gentle dignity-shield icon glowing warmly around a shared fruit basket, and a luminous Olai Chuvadi scroll under gentle monsoon drizzle."
+        },
+        "audio_direction": {
+          "bgm": "Opens with gentle rain pattering on canvas and a solo felt-piano melody (78 BPM); adds warm low cello chords at 0:11 as the teacher approaches the cart; transitions at 0:24 into serene Tamil veena and soft bamboo flute; resolves at 0:43 with a warm, comforting piano-and-flute harmony.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft rhythmic rain tapping on a plastic tarpaulin + distant evening street hum"
+            },
+            {
+              "time": "0:07",
+              "cue": "Umbrella shaking off droplets + gentle footsteps on wet cobblestones"
+            },
+            {
+              "time": "0:14",
+              "cue": "Soft rustle of banana leaves + quiet raindrop drip from the awning edge"
+            },
+            {
+              "time": "0:20",
+              "cue": "Gentle sigh blended with warm piano swell"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + soft temple chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm paper-bag rustle of fresh fruit handed over with respect + soft rain fade"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded clean font with deep rain-indigo outline, mist-silver fill, and '#F4A261' warm-amber karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of silver raindrops tapping softly on a bright blue tarpaulin awning glowing under a warm hanging bulb as evening shoppers hurry past with umbrellas.",
+            "graphics_and_overlays": "Gentle atmospheric title shimmer: 'A Quiet Rainy Evening...'",
+            "audio_and_sfx": "Soft rain on tarpaulin + delicate solo felt-piano notes.",
+            "on_screen_caption_en": "Rain tapped softly on the blue tarpaulin as the crowd hurried past. 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Eleven-year-old Kavya waits beneath the awning and spots the retired schoolteacher down the lane—a brief warm inset shows him standing tall in a classroom, admired by everyone.",
+            "graphics_and_overlays": "Warm vignette glow around the respected teacher.",
+            "audio_and_sfx": "Gentle footsteps on wet stone + warm cello undertone.",
+            "on_screen_caption_en": "Kavya noticed the admired retired teacher waiting by the banana cart."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "His shoulders slightly stooped from weeks of quiet hardship, the teacher hesitates at the edge of the cart and speaks softly to the vendor, pointing toward bruised leftover bananas.",
+            "graphics_and_overlays": "Soft muted rain ripples emphasizing the quiet weight of the moment.",
+            "audio_and_sfx": "Soft banana-leaf rustle + tender piano-cello chord.",
+            "on_screen_caption_en": "Worn down by hardship, he softly asked for bruised leftovers."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavya looks down thoughtfully at her rain-speckled shoes, understanding his trembling voice; warm amber light from the stall bulb rises to unfurl a golden palm-leaf scroll.",
+            "graphics_and_overlays": "Quiet caption ribbon: 'Deep want can weary even the finest spirit.'",
+            "audio_and_sfx": "Warm piano swell blending into classical Tamil veena.",
+            "on_screen_caption_en": "Deep hardship can tire even the finest spirit until pride slips."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls gently against the rain-lit evening bokeh. Each Tamil seer glows in 4+3 rhythm with a warm golden raindrop karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing amber highlight + readable phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இற்பிறந்தார் கண்ணேயும் இன்மை இளிவந்த / சொற்பிறக்கும் சோர்வு தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "The kind vendor quietly places fresh golden bananas into the teacher's cloth bag with a respectful nod, while Kavya holds her umbrella over his shoulder as they walk toward the lane.",
+            "graphics_and_overlays": "Clean icon flow: 'Never Judge ➔ Protect Dignity ➔ Help Quietly'",
+            "audio_and_sfx": "Warm comforting piano and bamboo flute duet.",
+            "on_screen_caption_en": "Never judge someone in hardship—protect their dignity and help quietly."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Camera tilts back up from the glowing wet lane to raindrops tapping peacefully on the blue tarpaulin under the warm amber bulb, looping cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1044 · Chapter 105: Poverty' + warm bokeh sparkle.",
+            "audio_and_sfx": "Gentle piano chord resolve + soft rain fading seamlessly.",
+            "on_screen_caption_en": "Hardship can weary even the noblest heart—meet it with kindness. 💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1044,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a tender monsoon-evening neighborhood scene (மழைக்கால மாலை, ஓய்வுபெற்ற ஆசிரியர், காய்கறி வண்டி) to convey இற்பிறந்தார், இளிவந்த சொல், and சோர்வு with deep Tamil sensitivity and empathy.",
+          "hook_0_to_3s": "மாலை நேரக் கூட்டம் அவசரமாகக் கடந்து செல்ல, காய்கறிக் கடையின் நீலப் பந்தலில் மழை மெதுவாகத் தட்டியது.",
+          "story": "பதினொரு வயது காவியா குடையை மடித்துக்கொண்டு நிழலில் நின்றபோது, தன் தெருவில் வசிக்கும் ஓய்வுபெற்ற ஆசிரியரைப் பார்த்தாள். அவருடைய நிமிர்ந்த நடையையும் கண்ணியமான தமிழ்ப் பேச்சையும் ஊரே மதிக்கும். பல வார மருத்துவச் செலவுக்குப் பிறகு, அன்று மாலை தோள்கள் தொங்கியபடி வாழைப்பழ வண்டி ஓரத்தில் நின்ற அவர், பழைய நாட்களில் ஒருபோதும் கேட்டிராத தயக்கத்துடன் நசுங்கிய பழங்களைக் குறைந்த விலைக்குக் கேட்டார். தன் காலணிகளைப் பார்த்த காவியாவுக்கு அவருடைய குரல் நடுக்கத்தின் காரணம் புரிந்தது—கடும் வறுமை எவ்வளவு உயர்ந்த உள்ளத்தையும் சோர்வடையச் செய்துவிடும்.",
+          "kural_recitation": {
+            "tamil_text": "இற்பிறந்தார் கண்ணேயும் இன்மை இளிவந்த\nசொற்பிறக்கும் சோர்வு தரும்.",
+            "native_pronunciation_guide": "இற்-பிறந்-தார் · கண்-ணே-யும் · இன்-மை · இளி-வந்-த | சொற்-பிறக்-கும் · சோர்-வு · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நல்ல பண்புள்ள குடும்பத்தில் பிறந்தவரிடம்கூட கொடிய வறுமை வந்துவிட்டால், தம் கண்ணியத்திற்குக் குறைவான சொற்களைச் சொல்ல நேரிடும் தளர்ச்சியை அது உண்டாக்கிவிடும் என்கிறார் திருவள்ளுவர்! அதனால் கஷ்டப்படுபவர்களை ஒருபோதும் இழிவாகப் பார்க்காமல், மரியாதையுடன் உதவ வேண்டும்.",
+          "closing_line": "வறுமையின் சுமை கனத்தால், உயர்ந்த உள்ளங்கூட சோர்வில் தன் பெருமையை மறக்க நேரிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "காய்கறிக் கடையின் நீலப் பந்தலில் மாலை மழை மெதுவாகத் தட்டியது. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஊரே மதிக்கும் ஓய்வுபெற்ற ஆசிரியரை காவியா வண்டி ஓரம் பார்த்தாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வறுமையின் சோர்வில் அவர் தயக்கத்துடன் நசுங்கிய பழங்களைக் கேட்டார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கடும் வறுமை உயர்ந்த உள்ளத்தையும் தளர்ச்சி அடையச் செய்யும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இற்பிறந்தார் கண்ணேயும் இன்மை இளிவந்த / சொற்பிறக்கும் சோர்வு தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கஷ்டப்படுபவர்களைக் குறை சொல்லாமல் மரியாதையுடன் உதவுவோம்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "உயர்ந்த உள்ளத்தையும் வறுமை சோர்வடையச் செய்யும்; அன்புடன் உதவுவோம். 💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1044,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Parimelazhagar's nuanced meaning of 'sorvu' (weariness of spirit under hardship) and 'ilivandha sol' (humbling pleas) through a respectful, empathetic rainy-evening slice-of-life scene for ages 5–12.",
+          "hook_0_to_3s": "Rain tapped softly on the blue tarpaulin of the vegetable stall as the evening crowd hurried past.",
+          "story": "Eleven-year-old Kavya waited under the awning with her folded umbrella, noticing the retired schoolteacher from down her lane. Everyone in the neighborhood admired his upright posture and thoughtful, dignified speech. That evening, after weeks of unpaid medical bills, he lingered at the edge of the banana cart with drooping shoulders and murmured a hesitant plea for bruised leftovers he would never have asked for in brighter days. Kavya looked down at her shoes, quietly understanding why his voice trembled: deep hardship can tire out even the finest spirit until humbling words slip out.",
+          "kural_recitation": {
+            "tamil_text": "இற்பிறந்தார் கண்ணேயும் இன்மை இளிவந்த\nசொற்பிறக்கும் சோர்வு தரும்.",
+            "native_pronunciation_guide": "IR-pi-ran-dhaar KAN-ney-yum IN-mai I-li-van-dha / SOR-pi-rak-kum SOR-vu THA-rum"
+          },
+          "meaning": "Thiruvalluvar observes with deep compassion that even people raised in the noblest, most self-respecting families can feel worn down by severe poverty until they speak words that feel beneath their dignity. That is why we must never judge someone who is struggling—instead, we should protect their dignity and help quietly.",
+          "closing_line": "When hardship weighs heavy, even the noblest heart can grow too weary to guard its pride.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Rain tapped softly on the blue tarpaulin as the crowd hurried past. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavya noticed the admired retired teacher waiting by the banana cart."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Worn down by hardship, he softly asked for bruised leftovers."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Deep hardship can tire even the finest spirit until pride slips."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இற்பிறந்தார் கண்ணேயும் இன்மை இளிவந்த / சொற்பிறக்கும் சோர்வு தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Never judge someone in hardship—protect their dignity and help quietly."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Hardship can weary even the noblest heart—meet it with kindness. 💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1045,
+      "chapter_number": 105,
+      "chapter_name_tamil": "நல்குரவு",
+      "chapter_name_english": "Poverty",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The One Empty Tin That Started a Domino Parade!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Poverty is never just one lonely hardship—it invites a whole domino chain of other troubles, so staying prepared and helping neighbors early breaks the chain.",
+      "master_script": {
+        "hook_0_to_3s": "One single empty supply tin can launch a five-part cartoon chain reaction before breakfast.",
+        "story": "Twelve-year-old Raghu ran out of bicycle-patch glue on Monday and shrugged off his empty tool tin. By Tuesday morning, his flat tire forced him to sprint to school; sprinting snapped his sandal strap; hopping on one foot bumped a stack of brass tiffins; and chasing a rolling idli landed him splash-first in a bucket of yellow turmeric water! Wiping bright yellow drops off his sleeves, Raghu chuckled at the soggy domino parade. Running out of what you need is never one lonely problem—it opens the gate for a whole crowd of smaller troubles to march right in.",
+        "kural_narration": {
+          "tamil_line1": "நல்குரவு என்னும் இடும்பையுள் பல்குரைத்",
+          "tamil_line2": "துன்பங்கள் சென்று படும்.",
+          "pronunciation_syllables": "Nal-ku-ra-vu En-num I-dum-pai-yul Pal-ku-raith | Thun-pan-gal Sen-dru Pa-dum",
+          "iso_15919": "nalkuravu eṉṉum iṭumpaiyuḷ palkurait / tuṉpaṅkaḷ ceṉṟu paṭum.",
+          "recitation_cadence_note": "Crisp, rhythmic venba cadence (~88 BPM). Articulate 'நல்குரவு என்னும் இடும்பையுள்' cleanly, give bouncy cascading emphasis to 'பல்குரைத்' across the line break into 'துன்பங்கள்' to echo the piling-up of troubles, and land decisively on 'சென்று படும்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns that inside the single affliction called poverty, dozens of different troubles rush in and gather together—from worrying about today's meal to struggling for tomorrow's tools. Staying prepared, learning useful skills, and supporting one another early keeps that domino chain from ever starting!",
+        "memorable_closing_line": "Poverty is never a solo guest—it brings a whole parade of troubles through the front door."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant, bouncy 2.5D comic-storybook animation with expressive squash-and-stretch slapstick timing, sunlit neighborhood street textures, and bright turmeric-gold accents.",
+          "color_palette": [
+            "#F59E0B (Turmeric Splash Gold)",
+            "#E63946 (Bicycle Frame Crimson)",
+            "#1D4ED8 (Schoolbag Cobalt)",
+            "#2A9D8F (Veranda Shutter Teal)",
+            "#FAF3E0 (Morning Chalk Cream)"
+          ],
+          "character_design": "Raghu (age 12): energetic lanky kid with crooked cowlick hair, rolled-up cotton shirt, canvas satchel, and a bright red vintage bicycle with a comically sagging flat front tire.",
+          "motion_graphics_and_icons": "Numbered domino-tile counters ('1 ➔ 2 ➔ 3 ➔ 4 ➔ 5!') popping above each slapstick mishap, bouncing rolling-idli motion trails, and a gleaming Olai Chuvadi scroll framed by neatly stacked dominoes."
+        },
+        "audio_direction": {
+          "bgm": "Opens with bouncy pizzicato strings and quirky woodblock percussion (112 BPM) for the comic domino chain; pauses with a playful slide-whistle splash at 0:16; shifts at 0:24 into classical Tamil veena and brisk mridangam; wraps up at 0:43 with a cheerful, upbeat brass-and-flute groove.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Hollow tin pop + domino-row clatter"
+            },
+            {
+              "time": "0:05",
+              "cue": "Sad bicycle-tire hiss ('pssshhh!') + running footsteps"
+            },
+            {
+              "time": "0:11",
+              "cue": "Rubber sandal strap 'twang!' + metallic tiffin-box clatter"
+            },
+            {
+              "time": "0:15",
+              "cue": "Comical rolling boing + big turmeric-water bucket 'SPLASH!'"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + crisp mridangam roll"
+            },
+            {
+              "time": "0:43",
+              "cue": "Satisfying bicycle pump 'whoosh-click!' + bright chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Energetic rounded comic-clean font with deep cobalt outline, morning-cream fill, and '#F59E0B' turmeric-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A single empty red patch-glue tin tips over on a wooden workbench like the first domino, knocking over miniature icons of a bike wheel, sandal, tiffin stack, and water bucket.",
+            "graphics_and_overlays": "Bold comic counter: '1 EMPTY TIN ➔ 5 BIG TROUBLES!'",
+            "audio_and_sfx": "Hollow tin pop + cascading domino clatter.",
+            "on_screen_caption_en": "One empty tin can launch a five-part chain reaction! 💥"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Raghu shrugs at his empty repair tin on Monday; next morning, his red bike tire flattens with a comic droop, forcing him to sprint down the sunny street in a hurry.",
+            "graphics_and_overlays": "Pop-up domino tags: '#1 Empty Tin' ➔ '#2 Flat Tire'",
+            "audio_and_sfx": "Bouncy pizzicato + sad tire hiss + hurried footsteps.",
+            "on_screen_caption_en": "Raghu ignored his empty repair tin—then his tire went flat!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Fast slapstick montage: Raghu's sandal strap snaps, he hops into a wobbly tiffin stack, chases a spinning idli like a runaway wheel, and splashes right into a bucket of bright yellow turmeric water!",
+            "graphics_and_overlays": "Rapid domino counters: '#3 Strap!' ➔ '#4 Tiffins!' ➔ '#5 SPLASH!'",
+            "audio_and_sfx": "Sandal twang + tiffin clatter + comical bucket splash.",
+            "on_screen_caption_en": "Snap, hop, clatter, SPLASH—into a bucket of turmeric water!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Dappled in yellow splashes, Raghu chuckles and shakes his head as the comic dominoes line up and transform smoothly into a glowing golden palm-leaf scroll.",
+            "graphics_and_overlays": "Clean caption banner: 'One Empty Need ➔ A Whole Crowd of Troubles'",
+            "audio_and_sfx": "Light chuckle + classical veena entrance.",
+            "on_screen_caption_en": "Running out of what you need invites a whole crowd of troubles!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls across the sunny courtyard. Each Tamil seer lights up in 4+3 rhythm with a bouncing golden domino-dot karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing gold highlight + readable phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and crisp mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நல்குரவு என்னும் இடும்பையுள் பல்குரைத் / துன்பங்கள் சென்று படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated visual metaphor: a hand slides a sturdy wooden block in front of falling dominoes—showing Raghu restocking his repair tin, pumping his tire, and sharing a spare patch with a friend.",
+            "graphics_and_overlays": "Clean icon flow: 'Stay Prepared + Help Early ➔ Stop the Domino Chain!'",
+            "audio_and_sfx": "Upbeat acoustic guitar + cheerful bamboo flute.",
+            "on_screen_caption_en": "Poverty brings many troubles—staying prepared stops the chain!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Raghu zooms smoothly past on his newly patched red bicycle, setting a full, gleaming repair tin upright on his workbench to loop cleanly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1045 · Chapter 105: Poverty' + gold star pop.",
+            "audio_and_sfx": "Crisp bicycle bell 'tring-tring!' + joyful chord resolve.",
+            "on_screen_caption_en": "Poverty is never a solo guest—it brings a parade of troubles! 🚲"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1045,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses playful everyday Tamil imagery—சைக்கிள் பஞ்சர் ஒட்டும் டப்பா, செருப்பு வார், பித்தளை டிபன் பாக்ஸ், உருளும் இட்லி, மஞ்சள் தண்ணீர்—to show how வறுமை invites பல்குரைத் துன்பங்கள் (many cascading troubles).",
+          "hook_0_to_3s": "ஒரே ஒரு காலியான டப்பா காலை உணவுக்கே முன்னாடி ஐந்து தொடர் குழப்பங்களைக் கிளப்பிவிடும்.",
+          "story": "பன்னிரண்டு வயது ரகு திங்களன்று சைக்கிள் பஞ்சர் ஒட்டும் பசை தீர்ந்ததைப் பொருட்படுத்தாமல் விட்டான். செவ்வாய்க் காலை டயர் பஞ்சர் ஆனதால் பள்ளிக்கு ஓட நேர்ந்தது; ஓடிய வேகத்தில் செருப்பு வார் அறுந்தது; ஒற்றைக் காலில் தாவியபோது பித்தளை டிபன் அடுக்கு சாய்ந்தது; உருண்ட இட்லியைப் பிடிக்கப் போய் மஞ்சள் தண்ணீர் வாளியில் தொப்பென விழுந்தான்! சட்டையில் ஒட்டிய மஞ்சள் துளிகளைத் துடைத்தபடி ரகு சிரித்தான். தேவையானது இல்லாமல் போனால் அது தனிப் பிரச்சனையாக நிற்காது—பின்னாலேயே பல குட்டித் துன்பங்களை வரிசையாகக் கூட்டிக்கொண்டு வரும்!",
+          "kural_recitation": {
+            "tamil_text": "நல்குரவு என்னும் இடும்பையுள் பல்குரைத்\nதுன்பங்கள் சென்று படும்.",
+            "native_pronunciation_guide": "நல்-குர-வு · என்-னும் · இடும்-பை-யுள் · பல்-குரைத் | துன்-பங்-கள் · சென்-று · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வறுமை என்று சொல்லப்படும் அந்த ஒரு துன்பத்திற்குள்ளே பல்வேறு வகையான துன்பங்களும் விரைந்து வந்து சேர்ந்துவிடும் என்கிறார் திருவள்ளுவர்! அதனால் முன்கூட்டியே தயாராக இருப்பதும், திறமை வளர்ப்பதும், ஒருவருக்கொருவர் உதவுவதும் அந்தத் துன்பச் சங்கிலியைத் தடுக்கும்.",
+          "closing_line": "வறுமை தனியாக வருவதில்லை—தன் பின்னாலேயே பல துன்பங்களின் ஊர்வலத்தைக் கூட்டிக்கொண்டு வரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரே காலியான டப்பா ஐந்து தொடர் குழப்பங்களைக் கிளப்பும்! 💥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பசை டப்பாவைக் கவனிக்காமல் விட்டதால் ரகுவின் சைக்கிள் பஞ்சர் ஆனது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "செருப்பு அறுந்து, டிபன் சாய்ந்து, மஞ்சள் தண்ணீரில் தொப்பென விழுந்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஒரு இல்லாமை பின்னாலேயே பல குட்டித் துன்பங்களைக் கூட்டிக்கொண்டு வரும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நல்குரவு என்னும் இடும்பையுள் பல்குரைத் / துன்பங்கள் சென்று படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வறுமைக்குள் பல துன்பங்கள் சேரும்; முன்னெச்சரிக்கை அதைத் தடுக்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "வறுமை தனியாக வராது—பல துன்பங்களைக் கூட்டிக்கொண்டு வரும்! 🚲"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1045,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Parimelazhagar's insight that poverty triggers a rapid cascade of secondary hardships ('palkurai thunpangal') through a playful, memorable comic domino-effect mishap for ages 5–12.",
+          "hook_0_to_3s": "One single empty supply tin can launch a five-part cartoon chain reaction before breakfast.",
+          "story": "Twelve-year-old Raghu ran out of bicycle-patch glue on Monday and shrugged off his empty tool tin. By Tuesday morning, his flat tire forced him to sprint to school; sprinting snapped his sandal strap; hopping on one foot bumped a stack of brass tiffins; and chasing a rolling idli landed him splash-first in a bucket of yellow turmeric water! Wiping bright yellow drops off his sleeves, Raghu chuckled at the soggy domino parade. Running out of what you need is never one lonely problem—it opens the gate for a whole crowd of smaller troubles to march right in.",
+          "kural_recitation": {
+            "tamil_text": "நல்குரவு என்னும் இடும்பையுள் பல்குரைத்\nதுன்பங்கள் சென்று படும்.",
+            "native_pronunciation_guide": "NAL-ku-ra-vu EN-num I-dum-pai-yul PAL-ku-raith / THUN-pan-gal SEN-dru PA-dum"
+          },
+          "meaning": "Thiruvalluvar warns that inside the single affliction called poverty, dozens of different troubles rush in and gather together—from worrying about today's meal to struggling for tomorrow's tools. Staying prepared, learning useful skills, and supporting one another early keeps that domino chain from ever starting!",
+          "closing_line": "Poverty is never a solo guest—it brings a whole parade of troubles through the front door.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "One empty tin can launch a five-part chain reaction! 💥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Raghu ignored his empty repair tin—then his tire went flat!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Snap, hop, clatter, SPLASH—into a bucket of turmeric water!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Running out of what you need invites a whole crowd of troubles!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நல்குரவு என்னும் இடும்பையுள் பல்குரைத் / துன்பங்கள் சென்று படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Poverty brings many troubles—staying prepared stops the chain!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Poverty is never a solo guest—it brings a parade of troubles! 🚲"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1046,
+      "chapter_number": 105,
+      "chapter_name_tamil": "நல்குரவு",
+      "chapter_name_english": "Poverty",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why Nobody Listened to the Wise Little Sparrow",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "One of poverty's saddest hardships is that people often overlook even clear, valuable wisdom when it comes from someone with very little.",
+      "master_script": {
+        "hook_0_to_3s": "\"A storm is coming before sunset—move your nests to the hollow oak!\" chirped the dusty little sparrow.",
+        "story": "Chittu the brown sparrow had studied the wind and clouds for seasons and gave the sharpest weather warning at the banyan-tree council. Yet because Chittu's nest was tattered and bare of shiny berries, the grand hornbills and mynas brushed right past, crowding around a flashy peacock who boasted with nothing useful to say. When sudden rain drenched their open branches an hour later, the shivering flock realized they had ignored solid truth simply because the speaker had so little.",
+        "kural_narration": {
+          "tamil_line1": "நற்பொருள் நன்குணர்ந்து சொல்லினும் நல்கூர்ந்தார்",
+          "tamil_line2": "சொற்பொருள் சோர்வு படும்.",
+          "pronunciation_syllables": "Nar-po-rul Nan-ku-narndhu Sol-li-num Nal-koorndhaar | Sor-po-rul Sor-vu Pa-tum",
+          "iso_15919": "naṟporuḷ naṉkuṇarntu colliṉum nalkūrntār / coṟporuḷ cōrvu paṭum.",
+          "recitation_cadence_note": "Thoughtful, resonant storytelling pace (~88 BPM). Give clear, crisp articulation to the opening 4 seers ('Narporul · nankunarndhu · sollinum · nalkoorndhaar'), pause gently at the line break, and let 'sorporul sorvu patum' land with quiet gravity."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar observes a tough truth about poverty: even when someone who has very little understands deep, wonderful ideas and explains them clearly, people often fail to value their words. That is why we must work hard to stand on our feet—and also listen to wisdom, never judging a voice by wealth.",
+        "memorable_closing_line": "True wisdom shines even in humble feathers, and poverty's quietest sting is making wise voices harder to hear."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D storybook fable animation with expressive woodland birds, sunlit banyan leaves shifting into slate-blue pre-storm skies, and soft golden highlights.",
+          "color_palette": [
+            "#8D6E63 (Sparrow Feather Brown)",
+            "#2E7D32 (Banyan Canopy Green)",
+            "#1565C0 (Storm Cloud Indigo)",
+            "#F9A825 (Wisdom Scroll Gold)",
+            "#FFF8E1 (Sunlit Bark Cream)"
+          ],
+          "character_design": "Chittu: a small, alert brown sparrow with slightly ruffled wing feathers and bright observant eyes. Mayil: a tall, glossy teal peacock fanning shimmering tail feathers. Hornbills and mynas perched along thick banyan branches.",
+          "motion_graphics_and_icons": "Crisp wind-direction arrows swirling above Chittu's beak, fading speech-bubble ribbons floating past distracted birds, and a golden Olai Chuvadi scroll unfurling beneath the banyan boughs."
+        },
+        "audio_direction": {
+          "bgm": "Opens with light wooden flute and brisk plucked strings (100 BPM) for the bustling bird council; swells with distant low percussion as storm clouds gather at 0:11; softens into contemplative Tamil veena and bansuri flute at 0:24; resolves into warm, hopeful acoustic strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Urgent sparrow chirp + rustling banyan leaves in rising wind"
+            },
+            {
+              "time": "0:05",
+              "cue": "Peacock feather fan whoosh + chattering flock murmur"
+            },
+            {
+              "time": "0:12",
+              "cue": "Distant thunder rumble + sudden shower patter on leaves"
+            },
+            {
+              "time": "0:18",
+              "cue": "Quiet raindrop trickle + soft reflective flute sigh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Clearing sunbeam chime + warm chorus of respectful bird chirps"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded storybook font with deep bark-brown outline, crisp cream fill, and '#F9A825' golden syllable highlight during Kural recitation.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Small dusty sparrow Chittu hops onto a high banyan twig, wings pointing toward dark rolling clouds on the horizon while chirping urgently to the flock.",
+            "graphics_and_overlays": "Animated wind-gust lines and bold banner: 'STORM COMING!'",
+            "audio_and_sfx": "Clear sparrow call + brisk gust of wind through leaves.",
+            "on_screen_caption_en": "\"A storm is coming—move to the hollow oak!\" chirped Chittu. 🌬️🐦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Chittu speaks calmly beside a frayed little nest, but the hornbills and mynas glance at the bare twigs, shrug, and flutter over to admire a flashy peacock fanning his feathers.",
+            "graphics_and_overlays": "Chittu's glowing golden speech words drift away unheard like pale leaves.",
+            "audio_and_sfx": "Chattering bird murmurs + proud peacock fan rustle.",
+            "on_screen_caption_en": "Because Chittu had a humble nest, the flock brushed past..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Rain pours down on the exposed branches! Wet hornbills and the peacock huddle under dripping leaves while Chittu stays dry and calm inside the sturdy hollow oak.",
+            "graphics_and_overlays": "Silver rain streaks + surprised wide-eyed glances toward the dry oak hollow.",
+            "audio_and_sfx": "Sudden rainstorm patter + soft comedic feather-shake.",
+            "on_screen_caption_en": "When the rain hit, they realized they had ignored solid truth!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Chittu beckons the drenched birds into the warm oak shelter; a golden leaf floats from the branch and transforms into an unfurling palm-leaf scroll.",
+            "graphics_and_overlays": "Soft glowing ribbon: 'Wisdom matters more than shiny feathers.'",
+            "audio_and_sfx": "Warm bansuri flute melody rising over gentle rain.",
+            "on_screen_caption_en": "Poverty often makes even the clearest wisdom go unheard."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls across the sunlit banyan canopy. Each Tamil seer glows in 4+3 cadence with a drifting golden feather karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden feather highlight + phonetic guide below.",
+            "audio_and_sfx": "Serene Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நற்பொருள் நன்குணர்ந்து சொல்லினும் நல்கூர்ந்தார் / சொற்பொருள் சோர்வு படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook frame: on one side, a humble speaker's bright glowing ideas fade when listeners look away; on the other, the flock gathers attentively around Chittu's dry oak map of the sky.",
+            "graphics_and_overlays": "Clean icon flow: 'Deep Truth + Poverty ➔ Often Ignored · Listen to Wisdom!'",
+            "audio_and_sfx": "Uplifting acoustic strings + gentle wooden chime.",
+            "on_screen_caption_en": "Even great truths from the poor are often overlooked—so listen fairly!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Sunlight breaks over the banyan tree as the whole flock perches respectfully beside Chittu, who tilts her head toward the horizon to loop cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1046 · Chapter 105: Poverty' + golden leaf sparkle.",
+            "audio_and_sfx": "Warm orchestral resolution + cheerful sparrow trill.",
+            "on_screen_caption_en": "True wisdom shines even in humble feathers! 🌿✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1046,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a vivid Tamil woodland fable of a humble sparrow (சிட்டுக்குருவி) and a showy peacock (மயில்) in a banyan tree (ஆலமரம்) to convey Thiruvalluvar's insight on 'நல்கூர்ந்தார் சொற்பொருள் சோர்வு படும்' warmly for children.",
+          "hook_0_to_3s": "\"மாலைக்குள் பெரிய புயல் வரும்—உடனே மரப்பொந்தில் கூட்டை மாற்றுங்கள்!\" என்று கத்தியது சின்னச் சிட்டுக்குருவி.",
+          "story": "ஆலமரப் பறவைக் கூட்டத்தில் காற்றையும் மேகத்தையும் நன்கு கவனித்த சிட்டுக்குருவி மிகச் சரியான எச்சரிக்கை கொடுத்தது. ஆனால் அதன் கூடு மிக எளிமையாக இருந்ததால், இருவாச்சிப் பறவைகளும் மைனாக்களும் அதைப் பொருட்படுத்தாமல் பளபளப்பான தோகை விரித்த மயிலைச் சுற்றி நின்றன. ஒரு மணி நேரத்தில் திடீர் மழை கொட்டி எல்லாரும் நனைந்தபோதுதான், எளியவர் சொன்ன நல்ல அறிவுரையை அலட்சியப்படுத்தி விட்டோமே என்று பறவைகள் உணர்ந்தன.",
+          "kural_recitation": {
+            "tamil_text": "நற்பொருள் நன்குணர்ந்து சொல்லினும் நல்கூர்ந்தார்\nசொற்பொருள் சோர்வு படும்.",
+            "native_pronunciation_guide": "நற்-பொருள் · நன்-குணர்ந்து · சொல்-லினும் · நல்-கூர்ந்-தார் | சொற்-பொருள் · சோர்-வு · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நல்ல நூல்களின் உயர்ந்த கருத்துகளை நன்றாக உணர்ந்து தெளிவாகச் சொன்னாலும், சொல்பவர் வறுமையில் இருந்தால் உலகம் அவர் சொற்களுக்கு மதிப்பு தராமல் விட்டுவிடும் என்கிறார் திருவள்ளுவர். எனவே உழைத்து முன்னேறுவதும், எளியவர் சொல்லும் அறிவுரையை மரியாதையோடு கேட்பதும் மிக முக்கியம்!",
+          "closing_line": "எளிய தோற்றத்திலும் உயர்ந்த அறிவு ஒளிரும்; வறுமையின் துயரங்களில் ஒன்று, நல்ல சொல்லும் கேட்பாரின்றிப் போவதுதான்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"புயல் வரும்—மரப்பொந்தில் கூட்டை மாற்றுங்கள்!\" என்றது சிட்டு. 🌬️🐦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கூடு எளிமையாக இருந்ததால் பறவைகள் அதைக் கேட்கவில்லை..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மழையில் நனைந்தபோதுதான் சரியான அறிவுரையின் மதிப்பு புரிந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வறுமை இருந்தால் நல்ல சொற்களும் கேட்பாரின்றிப் போகும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நற்பொருள் நன்குணர்ந்து சொல்லினும் நல்கூர்ந்தார் / சொற்பொருள் சோர்வு படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வறியவர் சொன்ன நல்ல கருத்தையும் உலகம் எளிதில் மதிக்காது!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "எளியவர் சொல்லிலும் உயர்ந்த அறிவு உண்டு—அதை மதிப்போம்! 🌿✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1046,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic woodland bird-council fable (sparrow and peacock in a banyan tree) to help ages 5–12 grasp Thiruvalluvar's insight on how poverty causes even well-reasoned wisdom to go unheeded.",
+          "hook_0_to_3s": "\"A storm is coming before sunset—move your nests to the hollow oak!\" chirped the dusty little sparrow.",
+          "story": "Chittu the brown sparrow had studied the wind and clouds for seasons and gave the sharpest weather warning at the banyan-tree council. Yet because Chittu's nest was tattered and bare of shiny berries, the grand hornbills and mynas brushed right past, crowding around a flashy peacock who boasted with nothing useful to say. When sudden rain drenched their open branches an hour later, the shivering flock realized they had ignored solid truth simply because the speaker had so little.",
+          "kural_recitation": {
+            "tamil_text": "நற்பொருள் நன்குணர்ந்து சொல்லினும் நல்கூர்ந்தார்\nசொற்பொருள் சோர்வு படும்.",
+            "native_pronunciation_guide": "NAR-po-rul NAN-ku-narndhu SOL-li-num NAL-koorndhaar / SOR-po-rul SOR-vu PA-tum"
+          },
+          "meaning": "Poet Thiruvalluvar points out a tough truth about poverty: even when someone with very little understands deep, valuable truths and explains them clearly, the world often lets their words go unvalued. It reminds us to build steady livelihoods and to judge ideas by their truth, never by wealth.",
+          "closing_line": "True wisdom shines even in humble feathers, and poverty's quietest sting is making wise voices harder to hear.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"A storm is coming—move to the hollow oak!\" chirped Chittu. 🌬️🐦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Because Chittu had a humble nest, the flock brushed past..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "When the rain hit, they realized they had ignored solid truth!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Poverty often makes even the clearest wisdom go unheard."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நற்பொருள் நன்குணர்ந்து சொல்லினும் நல்கூர்ந்தார் / சொற்பொருள் சோர்வு படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even great truths from the poor are often overlooked—so listen fairly!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "True wisdom shines even in humble feathers! 🌿✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1047,
+      "chapter_number": 105,
+      "chapter_name_tamil": "நல்குரவு",
+      "chapter_name_english": "Poverty",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Puppet Play That Made Two Siblings Think Twice",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When poverty comes paired with abandoning honesty and right conduct, it can strain even the closest family bond—making a person feel like a stranger to their own mother.",
+      "master_script": {
+        "hook_0_to_3s": "\"No way! Even his own mother wouldn't look at him like a stranger,\" Aarav argued, tapping the puppet stage.",
+        "story": "Ten-year-old Aarav and his older sister Nila debated the ending of the village puppet play as they walked home past the mango grove. In the story, a reckless merchant lost every coin by cheating neighbors and ignoring honest work, until even his own mother looked at him with distant eyes. \"Mothers always stick by you,\" Aarav insisted. Nila shook her head calmly: \"It wasn't just his empty pockets—he threw away his honesty too, and broke every promise.\" Aarav walked quietly beside her, realizing how losing goodness alongside wealth builds a wall even deep love struggles to cross.",
+        "kural_narration": {
+          "tamil_line1": "அறஞ்சாரா நல்குரவு ஈன்றதா யானும்",
+          "tamil_line2": "பிறன்போல நோக்கப் படும்.",
+          "pronunciation_syllables": "A-ran-jaa-raa Nal-ku-ra-vu Een-dra-dhaa Yaa-num | Pi-ran-po-la Nok-kap Pa-tum",
+          "iso_15919": "aṟañcārā nalkuravu īṉṟatā yāṉum / piṟaṉpōla nōkkap paṭum.",
+          "recitation_cadence_note": "Steady, reflective tempo (~86 BPM). Emphasize 'Aranjaaraa' (divorced from virtue) clearly at the start, keep a smooth 4-seer flow through 'eendradhaa yaanum', pause softly, and deliver 'piranpola nokkap patum' with earnest warmth."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that poverty separated from goodness and right living is deeply painful—it can distance a person so far that even the mother who gave them life may look upon them like a stranger. Keeping honesty, kindness, and steady effort close protects both our dignity and our closest bonds.",
+        "memorable_closing_line": "Hold fast to honesty and steady effort, so hardship never turns you into a stranger to the people who love you."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm twilight 2.5D animated storybook style blending colorful South Indian shadow-puppet theater accents with a peaceful village lane lined by mango trees.",
+          "color_palette": [
+            "#E65100 (Puppet Lantern Amber)",
+            "#4A148C (Twilight Velvet Plum)",
+            "#FFB300 (Marigold Stage Gold)",
+            "#2E7D32 (Mango Grove Green)",
+            "#FFF3E0 (Warm Courtyard Cream)"
+          ],
+          "character_design": "Aarav (age 10): lively eyebrows, striped cotton shirt, carrying a small paper windmill. Nila (age 12): braided hair with a ribbon, teal kurta, thoughtful and articulate. In the puppet vignette: hand-painted leather puppets lit by a warm oil lamp.",
+          "motion_graphics_and_icons": "Glowing puppet-theater silhouettes fading into a calm twilight walk, subtle balance-scale icon pairing 'Virtue (Aram)' with 'Trust', and a golden Olai Chuvadi scroll lit by festival lanterns."
+        },
+        "audio_direction": {
+          "bgm": "Starts with rhythmic mridangam and folk string plucks from the puppet stage (98 BPM); shifts at 0:08 to a gentle acoustic guitar and flute walking groove; transitions at 0:24 into classical Tamil veena and soft tambura drone; ends warmly at 0:43 with tender strings.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft wooden tap on puppet stage + tiny ankle-bell jingle"
+            },
+            {
+              "time": "0:05",
+              "cue": "Evening crickets + gentle footsteps on gravel path"
+            },
+            {
+              "time": "0:12",
+              "cue": "Curtain swoosh transitioning into brief puppet-shadow flashback"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft thoughtful breeze through mango leaves"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm bronze bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cozy home porch chime + bright lantern glow"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Friendly rounded bold sans-serif with deep plum outline, warm cream fill, and '#FFB300' marigold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Beside a glowing village puppet theater booth, Aarav taps the wooden rim and looks up at his sister Nila with lively disbelief while puppets take their final bow.",
+            "graphics_and_overlays": "Playful dialogue pop-up: 'NOT EVEN HIS OWN MOM?!'",
+            "audio_and_sfx": "Tiny puppet-bell jingle + energetic wooden tap.",
+            "on_screen_caption_en": "\"Even his own mother wouldn't look away!\" Aarav argued. 🎭"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Aarav and Nila stroll down a lantern-lit mango lane; above them, a translucent puppet-shadow cloud shows a merchant tossing aside honest work and empty promise-scrolls.",
+            "graphics_and_overlays": "Shadow-puppet icon of a tilted scale labeled 'Broken Trust'.",
+            "audio_and_sfx": "Gentle footsteps + soft folk string pluck.",
+            "on_screen_caption_en": "In the play, a merchant lost both wealth and honesty..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Nila pauses under a mango tree and explains gently with open hands; the puppet shadow shows the mother looking sadly from afar, not from anger at poverty alone, but from broken virtue.",
+            "graphics_and_overlays": "Soft glowing text: 'Empty pockets + No honesty = Distant hearts.'",
+            "audio_and_sfx": "Rustling mango leaves + warm flute chord.",
+            "on_screen_caption_en": "Nila explained: he had thrown away his goodness too!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Aarav nods thoughtfully and walks in step with Nila toward their warmly lit front porch; a golden lantern spark rises to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing badge: 'Virtue (Aram) protects every bond.'",
+            "audio_and_sfx": "Calm acoustic guitar arpeggio leading into scroll chime.",
+            "on_screen_caption_en": "Losing right conduct along with wealth isolates anyone."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls against the starry twilight sky. Each Tamil seer lights up in 4+3 cadence with a warm lantern-spark karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden spark highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft tambura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அறஞ்சாரா நல்குரவு ஈன்றதா யானும் / பிறன்போல நோக்கப் படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A warm split-screen contrasts a lonely figure who abandoned fairness with a cheerful, honest household sharing simple meals and steady work together.",
+            "graphics_and_overlays": "Clean icon flow: 'Honesty + Effort ➔ Respect & Close Family Bonds!'",
+            "audio_and_sfx": "Warm uplifting strings + gentle chime.",
+            "on_screen_caption_en": "Poverty divorced from virtue can estrange even a loving mother."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Aarav and Nila wave to their smiling mother at the doorway, and Aarav spins his paper windmill as the camera pans back toward the glowing puppet lanterns.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1047 · Chapter 105: Poverty' + marigold glow.",
+            "audio_and_sfx": "Warm musical cadence + soft porch bell.",
+            "on_screen_caption_en": "Hold fast to honesty so love and trust stay close! 🏮💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1047,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a natural sibling conversation after a traditional Tamil shadow-puppet show (தோல்பாவைக் கூத்து) to explain 'அறஞ்சாரா நல்குரவு' (poverty divorced from virtue) gently and clearly.",
+          "hook_0_to_3s": "\"அப்படியெல்லாம் நடக்காது! சொந்த அம்மா கூடவா அந்நியனைப் போல பார்ப்பாங்க?\" என்றான் ஆரவ் மேடையைத் தட்டியபடி.",
+          "story": "ஊர் தோல்பாவைக் கூத்து முடிந்து மாந்தோப்பு வழியாக வீட்டுக்கு நடந்தபோது பத்து வயது ஆரவும் அக்கா நிலாவும் கதையின் முடிவைப் பற்றிப் பேசினார்கள். நேர்மையின்றி நடந்து செல்வத்தையும் இழந்த வணிகனை, அவன் பெற்ற தாய்கூட அயலான் போல பார்த்தாள். \"அம்மா எப்பவும் மன்னிப்பாங்க,\" என்றான் ஆரவ். நிலா அமைதியாகச் சொன்னாள்: \"வெறும் வறுமையால் இல்லை ஆரவ், அவன் அறநெறியையும் நம்பிக்கையையும் விட்டுவிட்டதால் தான்!\" அதைக் கேட்டதும் ஆரவ் மௌனமாகத் தலையசைத்தான்.",
+          "kural_recitation": {
+            "tamil_text": "அறஞ்சாரா நல்குரவு ஈன்றதா யானும்\nபிறன்போல நோக்கப் படும்.",
+            "native_pronunciation_guide": "அறஞ்-சாரா · நல்-குரவு · ஈன்-றதா · யானும் | பிறன்-போல · நோக்-கப் · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அறநெறியோடு பொருந்தாத வறுமை ஒருவனிடம் சேர்ந்தால், அவனைப் பெற்ற தாய்கூட அந்நியனைப் போல விலகிப் பார்க்கும் நிலை ஏற்படும் என்கிறார் திருவள்ளுவர். எனவே எந்நிலையிலும் நேர்மையும் நல்ல உழைப்பும் நம்மை விட்டுப் போகாமல் காத்துக் கொள்ள வேண்டும்.",
+          "closing_line": "நேர்மையும் உழைப்பும் கையில் இருந்தால், எந்தச் சோதனையும் நம் அன்புறவுகளை அந்நியமாக்காது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"சொந்த அம்மா கூடவா அந்நியனாகப் பார்ப்பாங்க?\" என்றான் ஆரவ். 🎭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கூத்துக் கதையில் வணிகன் செல்வத்தோடு நேர்மையையும் இழந்தான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நிலா சொன்னாள்: அவன் அறநெறியை விட்டதால் தான் இந்தத் தூரம்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அறம் இல்லாத வறுமை நெருக்கமான உறவுகளையும் பிரிக்கும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறஞ்சாரா நல்குரவு ஈன்றதா யானும் / பிறன்போல நோக்கப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அறம் சாராத வறுமை பெற்ற தாயையும் அயலானாக்கி விடும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நேர்மையும் உழைப்பும் நம் அன்புறவுகளை எப்போதும் காக்கும்! 🏮💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1047,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a sibling debate after a village puppet show to unpack Thiruvalluvar's 'Aranjaaraa Nalkuravu' (poverty divorced from virtue) thoughtfully and without lecturing for ages 5–12.",
+          "hook_0_to_3s": "\"No way! Even his own mother wouldn't look at him like a stranger,\" Aarav argued, tapping the puppet stage.",
+          "story": "Ten-year-old Aarav and his older sister Nila debated the ending of the village puppet play as they walked home past the mango grove. In the story, a reckless merchant lost every coin by cheating neighbors and ignoring honest work, until even his own mother looked at him with distant eyes. \"Mothers always stick by you,\" Aarav insisted. Nila shook her head calmly: \"It wasn't just his empty pockets—he threw away his honesty too, and broke every promise.\" Aarav walked quietly beside her, realizing how losing goodness alongside wealth builds a wall even deep love struggles to cross.",
+          "kural_recitation": {
+            "tamil_text": "அறஞ்சாரா நல்குரவு ஈன்றதா யானும்\nபிறன்போல நோக்கப் படும்.",
+            "native_pronunciation_guide": "UH-ran-jaa-raa NAL-ku-ra-vu EEN-dra-dhaa YAA-num / PI-ran-po-la NOK-kap PA-tum"
+          },
+          "meaning": "Thiruvalluvar teaches that poverty separated from goodness and right living is deeply painful—it can distance a person so far that even the mother who gave them life may look upon them like a stranger. Keeping honesty, kindness, and steady effort close protects both our dignity and our closest bonds.",
+          "closing_line": "Hold fast to honesty and steady effort, so hardship never turns you into a stranger to the people who love you.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Even his own mother wouldn't look away!\" Aarav argued. 🎭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "In the play, a merchant lost both wealth and honesty..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Nila explained: he had thrown away his goodness too!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Losing right conduct along with wealth isolates anyone."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறஞ்சாரா நல்குரவு ஈன்றதா யானும் / பிறன்போல நோக்கப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Poverty divorced from virtue can estrange even a loving mother."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Hold fast to honesty so love and trust stay close! 🏮💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1048,
+      "chapter_number": 105,
+      "chapter_name_tamil": "நல்குரவு",
+      "chapter_name_english": "Poverty",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Empty Basket at the Dawn Bus Stand",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Poverty weighs heavily because each new morning brings the quiet fear of repeating yesterday's hunger and struggle—reminding us to work steadily and look out for neighbors in need.",
+      "master_script": {
+        "hook_0_to_3s": "At dawn, the brass bell by the bus stand clinked softly while an empty woven basket sat waiting on the curb.",
+        "story": "Every morning before school, nine-year-old Velan swept the step of his family's tiny brass-repair stall. Across the lane, basket-weaver Marimuthu stared at the pale sunrise with tired shoulders, quietly wondering if today would bring enough buyers after yesterday's empty supper pot. Noticing that heavy worry, Velan walked over and set a warm banana-leaf parcel of idlis and two fresh cane bundles beside the weaver's mat. Marimuthu's shoulders eased for the first time all week as he began weaving.",
+        "kural_narration": {
+          "tamil_line1": "இன்றும் வருவது கொல்லோ நெருநலும்",
+          "tamil_line2": "கொன்றது போலும் நிரப்பு.",
+          "pronunciation_syllables": "In-drum Va-ru-va-dhu Kol-lo Ne-ru-na-lum | Kon-dra-dhu Po-lum Ni-rap-pu",
+          "iso_15919": "iṉṟum varuvatu kollō nerunalum / koṉṟatu pōlum nirappu.",
+          "recitation_cadence_note": "Gentle, empathetic, unhurried cadence (~84 BPM). Give a soft questioning lilt to 'Indrum varuvadhu kollo' ('Will it come today too?'), pause warmly after 'nerunalum', and let 'kondradhu polum nirappu' settle with tender sincerity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar captures the heartbreaking daily worry of someone facing severe poverty: 'The harsh want that nearly crushed me yesterday—will it return to trouble me today as well?' Understanding how heavy that daily fear feels inspires us to appreciate what we have, work diligently, and share kindly.",
+        "memorable_closing_line": "When yesterday's hunger shadows today, a helping hand and steady work bring back tomorrow's hope."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Soft painterly dawn-light 2.5D slice-of-life animation with mist-kissed Tamil town streets, warm brass shop gleams, and golden sunrise reflections.",
+          "color_palette": [
+            "#FF8A65 (Dawn Horizon Coral)",
+            "#5C6BC0 (Early Morning Mist Blue)",
+            "#D4AF37 (Polished Brass Gold)",
+            "#558B2F (Banana Leaf Green)",
+            "#FFF8E7 (Warm Idli Steam Cream)"
+          ],
+          "character_design": "Velan (age 9): neatly combed hair, simple cotton half-shirt and shorts, holding a palm-fiber broom and a banana-leaf food parcel. Marimuthu: a kind-eyed older basket weaver in a faded cotton veshti sitting beside split bamboo strips.",
+          "motion_graphics_and_icons": "Subtle sunrise calendar-page ripple showing 'Yesterday ➔ Today', gentle rising steam ribbons from the banana-leaf parcel, and a golden Olai Chuvadi scroll glowing in morning light."
+        },
+        "audio_direction": {
+          "bgm": "Opens with solitary dawn flute and soft distant street ambience (86 BPM); adds warm acoustic guitar plucking as Velan steps across the lane at 0:11; shifts at 0:24 into serene Tamil veena and gentle tanpura; blooms into a hopeful sunrise melody at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft brass shop bell clink + quiet morning breeze"
+            },
+            {
+              "time": "0:05",
+              "cue": "Gentle palm-broom sweep on stone step + distant bus horn"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft rustle of banana-leaf parcel being placed gently on woven mat"
+            },
+            {
+              "time": "0:19",
+              "cue": "Rhythmic cane-strip weaving click + warm sigh of relief"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bright morning birdsong + warm acoustic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded font with deep indigo outline, warm cream fill, and '#FF8A65' sunrise-coral karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Soft morning mist hangs over a quiet town bus stand; a small brass bell sways gently above a repair stall while an empty woven cane basket rests on the stone curb opposite.",
+            "graphics_and_overlays": "Quiet sunrise timestamp shimmer: 'DAWN · A NEW DAY BEGINS'",
+            "audio_and_sfx": "Delicate brass bell clink + quiet morning breeze.",
+            "on_screen_caption_en": "At dawn, an empty woven basket waited quietly by the curb. 🌅🧺"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nine-year-old Velan sweeps his family's stall step and notices basket-weaver Marimuthu across the lane gazing at the sunrise with weary eyes, counting a few worn coins beside his empty basket.",
+            "graphics_and_overlays": "Soft thought-cloud showing yesterday's empty clay pot fading into today's dawn.",
+            "audio_and_sfx": "Soft broom sweep + gentle distant town wake-up sounds.",
+            "on_screen_caption_en": "Velan saw his neighbor worrying if yesterday's hunger would return..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Velan quietly crosses the lane and places a steaming banana-leaf parcel of idlis and two fresh bundles of weaving cane beside Marimuthu's mat, then gives a respectful nod.",
+            "graphics_and_overlays": "Warm golden steam curls rising gently from the leaf parcel.",
+            "audio_and_sfx": "Soft leaf rustle + warm acoustic guitar chord.",
+            "on_screen_caption_en": "Velan shared warm idlis and fresh cane bundles to help him start!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Marimuthu's tired shoulders relax as his skilled hands weave a sturdy basket in the growing sunlight; a golden cane ribbon floats upward to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Soft label: 'Empathy eases tomorrow's fear.'",
+            "audio_and_sfx": "Gentle bamboo flute rising into scroll chime.",
+            "on_screen_caption_en": "Each morning feels heavy when poverty follows you from yesterday."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls against the warm peach-and-gold morning sky. Each Tamil seer glows in 4+3 cadence with a drifting golden sunbeam karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden sunbeam highlight + phonetic guide below.",
+            "audio_and_sfx": "Serene Tamil veena and tanpura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இன்றும் வருவது கொல்லோ நெருநலும் / கொன்றது போலும் நிரப்பு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A gentle sunrise panorama moves from a shadowed empty bowl of 'Yesterday' into a sunlit neighborhood lane where shopkeepers, weavers, and kids lend a hand to one another.",
+            "graphics_and_overlays": "Clean icon flow: 'Yesterday's Want ➔ Daily Worry · Kindness & Work Bring Hope!'",
+            "audio_and_sfx": "Warm uplifting strings + gentle brass chime.",
+            "on_screen_caption_en": "Poverty's hardest ache is fearing yesterday's hunger will return today."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Golden sunlight bathes the bustling bus stand as Marimuthu finishes a neat woven basket and waves to Velan heading off to school, looping cleanly past the swaying brass bell.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1048 · Chapter 105: Poverty' + warm sunrise glow.",
+            "audio_and_sfx": "Hopeful acoustic finale + soft brass bell clink.",
+            "on_screen_caption_en": "A helping hand and steady work bring back tomorrow's hope! ☀️💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1048,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures a tender early-morning Tamil street scene—பேருந்து நிலையம், வாழை இலை இட்லிப் பொட்டலம், கூடை முடையும் தொழிலாளி—making Thiruvalluvar's empathy for daily hardship heartfelt for children.",
+          "hook_0_to_3s": "அதிகாலைப் பேருந்து நிலையத்தில் பித்தளை மணி மெல்ல ஒலித்தது; சாலையோரத்தில் ஒரு வெற்றுப் பிரம்புக் கூடை காத்திருந்தது.",
+          "story": "பள்ளிக்குப் போகும் முன் ஒன்பது வயது வேலன் தன் குடும்பத்துப் பித்தளைப் பழுதுபார்க்கும் கடையின் படியைப் பெருக்கினான். எதிர் வீதியில் கூடை முடையும் மாரிமுத்து, நேற்றைய பசியைப் போல இன்றும் வறுமை வந்துவிடுமோ என்ற கவலையோடு விடியலைப் பார்த்து அமர்ந்திருந்தார். அதைக் கவனித்த வேலன், சூடான வாழை இலை இட்லிப் பொட்டலத்தையும் இரண்டு புதுப் பிரம்புக் கட்டுகளையும் அவர் பாயருகே மரியாதையோடு வைத்தான். வாரம் முழுவதும் இறுகியிருந்த அவர் தோள்கள் அன்றுதான் மெல்லத் தளர்ந்தன.",
+          "kural_recitation": {
+            "tamil_text": "இன்றும் வருவது கொல்லோ நெருநலும்\nகொன்றது போலும் நிரப்பு.",
+            "native_pronunciation_guide": "இன்-றும் · வரு-வது · கொல்-லோ · நெரு-நலும் | கொன்-றது · போ-லும் · நிரப்-பு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'நேற்று என்னைக் கொன்றது போல வாட்டிய வறுமை, இன்றும் என்னைத் தேடி வந்துவிடுமோ?' என்று ஏழை ஒவ்வொரு நாளும் கலங்கி வருந்துவார் என்கிறார் திருவள்ளுவர். இந்தத் துயரத்தைப் புரிந்துகொண்டு, நாமும் உழைத்து வாழவும் இயலாதவர்களுக்குக் கைகொடுக்கவும் பழக வேண்டும்.",
+          "closing_line": "நேற்றைய பசியின் நிழலை விலக்க, அன்பான உதவியும் தளராத உழைப்பும் புதிய நம்பிக்கையைத் தரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அதிகாலையில் சாலையோரத்தில் ஒரு வெற்றுக் கூடை காத்திருந்தது. 🌅🧺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நேற்றைய வறுமை இன்றும் வருமோ என்ற கவலை அவர் முகத்தில்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வேலன் சூடான இட்லியும் புதுப் பிரம்பும் கொடுத்து உதவினான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நேற்றைய வறுமை இன்றும் தொடருமோ என்பதே பெரும் துயரம்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்றும் வருவது கொல்லோ நெருநலும் / கொன்றது போலும் நிரப்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நேற்று வாட்டிய வறுமை இன்றும் வருமோ என ஏழை ஏங்குவார்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "அன்பான உதவியும் உழைப்பும் நாளைய நம்பிக்கையைத் தரும்! ☀️💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1048,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a quiet dawn slice-of-life vignette at a Tamil town bus stand to help ages 5–12 empathize with Thiruvalluvar's moving lament on the daily dread of poverty.",
+          "hook_0_to_3s": "At dawn, the brass bell by the bus stand clinked softly while an empty woven basket sat waiting on the curb.",
+          "story": "Every morning before school, nine-year-old Velan swept the step of his family's tiny brass-repair stall. Across the lane, basket-weaver Marimuthu stared at the pale sunrise with tired shoulders, quietly wondering if today would bring enough buyers after yesterday's empty supper pot. Noticing that heavy worry, Velan walked over and set a warm banana-leaf parcel of idlis and two fresh cane bundles beside the weaver's mat. Marimuthu's shoulders eased for the first time all week as he began weaving.",
+          "kural_recitation": {
+            "tamil_text": "இன்றும் வருவது கொல்லோ நெருநலும்\nகொன்றது போலும் நிரப்பு.",
+            "native_pronunciation_guide": "IN-drum VUH-ru-va-dhu KOL-lo NE-ru-na-lum / KON-dra-dhu PO-lum NI-rap-pu"
+          },
+          "meaning": "Thiruvalluvar captures the heartbreaking daily worry of someone facing severe poverty: 'The harsh want that nearly crushed me yesterday—will it return to trouble me today as well?' Understanding how heavy that daily fear feels inspires us to appreciate what we have, work diligently, and share kindly.",
+          "closing_line": "When yesterday's hunger shadows today, a helping hand and steady work bring back tomorrow's hope.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "At dawn, an empty woven basket waited quietly by the curb. 🌅🧺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Velan saw his neighbor worrying if yesterday's hunger would return..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Velan shared warm idlis and fresh cane bundles to help him start!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Each morning feels heavy when poverty follows you from yesterday."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்றும் வருவது கொல்லோ நெருநலும் / கொன்றது போலும் நிரப்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Poverty's hardest ache is fearing yesterday's hunger will return today."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A helping hand and steady work bring back tomorrow's hope! ☀️💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1049,
+      "chapter_number": 105,
+      "chapter_name_tamil": "நல்குரவு",
+      "chapter_name_english": "Poverty",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Madurai Riddle of Fire and Sleepless Nights",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Thiruvalluvar uses a vivid contrast to show how severe poverty is: even sleeping beside fire might somehow be managed, yet in the grip of poverty and hunger, peaceful sleep is nearly impossible.",
+      "master_script": {
+        "hook_0_to_3s": "What keeps a person wide awake even better than a crackling ring of campfire flames?",
+        "story": "Long ago in a lantern-lit Madurai courtyard, eleven-year-old apprentice scribe Kandan listened as the village riddle-teller posed a puzzle to the evening crowd: \"A master yogi might calm his mind and doze right in the midst of fire, yet one quiet visitor steals every wink of sleep. Name it!\" Listeners called out thunder, barking dogs, and howling monsoon wind—all wrong! Then the riddle-teller gently tapped an empty clay rice pot. Kandan nodded slowly: nothing keeps a tired mind tossing through the night quite like an empty stomach and the worry of poverty.",
+        "kural_narration": {
+          "tamil_line1": "நெருப்பினுள் துஞ்சலும் ஆகும் நிரப்பினுள்",
+          "tamil_line2": "யாதொன்றும் கண்பாடு அரிது.",
+          "pronunciation_syllables": "Ne-rup-pi-nul Thun-ja-lum Aa-kum Ni-rap-pi-nul | Yaa-dhon-drum Kan-paa-tu A-ri-dhu",
+          "iso_15919": "neruppiṉuḷ tuñcalum ākum nirappiṉuḷ / yātoṉṟum kaṇpāṭu aritu.",
+          "recitation_cadence_note": "Crisp, rhythmic classical cadence (~88 BPM). Let the brilliant wordplay contrast between 'Neruppinul' (in fire) and 'Nirappinul' (in poverty) ring out clearly in line 1, pause briefly, then deliver 'yaadhondrum kanpaatu aridhu' with hushed, memorable clarity."
+        },
+        "kid_friendly_meaning": "Listen to Thiruvalluvar's clever rhyme—'Neruppu' means fire, and 'Nirappu' means poverty! He says that through skill or willpower, someone might even manage to sleep in the midst of flames, yet in the midst of poverty and hunger, closing your eyes for even a wink of peaceful rest is nearly impossible.",
+        "memorable_closing_line": "A crackling fire fades by morning, so let us work with care and share our table so no neighbor lies awake in want."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich classical Tamil folktale 2.5D animation set in an ancient Madurai sandstone courtyard at night, contrasting warm flickering firelight with deep starlit indigo shadows.",
+          "color_palette": [
+            "#FF6D00 (Campfire Ember Orange)",
+            "#1A237E (Starlit Courtyard Indigo)",
+            "#FFD54F (Brass Lamp Gold)",
+            "#A1887F (Clay Rice Pot Terracotta)",
+            "#FFFDE7 (Moonlight Parchment Cream)"
+          ],
+          "character_design": "Kandan (age 11): bright curious eyes, cotton angavastram over a simple tunic, carrying a palm-leaf notebook and stylus. Subbaiya the riddle-teller: silver-streaked beard, warm linen shawl, seated on a carved stone step beside a brass oil lamp and a simple clay pot.",
+          "motion_graphics_and_icons": "Playful glowing riddle bubbles (thundercloud, barking puppy, wind gust) popping with soft 'X' marks, then a split-word Tamil rhyme highlight: 'நெருப்பு (Fire) vs. நிரப்பு (Poverty)', leading into the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with mysterious plucked santoor and soft tabla pulse (94 BPM) for the riddle; builds playful curiosity as guesses fly at 0:08; hushes to a resonant clay-pot tap at 0:15; transitions at 0:24 into classical Tamil veena and flute; concludes at 0:43 with peaceful lullaby-like strings.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Warm campfire crackle + curious santoor chime"
+            },
+            {
+              "time": "0:08",
+              "cue": "Tiny playful thunder-pop, distant puppy bark, and wind whoosh for wrong guesses"
+            },
+            {
+              "time": "0:14",
+              "cue": "Hollow resonant tap on an empty terracotta clay pot"
+            },
+            {
+              "time": "0:20",
+              "cue": "Stylus scratch on palm leaf + soft night-breeze chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple bell harmonic + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle nighttime cricket chorus + warm glowing hearth chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep indigo outline, moonlight-cream fill, and '#FF6D00' / '#FFD54F' ember-to-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "In a starry Madurai courtyard, golden sparks drift upward from a crackling campfire ring while a glowing question mark curls out of the embers.",
+            "graphics_and_overlays": "Bold firelit text: 'AWAKE EVEN MORE THAN FIRE?!'",
+            "audio_and_sfx": "Crackling embers + mysterious santoor pluck.",
+            "on_screen_caption_en": "What keeps you awake more than a ring of fire? 🔥❓"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Apprentice scribe Kandan sits forward with his palm-leaf notebook as the village riddle-teller asks the evening crowd what steals sleep even more than flames; villagers guess thunder, dogs, and wind!",
+            "graphics_and_overlays": "Pop-up guess bubbles: 'Thunder? ✗ · Dogs? ✗ · Wind? ✗'",
+            "audio_and_sfx": "Playful cartoon thunder/wind cues + amused crowd murmur.",
+            "on_screen_caption_en": "Thunder? Barking dogs? Wind? Every guess was wrong!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The riddle-teller leans forward and taps an empty terracotta rice pot; its hollow echo hushes the courtyard as Kandan realizes the answer and jots it down.",
+            "graphics_and_overlays": "Soft glowing ring radiating from the empty clay pot: 'HUNGER & POVERTY.'",
+            "audio_and_sfx": "Hollow terracotta tap + contemplative silence + soft flute note.",
+            "on_screen_caption_en": "He tapped an empty rice pot—nothing steals sleep like poverty!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A firefly glides from Kandan's palm-leaf note across the courtyard, turning the two rhyming Tamil words 'நெருப்பு' (Fire) and 'நிரப்பு' (Poverty) into a glowing golden scroll.",
+            "graphics_and_overlays": "Rhyme highlight: 'Neruppu (Fire) vs. Nirappu (Poverty)!'",
+            "audio_and_sfx": "Warm bamboo flute ascending into scroll chime.",
+            "on_screen_caption_en": "Fire vs. Poverty—listen to Thiruvalluvar's unforgettable rhyme!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls beneath the Madurai stars. Each Tamil seer glows in 4+3 cadence with a drifting golden firefly karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden firefly highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நெருப்பினுள் துஞ்சலும் ஆகும் நிரப்பினுள் / யாதொன்றும் கண்பாடு அரிது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook visual: on the left, a calm sage meditates peacefully beside flickering flames; on the right, a worried person tosses beside an empty pantry—until neighbors bring a warm basket of rice.",
+            "graphics_and_overlays": "Clean icon flow: 'Sleep in Fire: Possible · Sleep in Poverty: Nearly Impossible!'",
+            "audio_and_sfx": "Gentle heartfelt strings + warm chime.",
+            "on_screen_caption_en": "You might even sleep in fire, yet poverty steals every wink of rest!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The courtyard lamps glow softly as villagers share a warm evening meal together; Kandan closes his palm-leaf book and watches embers float upward into the starry sky, looping cleanly to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1049 · Chapter 105: Poverty' + starlight sparkle.",
+            "audio_and_sfx": "Peaceful lullaby strings + gentle fire crackle.",
+            "on_screen_caption_en": "Work with care and share your table so everyone sleeps in peace! 🌙✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1049,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights Thiruvalluvar's unforgettable phonetic contrast between 'நெருப்பினுள்' (in fire) and 'நிரப்பினுள்' (in poverty) through a classic Madurai courtyard riddle (விடுகதை).",
+          "hook_0_to_3s": "சுடர்விடும் நெருப்பு வளையத்தை விடவும் ஒருவரின் தூக்கத்தை முழுசா விரட்டும் விஷயம் எது தெரியுமா?",
+          "story": "பண்டைய மதுரை முற்றத்தில் மாலை நேரக் கூட்டத்தில் பதினொரு வயது ஓலைச்சுவடி மாணவன் கந்தன் அமர்ந்திருந்தான். ஊர் விடுகதைப் பெரியவர் கேட்டார்: \"மனவலிமை உள்ளவர் நெருப்புக்கு நடுவில்கூடத் தூங்கிவிட முடியும்; ஆனால் ஒரு அமைதியான விருந்தாளி வந்தால் கண் இமை மூடவே முடியாது—அது எது?\" இடி, நாய் குரைப்பு, சூறாவளிக் காற்று என்று ஊரார் சொன்னதெல்லாம் தவறு! பெரியவர் ஒரு வெற்று மண் அரிசிப் பானையைத் தட்டினார். பசியும் வறுமையும் இருக்கும்போது நிம்மதியான தூக்கம் வராது என்பதைக் கந்தன் உடனே புரிந்துகொண்டான்.",
+          "kural_recitation": {
+            "tamil_text": "நெருப்பினுள் துஞ்சலும் ஆகும் நிரப்பினுள்\nயாதொன்றும் கண்பாடு அரிது.",
+            "native_pronunciation_guide": "நெருப்-பினுள் · துஞ்-சலு · மாகும் · நிரப்-பினுள் | யா-தொன்-றும் · கண்-பா · டரிது (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'நெருப்பு' மற்றும் 'நிரப்பு' என்ற அழகான எதுகையில் திருவள்ளுவர் சொல்கிறார்: யோக வலிமையால் ஒருவர் நெருப்புக்குள்ளும் படுத்து உறங்க முடியும்; ஆனால் வறுமையின் பசிக் கொடுமையில் எவ்வகையாலும் ஒரு சிறிதுகூடக் கண் மூடித் தூங்குதல் அரிது!",
+          "closing_line": "நெருப்பு விடிந்ததும் அணைந்துவிடும்; உழைப்பும் பகிர்வும் இருந்தால் எந்த அண்டை வீட்டிலும் பசியால் தூக்கம் கெடாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "நெருப்பை விடவும் தூக்கத்தை விரட்டும் விஷயம் எது? 🔥❓"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இடியா? காற்றா? ஊரார் சொன்ன விடைகள் எல்லாம் தவறு!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வெற்று அரிசிப் பானையைத் தட்டினார்—அதுதான் வறுமை!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "'நெருப்பு' vs 'நிரப்பு'—திருவள்ளுவரின் அழகான ஒப்பீடு!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நெருப்பினுள் துஞ்சலும் ஆகும் நிரப்பினுள் / யாதொன்றும் கண்பாடு அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நெருப்பினுள் கூடத் தூங்கலாம்; வறுமையில் கண்மூட முடியாது!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "உழைப்பும் பகிர்வும் எல்லா வீட்டிலும் நிம்மதியைத் தரும்! 🌙✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1049,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's famous wordplay between 'Neruppu' (fire) and 'Nirappu' (poverty) as an engaging Madurai courtyard riddle so ages 5–12 grasp the striking contrast effortlessly.",
+          "hook_0_to_3s": "What keeps a person wide awake even better than a crackling ring of campfire flames?",
+          "story": "Long ago in a lantern-lit Madurai courtyard, eleven-year-old apprentice scribe Kandan listened as the village riddle-teller posed a puzzle to the evening crowd: \"A master yogi might calm his mind and doze right in the midst of fire, yet one quiet visitor steals every wink of sleep. Name it!\" Listeners called out thunder, barking dogs, and howling monsoon wind—all wrong! Then the riddle-teller gently tapped an empty clay rice pot. Kandan nodded slowly: nothing keeps a tired mind tossing through the night quite like an empty stomach and the worry of poverty.",
+          "kural_recitation": {
+            "tamil_text": "நெருப்பினுள் துஞ்சலும் ஆகும் நிரப்பினுள்\nயாதொன்றும் கண்பாடு அரிது.",
+            "native_pronunciation_guide": "NE-rup-pi-nul THUN-ja-lum AA-kum NI-rap-pi-nul / YAA-dhon-drum KAN-paa-tu UH-ri-dhu"
+          },
+          "meaning": "Listen to Thiruvalluvar's clever rhyme—'Neruppu' means fire, and 'Nirappu' means poverty! He says that through skill or willpower, someone might even manage to sleep in the midst of flames, yet in the midst of poverty and hunger, closing your eyes for even a wink of peaceful rest is nearly impossible.",
+          "closing_line": "A crackling fire fades by morning, so let us work with care and share our table so no neighbor lies awake in want.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What keeps you awake more than a ring of fire? 🔥❓"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Thunder? Barking dogs? Wind? Every guess was wrong!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He tapped an empty rice pot—nothing steals sleep like poverty!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Fire vs. Poverty—listen to Thiruvalluvar's unforgettable rhyme!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நெருப்பினுள் துஞ்சலும் ஆகும் நிரப்பினுள் / யாதொன்றும் கண்பாடு அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "You might even sleep in fire, yet poverty steals every wink of rest!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Work with care and share your table so everyone sleeps in peace! 🌙✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1050,
+      "chapter_number": 105,
+      "chapter_name_tamil": "நல்குரவு",
+      "chapter_name_english": "Poverty",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Great Salt-and-Porridge Domino Disaster!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Having no means of support yet refusing to let go of cravings and live simply only turns a person into a drain on their neighbors' humblest essentials like salt and rice porridge.",
+      "master_script": {
+        "hook_0_to_3s": "CLANK! Down tumbled the salt jar, splash went the rice-porridge pot, and out tiptoed Senthil with flour on his nose!",
+        "story": "Eleven-year-old Senthil had zero pocket coins because he kept skipping his garden chores, yet he still insisted on hosting a \"royal snack party\" every afternoon. Refusing to simplify his grand plans, he kept borrowing a pinch of salt from one neighbor and a ladle of rice porridge from the next—until he tripped over a broomstick and sent a whole tower of borrowed bowls clattering in a comical cloud! Dusting off his knees, Senthil laughed sheepishly and picked up a watering can: clinging to endless wants when you have nothing only drains the neighbors' humble kitchen.",
+        "kural_narration": {
+          "tamil_line1": "துப்புர வில்லார் துவரத் துறவாமை",
+          "tamil_line2": "உப்பிற்கும் காடிக்கும் கூற்று.",
+          "pronunciation_syllables": "Thup-pu-ra Vil-laar Thu-va-rath Thu-ra-vaa-mai | Up-pir-kum Kaa-tik-kum Koot-ru",
+          "iso_15919": "tuppura villār tuvarat tuṟavāmai / uppiṟkum kāṭikkum kūṟṟu.",
+          "recitation_cadence_note": "Crisp, spirited classical pace (~92 BPM). Enjoy the bouncing 'th' alliteration across line 1 ('Thuppura · villaar · thuvarath · thuravaamai'), pause cleanly, and give witty, punchy clarity to 'uppirkum kaatikkum kootru'."
+        },
+        "kid_friendly_meaning": "In the witty closing verse of Chapter 105, Thiruvalluvar uses everyday kitchen items—salt ('Uppu') and simple rice-porridge ('Kaadi')! When someone has no means at all yet refuses to let go of cravings and live simply and responsibly, they end up exhausting even their neighbors' humblest salt and porridge.",
+        "memorable_closing_line": "Live simply, do your part, and never turn your habits into a drain on your neighbor's humble salt and porridge!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bouncy, expressive 2.5D slapstick storybook animation set in a sunlit Tamil courtyard lane with colorful terracotta jars, brass ladles, and lively comedic timing.",
+          "color_palette": [
+            "#FF7043 (Terracotta Pot Coral)",
+            "#FDD835 (Turmeric Sun Yellow)",
+            "#26A69A (Courtyard Door Teal)",
+            "#8D6E63 (Woven Broom Brown)",
+            "#FAFAFA (Sea Salt White)"
+          ],
+          "character_design": "Senthil (age 11): expressive big eyes, messy hair, wearing a rolled-up cotton shirt and a comical paper crown that tilts sideways when he trips. Friendly neighbors peeking out of tiled doorways with amused, raised eyebrows.",
+          "motion_graphics_and_icons": "Comic sound-effect bursts ('CLANK!', 'SPLASH!'), wobbly tower-of-bowls motion lines, crisp kitchen icons of a salt jar and porridge bowl, and a golden Olai Chuvadi scroll unfurling above the lane."
+        },
+        "audio_direction": {
+          "bgm": "Starts with playful pizzicato strings and quirky woodblock percussion (112 BPM) for the slapstick tumble; bounces cheerfully through the borrowing montage; shifts at 0:24 into crisp Tamil veena and mridangam; wraps up at 0:43 with upbeat acoustic guitar.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comedic terracotta clank + cartoon porridge splash + tiptoe squeak"
+            },
+            {
+              "time": "0:06",
+              "cue": "Quick door-knock pops + clinking spoons + wobbling bowl stack"
+            },
+            {
+              "time": "0:12",
+              "cue": "Broomstick trip slide-whistle + harmless comic flour-puff poof!"
+            },
+            {
+              "time": "0:19",
+              "cue": "Watering-can sprinkle + cheerful garden bird chirp"
+            },
+            {
+              "time": "0:24",
+              "cue": "Crisp brass bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bright marimba flourish + friendly neighbor chuckle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Playful bold rounded font with deep terracotta-brown outline, crisp white fill, and '#FDD835' turmeric-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A ceramic salt jar wobbles and clanks onto a woven mat while a tiny splash of rice porridge lands on a paper crown, and Senthil tiptoes past with a speck of flour on his nose!",
+            "graphics_and_overlays": "Comic action bursts: 'CLANK!' and 'SPLASH!'",
+            "audio_and_sfx": "Ceramic clank + playful splash + cartoon tiptoe pluck.",
+            "on_screen_caption_en": "CLANK! Down went the salt jar and rice-porridge pot! 💥🥣"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Senthil skips past his dry garden bed wearing a paper crown, knocking on three neighbors' doors to stack borrowed salt jars, spice tins, and porridge bowls higher than his head.",
+            "graphics_and_overlays": "Wobbly counter pop-up: 'Chores Done: 0 · Borrowed Bowls: 6!'",
+            "audio_and_sfx": "Bouncy pizzicato strings + rapid door-knock taps.",
+            "on_screen_caption_en": "Skipping chores, Senthil kept borrowing for a 'royal snack party'..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Senthil's sandal catches a courtyard broomstick—WHOOSH! The wobbly stack lands in a harmless puff of white flour and salt as two amused neighbors peek over the wall.",
+            "graphics_and_overlays": "Playful comic cloud puff + crooked paper crown tumbling off.",
+            "audio_and_sfx": "Slide-whistle stumble + soft comical poof + gentle chuckle.",
+            "on_screen_caption_en": "One trip over a broomstick sent the borrowed tower tumbling!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Senthil sets the paper crown aside, sweeps up the spilled salt, and happily waters his garden bed; a golden leaf drifts up to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Clean label: 'Let go of extra wants & do your part!'",
+            "audio_and_sfx": "Gentle watering-can shower + flute transition.",
+            "on_screen_caption_en": "Clinging to wants without working only drains others' kitchens."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls over the sunlit courtyard lane. Each Tamil seer lights up in 4+3 cadence with a bouncing golden grain-of-salt karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden sparkle highlight + phonetic guide below.",
+            "audio_and_sfx": "Crisp Tamil veena and light mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "துப்புர வில்லார் துவரத் துறவாமை / உப்பிற்கும் காடிக்கும் கூற்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Cheerful infographic animation: a tiny clay salt jar ('Uppu') and porridge bowl ('Kaadi') shrink when someone refuses simplicity, then stay full and shared when everyone works and lives simply.",
+            "graphics_and_overlays": "Clean icon flow: 'No Means + Endless Cravings ➔ Drains Even Salt & Porridge!'",
+            "audio_and_sfx": "Upbeat acoustic guitar + bright marimba notes.",
+            "on_screen_caption_en": "Refusing to live simply with nothing only drains a neighbor's salt and porridge!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Senthil proudly hands his neighbors a fresh basket of home-grown curry leaves and tomatoes, winking as a tiny salt shaker wobbles safely back on the shelf to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1050 · Chapter 105: Poverty' + sunlit sparkle.",
+            "audio_and_sfx": "Cheerful acoustic finale + crisp marimba chime.",
+            "on_screen_caption_en": "Live simply, do your part, and share with pride! 🌱🥣"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1050,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's lively everyday image of 'உப்பு' (salt) and 'காடி' (rice-water/kanji) to life through a playful courtyard comedy about letting go of wasteful wants and working responsibly.",
+          "hook_0_to_3s": "டங்! உப்பு ஜாடி உருண்டு விழுந்தது, கஞ்சிப் பானை தளும்பியது—மூக்கில் மாவோடு பதுங்கி ஓடினான் செந்தில்!",
+          "story": "தோட்ட வேலை எதுவும் செய்யாததால் பதினொரு வயது செந்தில் கையில் காசே இல்லை; ஆனால் தினமும் மாலை 'அரச விருந்து' வைக்க வேண்டும் என்று பிடிவாதம் பிடித்தான். ஆடம்பர ஆசையை விடாமல் பக்கத்து வீடுகளில் கொஞ்சம் உப்பு, ஒரு கரண்டி கஞ்சி என்று கடன் வாங்கிக் குவித்தான்—கடைசியில் துடைப்பத்தில் தடுக்கி விழுந்து கிண்ணக் கோபுரம் மொத்தமும் பொத்தென்று சரிந்தது! வெட்கத்தோடு சிரித்தபடி செந்தில் தண்ணீர்க் குவளையை எடுத்தான்; தன்னிடம் இல்லாதபோது ஆசையைத் துறந்து எளிமையாக வாழாவிட்டால் அண்டை வீட்டுச் சமையலறைதான் காலியாகும்.",
+          "kural_recitation": {
+            "tamil_text": "துப்புர வில்லார் துவரத் துறவாமை\nஉப்பிற்கும் காடிக்கும் கூற்று.",
+            "native_pronunciation_guide": "துப்-புர · வில்-லார் · துவ-ரத் · துற-வாமை | உப்-பிற்-கும் · கா-டிக்-கும் · கூற்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நல்குரவு அதிகாரத்தின் நிறைவுக் குறளில் திருவள்ளுவர் கூர்மையான நகைச்சுவையோடு சொல்கிறார்: நுகரும் பொருள் எதுவும் இல்லாதவர், ஆசைகளை முற்றிலும் துறந்து எளிமையாக வாழாமல் இருப்பது, பிறர் வீட்டில் உள்ள எளிய உப்புக்கும் கஞ்சித் தண்ணீருக்கும் கேடாகவே முடியும்!",
+          "closing_line": "எளிமையாக வாழ்ந்து நம் கடமையைச் செய்தால், அண்டை வீட்டு உப்புக்கும் கஞ்சிக்கும் சுமையாக மாட்டோம்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டங்! உப்பு ஜாடியும் கஞ்சிப் பானையும் உருண்டு விழுந்தன! 💥🥣"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வேலை செய்யாமல் பக்கத்து வீடுகளில் கடன் வாங்கினான் செந்தில்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "துடைப்பத்தில் தடுக்கி விழுந்ததும் கிண்ணக் கோபுரம் சரிந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஆசையை விடாமல் வாழ்வது பிறரின் எளிய உணவையும் தீர்க்கும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "துப்புர வில்லார் துவரத் துறவாமை / உப்பிற்கும் காடிக்கும் கூற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வறுமையிலும் எளிமை கொள்ளாமை உப்புக்கும் கஞ்சிக்கும் கேடு!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "எளிமையாக வாழ்ந்து, உழைத்து, மகிழ்வோடு பகிர்வோம்! 🌱🥣"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1050,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's witty kitchen metaphor ('salt and rice-porridge') through a lighthearted slapstick borrowing mishap, emphasizing simplicity, detachment from greed, and doing one's part for ages 5–12.",
+          "hook_0_to_3s": "CLANK! Down tumbled the salt jar, splash went the rice-porridge pot, and out tiptoed Senthil with flour on his nose!",
+          "story": "Eleven-year-old Senthil had zero pocket coins because he kept skipping his garden chores, yet he still insisted on hosting a \"royal snack party\" every afternoon. Refusing to simplify his grand plans, he kept borrowing a pinch of salt from one neighbor and a ladle of rice porridge from the next—until he tripped over a broomstick and sent a whole tower of borrowed bowls clattering in a comical cloud! Dusting off his knees, Senthil laughed sheepishly and picked up a watering can: clinging to endless wants when you have nothing only drains the neighbors' humble kitchen.",
+          "kural_recitation": {
+            "tamil_text": "துப்புர வில்லார் துவரத் துறவாமை\nஉப்பிற்கும் காடிக்கும் கூற்று.",
+            "native_pronunciation_guide": "THUP-pu-ra VIL-laar THU-va-rath THU-ra-vaa-mai / UP-pir-kum KAA-tik-kum KOOT-ru"
+          },
+          "meaning": "In the witty closing verse of Chapter 105, Thiruvalluvar uses everyday kitchen items—salt ('Uppu') and simple rice-porridge ('Kaadi')! When someone has no means at all yet refuses to let go of cravings and live simply and responsibly, they end up exhausting even their neighbors' humblest salt and porridge.",
+          "closing_line": "Live simply, do your part, and never turn your habits into a drain on your neighbor's humble salt and porridge!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CLANK! Down went the salt jar and rice-porridge pot! 💥🥣"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Skipping chores, Senthil kept borrowing for a 'royal snack party'..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One trip over a broomstick sent the borrowed tower tumbling!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Clinging to wants without working only drains others' kitchens."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "துப்புர வில்லார் துவரத் துறவாமை / உப்பிற்கும் காடிக்கும் கூற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Refusing to live simply with nothing only drains a neighbor's salt and porridge!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Live simply, do your part, and share with pride! 🌱🥣"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "kural_number": 1008,
+  "chapter_number": 101,
+  "chapter_name_tamil": "நன்றியில்செல்வம்",
+  "chapter_name_english": "Wealth without Benefaction",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "Why Every Bird Dodged the Brightest Tree in Town!",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "Wealth held by someone nobody can love or trust—because they never help anyone—is as useless as a poison-fruit tree growing right in the middle of a village.",
+  "master_script": {
+    "hook_0_to_3s": "Swoosh! Every parakeet in the village square swerved hard left, dodging the brightest tree in sight.",
+    "story": "Right in the center of town stood a towering etty poison-nut tree loaded with glowing orange-gold fruit. A bragging bandicoot perched on its root, boasting about how rich the tree looked—yet not a single squirrel, bulbul, or weaverbird dared land on its branches, because one bitter nibble made anyone sick. Across the lane, a modest tamarind tree with half as many pods hosted chattering mynas, playful squirrels, and resting butterflies all afternoon. Even right in the middle of town, a tree heavy with fruit brings zero joy if nobody can safely come near it.",
+    "kural_narration": {
+      "tamil_line1": "நச்சப் படாதவன் செல்வம் நடுவூருள்",
+      "tamil_line2": "நச்சு மரம்பழுத் தற்று.",
+      "pronunciation_syllables": "Nach-chap Pa-taa-dha-van Sel-vam Na-du-voo-rul | Nach-chu Ma-ram-pa-zhuth That-ru",
+      "iso_15919": "naccap paṭātavaṉ celvam naṭuvūruḷ / naccu marampaḻut taṟṟu.",
+      "recitation_cadence_note": "Crisp, rhythmic storytelling cadence (~90 BPM). Highlight the brilliant wordplay between 'நச்சப் படாதவன்' ('nachchap pataadhavan'—not loved/desired) and 'நச்சு மரம்' ('nachchu maram'—poison tree) with a clean pause at 'நடுவூருள்' ('naduvoorul')."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar uses a clever Tamil pun: when someone never helps others and isn't loved by anyone around them, their big pile of wealth is just like a poison tree full of ripe fruit right in the middle of the village. People walk right past it because it brings no good to anyone.",
+    "memorable_closing_line": "Better a small fruit tree everyone can trust than a glittering poison tree in the middle of town."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Vibrant 2.5D storybook wildlife fable with sunlit South Indian village-square architecture, expressive feathered and furry animal characters, and dramatic color contrast between eerie glowing orange poison-fruit and warm earthy tamarind greens.",
+      "color_palette": [
+        "#22C55E (Parakeet Wing Green)",
+        "#F97316 (Etty Poison-Fruit Orange)",
+        "#581C87 (Bitter Warning Violet)",
+        "#92400E (Tamarind Pod Umber)",
+        "#FEF9C3 (Village Square Sunlight)"
+      ],
+      "character_design": "Flock of emerald rose-ringed parakeets with bright red beaks; a round, smug grey-brown bandicoot with twitching whiskers at the root of the tall etty tree; lively mynas and striped palm squirrels chattering happily in a friendly tamarind tree across the dusty square.",
+      "motion_graphics_and_icons": "Swoosh wind-arcs as birds bank sharply left, subtle purple-green 'yuck!' aroma wisps around the glossy orange poison fruit, cheerful musical chirps around the tamarind tree, and a golden Olai Chuvadi scroll framed by friendly green leaves."
+    },
+    "audio_direction": {
+      "bgm": "Lively wooden flute and hand-percussion fable groove (112 BPM) as the parakeets zip across the square; adds a sneaky low bassoon motif around the poison tree at 0:06; brightens at 0:13 with joyful tabla and acoustic guitar at the tamarind tree; shifts at 0:24 to classical Tamil veena and bamboo flute.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Sharp flock-of-wings 'SWOOSH!' + startled parakeet squawks banking left"
+        },
+        {
+          "time": "0:06",
+          "cue": "Smug bandicoot squeak + eerie shimmering hum from glowing orange fruit"
+        },
+        {
+          "time": "0:13",
+          "cue": "Happy squirrel chirps, myna chatter, and rustling tamarind leaves"
+        },
+        {
+          "time": "0:24",
+          "cue": "Resonant temple chime + golden palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:35",
+          "cue": "Gentle bell highlight emphasizing the 'Nachchap' / 'Nachchu' Tamil wordplay"
+        },
+        {
+          "time": "0:43",
+          "cue": "Cheerful chorus of village birds + bright flute flourish"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep forest-green outline, crisp white fill, and '#F97316' to '#22C55E' syllable karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Dynamic aerial shot following a flock of bright green parakeets zooming into a sunlit village square—then suddenly banking hard left in unison to avoid a tall tree loaded with glossy orange fruit.",
+        "graphics_and_overlays": "Curved white flight-path arrows swerving away with a bold 'SWOOSH!'",
+        "audio_and_sfx": "Whooshing wingbeats + lively parakeet calls.",
+        "on_screen_caption_en": "Swoosh! Every parakeet swerved away from the brightest tree! 🦜"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "At the base of the towering etty poison-nut tree, a plump bandicoot points proudly at its shiny orange fruit, while a passing palm squirrel wrinkles its nose and scurries straight past.",
+        "graphics_and_overlays": "Subtle purple warning shimmer around the fruit: 'Shiny outside · Bitter poison inside!'",
+        "audio_and_sfx": "Sneaky bassoon pluck + tiny disgusted squirrel squeak.",
+        "on_screen_caption_en": "The etty tree was packed with fruit—yet no creature dared nibble it."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Camera pans across the lane to a modest tamarind tree with half as many pods, bursting with laughing mynas, nibbling squirrels, and fluttering butterflies enjoying its cool shade.",
+        "graphics_and_overlays": "Warm sunlit music notes and happy leaf sparkles drifting around the tamarind branches.",
+        "audio_and_sfx": "Cheerful bird chorus + playful tabla rhythm.",
+        "on_screen_caption_en": "Across the lane, a modest tamarind tree welcomed every bird and squirrel!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Wide shot of the village square contrasting the lonely, untouched poison tree in the dead center with the lively tamarind tree beside it as a golden leaf lifts into the scroll.",
+        "graphics_and_overlays": "Split contrast label dissolving into the golden Olai Chuvadi scroll.",
+        "audio_and_sfx": "Smooth bamboo flute transition over soft breeze.",
+        "on_screen_caption_en": "Fruit right in the heart of town means nothing if nobody can trust it."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A luminous Olai Chuvadi unfurls above the village square. Each Tamil seer glows in 4+3 rhythm, with special golden sparkles linking 'நச்சப்' and 'நச்சு'.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + glowing wordplay link + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and gentle flute accompanying clear Kural recitation.",
+        "on_screen_caption_en": "நச்சப் படாதவன் செல்வம் நடுவூருள் / நச்சு மரம்பழுத் தற்று."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Animated comparison: a grumpy, ungenerous miser's shiny coin-tower turns into the untouched poison tree in the middle of town, while kindness turns a small tree into a welcoming shade for all.",
+        "graphics_and_overlays": "Clean icon flow: 'Unloved Wealth = Poison Tree in the Village Square'",
+        "audio_and_sfx": "Warm acoustic guitar + gentle chime accent.",
+        "on_screen_caption_en": "Wealth without kindness is like a poison tree right in town."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "The flock of green parakeets swoops happily back into the welcoming tamarind tree, settling beside the squirrels as sunlight warms the whole village square.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1008 · Chapter 101: Wealth without Benefaction'",
+        "audio_and_sfx": "Joyful flute flourish + crisp village bird chirp.",
+        "on_screen_caption_en": "Better a small trusted tree than a glittering poison tree in town. 🌳"
+      }
+    ]
+  }
+}
