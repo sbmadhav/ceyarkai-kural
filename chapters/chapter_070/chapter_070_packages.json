@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 70,
+  "kural_range": [
+    691,
+    700
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 691,
+      "chapter_number": 70,
+      "chapter_name_tamil": "மன்னரைச்சேர்ந்தொழுதல்",
+      "chapter_name_english": "Conduct in the Presence of the King",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Fox's Campfire Rule: Not Too Close, Not Too Far!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When working closely with powerful or quick-tempered leaders, keep a respectful, balanced distance—just like warming yourself by a campfire without getting burned or freezing.",
+      "master_script": {
+        "hook_0_to_3s": "Sizzle! One step closer to that campfire and your whiskers are toast!",
+        "story": "On a frosty hill-forest night, a clever red fox watched woodland neighbors gather around a crackling campfire. An eager squirrel bounded right up to the bright orange logs and singed the tip of its fluffy tail, darting back in a puff of ash. Meanwhile, a timid hedgehog waddled way out to the icy boulders and shivered all night, far beyond the fire's reach. The fox simply curled up in the golden middle ring—paws toasty, whiskers safe, and cozy until sunrise.",
+        "kural_narration": {
+          "tamil_line1": "அகலாது அணுகாது தீக்காய்வார் போல்க",
+          "tamil_line2": "இகல்வேந்தர்ச் சேர்ந்தொழுகு வார்.",
+          "pronunciation_syllables": "A-ka-laa-dhu A-nu-kaa-dhu Theek-kaai-vaar Pol-ka | I-kal-ven-dharch Cherndh-ozhu-ku Vaar",
+          "iso_15919": "akalātu aṇukātu tīkkāyvār pōlka / ikalvēntarc cērntoḻuku vār.",
+          "recitation_cadence_note": "Steady, rhythmic, fireside storytelling cadence (~88 BPM). Balance the twin contrasts 'Akalaadhu' (not too far) and 'Anukaadhu' (not too near) with crisp clarity, pause cleanly after 'Polka', and let 'Ikalvendharch Cherndhozhuku Vaar' land with calm dignity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar compares serving a mighty, strong-willed king to warming yourself beside a glowing fire. Step too far away and you miss all the warmth and help; crowd too close and a sudden spark can burn you. Wise people stay right in the balanced middle—respectful, steady, and safe.",
+        "memorable_closing_line": "Keep the warm middle distance, and you stay both safe and welcome."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D woodland fable animation with glowing amber firelight radiating across cool indigo winter pines and mossy boulders.",
+          "color_palette": [
+            "#FF6B35 (Campfire Ember Orange)",
+            "#FFD166 (Golden Middle Glow)",
+            "#1D3557 (Frosty Night Indigo)",
+            "#457B9D (Moonlit Boulder Blue)",
+            "#F1FAEE (Winter Mist Cream)"
+          ],
+          "character_design": "A nimble rust-red hill fox with bright amber eyes and a white-tipped tail; a hyperactive striped squirrel with a tiny soot-smudged tail tip; a round spiky hedgehog wearing a knitted leaf-scarf on the cold outer rocks.",
+          "motion_graphics_and_icons": "Concentric glowing heat-zone rings around the campfire labeled 'Too Hot', 'Just Right', and 'Too Cold', plus a golden Olai Chuvadi scroll illuminated by floating fireflies and embers."
+        },
+        "audio_direction": {
+          "bgm": "Opens with crisp crackling campfire ambience and playful plucked strings (100 BPM); softens at 0:18 into warm acoustic guitar and bamboo flute; transitions at 0:24 into classical Tamil veena with gentle percussion; concludes at 0:43 with a cozy fireside chord.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp ember crackle + playful 'sizzle!' puff"
+            },
+            {
+              "time": "0:05",
+              "cue": "Quick squirrel scamper + comical singe-pop + ash sneeze"
+            },
+            {
+              "time": "0:12",
+              "cue": "Chilly winter wind gust + tiny chattering teeth"
+            },
+            {
+              "time": "0:18",
+              "cue": "Cozy fox sigh + warm crackling logs settling"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple bell chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle firefly shimmer + warm wooden flute resolve"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Rounded storybook sans-serif with deep midnight-blue outline, crisp cream fill, and '#FFD166' ember-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a crackling forest campfire as a curious squirrel leans in way too close and a tiny bright spark pops right in front of its twitching whiskers.",
+            "graphics_and_overlays": "Glowing warning arc around the flame: 'TOO CLOSE = SIZZLE!'",
+            "audio_and_sfx": "Loud campfire pop + comic sizzle flourish.",
+            "on_screen_caption_en": "One step closer to that campfire and your whiskers are toast! 🔥"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "The eager squirrel hops right onto the hearth stones, singes the tip of its fluffy tail, and scurries backward shaking soot into the air.",
+            "graphics_and_overlays": "Red inner ring lights up around the fire: 'Too Close!'",
+            "audio_and_sfx": "Playful pizzicato scamper + comical 'poof!' puff.",
+            "on_screen_caption_en": "The squirrel jumped too close and singed its fluffy tail!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Camera pans out to the icy outer boulders where a round hedgehog shivers in the blue frost, way too far from the fire's amber glow.",
+            "graphics_and_overlays": "Blue outer ring lights up in the cold shadows: 'Too Far!'",
+            "audio_and_sfx": "Crisp winter breeze + soft shivering rattle.",
+            "on_screen_caption_en": "The hedgehog stayed way too far and shivered in the cold."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The clever red fox curls comfortably inside the glowing golden middle ring—toasty paws, safe whiskers—looking peacefully at the fire as embers rise into a scroll.",
+            "graphics_and_overlays": "Golden middle ring illuminates: 'Just Right — Balanced & Safe!'",
+            "audio_and_sfx": "Warm bamboo flute melody over gentle fire crackle.",
+            "on_screen_caption_en": "The clever fox chose the warm, safe middle ring. 🦊"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls above the glowing campfire under a starry sky. Each Tamil seer highlights in 4+3 rhythm with a warm floating ember marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden ember highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அகலாது அணுகாது தீக்காய்வார் போல்க / இகல்வேந்தர்ச் சேர்ந்தொழுகு வார்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook view: above, a wise minister stands respectfully at a balanced distance in a royal hall; below, the fox, squirrel, and hedgehog now all sit comfortably together in the golden campfire ring.",
+            "graphics_and_overlays": "Clean balance meter: 'Not Too Far ⇄ Not Too Close = Wise Respect!'",
+            "audio_and_sfx": "Uplifting acoustic strings + warm chime.",
+            "on_screen_caption_en": "Around powerful leaders, stay balanced like warming by a fire!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "All three woodland animals toast berries happily in the golden middle ring as the camera glides smoothly back toward the crackling campfire flame to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #691 · Chapter 70: Conduct with the King'",
+            "audio_and_sfx": "Cozy acoustic-flute finale + gentle ember pop.",
+            "on_screen_caption_en": "Keep the warm middle distance to stay safe and welcome! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 691,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "குளிர்காலக் காட்டில் நெருப்பு காயும் நரி, அணில், முள்ளம்பன்றி கதையின் வழியாகத் திருவள்ளுவரின் 'அகலாது அணுகாது தீக்காய்வார் போல்க' என்ற உவமையைக் குழந்தைகளுக்கு எளிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "சுர்ர்! இன்னும் ஒரு அடி நெருப்புக்குக் கிட்டப் போனால் மீசை பொசுங்கிவிடும்!",
+          "story": "குளிரான இரவில் காட்டுத் தீயைச் சுற்றி விலங்குகள் கூடின. ஆர்வக்கோளாறில் ஒரு அணில் நெருப்புக்கு மிக அருகில் தாவியது—வால் நுனி கருகிப் புகை கிளம்ப, அலறிக்கொண்டு பின்னால் ஓடியது! இன்னொரு பக்கம், பயந்த முள்ளம்பன்றி வெகு தொலைவில் உள்ள பாறைக்குப் போய் இரவு முழுவதும் குளிரில் நடுங்கியது. ஆனால் புத்திசாலி நரி மட்டும் நடுவில் உள்ள இதமான இடத்தில் அமர்ந்து, சூடும் படாமல் குளிரும் தாக்காமல் நிம்மதியாகக் குளிர் காய்ந்தது.",
+          "kural_recitation": {
+            "tamil_text": "அகலாது அணுகாது தீக்காய்வார் போல்க\nஇகல்வேந்தர்ச் சேர்ந்தொழுகு வார்.",
+            "native_pronunciation_guide": "அக-லா-து · அணு-கா-து · தீக்-காய்-வார் · போல்-க | இகல்-வேந்-தர்ச் · சேர்ந்-தொழு-கு · வார் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வலிமையும் மாறுபடும் மனமும் கொண்ட அரசரோடு பழகுபவர், நெருப்பில் குளிர் காய்வதைப் போல இருக்க வேண்டும் என்கிறார் திருவள்ளுவர். மிக விலகினால் நன்மை கிடைக்காது; மிக நெருங்கினால் ஆபத்து வரும். அளவான இடைவெளியோடு மரியாதையாகப் பழகுவதே பாதுகாப்பானது.",
+          "closing_line": "நெருப்பருகே அளவான இடைவெளி காத்தால், கதகதப்பும் பாதுகாப்பும் ஒன்றாகக் கிடைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "இன்னும் ஒரு அடி நெருப்புக்குக் கிட்டப் போனால் மீசை பொசுங்கும்! 🔥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அணில் மிக அருகில் போய் வால் நுனியைக் கருக்கிக் கொண்டது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "முள்ளம்பன்றி வெகு தூரத்தில் நின்று குளிரில் நடுங்கியது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "புத்திசாலி நரி நடுவில் உள்ள இதமான இடத்தைத் தேர்ந்தெடுத்தது. 🦊"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அகலாது அணுகாது தீக்காய்வார் போல்க / இகல்வேந்தர்ச் சேர்ந்தொழுகு வார்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அரசரோடு பழகும்போது நெருப்பு காய்வதுபோல் அளவோடு பழகுங்கள்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "அளவான இடைவெளியே கதகதப்பும் பாதுகாப்பும் தரும்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 691,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's famous campfire simile (தீக்காய்வார் போல்க) to life through a winter woodland fable with a fox, squirrel, and hedgehog—making royal court etiquette intuitive for ages 5–12.",
+          "hook_0_to_3s": "Sizzle! One step closer to that campfire and your whiskers are toast!",
+          "story": "On a frosty forest night, a clever red fox watched its neighbors gather around a crackling campfire. An eager squirrel bounded right up to the bright orange logs and singed the tip of its fluffy tail, darting back in a puff of ash. Meanwhile, a timid hedgehog waddled way out to the icy boulders and shivered all night, far beyond the fire's reach. The fox simply curled up in the golden middle ring—paws toasty, whiskers safe, and cozy until sunrise.",
+          "kural_recitation": {
+            "tamil_text": "அகலாது அணுகாது தீக்காய்வார் போல்க\nஇகல்வேந்தர்ச் சேர்ந்தொழுகு வார்.",
+            "native_pronunciation_guide": "AH-ka-laa-dhu AH-nu-kaa-dhu THEEK-kaai-vaar POL-ka / EE-kal-ven-dharch CHERNDH-ozhu-ku VAAR"
+          },
+          "meaning": "Thiruvalluvar compares working with a mighty, strong-willed king to warming yourself beside a glowing fire. Step too far away and you miss all the warmth and help; crowd too close and a sudden spark can burn you. Wise people stay right in the balanced middle—respectful, steady, and safe.",
+          "closing_line": "Keep the warm middle distance, and you stay both safe and welcome.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "One step closer to that campfire and your whiskers are toast! 🔥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The squirrel jumped too close and singed its fluffy tail!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The hedgehog stayed way too far and shivered in the cold."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The clever fox chose the warm, safe middle ring. 🦊"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அகலாது அணுகாது தீக்காய்வார் போல்க / இகல்வேந்தர்ச் சேர்ந்தொழுகு வார்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Around powerful leaders, stay balanced like warming by a fire!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Keep the warm middle distance to stay safe and welcome! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 692,
+      "chapter_number": 70,
+      "chapter_name_tamil": "மன்னரைச்சேர்ந்தொழுதல்",
+      "chapter_name_english": "Conduct in the Presence of the King",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Hands Off the Captain's Silver Kite Reel!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "When you respect what a leader personally treasures and never try to grab it for yourself, you earn their lasting trust and generous support.",
+      "master_script": {
+        "hook_0_to_3s": "Hands off the captain's silver kite reel, Ravi!",
+        "story": "Ten-year-old Ravi reached straight for kite-club captain Arjun's prized silver-painted spool before the rooftop contest. His teammate Meena caught his sleeve. 'Come on, Ravi—Arjun treasures that reel. If we fight him for his favorite thing, we'll lose his trust. Let's craft our own wind-flags and spare spools instead!' Ravi paused, grinned, and picked up the bamboo sticks. When Arjun noticed they never tried to claim his special reel, he happily shared his best kite-building tricks and handed them both lead spots for the festival.",
+        "kural_narration": {
+          "tamil_line1": "மன்னர் விழைப விழையாமை மன்னரால்",
+          "tamil_line2": "மன்னிய ஆக்கந் தரும்.",
+          "pronunciation_syllables": "Man-nar Vi-zhai-pa Vi-zhai-yaa-mai Man-na-raal | Man-ni-ya Aak-kan Tha-rum",
+          "iso_15919": "maṉṉar viḻaipa viḻaiyāmai maṉṉarāl / maṉṉiya ākkan tarum.",
+          "recitation_cadence_note": "Crisp, musical cadence (~92 BPM) celebrating the alliterative 'Mannar... Mannaraal / Manniya' echo. Articulate the contrast 'Vizhaipa' (what kings desire) and 'Vizhaiyaamai' (not desiring it) clearly, pause after 'Mannaraal', and land warmly on 'Manniya Aakkan Tharum'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that people who work beside a king should never covet or compete for the special things the king cherishes. Showing that quiet self-control wins the leader's deep trust, and that trust brings lasting rewards and opportunities.",
+        "memorable_closing_line": "Leave the leader's favorite crown alone, and real rewards will find your doorstep."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Breezy sunlit 2.5D rooftop storybook animation with fluttering paper kites, warm terracotta parapet walls, and gleaming metallic silver accents against a bright sky.",
+          "color_palette": [
+            "#2A9D8F (Festival Kite Teal)",
+            "#E76F51 (Terracotta Rooftop)",
+            "#F4A261 (Afternoon Sun Gold)",
+            "#C0C5CE (Captain's Silver Spool)",
+            "#264653 (Deep Horizon Slate)"
+          ],
+          "character_design": "Ravi (age 10): messy dark hair, coral T-shirt, energetic posture reaching toward a spool; Meena (age 10): braided hair with ribbon, teal vest, quick-witted expression holding bamboo kite ribs; Arjun (age 12): club captain with a canvas tool-belt and a gleaming silver kite reel.",
+          "motion_graphics_and_icons": "Playful dotted boundary circle around the gleaming silver reel, floating paper-kite blueprint icons, and a golden Olai Chuvadi scroll lifted by twin colorful kites."
+        },
+        "audio_direction": {
+          "bgm": "Starts with lively hand-claps and upbeat acoustic strumming (108 BPM) during the rooftop banter; shifts at 0:18 to buoyant bamboo flute and tabla; transitions at 0:24 into classical Tamil veena with breezy wind-chimes; finishes at 0:43 with a cheerful festival crescendo.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Quick sleeve-tug whoosh + metallic reel glint chime"
+            },
+            {
+              "time": "0:06",
+              "cue": "Fluttering kite paper + upbeat wooden clack"
+            },
+            {
+              "time": "0:14",
+              "cue": "Snip of craft scissors + bamboo frame tying"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm approving nod chime + kite swooping upward"
+            },
+            {
+              "time": "0:24",
+              "cue": "Wind-chime shimmer + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Kites soaring in breeze + joyful bell flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Bold friendly rounded font with deep slate outline, crisp white fill, and '#F4A261' sun-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "On a breezy sunlit rooftop, Ravi's hand hovers inches from a gleaming silver kite reel on a wooden crate just as Meena tugs his sleeve back.",
+            "graphics_and_overlays": "Sparkling label on the reel: 'CAPTAIN'S FAVORITE!'",
+            "audio_and_sfx": "Comic record-scratch + crisp metallic glint.",
+            "on_screen_caption_en": "Hands off the captain's silver kite reel, Ravi! 🪁"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ravi points eagerly at the silver reel while Meena shakes her head and gestures toward a pile of colorful paper, twine, and bamboo sticks waiting on the mat.",
+            "graphics_and_overlays": "Speech-bubble icons: 'Grab his reel ❌' vs 'Earn his trust ✅'",
+            "audio_and_sfx": "Lively acoustic guitar groove + fluttering kite paper.",
+            "on_screen_caption_en": "Meena warned: fighting for his prized reel would break his trust."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ravi shrugs, grins, and teams up with Meena to tie bright teal wind-flags and wind neat wooden spare spools, leaving the silver reel untouched on the crate.",
+            "graphics_and_overlays": "Craft-progress sparkles popping around the finished wind-flags.",
+            "audio_and_sfx": "Crisp bamboo clicks + cheerful flute riff.",
+            "on_screen_caption_en": "Instead, they built wind-flags and spare spools on their own!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Captain Arjun returns, notices his silver reel untouched beside their neat work, and gladly hands Ravi and Meena his secret kite-balance sketches.",
+            "graphics_and_overlays": "Golden trust-ribbon connecting the teammates as it transforms into a scroll.",
+            "audio_and_sfx": "Warm rising veena arpeggio + breeze swoop.",
+            "on_screen_caption_en": "Respecting his prized reel won his trust and best secrets!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls across the bright festival sky framed by soaring kites. Each Tamil seer glows in 4+3 rhythm with a tiny drifting kite marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing kite karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and gentle tabla accompanying clear Kural recitation.",
+            "on_screen_caption_en": "மன்னர் விழைப விழையாமை மன்னரால் / மன்னிய ஆக்கந் தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Illustrated royal courtyard transitions into the festival rooftop: a respectful advisor bows without eyeing the king's jewel box, and the king grants him a golden seal of honor.",
+            "graphics_and_overlays": "Clean icon flow: 'No Greed ➔ Deep Trust ➔ Lasting Rewards!'",
+            "audio_and_sfx": "Uplifting orchestral strings + sparkling wind-chime.",
+            "on_screen_caption_en": "Not coveting a leader's prized things earns lasting rewards!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Ravi, Meena, and Arjun launch three giant colorful kites together from the rooftop; camera glides back past the gleaming silver spool to loop cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #692 · Chapter 70: Conduct with the King'",
+            "audio_and_sfx": "Bright acoustic festival finish + soaring wind swoop.",
+            "on_screen_caption_en": "Leave the leader's crown alone, and real rewards find you! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 692,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மொட்டைமாடிப் பட்டம் விடும் போட்டியில் தலைவரின் வெள்ளி நூல்கண்டை ஆசைப்படாமல் விட்டுக்கொடுக்கும் நண்பர்களின் உரையாடல் மூலம் 'மன்னர் விழைப விழையாமை' என்ற கருத்தை இயல்பாகக் கொண்டுசேர்க்கிறது.",
+          "hook_0_to_3s": "ரவி! தலைவரோட வெள்ளி நூல்கண்டை தொடாதே!",
+          "story": "பத்து வயது ரவி, பட்டம் விடும் குழுத் தலைவர் அர்ஜுனின் விருப்பமான வெள்ளி நூல்கண்டை எடுக்கக் கை நீட்டினான். உடனே தோழி மீனா அவன் கையைத் தடுத்தாள். 'அர்ஜுனுக்கு அது ரொம்பப் பிடிச்ச பொருள் ரவி; அதுக்குப் போட்டி போட்டா அவர் நம்பிக்கை போயிடும். நாமே காற்றுக் கொடிகளும் உதிரி நூல்கண்டும் செய்வோம்!' என்றாள். ரவியும் சிரித்தபடி மூங்கில் குச்சிகளை எடுத்தான். தன் விருப்பப் பொருளுக்கு அவர்கள் ஆசைப்படாததைக் கண்ட அர்ஜுன், தன் சிறந்த பட்டம் கட்டும் நுணுக்கங்களைச் சொல்லித் தந்து, போட்டியில் இருவருக்கும் முக்கியப் பொறுப்பு கொடுத்தார்.",
+          "kural_recitation": {
+            "tamil_text": "மன்னர் விழைப விழையாமை மன்னரால்\nமன்னிய ஆக்கந் தரும்.",
+            "native_pronunciation_guide": "மன்-னர் · விழை-ப · விழை-யா-மை · மன்-ன-ரால் | மன்-னி-ய · ஆக்-கந் · த-ரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அரசரோடு பழகுபவர்கள், அரசர் தனிப்பட்ட முறையில் விரும்பும் பொருட்களைத் தாமும் விரும்பாமல் விட்டுவிடுவது சிறந்தது என்கிறார் திருவள்ளுவர். அந்த அடக்கமே அரசரின் முழு நம்பிக்கையைப் பெற்று, நிலையான நன்மையையும் உயர்வையும் தரும்.",
+          "closing_line": "தலைவர் விரும்பும் பொருளுக்கு ஆசைப்படாமல் இருந்தால், நிலையான உயர்வு தானாகத் தேடி வரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ரவி! தலைவரோட வெள்ளி நூல்கண்டை தொடாதே! 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அவர் விரும்பும் பொருளுக்குப் போட்டி போட்டால் நம்பிக்கை போய்விடும்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அதற்குப் பதிலாக இருவரும் காற்றுக் கொடிகள் செய்தார்கள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அவர்களின் அடக்கத்தைப் பார்த்து அர்ஜுன் முக்கியப் பொறுப்பு கொடுத்தார்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மன்னர் விழைப விழையாமை மன்னரால் / மன்னிய ஆக்கந் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அரசர் விரும்புவதை விரும்பாதிருப்பது நிலையான உயர்வைத் தரும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "அடக்கமும் மரியாதையும் நிலையான நன்மையைத் தேடித் தரும்! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 692,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates the classical courtly rule of not coveting what a king values (மன்னர் விழைப விழையாமை) into a relatable rooftop kite-club peer banter between Ravi and Meena for ages 5–12.",
+          "hook_0_to_3s": "Hands off the captain's silver kite reel, Ravi!",
+          "story": "Ten-year-old Ravi reached straight for kite-club captain Arjun's prized silver-painted spool before the rooftop contest. His teammate Meena caught his sleeve. 'Come on, Ravi—Arjun treasures that reel. If we fight him for his favorite thing, we'll lose his trust. Let's craft our own wind-flags and spare spools instead!' Ravi paused, grinned, and picked up the bamboo sticks. When Arjun noticed they never tried to claim his special reel, he happily shared his best kite-building tricks and handed them both lead spots for the festival.",
+          "kural_recitation": {
+            "tamil_text": "மன்னர் விழைப விழையாமை மன்னரால்\nமன்னிய ஆக்கந் தரும்.",
+            "native_pronunciation_guide": "MUN-nar VI-zhai-pa VI-zhai-yaa-mai MUN-na-raal / MUN-ni-ya AAK-kan THA-rum"
+          },
+          "meaning": "Thiruvalluvar teaches that people who work beside a king should never covet or compete for the special things the king cherishes. Showing that quiet self-control wins the leader's deep trust, and that trust brings lasting rewards and opportunities.",
+          "closing_line": "Leave the leader's favorite crown alone, and real rewards will find your doorstep.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Hands off the captain's silver kite reel, Ravi! 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Meena warned: fighting for his prized reel would break his trust."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Instead, they built wind-flags and spare spools on their own!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Respecting his prized reel won his trust and best secrets!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "மன்னர் விழைப விழையாமை மன்னரால் / மன்னிய ஆக்கந் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Not coveting a leader's prized things earns lasting rewards!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Leave the leader's crown alone, and real rewards find you! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 693,
+      "chapter_number": 70,
+      "chapter_name_tamil": "மன்னரைச்சேர்ந்தொழுதல்",
+      "chapter_name_english": "Conduct in the Presence of the King",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Flying Royal Inkpot: Why Doubt Won't Wash Off!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Guard carefully against making serious mistakes in the first place, because once a leader begins to doubt your trustworthiness, even the best apologies cannot fully erase that suspicion.",
+      "master_script": {
+        "hook_0_to_3s": "CRACK! One slippery mango peel, three wobbling trays, and a royal inkpot flying through the air!",
+        "story": "Young palace runner Kavin decided to take a forbidden shortcut right past the king's sealed map table instead of walking the hallway. His sandal skidded on a stray mango peel, whacking a brass tray that launched a bottle of royal indigo ink straight onto the king's prized border map! Kavin blotted it with his sleeve, fanned it with palm leaves, and scrubbed with chalk, yet a huge blue ring still stared right back. The king frowned in deep doubt. Even after ten honest apologies, every time Kavin carried a scroll, the king squinted at his hands first.",
+        "kural_narration": {
+          "tamil_line1": "போற்றின் அரியவை போற்றல் கடுத்தபின்",
+          "tamil_line2": "தேற்றுதல் யார்க்கும் அரிது.",
+          "pronunciation_syllables": "Pot-rin A-ri-ya-vai Pot-ral Ka-duth-tha-pin | Thet-ru-dhal Yaark-kum A-ri-dhu",
+          "iso_15919": "pōṟṟiṉ ariyavai pōṟṟal kaṭuttapiṉ / tēṟṟutal yārkkum aritu.",
+          "recitation_cadence_note": "Firm, cautionary, crystal-clear cadence (~86 BPM). Emphasize the double 'Potrin... Potral' (if you wish to guard yourself, guard against grave faults), pause meaningfully after 'Kaduththapin' (once suspicion arises), and deliver 'Thetrudhal Yaarkkum Aridhu' with solemn finality."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns that if you want to stay safe and trusted around a ruler, steer clear of serious blunders before they happen. Once a leader's suspicion is stirred up, trying to convince them all over again is nearly impossible for anyone.",
+        "memorable_closing_line": "Prevent the big blunder today, because doubt is the hardest stain to wash off."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive slapstick 2.5D storybook animation in a grand sandstone palace map-room with exaggerated motion arcs, glossy indigo ink splashes, and crisp parchment textures.",
+          "color_palette": [
+            "#1E3A8A (Royal Indigo Ink)",
+            "#F59E0B (Mango Peel Gold)",
+            "#D97706 (Palace Sandstone Ochre)",
+            "#FEF3C7 (Border Map Parchment)",
+            "#374151 (Suspicion Shadow Slate)"
+          ],
+          "character_design": "Kavin (age 11): nimble palace messenger with a tucked saffron tunic, wide comic eyes, and ink-speckled fingertips; the King: tall dignified ruler with a neatly trimmed beard, brass crown, and one raised, skeptical eyebrow.",
+          "motion_graphics_and_icons": "Domino-effect arrow trail (peel → tray → inkpot → map), a stubborn glowing blue ink-stain ring that refuses to fade, and a golden Olai Chuvadi scroll rolling cleanly over the map table."
+        },
+        "audio_direction": {
+          "bgm": "Kicks off with bouncy cartoon xylophone and playful pizzicato (116 BPM) for the domino slapstick; drops to a low comedic bassoon and ticking clock at 0:18; transitions at 0:24 into classical Tamil veena with measured mridangam; wraps at 0:43 with a thoughtful, upbeat flute resolve.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Slide-whistle slip + clattering brass trays + wet ink 'SPLAT!'"
+            },
+            {
+              "time": "0:08",
+              "cue": "Frantic cloth scrubbing + fluttering palm-leaf fan whoosh"
+            },
+            {
+              "time": "0:15",
+              "cue": "Heavy royal footsteps + low comical bassoon 'uh-oh' note"
+            },
+            {
+              "time": "0:20",
+              "cue": "Suspicious eyebrow-raise 'boing' + soft sigh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear bronze chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Clean sparkle wipe + steady confident footsteps"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Bold expressive sans-serif with deep indigo outline, crisp cream fill, and '#F59E0B' mango-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze-frame mid-air chaos: Kavin's sandal flies off a yellow mango peel, three brass trays tilt like dominoes, and a round indigo inkpot arcs straight toward a royal map!",
+            "graphics_and_overlays": "Comic impact starbursts: 'SLIP! → TIP! → SPLAT!'",
+            "audio_and_sfx": "Slide-whistle + brass clatter + dramatic ink splash.",
+            "on_screen_caption_en": "One mango peel, three trays, and a flying royal inkpot! 💥"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick rewind shows Kavin grinning as he cuts across the restricted map room instead of using the open hallway—straight into the domino mishap that splashes blue ink across the parchment.",
+            "graphics_and_overlays": "Dotted red 'Forbidden Shortcut' path lighting up behind him.",
+            "audio_and_sfx": "Bouncy xylophone chase + loud 'SPLAT!' on the parchment.",
+            "on_screen_caption_en": "Kavin took a forbidden shortcut—and drenched the king's map!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin frantically blots with his sleeve, fans with a palm leaf, and dusts white chalk over the spill—only to reveal a giant, unmistakable blue ink ring staring right back.",
+            "graphics_and_overlays": "Scrub meter stuck at '1% Clean — Stain Still There!'",
+            "audio_and_sfx": "Squeaky scrubbing sound + comical deflation puff.",
+            "on_screen_caption_en": "No matter how hard he scrubbed, the blue ring wouldn't fade!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The king enters, frowns at the stained map, and even later when Kavin brings a fresh scroll, the king squints cautiously at Kavin's hands as the scroll unfurls into gold.",
+            "graphics_and_overlays": "Floating cloud icon: 'Once Doubt Starts... Hard to Clear!'",
+            "audio_and_sfx": "Thoughtful bassoon fading into a gentle veena chord.",
+            "on_screen_caption_en": "Even after ten apologies, the king's doubt lingered on."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A pristine golden Olai Chuvadi unrolls cleanly across the sandstone hall. Each Tamil seer glows in 4+3 rhythm with a crisp golden quill-tip karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing quill-tip highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and measured mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "போற்றின் அரியவை போற்றல் கடுத்தபின் / தேற்றுதல் யார்க்கும் அரிது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split comparison: on the left, a shield blocks a falling inkdrop before it lands (clean parchment, smiling ruler); on the right, brushes struggle to erase a giant blotch.",
+            "graphics_and_overlays": "Clean icon equation: 'Avoid Big Faults 🛡️ > Fixing Suspicion ❌'",
+            "audio_and_sfx": "Uplifting strings + bright chime on the clean shield.",
+            "on_screen_caption_en": "Avoid grave faults early—clearing suspicion later is nearly impossible!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Kavin now walks carefully down the proper hallway carrying a neat scroll, smiling as he steps neatly over a stray mango peel—looping cleanly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #693 · Chapter 70: Conduct with the King'",
+            "audio_and_sfx": "Bright flute resolve + crisp tidy chime.",
+            "on_screen_caption_en": "Prevent the big blunder—doubt is the hardest stain to wash! 🛡️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 693,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அரண்மனை வரைபடத்தில் சிந்திய நீல மைக்கறை எவ்வளவு துடைத்தும் மறையாத நகைச்சுவை நிகழ்வின் வழியாக 'கடுத்தபின் தேற்றுதல் யார்க்கும் அரிது' என்ற குறள் கருத்தை விளக்குகிறது.",
+          "hook_0_to_3s": "டமார்! ஒரு வழுக்கும் மாம்பழத் தோல், மூன்று தட்டுகள், காற்றில் பறக்கும் அரச மைக்கூடு!",
+          "story": "அரண்மனைத் தூதுவன் கவின், நேர்வழியில் நடக்காமல் அரசரின் வரைபட மேசை அருகே தடை செய்யப்பட்ட குறுக்குவழியில் ஓடினான். மாம்பழத் தோலில் கால் வழுக்கி, பித்தளைத் தட்டு தட்டி, நீல மைக்கூடு நேராக அரசரின் முக்கிய வரைபடத்தில் கொட்டிவிட்டது! துணியால் ஒற்றி, ஓலையால் விசிறி, சுண்ணாம்பால் துடைத்தும் பெரிய நீலக் கறை மறையவில்லை. அரசர் சந்தேகத்தோடு புருவம் சுருக்கினார். பத்து முறை மன்னிப்புக் கேட்டும், அதன்பிறகு கவின் எந்த ஓலை கொண்டுவந்தாலும் அரசர் முதலில் அவன் கைகளையே சந்தேகமாகப் பார்த்தார்.",
+          "kural_recitation": {
+            "tamil_text": "போற்றின் அரியவை போற்றல் கடுத்தபின்\nதேற்றுதல் யார்க்கும் அரிது.",
+            "native_pronunciation_guide": "போற்-றின் · அரி-ய-வை · போற்-றல் · கடுத்-த-பின் | தேற்-று-தல் · யார்க்-கும் · அரி-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தம்மைக் காத்துக்கொள்ள விரும்புகிறவர்கள், பெரிய தவறுகள் நேராமல் முதலிலேயே கவனமாக இருக்க வேண்டும் என்கிறார் திருவள்ளுவர். ஒருமுறை அரசர் மனதில் சந்தேகம் எழுந்துவிட்டால், பிறகு அவரைத் தெளிவுபடுத்துவது எவராலும் முடியாத கடினமான காரியம்.",
+          "closing_line": "பெரிய தவறை முதலிலேயே தவிர்த்திடுங்கள்; சந்தேகக் கறையை அழிப்பது மிகக் கடினம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரு மாம்பழத் தோல், மூன்று தட்டு, பறக்கும் அரச மைக்கூடு! 💥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "குறுக்குவழியில் ஓடிய கவின் அரச வரைபடத்தில் மை கொட்டினான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "எவ்வளவு துடைத்தும் அந்த நீலக் கறை மறையவே இல்லை!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பத்து முறை மன்னிப்புக் கேட்டும் அரசரின் சந்தேகம் தீரவில்லை."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "போற்றின் அரியவை போற்றல் கடுத்தபின் / தேற்றுதல் யார்க்கும் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பெரிய பிழைகளைத் தவிருங்கள்; சந்தேகம் வந்தால் தீர்ப்பது அரிது!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "தவறை முதலிலேயே தவிர்த்திடுங்கள்—சந்தேகம் நீங்காத கறை! 🛡️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 693,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's warning against serious blunders that arouse a king's lingering suspicion (கடுத்தபின் தேற்றுதல் யார்க்கும் அரிது) into a memorable slapstick ink-stain mishap for ages 5–12.",
+          "hook_0_to_3s": "CRACK! One slippery mango peel, three wobbling trays, and a royal inkpot flying through the air!",
+          "story": "Young palace runner Kavin decided to take a forbidden shortcut right past the king's sealed map table instead of walking the hallway. His sandal skidded on a stray mango peel, whacking a brass tray that launched a bottle of royal indigo ink straight onto the king's prized border map! Kavin blotted it with his sleeve, fanned it with palm leaves, and scrubbed with chalk, yet a huge blue ring still stared right back. The king frowned in deep doubt. Even after ten honest apologies, every time Kavin carried a scroll, the king squinted at his hands first.",
+          "kural_recitation": {
+            "tamil_text": "போற்றின் அரியவை போற்றல் கடுத்தபின்\nதேற்றுதல் யார்க்கும் அரிது.",
+            "native_pronunciation_guide": "POT-rin AH-ri-ya-vai POT-ral KA-duth-tha-pin / THET-ru-dhal YAARK-kum AH-ri-dhu"
+          },
+          "meaning": "Thiruvalluvar warns that if you want to stay safe and trusted around a ruler, steer clear of serious blunders before they happen. Once a leader's suspicion is stirred up, trying to convince them all over again is nearly impossible for anyone.",
+          "closing_line": "Prevent the big blunder today, because doubt is the hardest stain to wash off.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "One mango peel, three trays, and a flying royal inkpot! 💥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin took a forbidden shortcut—and drenched the king's map!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "No matter how hard he scrubbed, the blue ring wouldn't fade!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Even after ten apologies, the king's doubt lingered on."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "போற்றின் அரியவை போற்றல் கடுத்தபின் / தேற்றுதல் யார்க்கும் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Avoid grave faults early—clearing suspicion later is nearly impossible!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Prevent the big blunder—doubt is the hardest stain to wash! 🛡️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 694,
+      "chapter_number": 70,
+      "chapter_name_tamil": "மன்னரைச்சேர்ந்தொழுதல்",
+      "chapter_name_english": "Conduct in the Presence of the King",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why Whispers and Side-Smiles Hurt in Great Company",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "In the presence of respected leaders or elders, avoid whispering to others or trading secret smiles, because even innocent giggles can look disrespectful and stir unnecessary hurt.",
+      "master_script": {
+        "hook_0_to_3s": "Two soft whispers in a quiet hall can sound louder than a drum.",
+        "story": "Inside the sunlit veena workshop, Master Sundaram was carefully tuning a cedar instrument while twelve-year-old Ananya and her friend Karthik sat listening. High on the wooden beam, a tiny gecko chased a fluttering moth. Karthik leaned in to whisper in Ananya's ear, and both traded a muffled giggle. Instantly, Master Sundaram's fingers paused on the strings, his brow furrowing—he thought they were mocking a flat note he had just plucked. Noticing the sudden hush, Ananya spoke up clearly to point at the gecko, and from that afternoon on, she kept whispers and side-smiles tucked away whenever respected elders were near.",
+        "kural_narration": {
+          "tamil_line1": "செவிச்சொல்லும் சேர்ந்த நகையும் அவித்தொழுகல்",
+          "tamil_line2": "ஆன்ற பெரியா ரகத்து.",
+          "pronunciation_syllables": "Se-vich-chol-lum Sern-dha Na-kai-yum A-vith-thozhu-kal | Aan-dra Pe-ri-yaa Ra-kath-thu",
+          "iso_15919": "ceviccollum cērnta nakaiyum avittoḻukal / āṉṟa periyā rakattu.",
+          "recitation_cadence_note": "Gentle, poised, dignified tempo (~86 BPM). Give soft clarity to 'Sevichchollum' (whispered words) and 'Serndha Nakaiyum' (exchanged smiles), let 'Aviththozhukal' (restrain and conduct oneself) feel calm and composed, pause briefly, and land respectfully on 'Aandra Periyaa Rakaththu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that when you are near great leaders or wise elders, you should hold back from whispering into someone's ear or trading knowing smiles. Even if you mean no harm, secret whispers make dignified people wonder if you are laughing at them or hiding something.",
+        "memorable_closing_line": "Open words and steady eyes show true respect in great company."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Serene, sunlit slice-of-life 2.5D animation with warm carved-wood workshop textures, floating golden dust motes in window sunbeams, and expressive subtle facial acting.",
+          "color_palette": [
+            "#8D5B4C (Carved Jackwood Brown)",
+            "#E9C46A (Afternoon Sunbeam Gold)",
+            "#264653 (Dignified Slate Indigo)",
+            "#F4F1DE (Cotton Kurta Cream)",
+            "#52796F (Courtyard Leaf Sage)"
+          ],
+          "character_design": "Ananya (age 12): neat side-braid, sage-green cotton kurta, attentive and thoughtful posture; Karthik (age 11): curious expression wearing a cream shirt; Master Sundaram: silver-haired veena craftsman with spectacles perched lightly on his nose, cradling a carved wooden veena.",
+          "motion_graphics_and_icons": "Delicate soundwave ripples expanding from a quiet whisper into oversized echoing rings across the workshop, soft floating musical notes, and a golden Olai Chuvadi scroll resting beside the veena."
+        },
+        "audio_direction": {
+          "bgm": "Begins with serene solo veena plucking and quiet room tone (82 BPM); pauses sharply at 0:11 with a single off-key string hum; returns warmly at 0:18 with soft bamboo flute; flows at 0:24 into classical Tamil veena and tanpura drone; closes at 0:43 on a resonant, harmonious chord.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft whisper breeze morphing into a single deep drum thump"
+            },
+            {
+              "time": "0:06",
+              "cue": "Delicate veena tuning plucks + tiny gecko footstep patter"
+            },
+            {
+              "time": "0:12",
+              "cue": "Hushed ear-whisper + muffled giggle + sudden silence on stopped string"
+            },
+            {
+              "time": "0:19",
+              "cue": "Honest spoken breath + warm gentle wooden string resonance"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft tanpura swell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Pure harmonious veena chord + warm afternoon breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Clean elegant rounded sans-serif with deep slate outline, warm cream fill, and '#E9C46A' sunbeam-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Sunbeams slant across a quiet wooden music workshop; two tiny whisper-ripples float from a corner and visually expand across the hall like giant drum rings.",
+            "graphics_and_overlays": "Soft glowing text ripple: 'Tiny Whisper ➔ Loud Distraction'",
+            "audio_and_sfx": "Gentle whisper fading into a single resonant drum beat.",
+            "on_screen_caption_en": "Two soft whispers in a quiet hall can sound louder than a drum."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Master Sundaram tunes a carved veena in peaceful focus while Ananya and Karthik sit on a woven mat; up on the rafters, a tiny gecko scurries after a moth.",
+            "graphics_and_overlays": "Small playful spotlight circle highlighting the gecko on the wooden beam.",
+            "audio_and_sfx": "Warm veena tuning plucks + soft room ambience.",
+            "on_screen_caption_en": "In the veena workshop, Karthik spotted a gecko on the beam..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Karthik leans to whisper in Ananya's ear and they exchange a muffled giggle; Master Sundaram's hands freeze on the strings, his eyebrows furrowing in quiet hurt.",
+            "graphics_and_overlays": "Subtle thought-cloud above the Master: 'Are they laughing at my music?'",
+            "audio_and_sfx": "Muffled giggle + abrupt muted string stop + heavy quiet.",
+            "on_screen_caption_en": "Their whisper and giggle made Master Sundaram think they mocked him!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ananya speaks up clearly and points to the gecko; Master Sundaram relaxes with a quiet nod as Ananya sits tall with open, respectful focus, transitioning into a golden scroll.",
+            "graphics_and_overlays": "Gentle glow label: 'No Whispers · No Side-Smiles = True Respect'",
+            "audio_and_sfx": "Soft bamboo flute + warm reassuring veena string.",
+            "on_screen_caption_en": "Ananya learned to keep whispers and side-smiles away around elders."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls gracefully above the carved veena amidst floating sunbeams. Each Tamil seer glows in 4+3 rhythm with a warm golden musical-note marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing musical-note highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and tanpura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "செவிச்சொல்லும் சேர்ந்த நகையும் அவித்தொழுகல் / ஆன்ற பெரியா ரகத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "In a graceful royal court and a sunlit classroom side by side, attentive listeners look forward with calm, open faces while faded icons of whispering and side-giggling gently vanish.",
+            "graphics_and_overlays": "Clean icon guide: 'No Ear-Whispers · No Secret Smiles = Dignified Conduct'",
+            "audio_and_sfx": "Serene strings + pure crystalline bell.",
+            "on_screen_caption_en": "Around great elders and leaders, avoid whispering or secret smiles."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Master Sundaram resumes playing a luminous melody as Ananya and Karthik listen with steady, attentive eyes; sunbeams drift softly across the hall to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #694 · Chapter 70: Conduct with the King'",
+            "audio_and_sfx": "Harmonious veena finale + gentle chime.",
+            "on_screen_caption_en": "Open words and steady eyes show true respect in great company. 🎵"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 694,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "வீணைக் கூடத்தில் ஆசிரியர் முன்னால் காதுக்குள் கிசுகிசுப்பதும் சிரிப்பதும் தவறான புரிதலை ஏற்படுத்துவதை மென்மையாகக் காட்டி, 'செவிச்சொல்லும் சேர்ந்த நகையும் அவித்தொழுகல்' என்ற பண்பை உணர்த்துகிறது.",
+          "hook_0_to_3s": "அமைதியான மண்டபத்தில் இரண்டு மெல்லிய கிசுகிசுப்புகள், மத்தளத்தைவிட உரக்கக் கேட்கும்.",
+          "story": "வீணைக் கூடத்தில் ஆசான் சுந்தரம் மிகக் கவனமாக வீணை நரம்புகளைச் சுருதி சேர்த்துக்கொண்டிருந்தார். பன்னிரண்டு வயது அனன்யாவும் நண்பன் கார்த்திக்கும் எதிரே அமர்ந்து கவனித்தனர். மேலே மரக் கம்பியில் ஒரு சின்னப் பல்லி பூச்சியைத் துரத்துவதைப் பார்த்த கார்த்திக், அனன்யாவின் காதருகே மெல்லப் பேசி இருவரும் அடக்கிச் சிரித்தனர். உடனே ஆசானின் விரல்கள் நரம்பில் நின்றுவிட்டன—தன் இசையில் பிழை கண்டு சிரிக்கிறார்களோ என்று அவர் முகம் வாடியது. அமைதியைப் புரிந்துகொண்ட அனன்யா வெளிப்படையாகப் பல்லியைக் காட்டி விளக்கினாள்; அன்றிலிருந்து பெரியவர்கள் முன்னால் கிசுகிசுப்பதையும் ஓரச்சிரிப்பையும் முற்றிலும் தவிர்த்தாள்.",
+          "kural_recitation": {
+            "tamil_text": "செவிச்சொல்லும் சேர்ந்த நகையும் அவித்தொழுகல்\nஆன்ற பெரியா ரகத்து.",
+            "native_pronunciation_guide": "செவிச்-சொல்-லும் · சேர்ந்-த · நகை-யும் · அவித்-தொழு-கல் | ஆன்-ற · பெரி-யா · ரகத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பெருமை மிக்க அரசர்கள் அல்லது பெரியவர்கள் அருகில் இருக்கும்போது, பிறர் காதுக்குள் கிசுகிசுத்துப் பேசுவதையும் அடுத்தவர் முகம் பார்த்துச் சேர்ந்து சிரிப்பதையும் தவிர்த்து அடக்கமாக நடக்க வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "பெரியவர் முன்னே வெளிப்படையான சொல்லும் அமைதியான பார்வையுமே உண்மையான மரியாதை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அமைதியான மண்டபத்தில் மெல்லிய கிசுகிசுப்பு உரக்கக் கேட்கும்."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வீணைக் கூடத்தில் கார்த்திக் மரக் கம்பியில் பல்லியைப் பார்த்தான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அவர்கள் காதுக்குள் சிரித்ததைக் கண்டு ஆசான் முகம் வாடியது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பெரியவர் முன்னே கிசுகிசுக்கக் கூடாது என்று அனன்யா உணர்ந்தாள்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செவிச்சொல்லும் சேர்ந்த நகையும் அவித்தொழுகல் / ஆன்ற பெரியா ரகத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பெரியவர் அருகில் காதுக்குள் பேசுவதையும் சேர்ந்து சிரிப்பதையும் தவிருங்கள்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "வெளிப்படையான சொல்லும் அமைதியான பார்வையுமே உண்மையான மரியாதை. 🎵"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 694,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds Thiruvalluvar's etiquette against ear-whispering and side-smiles in great company (செவிச்சொல்லும் சேர்ந்த நகையும்) in an everyday veena workshop moment that children ages 5–12 immediately recognize.",
+          "hook_0_to_3s": "Two soft whispers in a quiet hall can sound louder than a drum.",
+          "story": "Inside the sunlit veena workshop, Master Sundaram was carefully tuning a cedar instrument while twelve-year-old Ananya and her friend Karthik sat listening. High on the wooden beam, a tiny gecko chased a fluttering moth. Karthik leaned in to whisper in Ananya's ear, and both traded a muffled giggle. Instantly, Master Sundaram's fingers paused on the strings, his brow furrowing—he thought they were mocking a flat note he had just plucked. Noticing the sudden hush, Ananya spoke up clearly to point at the gecko, and from that afternoon on, she kept whispers and side-smiles tucked away whenever respected elders were near.",
+          "kural_recitation": {
+            "tamil_text": "செவிச்சொல்லும் சேர்ந்த நகையும் அவித்தொழுகல்\nஆன்ற பெரியா ரகத்து.",
+            "native_pronunciation_guide": "SE-vich-chol-lum SERN-dha NA-kai-yum AH-vith-thozhu-kal / AAN-dra PE-ri-yaa RA-kath-thu"
+          },
+          "meaning": "Thiruvalluvar teaches that when you are near great leaders or wise elders, you should hold back from whispering into someone's ear or trading knowing smiles. Even if you mean no harm, secret whispers make dignified people wonder if you are laughing at them or hiding something.",
+          "closing_line": "Open words and steady eyes show true respect in great company.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Two soft whispers in a quiet hall can sound louder than a drum."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "In the veena workshop, Karthik spotted a gecko on the beam..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Their whisper and giggle made Master Sundaram think they mocked him!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Ananya learned to keep whispers and side-smiles away around elders."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செவிச்சொல்லும் சேர்ந்த நகையும் அவித்தொழுகல் / ஆன்ற பெரியா ரகத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Around great elders and leaders, avoid whispering or secret smiles."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Open words and steady eyes show true respect in great company. 🎵"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 695,
+      "chapter_number": 70,
+      "chapter_name_tamil": "மன்னரைச்சேர்ந்தொழுதல்",
+      "chapter_name_english": "Conduct in the Presence of the King",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Star-Chart Secret: Never Peek, Never Pry!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When a leader or someone else is having a private conversation, never eavesdrop or pry with nosy questions—wait patiently and listen only when they choose to share it with you.",
+      "master_script": {
+        "hook_0_to_3s": "How do you learn a king's best secret without asking a single question?",
+        "story": "In an ancient Chola courtyard, royal astronomer Ilanko and the king spoke in hushed tones behind a carved sandalwood screen, planning a surprise star-festival for the kingdom. Nine-year-old apprentice Dev could easily have pressed his ear to the lattice or pestered the guards for clues. Instead, Dev stepped calmly back to the courtyard steps and polished the brass sundial without a glance behind him. When the king stepped out and saw Dev had neither peeked nor pried, he invited Dev inside the observatory and unrolled the entire star-chart right before him.",
+        "kural_narration": {
+          "tamil_line1": "எப்பொருளும் ஓரார் தொடரார்மற் றப்பொருளை",
+          "tamil_line2": "விட்டக்கால் கேட்க மறை.",
+          "pronunciation_syllables": "Ep-po-ru-lum O-raar Tho-ta-raar-mar Rap-po-ru-lai | Vit-tak-kaal Ket-ka Ma-rai",
+          "iso_15919": "epporuḷum ōrār toṭarārmaṟ ṟapporuḷai / viṭṭakkāl kēṭka maṟai.",
+          "recitation_cadence_note": "Poised, mysterious, yet warm tempo (~88 BPM). Keep 'Oraar' (do not eavesdrop) and 'Thotaraar' (do not pry) crisp and distinct, pause gently after 'Rapporulai', and let 'Vittakkaal Ketka Marai' (listen only when they share the secret) feel open and rewarding."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar advises that whenever a ruler speaks privately with others, never try to overhear a single word and never hound them with prying questions. Respect their privacy, and listen attentively only if they decide to share the secret themselves.",
+        "memorable_closing_line": "Step back from closed doors, and trusted secrets will open to you in time."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Luminous historical-folktale 2.5D animation set in a twilight Chola stone courtyard with carved sandalwood screens, gleaming brass astrolabes, and deep sapphire starlight.",
+          "color_palette": [
+            "#1B263B (Observatory Twilight Navy)",
+            "#E0A96D (Carved Sandalwood Gold)",
+            "#FFD166 (Star-Chart Constellation Glow)",
+            "#415A77 (Courtyard Granite Blue)",
+            "#F8F5F0 (Parchment Starlight Ivory)"
+          ],
+          "character_design": "Dev (age 9): bright attentive eyes, simple ivory angavastram and dhoti, holding a soft cloth to polish a brass sundial; Royal Astronomer Ilanko: dignified elder holding a rolled brass tube; the Chola King: regal silk shawl, warm calm demeanor stepping out from behind the carved screen.",
+          "motion_graphics_and_icons": "Subtle golden lock-and-key star constellation motifs, a polite step-back footprint trail moving away from the carved screen, and a golden Olai Chuvadi scroll framed by twinkling star-maps."
+        },
+        "audio_direction": {
+          "bgm": "Opens with intriguing santoor plucks and soft twilight chimes (92 BPM); settles at 0:11 into calm, steady bamboo flute as Dev polishes the sundial; transitions at 0:24 into classical Tamil veena with gentle temple bells; blooms at 0:43 into a starry, wondrous orchestral chord.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Mysterious starry chime + soft hushed murmur behind wooden lattice"
+            },
+            {
+              "time": "0:06",
+              "cue": "Soft footsteps stepping politely backward + gentle brass cloth polish"
+            },
+            {
+              "time": "0:15",
+              "cue": "Carved sandalwood screen sliding open smoothly"
+            },
+            {
+              "time": "0:19",
+              "cue": "Large star-chart parchment unrolling + sparkling constellation shimmer"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear brass observatory bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Twinkling night-sky chimes + warm flute resolve"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Crisp storybook sans-serif with deep twilight-navy outline, starlight-ivory fill, and '#FFD166' constellation-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Silhouettes of the Chola king and royal astronomer speak softly behind a glowing carved sandalwood screen as constellations shimmer above the stone courtyard.",
+            "graphics_and_overlays": "Glowing golden riddle banner: 'SECRET BEHIND THE SCREEN...'",
+            "audio_and_sfx": "Mysterious santoor flourish + twilight wind-chime.",
+            "on_screen_caption_en": "How do you learn a king's secret without asking a single question? ✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Apprentice Dev stands near the lattice hearing quiet voices; brief comic thought-bubbles show an ear pressed to the screen and a question mark, both promptly crossed out.",
+            "graphics_and_overlays": "Fading icons: 'No Eavesdropping ❌ · No Prying Questions ❌'",
+            "audio_and_sfx": "Soft hushed murmur + gentle wooden click as icons fade.",
+            "on_screen_caption_en": "Dev could have listened at the screen or pestered the guards..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Dev steps calmly back onto the moonlit courtyard steps and focuses completely on polishing the gleaming brass sundial without peeking once.",
+            "graphics_and_overlays": "Soft glowing footprints stepping respectfully away from the screen.",
+            "audio_and_sfx": "Calm bamboo flute + soft rhythmic brass polishing.",
+            "on_screen_caption_en": "Instead, he stepped back and quietly polished the brass sundial."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The carved screen slides open; the king notices Dev's respect, beckons him into the observatory, and unrolls a glowing star-festival chart that transforms into a golden scroll.",
+            "graphics_and_overlays": "Constellation lines blooming from the star-chart into the golden scroll.",
+            "audio_and_sfx": "Smooth wooden screen slide + wondrous harp shimmer.",
+            "on_screen_caption_en": "Seeing Dev never pried, the king shared the whole star-chart! 🌟"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unrolls beneath a velvet star-filled Chola sky. Each Tamil seer glows in 4+3 rhythm with a tiny golden star karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden star highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft temple bells accompanying clear Kural recitation.",
+            "on_screen_caption_en": "எப்பொருளும் ஓரார் தொடரார்மற் றப்பொருளை / விட்டக்கால் கேட்க மறை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Clean storybook sequence: a closed wooden door with 'Private Talk' stays untouched, then opens naturally on its own to reveal a warm golden conversation.",
+            "graphics_and_overlays": "Clean icon flow: 'Don't Overhear · Don't Pry ➔ Listen When Shared!'",
+            "audio_and_sfx": "Warm uplifting strings + clear chime.",
+            "on_screen_caption_en": "Never eavesdrop or pry—listen only when a secret is shared!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Dev and Astronomer Ilanko point happily toward the sparkling night constellations from the observatory terrace as the camera glides past the carved screen to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #695 · Chapter 70: Conduct with the King'",
+            "audio_and_sfx": "Starry orchestral resolve + gentle bell.",
+            "on_screen_caption_en": "Step back from closed doors, and trusted secrets open in time. 🌌"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 695,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "சோழர் கால வானியல் முற்றத்தில் ஒட்டுக்கேட்காமலும் துருவி விசாரிக்காமலும் பொறுமை காத்த சிறுவன் தேவ் கதையின் மூலம் 'எப்பொருளும் ஓரார் தொடரார்... விட்டக்கால் கேட்க மறை' என்ற அறத்தை உணர்த்துகிறது.",
+          "hook_0_to_3s": "ஒரு கேள்விகூடக் கேட்காமல் அரசரின் சிறந்த ரகசியத்தை எப்படித் தெரிந்துகொள்வது?",
+          "story": "பழமையான சோழர் முற்றத்தில் சந்தனத் திரைக்குப் பின்னால் அரசரும் அரச வானியலாளர் இளங்கோவும் நாட்டுக்கான விண்மீன் திருவிழா பற்றி மெல்லப் பேசிக்கொண்டிருந்தனர். ஒன்பது வயது மாணவன் தேவ் நினைத்திருந்தால் திரையருகே காதுகொடுத்துக் கேட்டிருக்கலாம் அல்லது காவலர்களைத் துருவி விசாரித்திருக்கலாம். ஆனால் தேவ் அமைதியாகப் பின்வாங்கி, முற்றத்துப் படியில் அமர்ந்து பித்தளைச் சூரியக் கடிகாரத்தைத் துடைத்துக்கொண்டிருந்தான். அவன் எட்டிப்பார்க்கவும் இல்லை, விசாரிக்கவும் இல்லை என்பதைக் கண்ட அரசர், அவனை உள்ளே அழைத்து முழு விண்மீன் வரைபடத்தையும் காட்டினார்.",
+          "kural_recitation": {
+            "tamil_text": "எப்பொருளும் ஓரார் தொடரார்மற் றப்பொருளை\nவிட்டக்கால் கேட்க மறை.",
+            "native_pronunciation_guide": "எப்-பொரு-ளும் · ஓ-ரார் · தொட-ரார்-மற் · றப்-பொரு-ளை | விட்-டக்-கால் · கேட்-க · மறை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அரசர் பிறரோடு மறைவாகப் பேசும்போது எதையும் ஒட்டுக்கேட்கக் கூடாது; அது என்னவென்று தொடர்ந்து விசாரிக்கவும் கூடாது என்கிறார் திருவள்ளுவர். அரசரே மனம் திறந்து அந்தச் செய்தியைச் சொல்லும்போது மட்டுமே அதைக் கேட்டு அறிய வேண்டும்.",
+          "closing_line": "மூடிய கதவுகளிலிருந்து விலகி நின்றால், நம்பிக்கைக்குரிய ரகசியங்கள் உரிய நேரத்தில் திறக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரு கேள்விகூடக் கேட்காமல் அரசரின் ரகசியத்தை அறிய முடியுமா? ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தேவ் நினைத்திருந்தால் திரையருகே ஒட்டுக்கேட்டிருக்கலாம்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆனால் அவன் விலகிச் சென்று சூரியக் கடிகாரத்தைத் துடைத்தான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அவன் ஒழுக்கத்தைக் கண்ட அரசர் விண்மீன் வரைபடத்தையே காட்டினார்! 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எப்பொருளும் ஓரார் தொடரார்மற் றப்பொருளை / விட்டக்கால் கேட்க மறை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஒட்டுக்கேட்காதே, துருவி விசாரிக்காதே—அவரே சொல்லும்போது கேள்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பிறர் தனிமையை மதித்தால் நம்பிக்கை தானாகக் கதவு திறக்கும். 🌌"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 695,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's counsel against eavesdropping and prying into royal secrets (ஓரார் தொடரார்... விட்டக்கால் கேட்க மறை) through an ancient Chola observatory vignette that sparks curiosity and respect in ages 5–12.",
+          "hook_0_to_3s": "How do you learn a king's best secret without asking a single question?",
+          "story": "In an ancient Chola courtyard, royal astronomer Ilanko and the king spoke in hushed tones behind a carved sandalwood screen, planning a surprise star-festival for the kingdom. Nine-year-old apprentice Dev could easily have pressed his ear to the lattice or pestered the guards for clues. Instead, Dev stepped calmly back to the courtyard steps and polished the brass sundial without a glance behind him. When the king stepped out and saw Dev had neither peeked nor pried, he invited Dev inside the observatory and unrolled the entire star-chart right before him.",
+          "kural_recitation": {
+            "tamil_text": "எப்பொருளும் ஓரார் தொடரார்மற் றப்பொருளை\nவிட்டக்கால் கேட்க மறை.",
+            "native_pronunciation_guide": "EP-po-ru-lum O-raar THO-ta-raar-mar RAP-po-ru-lai / VIT-tak-kaal KET-ka MA-rai"
+          },
+          "meaning": "Thiruvalluvar advises that whenever a ruler speaks privately with others, never try to overhear a single word and never hound them with prying questions. Respect their privacy, and listen attentively only if they decide to share the secret themselves.",
+          "closing_line": "Step back from closed doors, and trusted secrets will open to you in time.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How do you learn a king's secret without asking a single question? ✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Dev could have listened at the screen or pestered the guards..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Instead, he stepped back and quietly polished the brass sundial."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Seeing Dev never pried, the king shared the whole star-chart! 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எப்பொருளும் ஓரார் தொடரார்மற் றப்பொருளை / விட்டக்கால் கேட்க மறை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Never eavesdrop or pry—listen only when a secret is shared!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Step back from closed doors, and trusted secrets open in time. 🌌"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 696,
+      "chapter_number": 70,
+      "chapter_name_tamil": "மன்னரைச்சேர்ந்தொழுதல்",
+      "chapter_name_english": "Conduct in the Presence of the King",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Little Squirrel Who Waited for the Cool Shade!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Read a leader's mood and choose the right moment, then share helpful, welcome ideas in a kind and agreeable way.",
+      "master_script": {
+        "hook_0_to_3s": "Trumpet! The elephant herd's leader flicked her ears in the scorching noon heat.",
+        "story": "At midday, Queen Nilambari the matriarch elephant was hot, dusty, and tired from leading the herd across dry hills. Right then, a noisy hornbill swooped down squawking complaints about muddy puddles and thorny trails. Nilambari snorted and waved him away with her trunk. Perched on a banyan branch, little palm squirrel Chikku stayed quiet and watched. Later, in the cool evening shade after Nilambari drank deeply from the river and rested, Chikku hopped onto a smooth rock and cheerfully chirped about a shortcut to tender bamboo shoots. Nilambari's ears relaxed, and she led the whole herd happily down Chikku's path.",
+        "kural_narration": {
+          "tamil_line1": "குறிப்பறிந்து காலங் கருதி வெறுப்பில",
+          "tamil_line2": "வேண்டுப வேட்பச் சொலல்.",
+          "pronunciation_syllables": "Ku-rip-pa-rin-dhu Kaa-lang Ka-ru-dhi Ve-rup-pi-la | Ven-du-ba Vet-pach Cho-lal",
+          "iso_15919": "kuṟippaṟintu kālaṅ karuti veṟuppila / vēṇṭupa vēṭpac colal.",
+          "recitation_cadence_note": "Measured, observant, graceful tempo (~88 BPM). Give crisp articulation to 'Ku-rip-pa-rin-dhu' and 'Kaa-lang Ka-ru-dhi', pause briefly after 'Ve-rup-pi-la', and deliver 'Ven-du-ba Vet-pach Cho-lal' with warm, reassuring poise."
+        },
+        "kid_friendly_meaning": "Poet Thiruvalluvar teaches that when you speak to a leader, parent, or teacher, first notice their mood and pick the right time. Skip annoying complaints and share genuinely helpful ideas in a pleasant, respectful way.",
+        "memorable_closing_line": "The right words at the right moment open doors that shouting never can."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D storybook animation contrasting harsh golden midday sun with cool twilight river blues and lush banyan greens.",
+          "color_palette": [
+            "#E07A5F (Midday Sun Terracotta)",
+            "#3D5A80 (Twilight River Blue)",
+            "#2A9D8F (Bamboo Grove Teal)",
+            "#F4A261 (Banyan Amber Glow)",
+            "#F7F4EA (River Mist Cream)"
+          ],
+          "character_design": "Queen Nilambari: majestic silver-grey Asian elephant with gentle eyes and dusty feet. Hornbill: puffed-up, loud-beaked bird flapping impatiently. Chikku: nimble three-striped Indian palm squirrel with bright attentive eyes perched near banyan leaves.",
+          "motion_graphics_and_icons": "Heat-shimmer ripples and a red 'Bad Timing!' clock icon during noon; cool breeze ribbons, a green 'Right Moment!' leaf-clock in evening shade, and a golden Olai Chuvadi scroll framed by river ripples."
+        },
+        "audio_direction": {
+          "bgm": "Starts with dry, tense percussion and buzzing midday strings (98 BPM) at 0:00; cools at 0:11 into gentle acoustic guitar and flowing river harp; transitions at 0:24 to serene Tamil bamboo flute and veena; finishes with a warm, uplifting woodwind melody at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft elephant trumpet + hot desert-breeze rustle"
+            },
+            {
+              "time": "0:05",
+              "cue": "Loud hornbill squawk + impatient flapping wings"
+            },
+            {
+              "time": "0:12",
+              "cue": "Soothing river water splashing + cool evening crickets"
+            },
+            {
+              "time": "0:18",
+              "cue": "Gentle squirrel chirp + happy low elephant rumble"
+            },
+            {
+              "time": "0:24",
+              "cue": "Silk chime + golden palm-leaf scroll unfurling"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft rustling bamboo leaves + bright marimba cadence"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded bold font with deep slate outline, crisp cream fill, and '#F4A261' / '#2A9D8F' sunset-to-teal karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Under a blazing midday sun, Queen Nilambari the elephant flicks her ears and trumpets softly while tiny palm squirrel Chikku watches attentively from a shaded banyan branch.",
+            "graphics_and_overlays": "Shimmering heat lines + playful mood-meter gauge tilting toward 'TIRED & HOT'.",
+            "audio_and_sfx": "Elephant trumpet + dry midday breeze.",
+            "on_screen_caption_en": "Trumpet! The elephant leader flicked her ears in the noon heat. 🐘☀️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A loud hornbill swoops right in front of Nilambari's face squawking complaints; Nilambari snorts and waves him away while Chikku stays quietly perched above.",
+            "graphics_and_overlays": "Pop-up speech burst of messy squawks stamped with a tiny 'Wrong Time!' icon.",
+            "audio_and_sfx": "Loud bird squawk + impatient wing flaps + snort.",
+            "on_screen_caption_en": "A noisy hornbill complained at noon—and got waved right away!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Cool twilight settles over the river. After Nilambari drinks deeply and rests in the shade, Chikku hops onto a smooth rock and gently points toward a fresh bamboo trail.",
+            "graphics_and_overlays": "Cool blue breeze swirls + mood-meter shifting smoothly to 'CALM & READY'.",
+            "audio_and_sfx": "Gentle river splash + cheerful squirrel chirp.",
+            "on_screen_caption_en": "Chikku waited for cool evening shade, then shared a helpful trail!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nilambari nods warmly and leads the herd down the green bamboo shortcut as Chikku rides happily along a low branch beside her.",
+            "graphics_and_overlays": "Three glowing stepping-stone badges: 'Read Mood · Pick Timing · Speak Kindly'.",
+            "audio_and_sfx": "Happy low elephant rumble + rising bamboo flute.",
+            "on_screen_caption_en": "Good timing and helpful words won the leader over right away! 🌿"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls above the moonlit river and bamboo grove. Each Tamil seer glows in 4+3 rhythm with a bouncing golden leaf-drop marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "குறிப்பறிந்து காலங் கருதி வெறுப்பில / வேண்டுப வேட்பச் சொலல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle split-vignettes show a child waiting until a busy parent finishes cooking before asking a question, and a student sharing a calm idea after class.",
+            "graphics_and_overlays": "Clean icon flow: 'Notice Mood ➔ Right Time ➔ Helpful, Kind Words'.",
+            "audio_and_sfx": "Warm acoustic strings + soft chime accents.",
+            "on_screen_caption_en": "Notice the mood, wait for the right time, and speak helpful, welcome words."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Chikku munches a tiny bamboo leaf atop the banyan branch while the elephant herd rests peacefully below, framing back to the sunlit treetop for a clean loop.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #696 · Chapter 70: Conduct Before Leaders'.",
+            "audio_and_sfx": "Bright woodwind finale + rustling bamboo leaves.",
+            "on_screen_caption_en": "The right words at the right moment open doors shouting never can. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 696,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பழமையான இந்தியக் காட்டுக் கதை வடிவில் யானைக் கூட்டத் தலைவி நீலாம்பரியும் குட்டி அணில் சிக்குவும் மூலம், குறிப்பறிதல் மற்றும் காலம் கருதிப் பேசும் பண்பை 5–12 வயது குழந்தைகளுக்கு எளிமையாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "பிளிறல் சத்தம்! உச்சி வெயிலில் யானைக் கூட்டத் தலைவி காதுகளை ஆட்டினாள்.",
+          "story": "மதிய வெயிலில் நீண்ட தூரம் நடந்து வந்த யானைத் தலைவி நீலாம்பரி மிகவும் களைப்பாக இருந்தாள். அப்போது ஒரு இருவாச்சிப் பறவை பறந்து வந்து, காட்டுப் பாதை முள்ளாக இருக்கிறது என்று சத்தமாகப் புகார் சொல்லிக்கொண்டே இருந்தது. நீலாம்பரி எரிச்சலடைந்து தும்பிக்கையால் அதை விலக்கிவிட்டாள். ஆலமரக் கிளையில் அமர்ந்திருந்த குட்டி அணில் சிக்கு அமைதியாகக் கவனித்தது. மாலை குளிர்ந்த நிழலில், நீலாம்பரி ஆற்றில் தண்ணீர் குடித்து ஓய்வெடுத்த பிறகு, சிக்கு மெதுவாக வந்து இளம் மூங்கில் குருத்துகள் இருக்கும் குறுக்குப் பாதையை இனிமையாகச் சொன்னது. நீலாம்பரி மகிழ்ச்சியுடன் தலையசைத்து கூட்டத்தை அந்தப் பாதையில் அழைத்துச் சென்றாள்.",
+          "kural_recitation": {
+            "tamil_text": "குறிப்பறிந்து காலங் கருதி வெறுப்பில\nவேண்டுப வேட்பச் சொலல்.",
+            "native_pronunciation_guide": "குறிப்-பறிந்து · காலங் · கருதி · வெறுப்-பில | வேண்-டுப · வேட்-பச் · சொலல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தலைவர்களிடம் அல்லது பெரியவர்களிடம் பேசும்போது, முதலில் அவர்களின் மனநிலையைப் புரிந்து தக்க நேரத்தைத் தேர்ந்தெடுக்க வேண்டும். வெறுப்பு தரும் பேச்சைத் தவிர்த்து, பயனுள்ள நல்ல செய்தியை அவர்கள் விரும்புமாறு இனிமையாகச் சொல்ல வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "சரியான நேரத்தில் சொல்லும் இனிய சொல், கூச்சலால் திறக்காத கதவையும் திறக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "உச்சி வெயிலில் யானைத் தலைவி களைப்புடன் காதுகளை ஆட்டினாள்! 🐘☀️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மதிய வேளையில் புகார் சொன்ன பறவையை நீலாம்பரி விலக்கிவிட்டாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மாலை குளிர்ந்த நேரத்தில் சிக்கு பயனுள்ள மூங்கில் பாதையைச் சொன்னது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நல்ல நேரமும் இனிய சொல்லும் தலைவியின் மனதை வென்றன! 🌿"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குறிப்பறிந்து காலங் கருதி வெறுப்பில / வேண்டுப வேட்பச் சொலல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மனநிலையும் நேரமும் அறிந்து, பயனுள்ளதை இனிமையாகச் சொல்ல வேண்டும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "சரியான நேரத்தில் சொல்லும் இனிய சொல் எல்லாக் கதவையும் திறக்கும். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 696,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic Indian forest animal fable (a matriarch elephant, a loud hornbill, and a clever palm squirrel) to make Thiruvalluvar's royal court counsel—reading mood, timing, and speaking welcome, useful words—instantly relatable for ages 5–12.",
+          "hook_0_to_3s": "Trumpet! The elephant herd's leader flicked her ears in the scorching noon heat.",
+          "story": "At midday, Queen Nilambari the matriarch elephant was hot, dusty, and tired from leading the herd across dry hills. Right then, a noisy hornbill swooped down squawking complaints about muddy puddles and thorny trails. Nilambari snorted and waved him away with her trunk. Perched on a banyan branch, little palm squirrel Chikku stayed quiet and watched. Later, in the cool evening shade after Nilambari drank deeply from the river and rested, Chikku hopped onto a smooth rock and cheerfully chirped about a shortcut to tender bamboo shoots. Nilambari's ears relaxed, and she led the whole herd happily down Chikku's path.",
+          "kural_recitation": {
+            "tamil_text": "குறிப்பறிந்து காலங் கருதி வெறுப்பில\nவேண்டுப வேட்பச் சொலல்.",
+            "native_pronunciation_guide": "KOO-rip-puh-rin-dhu KAA-lang KUH-ru-dhi VEH-rup-pi-luh / VEN-du-buh VET-pach CHO-lal"
+          },
+          "meaning": "Poet Thiruvalluvar teaches that when you speak to a leader, parent, or teacher, first notice their mood and pick the right time. Skip annoying complaints and share genuinely helpful ideas in a pleasant, respectful way.",
+          "closing_line": "The right words at the right moment open doors that shouting never can.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Trumpet! The elephant leader flicked her ears in the noon heat. 🐘☀️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A noisy hornbill complained at noon—and got waved right away!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Chikku waited for cool evening shade, then shared a helpful trail!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Good timing and helpful words won the leader over right away! 🌿"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "குறிப்பறிந்து காலங் கருதி வெறுப்பில / வேண்டுப வேட்பச் சொலல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Notice the mood, wait for the right time, and speak helpful, welcome words."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "The right words at the right moment open doors shouting never can. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 697,
+      "chapter_number": 70,
+      "chapter_name_tamil": "மன்னரைச்சேர்ந்தொழுதல்",
+      "chapter_name_english": "Conduct in the Presence of the King",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Royal Scribe Who Refused to Share Gossip!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Always offer helpful, worthwhile words to leaders, and never share useless gossip or unprofitable talk even when directly asked.",
+      "master_script": {
+        "hook_0_to_3s": "\"Tell me the harbor gossip, royal scribe—I command it!\"",
+        "story": "In an ancient Chola palace hall, young King Ilanko grew restless staring at stone canal maps. He leaned toward his apprentice scribe, Maran, and asked for a silly rumor going around the port market. Maran knew idle gossip did zero good and could unfairly hurt a hardworking merchant. With a calm bow, Maran kept the rumor locked behind his teeth. Instead, he unrolled a neat palm-leaf sketch showing where monsoon rainwater naturally gathered near the southern fields—a shortcut that would save villagers a whole month of digging. King Ilanko laughed, tapped the map, and thanked Maran for bringing wisdom instead of empty chatter.",
+        "kural_narration": {
+          "tamil_line1": "வேட்பன சொல்லி வினையில எஞ்ஞான்றும்",
+          "tamil_line2": "கேட்பினும் சொல்லா விடல்.",
+          "pronunciation_syllables": "Vet-pa-na Sol-li Vi-nai-yi-la Egng-ngaan-drum | Ket-pi-num Sol-laa Vi-dal",
+          "iso_15919": "vēṭpaṉa colli viṉaiyila eññāṉṟum / kēṭpiṉum collā viṭal.",
+          "recitation_cadence_note": "Dignified, steady royal-court cadence (~86 BPM). Let 'Vet-pa-na Sol-li' sound warm and constructive, lend clear weight to 'Vi-nai-yi-la Egng-ngaan-drum', pause cleanly, and finish firmly on 'Ket-pi-num Sol-laa Vi-dal'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar advises that good counselors always share useful, positive ideas—and never repeat pointless gossip or unhelpful talk, not even when someone in charge asks to hear it.",
+        "memorable_closing_line": "True advisors bring what helps, and let useless chatter stay unspoken."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich classical South Indian storybook illustration in 2.5D with carved sandstone pillars, sunlit courtyard arches, parchment maps, and jewel-toned royal silks.",
+          "color_palette": [
+            "#9B2226 (Chola Royal Crimson)",
+            "#E9C46A (Palace Sandstone Gold)",
+            "#264653 (Deep Indigo Ink)",
+            "#2A9D8F (Canal Water Turquoise)",
+            "#FAF3DD (Palm-Leaf Parchment)"
+          ],
+          "character_design": "King Ilanko: spirited young monarch in a golden silk angavastram and light crown, leaning over a map table. Maran: composed apprentice scribe in crisp cotton dhoti, carrying a brass stylus and rolled palm-leaf charts.",
+          "motion_graphics_and_icons": "Gray rumor-bubbles floating up and dissolving into dust; glowing turquoise water-channel lines animating directly across Maran's map; golden Olai Chuvadi scroll with temple-lamp accents."
+        },
+        "audio_direction": {
+          "bgm": "Opens with regal mridangam pulse and playful plucked veena (96 BPM); settles at 0:11 into thoughtful tanpura drone and bamboo flute as Maran unrolls the map; shifts at 0:24 into classical veena for the Kural; resolves at 0:43 with bright, noble strings.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft royal gong chime + parchment tap on wooden table"
+            },
+            {
+              "time": "0:06",
+              "cue": "Whispering breeze sound symbolizing empty market rumors"
+            },
+            {
+              "time": "0:13",
+              "cue": "Crisp palm-leaf map unrolling + stylus click"
+            },
+            {
+              "time": "0:19",
+              "cue": "Gentle flowing water shimmer + warm chuckle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple bell harmonic + golden scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Uplifting veena arpeggio + brass seal stamp"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Crisp bold serif-rounded hybrid font with deep indigo outline, warm parchment fill, and '#E9C46A' / '#2A9D8F' gold-to-turquoise karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Young King Ilanko leans across a carved map table pointing playfully at apprentice scribe Maran in a sunlit sandstone palace hall.",
+            "graphics_and_overlays": "Bold speech banner: '\"Tell me the harbor gossip!\"'",
+            "audio_and_sfx": "Royal gong chime + parchment tap.",
+            "on_screen_caption_en": "\"Tell me the harbor gossip, royal scribe—I command it!\" 👑"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Smoky gray rumor-bubbles drift near Maran's ear showing silly market chatter, while Maran looks thoughtful and keeps his lips calmly closed.",
+            "graphics_and_overlays": "Floating rumor-cloud labeled 'Useless Gossip' gently crossed out and fading away.",
+            "audio_and_sfx": "Soft whispering breeze + steady tanpura hum.",
+            "on_screen_caption_en": "Maran knew idle rumors helped nobody—so he refused to repeat them."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "With a respectful bow, Maran unrolls a neat palm-leaf drawing where glowing blue lines trace a clever rainwater canal shortcut for southern farmers.",
+            "graphics_and_overlays": "Animated turquoise water path lighting up: 'Saves a Month of Digging!'",
+            "audio_and_sfx": "Map unrolling + shimmering water chime.",
+            "on_screen_caption_en": "Instead, he unrolled a canal map that saved villagers a month of work!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "King Ilanko laughs warmly, taps the map with approval, and gives Maran a grateful nod as sunlight pours through the palace arches.",
+            "graphics_and_overlays": "Golden balance scale tipping heavily toward 'Useful Wisdom' over 'Empty Talk'.",
+            "audio_and_sfx": "Warm chuckle + rising Tamil bamboo flute.",
+            "on_screen_caption_en": "The King thanked Maran for bringing wisdom instead of empty chatter. 📜"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls across the sunlit palace courtyard. Each Tamil seer glows in 4+3 rhythm with a bouncing brass-stylus golden spark.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden spark + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வேட்பன சொல்லி வினையில எஞ்ஞான்றும் / கேட்பினும் சொல்லா விடல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Modern kids in a classroom and playground pass along helpful project ideas while letting unkind rumors stop quietly without repeating them.",
+            "graphics_and_overlays": "Clean icon flow: 'Helpful Ideas ✔ · Useless Gossip (Even When Asked) ✖'.",
+            "audio_and_sfx": "Noble acoustic strings + gentle bell chimes.",
+            "on_screen_caption_en": "Share helpful ideas, and never repeat useless talk—even if asked."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Maran rolls up his clean canal map and bows beside the sunlit sandstone pillar as the camera sweeps smoothly back toward the royal map table.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #697 · Chapter 70: Conduct Before Leaders'.",
+            "audio_and_sfx": "Uplifting veena arpeggio + brass seal chime.",
+            "on_screen_caption_en": "True advisors bring what helps, and let useless chatter stay unspoken. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 697,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பழந்தமிழ் சோழ அரசவைப் பின்னணியில் இளவரசன் இளங்கோ மற்றும் ஓலை எழுத்தர் மாறன் கதை வழியாக, பயனற்ற வதந்திகளை அரசரே கேட்டாலும் சொல்லக் கூடாது என்ற திருவள்ளுவர் அறிவுரையை விளக்குகிறது.",
+          "hook_0_to_3s": "\"துறைமுகத்து வதந்தியைச் சொல் ஓலை எழுத்தரே—இது என் ஆணை!\"",
+          "story": "பழமையான சோழ அரண்மனையில் கால்வாய் வரைபடங்களைப் பார்த்துக் கொண்டிருந்த இளம் மன்னன் இளங்கோவுக்குச் சலிப்பு வந்தது. தன் உதவியாளர் மாறனிடம், துறைமுகச் சந்தையில் பரவிய ஒரு வீண் வதந்தியைச் சொல்லும்படி கேட்டான். பயனற்ற வதந்தி ஒரு நேர்மையான வணிகருக்குத் துன்பம் தரும் என்பதை மாறன் அறிந்திருந்தான். அமைதியாக வணங்கிய மாறன், அந்த வீண் பேச்சைச் சொல்லவே இல்லை. மாறாக, தெற்கு வயல்களில் மழைநீர் சேரும் இடத்தைக் காட்டும் ஓலை வரைபடத்தை விரித்தான்—அது உழவர்களின் ஒரு மாத உழைப்பை மிச்சப்படுத்தும். மன்னன் இளங்கோ சிரித்துக்கொண்டே வரைபடத்தைத் தட்டி, வீண் பேச்சுக்குப் பதிலாகப் பயனுள்ள அறிவைத் தந்த மாறனைப் பாராட்டினான்.",
+          "kural_recitation": {
+            "tamil_text": "வேட்பன சொல்லி வினையில எஞ்ஞான்றும்\nகேட்பினும் சொல்லா விடல்.",
+            "native_pronunciation_guide": "வேட்-பன · சொல்-லி · வினை-யில · எஞ்-ஞான்-றும் | கேட்-பினும் · சொல்-லா · விடல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நல்ல ஆலோசகர்கள் எப்போதும் பயனுள்ள, விரும்பத்தக்க செய்திகளை மட்டுமே சொல்ல வேண்டும். பயனற்ற வீண் பேச்சுகளைத் தலைவர்களே ஆர்வமாகக் கேட்டாலும் ஒருபோதும் சொல்லாமல் விட்டுவிட வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "உண்மையான வழிகாட்டிகள் பயனுள்ளதையே பேசுவார்கள், வீண் பேச்சை எப்போதும் தவிர்ப்பார்கள்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"துறைமுகத்து வதந்தியைச் சொல்—இது என் ஆணை!\" 👑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வீண் வதந்தி யாருக்கும் உதவாது என்று மாறன் அமைதி காத்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "உழவர்களுக்கு உதவும் கால்வாய் வரைபடத்தை அவன் விரித்துக் காட்டினான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வீண் பேச்சுக்குப் பதில் பயனுள்ள அறிவைத் தந்த மாறனை மன்னன் பாராட்டினான். 📜"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வேட்பன சொல்லி வினையில எஞ்ஞான்றும் / கேட்பினும் சொல்லா விடல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பயனுள்ளதைச் சொல்லி, பயனற்றதைக் கேட்டாலும் சொல்லாமல் விட வேண்டும்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பயனுள்ளதையே பேசி, வீண் பேச்சை எப்போதும் தவிர்ப்போம். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 697,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Set in an ancient Chola court with a young king and his apprentice scribe, translating Thiruvalluvar's counsel against unprofitable speech into a clear choice between idle gossip and helpful engineering ideas.",
+          "hook_0_to_3s": "\"Tell me the harbor gossip, royal scribe—I command it!\"",
+          "story": "In an ancient Chola palace hall, young King Ilanko grew restless staring at stone canal maps. He leaned toward his apprentice scribe, Maran, and asked for a silly rumor going around the port market. Maran knew idle gossip did zero good and could unfairly hurt a hardworking merchant. With a calm bow, Maran kept the rumor locked behind his teeth. Instead, he unrolled a neat palm-leaf sketch showing where monsoon rainwater naturally gathered near the southern fields—a shortcut that would save villagers a whole month of digging. King Ilanko laughed, tapped the map, and thanked Maran for bringing wisdom instead of empty chatter.",
+          "kural_recitation": {
+            "tamil_text": "வேட்பன சொல்லி வினையில எஞ்ஞான்றும்\nகேட்பினும் சொல்லா விடல்.",
+            "native_pronunciation_guide": "VET-puh-nuh SOL-li VI-nai-yi-luh EGNG-ngaan-drum / KET-pi-num SOL-laa VI-dal"
+          },
+          "meaning": "Thiruvalluvar advises that good counselors always share useful, positive ideas—and never repeat pointless gossip or unhelpful talk, not even when someone in charge asks to hear it.",
+          "closing_line": "True advisors bring what helps, and let useless chatter stay unspoken.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Tell me the harbor gossip, royal scribe—I command it!\" 👑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Maran knew idle rumors helped nobody—so he refused to repeat them."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Instead, he unrolled a canal map that saved villagers a month of work!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The King thanked Maran for bringing wisdom instead of empty chatter. 📜"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வேட்பன சொல்லி வினையில எஞ்ஞான்றும் / கேட்பினும் சொல்லா விடல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Share helpful ideas, and never repeat useless talk—even if asked."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "True advisors bring what helps, and let useless chatter stay unspoken. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 698,
+      "chapter_number": 70,
+      "chapter_name_tamil": "மன்னரைச்சேர்ந்தொழுதல்",
+      "chapter_name_english": "Conduct in the Presence of the King",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "When Your Younger Cousin Becomes the Captain!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Never dismiss a leader because they are younger than you or related to you; treat them with the respect their responsibility deserves.",
+      "master_script": {
+        "hook_0_to_3s": "Being someone's older cousin never gives you a free pass to ignore the rules.",
+        "story": "At Saturday's neighborhood park cleanup, nine-year-old Meera wore the bright green captain's sash. Her eleven-year-old cousin Karthik chuckled and tossed three plastic bottles straight into the paper bin. \"Come on, Meera, I'm older than you—and we're cousins!\" he teased. Meera stood her ground with her clipboard, and teammate Dev stepped beside Karthik. \"Dude, she organized fifty volunteers and got the whole park spotless,\" Dev muttered. Karthik looked around at the tidy pathways and the captain's badge on Meera's shoulder. Quietly, he pulled the bottles back out and asked, \"Where do you need these sorted, Captain?\" Meera handed him the recycling chart with a brisk nod.",
+        "kural_narration": {
+          "tamil_line1": "இளையர் இனமுறையர் என்றிகழார் நின்ற",
+          "tamil_line2": "ஒளியோடு ஒழுகப் படும்.",
+          "pronunciation_syllables": "I-lai-yar I-na-mu-rai-yar En-dri-ka-zhaar Nin-dra | O-li-yo-du O-zhu-gap Pa-dum",
+          "iso_15919": "iḷaiyar iṉamuṟaiyar eṉṟikaḻār niṉṟa / oḷiyōṭu oḻukap paṭum.",
+          "recitation_cadence_note": "Clear, respectful, steady tempo (~88 BPM). Articulate 'I-lai-yar I-na-mu-rai-yar' briskly, pause cleanly after 'Nin-dra', and give luminous dignity to 'O-li-yo-du' (the shining light of leadership) before landing smoothly on 'O-zhu-gap Pa-dum'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar reminds us never to look down on a leader just because they are younger than us or part of our family. Always honor the bright responsibility and dignity of the role they carry.",
+        "memorable_closing_line": "Respect the role a leader carries, no matter how young or close to you they are."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant contemporary 2.5D animated storybook style with crisp morning sunlight, lush community park greenery, and expressive character acting.",
+          "color_palette": [
+            "#2D6A4F (Captain Sash Emerald)",
+            "#FFB703 (Morning Sun Gold)",
+            "#219EBC (Recycling Bin Sky)",
+            "#FB8500 (Park Bench Terracotta)",
+            "#F8F9FA (Cloud Crisp White)"
+          ],
+          "character_design": "Meera (age 9): ponytail, denim overalls, bright green captain's sash, wooden clipboard. Karthik (age 11): sporty orange tee, sneakers, playful grin turning thoughtful. Dev (age 10): glasses, blue cap, holding a trash grabber.",
+          "motion_graphics_and_icons": "Animated 'Paper Only' vs 'Plastics' bin labels, a gentle golden aura ('Oli' / shining dignity) glowing around Meera's captain badge, and a golden Olai Chuvadi scroll framed by park leaves."
+        },
+        "audio_direction": {
+          "bgm": "Begins with upbeat acoustic guitar and light hand-claps (106 BPM) in the bustling park; pauses briefly on a comic bass pluck at 0:07 when the bottle misses; warms at 0:16 into hopeful marimba and strings; shifts at 0:24 into classical Tamil flute and veena; ends cheerfully at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Bright morning bird chirps + crisp clipboard snap"
+            },
+            {
+              "time": "0:06",
+              "cue": "Hollow plastic bottle clunk into wrong bin + comedic slide-whistle dip"
+            },
+            {
+              "time": "0:14",
+              "cue": "Gentle park breeze + soft golden chime as badge gleams"
+            },
+            {
+              "time": "0:19",
+              "cue": "Three bottles neatly clinking into correct blue recycling bin"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm resonant chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Friendly high-five clap + uplifting chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif with forest-green outline, bright white fill, and '#FFB703' / '#2D6A4F' gold-to-emerald karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "At a sunny park entrance, 9-year-old Meera adjusts her bright green captain's sash while her older cousin Karthik strolls up twirling a plastic bottle.",
+            "graphics_and_overlays": "Bold title ribbon: 'Older Cousin ≠ Free Pass!'",
+            "audio_and_sfx": "Morning park ambience + crisp clipboard snap.",
+            "on_screen_caption_en": "Being the older cousin never gives you a free pass on the rules. 🌳"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Karthik jokes and tosses three plastic bottles straight into the 'Paper Only' bin; Meera holds her clipboard steady without backing down.",
+            "graphics_and_overlays": "Comic pop-up arrow over bin: 'Plastic in Paper Bin?!'",
+            "audio_and_sfx": "Plastic bottle clunk + playful bass pluck.",
+            "on_screen_caption_en": "Karthik teased his younger cousin and tossed plastic into the paper bin."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Teammate Dev nudges Karthik and gestures across the gleaming park where dozens of kids follow Meera's neat cleanup map. Karthik pauses and notices Meera's hard work.",
+            "graphics_and_overlays": "Soft golden light ('Oli' — Leadership Dignity) glowing around Meera's captain badge.",
+            "audio_and_sfx": "Gentle park breeze + warm realization chime.",
+            "on_screen_caption_en": "Dev pointed out how hard Meera worked to lead fifty volunteers."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Karthik picks the bottles out, sorts them into the blue plastic bin, and gives a respectful salute: 'Where next, Captain?' Meera nods and passes him the chart.",
+            "graphics_and_overlays": "Checkmark sparkle: 'Respect the Role!'",
+            "audio_and_sfx": "Bottles sorting cleanly + rising bamboo flute.",
+            "on_screen_caption_en": "Karthik fixed his mistake and treated Meera like a real captain! ✅"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls above the sunlit park canopy. Each Tamil seer glows in 4+3 rhythm with a bouncing golden sunbeam marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing sunbeam highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இளையர் இனமுறையர் என்றிகழார் நின்ற / ஒளியோடு ஒழுகப் படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Quick warm scenes show kids listening respectfully to a younger safety-patrol monitor, a sibling referee in a backyard match, and a junior team captain.",
+            "graphics_and_overlays": "Clean icon flow: 'Younger or Family? ➔ Still Honor Their Leadership Light!'",
+            "audio_and_sfx": "Bright acoustic strings + marimba accents.",
+            "on_screen_caption_en": "Never dismiss a leader for being young or family—honor their role."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Meera, Karthik, and Dev work side by side sorting recycling bags under a bright blue sky, panning back toward the park entrance sign for a clean loop.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #698 · Chapter 70: Conduct Before Leaders'.",
+            "audio_and_sfx": "Cheerful guitar finish + friendly high-five clap.",
+            "on_screen_caption_en": "Respect the role a leader carries, no matter how young or close. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 698,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பூங்கா தூய்மைப் பணியில் சிறியவளும் உறவினருமான மீரா குழுத் தலைவியாக இருக்கும் கதை மூலம், 'இளையர் இனமுறையர் என்றிகழார் நின்ற ஒளியோடு ஒழுகப்படும்' என்ற குறளின் பதவி மரியாதையை இயல்பாக விளக்குகிறது.",
+          "hook_0_to_3s": "மூத்த அண்ணனாக இருப்பதால் விதிகளை மீற யாருக்கும் சலுகை கிடையாது.",
+          "story": "சனிக்கிழமை பூங்கா தூய்மைப் பணியில் ஒன்பது வயது மீரா குழுத் தலைவி பட்டையை அணிந்திருந்தாள். பதினொரு வயது அண்ணன் கார்த்திக் சிரித்துக்கொண்டே மூன்று பிளாஸ்டிக் பாட்டில்களைக் காகிதக் குப்பைத் தொட்டியில் போட்டான். \"நான் உன்னைவிடப் பெரியவன், உன் அண்ணன்தானே!\" என்று கிண்டல் செய்தான். பக்கத்தில் இருந்த நண்பன் தேவ், \"ஐம்பது பேரை வழிநடத்தி பூங்காவைச் சுத்தமாக்க அவள் எவ்வளவு உழைத்திருக்கிறாள் பார்!\" என்று சொன்னான். சுற்றிலும் சுத்தமான பாதைகளையும் மீராவின் பொறுப்பையும் பார்த்த கார்த்திக், அமைதியாக பாட்டில்களை எடுத்து சரியான தொட்டியில் போட்டு, \"அடுத்து எங்கே உதவ வேண்டும் தலைவி?\" என்று கேட்டான்.",
+          "kural_recitation": {
+            "tamil_text": "இளையர் இனமுறையர் என்றிகழார் நின்ற\nஒளியோடு ஒழுகப் படும்.",
+            "native_pronunciation_guide": "இளையர் · இன-முறை-யர் · என்-றிக-ழார் · நின்ற | ஒளி-யோடு · ஒழு-கப் · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தலைமைப் பொறுப்பில் இருப்பவர் நம்மைவிட வயதில் சிறியவர் என்றோ, நம் உறவினர் என்றோ அலட்சியப்படுத்தக் கூடாது. அவர்கள் வகிக்கும் பொறுப்பின் பெருமைக்கும் ஒளிக்கும் ஏற்ற மரியாதையோடு நடந்து கொள்ள வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "வயதோ உறவோ எதுவாக இருந்தாலும், தலைமைப் பொறுப்புக்குரிய மரியாதையை எப்போதும் கொடுப்போம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மூத்த அண்ணனாக இருப்பதால் விதிகளை மீறச் சலுகை கிடையாது. 🌳"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கார்த்திக் மீராவைக் கிண்டல் செய்து பிளாஸ்டிக்கை தவறான தொட்டியில் போட்டான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஐம்பது பேரை வழிநடத்தும் மீராவின் உழைப்பை தேவ் சுட்டிக்காட்டினான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தவறைத் திருத்திய கார்த்திக் மீராவுக்குத் தலைவிக்கான மரியாதை தந்தான்! ✅"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இளையர் இனமுறையர் என்றிகழார் நின்ற / ஒளியோடு ஒழுகப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சிறியவர், உறவினர் என்று அலட்சியம் செய்யாமல் பொறுப்புக்கு மரியாதை தருவோம்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "தலைமைப் பொறுப்புக்குரிய மரியாதையை எப்போதும் காப்போம். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 698,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates 'younger or kinsman' ('இளையர் இனமுறையர்') and 'shining dignity of office' ('நின்ற ஒளி') into a relatable cousin dynamic during a neighborhood eco-cleanup where the younger cousin is elected team captain.",
+          "hook_0_to_3s": "Being someone's older cousin never gives you a free pass to ignore the rules.",
+          "story": "At Saturday's neighborhood park cleanup, nine-year-old Meera wore the bright green captain's sash. Her eleven-year-old cousin Karthik chuckled and tossed three plastic bottles straight into the paper bin. \"Come on, Meera, I'm older than you—and we're cousins!\" he teased. Meera stood her ground with her clipboard, and teammate Dev stepped beside Karthik. \"Dude, she organized fifty volunteers and got the whole park spotless,\" Dev muttered. Karthik looked around at the tidy pathways and the captain's badge on Meera's shoulder. Quietly, he pulled the bottles back out and asked, \"Where do you need these sorted, Captain?\" Meera handed him the recycling chart with a brisk nod.",
+          "kural_recitation": {
+            "tamil_text": "இளையர் இனமுறையர் என்றிகழார் நின்ற\nஒளியோடு ஒழுகப் படும்.",
+            "native_pronunciation_guide": "IH-lai-yar IH-nuh-mu-rai-yar EN-dri-kuh-zhaar NIN-druh / OH-li-yo-du OH-zhu-gap PUH-dum"
+          },
+          "meaning": "Thiruvalluvar reminds us never to look down on a leader just because they are younger than us or part of our family. Always honor the bright responsibility and dignity of the role they carry.",
+          "closing_line": "Respect the role a leader carries, no matter how young or close to you they are.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Being the older cousin never gives you a free pass on the rules. 🌳"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Karthik teased his younger cousin and tossed plastic into the paper bin."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Dev pointed out how hard Meera worked to lead fifty volunteers."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Karthik fixed his mistake and treated Meera like a real captain! ✅"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இளையர் இனமுறையர் என்றிகழார் நின்ற / ஒளியோடு ஒழுகப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Never dismiss a leader for being young or family—honor their role."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Respect the role a leader carries, no matter how young or close. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 699,
+      "chapter_number": 70,
+      "chapter_name_tamil": "மன்னரைச்சேர்ந்தொழுதல்",
+      "chapter_name_english": "Conduct in the Presence of the King",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Quiet Promise of the Pottery Workshop Key",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "People with clear, steady judgment never misuse a leader's favor or trust as an excuse to do careless or improper things.",
+      "master_script": {
+        "hook_0_to_3s": "The brass key to the pottery workshop felt warm and steady in Ananya's palm.",
+        "story": "Master Potter Velan trusted ten-year-old Ananya more than any other weekend helper. When he stepped out to fetch fresh river clay, he left her in charge of the quiet courtyard workshop. A few minutes later, her neighbor Kabir peeked through the doorway. \"Master Velan favors you—he won't care if we spin silly mud-blobs on the big wheel and leave a mess!\" Kabir urged. Ananya glanced at the neatly lined wet terracotta lamps drying on the wooden shelves. Being trusted did not mean rules stopped counting. She draped damp cloth over the clay mound, swept stray dust off the wheel, and offered Kabir two tiny scrap lumps on the practice mat instead. When Master Velan returned, the workshop stood calm and spotless.",
+        "kural_narration": {
+          "tamil_line1": "கொளப்பட்டேம் என்றெண்ணிக் கொள்ளாத செய்யார்",
+          "tamil_line2": "துளக்கற்ற காட்சி யவர்.",
+          "pronunciation_syllables": "Ko-lap-pat-tem En-dren-nik Kol-laa-dha Sey-yaar | Thu-lak-kat-ra Kaat-chi Ya-var",
+          "iso_15919": "koḷappaṭṭēm eṉṟeṇṇik koḷḷāta ceyyār / tuḷakkaṟṟa kāṭci yavar.",
+          "recitation_cadence_note": "Calm, centered, reflective tempo (~86 BPM). Highlight the sharp contrast between 'Ko-lap-pat-tem' (we are favored) and 'Kol-laa-dha Sey-yaar' (never do what is unacceptable), pause gently, and let 'Thu-lak-kat-ra Kaat-chi Ya-var' resonate with unwavering clarity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that people with clear, steady minds never think, 'The leader really likes me, so I can do whatever I want.' Instead, they honor that trust by staying careful and doing what is right.",
+        "memorable_closing_line": "Trust is a bright lantern; wise hands keep it steady instead of swinging it around."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Soft tactile 2.5D slice-of-life storybook animation with sunbeams filtering through dust motes, warm terracotta clay textures, and calm courtyard shadows.",
+          "color_palette": [
+            "#C86D51 (Wet Terracotta Clay)",
+            "#D4A373 (Warm Workshop Wood)",
+            "#E9C46A (Brass Key Amber)",
+            "#264653 (Cool Courtyard Slate)",
+            "#FAF0CA (Morning Sunbeam Cream)"
+          ],
+          "character_design": "Ananya (age 10): braided hair, indigo cotton apron dusted lightly with clay, calm focused expression holding a small brass key. Kabir (age 10): bright yellow t-shirt, curious grin leaning in the doorway. Master Velan: silver-bearded artisan carrying a woven clay basket.",
+          "motion_graphics_and_icons": "Gentle floating dust-motes catching sunlight, a steady glowing brass lantern icon symbolizing 'Clear, Unshaken Vision' (Thulakkatra Kaatchi), and a golden Olai Chuvadi scroll over terracotta tiles."
+        },
+        "audio_direction": {
+          "bgm": "Opens with gentle solo acoustic guitar and soft clay-wheel hum (84 BPM); introduces a playful marimba rhythm at 0:08 when Kabir suggests mischief; settles at 0:15 into calm santoor and flute; transitions at 0:24 into serene Tamil veena; closes softly with warm strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft metallic clink of brass key resting in palm + peaceful courtyard birds"
+            },
+            {
+              "time": "0:07",
+              "cue": "Wooden door creaking slightly + playful footsteps"
+            },
+            {
+              "time": "0:14",
+              "cue": "Soft cloth draping smoothly over wet clay + gentle broom swish"
+            },
+            {
+              "time": "0:20",
+              "cue": "Calm footsteps of Master Velan returning + quiet approving hum"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear singing-bowl chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle brass key placed neatly on peg + warm harmonic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded font with deep slate outline, warm cream fill, and '#E9C46A' / '#C86D51' amber-to-terracotta karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up on a gleaming brass key resting in 10-year-old Ananya's clay-dusted palm as warm morning light streams across the quiet pottery workshop.",
+            "graphics_and_overlays": "Delicate golden shimmer around the key: 'Trusted With the Key'.",
+            "audio_and_sfx": "Soft brass key clink + peaceful courtyard ambience.",
+            "on_screen_caption_en": "The brass key to the pottery workshop felt warm in Ananya's palm. 🔑"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "After Master Velan steps out, Kabir peeks through the door pointing at the big pottery wheel, urging Ananya to fling messy mud-blobs since Velan likes her best.",
+            "graphics_and_overlays": "Playful doodle bubble of splattered clay: '\"He favors you—he won't mind!\"'",
+            "audio_and_sfx": "Wooden door creak + mischievous marimba pluck.",
+            "on_screen_caption_en": "Kabir said Master Velan favored her—so making a mess wouldn't matter."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Ananya gazes calmly at rows of delicate wet terracotta lamps drying on the shelves. She covers the fresh clay mound with damp cloth and sweeps the floor tidy.",
+            "graphics_and_overlays": "Steady glowing lantern icon appearing beside Ananya: 'Clear, Steady Judgment'.",
+            "audio_and_sfx": "Soft cloth drape + gentle broom swish + calm santoor.",
+            "on_screen_caption_en": "Ananya kept the workshop neat and shared scrap clay on the mat instead."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Master Velan walks back in with his basket of river clay, sees the spotless shelves and calm kids shaping tiny bowls on the scrap mat, and nods quietly in appreciation.",
+            "graphics_and_overlays": "Warm ribbon: 'Favor Earned, Trust Protected!'",
+            "audio_and_sfx": "Calm footsteps + rising Tamil bamboo flute.",
+            "on_screen_caption_en": "Being trusted never means rules stop counting—it means caring more. 🏺"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls gently above the sunlit pottery shelves. Each Tamil seer glows in 4+3 rhythm with a bouncing warm-amber clay-lamp spark.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing amber spark + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கொளப்பட்டேம் என்றெண்ணிக் கொள்ளாத செய்யார் / துளக்கற்ற காட்சி யவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Quiet everyday vignettes show a trusted classroom helper returning art supplies neatly and a team member following rules even when the coach isn't watching.",
+            "graphics_and_overlays": "Clean icon flow: 'Steady Wisdom ➔ Never Misuse Trust or Favor'.",
+            "audio_and_sfx": "Warm acoustic strings + soft singing-bowl chime.",
+            "on_screen_caption_en": "Clear-minded people never misuse a leader's favor to do careless things."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Ananya hangs the gleaming brass key back on its wooden peg as a sunbeam illuminates the quiet pottery wheel, looping smoothly back to the warm key.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #699 · Chapter 70: Conduct Before Leaders'.",
+            "audio_and_sfx": "Gentle key clink on peg + warm resolving chord.",
+            "on_screen_caption_en": "Trust is a bright lantern; wise hands keep it steady. 🏮"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 699,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மண்பாண்டக் கலைஞர் வேலன் பட்டறையின் அமைதியான சூழலில் அனன்யாவின் பொறுப்புணர்வைக் காட்டி, 'துளக்கற்ற காட்சியவர்' (தெளிந்த நிலைபெற்ற அறிவுடையோர்) நம்பிக்கையைத் தவறாகப் பயன்படுத்த மாட்டார்கள் என்பதை விளக்குகிறது.",
+          "hook_0_to_3s": "மண்பாண்டப் பட்டறையின் பித்தளைச் சாவி அனன்யாவின் உள்ளங்கையில் இதமாக இருந்தது.",
+          "story": "மண்பாண்டக் கலைஞர் வேலன், பத்து வயது அனன்யாவின் மீது மிகுந்த நம்பிக்கை வைத்திருந்தார். ஆற்றுக் களிமண் எடுக்க வெளியே சென்றபோது பட்டறையை அவளிடம் ஒப்படைத்தார். சற்று நேரத்தில் எட்டிப் பார்த்த நண்பன் கபீர், \"வேலன் ஐயாவுக்கு உன்னை ரொம்பப் பிடிக்கும்—நாம் பெரிய சக்கரத்தில் விளையாட்டாகக் களிமண் சுற்றி அழுக்காக்கினாலும் அவர் கோபப்பட மாட்டார்!\" என்றான். அலமாரியில் காயும் ஈர அகல் விளக்குகளை அனன்யா அமைதியாகப் பார்த்தாள். நம்பிக்கை கிடைத்தால் விதிகளை மீறலாம் என்று அர்த்தமல்ல. களிமண்ணை ஈரத் துணியால் மூடி, தரையைச் சுத்தப்படுத்திவிட்டு, மீதமுள்ள சிறிய களிமண்ணை மட்டும் பழகும் பாயில் கபீருக்குக் கொடுத்தாள். வேலன் திரும்பியபோது பட்டறை அமைதியாகவும் சுத்தமாகவும் இருந்தது.",
+          "kural_recitation": {
+            "tamil_text": "கொளப்பட்டேம் என்றெண்ணிக் கொள்ளாத செய்யார்\nதுளக்கற்ற காட்சி யவர்.",
+            "native_pronunciation_guide": "கொளப்-பட்டேம் · என்-றெண்ணிக் · கொள்-ளாத · செய்-யார் | துளக்-கற்ற · காட்-சி · யவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தெளிந்த, அசையாத அறிவுடையவர்கள், 'தலைவரால் நாம் நன்கு மதிக்கப்படுகிறோம்' என்று நினைத்து அவர் விரும்பாத தவறான செயல்களை ஒருபோதும் செய்ய மாட்டார்கள் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நம்பிக்கை ஒரு ஒளிரும் விளக்கு; அறிவுள்ள கைகள் அதை அசையாமல் காத்து நிற்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மண்பாண்டப் பட்டறையின் பித்தளைச் சாவி அனன்யாவின் கையில் இருந்தது. 🔑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வேலன் ஐயாவுக்கு உன்னைப் பிடிக்கும், விளையாடி அழுக்காக்கலாம் என்றான் கபீர்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அனன்யா பட்டறையைச் சுத்தமாக வைத்து, மீதக் களிமண்ணை மட்டும் பகிர்ந்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நம்பிக்கை கிடைத்தால் விதிகளை மீறாமல் இன்னும் கவனமாக இருக்க வேண்டும். 🏺"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொளப்பட்டேம் என்றெண்ணிக் கொள்ளாத செய்யார் / துளக்கற்ற காட்சி யவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தெளிந்த அறிவுடையோர் நம்பிக்கையைப் பயன்படுத்தித் தகாத செயல்களைச் செய்ய மாட்டார்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நம்பிக்கை ஒரு ஒளிரும் விளக்கு; அறிவுள்ள கைகள் அதைக் காக்கும். 🏮"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 699,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a quiet South Indian pottery workshop setting to embody Thiruvalluvar's 'துளக்கற்ற காட்சியவர்' (those of unshaken, clear vision) who never exploit a mentor's favor to bend the rules.",
+          "hook_0_to_3s": "The brass key to the pottery workshop felt warm and steady in Ananya's palm.",
+          "story": "Master Potter Velan trusted ten-year-old Ananya more than any other weekend helper. When he stepped out to fetch fresh river clay, he left her in charge of the quiet courtyard workshop. A few minutes later, her neighbor Kabir peeked through the doorway. \"Master Velan favors you—he won't care if we spin silly mud-blobs on the big wheel and leave a mess!\" Kabir urged. Ananya glanced at the neatly lined wet terracotta lamps drying on the wooden shelves. Being trusted did not mean rules stopped counting. She draped damp cloth over the clay mound, swept stray dust off the wheel, and offered Kabir two tiny scrap lumps on the practice mat instead. When Master Velan returned, the workshop stood calm and spotless.",
+          "kural_recitation": {
+            "tamil_text": "கொளப்பட்டேம் என்றெண்ணிக் கொள்ளாத செய்யார்\nதுளக்கற்ற காட்சி யவர்.",
+            "native_pronunciation_guide": "KO-lap-pat-tem EN-dren-nik KOL-laa-dhuh SEY-yaar / THOO-lak-kat-ruh KAAT-chi YUH-var"
+          },
+          "meaning": "Thiruvalluvar teaches that people with clear, steady minds never think, 'The leader really likes me, so I can do whatever I want.' Instead, they honor that trust by staying careful and doing what is right.",
+          "closing_line": "Trust is a bright lantern; wise hands keep it steady instead of swinging it around.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "The brass key to the pottery workshop felt warm in Ananya's palm. 🔑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kabir said Master Velan favored her—so making a mess wouldn't matter."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Ananya kept the workshop neat and shared scrap clay on the mat instead."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Being trusted never means rules stop counting—it means caring more. 🏺"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொளப்பட்டேம் என்றெண்ணிக் கொள்ளாத செய்யார் / துளக்கற்ற காட்சி யவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Clear-minded people never misuse a leader's favor to do careless things."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Trust is a bright lantern; wise hands keep it steady. 🏮"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 700,
+      "chapter_number": 70,
+      "chapter_name_tamil": "மன்னரைச்சேர்ந்தொழுதல்",
+      "chapter_name_english": "Conduct in the Presence of the King",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Rolling Stool and the Great Mango Laddoo Avalanche!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Taking unfair liberties and acting improperly just because you are a longtime friend of someone in charge leads to trouble and ruin.",
+      "master_script": {
+        "hook_0_to_3s": "How fast can a tray of twenty mango laddoos turn into a sticky disaster?",
+        "story": "Rohan had been best buddies with Aarav since kindergarten. During the neighborhood festival rush, Aarav was put in charge of guarding the cooling trays at his family's sweet shop. \"Aarav's my oldest friend—he won't mind!\" Rohan snickered, hopping onto a rolling stool to snag a golden laddoo from the top rack without asking. Zip! The stool shot backward across the tiled floor, bumped an open sack of chickpea flour—POOF!—and knocked a tower of empty sweet boxes down like dominoes! Both boys froze under a drifting snowstorm of flour, staring at the ruined trays. Taking careless liberties with an old friendship had wrecked an entire morning's work—so Rohan grabbed a broom and helped scrub every single tile.",
+        "kural_narration": {
+          "tamil_line1": "பழையம் எனக்கருதிப் பண்பல்ல செய்யும்",
+          "tamil_line2": "கெழுதகைமை கேடு தரும்.",
+          "pronunciation_syllables": "Pa-zhai-yam E-nak-ka-ru-dhip Pan-pal-la Sey-yum | Ke-zhu-dha-kai-mai Ke-du Tha-rum",
+          "iso_15919": "paḻaiyam eṉakkarutip paṇpalla ceyyum / keḻutakaimai kēṭu tarum.",
+          "recitation_cadence_note": "Crisp, cautionary, rhythmic tempo (~88 BPM). Give lively clarity to 'Pa-zhai-yam E-nak-ka-ru-dhip', contrast sharply on 'Pan-pal-la Sey-yum', pause cleanly, and deliver 'Ke-zhu-dha-kai-mai Ke-du Tha-rum' with firm, memorable conviction."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns that thinking, 'We've been friends forever, so I can break good manners and do whatever I want,' will only bring trouble and harm to everyone.",
+        "memorable_closing_line": "Old friendship is a treasure to protect, never an excuse for careless behavior."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive, bouncy 2.5D animated comedy style with warm festival sweet-shop lighting, golden laddoos, dramatic flour-cloud puffs, and dynamic slapstick timing.",
+          "color_palette": [
+            "#F4A261 (Mango Laddoo Saffron)",
+            "#E76F51 (Festival Garland Coral)",
+            "#2A9D8F (Sweet Shop Tile Teal)",
+            "#FFF8E7 (Chickpea Flour Cloud)",
+            "#264653 (Cast-Iron Pan Navy)"
+          ],
+          "character_design": "Rohan (age 9): messy hair, bright coral t-shirt, wide mischievous grin turning sheepish under a dusting of white flour. Aarav (age 9): neat teal apron over kurta, holding a festival order list beside stacked brass trays of golden laddoos.",
+          "motion_graphics_and_icons": "Comic speed-lines under the runaway rolling stool, billowing 'POOF!' flour cloud with domino-falling cardboard boxes, and a golden Olai Chuvadi scroll framed by marigold garlands."
+        },
+        "audio_direction": {
+          "bgm": "Starts with bouncy pizzicato strings and quirky woodblock groove (112 BPM) for comedic suspense; hits a brief silent beat right before the flour puff at 0:11; shifts at 0:18 into reflective acoustic guitar; flows at 0:24 into classical Tamil veena and flute; finishes briskly and warmly at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Playful snare rim-click + bright bell chime over laddoo tray"
+            },
+            {
+              "time": "0:08",
+              "cue": "Squeaky rolling-stool wheels zipping across tile floor"
+            },
+            {
+              "time": "0:11",
+              "cue": "Big comedic 'POOF!' flour puff + clattering domino stack of boxes"
+            },
+            {
+              "time": "0:18",
+              "cue": "Soft sigh + brisk broom sweeping across tiled floor"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant brass bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Friendly fist-bump + bright marimba cadence"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bouncy bold rounded sans-serif with deep navy outline, crisp white fill, and '#F4A261' / '#E76F51' saffron-to-coral karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A gleaming brass tray of twenty golden mango laddoos sits high on a sweet-shop rack while Rohan eyes it slyly from beside a wobbly rolling stool.",
+            "graphics_and_overlays": "Bouncy timer graphic ticking: '3... 2... 1... Disaster?!'",
+            "audio_and_sfx": "Playful woodblock tick + bright bell chime.",
+            "on_screen_caption_en": "How fast can twenty mango laddoos turn into a sticky disaster? 🍬"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "While old friend Aarav checks festival orders in his apron, Rohan smirks ('We're best buddies—he won't mind!'), climbs the rolling stool, and reaches for the top tray.",
+            "graphics_and_overlays": "Comic thought-bubble: '\"Oldest Friends = No Rules!\"' with wobbly wheel arrows.",
+            "audio_and_sfx": "Squeaky rolling wheels zipping backward across tile.",
+            "on_screen_caption_en": "Thinking his old buddy wouldn't mind, Rohan climbed a rolling stool!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The stool scoots into a flour sack—POOF!—sending a huge white cloud over the shop as stacked cardboard sweet boxes tumble down like dominoes, dusting both boys white.",
+            "graphics_and_overlays": "Comic burst 'POOF!' + cascading domino arrows across the tumbled boxes.",
+            "audio_and_sfx": "Big flour puff + rattling domino crash + stunned silence.",
+            "on_screen_caption_en": "POOF! Flour exploded everywhere and boxes crashed like dominoes! 💥"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Shaking flour from his hair, Rohan looks sheepishly at the ruined trays, grabs a broom, and immediately starts sweeping beside Aarav.",
+            "graphics_and_overlays": "Simple truth banner: 'Taking Unfair Liberties Hurts Everyone'.",
+            "audio_and_sfx": "Brisk broom swishes + rising Tamil bamboo flute.",
+            "on_screen_caption_en": "Taking unfair liberties with an old friend's trust wrecked the morning!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls framed by orange marigold garlands. Each Tamil seer glows in 4+3 rhythm with a bouncing golden saffron spark.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing saffron highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "பழையம் எனக்கருதிப் பண்பல்ல செய்யும் / கெழுதகைமை கேடு தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split panels show a kid asking politely before borrowing a best friend's sports gear, and respecting a neighbor's garden rules even when they have known each other for years.",
+            "graphics_and_overlays": "Clean icon flow: 'Long Friendship ➔ Extra Respect ✔ (Never Careless Liberties ✖)'.",
+            "audio_and_sfx": "Warm acoustic guitar + bright marimba accents.",
+            "on_screen_caption_en": "Using old friendship as an excuse for improper acts only brings trouble."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "The sweet shop floor shines spotless again. Aarav hands Rohan a single fresh mango laddoo with a grin, zooming back onto the golden tray for a seamless loop.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #700 · Chapter 70: Conduct Before Leaders'.",
+            "audio_and_sfx": "Friendly fist-bump + cheerful marimba finish.",
+            "on_screen_caption_en": "Old friendship is a treasure to protect, never an excuse for carelessness. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 700,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திருவிழா இனிப்புக் கடையில் மாம்பழ லட்டு, கடலை மாவு மூட்டை மற்றும் சக்கர நாற்காலி நகைச்சுவை விபத்து வழியாக, 'பழையம் எனக்கருதிப் பண்பல்ல செய்யும் கெழுதகைமை கேடு தரும்' என்ற குறளின் எச்சரிக்கையைக் குழந்தைகளுக்குக் காட்டுகிறது.",
+          "hook_0_to_3s": "இருபது மாம்பழ லட்டுத் தட்டு எவ்வளவு சீக்கிரம் பெரிய குழப்பமாக மாறும்?",
+          "story": "ரோஹனும் ஆரவும் சிறுவயதிலிருந்தே நெருங்கிய நண்பர்கள். திருவிழா நேரத்தில் குடும்ப இனிப்புக் கடையின் லட்டுத் தட்டுகளைக் கவனிக்கும் பொறுப்பு ஆரவிடம் இருந்தது. \"ஆரவ் என் பழைய நண்பன்தானே, ஒன்றும் சொல்ல மாட்டான்!\" என்று சிரித்தபடி ரோஹன் கேட்காமலேயே சக்கர நாற்காலியில் ஏறி மேல் தட்டில் இருந்த லட்டை எடுக்க முயன்றான். வழுக்கி ஓடிய நாற்காலி கடலை மாவு மூட்டையில் மோதியது—புஸ்! வெள்ளை மாவு புகைபோல் பறந்து, அடுக்கியிருந்த இனிப்புப் பெட்டிகள் எல்லாம் ஒன்றன் பின் ஒன்றாகச் சரிந்தன! மாவுப் புழுதியில் நின்ற இருவரும் திகைத்துப் போனார்கள். பழைய நட்பைச் சொல்லித் தவறான உரிமை எடுத்ததால் காலை முழுக்கச் செய்த உழைப்பு வீணானதை உணர்ந்து, ரோஹன் உடனே துடைப்பத்தை எடுத்துத் தரையைச் சுத்தம் செய்தான்.",
+          "kural_recitation": {
+            "tamil_text": "பழையம் எனக்கருதிப் பண்பல்ல செய்யும்\nகெழுதகைமை கேடு தரும்.",
+            "native_pronunciation_guide": "பழை-யம் · எனக்-கரு-திப் · பண்பல்-ல · செய்-யும் | கெழு-தகை-மை · கேடு · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தலைவருடன் நமக்கு நீண்ட நாள் பழக்கம் உண்டு என்று நினைத்து, பண்பில்லாத தகாத செயல்களைச் செய்ய உரிமை எடுத்துக் கொண்டால் அது நிச்சயம் கேட்டைத் தரும் என்று திருவள்ளுவர் எச்சரிக்கிறார்.",
+          "closing_line": "பழைய நட்பு பாதுகாக்க வேண்டிய பொக்கிஷம், கவனக்குறைவான செயல்களுக்குச் சாக்கு அல்ல.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "இருபது மாம்பழ லட்டுத் தட்டு எவ்வளவு சீக்கிரம் குழப்பமாகும்? 🍬"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பழைய நண்பன்தானே என்று ரோஹன் கேட்காமல் சக்கர நாற்காலியில் ஏறினான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "புஸ்! கடலை மாவு சிதறி இனிப்புப் பெட்டிகள் எல்லாம் சரிந்தன! 💥"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தவறான உரிமை எடுத்ததால் காலை முழுக்கச் செய்த உழைப்பு வீணானது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பழையம் எனக்கருதிப் பண்பல்ல செய்யும் / கெழுதகைமை கேடு தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நீண்ட நாள் பழக்கம் என்று பண்பில்லாத செயல் செய்தால் கேடு வரும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பழைய நட்பு பொக்கிஷம், கவனக்குறைவுக்குச் சாக்கு அல்ல. ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 700,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a lively festival sweet-shop slapstick mishap (mango laddoos, rolling stool, chickpea flour cloud) to illustrate Thiruvalluvar's warning against 'கெழுதகைமை'—presuming on long familiarity to do improper things.",
+          "hook_0_to_3s": "How fast can a tray of twenty mango laddoos turn into a sticky disaster?",
+          "story": "Rohan had been best buddies with Aarav since kindergarten. During the neighborhood festival rush, Aarav was put in charge of guarding the cooling trays at his family's sweet shop. \"Aarav's my oldest friend—he won't mind!\" Rohan snickered, hopping onto a rolling stool to snag a golden laddoo from the top rack without asking. Zip! The stool shot backward across the tiled floor, bumped an open sack of chickpea flour—POOF!—and knocked a tower of empty sweet boxes down like dominoes! Both boys froze under a drifting snowstorm of flour, staring at the ruined trays. Taking careless liberties with an old friendship had wrecked an entire morning's work—so Rohan grabbed a broom and helped scrub every single tile.",
+          "kural_recitation": {
+            "tamil_text": "பழையம் எனக்கருதிப் பண்பல்ல செய்யும்\nகெழுதகைமை கேடு தரும்.",
+            "native_pronunciation_guide": "PUH-zhai-yam EH-nak-kuh-ru-dhip PAN-pal-luh SEY-yum / KEH-zhu-dhuh-kai-mai KEH-du THUH-rum"
+          },
+          "meaning": "Thiruvalluvar warns that thinking, 'We've been friends forever, so I can break good manners and do whatever I want,' will only bring trouble and harm to everyone.",
+          "closing_line": "Old friendship is a treasure to protect, never an excuse for careless behavior.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How fast can twenty mango laddoos turn into a sticky disaster? 🍬"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Thinking his old buddy wouldn't mind, Rohan climbed a rolling stool!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "POOF! Flour exploded everywhere and boxes crashed like dominoes! 💥"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Taking unfair liberties with an old friend's trust wrecked the morning!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பழையம் எனக்கருதிப் பண்பல்ல செய்யும் / கெழுதகைமை கேடு தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Using old friendship as an excuse for improper acts only brings trouble."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Old friendship is a treasure to protect, never an excuse for carelessness. ✨"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

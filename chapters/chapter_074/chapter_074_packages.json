@@ -1,0 +1,2293 @@
+{
+  "chapter_number": 74,
+  "kural_range": [
+    731,
+    740
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 731,
+      "chapter_number": 74,
+      "chapter_name_tamil": "நாடு",
+      "chapter_name_english": "The Land",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Three Secret Pillars of a Thriving Land",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "A truly great country is built on three steady pillars working together: unfailing harvests, wise and virtuous citizens, and generous people whose honest wealth uplifts everyone.",
+      "master_script": {
+        "hook_0_to_3s": "Three ingredients build a thriving land, and piles of gold alone are never enough.",
+        "story": "Long ago, a young mapmaker named Ilan rode into Marudham Valley expecting tall marble palaces. Instead, he spotted a mystery: why did every traveler call this modest valley the richest kingdom in the south? At dawn, he watched farmers harvesting golden paddy that never ran dry. By noon, he saw fair-minded elders settling a water dispute with calm wisdom. By sunset, prosperous merchants were funding a free grain hall and a school courtyard without losing a single coin of honor. Ilan folded his map—he had found the three living pillars of a real kingdom.",
+        "kural_narration": {
+          "tamil_line1": "தள்ளா விளையுளும் தக்காரும் தாழ்விலாச்",
+          "tamil_line2": "செல்வரும் சேர்வது நாடு.",
+          "pronunciation_syllables": "Thal-laa Vi-lai-yu-lum Thak-kaa-rum Thaazh-vi-laach | Sel-va-rum Ser-va-dhu Naa-du",
+          "iso_15919": "taḷḷā viḷaiyuḷum takkārum tāḻvilāc / celvarum cērvatu nāṭu.",
+          "recitation_cadence_note": "Steady, stately, warm tempo (~88 BPM). Give crisp, grounded weight to the three pillars—'Thallaa vilaiyulum', 'thakkaarum', and 'thaazhvilaach selvarum'—pause cleanly at the line break, and land firmly on 'servadhu naadu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar opens Chapter 74 on 'The Land' by naming what makes a country truly great. It is not just big walls or crowns, but a place where farmers grow steady harvests, wise and good people guide the community, and worthy, generous people share lasting wealth together.",
+        "memorable_closing_line": "Rich harvests, wise hearts, and generous hands make a land truly great."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm hand-painted 2.5D storybook folk-art animation inspired by classical South Indian mural tones, sunlit rice terraces, and richly textured parchment maps.",
+          "color_palette": [
+            "#E9C46A (Harvest Paddy Gold)",
+            "#2A9D8F (River Terrace Teal)",
+            "#E76F51 (Terracotta Courtyard)",
+            "#264653 (Deep Indigo Ink)",
+            "#FAF3DD (Parchment Cream)"
+          ],
+          "character_design": "Ilan (age 11): observant young cartographer wearing an indigo cotton tunic, leather satchel full of rolled maps, and a brass compass. Surrounding villagers include cheerful paddy farmers with woven baskets, serene village elders under a neem tree, and dignified spice merchants opening a community granary.",
+          "motion_graphics_and_icons": "Unfolding antique parchment map with three glowing stamp icons (Golden Wheat Sheaf, Owl-and-Scale of Wisdom, Overflowing Generous Vessel) locking together into a radiant emblem of a thriving village."
+        },
+        "audio_direction": {
+          "bgm": "Opens with an inquisitive mridangam-and-flute travel groove (98 BPM) as Ilan explores the valley; swells into a warm veena and acoustic guitar theme as the three pillars reveal themselves; settles into classical carnatic bamboo flute during the Kural scroll at 0:24; finishes with a celebratory folk-orchestral chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Parchment map snap-open + crisp compass click"
+            },
+            {
+              "time": "0:05",
+              "cue": "Soft breeze rustling golden paddy stalks + distant temple bell"
+            },
+            {
+              "time": "0:12",
+              "cue": "Gentle wooden gavel tap of agreement + warm murmurs of approval"
+            },
+            {
+              "time": "0:18",
+              "cue": "Three harmonic bell chimes locking in sequence"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurling with soft tanpura drone"
+            },
+            {
+              "time": "0:43",
+              "cue": "Wax seal stamp thump + uplifting flute flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font in parchment white with deep indigo outline and '#E9C46A' harvest-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A rolled parchment map snaps open across the screen; a glowing pile of gold coins tips off-balance until three sunlit icons—grain, wisdom, and generous hands—appear beneath it.",
+            "graphics_and_overlays": "Bold animated banner: '3 PILLARS OF A GREAT LAND'",
+            "audio_and_sfx": "Map snap-open + bright bamboo flute motif.",
+            "on_screen_caption_en": "Three ingredients build a thriving land—gold alone is never enough."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Young mapmaker Ilan rides along a ridge overlooking Marudham Valley, squinting through his spyglass in surprise: no towering marble castles, just lively green fields and terracotta roofs.",
+            "graphics_and_overlays": "Sketchbook margin note: 'Where is all the famous wealth hiding?'",
+            "audio_and_sfx": "Travel flute rhythm + gentle wind over rice paddies.",
+            "on_screen_caption_en": "Mapmaker Ilan rode into Marudham Valley looking for marble palaces..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A smooth three-panel sweep shows dawn farmers reaping abundant grain, midday elders calmly resolving a canal dispute, and evening merchants stocking a free community grain hall.",
+            "graphics_and_overlays": "Three golden stamps pop onto Ilan's map: '1. Steady Harvests · 2. Wise People · 3. Generous Wealth'.",
+            "audio_and_sfx": "Rustling grain + warm community chatter + three ascending chimes.",
+            "on_screen_caption_en": "He found steady harvests, wise elders, and generous merchants!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ilan smiles quietly, rolls up his finished map, and sketches three glowing arches holding up the entire valley before the scroll transforms into a golden Olai Chuvadi.",
+            "graphics_and_overlays": "Glowing diagram linking Farmers + Wise Citizens + Worthy Wealth = Thriving Land.",
+            "audio_and_sfx": "Warm veena arpeggio rising smoothly into tanpura.",
+            "on_screen_caption_en": "Those three living pillars were the valley's true treasure."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A sunlit golden palm-leaf scroll unfurls above the river valley. Each Tamil seer illuminates in 4+3 cadence with a bouncing golden grain-spark karaoke pointer.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + bouncing harvest-gold highlight + readable phonetics below.",
+            "audio_and_sfx": "Classical bamboo flute and veena supporting clear Kural recitation.",
+            "on_screen_caption_en": "தள்ளா விளையுளும் தக்காரும் தாழ்விலாச் / செல்வரும் சேர்வது நாடு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A vibrant panoramic montage transitions from ancient Marudham Valley to a modern town with green farms, neighborhood libraries, fair leaders, and community food pantries thriving together.",
+            "graphics_and_overlays": "Clean triad graphic: 'Unfailing Harvests + Wise Citizens + Worthy Wealth = A Great Country'.",
+            "audio_and_sfx": "Uplifting strings + gentle hand-drum pulse.",
+            "on_screen_caption_en": "A great land unites steady harvests, wise people, and generous wealth!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ilan stamps his map with a golden wax seal showing the three emblems; the parchment rolls back cleanly to loop seamlessly into Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #731 · Chapter 74: The Land (நாடு)'",
+            "audio_and_sfx": "Crisp wax-seal thump + joyful folk-orchestral resolution.",
+            "on_screen_caption_en": "Rich harvests, wise hearts, and generous hands make a land truly great."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 731,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the story in a classic மருத நிலம் (Marudham fertile river valley) so children intuitively connect தள்ளா விளையுள் (unfailing harvests), தக்கார் (virtuous wise elders), and தாழ்விலாச் செல்வர் (honorable generous merchants).",
+          "hook_0_to_3s": "ஒரு சிறந்த நாட்டை உருவாக்க மூன்று தூண்கள் தேவை; தங்கக் குவியல் மட்டும் ஒருபோதும் போதாது.",
+          "story": "முன்னொரு காலத்தில் இளன் என்ற இளம் வரைபடக் கலைஞன் மருதப் பள்ளத்தாக்கிற்குள் நுழைந்தான். பெரிய அரண்மனைகள் இருக்கும் என எதிர்பார்த்த அவனுக்கு ஒரு புதிர் காத்திருந்தது—இந்த எளிய ஊரை எல்லாரும் ஏன் செல்வச் செழிப்பான நாடு என்கிறார்கள்? விடியலில் குறையாமல் நெல் அறுவடை செய்யும் உழவர்களைப் பார்த்தான். நண்பகலில் நீர் பங்கீட்டுச் சிக்கலை அமைதியாகத் தீர்க்கும் அறிவுடைய பெரியோர்களைக் கண்டான். மாலையில் நேர்மையான வணிகர்கள் தானியக் களஞ்சியத்திற்கும் பள்ளிக்கூடத்திற்கும் மகிழ்ச்சியோடு கொடுப்பதைப் பார்த்தான். தன் வரைபடத்தை மடித்த இளனுக்கு உண்மையான நாட்டின் மூன்று தூண்கள் புரிந்துவிட்டன.",
+          "kural_recitation": {
+            "tamil_text": "தள்ளா விளையுளும் தக்காரும் தாழ்விலாச்\nசெல்வரும் சேர்வது நாடு.",
+            "native_pronunciation_guide": "தள்-ளா · விளை-யு-ளும் · தக்-கா-ரும் · தாழ்-வி-லாச் | செல்-வ-ரும் · சேர்-வ-து · நா-டு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'நாடு' என்ற 74-ஆம் அதிகாரத்தின் முதல் குறளில் திருவள்ளுவர் நல்ல நாட்டின் அடையாளத்தைச் சொல்கிறார். குறையாத விளைச்சலைத் தரும் உழவர்களும், அறமும் அறிவும் கொண்ட சான்றோர்களும், கேடில்லாத செல்வத்தை நல்வழியில் பகிரும் செல்வர்களும் சேர்ந்து வாழ்வதே சிறந்த நாடாகும்.",
+          "closing_line": "குறையாத விளைச்சல், அறிவுடைய நெஞ்சம், கொடுக்கும் கைகள்—இவைதான் நாட்டை உயர்த்தும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சிறந்த நாட்டிற்கு மூன்று தூண்கள் தேவை; தங்கம் மட்டும் போதாது."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மருதப் பள்ளத்தாக்கில் அரண்மனைகளைத் தேடி வந்தான் இளன்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "செழிப்பான வயல், அறிவுடைய பெரியோர், நல்ல வணிகர்களைக் கண்டான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அந்த மூன்று தூண்கள்தான் ஊரின் உண்மையான செல்வம்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தள்ளா விளையுளும் தக்காரும் தாழ்விலாச் / செல்வரும் சேர்வது நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "விளைச்சல், சான்றோர், நல்ல செல்வர் சேர்வதே சிறந்த நாடு!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "குறையாத விளைச்சல், அறிவுடைய நெஞ்சம், கொடுக்கும் கைகள் நாட்டை உயர்த்தும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 731,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Presents Thiruvalluvar's classical triad of a prosperous state—unfailing harvests (தள்ளா விளையுள்), virtuous wise citizens (தக்கார்), and undiminishing worthy wealth (தாழ்விலாச் செல்வர்)—as a historical mapmaker's discovery for ages 5–12.",
+          "hook_0_to_3s": "Three ingredients build a thriving land, and piles of gold alone are never enough.",
+          "story": "Long ago, a young mapmaker named Ilan rode into Marudham Valley expecting tall marble palaces. Instead, he spotted a mystery: why did every traveler call this modest valley the richest kingdom in the south? At dawn, he watched farmers harvesting golden paddy that never ran dry. By noon, fair-minded elders settled a water dispute with calm wisdom. By sunset, prosperous merchants were funding a free grain hall and a school courtyard without losing a single coin of honor. Ilan folded his map—he had found the three living pillars of a real kingdom.",
+          "kural_recitation": {
+            "tamil_text": "தள்ளா விளையுளும் தக்காரும் தாழ்விலாச்\nசெல்வரும் சேர்வது நாடு.",
+            "native_pronunciation_guide": "THUL-laa VI-lai-yu-lum THUK-kaa-rum THAAZH-vi-laach / SEL-va-rum SER-va-dhu NAA-du"
+          },
+          "meaning": "Thiruvalluvar opens Chapter 74 on 'The Land' by naming what makes a country truly great. It is not just big walls or crowns, but a place where farmers grow steady harvests, wise and good people guide the community, and worthy, generous people share lasting wealth together.",
+          "closing_line": "Rich harvests, wise hearts, and generous hands make a land truly great.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Three ingredients build a thriving land—gold alone is never enough."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Mapmaker Ilan rode into Marudham Valley looking for palaces..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He found steady harvests, wise elders, and generous merchants!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Those three living pillars were the valley's true treasure."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தள்ளா விளையுளும் தக்காரும் தாழ்விலாச் / செல்வரும் சேர்வது நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A great land unites steady harvests, wise people, and generous wealth!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Rich harvests, wise hearts, and generous hands make a land truly great."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 732,
+      "chapter_number": 74,
+      "chapter_name_tamil": "நாடு",
+      "chapter_name_english": "The Land",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Orchard Every Forest Creature Wanted to Visit",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "A truly prosperous land draws admiration from afar through its abundance and yields bountifully because it is well protected from pests, disasters, and ruin.",
+      "master_script": {
+        "hook_0_to_3s": "From the hilltop, every hungry bird in the forest spotted the same gleaming valley.",
+        "story": "Below the ridge stretched Banyan Grove, where mango branches bent low with sweet fruit and clover bloomed thick beside clear streams. A spotted fawn named Kavi trotted down with a flock of green parakeets, wondering how one valley could stay so rich. Old Barn Owl pointed with a wing: clean canals kept droughts away, watchful owls and frogs kept hungry beetles from chewing the leaves, and sturdy thorn hedges stopped wild boars from trampling the sprouts. Because nothing ruined the grove, its fruit grew twice as plentiful—and creatures from three hills away wished to live there.",
+        "kural_narration": {
+          "tamil_line1": "பெரும்பொருளால் பெட்டக்க தாகி அருங்கேட்டால்",
+          "tamil_line2": "ஆற்ற விளைவது நாடு.",
+          "pronunciation_syllables": "Pe-rum-po-ru-laal Pet-tak-ka Thaa-ki A-run-get-taal | Aat-ra Vi-lai-va-dhu Naa-du",
+          "iso_15919": "perumporuḷāl peṭṭakka tāki aruṅkēṭṭāl / āṟṟa viḷaivatu nāṭu.",
+          "recitation_cadence_note": "Lush, flowing, joyful tempo (~90 BPM). Give bright resonance to 'Perumporulaal pettakka thaaki', articulate 'arungettaal' cleanly before the pause, and let 'aatra vilaivadhu naadu' bloom warmly."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar explains that a wonderful land has two linked gifts: first, its rich resources and abundance make even people from other places admire and desire it; second, because it is kept safe from pests, harsh calamities, and harm, its fields yield plentifully season after season.",
+        "memorable_closing_line": "When abundance is guarded from harm, the whole world wants to visit."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 2.5D woodland fable animation with sun-dappled orchard canopies, translucent emerald leaves, golden-orange mangoes, and expressive wildlife characters.",
+          "color_palette": [
+            "#38B000 (Orchard Canopy Green)",
+            "#FFB703 (Ripe Mango Gold)",
+            "#0096C7 (Clear Canal Blue)",
+            "#8D5B4C (Banyan Bark Brown)",
+            "#FFF8E7 (Sunlight Cream)"
+          ],
+          "character_design": "Kavi the spotted fawn (curious ears, warm chestnut coat with cream spots), a lively flock of emerald parakeets, a wise spectacled Barn Owl perched on a banyan limb, and cheerful tree frogs patrolling the garden beds.",
+          "motion_graphics_and_icons": "Glowing shield-leaves deflecting cartoon rainstorm clouds and tiny buzzing beetles, turning into sprouting mango and grain counters that climb steadily upward."
+        },
+        "audio_direction": {
+          "bgm": "Opens with airy wooden flute and sparkling harp arpeggios (102 BPM) over forest birdsong; bounces into a playful marimba and acoustic guitar fable rhythm at 0:11; transitions to calm carnatic flute and santoor at 0:24; blooms into a warm orchestral nature finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Fluttering parakeet wings + bright hilltop wind chime"
+            },
+            {
+              "time": "0:06",
+              "cue": "Soft deer hoof-taps on mossy grass + babbling brook"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft owl hoot + playful frog 'ribbit!' shooing a buzzing beetle away"
+            },
+            {
+              "time": "0:19",
+              "cue": "Popping fruit-blossom chimes as golden mangoes ripen"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + gentle harp glissando"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful chorus of birdsong + warm acoustic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Friendly rounded white lettering with forest-green outline and '#FFB703' ripe-mango gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Perched on a misty hilltop branch, emerald parakeets and a spotted fawn gaze down at a sunlit valley sparkling with golden mango trees and silver streams.",
+            "graphics_and_overlays": "Soft glowing pointer over the valley: 'THE MOST ADMIRED VALLEY'",
+            "audio_and_sfx": "Wing flutters + shimmering harp swell.",
+            "on_screen_caption_en": "From the hilltop, every bird spotted the same gleaming valley."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Spotted fawn Kavi trots into Banyan Grove beside parakeets, marveling at heavy fruit branches and lush clover while looking around for the secret behind so much plenty.",
+            "graphics_and_overlays": "Curiosity bubble over Kavi: 'How does this grove grow so much?'",
+            "audio_and_sfx": "Playful marimba + gentle stream trickle.",
+            "on_screen_caption_en": "Fawn Kavi wondered how Banyan Grove stayed so rich and full."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Barn Owl sweeps a wing across three lively scenes: clear water channels nourishing roots, tree frogs gently shooing leaf-eating beetles, and sturdy hedges protecting young sprouts.",
+            "graphics_and_overlays": "Three green check-shields pop up: 'Steady Water · No Pests · Safe Sprouts!'",
+            "audio_and_sfx": "Owl hoot + frog ribbit + gentle water splash.",
+            "on_screen_caption_en": "Clear streams, watchful frogs, and sturdy hedges kept harm away!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Protected from pests and ruin, the orchard bursts with blossoms and ripe fruit while friendly animals from neighboring hills arrive to admire the thriving valley.",
+            "graphics_and_overlays": "Glowing flow: 'Free from Harm ➔ Abundant Harvest ➔ Admired by All!'",
+            "audio_and_sfx": "Blossom chimes + soaring bamboo flute.",
+            "on_screen_caption_en": "Safe from ruin, the grove bloomed—and everyone wished to live there."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls beneath the banyan canopy as dappled sunbeams highlight each Tamil seer in 4+3 rhythm with a bouncing golden leaf marker.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + bouncing mango-gold karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical flute and santoor accompanying crisp Kural recitation.",
+            "on_screen_caption_en": "பெரும்பொருளால் பெட்டக்க தாகி அருங்கேட்டால் / ஆற்ற விளைவது நாடு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "The orchard widens into a vibrant countryside of healthy farms, clean water tanks, and bustling markets where visitors arrive with smiles, shielded by a gentle emerald dome from pests and storms.",
+            "graphics_and_overlays": "Clean icon summary: 'Rich Abundance + Protected from Pests & Harm = A Great Land'.",
+            "audio_and_sfx": "Warm strings + gentle percussive groove.",
+            "on_screen_caption_en": "A great land is admired for its wealth and thrives free from harm!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavi trots happily back up the sunlit ridge beside the parakeets, looking out over the gleaming valley again to loop seamlessly into Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #732 · Chapter 74: The Land (நாடு)'",
+            "audio_and_sfx": "Joyful birdsong + bright acoustic-orchestral finish.",
+            "on_screen_caption_en": "When abundance is guarded from harm, the whole world wants to visit."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 732,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Parimelazhagar's classical note on agricultural threats (வறட்சி, பூச்சிகள், விலங்குச் சேதம்) to life through a lively Tamil woodland fable of புள்ளிமான் கவி, பச்சைக்கிளிகள், மற்றும் ஆலமர ஆந்தை.",
+          "hook_0_to_3s": "மலை உச்சியிலிருந்து பார்த்த காட்டுப் பறவைகள் எல்லாமே ஒரே பசுமைப் பள்ளத்தாக்கைத்தான் கவனித்தன.",
+          "story": "கீழே தெரிந்த ஆலமரத் தோப்பில் மாமரக் கிளைகள் பழங்களின் பாரத்தால் தாழ்ந்திருந்தன; தெளிந்த நீரோடை ஓரம் பசுமை செழித்தது. பச்சைக்கிளிகளோடு இறங்கி வந்த புள்ளிமான் கவி, 'இந்த ஒரு பள்ளத்தாக்கு மட்டும் எப்படி இவ்வளவு வளமாக இருக்கிறது?' என்று வியந்தது. கிளையில் அமர்ந்த ஆந்தை தன் சிறகால் சுட்டிக்காட்டியது—சீரான நீர்வழி வறட்சியைத் தடுத்தது, தவளைகளும் பறவைகளும் இலை தின்னும் பூச்சிகளை விரட்டின, வலுவான வேலி தளிர்களைக் காத்தது. எந்தக் கேடும் அண்டாததால் பழங்கள் இருமடங்கு விளைந்தன; மூன்று மலை தாண்டியும் விலங்குகள் அங்கு வர விரும்பின.",
+          "kural_recitation": {
+            "tamil_text": "பெரும்பொருளால் பெட்டக்க தாகி அருங்கேட்டால்\nஆற்ற விளைவது நாடு.",
+            "native_pronunciation_guide": "பெரும்-பொரு-ளால் · பெட்-டக்-க · தா-கி · அருங்-கேட்-டா | லாற்-ற · விளை-வ-து · நா-டு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மிக்க பொருள் வளம் கொண்டதால் பிற ஊராரும் விரும்பத்தக்கதாக இருப்பதும், வறட்சி, பூச்சித் தொல்லை போன்ற கேடுகள் இல்லாமல் மிகுந்த விளைச்சலைத் தருவதுமே சிறந்த நாடு என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "கேடுகளிலிருந்து காக்கப்படும் வளத்தைக் காண உலகமே விரும்பி வரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மலை உச்சியிலிருந்து பறவைகள் ஒரே பசுமைப் பள்ளத்தாக்கைப் பார்த்தன."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆலமரத் தோப்பு எப்படி இவ்வளவு வளமாக இருக்கிறது என கவி வியந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நீர்வழி, தவளைகள், வேலி எல்லாம் தோப்பைக் கேடில்லாமல் காத்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பாதுகாப்பான தோப்பு செழித்தது; எல்லாரும் அங்கு வர விரும்பினர்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பெரும்பொருளால் பெட்டக்க தாகி அருங்கேட்டால் / ஆற்ற விளைவது நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வளத்தால் விரும்பப்படுவதும் கேடின்றி விளைவதுமே சிறந்த நாடு!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "கேடுகளிலிருந்து காக்கப்படும் வளத்தைக் காண உலகமே விரும்பி வரும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 732,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a sunlit forest-orchard animal fable to convey Thiruvalluvar's teaching on abundant wealth desired by others (பெரும்பொருளால் பெட்டக்கதாகி) and rich harvests protected from pests and calamities (அருங்கேட்டால் ஆற்ற விளைவது).",
+          "hook_0_to_3s": "From the hilltop, every hungry bird in the forest spotted the same gleaming valley.",
+          "story": "Below the ridge stretched Banyan Grove, where mango branches bent low with sweet fruit and clover bloomed thick beside clear streams. A spotted fawn named Kavi trotted down with a flock of green parakeets, wondering how one valley could stay so rich. Old Barn Owl pointed with a wing: clean canals kept droughts away, watchful owls and frogs kept hungry beetles from chewing the leaves, and sturdy thorn hedges stopped wild boars from trampling the sprouts. Because nothing ruined the grove, its fruit grew twice as plentiful—and creatures from three hills away wished to live there.",
+          "kural_recitation": {
+            "tamil_text": "பெரும்பொருளால் பெட்டக்க தாகி அருங்கேட்டால்\nஆற்ற விளைவது நாடு.",
+            "native_pronunciation_guide": "PE-rum-po-ru-laal PET-tuk-ka THAA-gi A-run-get-taal / AAT-ra VI-lai-va-dhu NAA-du"
+          },
+          "meaning": "Thiruvalluvar explains that a wonderful land has two linked gifts: first, its rich resources and abundance make even people from other places admire and desire it; second, because it is kept safe from pests, harsh calamities, and harm, its fields yield plentifully season after season.",
+          "closing_line": "When abundance is guarded from harm, the whole world wants to visit.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "From the hilltop, every bird spotted the same gleaming valley."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Fawn Kavi wondered how Banyan Grove stayed so rich and full."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Clear streams, watchful frogs, and sturdy hedges kept harm away!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Safe from ruin, the grove bloomed—and everyone wished to live there."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பெரும்பொருளால் பெட்டக்க தாகி அருங்கேட்டால் / ஆற்ற விளைவது நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A great land is admired for its wealth and thrives free from harm!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "When abundance is guarded from harm, the whole world wants to visit."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 733,
+      "chapter_number": 74,
+      "chapter_name_tamil": "நாடு",
+      "chapter_name_english": "The Land",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "When Twelve Extra Kids Landed at Our Fair Stall",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "A resilient, strong land welcomes sudden heavy burdens—even when neighbors arrive needing shelter—and still fulfills its full duty to the community cheerfully.",
+      "master_script": {
+        "hook_0_to_3s": "\"Move the crates—all twelve kids from Room Four just landed at our stall!\"",
+        "story": "At the school harvest fair, ten-year-old Kabir and nine-year-old Meera were running their mango-juice and book-swap booth when a sudden gust blew down Room Four's tent. Twelve kids hurried over carrying wobbling crates of crafts and zero shade. \"We can't fit them AND still fill our full library-fund jar,\" Kabir muttered. Meera slid a bench aside. \"Watch us.\" They widened their counter, split the pouring duties, and turned both classes into one bustling team. By closing bell, everyone from Room Four had shelter, every customer left happy, and Kabir dropped their full promised share into the school library jar.",
+        "kural_narration": {
+          "tamil_line1": "பொறையொருங்கு மேல்வருங்கால் தாங்கி இறைவற்கு",
+          "tamil_line2": "இறையொருங்கு நேர்வது நாடு.",
+          "pronunciation_syllables": "Po-rai-yo-run-gu Mel-va-run-gaal Thaan-gi I-rai-var-ku | I-rai-yo-run-gu Ner-va-dhu Naa-du",
+          "iso_15919": "poṟaiyoruṅku mēlvaruṅkāl tāṅki iṟaivaṟku / iṟaiyoruṅku nērvatu nāṭu.",
+          "recitation_cadence_note": "Resilient, rhythmic, confident tempo (~88 BPM). Emphasize the parallel wordplay between 'Poraiyorungu' (all burdens together) and 'Iraiyorungu' (full tribute/share together), with a steady pause after 'iraivarku'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says a truly strong country is like a steady, generous host: even when heavy burdens—such as newcomers fleeing drought or trouble—arrive all at once, it supports them bravely without collapsing, and still pays its full, fair share to keep the whole kingdom running.",
+        "memorable_closing_line": "True strength welcomes extra burdens and still keeps every promise."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lively 2.5D modern storybook animation with sunny school-courtyard bunting, colorful wooden booths, crisp comic motion lines, and expressive peer banter.",
+          "color_palette": [
+            "#F4A261 (Sunny Fair Marigold)",
+            "#2B9348 (Courtyard Canopy Green)",
+            "#457B9D (Library Jar Blue)",
+            "#E63946 (Bunting Coral Red)",
+            "#FFFDF7 (Chalkboard Cream)"
+          ],
+          "character_design": "Kabir (age 10): energetic boy in a rolled-sleeve denim shirt and apron holding a juice pitcher; Meera (age 9): quick-thinking girl with twin braids, striped tee, and a clipboard; plus a lively group of Room Four classmates carrying cardboard craft boxes.",
+          "motion_graphics_and_icons": "Bouncing comic speech bubbles, an expanding stall-capacity meter that stretches smoothly without cracking, and a glowing blue library jar filling cleanly to the 100% line."
+        },
+        "audio_direction": {
+          "bgm": "Starts with a brisk acoustic-guitar and hand-clap school-fair groove (110 BPM); adds playful percussive urgency when Room Four's tent blows over; locks into an upbeat teamwork rhythm at 0:12; calms into warm carnatic veena and flute at 0:24; resolves with a triumphant brass-and-guitar cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Wooden crate slide + whoosh of wind flapping tent fabric"
+            },
+            {
+              "time": "0:05",
+              "cue": "Clattering cardboard boxes + bustling fair crowd murmur"
+            },
+            {
+              "time": "0:12",
+              "cue": "Sturdy wooden bench sliding into place + crisp high-five clap"
+            },
+            {
+              "time": "0:19",
+              "cue": "Bright clink of coins filling the glass library jar to the brim"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + soft mridangam pulse"
+            },
+            {
+              "time": "0:43",
+              "cue": "School closing bell ring + cheerful crowd applause"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean bold white sans-serif with navy-blue outline and '#F4A261' sunny marigold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A gust of wind sends colorful bunting fluttering as Kabir widens his eyes and slides a wooden juice crate across the table while twelve kids from Room Four hurry toward their booth.",
+            "graphics_and_overlays": "Dynamic comic banner: 'UNEXPECTED CROWD INCOMING!'",
+            "audio_and_sfx": "Wind gust + crate slide + brisk guitar strum.",
+            "on_screen_caption_en": "\"Move the crates—all twelve kids from Room Four just landed here!\""
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Room Four's collapsed canopy sits in the background while classmates carry stacked craft crates to Kabir and Meera's small booth. Kabir glances anxiously at their half-full 'School Library Jar'.",
+            "graphics_and_overlays": "Split thought-bubble: '12 Extra Friends' vs. 'Full Library Jar Promise'.",
+            "audio_and_sfx": "Box clatter + hurried pizzicato beat.",
+            "on_screen_caption_en": "Room Four's tent blew down—could Kabir and Meera handle both?"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Meera grins and pulls out an extra folding table; Kabir hands pitchers to two newcomers, and both classes work shoulder-to-shoulder serving mango juice and swapping books smoothly.",
+            "graphics_and_overlays": "Expanding teamwork bar glowing green: 'SHARING THE LOAD TOGETHER!'",
+            "audio_and_sfx": "Bench slide + rhythmic pouring + happy laughter.",
+            "on_screen_caption_en": "Meera slid out a bench, and both classes became one buzzing team."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "At closing bell, everyone from Room Four is dry and smiling under the shared canopy as Kabir drops the final stack of coins into the library jar, hitting the full-share mark.",
+            "graphics_and_overlays": "Jar meter hits '100% PROMISE KEPT!' and morphs into the golden scroll.",
+            "audio_and_sfx": "Crisp coin clinks + warm rising flute chord.",
+            "on_screen_caption_en": "They sheltered every guest and still kept their full promise."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls across the sunlit fair courtyard. Each Tamil seer lights up in 4+3 cadence with a bouncing golden coin-spark karaoke marker.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + bouncing marigold highlight + phonetic guide.",
+            "audio_and_sfx": "Classical veena and flute accompanying steady Kural recitation.",
+            "on_screen_caption_en": "பொறையொருங்கு மேல்வருங்கால் தாங்கி இறைவற்கு / இறையொருங்கு நேர்வது நாடு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A storybook map shows travelers from a drought-hit hill arriving at a welcoming neighboring land that offers warm homes and food while still delivering its full harvest share to the town hall.",
+            "graphics_and_overlays": "Clear icon flow: 'Welcome Sudden Burdens + Fulfill Full Duty = Resilient Land'.",
+            "audio_and_sfx": "Warm orchestral strings + steady acoustic rhythm.",
+            "on_screen_caption_en": "A strong land supports sudden burdens and still fulfills its full duty!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kabir, Meera, and their Room Four friends clink paper mango-juice cups under the fluttering bunting as a breeze lifts a banner cleanly back into Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #733 · Chapter 74: The Land (நாடு)'",
+            "audio_and_sfx": "Closing bell + cheerful crowd cheer + upbeat finish.",
+            "on_screen_caption_en": "True strength welcomes extra burdens and still keeps every promise."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 733,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures the crisp peer dialogue between கபீர் and மீரா at a பள்ளி விழா (school fair), vividly illustrating Solomon Pappaiya's and Mu. Varadarajan's commentary on sheltering newcomers while joyfully paying one's full share.",
+          "hook_0_to_3s": "\"பெட்டிகளை நகர்த்து! நான்காம் வகுப்புப் பிள்ளைகள் பன்னிரண்டு பேரும் நம்ம கடைக்கு வந்துட்டாங்க!\"",
+          "story": "பள்ளி விழாவில் பத்து வயது கபீரும் ஒன்பது வயது மீராவும் மாம்பழச் சாறு மற்றும் புத்தகக் கடை நடத்தி வந்தனர். திடீரென வீசிய காற்றில் நான்காம் வகுப்புக் கூடாரம் சரிந்துவிட்டது. நிழல் தேடி பன்னிரண்டு மாணவர்கள் கைவினைப் பெட்டிகளோடு ஓடி வந்தனர். \"இவங்களுக்கும் இடம் கொடுத்துட்டு, நூலக நிதி உண்டியலையும் முழுசா நிரப்ப முடியாது\" என்றான் கபீர். மீரா ஒரு மேசையை இழுத்துப் போட்டாள். \"சேர்ந்து செஞ்சு பார்ப்போம்!\" இரு வகுப்புகளும் ஒரே அணியாகச் செயல்பட்டு அனைவருக்கும் இடமும் தந்து, விழா முடிவில் வாக்களித்த முழுப் பங்கையும் உண்டியலில் சேர்த்தனர்.",
+          "kural_recitation": {
+            "tamil_text": "பொறையொருங்கு மேல்வருங்கால் தாங்கி இறைவற்கு\nஇறையொருங்கு நேர்வது நாடு.",
+            "native_pronunciation_guide": "பொறை-யொருங்-கு · மேல்-வருங்-கால் · தாங்-கி · இறை-வற் | கிறை-யொருங்-கு · நேர்-வ-து · நா-டு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிற இடங்களிலிருந்து துயரத்தால் மக்கள் ஒரே நேரத்தில் குடியேறுவது போன்ற பெரிய சுமைகள் தன்மேல் வந்தாலும், அவற்றை மனமுவந்து தாங்கிக்கொண்டு, அரசுக்குச் செலுத்த வேண்டிய முழுப் பங்கையும் தவறாமல் தருவதே சிறந்த நாடு என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "புதிய சுமைகளையும் வரவேற்று, கொடுத்த வாக்கையும் காப்பதே உண்மையான வலிமை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"பெட்டிகளை நகர்த்து! நான்காம் வகுப்புப் பிள்ளைகள் எல்லாரும் வந்துட்டாங்க!\""
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கூடாரம் சரிந்ததும் கபீரும் மீராவும் இரண்டையும் சமாளிப்பார்களா?"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மீரா மேசையை இழுத்துப் போட, இரு வகுப்புகளும் ஒரே அணியாயின."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அனைவருக்கும் இடம் தந்து, முழு நிதியையும் உண்டியலில் சேர்த்தனர்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பொறையொருங்கு மேல்வருங்கால் தாங்கி இறைவற்கு / இறையொருங்கு நேர்வது நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சுமைகளைத் தாங்கி, முழுப் பங்கையும் தருவதே வலிமையான நாடு!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "புதிய சுமைகளையும் வரவேற்று, வாக்கையும் காப்பதே உண்மையான வலிமை."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 733,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's classical civic resilience—bearing sudden influxes of people from neighboring regions (பொறையொருங்கு மேல்வருங்கால் தாங்கி) while still paying full tribute/contribution (இறையொருங்கு நேர்வது)—into relatable sibling/peer teamwork at a school harvest fair.",
+          "hook_0_to_3s": "\"Move the crates—all twelve kids from Room Four just landed at our stall!\"",
+          "story": "At the school harvest fair, ten-year-old Kabir and nine-year-old Meera were running their mango-juice and book-swap booth when a sudden gust blew down Room Four's tent. Twelve kids hurried over carrying wobbling crates of crafts and zero shade. \"We can't fit them AND still fill our full library-fund jar,\" Kabir muttered. Meera slid a bench aside. \"Watch us.\" They widened their counter, split the pouring duties, and turned both classes into one bustling team. By closing bell, everyone from Room Four had shelter, every customer left happy, and Kabir dropped their full promised share into the school library jar.",
+          "kural_recitation": {
+            "tamil_text": "பொறையொருங்கு மேல்வருங்கால் தாங்கி இறைவற்கு\nஇறையொருங்கு நேர்வது நாடு.",
+            "native_pronunciation_guide": "PO-rai-yo-run-gu MEL-va-run-gaal THAAN-gi I-rai-var-ku / I-rai-yo-run-gu NER-va-dhu NAA-du"
+          },
+          "meaning": "Thiruvalluvar says a truly strong country is like a steady, generous host: even when heavy burdens—such as newcomers fleeing drought or trouble—arrive all at once, it supports them bravely without collapsing, and still pays its full, fair share to keep the whole kingdom running.",
+          "closing_line": "True strength welcomes extra burdens and still keeps every promise.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Move the crates—all twelve kids from Room Four just landed here!\""
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Room Four's tent blew down—could Kabir and Meera handle both?"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Meera slid out a bench, and both classes became one buzzing team."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "They sheltered every guest and still kept their full promise."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பொறையொருங்கு மேல்வருங்கால் தாங்கி இறைவற்கு / இறையொருங்கு நேர்வது நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A strong land supports sudden burdens and still fulfills its full duty!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "True strength welcomes extra burdens and still keeps every promise."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 734,
+      "chapter_number": 74,
+      "chapter_name_tamil": "நாடு",
+      "chapter_name_english": "The Land",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Quiet Secret of an Unbolted Town Gate",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "A truly blessed land runs peacefully day after day, untouched by severe hunger, relentless illness, and invading enemies.",
+      "master_script": {
+        "hook_0_to_3s": "Warm millet bread, laughing children in the lane, and an unbolted town gate at sunset.",
+        "story": "Walking home from violin practice along the Kaveri riverfront, eleven-year-old Ananya noticed three ordinary things she usually hurried past. At the corner bakery, fresh trays of warm millet flatbread steamed so brightly that nobody on the street went to bed hungry. Next door, the clean herbal clinic had empty waiting benches because fresh water and breezy courtyards kept lingering fevers away. And down by the old stone watchtower, the heavy wooden gate stood calmly open at dusk—no raiding armies waited beyond the hills. Ananya slowed her footsteps, realizing how rare ordinary peace truly is.",
+        "kural_narration": {
+          "tamil_line1": "உறுபசியும் ஓவாப் பிணியும் செறுபகையும்",
+          "tamil_line2": "சேரா தியல்வது நாடு.",
+          "pronunciation_syllables": "U-ru-pa-si-yum O-vaap Pi-ni-yum Se-ru-pa-kai-yum | Se-raa Thi-yal-va-dhu Naa-du",
+          "iso_15919": "uṟupaciyum ōvāp piṇiyum ceṟupakaiyum / cērā tiyalvatu nāṭu.",
+          "recitation_cadence_note": "Calm, reflective, clear tempo (~86 BPM). Articulate the three avoided hardships distinctly ('Urupasiyum · ovaap piniyum · serupakaiyum'), pause gently, and resolve serenely on 'seraa thiyalvadhu naadu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that the greatest blessing of a country is quiet, everyday safety: a land where fierce famine never empties the plates, endless sickness never weighs down the homes, and hostile invaders never disturb the peace.",
+        "memorable_closing_line": "Peaceful plates, healthy homes, and safe borders are the quiet riches of a great land."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Serene twilight 2.5D watercolor-and-gouache slice-of-life animation with glowing amber bakery lanterns, cool dusk lavender skies, and gentle riverside reflections.",
+          "color_palette": [
+            "#F4A261 (Warm Lantern Amber)",
+            "#5E548E (Twilight Sky Lavender)",
+            "#52B788 (Herbal Courtyard Mint)",
+            "#3D5A80 (Kaveri Dusk Blue)",
+            "#FDF8F0 (Warm Bread Cream)"
+          ],
+          "character_design": "Ananya (age 11): calm, observant girl in a cotton kurta with a violin case slung over her shoulder; a friendly neighborhood baker lifting warm trays; a tidy herbalist watering tulsi plants outside a quiet clinic; and an elderly gatekeeper sipping tea beside an open stone arch.",
+          "motion_graphics_and_icons": "Softly fading golden outline icons—a full warm bowl (No Famine), a bright green leaf-heart (No Relentless Illness), and a peaceful open arch (No Invading Foes)—floating gently like dusk fireflies."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a tender solo acoustic violin and gentle tanpura hum (84 BPM); weaves in warm cello and soft evening breeze at 0:11; transitions seamlessly into serene bamboo flute and veena for the Kural at 0:24; closes with a peaceful, glowing chamber-string chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft evening breeze + distant children's laughter + warm bakery sizzle"
+            },
+            {
+              "time": "0:06",
+              "cue": "Gentle footsteps on stone lane + friendly street greeting"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft water pouring on courtyard tulsi plants + calm evening crickets"
+            },
+            {
+              "time": "0:19",
+              "cue": "Quiet river lapping softly beside the open stone gate"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurling with delicate wind-chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm violin harmonic fading into peaceful twilight ambience"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded warm-white font with deep twilight-blue outline and '#F4A261' lantern-amber karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Three quick, poetic dusk vignettes glide past: steaming golden millet bread on a tray, children tossing a ball down a lantern-lit lane, and an old stone town gate resting wide open against a pink sunset.",
+            "graphics_and_overlays": "Soft amber title whisper: 'THREE QUIET BLESSINGS'",
+            "audio_and_sfx": "Gentle solo violin + warm evening street ambience.",
+            "on_screen_caption_en": "Warm bread, laughing kids, and an unbolted town gate at sunset."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Walking home with her violin case along the riverside lane, eleven-year-old Ananya pauses by the glowing bakery where neighbors pick up warm loaves and share extra buns with a traveler.",
+            "graphics_and_overlays": "Soft icon glow: 'Warm Plates · Free from Fierce Hunger'.",
+            "audio_and_sfx": "Soft footsteps + warm oven crackle + cello swell.",
+            "on_screen_caption_en": "Walking home, Ananya noticed the bakery kept every plate full."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Passing the spotless neighborhood clinic with empty benches and blooming tulsi pots, Ananya then looks toward the open riverside watchtower where the calm hills glow violet with zero threat.",
+            "graphics_and_overlays": "Two soft badges appear: 'Healthy Homes' · 'Safe, Peaceful Borders'.",
+            "audio_and_sfx": "Evening crickets + gentle river breeze.",
+            "on_screen_caption_en": "The clinic benches sat empty, and the watchtower gate stood open."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ananya pauses by the river balustrade, breathing in the calm evening as warm fireflies rise from the water to unfurl the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Gentle text arc: 'Ordinary Peace Is a Country's Greatest Treasure'.",
+            "audio_and_sfx": "Delicate wind-chime + serene bamboo flute.",
+            "on_screen_caption_en": "Ananya realized how rare and precious ordinary peace truly is."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls over the calm twilight river. Each Tamil seer glows in 4+3 rhythm with a drifting golden firefly karaoke pointer.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + lantern-amber karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical bamboo flute and veena accompanying tranquil Kural recitation.",
+            "on_screen_caption_en": "உறுபசியும் ஓவாப் பிணியும் செறுபகையும் / சேரா தியல்வது நாடு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A serene aerial glide over the whole riverside town shows families eating dinner together, clean water wells sparkling, and peaceful hills guarding the horizon under early stars.",
+            "graphics_and_overlays": "Clean summary triad: 'No Famine · No Relentless Illness · No Invading Foes = A Great Land'.",
+            "audio_and_sfx": "Warm chamber strings + gentle flute counter-melody.",
+            "on_screen_caption_en": "A great land lives free from famine, endless illness, and invaders."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ananya walks softly toward her lit front porch as the sunset lanterns glow golden across the lane, fading smoothly back into the warm bread and open gate of Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #734 · Chapter 74: The Land (நாடு)'",
+            "audio_and_sfx": "Peaceful violin harmonic + warm evening fade.",
+            "on_screen_caption_en": "Peaceful plates, healthy homes, and safe borders are quiet riches."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 734,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Evokes a serene காவிரிக் கரை (Kaveri riverside) dusk walk where eleven-year-old அனன்யா notices the quiet absence of பசி (hunger), பிணி (disease), and பகை (hostile invasion).",
+          "hook_0_to_3s": "சூடான சிறுதானிய அடை, தெருவில் சிரிக்கும் குழந்தைகள், மாலையிலும் பூட்டப்படாத ஊர் வாயில்.",
+          "story": "காவிரிக் கரையோரம் வயலின் வகுப்பு முடிந்து நடந்து வந்த பதினொரு வயது அனன்யா, வழக்கமாகக் கவனிக்காமல் போகும் மூன்று காட்சிகளைப் பார்த்தாள். முனைக் கடையில் சுடச்சுட சிறுதானிய அடை தயாராகி, ஊரில் யாரும் பசியோடு தூங்காமல் இருந்தனர். பக்கத்துத் தூய்மையான மருந்தகத்தின் காத்திருப்பு இருக்கைகள் காலியாக இருந்தன—நல்ல நீரும் காற்றோட்டமும் நீங்காத நோய்களை அண்டவிடவில்லை. பழைய கல் கோபுரத்தின் மரக் கதவு மாலையிலும் அமைதியாகத் திறந்திருந்தது; மலைக்கு அப்பால் எந்தப் பகைவரும் இல்லை. சாதாரண அமைதி எவ்வளவு பெரிய செல்வம் என்பதை அனன்யா உணர்ந்தாள்.",
+          "kural_recitation": {
+            "tamil_text": "உறுபசியும் ஓவாப் பிணியும் செறுபகையும்\nசேரா தியல்வது நாடு.",
+            "native_pronunciation_guide": "உறு-பசி-யு · மோ-வாப் · பிணி-யும் · செறு-பகை-யும் | சே-ரா · தியல்-வ-து · நா-டு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மிக்க பசியும், நீங்காமல் வாட்டும் நோயும், வெளியிலிருந்து வந்து அழிவு செய்யும் பகையும் தன்னிடம் சேராமல் இனிமையாக நடைபெறுவதே சிறந்த நாடு என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "பசியற்ற தட்டு, நோயற்ற இல்லம், பகையற்ற எல்லை—இவையே நாட்டின் அமைதியான செல்வம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சூடான அடை, சிரிக்கும் குழந்தைகள், பூட்டப்படாத ஊர் வாயில்."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஊரில் யாரும் பசியோடு தூங்காததை அனன்யா கவனித்தாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மருந்தகம் காலியாக இருந்தது; ஊர் வாயில் அமைதியாகத் திறந்திருந்தது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அன்றாட அமைதி எவ்வளவு அரிய செல்வம் என்பதை அவள் உணர்ந்தாள்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உறுபசியும் ஓவாப் பிணியும் செறுபகையும் / சேரா தியல்வது நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பசி, நீங்காத நோய், பகை இல்லாமல் இயங்குவதே சிறந்த நாடு."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பசியற்ற தட்டு, நோயற்ற இல்லம், பகையற்ற எல்லையே அமைதியான செல்வம்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 734,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's three classic markers of civic peace—freedom from severe famine (உறுபசி), relentless disease (ஓவாப் பிணி), and invading foes (செறுபகை)—as a quiet twilight walk noticing the everyday blessings of a safe town.",
+          "hook_0_to_3s": "Warm millet bread, laughing children in the lane, and an unbolted town gate at sunset.",
+          "story": "Walking home from violin practice along the Kaveri riverfront, eleven-year-old Ananya noticed three ordinary things she usually hurried past. At the corner bakery, fresh trays of warm millet flatbread steamed so brightly that nobody on the street went to bed hungry. Next door, the clean herbal clinic had empty waiting benches because fresh water and breezy courtyards kept lingering fevers away. And down by the old stone watchtower, the heavy wooden gate stood calmly open at dusk—no raiding armies waited beyond the hills. Ananya slowed her footsteps, realizing how rare ordinary peace truly is.",
+          "kural_recitation": {
+            "tamil_text": "உறுபசியும் ஓவாப் பிணியும் செறுபகையும்\nசேரா தியல்வது நாடு.",
+            "native_pronunciation_guide": "OO-ru-pa-si-yum O-vaap PI-ni-yum SE-ru-pa-gai-yum / SE-raa THI-yal-va-dhu NAA-du"
+          },
+          "meaning": "Thiruvalluvar teaches that the greatest blessing of a country is quiet, everyday safety: a land where fierce famine never empties the plates, endless sickness never weighs down the homes, and hostile invaders never disturb the peace.",
+          "closing_line": "Peaceful plates, healthy homes, and safe borders are the quiet riches of a great land.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Warm bread, laughing kids, and an unbolted town gate at sunset."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Walking home, Ananya noticed the bakery kept every plate full."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The clinic benches sat empty, and the watchtower gate stood open."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Ananya realized how rare and precious ordinary peace truly is."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உறுபசியும் ஓவாப் பிணியும் செறுபகையும் / சேரா தியல்வது நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A great land lives free from famine, endless illness, and invaders."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Peaceful plates, healthy homes, and safe borders are quiet riches."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 735,
+      "chapter_number": 74,
+      "chapter_name_tamil": "நாடு",
+      "chapter_name_english": "The Land",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "How One Cardboard Kingdom Pancaked From the Inside",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "A truly peaceful land stays united and strong because it is free from warring factions, ruinous inner rivalry, and reckless troublemakers who disrupt fair leadership.",
+      "master_script": {
+        "hook_0_to_3s": "SNAP! CRASH! One tugged rope just flattened the tallest cardboard kingdom on Banyan Lane.",
+        "story": "No windstorm touched it. Inside the backyard fort, eight kids had split into three rival clubs—the Roof Squad, the Flag Guild, and the Tape Patrol—arguing over who ruled the turret! Worse, two sneaky rivals kept secretly loosening each other's tape seams while a rowdy prankster kept swiping Captain Dev's blueprint and blowing kazoo blasts whenever he tried to give directions. One tug on a corner twine—WHOOSH!—cardboard towers, paper crowns, and pillow bricks pancaked into a hilarious heap. Crawling out from under a cereal-box battlement, everyone burst out laughing and agreed: next fort, one team, zero sabotage.",
+        "kural_narration": {
+          "tamil_line1": "பல்குழுவும் பாழ்செய்யும் உட்பகையும் வேந்தலைக்கும்",
+          "tamil_line2": "கொல்குறும்பும் இல்லது நாடு.",
+          "pronunciation_syllables": "Pal-ku-zhu-vum Paazh-sey-yum Ut-pa-kai-yum Ven-dha-laik-kum | Kol-ku-rum-pum Il-la-dhu Naa-du",
+          "iso_15919": "palkuḻuvum pāḻceyyum uṭpakaiyum vēntalaikkum / kolkuṟumpum illatu nāṭu.",
+          "recitation_cadence_note": "Crisp, clear, emphatic tempo (~88 BPM). Give distinct rhythmic punch to the three internal dangers—'Palkuzhuvum', 'paazhseyyum utpakaiyum', and 'vendhalaikkum kolkurumpum'—pause cleanly, and land with calm relief on 'illadhu naadu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns that a country's biggest danger often hides inside its own walls. A truly great land has no warring rival cliques tearing people apart, no sneaky inner enemies ruining it from within, and no destructive troublemakers harassing fair leaders.",
+        "memorable_closing_line": "A fort falls from inside long before any storm hits its walls."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bouncy 2.5D slapstick cartoon animation with corrugated cardboard textures, bright masking-tape banners, exaggerated comic physics, and sunlit backyard greenery.",
+          "color_palette": [
+            "#DDA15E (Cardboard Fort Kraft)",
+            "#E63946 (Rival Flag Red)",
+            "#1D3557 (Blueprint Navy)",
+            "#52B788 (Backyard Lawn Green)",
+            "#FFF8E8 (Masking Tape Cream)"
+          ],
+          "character_design": "Captain Dev (age 9, wearing a paper crown and clutching a rolled blue fort-plan), plus lively neighborhood kids wearing silly rival badges ('Roof Squad', 'Flag Guild', 'Tape Patrol') and a cheeky prankster holding a bright plastic kazoo.",
+          "motion_graphics_and_icons": "Comic 'SNAP!' and 'WHOOSH!' sound-burst stickers, three red X-stamps over 'Rival Cliques · Inner Sabotage · Disruptive Troublemakers', snapping into a single sturdy golden-green unity crest."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a goofy pizzicato-and-xylophone slapstick caper beat (116 BPM) as the cardboard fort wobbles and collapses; shifts to a cheerful whistling-and-ukulele rebuild groove at 0:18; settles into focused carnatic flute and veena at 0:24; ends with an upbeat, harmonious band cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Twangy rope snap + comical hollow cardboard crash + boing!"
+            },
+            {
+              "time": "0:06",
+              "cue": "Tape ripping sounds + comical bickering chatter"
+            },
+            {
+              "time": "0:11",
+              "cue": "Silly kazoo toot interrupting a whistle + wobbling creak"
+            },
+            {
+              "time": "0:17",
+              "cue": "Giant soft pillow-pile POOF! + kids giggling as they pop out"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurling + crisp mridangam cadence"
+            },
+            {
+              "time": "0:43",
+              "cue": "Team cheer + sturdy cardboard tap-tap-tap of united rebuilding"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Chunky comic-friendly white font with blueprint-navy outline and '#DDA15E' kraft-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A towering three-story cardboard castle in a sunny backyard snaps a corner string and pancakes dramatically straight down into a cloud of cushions while paper crowns bounce into the air.",
+            "graphics_and_overlays": "Comic action bursts: 'SNAP!' · 'CRASH!'",
+            "audio_and_sfx": "Rope twang + hollow cardboard crash + springy boing.",
+            "on_screen_caption_en": "SNAP! CRASH! One tug just flattened the cardboard kingdom!"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rewind lines zip back two minutes: three bickering mini-clubs wave competing cardboard flags while two sneaky rivals peel off each other's masking-tape seams behind the walls.",
+            "graphics_and_overlays": "Three clashing badges pop up: 'Roof Squad vs. Flag Guild vs. Tape Patrol!'",
+            "audio_and_sfx": "Tape-ripping SFX + fast pizzicato chase rhythm.",
+            "on_screen_caption_en": "Three rival clubs argued and secretly loosened each other's tape!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A mischievous kid snatches Captain Dev's blueprint and blasts a plastic kazoo right as Dev tries to steady a leaning wall; the whole cardboard tower wobbles and folds neatly onto the pillows.",
+            "graphics_and_overlays": "Wobbling tilt-meter hits red: 'TOO MUCH TROUBLE INSIDE!'",
+            "audio_and_sfx": "Silly kazoo blast + dramatic creak + giant soft pillow POOF!",
+            "on_screen_caption_en": "One prankster swiped the plan—WHOOSH! Down came the whole fort!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kids pop their heads out from cereal-box battlements, laugh at their own mess, peel off their rival badges, and toss them into a recycling bin as the blueprints unroll into a golden scroll.",
+            "graphics_and_overlays": "Clean stamp: 'ONE TEAM · ZERO SABOTAGE!'",
+            "audio_and_sfx": "Lighthearted laughter + ukulele chord rising into flute.",
+            "on_screen_caption_en": "Crawling out, everyone agreed: next fort, one team, zero sabotage."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls across the sunny backyard. Each Tamil seer glows in 4+3 cadence with a bouncing golden star karaoke marker.",
+            "graphics_and_overlays": "Exact Tamil couplet on scroll + bouncing kraft-gold highlight + phonetic guide.",
+            "audio_and_sfx": "Classical flute and veena accompanying crisp Kural recitation.",
+            "on_screen_caption_en": "பல்குழுவும் பாழ்செய்யும் உட்பகையும் வேந்தலைக்கும் / கொல்குறும்பும் இல்லது நாடு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated storybook icons show a peaceful village standing sturdy and bright as three red X-shields sweep away warring cliques, sneaky inner betrayal, and reckless troublemakers.",
+            "graphics_and_overlays": "Clean graphic: 'No Warring Factions · No Inner Enmity · No Disruptive Troublemakers = A Great Land'.",
+            "audio_and_sfx": "Steady, uplifting strings and joyful percussion.",
+            "on_screen_caption_en": "A great land has no warring cliques, inner enemies, or troublemakers!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "All eight kids work together taping up a rock-solid new cardboard castle with one shared banner on top, standing proudly right before a playful quick-cut loops into Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #735 · Chapter 74: The Land (நாடு)'",
+            "audio_and_sfx": "Cheerful team shout + bright band finish.",
+            "on_screen_caption_en": "A fort falls from inside long before any storm hits its walls."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 735,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns the classic triad of பல்குழு (divisive factions), உட்பகை (internal sabotage), and வேந்தலைக்கும் கொல்குறும்பு (disruptive troublemakers) into a hilarious அட்டைப் பெட்டிக் கோட்டை (cardboard fort) collapse that children ages 5–12 immediately grasp.",
+          "hook_0_to_3s": "படார்! தடார்! ஒரே ஒரு கயிறு இழுப்பில் ஆலமரத் தெருவின் மிகப் பெரிய அட்டைப் பெட்டிக் கோட்டை தட்டையாகிவிட்டது!",
+          "story": "புயல் எதுவும் வீசவில்லை! தோட்டத்து அட்டைக் கோட்டைக்குள் எட்டுப் பிள்ளைகள் கூரை அணி, கொடி அணி, ஒட்டுநாடா அணி என மூன்று பிரிவுகளாகப் பிரிந்து சண்டை போட்டனர். அதோடு, இரண்டு போட்டி நண்பர்கள் ரகசியமாக ஒருவரின் ஒட்டுநாடாவை மற்றவர் பிரித்துவிட்டனர்; இன்னொரு குறும்புக்காரன் தலைவன் தேவின் வரைபடத்தை எடுத்துக்கொண்டு ஊதல் ஊதி குழப்பினான். மூலைக் கயிறு லேசாக இழுபட்டதும்—சர்ர்ரென்று!—அட்டைக் கோபுரமும் காகிதக் கிரீடமும் தலையணைக் குவியலில் சரிந்தன! சிரித்துக்கொண்டே வெளியே வந்த எல்லாரும் முடிவு செய்தனர்: அடுத்த கோட்டை ஒரே அணி, உள்ளே குறும்பு கிடையாது!",
+          "kural_recitation": {
+            "tamil_text": "பல்குழுவும் பாழ்செய்யும் உட்பகையும் வேந்தலைக்கும்\nகொல்குறும்பும் இல்லது நாடு.",
+            "native_pronunciation_guide": "பல்-குழு-வும் · பாழ்-செய்-யு · முட்-பகை-யும் · வேந்-தலைக்-கும் | கொல்-குறும்-பு · மில்-ல-து · நா-டு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிரிவினை உண்டாக்கும் பல குழுக்களும், உள்ளே இருந்தே பாழ்படுத்தும் உட்பகையும், நல்ல தலைமையைத் துன்புறுத்தி அமைதியைக் கெடுக்கும் தீய குறும்பர்களும் இல்லாமல் ஒற்றுமையாக இருப்பதே சிறந்த நாடு என்று திருவள்ளுவர் கூறுகிறார்.",
+          "closing_line": "புயல் தாக்கும் முன்பே, உள்ளே இருக்கும் பிரிவினை ஒரு கோட்டையை வீழ்த்திவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்! தடார்! ஒரே இழுப்பில் அட்டைப் பெட்டிக் கோட்டை தட்டையானது!"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மூன்று போட்டி அணிகள் ரகசியமாக ஒட்டுநாடாவைப் பிரித்தன!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வரைபடத்தைத் திருடி ஊதல் ஊத—சர்ர்ரென்று கோட்டையே சரிந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எல்லாரும் சிரித்துக்கொண்டே ஒரே அணியாக இருக்க முடிவு செய்தனர்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பல்குழுவும் பாழ்செய்யும் உட்பகையும் வேந்தலைக்கும் / கொல்குறும்பும் இல்லது நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிரிவினைக் குழு, உட்பகை, தீய குறும்பு இல்லாததே சிறந்த நாடு!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "புயல் தாக்கும் முன்பே, உள்ளே இருக்கும் பிரிவினை கோட்டையை வீழ்த்தும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 735,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's three internal threats to a nation—divisive factions (பல்குழு), ruinous internal enmity (பாழ்செய்யும் உட்பகை), and destructive troublemakers harassing leadership (வேந்தலைக்கும் கொல்குறும்பு)—into an age-appropriate slapstick backyard cardboard-fort collapse for ages 5–12.",
+          "hook_0_to_3s": "SNAP! CRASH! One tugged rope just flattened the tallest cardboard kingdom on Banyan Lane.",
+          "story": "No windstorm touched it. Inside the backyard fort, eight kids had split into three rival clubs—the Roof Squad, the Flag Guild, and the Tape Patrol—arguing over who ruled the turret! Worse, two sneaky rivals kept secretly loosening each other's tape seams while a rowdy prankster kept swiping Captain Dev's blueprint and blowing kazoo blasts whenever he tried to give directions. One tug on a corner twine—WHOOSH!—cardboard towers, paper crowns, and pillow bricks pancaked into a hilarious heap. Crawling out from under a cereal-box battlement, everyone burst out laughing and agreed: next fort, one team, zero sabotage.",
+          "kural_recitation": {
+            "tamil_text": "பல்குழுவும் பாழ்செய்யும் உட்பகையும் வேந்தலைக்கும்\nகொல்குறும்பும் இல்லது நாடு.",
+            "native_pronunciation_guide": "PUL-ku-zhu-vum PAAZH-sey-yum OOT-pa-gai-yum VEN-dha-laik-kum / KOL-ku-rum-pum IL-la-dhu NAA-du"
+          },
+          "meaning": "Thiruvalluvar warns that a country's biggest danger often hides inside its own walls. A truly great land has no warring rival cliques tearing people apart, no sneaky inner enemies ruining it from within, and no destructive troublemakers harassing fair leaders.",
+          "closing_line": "A fort falls from inside long before any storm hits its walls.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SNAP! CRASH! One tug just flattened the cardboard kingdom!"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Three rival clubs argued and secretly loosened each other's tape!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One prankster swiped the plan—WHOOSH! Down came the whole fort!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Crawling out, everyone agreed: next fort, one team, zero sabotage."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பல்குழுவும் பாழ்செய்யும் உட்பகையும் வேந்தலைக்கும் / கொல்குறும்பும் இல்லது நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A great land has no warring cliques, inner enemies, or troublemakers!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "A fort falls from inside long before any storm hits its walls."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 736,
+      "chapter_number": 74,
+      "chapter_name_tamil": "நாடு",
+      "chapter_name_english": "The Land",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Unshakeable Tamarind Tree on Kaveri Hill",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "The greatest land is one that stays safe from ruin and, even if a rare storm or hardship strikes, never loses its deep abundance and strength to bounce back.",
+      "master_script": {
+        "hook_0_to_3s": "CRACK! A fierce monsoon gale snapped two heavy branches right off the old tamarind tree on Kaveri Hill.",
+        "story": "For seasons, a colony of red squirrels and weaverbirds lived safely in that giant tamarind tree, shielded by its thick bark and deep roots from prowling hawks and dry winds. When a rare cyclone finally broke two outer limbs, little squirrel Chittu worried their whole pantry was finished. Yet by sunrise, the tree's deep roots drew up cool water, fresh green shoots pushed through the bark, and hundreds of sweet tamarind pods still hung heavy on every other bough, feeding the entire hillside without missing a single meal.",
+        "kural_narration": {
+          "tamil_line1": "கேடறியாக் கெட்ட இடத்தும் வளங்குன்றா",
+          "tamil_line2": "நாடென்ப நாட்டின் தலை.",
+          "pronunciation_syllables": "Kae-da-ri-yaak Ket-ta I-dat-thum Va-lan-gun-draa | Naa-den-ba Naat-tin Tha-lai",
+          "iso_15919": "kēṭaṟiyāk keṭṭa iṭattum vaḷaṅkuṉṟā / nāṭeṉpa nāṭṭiṉ talai.",
+          "recitation_cadence_note": "Steady, resilient tempo (~88 BPM). Deliver the opening 4 seers ('Kēṭaṟiyāk · keṭṭa · iṭattum · vaḷaṅkuṉṟā') with calm strength, pause cleanly after 'vaḷaṅkuṉṟā', and let 'nāṭeṉpa nāṭṭiṉ talai' ring out with proud, unhurried dignity."
+        },
+        "kid_friendly_meaning": "In Chapter 74, poet Thiruvalluvar describes what makes a country truly the finest of all. First, it stays protected from ruin and harm. Second, even if unexpected trouble ever arrives, its deep resources and spirit stay so strong that its abundance never shrinks!",
+        "memorable_closing_line": "True strength is standing safe in calm days and staying generous even after a storm."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm painterly 2.5D storybook fable animation with expressive woodland wildlife, rich monsoon-sky contrast giving way to golden sunrise light, and lush botanical textures.",
+          "color_palette": [
+            "#2D6A4F (Deep Tamarind Canopy Green)",
+            "#D97706 (Ripe Tamarind Amber)",
+            "#1D3557 (Monsoon Gale Indigo)",
+            "#F4A261 (Sunrise Hilltop Ochre)",
+            "#FAF3E0 (Warm Bark Cream)"
+          ],
+          "character_design": "Chittu, a nimble three-striped red-brown palm squirrel with a bushy tail and curious dark eyes, alongside golden weaverbirds perched near woven hanging nests on a grand, gnarled South Indian tamarind tree overlooking terraced green hills.",
+          "motion_graphics_and_icons": "Dynamic wind-swirl ribbons during the gale, glowing underground root-network cutaway pulsing with cyan-gold water, sprouting emerald leaf-pop animations, and an illuminated Olai Chuvadi scroll resting on a sunlit bough."
+        },
+        "audio_direction": {
+          "bgm": "Opens with dramatic low tabla rolls and rushing wind strings (110 BPM) during the storm; softens at 0:11 into warm acoustic guitar and bamboo flute as sunrise breaks; shifts at 0:24 to stately veena and mridangam for the Kural; lifts into a bright, hopeful strings-and-flute resolution at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp wooden branch crack + gusting monsoon wind whoosh"
+            },
+            {
+              "time": "0:07",
+              "cue": "Worried squirrel chatter + rustling leaves"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft sunrise chime + underground water-flow hum + crisp sprouting leaf pop"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful weaverbird chorus + warm acoustic strum"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep forest-indigo outline, crisp ivory fill, and '#D97706' / '#F4A261' amber-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A dramatic monsoon wind whips across Kaveri Hill; two outer branches snap off a towering tamarind tree as leaves whirl past the camera.",
+            "graphics_and_overlays": "Bold comic action burst: 'CRACK!' with wind-streak lines.",
+            "audio_and_sfx": "Branch snap + rushing wind + tight tabla roll.",
+            "on_screen_caption_en": "CRACK! A fierce gale snapped two branches off the old tree! 🌪️🌳"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Little squirrel Chittu peeks from a hollow trunk beside two weaverbirds, eyeing the fallen limbs and worried their safe hilltop home and food supply are ruined.",
+            "graphics_and_overlays": "Small thought-bubble above Chittu showing an empty acorn basket with a wobble.",
+            "audio_and_sfx": "Soft wind fading + hesitant squirrel squeaks + plucked strings.",
+            "on_screen_caption_en": "Chittu worried the storm had ruined their hillside pantry."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Golden morning light floods the hill. A gentle cutaway shows deep roots drinking cool earth-water while fresh green buds sprout and heavy clusters of tamarind pods gleam across the canopy.",
+            "graphics_and_overlays": "Glowing cyan-gold sap rising up the roots into fresh emerald shoots.",
+            "audio_and_sfx": "Warm bamboo flute melody + gentle sprout pops + birdsong.",
+            "on_screen_caption_en": "By sunrise, deep roots fed new shoots and full pods still hung thick!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Squirrels and birds share tamarind pods cheerfully across the unshaken boughs as the camera glides upward toward a golden palm-leaf scroll.",
+            "graphics_and_overlays": "Soft golden banner: 'Safe in Calm · Unshaken in Trouble'.",
+            "audio_and_sfx": "Rising santoor arpeggio transitioning into classical tone.",
+            "on_screen_caption_en": "Even after a rare storm, its abundance never shrank. 🌿"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An illuminated Olai Chuvadi unfurls over the sunlit green valley. Each Tamil seer glows in crisp 4+3 cadence with a drifting golden leaf marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing leaf karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear recitation.",
+            "on_screen_caption_en": "கேடறியாக் கெட்ட இடத்தும் வளங்குன்றா / நாடென்ப நாட்டின் தலை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A wide panoramic map of a thriving land: sturdy harbors, lush grain fields, and neighbors rebuilding a storm-bent bridge together without running short of food or hope.",
+            "graphics_and_overlays": "Clean badge flow: 'Protected from Ruin + Rich Even in Hardship = Crown of Lands'.",
+            "audio_and_sfx": "Uplifting strings + gentle chime accents.",
+            "on_screen_caption_en": "The finest land stays safe and keeps thriving even after hardship!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Chittu perches proudly on a sturdy tamarind limb under a clear golden sky, holding a ripe pod as a gentle breeze rustles the leaves back into the opening hilltop frame.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #736 · Chapter 74: The Land'.",
+            "audio_and_sfx": "Bright acoustic-orchestral cadence + cheerful bird trill.",
+            "on_screen_caption_en": "True strength stays safe in calm days and generous after a storm. ☀️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 736,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a natural Tamil woodland fable—காவிரி மலையின் பழைய புளியமரம், அணில்கள், தூக்கணாங்குருவிகள்—to convey 'கேடறியாமை' and 'வளங்குன்றாமை' clearly for young listeners.",
+          "hook_0_to_3s": "படார்! கடுமையான புயல் காற்றில் காவிரி மலையின் பழைய புளியமரத்திலிருந்து இரண்டு பெரிய கிளைகள் முறிந்து விழுந்தன.",
+          "story": "பல காலமாக அந்தப் பெரிய புளியமரம்தான் அணில்களுக்கும் தூக்கணாங்குருவிகளுக்கும் பாதுகாப்பான வீடாக இருந்தது. அதன் உறுதியான பட்டையும் ஆழமான வேர்களும் பருந்துகளிடமிருந்தும் வறட்சியிலிருந்தும் அவற்றைக் காத்தன. அபூர்வமாக வீசிய புயலில் இரண்டு கிளைகள் ஒடிந்ததும், இனி உணவுக்கே வழி இல்லை என்று குட்டி அணில் சிட்டு கவலைப்பட்டது. ஆனால் மறுநாள் விடிந்ததும், ஆழமான வேர்கள் ஈரத்தை உறிஞ்சி புதிய துளிர்கள் விட்டன; மற்ற கிளைகள் முழுவதும் புளியங்காய்கள் குறையாமல் குலுங்கி மலை முழுவதற்கும் உணவளித்தன.",
+          "kural_recitation": {
+            "tamil_text": "கேடறியாக் கெட்ட இடத்தும் வளங்குன்றா\nநாடென்ப நாட்டின் தலை.",
+            "native_pronunciation_guide": "கே-ட-றி-யாக் · கெட்-ட · இடத்-தும் · வளங்-குன்-றா | நா-டென்-ப · நாட்-டின் · தலை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "எல்லா நாடுகளிலும் தலைசிறந்த நாடு எது என்று திருவள்ளுவர் இதில் கூறுகிறார். பகைவராலோ ஆபத்தாலோ கெடுதலை அறியாமல் பாதுகாப்பாக இருப்பதும், ஒருவேளை அரிதாக ஏதேனும் இழப்பு வந்தாலும் தன் வளம் சிறிதும் குறையாமல் மீண்டு நிற்பதுமே நாடுகளில் தலையாய நாடாகும்!",
+          "closing_line": "அமைதியான நாளில் பாதுகாப்பாகவும், புயலுக்குப் பிறகும் வளம் குறையாமலும் நிற்பதே உண்மையான வலிமை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்! புயல் காற்றில் பழைய புளியமரத்தின் கிளைகள் முறிந்தன! 🌪️🌳"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "உணவு முழுவதும் போய்விட்டதோ எனக் குட்டி அணில் சிட்டு கவலைப்பட்டது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மறுநாள் ஆழமான வேர்களால் புதிய துளிர்களும் காய்களும் குறையாமல் தழைத்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "புயல் வந்த பிறகும் அந்த மரத்தின் வளம் சிறிதும் குறையவில்லை. 🌿"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கேடறியாக் கெட்ட இடத்தும் வளங்குன்றா / நாடென்ப நாட்டின் தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "ஆபத்து வந்தாலும் வளம் குறையாத நாடே நாடுகளில் தலைசிறந்தது!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "புயலுக்குப் பிறகும் வளம் குறையாமல் நிற்பதே உண்மையான வலிமை. ☀️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 736,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a South Indian hilltop tamarind-tree animal fable to make Thiruvalluvar's civic ideal of resilience—freedom from devastation and undiminished yield even after setback—vivid and tangible for ages 5–12.",
+          "hook_0_to_3s": "CRACK! A fierce monsoon gale snapped two heavy branches right off the old tamarind tree on Kaveri Hill.",
+          "story": "For seasons, a colony of red squirrels and weaverbirds lived safely in that giant tamarind tree, shielded by its thick bark and deep roots from prowling hawks and dry winds. When a rare cyclone finally broke two outer limbs, little squirrel Chittu worried their whole pantry was finished. Yet by sunrise, the tree's deep roots drew up cool water, fresh green shoots pushed through the bark, and hundreds of sweet tamarind pods still hung heavy on every other bough, feeding the entire hillside without missing a single meal.",
+          "kural_recitation": {
+            "tamil_text": "கேடறியாக் கெட்ட இடத்தும் வளங்குன்றா\nநாடென்ப நாட்டின் தலை.",
+            "native_pronunciation_guide": "KAE-da-ri-yaak KET-ta I-dat-thum VUH-lan-gun-draa / NAA-den-ba NAAT-tin THA-lai"
+          },
+          "meaning": "In Chapter 74, poet Thiruvalluvar describes what makes a country truly the finest of all. First, it stays protected from ruin and harm. Second, even if unexpected trouble ever arrives, its deep resources and spirit stay so strong that its abundance never shrinks!",
+          "closing_line": "True strength is standing safe in calm days and staying generous even after a storm.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CRACK! A fierce gale snapped two branches off the old tree! 🌪️🌳"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Chittu worried the storm had ruined their hillside pantry."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "By sunrise, deep roots fed new shoots and full pods still hung thick!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Even after a rare storm, its abundance never shrank. 🌿"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கேடறியாக் கெட்ட இடத்தும் வளங்குன்றா / நாடென்ப நாட்டின் தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "The finest land stays safe and keeps thriving even after hardship!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "True strength stays safe in calm days and generous after a storm. ☀️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 737,
+      "chapter_number": 74,
+      "chapter_name_tamil": "நாடு",
+      "chapter_name_english": "The Land",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Backyard Sandbox Kingdom That Needed Both Halves",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "A thriving country needs every essential part working together: underground and rain waters, well-placed hills, flowing rivers, and strong protection.",
+      "master_script": {
+        "hook_0_to_3s": "\"Stop pouring water there, Karthik—you're going to wash away my clay fort!\"",
+        "story": "Ten-year-old Nila and her eleven-year-old neighbor Karthik were each building their own miniature kingdom in the backyard sandpit. Nila packed tall, sturdy clay ramparts with zero water anywhere inside; Karthik stacked a pebble mountain with a trickling garden-hose river and a tiny sunken well, leaving his mud huts wide open. When a bouncy neighborhood puppy trotted straight through Karthik's unprotected huts while Nila's dry clay walls cracked in the noon heat, both kids paused, laughed, and slid their designs together—springs, hill-streams, mountain ridge, and strong fort all in one.",
+        "kural_narration": {
+          "tamil_line1": "இருபுனலும் வாய்ந்த மலையும் வருபுனலும்",
+          "tamil_line2": "வல்லரணும் நாட்டிற்கு உறுப்பு.",
+          "pronunciation_syllables": "I-ru-pu-na-lum Vaain-dha Ma-lai-yum Va-ru-pu-na-lum | Val-la-ra-num Naat-tir-ku U-rup-pu",
+          "iso_15919": "irupuṉalum vāynta malaiyum varupuṉalum / vallaraṇum nāṭṭiṟku uṟuppu.",
+          "recitation_cadence_note": "Crisp, rhythmic listing cadence (~90 BPM). Give each natural feature in the first line ('Irupuṉalum · vāynta · malaiyum · varupuṉalum') a clear, buoyant pulse, pause briefly, and land firmly on 'vallaraṇum nāṭṭiṟku uṟuppu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar lists the vital building blocks of a great land! Just like a body needs every limb, a country needs rain and underground spring water, well-situated mountains, rivers flowing down from those hills, and a strong defense to keep everyone safe.",
+        "memorable_closing_line": "Springs, streams, hills, and sturdy walls fit together like the limbs of one strong body."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant tactile 2.5D/3D diorama animation blending sunlit backyard play with miniature clay architecture, sparkling water channels, and crisp topographical overlays.",
+          "color_palette": [
+            "#0096C7 (Flowing River Cerulean)",
+            "#C97B4B (Sun-Baked Clay Terracotta)",
+            "#52B788 (Hillside Meadow Green)",
+            "#6C757D (Fortress Granite Gray)",
+            "#FFE169 (Backyard Noon Sunlight)"
+          ],
+          "character_design": "Nila (age 10, braided hair tied with a cotton ribbon, rolled-up denim sleeves, clay-dusted hands) and Karthik (age 11, bright teal tee, messy bangs, holding a small watering can), plus a playful golden-brown puppy trotting around their large wooden backyard sandpit.",
+          "motion_graphics_and_icons": "Split-screen blueprint labels ('Fort Only' vs. 'Water Only') snapping together like puzzle pieces into a four-part icon wheel (Two Waters, Mountain, River, Fortress), plus a sunlit Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with lively, bouncy marimba and acoustic guitar (112 BPM) during the friendly banter; softens into a playful rhythmic groove at 0:12 as they merge their sandpit halves; transitions at 0:24 into melodic veena and flute; finishes with an upbeat acoustic-percussion flourish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Watering-can splash + playful clay pat"
+            },
+            {
+              "time": "0:09",
+              "cue": "Happy puppy bark + tiny clay-hut topple + dry crackle"
+            },
+            {
+              "time": "0:15",
+              "cue": "Puzzle-piece click-lock chimes as sandpit halves merge"
+            },
+            {
+              "time": "0:24",
+              "cue": "Water-bell shimmer + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful high-five clap + gentle stream babble"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded sans-serif with slate-blue outline, crisp white fill, and '#0096C7' / '#FFE169' water-to-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Nila holds up a clay-dusted hand as Karthik tilts a tin watering can dangerously close to her miniature mud fortress in a sunlit backyard sandpit.",
+            "graphics_and_overlays": "Speech-bubble accent around Nila's protest with tiny water-splash arrows.",
+            "audio_and_sfx": "Water splash + playful marimba riff.",
+            "on_screen_caption_en": "\"Stop pouring water there—you'll wash away my clay fort!\" 🏰💧"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Overhead view splits the sandpit: Nila's fort is dry and cracking under the sun with no water, while Karthik's pebble hill and stream have no wall—just as a bouncy puppy trots across his tiny huts.",
+            "graphics_and_overlays": "Two side-by-side labels: 'Dry Fort' and 'Open Village'.",
+            "audio_and_sfx": "Playful puppy woof + soft sand tumble + plucked guitar.",
+            "on_screen_caption_en": "Nila's fort had no water, and Karthik's stream had no walls!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Nila and Karthik trade a knowing grin and connect their two builds: Karthik's pebble hill feeds a clear stream past a sunken well right inside Nila's sturdy outer ramparts.",
+            "graphics_and_overlays": "Four glowing pins pop onto the diorama: 'Springs & Rain', 'Hill', 'River', 'Fort'.",
+            "audio_and_sfx": "Four ascending chime clicks + steady stream trickle.",
+            "on_screen_caption_en": "Together they combined hills, water, streams, and strong walls!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The miniature kingdom gleams in the sunlight—green moss sprouts by the water channel while the puppy happily sits outside the solid gate—before transforming into a golden scroll.",
+            "graphics_and_overlays": "Ribbon label: 'Every Essential Part Working Together'.",
+            "audio_and_sfx": "Warm flute transition gliding into classical rhythm.",
+            "on_screen_caption_en": "Each part made the whole miniature kingdom complete! ⛰️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls above a scenic Tamil countryside showing mountain springs, rain clouds, a winding river, and a stone hill-fort. Each seer highlights in 4+3 cadence.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + glowing river-pearl karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இருபுனலும் வாய்ந்த மலையும் வருபுனலும் / வல்லரணும் நாட்டிற்கு உறுப்பு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Four illustrated tiles assemble into one vibrant landscape map: rain & underground springs, well-placed mountains, flowing rivers, and strong protective walls.",
+            "graphics_and_overlays": "Four-part checklist: '1. Two Waters · 2. Hills · 3. Flowing Rivers · 4. Strong Defense'.",
+            "audio_and_sfx": "Uplifting strings + crisp marimba accents.",
+            "on_screen_caption_en": "Waters, hills, rivers, and defense are a land's vital limbs!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Nila and Karthik bump clay-covered elbows beside their thriving sandpit kingdom as the puppy wags its tail, zooming smoothly back toward the watering can for a clean loop.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #737 · Chapter 74: The Land'.",
+            "audio_and_sfx": "Bright acoustic chord + playful water trickle.",
+            "on_screen_caption_en": "Springs, streams, hills, and walls fit like one strong body. 🏞️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 737,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates 'இருபுனல்' (ஊற்றுநீர், மழைநீர்), 'வாய்ந்த மலை', 'வருபுனல்' (ஆறு), and 'வல்லரண்' (கோட்டை) through two kids building a courtyard sand-kingdom together.",
+          "hook_0_to_3s": "\"கார்த்திக், அங்கே தண்ணீர் ஊத்தாதே! என் களிமண் கோட்டை கரைஞ்சு போயிடும்!\"",
+          "story": "பத்து வயது நிலாவும் பதினொரு வயது கார்த்திக்கும் வீட்டு முற்றத்து மணலில் ஆளுக்கொரு குட்டி நாடு கட்டினார்கள். நிலா உயரமான களிமண் கோட்டை மட்டும் கட்டினாள்; அங்கே ஒரு சொட்டுத் தண்ணீரும் இல்லை. கார்த்திக்கோ கூழாங்கல் மலையும் ஓடையும் குட்டி கிணறும் அமைத்தான்; ஆனால் பாதுகாப்பான சுவர் எதுவுமில்லை. ஒரு சுட்டி நாய்க்குட்டி ஓடிவந்து கார்த்திக்கின் குடிசைகளைத் தட்டிவிட்டது; வெயிலில் நிலாவின் கோட்டையும் வெடித்தது. இருவரும் சிரித்துக்கொண்டே தங்கள் படைப்புகளை இணைத்தார்கள்—நீர், மலை, ஆறு, உறுதியான கோட்டை எல்லாம் ஒரே நாடாக மாறியது!",
+          "kural_recitation": {
+            "tamil_text": "இருபுனலும் வாய்ந்த மலையும் வருபுனலும்\nவல்லரணும் நாட்டிற்கு உறுப்பு.",
+            "native_pronunciation_guide": "இரு-புன-லும் · வாய்ந்-த · மலை-யும் · வரு-புன-லும் | வல்-லர-ணும் · நாட்-டிற் · குறுப்-பு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரு நாட்டிற்குத் தேவையான முக்கிய உறுப்புகளைத் திருவள்ளுவர் இதில் அழகாகப் பட்டியலிடுகிறார்! நிலத்தடி ஊற்றுநீரும் மழைநீரும் ஆகிய இருவகை நீர்வளம், தக்கவாறு அமைந்த மலை, அந்த மலையிலிருந்து ஆறாக வரும் நீர், அழியாத வலிமையான கோட்டை ஆகியவை ஒரு நாட்டின் இன்றியமையாத உறுப்புகளாகும்.",
+          "closing_line": "நீர், மலை, ஆறு, உறுதியான அரண் ஆகியவை ஒரு வலுவான உடலின் உறுப்புகள் போல இணைந்து நிற்கின்றன.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"கார்த்திக், தண்ணீர் ஊத்தாதே! என் களிமண் கோட்டை கரைஞ்சிடும்!\" 🏰💧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நிலாவின் கோட்டையில் நீரில்லை; கார்த்திக்கின் ஊரில் சுவரில்லை!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "இருவரும் இணைந்து மலை, நீர், ஆறு, கோட்டை எல்லாவற்றையும் சேர்த்தார்கள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "எல்லா உறுப்புகளும் சேர்ந்ததும் குட்டி நாடு முழுமையடைந்தது! ⛰️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இருபுனலும் வாய்ந்த மலையும் வருபுனலும் / வல்லரணும் நாட்டிற்கு உறுப்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "இருவகை நீர், மலை, ஆறு, வலிய அரண் இவையே நாட்டின் உறுப்புகள்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நீர், மலை, ஆறு, அரண் இணைந்தே ஒரு வலுவான நாட்டை உருவாக்கும். 🏞️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 737,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's geographical constituents of a state (irupunal, malai, varupunal, vallaran) into an active peer-to-peer sandpit kingdom build for ages 5–12.",
+          "hook_0_to_3s": "\"Stop pouring water there, Karthik—you're going to wash away my clay fort!\"",
+          "story": "Ten-year-old Nila and her eleven-year-old neighbor Karthik were each building their own miniature kingdom in the backyard sandpit. Nila packed tall, sturdy clay ramparts with zero water anywhere inside; Karthik stacked a pebble mountain with a trickling garden-hose river and a tiny sunken well, leaving his mud huts wide open. When a bouncy neighborhood puppy trotted straight through Karthik's unprotected huts while Nila's dry clay walls cracked in the noon heat, both kids paused, laughed, and slid their designs together—springs, hill-streams, mountain ridge, and strong fort all in one.",
+          "kural_recitation": {
+            "tamil_text": "இருபுனலும் வாய்ந்த மலையும் வருபுனலும்\nவல்லரணும் நாட்டிற்கு உறுப்பு.",
+            "native_pronunciation_guide": "I-ru-pu-na-lum VAAIN-dha MA-lai-yum VU-ru-pu-na-lum / VAL-la-ra-num NAAT-tir-ku OO-rup-pu"
+          },
+          "meaning": "Thiruvalluvar lists the vital building blocks of a great land! Just like a body needs every limb, a country needs rain and underground spring water, well-situated mountains, rivers flowing down from those hills, and a strong defense to keep everyone safe.",
+          "closing_line": "Springs, streams, hills, and sturdy walls fit together like the limbs of one strong body.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Stop pouring water there—you'll wash away my clay fort!\" 🏰💧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Nila's fort had no water, and Karthik's stream had no walls!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Together they combined hills, water, streams, and strong walls!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Each part made the whole miniature kingdom complete! ⛰️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இருபுனலும் வாய்ந்த மலையும் வருபுனலும் / வல்லரணும் நாட்டிற்கு உறுப்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Waters, hills, rivers, and defense are a land's vital limbs!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Springs, streams, hills, and walls fit like one strong body. 🏞️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 738,
+      "chapter_number": 74,
+      "chapter_name_tamil": "நாடு",
+      "chapter_name_english": "The Land",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Five Real Jewels No Gold Crown Can Beat",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "A country's five true jewels are not glittering ornaments, but freedom from disease, shared wealth, rich harvests, joyful living, and reliable safety.",
+      "master_script": {
+        "hook_0_to_3s": "What happens when one kid tries to wear five giant cardboard crowns on stage at the same time?",
+        "story": "For the school harvest play, eleven-year-old Venu wanted to play 'The Greatest Kingdom' by taping foil coins, plastic rubies, and five stacked paper crowns onto his cape. On his very first bow, the top crown slid over his eyes, his shiny sash hooked a basket of prop bananas, and he tumbled sideways into a soft heap of hay bales while the whole class burst out laughing! Brushing straw off his elbows, Venu realized a land's real ornaments are not heavy glitter: they are healthy people, fair wealth, rich harvests, genuine joy, and safe neighborhoods.",
+        "kural_narration": {
+          "tamil_line1": "பிணியின்மை செல்வம் விளைவின்பம் ஏமம்",
+          "tamil_line2": "அணியென்ப நாட்டிற்கிவ் வைந்து.",
+          "pronunciation_syllables": "Pi-ni-yin-mai Sel-vam Vi-lai-vin-bam Ae-mam | A-ni-yen-ba Naat-tir-kiv Vain-dhu",
+          "iso_15919": "piṇiyiṉmai celvam viḷaiviṉpam ēmam / aṇiyeṉpa nāṭṭiṟkiv vaintu.",
+          "recitation_cadence_note": "Bright, celebratory counting tempo (~92 BPM). Give each of the five jewels in line 1 ('Piṇiyiṉmai · celvam · viḷaiviṉpam · ēmam') a clear, sparkling beat, pause crisply before 'aṇiyeṉpa', and conclude warmly on 'nāṭṭiṟkiv vaintu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar names five shining jewels that truly beautify a land: good health free from illness, steady wealth, abundant harvests, joyful living, and dependable protection for everyone. When a country has these five, it glows brighter than any palace of gold!",
+        "memorable_closing_line": "Health, wealth, harvest, joy, and safety outshine every crown of gold."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, expressive 2.5D slapstick-to-storybook animation with colorful school-stage props, bouncy physical comedy timing, and five luminous gem-medallion icons.",
+          "color_palette": [
+            "#E63946 (Festival Ruby Red)",
+            "#FFB703 (Harvest Marigold Gold)",
+            "#2A9D8F (Good Health Jade)",
+            "#457B9D (Safe Shield Cobalt)",
+            "#FFF8E7 (Stage Spotlight Cream)"
+          ],
+          "character_design": "Venu (age 11, expressive eyebrows, bright cotton kurta under a ridiculously overloaded cardboard-and-foil royal cape with five wobbly paper crowns stacked like a leaning tower) on a lively South Indian school courtyard stage decorated with mango-leaf torans and hay bales.",
+          "motion_graphics_and_icons": "Wobbly crown-stack balance meter tipping over, comic star-bursts on the hay-bale landing, and five glowing emblem medallions (Health Leaf, Wealth Coin, Harvest Sheaf, Joy Lantern, Safety Shield) orbiting the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with bouncy comedic bassoon, snare rim-shots, and quirky pizzicato strings (118 BPM) for Venu's stage mishap; transitions at 0:18 into bright, joyful acoustic flute and harp; shifts at 0:24 into crisp classical veena and ghatam; swells into a festive celebratory finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Slide-whistle wobble + rattling foil paper"
+            },
+            {
+              "time": "0:08",
+              "cue": "Snagging sash zip + banana-basket clatter + soft comedic hay-bale poof + classroom giggles"
+            },
+            {
+              "time": "0:18",
+              "cue": "Five sparkling crystal chimes ascending one by one"
+            },
+            {
+              "time": "0:24",
+              "cue": "Festive temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful applause + bright brass-and-flute sting"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bouncy rounded display font with deep crimson-navy outline, crisp white fill, and '#FFB703' / '#2A9D8F' jewel-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Venu marches onto a festive school stage balancing five towering, wobbling gold-paper crowns stacked on his head while foil coins jingle across his cape.",
+            "graphics_and_overlays": "Tilting balance-meter gauge flashing '5 CROWNS?!'",
+            "audio_and_sfx": "Quirky slide-whistle wobble + crinkling foil.",
+            "on_screen_caption_en": "What happens when one kid wears five giant crowns at once? 👑😅"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Venu takes a grand bow as 'The Greatest Kingdom': the top crown drops over his eyes, his glittery sash hooks a banana basket, and he topples straight into a fluffy stack of hay bales as classmates laugh.",
+            "graphics_and_overlays": "Playful comic impact puff: 'POOF!' with floating straw bits.",
+            "audio_and_sfx": "Sash snag + banana clatter + soft hay landing + cheerful laughter.",
+            "on_screen_caption_en": "One bow later—down went the crowns, bananas, and Venu!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Sitting in the hay with a wry grin, Venu pulls off the foil cape and looks out at the cheerful school courtyard: healthy kids playing, baskets of fresh harvest, and friendly neighbors.",
+            "graphics_and_overlays": "Foil coins dissolve into five warm glowing icons rising into the air.",
+            "audio_and_sfx": "Comedic music fades into bright, clear harp and flute chimes.",
+            "on_screen_caption_en": "Brushing off straw, Venu spotted a land's real ornaments!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Five radiant medallions—Health, Wealth, Harvest, Joy, and Safety—spin gently around Venu and weave together to unroll the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Sparkling ring label: 'The 5 Real Jewels of a Land'.",
+            "audio_and_sfx": "Five ascending bell chimes blending into classical veena.",
+            "on_screen_caption_en": "Not clunky glitter—five living blessings make a land shine! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An illuminated Olai Chuvadi floats beneath five glowing jewel emblems in a sunlit village square. Each Tamil seer lights up in 4+3 cadence.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + gem-sparkle karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and crisp ghatam accompanying clear recitation.",
+            "on_screen_caption_en": "பிணியின்மை செல்வம் விளைவின்பம் ஏமம் / அணியென்ப நாட்டிற்கிவ் வைந்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Five quick, vibrant vignettes pop open in a radial fan: healthy children running, bustling fair market, golden paddy harvest, festive music & laughter, and a calm village watchtower.",
+            "graphics_and_overlays": "Five numbered jewel badges: '1. Health · 2. Wealth · 3. Harvest · 4. Joy · 5. Safety'.",
+            "audio_and_sfx": "Uplifting strings + bright percussive sparkle on each badge.",
+            "on_screen_caption_en": "Health, wealth, harvest, joy, and safety are a country's 5 jewels!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Back on stage, Venu holds up five painted cardboard icons instead of the wobbly crowns; the class cheers as the spotlight zooms smoothly into a golden crown gleam to loop cleanly.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #738 · Chapter 74: The Land'.",
+            "audio_and_sfx": "Festive applause + bright flute-and-string finish.",
+            "on_screen_caption_en": "Health, wealth, harvest, joy, and safety outshine any gold crown. 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 738,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a funny school harvest-festival play mishap to unpack Thiruvalluvar's five 'அணிகள்' (பிணியின்மை, செல்வம், விளைவு, இன்பம், ஏமம்) naturally in child-friendly Tamil.",
+          "hook_0_to_3s": "ஒரு பையன் மேடையில் ஐந்து பெரிய அட்டைக் கிரீடங்களை ஒரே நேரத்தில் தலையில் அடுக்கி வைத்தால் என்ன ஆகும்?",
+          "story": "பள்ளி அறுவடை விழா நாடகத்தில் 'சிறந்த நாடு' வேடம் போட, பதினொரு வயது வேணு தன் உடையில் பளபளப்பான காகிதக் காசுகளையும் ஐந்து அட்டைக் கிரீடங்களையும் ஒட்டிக்கொண்டான். மேடையில் தலைவணங்கிய அடுத்த நொடியே, மேல் கிரீடம் கண்களை மூடியது; பளபளப்புப் பட்டை வாழைப்பழக் கூடையில் சிக்க, வேணு நேராக வைக்கோல் கட்டின் மேல் உருண்டு விழுந்தான்! வகுப்பே சிரித்தது. வைக்கோலைத் தட்டிவிட்டு எழுந்த வேணுவுக்குப் புரிந்தது—ஒரு நாட்டின் நிஜ அணிகலன் ஆடம்பர நகைகள் அல்ல; நோயற்ற வாழ்வு, செல்வம், நிறைந்த விளைச்சல், மகிழ்ச்சி, நல்ல பாதுகாப்பு ஆகிய ஐந்தும்தான்!",
+          "kural_recitation": {
+            "tamil_text": "பிணியின்மை செல்வம் விளைவின்பம் ஏமம்\nஅணியென்ப நாட்டிற்கிவ் வைந்து.",
+            "native_pronunciation_guide": "பிணி-யின்-மை · செல்-வம் · விளை-வின்-ப · மே-ம · மணி-யென்-ப · நாட்-டிற்-கிவ் · வைந்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரு நாட்டிற்கு உண்மையான அழகு தரும் ஐந்து அணிகலன்களைத் திருவள்ளுவர் இதில் கூறுகிறார்: நோயின்மை, செல்வ வளம், செழிப்பான விளைச்சல், மக்கள் வாழ்வில் மகிழ்ச்சி, பாதுகாப்பான காவல்! இந்த ஐந்தும் அமைந்த நாடே எந்தத் தங்கக் கிரீடத்தையும் விடப் பேரழகாக விளங்கும்.",
+          "closing_line": "நலம், செல்வம், விளைச்சல், மகிழ்ச்சி, பாதுகாப்பு ஆகிய ஐந்தும் எந்தத் தங்கக் கிரீடத்தையும் விடச் சிறந்தவை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மேடையில் ஐந்து பெரிய கிரீடங்களை ஒரே நேரத்தில் அணிந்தால்? 👑😅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தலைவணங்கிய நொடியில் வேணு நேராக வைக்கோல் கட்டில் உருண்டான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வைக்கோலைத் தட்டி எழுந்த வேணு நாட்டின் நிஜ அணிகலனை உணர்ந்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஆடம்பர நகைகள் அல்ல—ஐந்து நலன்களே நாட்டின் உண்மையான அழகு! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிணியின்மை செல்வம் விளைவின்பம் ஏமம் / அணியென்ப நாட்டிற்கிவ் வைந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நோயின்மை, செல்வம், விளைச்சல், இன்பம், காவல் இவையே 5 அணிகள்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நலம், வளம், மகிழ்ச்சி, காவல் எந்தக் கிரீடத்தையும் விடச் சிறந்தவை. 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 738,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a lighthearted school-play slapstick mishap with cardboard crowns to contrast literal jewelry with Thiruvalluvar's five civic 'ornaments' (ani): health, wealth, harvest, joy, and protection.",
+          "hook_0_to_3s": "What happens when one kid tries to wear five giant cardboard crowns on stage at the same time?",
+          "story": "For the school harvest play, eleven-year-old Venu wanted to play 'The Greatest Kingdom' by taping foil coins, plastic rubies, and five stacked paper crowns onto his cape. On his very first bow, the top crown slid over his eyes, his shiny sash hooked a basket of prop bananas, and he tumbled sideways into a soft heap of hay bales while the whole class burst out laughing! Brushing straw off his elbows, Venu realized a land's real ornaments are not heavy glitter: they are healthy people, fair wealth, rich harvests, genuine joy, and safe neighborhoods.",
+          "kural_recitation": {
+            "tamil_text": "பிணியின்மை செல்வம் விளைவின்பம் ஏமம்\nஅணியென்ப நாட்டிற்கிவ் வைந்து.",
+            "native_pronunciation_guide": "PI-ni-yin-mai SEL-vam VI-lai-vin-bam AE-mam / A-ni-yen-ba NAAT-tir-kiv VAIN-dhu"
+          },
+          "meaning": "Thiruvalluvar names five shining jewels that truly beautify a land: good health free from illness, steady wealth, abundant harvests, joyful living, and dependable protection for everyone. When a country has these five, it glows brighter than any palace of gold!",
+          "closing_line": "Health, wealth, harvest, joy, and safety outshine every crown of gold.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What happens when one kid wears five giant crowns at once? 👑😅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One bow later—down went the crowns, bananas, and Venu!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Brushing off straw, Venu spotted a land's real ornaments!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Not clunky glitter—five living blessings make a land shine! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிணியின்மை செல்வம் விளைவின்பம் ஏமம் / அணியென்ப நாட்டிற்கிவ் வைந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Health, wealth, harvest, joy, and safety are a country's 5 jewels!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Health, wealth, harvest, joy, and safety outshine any gold crown. 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 739,
+      "chapter_number": 74,
+      "chapter_name_tamil": "நாடு",
+      "chapter_name_english": "The Land",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Morning Market and the Generous River Soil",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "A truly blessed land yields rich natural abundance freely without exhausting its people, whereas a land that only gives after endless, weary struggle falls short.",
+      "master_script": {
+        "hook_0_to_3s": "Every morning before sunrise, the mango grove behind Meenakshi's courtyard drops ripe yellow fruit right onto the soft grass.",
+        "story": "Sitting on the cool stone steps of the village market lane, nine-year-old Meenakshi watched two wooden carts roll in side by side. The first farmer had hauled water from three miles away all week just to coax a small basket of pale greens from rocky, stubborn soil. Right beside him, the second farmer's cart overflowed with sweet bananas, golden turmeric, and fragrant jasmine from rich river-fed earth that gave generously season after season. Seeing neighbors trade calmly without worn-out faces, Meenakshi noticed how a truly gifted land nourishes its people naturally instead of draining them dry.",
+        "kural_narration": {
+          "tamil_line1": "நாடென்ப நாடா வளத்தன நாடல்ல",
+          "tamil_line2": "நாட வளந்தரு நாடு.",
+          "pronunciation_syllables": "Naa-den-ba Naa-daa Va-lat-tha-na Naa-dal-la | Naa-da Va-lan-dha-ru Naa-du",
+          "iso_15919": "nāṭeṉpa nāṭā vaḷattaṉa nāṭalla / nāṭa vaḷantaru nāṭu.",
+          "recitation_cadence_note": "Gentle, lyrical wordplay tempo (~86 BPM). Enjoy the musical echo of 'nāṭu / nāṭā / nāṭalla / nāṭa': glide smoothly through line 1 ('Nāṭeṉpa · nāṭā · vaḷattaṉa · nāṭalla'), pause softly, and let the contrast in 'nāṭa vaḷantaru nāṭu' land with quiet clarity."
+        },
+        "kid_friendly_meaning": "Using playful Tamil wordplay, Thiruvalluvar says a true country is one blessed with natural abundance—so rich in soil, water, and gifts that people do not have to exhaust themselves just to survive. A land that only yields after endless, bitter struggle hardly deserves the name!",
+        "memorable_closing_line": "A blessed land gives its gifts freely so its people have room to live and thrive."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Serene, sunlit watercolor-and-2.5D slice-of-life animation with warm dawn mist, rich South Indian market textures, fragrant jasmine garlands, and gentle painterly pacing.",
+          "color_palette": [
+            "#F4B942 (Ripe Mango Gold)",
+            "#3A7D44 (River-Fed Banana Leaf Green)",
+            "#E07A5F (Morning Terracotta Lane)",
+            "#8D99AE (Cool Stone Step Slate)",
+            "#FFFDF7 (Fresh Jasmine Dawn White)"
+          ],
+          "character_design": "Meenakshi (age 9, quiet observant eyes, simple cotton pavadai-sattai in soft mustard and green, hair in a loose plait with a jasmine sprig) perched on carved stone steps watching two contrasting village farm carts roll into a bustling morning shandy.",
+          "motion_graphics_and_icons": "Soft sunlit steam rising from morning coffee tumblers, gentle side-by-side soil cutaway (dry rocky ground vs. lush river-fed loam), and a graceful Olai Chuvadi scroll framed by golden mango leaves."
+        },
+        "audio_direction": {
+          "bgm": "Begins with peaceful solo bamboo flute and soft tanpura drone (84 BPM) in the dawn courtyard; adds warm acoustic guitar and light kanjira pulse at 0:11 as the market wakes; shifts at 0:24 into classical veena highlighting the rhythmic Tamil wordplay; resolves in a calm, luminous strings cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft morning dove coo + gentle mango thump on dewy grass"
+            },
+            {
+              "time": "0:05",
+              "cue": "Creaking wooden cart wheels on stone lane + distant market murmur"
+            },
+            {
+              "time": "0:13",
+              "cue": "Rustling banana leaves + cheerful vendor greeting chimes"
+            },
+            {
+              "time": "0:24",
+              "cue": "Delicate silver bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle breeze through mango grove + warm acoustic harmonic"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Warm clean humanist sans-serif with deep olive-brown outline, crisp cream fill, and '#F4B942' / '#3A7D44' sunrise-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Golden dawn light filters through a lush mango grove behind a South Indian courtyard; a single ripe yellow mango detaches softly and lands on dewy green grass.",
+            "graphics_and_overlays": "Soft drifting pollen motes and dawn-gold vignette.",
+            "audio_and_sfx": "Morning birdsong + gentle mango thump + solo bamboo flute.",
+            "on_screen_caption_en": "Every dawn, the mango grove drops ripe fruit right onto the grass. 🥭🌅"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "From cool stone steps along the village market lane, Meenakshi watches a tired farmer pull in with a sparse basket of pale greens grown after hauling water miles across rocky dirt.",
+            "graphics_and_overlays": "Subtle side inset showing dry, cracked stones and long water-bucket trek.",
+            "audio_and_sfx": "Slow creaking cart wheel + hushed plucked strings.",
+            "on_screen_caption_en": "One cart carried scarce greens won only through exhausting toil."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Beside it rolls a second cart overflowing with yellow bananas, fresh turmeric roots, and snowy jasmine strands from fertile river-valley soil; neighbors trade with relaxed, cheerful energy.",
+            "graphics_and_overlays": "Warm sunlit glow blooming over the abundant produce baskets.",
+            "audio_and_sfx": "Lively soft kanjira rhythm + warm market chatter.",
+            "on_screen_caption_en": "The next cart overflowed with fruit and flowers from rich river soil!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Meenakshi holds a fragrant jasmine sprig and looks out over the peaceful green valley beyond the market lane as golden leaves drift into a palm-leaf scroll.",
+            "graphics_and_overlays": "Clean calm caption ribbon: 'Abundance That Flows Naturally'.",
+            "audio_and_sfx": "Flowing flute phrase transitioning into classical veena.",
+            "on_screen_caption_en": "A truly gifted land nourishes its people without draining them dry. 🌾"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls over a lush green river valley at sunrise. Each Tamil seer glows in 4+3 cadence, softly highlighting the repeating 'நாடு / நாடா' wordplay.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + golden dewdrop karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and tanpura accompanying clear recitation.",
+            "on_screen_caption_en": "நாடென்ப நாடா வளத்தன நாடல்ல / நாட வளந்தரு நாடு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split panoramic view contrasts barren, draining toil on the left with a fertile, smiling village on the right where water, soil, and orchards give freely so families can learn, create, and rest.",
+            "graphics_and_overlays": "Simple contrast tag: 'Forced Struggle' vs. 'Natural Abundance = True Land'.",
+            "audio_and_sfx": "Warm orchestral strings + soft bamboo flute.",
+            "on_screen_caption_en": "A true land gives natural abundance without exhausting its people!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Meenakshi sets a ripe mango into her woven basket on the sunlit courtyard steps as the camera pans gently back up into the golden morning mango branches to loop seamlessly.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #739 · Chapter 74: The Land'.",
+            "audio_and_sfx": "Peaceful acoustic-flute resolution + soft morning breeze.",
+            "on_screen_caption_en": "A blessed land gives freely so its people have room to thrive. 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 739,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures a peaceful Tamil village morning market (சந்தை) scene to make Thiruvalluvar's wordplay ('நாடா வளத்தன' vs. 'நாட வளந்தரு') intuitive and vivid for children.",
+          "hook_0_to_3s": "தினமும் விடிவதற்கு முன்பே, மீனாட்சியின் வீட்டுப் பின்புற மாந்தோப்பிலிருந்து பழுத்த மாம்பழங்கள் மென்மையான புல்லில் தானாக விழும்.",
+          "story": "கிராமத்து சந்தைத் தெருவின் குளிர்ந்த கல்படியில் அமர்ந்திருந்த ஒன்பது வயது மீனாட்சி, அருகருகே வந்த இரண்டு மாட்டுவண்டிகளைக் கவனித்தாள். முதல் விவசாயி கரடுமுரடான நிலத்தில் வாரம் முழுவதும் மூன்று மைல் தூரத்திலிருந்து நீர் சுமந்து, ஒரு சின்னக் கூடை கீரை மட்டுமே விளைவித்திருந்தார். பக்கத்து வண்டியோ ஆற்றுநீர் பாயும் வளமான மண்ணிலிருந்து வந்த வாழை, மஞ்சள், மல்லிகையால் நிறைந்து வழிந்தது. சோர்வில்லாமல் மகிழ்ச்சியாக மக்கள் பரிமாறிக்கொள்வதைப் பார்த்த மீனாட்சிக்குப் புரிந்தது—மக்களை வருத்தாமல் தானாக வளம் தருவதே உண்மையான வளநாடு.",
+          "kural_recitation": {
+            "tamil_text": "நாடென்ப நாடா வளத்தன நாடல்ல\nநாட வளந்தரு நாடு.",
+            "native_pronunciation_guide": "நா-டென்-ப · நா-டா · வளத்-தன · நா-டல்-ல | நா-ட · வளந்-தரு · நா-டு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இனிமையான சொல்விளையாட்டுடன் திருவள்ளுவர் கூறுகிறார்: மக்கள் மிகுந்த சிரமப்பட்டுத் தேடி அலையாமலேயே, இயற்கையாகவே நிறைந்த வளத்தைத் தரும் நாடே சிறந்த நாடு! மிகவும் வருந்திப் பாடுபட்டால் மட்டுமே வளம் தரும் நாடு சிறந்த நாடாகக் கருதப்படாது.",
+          "closing_line": "மக்களைச் சோர்வடையச் செய்யாமல் இயற்கையாக வளம் தரும் நிலமே மக்கள் நிம்மதியாக வாழும் சிறந்த நாடு.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தினமும் விடியலில் மாந்தோப்பிலிருந்து பழங்கள் தானாக விழும். 🥭🌅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "முதல் வண்டியில் மிகுந்த உழைப்புக்குப் பிறகே சிறிது கீரை இருந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அடுத்த வண்டியோ வளமான ஆற்றுமண் தந்த பழம், பூவால் நிறைந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மக்களை வருத்தாமல் வளம் தருவதே உண்மையான சிறந்த நாடு. 🌾"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாடென்ப நாடா வளத்தன நாடல்ல / நாட வளந்தரு நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தேடி வருந்தாமல் இயற்கை வளம் தரும் நாடே சிறந்த நாடு!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "இயற்கை வளம் தரும் நிலமே மக்கள் நிம்மதியாக வாழும் நாடு. 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 739,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a quiet South Indian morning-market slice-of-life observation to illustrate Thiruvalluvar's famous wordplay contrasting 'nāṭā vaḷam' (unsought natural abundance) with wealth won only through exhausting struggle.",
+          "hook_0_to_3s": "Every morning before sunrise, the mango grove behind Meenakshi's courtyard drops ripe yellow fruit right onto the soft grass.",
+          "story": "Sitting on the cool stone steps of the village market lane, nine-year-old Meenakshi watched two wooden carts roll in side by side. The first farmer had hauled water from three miles away all week just to coax a small basket of pale greens from rocky, stubborn soil. Right beside him, the second farmer's cart overflowed with sweet bananas, golden turmeric, and fragrant jasmine from rich river-fed earth that gave generously season after season. Seeing neighbors trade calmly without worn-out faces, Meenakshi noticed how a truly gifted land nourishes its people naturally instead of draining them dry.",
+          "kural_recitation": {
+            "tamil_text": "நாடென்ப நாடா வளத்தன நாடல்ல\nநாட வளந்தரு நாடு.",
+            "native_pronunciation_guide": "NAA-den-ba NAA-daa VUH-lat-tha-na NAA-dal-la / NAA-da VUH-lan-dha-ru NAA-du"
+          },
+          "meaning": "Using playful Tamil wordplay, Thiruvalluvar says a true country is one blessed with natural abundance—so rich in soil, water, and gifts that people do not have to exhaust themselves just to survive. A land that only yields after endless, bitter struggle hardly deserves the name!",
+          "closing_line": "A blessed land gives its gifts freely so its people have room to live and thrive.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Every dawn, the mango grove drops ripe fruit right onto the grass. 🥭🌅"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One cart carried scarce greens won only through exhausting toil."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The next cart overflowed with fruit and flowers from rich river soil!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "A truly gifted land nourishes its people without draining them dry. 🌾"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாடென்ப நாடா வளத்தன நாடல்ல / நாட வளந்தரு நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A true land gives natural abundance without exhausting its people!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A blessed land gives freely so its people have room to thrive. 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 740,
+      "chapter_number": 74,
+      "chapter_name_tamil": "நாடு",
+      "chapter_name_english": "The Land",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Mystery of the Darkened Golden Valley",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even a country blessed with every natural gift—rivers, harvests, wealth, and walls—loses its worth without a fair, caring leader in harmony with the people.",
+      "master_script": {
+        "hook_0_to_3s": "The valley of Marudham had silver rivers, golden rice fields, and marble walls—yet every single lantern in town went dark.",
+        "story": "A traveling lute player rode into the storied valley of Marudham expecting music and lively bazaars. Instead, even though pomegranate trees hung heavy and stone granaries stood full, every market shutter was bolted tight. At the village well, an elderly potter solved the mystery in one quiet sentence: the new ruler never listened to the people, taxed honest farmers harshly, and stayed locked behind palace gates. Without kindness and trust between leader and citizens, all that splendor sat silent like a fine veena with no gentle hand to play it.",
+        "kural_narration": {
+          "tamil_line1": "ஆங்கமை வெய்தியக் கண்ணும் பயமின்றே",
+          "tamil_line2": "வேந்தமை வில்லாத நாடு.",
+          "pronunciation_syllables": "Aan-ga-mai Vei-dhi-yak Kan-num Pa-ya-min-drae | Vaen-dha-mai Vil-laa-dha Naa-du",
+          "iso_15919": "āṅkamai veytiyak kaṇṇum payamiṉṟē / vēntamai villāta nāṭu.",
+          "recitation_cadence_note": "Reflective, stately folktale cadence (~86 BPM). Let line 1 ('Āṅkamai · veytiyak · kaṇṇum · payamiṉṟē') build a thoughtful sense of contrast, pause clearly after 'payamiṉṟē', and deliver 'vēntamai villāta nāṭu' with grave, resonant finality."
+        },
+        "kid_friendly_meaning": "To close Chapter 74, Thiruvalluvar shares the most important truth of all: a land can have every blessing—water, mountains, harvests, wealth, and strong walls—yet still gain no real benefit if it lacks a fair, caring leader who stands in harmony with the people.",
+        "memorable_closing_line": "All the riches on earth mean little without fair, caring leadership."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric twilight-to-lanternlight 2.5D folktale animation with classical South Indian temple-town architecture, rich indigo shadows, and warm glowing brass-lamp highlights.",
+          "color_palette": [
+            "#1B263B (Twilight Mystery Indigo)",
+            "#E09F3E (Golden Granary Amber)",
+            "#9E2A2B (Pomegranate Folktale Crimson)",
+            "#778DA9 (Silver River Mist)",
+            "#FFF3B0 (Warm Harmony Lantern Glow)"
+          ],
+          "character_design": "A young traveling lute player (yaazh musician) wearing a simple ochre shawl with a carved wooden lute slung across his back, alongside a weathered village potter holding an unlit clay lamp beside a carved stone well in the ancient valley of Marudham.",
+          "motion_graphics_and_icons": "Mystery clue-checkmarks hovering over bountiful orchards and granaries turning dimmed beneath a closed palace-gate silhouette, followed by a glowing veena-string wave that unfurls the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with intriguing solo yaazh/lute plucks over a hushed evening drone (88 BPM) to set the folktale mystery; deepens with solemn cello and soft flute at 0:11 at the village well; transitions at 0:24 into classical veena and mridangam for the Kural; blooms into a warm, hopeful lantern-lit orchestral chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft river shimmer + hollow wooden shutter clicking shut across the lane"
+            },
+            {
+              "time": "0:08",
+              "cue": "Footsteps on cobblestones + gentle clay-pot clink by the well"
+            },
+            {
+              "time": "0:16",
+              "cue": "Distant heavy palace gate thud + single muted veena string pluck"
+            },
+            {
+              "time": "0:24",
+              "cue": "Deep resonant temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm brass lamps flickering alight one by one + uplifting lute harmony"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic warm storybook sans-serif with deep twilight-indigo outline, crisp ivory fill, and '#E09F3E' / '#FFF3B0' lantern-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Panoramic twilight glide over the lush valley of Marudham—silver rivers, golden rice paddies, and marble ramparts—yet one by one every town lantern flickers out in the dusk.",
+            "graphics_and_overlays": "Soft glowing map title: 'Valley of Marudham' as tiny lantern icons dim.",
+            "audio_and_sfx": "Mysterious lute pluck + quiet shutters closing.",
+            "on_screen_caption_en": "Marudham had rivers and gold—yet every town lantern went dark. 🏮🌑"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A young traveling lute player walks through quiet streets past overflowing pomegranate trees and full stone granaries, puzzled to see every market stall shuttered and empty.",
+            "graphics_and_overlays": "Subtle floating mystery icons: 'Full Harvest ✓ · Full Granaries ✓ · Joyful Town ?'",
+            "audio_and_sfx": "Soft footsteps on stone + curious solo lute melody.",
+            "on_screen_caption_en": "Orchards and granaries stood full, yet every market was hushed."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "At the stone well, an elderly potter points up toward a distant fortress with shut iron gates, explaining quietly that the new king never listens to or cares for his people.",
+            "graphics_and_overlays": "Silhouette cutaway of closed palace gates separating ruler from town.",
+            "audio_and_sfx": "Solemn flute + distant heavy gate thud.",
+            "on_screen_caption_en": "The potter shared the clue: the ruler neither listened nor cared."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The musician gently touches his silent lute strings—showing how even a finely tuned instrument makes no music without a caring hand—as golden notes unroll the palm-leaf scroll.",
+            "graphics_and_overlays": "Subtle shimmer: 'Splendor Without Harmony = Silence'.",
+            "audio_and_sfx": "Single resonant lute note blossoming into classical veena.",
+            "on_screen_caption_en": "Without trust and care, all that wealth sat silent as an unplayed lute. 🎶"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unrolls above the starlit valley of Marudham. Each Tamil seer glows warmly in 4+3 cadence with a drifting golden lantern-spark marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + lantern-spark karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear recitation.",
+            "on_screen_caption_en": "ஆங்கமை வெய்தியக் கண்ணும் பயமின்றே / வேந்தமை வில்லாத நாடு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated balance scale: on one side sit rivers, mountains, harvests, and wealth; the whole scene only lights up with warm golden lamps when a fair, listening leader stands beside the citizens.",
+            "graphics_and_overlays": "Clean equation banner: 'All Blessings + Caring Leadership = A Truly Thriving Land'.",
+            "audio_and_sfx": "Warm swelling strings + gentle lamp-light chimes.",
+            "on_screen_caption_en": "Even every natural blessing means little without fair, caring leadership!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Imagining a kinder tomorrow, lanterns bloom alight across the valley as the lute player strums a warm melody and the camera glides back over the silver river to loop smoothly.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #740 · Chapter 74: The Land'.",
+            "audio_and_sfx": "Hopeful lute-and-orchestra finale + soft evening breeze.",
+            "on_screen_caption_en": "All the riches on earth mean little without fair, caring leadership. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 740,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic Tamil folktale vignette of a traveling yaazh musician (யாழ் இசைஞன்) visiting the rich yet silent valley of Marudham to illuminate 'வேந்தமைவு' (harmony between a just ruler and citizens).",
+          "hook_0_to_3s": "மருதப் பள்ளத்தாக்கில் வெள்ளி ஆறுகளும் தங்க நெல்வயல்களும் பளிங்கு மதில்களும் இருந்தன—ஆனால் ஊரின் எல்லா விளக்குகளும் அணைந்திருந்தன.",
+          "story": "இசையும் கலகலப்பான சந்தையும் இருக்கும் என்று எதிர்பார்த்து, ஒரு யாழ் இசைஞன் புகழ்பெற்ற மருதப் பள்ளத்தாக்கிற்குள் நுழைந்தான். மாதுளை மரங்கள் பழங்களால் குலுங்கி, தானியக் களஞ்சியங்கள் நிறைந்திருந்தும், கடைகள் எல்லாம் மூடிக்கிடந்தன. ஊர்க் கிணற்றருகே இருந்த முதிய குயவர் அந்தப் புதிருக்கு ஒரே வரியில் விடை சொன்னார்: புதிய மன்னர் குடிமக்கள் குரலைக் கேட்பதில்லை; அநியாய வரி விதித்து அரண்மனைக் கதவை மூடிக்கொண்டு வாழ்கிறார். ஆட்சியாளருக்கும் மக்களுக்கும் இடையே அன்பும் ஒற்றுமையும் இல்லாததால், அத்தனை வளமும் மீட்ட ஆளில்லாத வீணை போல மௌனமாகக் கிடந்தது.",
+          "kural_recitation": {
+            "tamil_text": "ஆங்கமை வெய்தியக் கண்ணும் பயமின்றே\nவேந்தமை வில்லாத நாடு.",
+            "native_pronunciation_guide": "ஆங்-கமை · வெய்-தியக் · கண்-ணும் · பய-மின்-றே | வேந்-தமை · வில்-லா-த · நா-டு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாடு அதிகாரத்தின் இறுதிக் குறளில் திருவள்ளுவர் மிக முக்கியமான உண்மையைக் கூறுகிறார்: நீர், மலை, விளைச்சல், செல்வம், காவல் என மேற்சொன்ன எல்லா நன்மைகளும் முழுமையாக அமைந்திருந்தாலும், குடிமக்கள் மீது அன்பும் நேர்மையும் கொண்ட நல்ல ஆட்சி அமையாத நாட்டில் அந்த வளங்களால் எந்தப் பயனும் இல்லை.",
+          "closing_line": "நேர்மையும் அன்பும் கொண்ட நல்ல தலைமை இல்லாவிட்டால், உலகின் எந்தச் செல்வமும் முழுப் பயன் தராது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மருத நாட்டில் வளம் இருந்தும் ஊர் விளக்குகள் அணைந்திருந்தன. 🏮🌑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "களஞ்சியங்கள் நிறைந்திருந்தும் சந்தைகள் எல்லாம் மௌனமாக இருந்தன."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மன்னர் மக்கள் குரலைக் கேட்பதில்லை எனக் குயவர் புதிரை அவிழ்த்தார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அன்பும் நம்பிக்கையும் இன்றி அத்தனை வளமும் மௌனமான வீணை ஆனது. 🎶"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஆங்கமை வெய்தியக் கண்ணும் பயமின்றே / வேந்தமை வில்லாத நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "எல்லா வளமும் இருந்தாலும் நல்ல ஆட்சி இல்லாவிடில் பயனில்லை!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "நல்ல தலைமை இல்லாமல் எந்தச் செல்வமும் முழுப் பயன் தராது. ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 740,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's closing Kural of Chapter 74 ('vēntamai villāta nāṭu'—a land lacking harmony with a caring ruler) as a timeless Tamil folktale mystery featuring a traveling lute player and a quiet village potter.",
+          "hook_0_to_3s": "The valley of Marudham had silver rivers, golden rice fields, and marble walls—yet every single lantern in town went dark.",
+          "story": "A traveling lute player rode into the storied valley of Marudham expecting music and lively bazaars. Instead, even though pomegranate trees hung heavy and stone granaries stood full, every market shutter was bolted tight. At the village well, an elderly potter solved the mystery in one quiet sentence: the new ruler never listened to the people, taxed honest farmers harshly, and stayed locked behind palace gates. Without kindness and trust between leader and citizens, all that splendor sat silent like a fine veena with no gentle hand to play it.",
+          "kural_recitation": {
+            "tamil_text": "ஆங்கமை வெய்தியக் கண்ணும் பயமின்றே\nவேந்தமை வில்லாத நாடு.",
+            "native_pronunciation_guide": "AAN-ga-mai VEI-dhi-yak KAN-num PA-ya-min-drae / VAEN-dha-mai VIL-laa-dha NAA-du"
+          },
+          "meaning": "To close Chapter 74, Thiruvalluvar shares the most important truth of all: a land can have every blessing—water, mountains, harvests, wealth, and strong walls—yet still gain no real benefit if it lacks a fair, caring leader who stands in harmony with the people.",
+          "closing_line": "All the riches on earth mean little without fair, caring leadership.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Marudham had rivers and gold—yet every town lantern went dark. 🏮🌑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Orchards and granaries stood full, yet every market was hushed."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The potter shared the clue: the ruler neither listened nor cared."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Without trust and care, all that wealth sat silent as an unplayed lute. 🎶"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஆங்கமை வெய்தியக் கண்ணும் பயமின்றே / வேந்தமை வில்லாத நாடு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even every natural blessing means little without fair, caring leadership!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "All the riches on earth mean little without fair, caring leadership. ✨"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

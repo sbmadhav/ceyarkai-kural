@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 67,
+  "kural_range": [
+    661,
+    670
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 661,
+      "chapter_number": 67,
+      "chapter_name_tamil": "வினைத்திட்பம்",
+      "chapter_name_english": "Power in Action",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Tiny Ant Who Outclimbed the Armored Beetle",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "True power in action comes from a steady, determined mind; fancy tools, strength, or extra aids mean little without inner resolve.",
+      "master_script": {
+        "hook_0_to_3s": "Shiny armor never moved a single boulder.",
+        "story": "At the foot of a mossy banyan root, a glossy stag beetle flexed his giant pincers and a painted grasshopper boasted about her spring-loaded legs. Their goal was simple: haul a sweet fallen mango seed up to the dry tree hollow before sunset. One sudden gust of evening wind blew twigs across the bark, and both flashy bugs shrugged and wandered off. Meanwhile, a plain brown weaver ant with zero fancy gear gripped the seed and kept climbing. Slip by slip, pause by pause, her steady mind carried the prize straight into the hollow.",
+        "kural_narration": {
+          "tamil_line1": "வினைத்திட்பம் என்பது ஒருவன் மனத்திட்பம்",
+          "tamil_line2": "மற்றைய எல்லாம் பிற.",
+          "pronunciation_syllables": "Vi-nai-thit-pam En-pa-dhu O-ru-van Ma-na-thit-pam | Mat-rai-ya El-laam Pi-ra",
+          "iso_15919": "viṉaittiṭpam eṉpatu oruvaṉ maṉattiṭpam / maṟṟaiya ellām piṟa.",
+          "recitation_cadence_note": "Firm, resonant, rhythmic delivery (~88 BPM). Give crisp weight to 'வினைத்திட்பம்' and its parallel partner 'மனத்திட்பம்' across the first 4 seers, pause cleanly, then land 'மற்றைய எல்லாம் பிற' with calm, unmistakable certainty."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar opens Chapter 67 with a clear truth: what people call 'power in action' is really power of the mind! Having clever gear, strong muscles, or extra helpers is nice, yet without steady inner determination, none of those other things can carry a task across the finish line.",
+        "memorable_closing_line": "Fancy tools help, yet a steady mind is what finishes the climb."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Tactile 2.5D woodland fable animation with rich sun-dappled banyan bark textures, emerald moss, iridescent insect shells, and warm amber sunset backlighting.",
+          "color_palette": [
+            "#2D6A4F (Banyan Moss Green)",
+            "#D4A373 (Warm Bark Ochre)",
+            "#E76F51 (Terracotta Ant Clay)",
+            "#F4A261 (Sunset Mango Gold)",
+            "#1D3557 (Deep Forest Indigo)"
+          ],
+          "character_design": "Stag Beetle: polished emerald-blue shell with oversized curved pincers and dramatic swagger. Painted Grasshopper: bright lime-and-gold wings with bouncy legs. Plain Brown Weaver Ant: small, compact terracotta-brown body, expressive focused eyes, and sturdy little legs gripping a plump golden mango seed.",
+          "motion_graphics_and_icons": "Subtle stat-bar comparisons showing 'Big Gear' flickering out while 'Steady Mind' glows solid gold; golden Olai Chuvadi unfurling across sunbeams between banyan leaves."
+        },
+        "audio_direction": {
+          "bgm": "Opens with jaunty marimba and light woodwind percussion (100 BPM) as the beetle and grasshopper show off; shifts at 0:11 to a determined, steady tabla-and-acoustic-guitar pulse for the ant's climb; flows into dignified Tamil veena and flute at 0:24; swells into a warm, triumphant acoustic finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Hollow wooden thud + metallic beetle-shell clink"
+            },
+            {
+              "time": "0:06",
+              "cue": "Springy grasshopper boing + confident pincer snap"
+            },
+            {
+              "time": "0:12",
+              "cue": "Gust of evening breeze rustling banyan leaves + twigs skittering"
+            },
+            {
+              "time": "0:18",
+              "cue": "Tiny rhythmic footsteps gripping bark + warm resonant woodblock pulse"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + crisp veena pluck"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft triumph chime as the mango seed settles safely inside the hollow"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif with deep forest-indigo outline, crisp cream fill, and '#F4A261' golden karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a gleaming iridescent stag beetle flexing huge pincers beside a massive mossy root, while a tiny plain brown ant calmly sizes up the steep climb behind him.",
+            "graphics_and_overlays": "Bold title stamp: 'SHINY GEAR vs. STEADY MIND'",
+            "audio_and_sfx": "Metallic shell clink + crisp marimba riff.",
+            "on_screen_caption_en": "Shiny armor never moved a single boulder."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "The stag beetle and painted grasshopper boast beside a fallen mango seed at the base of the banyan tree. A sudden gust blows loose leaves down the bark, and both flashy bugs brush off their knees and walk away.",
+            "graphics_and_overlays": "Playful meter icons: 'Giant Pincers: QUIT' and 'Spring Legs: QUIT'",
+            "audio_and_sfx": "Wind whoosh + comical deflated slide-whistle.",
+            "on_screen_caption_en": "One gust of wind, and the flashy bugs walked right away!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Without a single complaint, the plain brown weaver ant grips the mango seed, braces against a bark ridge when she slips an inch, and pushes steadily upward through the golden sunset light.",
+            "graphics_and_overlays": "Soft glowing golden outline around the ant's steady stride.",
+            "audio_and_sfx": "Steady tabla beat + gentle determined acoustic strings.",
+            "on_screen_caption_en": "The plain brown ant kept climbing, step by patient step."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The ant nudges the mango seed safely over the lip of the cozy tree hollow and catches her breath, looking out over the twilight forest as golden fireflies drift upward to open the scroll.",
+            "graphics_and_overlays": "Clean badge: 'Steady Mind = True Power in Action'",
+            "audio_and_sfx": "Warm bamboo flute phrase rising smoothly.",
+            "on_screen_caption_en": "No fancy armor needed—her steady mind finished the climb!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls across a sunlit banyan branch. Each Tamil seer illuminates in 4+3 cadence with a warm amber firefly tracing the rhythm.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden firefly highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வினைத்திட்பம் என்பது ஒருவன் மனத்திட்பம் / மற்றைய எல்லாம் பிற."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-screen fable vignettes: a child with brand-new art supplies giving up on a tricky drawing, beside another child with a short stubby pencil staying calm and finishing a vivid mural.",
+            "graphics_and_overlays": "Simple icon flow: 'Steady Mind (மனத்திட்பம்) ➔ Strong Action (வினைத்திட்பம்)'",
+            "audio_and_sfx": "Warm uplifting acoustic guitar + light hand-bell chime.",
+            "on_screen_caption_en": "Power in action is really firmness of mind. Everything else is extra!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "The tiny brown ant stands proudly beside her mango seed in the sunlit hollow as the camera glides smoothly back down the mossy root to loop cleanly into Scene 1.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #661 · Chapter 67: Power in Action'",
+            "audio_and_sfx": "Crisp triumphant chord + gentle forest breeze.",
+            "on_screen_caption_en": "Fancy tools help, yet a steady mind is what finishes the climb."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 661,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a vivid Tamil woodland fable of an ālamaram (banyan root), a glossy beetle, a grasshopper, and a determined small ant to illuminate Thiruvalluvar's core pairing of வினைத்திட்பம் (firmness in action) and மனத்திட்பம் (firmness of mind).",
+          "hook_0_to_3s": "பளபளப்பான கவசம் மட்டும் எந்தப் பெரிய பாரத்தையும் நகர்த்திவிடாது.",
+          "story": "ஆலமர வேரின் அடியில், மின்னும் ஓடு கொண்ட பெரிய வண்டும் நீளக் கால் வெட்டுக்கிளியும் தங்கள் பலத்தைப் பற்றிப் பெருமை பேசின. மாலைக்குள் ஒரு மாங்கொட்டையை மரப்பொந்துக்குத் தூக்கிச் செல்ல வேண்டும். ஆனால் திடீரென வீசிய காற்றில் சருகுகள் உதிர்ந்ததும், இரண்டு பூச்சிகளும் சலித்துப் போய் விலகிவிட்டன. எந்தப் பளபளப்பும் இல்லாத ஒரு சின்ன பழுப்பு எறும்பு மட்டும் விடாப்பிடியாகக் கொட்டையைப் பற்றியது. சறுக்கினாலும் தளராமல், தன் மன உறுதியால் கொட்டையைப் பொந்துக்குள் சேர்த்தது.",
+          "kural_recitation": {
+            "tamil_text": "வினைத்திட்பம் என்பது ஒருவன் மனத்திட்பம்\nமற்றைய எல்லாம் பிற.",
+            "native_pronunciation_guide": "வினைத்-திட்-பம் · என்-ப-து · ஒரு-வன் · மனத்-திட்-பம் | மற்-றைய · எல்-லாம் · பிற (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரு செயலை வெற்றிகரமாக முடிக்கும் செயல் உறுதி என்பது வேறு எதுவும் இல்லை, அது ஒருவரின் மன உறுதிதான் என்கிறார் திருவள்ளுவர்! சிறந்த கருவிகளோ துணைகளோ இருந்தாலும், மனதில் உறுதி இல்லாவிட்டால் மற்றவை எல்லாம் பயனளிக்காது.",
+          "closing_line": "சிறந்த கருவிகள் துணை நிற்கலாம், ஆனால் வெற்றியைச் சேர்ப்பது மன உறுதிதான்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பளபளப்பான கவசம் மட்டும் எந்தப் பாரத்தையும் நகர்த்தாது."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஒரு காற்று வீசியதும் பெருமை பேசிய பூச்சிகள் ஓடிவிட்டன!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சின்ன எறும்பு மட்டும் சறுக்கினாலும் விடாமல் ஏறியது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பளபளப்பு இல்லை, மன உறுதியே இலக்கை அடைய வைத்தது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வினைத்திட்பம் என்பது ஒருவன் மனத்திட்பம் / மற்றைய எல்லாம் பிற."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "செயல் உறுதி என்பது மன உறுதிதான்; மற்றவை எல்லாம் வேறானவை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "கருவிகள் துணை நிற்கலாம், வெற்றியைச் சேர்ப்பது மன உறுதிதான்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 661,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Thiruvalluvar's distinction between inner willpower (manathitpam) and external advantages (matraiya ellaam) through a classic animal fable of flashy insects versus a determined plain ant.",
+          "hook_0_to_3s": "Shiny armor never moved a single boulder.",
+          "story": "At the foot of a mossy banyan root, a glossy stag beetle flexed his giant pincers and a painted grasshopper boasted about her spring-loaded legs. Their goal was simple: haul a fallen mango seed up to the dry tree hollow before sunset. One sudden gust of wind blew twigs across the bark, and both flashy bugs shrugged and walked away. Meanwhile, a plain brown weaver ant with zero fancy gear gripped the seed and kept climbing. Slip by slip, pause by pause, her steady mind carried the prize straight into the hollow.",
+          "kural_recitation": {
+            "tamil_text": "வினைத்திட்பம் என்பது ஒருவன் மனத்திட்பம்\nமற்றைய எல்லாம் பிற.",
+            "native_pronunciation_guide": "VI-nai-thit-pam EN-pa-dhu OH-ru-van MUH-na-thit-pam / MUT-rai-ya EL-laam PI-ra"
+          },
+          "meaning": "Thiruvalluvar opens Chapter 67 with a clear truth: what people call power in action is really power of the mind! Having clever gear, strong muscles, or extra helpers is nice, yet without steady inner determination, none of those other things can carry a task across the finish line.",
+          "closing_line": "Fancy tools help, yet a steady mind is what finishes the climb.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Shiny armor never moved a single boulder."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One gust of wind, and the flashy bugs walked right away!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The plain brown ant kept climbing, step by patient step."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "No fancy armor needed. Her steady mind finished the climb!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வினைத்திட்பம் என்பது ஒருவன் மனத்திட்பம் / மற்றைய எல்லாம் பிற."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Power in action is really firmness of mind. Everything else is extra!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Fancy tools help, yet a steady mind is what finishes the climb."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 662,
+      "chapter_number": 67,
+      "chapter_name_tamil": "வினைத்திட்பம்",
+      "chapter_name_english": "Power in Action",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Two Smart Rules for Launching a Cardboard Raft",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Wise thinkers follow two guiding rules: stay away from plans guaranteed to fail, and never lose heart when unexpected bumps strike a good plan.",
+      "master_script": {
+        "hook_0_to_3s": "\"Do not launch that raft in the storm drain!\"",
+        "story": "Eleven-year-old Kavin held their taped cardboard raft right over a rushing roadside gutter. His classmate Meera grabbed his sleeve and pointed at the iron grate swirling ten feet ahead. \"That water will shred it in three seconds,\" she argued. Kavin squinted, nodded, and carried the raft to the calm neighborhood pond instead. Halfway across the pond, a cheeky breeze snapped their paper sail and spun the raft sideways. Kavin slumped and reached to haul it home, ready to quit. Meera laughed, clipped a broad banyan leaf to the mast, and nudged it back out. Minutes later, their raft docked cleanly on the far shore.",
+        "kural_narration": {
+          "tamil_line1": "ஊறொரால் உற்றபின் ஒல்காமை இவ்விரண்டின்",
+          "tamil_line2": "ஆறென்பர் ஆய்ந்தவர் கோள்.",
+          "pronunciation_syllables": "Oo-ro-raal Ut-ra-pin Ol-kaa-mai Iv-vi-ran-din | Aa-ren-par Aayn-dha-var Kol",
+          "iso_15919": "ūṟorāl uṟṟapiṉ olkāmai ivviraṇṭiṉ / āṟeṉpar āyntavar kōḷ.",
+          "recitation_cadence_note": "Crisp, balanced two-part cadence (~88 BPM). Give distinct clarity to the two principles in the opening seers—'ஊறொரால்' (avoiding ruin) and 'உற்றபின் ஒல்காமை' (standing firm if trouble arrives)—pause cleanly after 'இவ்விரண்டின்', and conclude warmly on 'ஆறென்பர் ஆய்ந்தவர் கோள்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar shares the two golden rules of wise thinkers: first, skip plans that are obviously doomed to fail; second, if an unexpected problem pops up during a good plan, do not fold or give up! Smart planning plus steady courage is the winning pair.",
+        "memorable_closing_line": "Skip the doomed shortcut, and stand firm when honest bumps appear."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 2.5D animated neighborhood adventure with crisp post-rain sky reflections, playful water ripples, tactile corrugated cardboard textures, and expressive character acting.",
+          "color_palette": [
+            "#0077B6 (Pond Ripple Blue)",
+            "#90E0EF (Post-Rain Sky Mist)",
+            "#FFB703 (Cardboard Sun Gold)",
+            "#FB8500 (Safety Cone Tangerine)",
+            "#2B2D42 (Rainboot Slate)"
+          ],
+          "character_design": "Kavin (age 11): tousled hair, rolled-up denim sleeves, yellow rubber rainboots, holding a handmade milk-carton and cardboard raft. Meera (age 11): braided hair with a blue ribbon, bright teal raincoat, sharp observant eyes, carrying a small roll of tape and extra leaves.",
+          "motion_graphics_and_icons": "Two crisp floating rule-cards: '1. Skip Doomed Plans' with a red X over the storm grate, and '2. Don't Quit Mid-Journey' with a green sail icon; golden Olai Chuvadi skimming across calm pond ripples."
+        },
+        "audio_direction": {
+          "bgm": "Starts with lively plucked acoustic strings and snappy snare taps (106 BPM) during the banter; slows briefly at 0:13 with a playful bassoon dip when the sail snaps; bounces into a bright ukulele-and-flute groove at 0:18; transitions at 0:24 to serene Tamil veena and bamboo flute; wraps with an upbeat chime finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rushing storm-drain water roar + sneaker squeak stop"
+            },
+            {
+              "time": "0:07",
+              "cue": "Gentle pond splash as the cardboard raft lands on calm water"
+            },
+            {
+              "time": "0:13",
+              "cue": "Breeze whoosh + tiny paper-sail snap"
+            },
+            {
+              "time": "0:18",
+              "cue": "Crisp tape rip + sturdy leaf pop onto the mast"
+            },
+            {
+              "time": "0:24",
+              "cue": "Water-droplet chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft wooden bump as the raft docks + celebratory bell chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif with slate-navy outline, crisp white fill, and '#FFB703' golden karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Kavin leans over a swirling rain-filled storm drain holding a cardboard raft while Meera catches his sleeve and points urgently at the iron grate ahead.",
+            "graphics_and_overlays": "Bold speech pop-up: 'STOP! STORM GRATE AHEAD!'",
+            "audio_and_sfx": "Rushing gutter water + abrupt sneaker brake squeak.",
+            "on_screen_caption_en": "\"Do not launch that raft in the storm drain!\""
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Meera gestures toward the spinning drain; Kavin eyes the vortex, nods, and both walk over to launch their raft on the wide, calm neighborhood pond instead.",
+            "graphics_and_overlays": "Rule #1 badge pops in: '1. Skip Doomed Plans!'",
+            "audio_and_sfx": "Upbeat plucked strings + gentle pond splash.",
+            "on_screen_caption_en": "They skipped the risky drain and picked the calm pond."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Midway across the pond, a sudden gust folds their paper sail sideways. Kavin sighs and reaches to pull it in, but Meera grins and tapes a sturdy green leaf onto the mast.",
+            "graphics_and_overlays": "Rule #2 badge pops in: '2. Fix Bumps—Don't Quit!'",
+            "audio_and_sfx": "Paper snap + cheerful tape-rip and wind catch.",
+            "on_screen_caption_en": "A breeze snapped the sail, so they patched it with a leaf!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The leaf-sailed raft glides smoothly across the sunlit pond and bumps gently against the far stone bank as both friends trade a quick high-five; golden ripples rise into the scroll.",
+            "graphics_and_overlays": "Two glowing icons locking together: 'Smart Start + Steady Heart'",
+            "audio_and_sfx": "Rising bamboo flute phrase over soft water ripples.",
+            "on_screen_caption_en": "Smart choices before starting, and courage when bumps hit!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls above the shimmering pond. Each Tamil seer glows in 4+3 rhythm with a tiny floating paper-boat karaoke marker gliding across the syllables.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + gliding boat highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஊறொரால் உற்றபின் ஒல்காமை இவ்விரண்டின் / ஆறென்பர் ஆய்ந்தவர் கோள்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side animated panels: first, a kid spotting a wobbly chair and choosing a safe step-stool instead; second, a kid whose LEGO bridge wobbles taking a breath and reinforcing the base.",
+            "graphics_and_overlays": "Clean split graphic: 'Avoid Doomed Plans + Stay Firm Under Bumps = Wise Way'",
+            "audio_and_sfx": "Bright acoustic guitar + warm marimba rhythm.",
+            "on_screen_caption_en": "Wise people follow two rules: skip doomed plans, and never quit on good ones!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavin and Meera watch their sturdy leaf-sail raft bob happily by the bank, then turn back toward the street corner with a laugh, looping seamlessly into Scene 1.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #662 · Chapter 67: Power in Action'",
+            "audio_and_sfx": "Crisp ukulele finish + gentle pond splash.",
+            "on_screen_caption_en": "Skip the doomed shortcut, and stand firm when honest bumps appear."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 662,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Presents the two classical maxims—ஊறொரால் (avoiding doomed tasks) and உற்றபின் ஒல்காமை (steadfastness after obstacles strike)—through natural banter between two school friends testing a cardboard raft after rain.",
+          "hook_0_to_3s": "\"அந்த மழைநீர் ஓடையில் தெப்பத்தை விடாதே!\"",
+          "story": "பதினொரு வயது கவின் அட்டையால் செய்த தெப்பத்தை வேகமாக ஓடும் சாலையோரக் கால்வாயில் விடப் போனான். தோழி மீரா அவன் கையைப் பிடித்து, எதிரே இருந்த இரும்புக் கம்பியைக் காட்டி, \"அங்கே விட்டால் மூன்றே நொடியில் கிழிந்துவிடும்!\" என்றாள். யோசித்த கவின், தெப்பத்தை அமைதியான ஊர்க் குளத்தில் விட்டான். பாதி தூரத்தில் திடீர்க் காற்று காகிதப் பாயைச் சாய்த்ததும், கவின் சோர்ந்து போய் அதை எடுக்கப் போனான். மீரா சிரித்தபடி ஒரு அகன்ற ஆலமர இலையைப் பாயாக ஒட்டித் தள்ளிவிட, தெப்பம் அழகாக எதிர்க்கரையைத் தொட்டது.",
+          "kural_recitation": {
+            "tamil_text": "ஊறொரால் உற்றபின் ஒல்காமை இவ்விரண்டின்\nஆறென்பர் ஆய்ந்தவர் கோள்.",
+            "native_pronunciation_guide": "ஊறொ-ரால் · உற்-ற-பின் · ஒல்-கா-மை · இவ்-விரண்-டின் | ஆறென்-பர் · ஆய்ந்-த-வர் · கோள் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஆராய்ந்து செயல்படும் அறிவுடையோருக்கு இரண்டு கொள்கைகள் உண்டு என்கிறார் திருவள்ளுவர்: முதலாவது, தோல்வியும் இடையூறும் நிச்சயம் வரும் செயல்களைத் தொடங்காமலே தவிர்ப்பது; இரண்டாவது, நல்ல செயலில் எதிர்பாராமல் தடை வந்தாலும் மனம் தளராமல் தொடர்ந்து முடிப்பது!",
+          "closing_line": "தவறான வழியைத் தொடக்கத்திலேயே தவிர்த்து, நல்ல வழியில் தடை வந்தால் உறுதியாக நில்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"அந்த மழைநீர் ஓடையில் தெப்பத்தை விடாதே!\""
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆபத்தான ஓடையைத் தவிர்த்து அமைதியான குளத்தைத் தேர்ந்தெடுத்தனர்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "காற்றில் பாய் சாய்ந்ததும் இலையை ஒட்டித் தொடர்ந்து அனுப்பினர்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தொடக்கத்தில் விவேகம், தடையில் மன உறுதி—இரண்டும் வென்றன!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊறொரால் உற்றபின் ஒல்காமை இவ்விரண்டின் / ஆறென்பர் ஆய்ந்தவர் கோள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தோல்வித் திட்டத்தைத் தவிர்ப்பதும், தடையில் தளராமையும் அறிவுடையோர் கொள்கை!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "தவறான வழியைத் தவிர்த்து, நல்ல வழியில் தடை வந்தால் உறுதியாக நில்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 662,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates the classical twin principles of oororaal (shunning ruinous undertakings) and utrapin olkaamai (not faltering when trouble strikes) into a relatable peer-to-peer raft-building debate.",
+          "hook_0_to_3s": "\"Do not launch that raft in the storm drain!\"",
+          "story": "Eleven-year-old Kavin held their taped cardboard raft right over a rushing roadside gutter. His classmate Meera grabbed his sleeve and pointed at the iron grate swirling ten feet ahead. \"That water will shred it in three seconds,\" she argued. Kavin squinted, nodded, and carried the raft to the calm neighborhood pond instead. Halfway across the pond, a cheeky breeze snapped their paper sail and spun the raft sideways. Kavin slumped and reached to haul it home, ready to quit. Meera laughed, clipped a broad banyan leaf to the mast, and nudged it back out. Minutes later, their raft docked cleanly on the far shore.",
+          "kural_recitation": {
+            "tamil_text": "ஊறொரால் உற்றபின் ஒல்காமை இவ்விரண்டின்\nஆறென்பர் ஆய்ந்தவர் கோள்.",
+            "native_pronunciation_guide": "OO-ro-raal OOT-ra-pin OL-kaa-mai IV-vi-ran-din / AA-ren-par AAYN-dha-var KOL"
+          },
+          "meaning": "Thiruvalluvar shares the two golden rules of wise thinkers: first, skip plans that are obviously doomed to fail; second, if an unexpected problem pops up during a good plan, do not fold or give up! Smart planning plus steady courage is the winning pair.",
+          "closing_line": "Skip the doomed shortcut, and stand firm when honest bumps appear.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Do not launch that raft in the storm drain!\""
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "They skipped the risky drain and picked the calm pond."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "A breeze snapped the sail, so they patched it with a leaf!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Smart choices before starting, and courage when bumps hit!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஊறொரால் உற்றபின் ஒல்காமை இவ்விரண்டின் / ஆறென்பர் ஆய்ந்தவர் கோள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Wise people follow two rules: skip doomed plans, and never quit on good ones!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Skip the doomed shortcut, and stand firm when honest bumps appear."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 663,
+      "chapter_number": 67,
+      "chapter_name_tamil": "வினைத்திட்பம்",
+      "chapter_name_english": "Power in Action",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Half-Glued Cardboard Castle That Flattened Too Soon",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "True capability means working quietly and revealing your project only when it is finished; announcing a half-done plan invites avoidable setbacks.",
+      "master_script": {
+        "hook_0_to_3s": "CLANG! went the biscuit tin, and the whole secret castle flattened.",
+        "story": "Ten-year-old Roshan was building a surprise three-tier cardboard castle for his little sister's birthday, complete with a working drawbridge and tiny flags. With the glue still wet and the towers wobbly, he could not stop himself from bragging at lunch about the exact cupboard where it sat. Five minutes later, curious cousins crowded the hallway, a stray foam ball bounced off the shelf, a biscuit tin tumbled down—CLANG!—and the wet drawbridge folded flat like a pancake! Next week, Roshan rebuilt it quietly behind closed doors without a single hint, unveiling a rock-solid fortress right on birthday morning.",
+        "kural_narration": {
+          "tamil_line1": "கடைக்கொட்கச் செய்தக்க தாண்மை இடைக்கொட்கின்",
+          "tamil_line2": "எற்றா விழுமந் தரும்.",
+          "pronunciation_syllables": "Ka-dai-kot-kach Sey-dhak-ka Thaan-mai I-dai-kot-kin | Et-raa Vi-zhu-man Tha-rum",
+          "iso_15919": "kaṭaikkoṭkac ceytakka tāṇmai iṭaikkoṭkiṉ / eṟṟā viḻuman tarum.",
+          "recitation_cadence_note": "Crisp, contrast-driven delivery (~88 BPM). Highlight the sharp contrast between 'கடைக்கொட்க' (revealed at the end) and 'இடைக்கொட்கின்' (exposed midway), pause briefly, and give serious yet engaging weight to 'எற்றா விழுமந் தரும்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches a smart secret of capable people: let your hard work become known only when it is completely finished! If you announce or show off a plan halfway through, distractions and obstacles can rush in and create trouble that is hard to undo.",
+        "memorable_closing_line": "Let your finished work do the shouting while the paint is still drying."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, bouncy 2.5D slapstick comedy animation with cozy warm home interiors, bright craft-table confetti, expressive cartoon squash-and-stretch physics, and glowing birthday bunting.",
+          "color_palette": [
+            "#E63946 (Birthday Flag Crimson)",
+            "#F4A261 (Craft Cardboard Tan)",
+            "#457B9D (Hallway Cupboard Blue)",
+            "#FFD166 (Golden Ribbon Yellow)",
+            "#264653 (Deep Studio Teal)"
+          ],
+          "character_design": "Roshan (age 10): messy dark hair, paint-smudged apron over a striped tee, wide animated grin when bragging and comically slumped shoulders after the tin crash. Two energetic younger cousins peeking around a hallway doorframe with a bright orange foam ball.",
+          "motion_graphics_and_icons": "Comic domino-chain arrows tracing 'Bragging ➔ Peeking Cousins ➔ Bouncing Ball ➔ Tin Crash ➔ Flat Castle'; later replaced by a sleek 'Quiet Build ➔ Big Reveal!' banner and golden Olai Chuvadi."
+        },
+        "audio_direction": {
+          "bgm": "Starts with mischievous pizzicato strings and quirky xylophone (110 BPM) leading into the slapstick crash; drops briefly into a comical muted-trombone sigh at 0:11; shifts at 0:16 to focused, cozy acoustic guitar; transitions at 0:24 to dignified Tamil veena and mridangam; concludes with a bright celebratory trumpet-and-bell flourish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Loud metallic biscuit-tin CLANG + comical cardboard pancake splat"
+            },
+            {
+              "time": "0:06",
+              "cue": "Excited whisper-chatter + quick tiptoeing footsteps down the hall"
+            },
+            {
+              "time": "0:10",
+              "cue": "Boingy foam-ball bounce + wobbling shelf rattle"
+            },
+            {
+              "time": "0:17",
+              "cue": "Quiet snip of craft scissors + steady brush strokes + soft door click"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + crisp veena strum"
+            },
+            {
+              "time": "0:43",
+              "cue": "Confetti pop + joyful birthday cheer chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif with deep teal outline, crisp white fill, and '#FFD166' golden karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A shiny metal biscuit tin tumbles off a top cupboard shelf right onto a half-glued cardboard castle, squashing its paper turrets flat in a puff of glitter while Roshan freezes in disbelief.",
+            "graphics_and_overlays": "Comic impact burst: 'CLANG!!'",
+            "audio_and_sfx": "Metallic tin crash + comical cardboard squish.",
+            "on_screen_caption_en": "CLANG! went the biscuit tin, and the secret castle flattened."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick rewind flashback: Roshan proudly spilling the beans at the lunch table about his half-dry surprise castle, sparking a stampede of curious cousins and a bouncing foam ball down the hallway.",
+            "graphics_and_overlays": "Domino-effect pop-ups: 'Half-Done Plan + Loud Hint = Instant Chaos!'",
+            "audio_and_sfx": "Mischievous xylophone + tiptoes + boingy ball ricochet.",
+            "on_screen_caption_en": "Roshan bragged too early—and curious cousins caused total chaos!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Determined not to repeat the mishap, Roshan tapes a 'Shhh' note on his desk, quietly glues, reinforces, and paints a brand-new three-tier fortress until every bridge and tower dries rock-solid.",
+            "graphics_and_overlays": "Calm progress bar filling quietly to '100% READY!'",
+            "audio_and_sfx": "Gentle snip-snip of scissors + steady acoustic rhythm.",
+            "on_screen_caption_en": "Next time, he rebuilt it quietly behind closed doors."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "On birthday morning, Roshan lifts a bright cloth to reveal the sturdy, gleaming castle; his sister's eyes light up with delight as festive ribbons spiral up into the golden scroll.",
+            "graphics_and_overlays": "Sparkling stamp: 'Finish First. Reveal Last!'",
+            "audio_and_sfx": "Confetti pop + warm bamboo flute transition.",
+            "on_screen_caption_en": "When it was finally done, the big reveal went without a hitch!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls across a sunlit craft table framed by tiny paper banners. Each Tamil seer lights up in 4+3 cadence with a glowing golden star marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing star highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கடைக்கொட்கச் செய்தக்க தாண்மை இடைக்கொட்கின் / எற்றா விழுமந் தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful contrast animation: a half-baked cake pulled from the oven too early collapses with a puff of steam, beside a fully baked cake lifted out golden and tall to cheers.",
+            "graphics_and_overlays": "Clean comparison: 'Reveal Midway ➔ Trouble! · Reveal at Finish ➔ Strength!'",
+            "audio_and_sfx": "Warm uplifting acoustic strings + light chime.",
+            "on_screen_caption_en": "True strength finishes quietly first; showing off midway invites trouble!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Roshan puts a tiny paper flag atop the finished castle and sets the biscuit tin safely on the far table with a cheeky wink, gliding smoothly back into Scene 1.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #663 · Chapter 67: Power in Action'",
+            "audio_and_sfx": "Upbeat celebratory chime + playful wooden clack.",
+            "on_screen_caption_en": "Let your finished work do the shouting while the paint is still drying."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 663,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Thiruvalluvar's contrast between கடைக்கொட்க (revealing only at completion) and இடைக்கொட்கின் (leaking midway) with a humorous family birthday-surprise mishap that kids instantly recognize.",
+          "hook_0_to_3s": "டங்! என்று பிஸ்கட் டப்பா விழுந்ததும் ரகசியக் கோட்டை தட்டையானது.",
+          "story": "பத்து வயது ரோஷன் தன் தங்கையின் பிறந்தநாளுக்காக அட்டையில் மூன்று அடுக்குக் கோட்டை செய்து கொண்டிருந்தான். பசை கூடக் காயாத நிலையில், சாப்பாட்டு மேசையில் அது இருக்கும் அலமாரியைப் பற்றிப் பெருமையாகச் சொல்லிவிட்டான். ஐந்தே நிமிடத்தில் ஆர்வமான உறவினர் பிள்ளைகள் அங்கே குவிந்தனர்; தப்பி வந்த பந்து தட்டில் பட, மேலிருந்த பிஸ்கட் டப்பா டங் என்று விழுந்து பாதி செய்த கோட்டை அப்பளம் போல நசுங்கியது! அடுத்த வாரம் ரோஷன் யாரிடமும் மூச்சு விடாமல் அமைதியாகப் புதுக் கோட்டையை முடித்து, பிறந்தநாள் காலை அசத்தலாகக் காட்டினான்.",
+          "kural_recitation": {
+            "tamil_text": "கடைக்கொட்கச் செய்தக்க தாண்மை இடைக்கொட்கின்\nஎற்றா விழுமந் தரும்.",
+            "native_pronunciation_guide": "கடைக்-கொட்-கச் · செய்-தக்-க · தாண்-மை · இடைக்-கொட்-கின் | எற்-றா · விழு-மந் · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் எடுத்த செயலை முழுமையாக முடித்த பிறகு பிறருக்குத் தெரியும்படி செய்வதே உண்மையான ஆளுமை என்கிறார் திருவள்ளுவர்! செயல் பாதியில் இருக்கும்போதே வெளியே சொல்லிவிட்டால், அது முடியாத அளவுக்குப் பெரிய இடையூறும் துன்பமும் வந்து சேரும்.",
+          "closing_line": "வேலை முடியும் வரை அமைதியாக இரு; முடிந்த செயலே உரக்கப் பேசட்டும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டங்! பிஸ்கட் டப்பா விழுந்து ரகசியக் கோட்டை நசுங்கியது."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "முன்கூட்டியே பெருமை பேசியதால் ஒரே கலாட்டா நடந்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அடுத்த முறை யாரிடமும் சொல்லாமல் அமைதியாகக் கோட்டை செய்தான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "முழுவதும் முடிந்த பிறகு காட்டியதும் அனைவரும் அசந்தனர்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கடைக்கொட்கச் செய்தக்க தாண்மை இடைக்கொட்கின் / எற்றா விழுமந் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "முடிவில் வெளிப்படுத்துவதே ஆளுமை; இடையில் சொன்னால் துன்பமே!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "வேலை முடியும் வரை அமைதியாக இரு; முடிந்த செயலே பேசட்டும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 663,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures the classical counsel of keeping a plan discreet until completion (kadaikkotka) versus premature disclosure (idaikkotkin) through a funny, kid-relatable birthday-surprise mishap.",
+          "hook_0_to_3s": "CLANG! went the biscuit tin, and the whole secret castle flattened.",
+          "story": "Ten-year-old Roshan was building a surprise three-tier cardboard castle for his little sister's birthday, complete with a working drawbridge and tiny flags. With the glue still wet and the towers wobbly, he could not stop himself from bragging at lunch about the exact cupboard where it sat. Five minutes later, curious cousins crowded the hallway, a stray foam ball bounced off the shelf, a biscuit tin tumbled down—CLANG!—and the wet drawbridge folded flat like a pancake! Next week, Roshan rebuilt it quietly behind closed doors without a single hint, unveiling a rock-solid fortress right on birthday morning.",
+          "kural_recitation": {
+            "tamil_text": "கடைக்கொட்கச் செய்தக்க தாண்மை இடைக்கொட்கின்\nஎற்றா விழுமந் தரும்.",
+            "native_pronunciation_guide": "KUH-dai-kot-kach SAY-dhak-ka THAAN-mai EE-dai-kot-kin / ET-raa VI-zhu-man THA-rum"
+          },
+          "meaning": "Thiruvalluvar teaches a smart secret of capable people: let your hard work become known only when it is completely finished! If you announce or show off a plan halfway through, distractions and obstacles can rush in and create trouble that is hard to undo.",
+          "closing_line": "Let your finished work do the shouting while the paint is still drying.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CLANG! went the biscuit tin, and the secret castle flattened."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Roshan bragged too early, and curious cousins caused total chaos!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Next time, he rebuilt it quietly behind closed doors."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "When it was finally done, the big reveal went without a hitch!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கடைக்கொட்கச் செய்தக்க தாண்மை இடைக்கொட்கின் / எற்றா விழுமந் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "True strength finishes quietly first; showing off midway invites trouble!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Let your finished work do the shouting while the paint is still drying."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 664,
+      "chapter_number": 67,
+      "chapter_name_tamil": "வினைத்திட்பம்",
+      "chapter_name_english": "Power in Action",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why Folding One Samosa Is Harder Than Explaining Twenty",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Anyone can easily describe how a task ought to be done, but actually carrying it out just as spoken is rare and takes real patience and skill.",
+      "master_script": {
+        "hook_0_to_3s": "How hard can it be to fold twenty neat samosas before the evening bell?",
+        "story": "Perched on a wooden stool beside her uncle's corner snack stall, nine-year-old Ananya watched golden triangles lift from the kadai and announced, \"Simple! Roll a circle, scoop the filling, pinch three corners, done!\" Her uncle slid a wooden rolling pin across the counter with a quiet chuckle. Ananya's first dough sheet stretched into a lopsided cloud, the second leaked spiced peas out the seam, and the third flopped sideways. With flour dusting her eyebrows, she slowed down, watched her own hands carefully, and on the tenth try finally crimped one crisp, tidy triangle.",
+        "kural_narration": {
+          "tamil_line1": "சொல்லுதல் யார்க்கும் எளிய அரியவாம்",
+          "tamil_line2": "சொல்லிய வண்ணம் செயல்.",
+          "pronunciation_syllables": "Sol-lu-dhal Yaark-kum E-li-ya A-ri-ya-vaam | Sol-li-ya Van-nam Se-yal",
+          "iso_15919": "collutal yārkkum eḷiya ariyavām / colliya vaṇṇam ceyal.",
+          "recitation_cadence_note": "Clear, memorable, conversational rhythm (~86 BPM). Let 'சொல்லுதல் யார்க்கும் எளிய' breeze lightly like easy talk, then pause slightly before lifting 'அரியவாம்' and landing firmly on 'சொல்லிய வண்ணம் செயல்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar captures a truth everyone discovers sooner or later: talking about how to do something is easy for anyone! Actually doing it cleanly, step for step, exactly the way you said you would—that is the rare and admirable skill.",
+        "memorable_closing_line": "Big plans roll off the tongue in a second, while real skill is earned with both hands."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, cozy 2.5D slice-of-life animation set in a sunlit South Indian evening street-corner snack stall, featuring soft flour-dust particles, brass kitchenware sheen, and golden-hour streetlamps.",
+          "color_palette": [
+            "#E09F3E (Golden Samosa Crust)",
+            "#FFF3B0 (Flour Dust Cream)",
+            "#9E2A2B (Tamarind Chutney Red)",
+            "#540B0E (Cast-Iron Kadai Umber)",
+            "#335C67 (Evening Stall Teal)"
+          ],
+          "character_design": "Ananya (age 9): neat braid, cotton kurta with rolled sleeves, playful smudge of white flour across her eyebrow, leaning earnestly over a wooden rolling board. Her uncle: sturdy apron, calm observant eyes, resting his chin on his hand with an amused, patient half-smile.",
+          "motion_graphics_and_icons": "Breezy speech-bubble checklist ('1. Roll! 2. Scoop! 3. Pinch!') contrasted with wobbly dough doodles; golden Olai Chuvadi rising gently in a curl of warm kitchen steam."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a gentle, cozy acoustic guitar and soft finger-snaps (94 BPM) evoking an evening market; adds playful pizzicato hops at 0:11 as the dough misbehaves; calms into focused rhythmic tabla at 0:18; transitions at 0:24 to serene Tamil veena and flute; closes on a warm, satisfied acoustic chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft oil sizzle + gentle metal slotted-spoon clink"
+            },
+            {
+              "time": "0:06",
+              "cue": "Wooden rolling pin sliding lightly across a dusted counter"
+            },
+            {
+              "time": "0:12",
+              "cue": "Soft dough pat-pat + comical tiny pea rolling across the board"
+            },
+            {
+              "time": "0:19",
+              "cue": "Neat, rhythmic finger-crimps sealing a crisp triangle edge"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm brass bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Distant evening shop bell + crisp satisfied exhale"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif with deep umber outline, warm cream fill, and '#E09F3E' golden karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Steam curls off a brass tray of perfectly crisp golden samosas while nine-year-old Ananya watches from a wooden stool, gesturing breezily as if folding them takes zero effort.",
+            "graphics_and_overlays": "Playful floating text: 'SO EASY... RIGHT?'",
+            "audio_and_sfx": "Warm evening stall chatter + crisp sizzle.",
+            "on_screen_caption_en": "How hard can it be to fold twenty neat samosas?"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Ananya rattles off the three steps with breezy confidence; her uncle slides the rolling pin and a ball of dough across the counter and steps back with a quiet chuckle.",
+            "graphics_and_overlays": "Three breezy speech bubbles: 'Roll! Scoop! Pinch!'",
+            "audio_and_sfx": "Wooden rolling pin slide + soft kitchen chuckle.",
+            "on_screen_caption_en": "Ananya explained every step—so her uncle handed her the rolling pin!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Her first dough circle looks like a puffy cloud, the second spills spiced peas out the corner, and the third flops over. Flour dusts her eyebrows as she laughs at herself and slows down.",
+            "graphics_and_overlays": "Counter ticking up: 'Try #1: Wobbly · Try #2: Leaky · Try #3: Flopped!'",
+            "audio_and_sfx": "Playful pizzicato + tiny rolling pea sound.",
+            "on_screen_caption_en": "Cloud-shaped dough, leaky corners—talking was much easier!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "On her tenth try, Ananya breathes calmly, folds with steady fingertips, and places one neat, sharp-edged samosa proudly on the tray as warm kitchen steam drifts up into the scroll.",
+            "graphics_and_overlays": "Warm golden highlight: 'Try #10: Neat Triangle!'",
+            "audio_and_sfx": "Gentle bamboo flute melody rising over quiet market hum.",
+            "on_screen_caption_en": "Ten patient tries later, her hands finally matched her words."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A glowing Olai Chuvadi unfurls beside warm brass lanterns above the evening stall. Each Tamil seer illuminates in 4+3 cadence with a golden lantern-spark marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + warm golden spark highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "சொல்லுதல் யார்க்கும் எளிய அரியவாம் / சொல்லிய வண்ணம் செயல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle everyday vignettes: a boy easily saying 'I will clean my whole room in five minutes!' contrasted with actually folding clothes, shelving books, and sweeping every corner neatly.",
+            "graphics_and_overlays": "Clean split icon: 'Saying It = Easy · Doing It That Way = Rare Skill'",
+            "audio_and_sfx": "Warm acoustic guitar + gentle bell chime.",
+            "on_screen_caption_en": "Anyone can say how to do it; doing it just as you said is rare!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ananya dusts the flour off her palms, picks up the next ball of dough with quiet focus, and glances at the golden samosa tray to loop seamlessly back into Scene 1.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #664 · Chapter 67: Power in Action'",
+            "audio_and_sfx": "Cozy acoustic finish + soft evening stall bell.",
+            "on_screen_caption_en": "Big plans roll off the tongue in a second; real skill is earned with both hands."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 664,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds the famous proverb-like Kural 664 in a familiar Tamil evening street-stall scene of rolling and crimping samosas, showing the gap between effortless talk and skilled execution.",
+          "hook_0_to_3s": "மாலை மணி அடிப்பதற்குள் இருபது சமோசா மடிப்பது அத்தனை கஷ்டமா என்ன?",
+          "story": "மாமாவின் தெருமுனைப் பலகாரக் கடையில் மரப் பலகையில் அமர்ந்திருந்த ஒன்பது வயது அனன்யா, \"இதெல்லாம் ரொம்ப ஈஸி! மாவை உருட்டி, மசாலா வைத்து, மூன்று முனையை ஒட்டினால் போதும்!\" என்றாள். மாமா மெல்லச் சிரித்தபடி பூரிக்கட்டையை அவளிடம் கொடுத்தார். முதல் மாவு கோணலாக இழுபட்டது, இரண்டாவதில் பட்டாணி வெளியே எட்டிப் பார்த்தது, மூன்றாவது சாய்ந்து விழுந்தது. புருவத்தில் மாவு படிய, நிதானமாகக் கைகளைக் கவனித்துப் பத்தாவது முயற்சியில் தான் ஒரு நேர்த்தியான முக்கோண சமோசாவை அவள் மடித்தாள்.",
+          "kural_recitation": {
+            "tamil_text": "சொல்லுதல் யார்க்கும் எளிய அரியவாம்\nசொல்லிய வண்ணம் செயல்.",
+            "native_pronunciation_guide": "சொல்-லு-தல் · யார்க்-கும் · எளி-ய · அரி-ய-வாம் | சொல்-லி-ய · வண்-ணம் · செயல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரு செயலை இப்படிச் செய்யலாம் என்று வாயால் சொல்லுவது எல்லோருக்கும் மிக எளிது என்கிறார் திருவள்ளுவர்! ஆனால் சொன்னபடியே அந்தச் செயலைச் செம்மையாகச் செய்து முடிப்பதுதான் மிகவும் அரிய, உயர்ந்த திறமை.",
+          "closing_line": "வாயால் திட்டம் போடுவது ஒரு நொடி வேலை; கைகளால் முடிப்பதுதான் உண்மையான திறமை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "இருபது சமோசா மடிப்பது அத்தனை கஷ்டமா என்ன?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஈஸி என்று சொன்ன அனன்யாவிடம் மாமா பூரிக்கட்டையைத் தந்தார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கோணல் மாவு, சிந்திய மசாலா—சொல்வதுதான் ரொம்ப சுலபம்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பத்தாவது முயற்சியில் பொறுமையுடன் நேர்த்தியான சமோசா செய்தாள்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சொல்லுதல் யார்க்கும் எளிய அரியவாம் / சொல்லிய வண்ணம் செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சொல்லுவது எல்லோருக்கும் எளிது; சொன்னபடி செய்வதே அரியது!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "திட்டம் போடுவது ஒரு நொடி; முடிப்பதுதான் உண்மையான திறமை."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 664,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings one of the most quoted Kurals—solludhal yaarkkum eliya, solliya vannam seyal—to life through a warm, everyday South Asian snack-stall moment of folding samosas.",
+          "hook_0_to_3s": "How hard can it be to fold twenty neat samosas before the evening bell?",
+          "story": "Perched on a wooden stool beside her uncle's corner snack stall, nine-year-old Ananya watched golden triangles lift from the pan and announced, \"Simple! Roll a circle, scoop the filling, pinch three corners, done!\" Her uncle slid a wooden rolling pin across the counter with a quiet chuckle. Ananya's first dough sheet stretched into a lopsided cloud, the second leaked spiced peas out the seam, and the third flopped sideways. With flour dusting her eyebrows, she slowed down, watched her own hands carefully, and on the tenth try finally crimped one crisp, tidy triangle.",
+          "kural_recitation": {
+            "tamil_text": "சொல்லுதல் யார்க்கும் எளிய அரியவாம்\nசொல்லிய வண்ணம் செயல்.",
+            "native_pronunciation_guide": "SOL-lu-dhal YAARK-kum EH-li-ya UH-ri-ya-vaam / SOL-li-ya VUN-nam SEY-yal"
+          },
+          "meaning": "Thiruvalluvar captures a truth everyone discovers sooner or later: talking about how to do something is easy for anyone! Actually doing it cleanly, step for step, exactly the way you said you would—that is the rare and admirable skill.",
+          "closing_line": "Big plans roll off the tongue in a second, while real skill is earned with both hands.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How hard can it be to fold twenty neat samosas?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ananya explained every step, so her uncle handed her the rolling pin!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Cloud-shaped dough, leaky corners—talking was much easier!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Ten patient tries later, her hands finally matched her words."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சொல்லுதல் யார்க்கும் எளிய அரியவாம் / சொல்லிய வண்ணம் செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Anyone can say how to do it; doing it just as you said is rare!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Big plans roll off the tongue in a second; real skill is earned with both hands."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 665,
+      "chapter_number": 67,
+      "chapter_name_tamil": "வினைத்திட்பம்",
+      "chapter_name_english": "Power in Action",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Quiet Stone-Carver Whose Canal Reached the King's Ears",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "When noble, capable people carry out their work with steadfast excellence, their deeds reach even the highest leaders and earn lasting respect from everyone.",
+      "master_script": {
+        "hook_0_to_3s": "Nobody in the royal court knew the quiet canal-builder's name until the drought arrived.",
+        "story": "In an ancient Kaveri river town, a modest stonemason named Senthan spent three dry summers checking every sluice gate and locking granite slabs tightly into place while louder officials chased palace banquets. When a harsh drought parched the valley, neighboring channels cracked and ran dry. Only Senthan's stone canal still carried clear river water straight to the village paddy fields without losing a single drop. Word traveled from grateful farmers all the way to the king's assembly hall. The monarch rode out to see the unbreakable stonework himself, and every citizen remembered Senthan's name with lasting honor.",
+        "kural_narration": {
+          "tamil_line1": "வீறெய்தி மாண்டார் வினைத்திட்பம் வேந்தன்கண்",
+          "tamil_line2": "ஊறெய்தி உள்ளப் படும்.",
+          "pronunciation_syllables": "Vee-rey-dhi Maan-daar Vi-nai-thit-pam Ven-dhan-kan | Oo-rey-dhi Ul-lap Pa-dum",
+          "iso_15919": "vīṟeyti māṇṭār viṉaittiṭpam vēntaṉkaṇ / ūṟeyti uḷḷap paṭum.",
+          "recitation_cadence_note": "Noble, stately, admiring tempo (~86 BPM). Give dignified lift to 'வீறெய்தி மாண்டார்' (those of noble greatness) and 'வினைத்திட்பம்' (firmness in action), pause cleanly after 'வேந்தன்கண்', and let 'ஊறெய்தி உள்ளப் படும்' resonate warmly."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar reminds us that truly great people do not need to brag for attention! When someone with noble character and steady skill does extraordinary work, its goodness reaches all the way to the ruler and is remembered and respected by everyone.",
+        "memorable_closing_line": "Quiet excellence travels far and earns respect from the highest halls to every home."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Cinematic 2.5D classical South Indian folktale illustration with warm sandstone temple-town architecture, carved Chola-era granite sluices, shimmering Kaveri river teal, and sunlit emerald rice paddies.",
+          "color_palette": [
+            "#2A9D8F (Kaveri Canal Teal)",
+            "#E9C46A (Royal Sandstone Gold)",
+            "#264653 (Carved Granite Slate)",
+            "#52B788 (Thriving Paddy Green)",
+            "#8D3B24 (Terracotta Courtyard Clay)"
+          ],
+          "character_design": "Senthan: humble, sun-weathered village stonemason in a simple white cotton veshti and shoulder towel, holding a brass plumb-line and iron chisel with calm concentration. The Chola King: dignified golden crown, silk angavastram, dismounting attentively to inspect the stone sluice gate alongside village elders.",
+          "motion_graphics_and_icons": "Luminous water-ribbon map tracing Senthan's granite canal from the river to green fields and onward to a royal crest; golden Olai Chuvadi unrolling across carved stone pillars."
+        },
+        "audio_direction": {
+          "bgm": "Opens with an atmospheric solo tanpura drone and distant stone-chisel rhythm (86 BPM); blooms at 0:12 into flowing flute and santoor as clear water streams into the fields; swells at 0:18 with dignified regal mridangam and strings as the king arrives; transitions at 0:24 to classical Tamil veena; concludes with an uplifting royal-folk ensemble chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady iron chisel tap on granite + soft summer breeze"
+            },
+            {
+              "time": "0:07",
+              "cue": "Heavy carved stone block sliding firmly into alignment"
+            },
+            {
+              "time": "0:12",
+              "cue": "Refreshing rush of clear river water pouring through a stone sluice gate"
+            },
+            {
+              "time": "0:19",
+              "cue": "Dignified distant temple conch and gentle royal horse hooves approaching"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden palm-leaf scroll unfurl + resonant veena chord"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm water-bell chime + grateful village murmur"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif with deep granite-slate outline, crisp ivory fill, and '#E9C46A' sandstone-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Sunlight glints off a quiet stonemason kneeling beside an ancient granite canal wall, tapping a chisel with total focus while grand palace towers gleam far in the distance.",
+            "graphics_and_overlays": "Folktale title card: 'THE QUIET CANAL-BUILDER'",
+            "audio_and_sfx": "Crisp chisel tap + deep resonant tanpura drone.",
+            "on_screen_caption_en": "Nobody in the royal court knew the quiet canal-builder's name..."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Through three blazing summers, Senthan carefully measures and locks heavy granite slabs along the village sluice while showy courtiers feast inside distant palace halls.",
+            "graphics_and_overlays": "Subtle caption banner: 'Three Summers of Quiet, Careful Work'",
+            "audio_and_sfx": "Rhythmic stone fitting + dry wind blowing across parched fields.",
+            "on_screen_caption_en": "For three dry summers, Senthan fitted every stone with care."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "When drought cracks the surrounding earth, Senthan lifts his granite sluice gate—and cool, sparkling river water glides cleanly through his leak-proof channel to revive the emerald rice paddies.",
+            "graphics_and_overlays": "Glowing teal water-path tracing: 'Zero Leaks ➔ Green Harvest!'",
+            "audio_and_sfx": "Lush rushing water + soaring bamboo flute melody.",
+            "on_screen_caption_en": "When drought struck, only Senthan's canal kept the fields green!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Word reaches the capital; the king rides to the river bank, rests a respectful hand on the flawless stone wall, and bows slightly to the modest mason as golden petals drift up to open the scroll.",
+            "graphics_and_overlays": "Warm crest emblem: 'Great Deeds Reach the King and Every Heart'",
+            "audio_and_sfx": "Dignified mridangam pulse + warm celebratory strings.",
+            "on_screen_caption_en": "The king rode out to honor him, and the whole land remembered his name."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls across carved Chola stone arches overlooking the shimmering canal. Each Tamil seer glows in 4+3 rhythm with a golden water-droplet karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden droplet highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வீறெய்தி மாண்டார் வினைத்திட்பம் வேந்தன்கண் / ஊறெய்தி உள்ளப் படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Modern bridge scene: a thoughtful student who quietly fixes and organizes the whole school library shelf every week is warmly thanked by the principal and cheered by classmates.",
+            "graphics_and_overlays": "Clean icon flow: 'Noble Character + Steady Action ➔ Honored by Leaders & All'",
+            "audio_and_sfx": "Uplifting acoustic-orchestral weave + soft chime.",
+            "on_screen_caption_en": "The steady deeds of noble people reach leaders and earn lasting respect!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Clear river water sparkles past Senthan's granite canal toward sunlit emerald fields as the mason quietly picks up his chisel again, looping cleanly into Scene 1.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #665 · Chapter 67: Power in Action'",
+            "audio_and_sfx": "Warm stately chord + gentle flowing canal water.",
+            "on_screen_caption_en": "Quiet excellence travels far and earns respect from the highest halls to every home."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 665,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Draws on classical Tamil heritage of Kaveri river stone sluices (மதகு) and Chola-era civic craftsmanship to convey how வீறெய்தி மாண்டார் வினைத்திட்பம் reaches even the king (வேந்தன்கண்) and wins universal esteem.",
+          "hook_0_to_3s": "பஞ்சம் வரும் வரை அந்த அமைதியான கால்வாய்ச் சிற்பியின் பெயர் அரசவையில் யாருக்கும் தெரியாது.",
+          "story": "பழமையான காவிரிப் பகுதி ஊரில் வாழ்ந்த சேந்தன் என்ற சிற்பி, மூன்று கோடைக் காலங்களிலும் ஒவ்வொரு மதகையும் ஆராய்ந்து கருங்கற்களைச் சிறப்பாகப் பதித்தான். மற்றவர்கள் அரண்மனை விருந்துகளில் ஈடுபட்டிருந்தபோது, அவன் அமைதியாகத் தன் பணியைச் செய்தான். கடும் வறட்சி வந்தபோது பக்கத்து வாய்க்கால்கள் எல்லாம் வறண்டன; சேந்தன் கட்டிய கால்வாய் மட்டும் ஒரு சொட்டு வீணாகாமல் வயல்களுக்கு நீர் கொண்டு சேர்த்தது. இச்செய்தி மன்னரின் அவை வரை சென்றது; மன்னரே நேரில் வந்து அவனது சிறப்பைப் போற்ற, ஊரெல்லாம் சேந்தனின் பெயரை மதிப்புடன் நினைவுகூர்ந்தது.",
+          "kural_recitation": {
+            "tamil_text": "வீறெய்தி மாண்டார் வினைத்திட்பம் வேந்தன்கண்\nஊறெய்தி உள்ளப் படும்.",
+            "native_pronunciation_guide": "வீறெய்-தி · மாண்-டார் · வினைத்-திட்-பம் · வேந்-தன்-கண் | ஊறெய்-தி · உள்-ளப் · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உயர்ந்த எண்ணமும் மாண்பும் கொண்டு சிறப்பாகச் செயல்படுவோரின் செயல் உறுதி, நாட்டை ஆளும் அரசன் வரை சென்றடைந்து எல்லோராலும் போற்றி மதிக்கப்படும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "அமைதியாகச் செய்யும் சிறந்த பணி, அரண்மனை முதல் ஒவ்வொரு இல்லம் வரை மதிப்பைப் பெற்றுத் தரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பஞ்சம் வரும் வரை அந்தக் கால்வாய்ச் சிற்பியின் பெயர் யாருக்கும் தெரியாது."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மூன்று கோடைகளிலும் சேந்தன் கருங்கற்களை நுணுக்கமாகப் பதித்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கடும் வறட்சியிலும் சேந்தன் கால்வாய் மட்டும் வயல்களைக் காத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மன்னரே நேரில் வந்து போற்ற, ஊரெல்லாம் அவனை மதித்தது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வீறெய்தி மாண்டார் வினைத்திட்பம் வேந்தன்கண் / ஊறெய்தி உள்ளப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "மாண்புடையோரின் செயல் உறுதி அரசன் வரை சென்று எல்லோராலும் போற்றப்படும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "அமைதியாகச் செய்யும் சிறந்த பணி எல்லா இடங்களிலும் மதிப்பைப் பெற்றுத் தரும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 665,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets Thiruvalluvar's vision of noble firmness in action reaching the king (vendhankan ooreydhi) in a timeless Chola-era Kaveri canal-building vignette celebrating quiet mastery and civic service.",
+          "hook_0_to_3s": "Nobody in the royal court knew the quiet canal-builder's name until the drought arrived.",
+          "story": "In an ancient Kaveri river town, a modest stonemason named Senthan spent three dry summers checking every sluice gate and locking granite slabs tightly into place while louder officials chased palace banquets. When a harsh drought parched the valley, neighboring channels cracked and ran dry. Only Senthan's stone canal still carried clear river water straight to the village paddy fields without losing a single drop. Word traveled from grateful farmers all the way to the king's assembly hall. The monarch rode out to see the unbreakable stonework himself, and every citizen remembered Senthan's name with lasting honor.",
+          "kural_recitation": {
+            "tamil_text": "வீறெய்தி மாண்டார் வினைத்திட்பம் வேந்தன்கண்\nஊறெய்தி உள்ளப் படும்.",
+            "native_pronunciation_guide": "VEE-rey-dhi MAAN-daar VI-nai-thit-pam VEN-dhan-kan / OO-rey-dhi OOL-lap PUH-dum"
+          },
+          "meaning": "Thiruvalluvar reminds us that truly great people do not need to brag for attention! When someone with noble character and steady skill does extraordinary work, its goodness reaches all the way to the ruler and is remembered and respected by everyone.",
+          "closing_line": "Quiet excellence travels far and earns respect from the highest halls to every home.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Nobody in the royal court knew the quiet canal-builder's name..."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "For three dry summers, Senthan fitted every stone with care."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "When drought struck, only Senthan's canal kept the fields green!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "The king rode out to honor him, and the whole land remembered his name."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வீறெய்தி மாண்டார் வினைத்திட்பம் வேந்தன்கண் / ஊறெய்தி உள்ளப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "The steady deeds of noble people reach leaders and earn lasting respect!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Quiet excellence travels far and earns respect from the highest halls to every home."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 666,
+      "chapter_number": 67,
+      "chapter_name_tamil": "வினைத்திட்பம்",
+      "chapter_name_english": "Power in Action",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Weaverbird Who Outlasted the Monsoon Wind!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When you hold firm determination in carrying out your plan, you can achieve exactly what you envisioned, just as you imagined it.",
+      "master_script": {
+        "hook_0_to_3s": "Snip! A gust of monsoon wind tore the tiny weaverbird's very first grass loop right off the palm frond.",
+        "story": "Kuru, a golden-crowned baya weaverbird, pictured a teardrop nest with a neat round door swinging safely above the pond. Three times the gusty breeze unraveled his green reeds, and the pond frogs croaked that he should just settle for a flat pile of twigs on the mud. Kuru didn't budge. Knot by careful knot, tucking each grass blade tighter than the last, he kept his exact picture in mind until the finished basket swayed smoothly in the wind—rainproof, cozy, and woven to the last straw just as he had imagined.",
+        "kural_narration": {
+          "tamil_line1": "எண்ணிய எண்ணியாங்கு எய்துவர் எண்ணியார்",
+          "tamil_line2": "திண்ணியர் ஆகப் பெறின்.",
+          "pronunciation_syllables": "En-ni-ya En-ni-yaan-gu Ey-dhu-var En-ni-yaar | Thin-ni-yar Aa-gap Pe-rin",
+          "iso_15919": "eṇṇiya eṇṇiyāṅku eytuvar eṇṇiyār / tiṇṇiyar ākap peṟiṉ.",
+          "recitation_cadence_note": "Resolute, rhythmic, uplifting tempo (~92 BPM). Give the bright repeating 'எண்ணிய எண்ணியாங்கு' ('Enniya · enniyaangu') a crisp, confident bounce, pause neatly after 'எண்ணியார்', and land with solid, unshakeable warmth on 'திண்ணியர் ஆகப் பெறின்' ('Thinniyar · aagap · perin')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches a powerful secret about big dreams: people who plan a goal can achieve it in the exact way they pictured, if they stay firm and steady while doing the work. Clear thinking plus unshakeable follow-through turns plans into reality.",
+        "memorable_closing_line": "Picture it clearly, hold your nerve firmly, and watch the dream take shape."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 2.5D storybook wildlife animation with tactile woven grass textures, breezy palm-frond motion, sun-dappled pond reflections, and warm golden-hour rim lighting.",
+          "color_palette": [
+            "#F4A261 (Weaverbird Crown Gold)",
+            "#2A9D8F (Palm Frond Teal)",
+            "#E9C46A (Woven Reed Ochre)",
+            "#264653 (Monsoon Pond Indigo)",
+            "#F8F9FA (Cloud Drift White)"
+          ],
+          "character_design": "Kuru: compact, bright-eyed male baya weaverbird with a sunny yellow crown, warm chestnut wings, and a nimble dark beak holding fresh green grass strips. Supporting cast: two plump olive-green pond frogs perched on broad lotus pads below.",
+          "motion_graphics_and_icons": "Translucent blueprint-style dotted outline of Kuru's dream teardrop nest floating in the air, snapping into real woven reeds knot by knot; golden Olai Chuvadi scroll framed by swaying palm silhouettes."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a brisk bamboo flute and light hand-drum pulse (106 BPM) matching the gusting breeze; grows into a determined plucked acoustic guitar and kalimba groove at 0:11; transitions at 0:24 to dignified Tamil veena and mridangam cadence; lifts into a triumphant warm orchestral swell at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp wind whoosh + crisp grass-blade snap"
+            },
+            {
+              "time": "0:06",
+              "cue": "Playful twin frog croaks + water ripple plop"
+            },
+            {
+              "time": "0:12",
+              "cue": "Quick rhythmic beak-tuck and tight reed-weaving zips"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm sunlit chime as the finished teardrop nest sways smoothly"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful weaverbird trill + soft breeze rustle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif font with deep indigo outline, crisp white fill, and '#F4A261' / '#2A9D8F' gold-to-teal karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a palm frond whipping in a sudden gust as a freshly tied loop of green grass snaps loose and flutters away while tiny Kuru clings tight.",
+            "graphics_and_overlays": "Crisp motion-comic wind streaks + popping tag: 'SNIP! BACK TO ZERO!'",
+            "audio_and_sfx": "Wind gust whoosh + crisp reed snap + nimble flute trill.",
+            "on_screen_caption_en": "Snip! The wind tore Kuru's first grass loop right off! 🍃💨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A glowing dotted outline of a teardrop nest hovers beside Kuru; three quick gusts scatter loose reeds into the pond while two frogs on lily pads croak and point toward a messy mud pile.",
+            "graphics_and_overlays": "Counter ticking 'Try 1 · Try 2 · Try 3' beside a frog speech bubble: 'Just pile sticks!'",
+            "audio_and_sfx": "Breezy strings + playful frog croaks + splashy reed plops.",
+            "on_screen_caption_en": "Three gusts undid his reeds, and the frogs told him to quit."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kuru narrows his eyes with calm focus, flies back with fresh flexible grass, and weaves double-tight knots around the palm tip; the breeze blows again, and this time the sturdy loop holds fast.",
+            "graphics_and_overlays": "Subtle golden stitch-lines glowing along every tight knot Kuru tucks in.",
+            "audio_and_sfx": "Steady determined kalimba beat + rhythmic grass-weaving zips.",
+            "on_screen_caption_en": "Kuru kept his exact plan in mind and knotted each blade tighter."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The completed teardrop nest matches the glowing dotted blueprint to the very last straw, swaying peacefully over the pond while raindrops bead harmlessly off its woven roof.",
+            "graphics_and_overlays": "Blueprint outline snaps cleanly onto the finished nest with a '100% MATCH' shimmer.",
+            "audio_and_sfx": "Warm acoustic guitar chord + gentle breeze + glowing chime.",
+            "on_screen_caption_en": "Built to the last straw—exactly the way he pictured it! 🪺"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls across the sunlit pond sky. Each Tamil seer lights up in 4+3 rhythm as a tiny golden grass-knot marker hops cleanly from word to word.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "எண்ணிய எண்ணியாங்கு எய்துவர் எண்ணியார் / திண்ணியர் ஆகப் பெறின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-screen montage: a child sketching a treehouse and hammering nails steadily, another practicing a cartwheel until landing it, and Kuru perched proudly by his woven doorway.",
+            "graphics_and_overlays": "Clean icon flow: 'Clear Plan + Firm Will ➔ Exact Result!'",
+            "audio_and_sfx": "Uplifting flute and warm strings building steadily.",
+            "on_screen_caption_en": "Firm determination turns what you picture into what you achieve."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kuru peeks cheerfully from his cozy round doorway as golden sunlight shimmers on the pond and a single fresh green blade drifts past the palm frond to loop smoothly to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #666 · Chapter 67: Power in Action'",
+            "audio_and_sfx": "Bright orchestral resolve + cheerful weaverbird chirp.",
+            "on_screen_caption_en": "Picture it clearly, hold your nerve firmly, and watch it take shape! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 666,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights the beloved Tamil தூக்கணாங்குருவி (baya weaverbird) weaving its hanging nest on a பனை ஓலை (palm frond) to bring 'எண்ணிய எண்ணியாங்கு எய்துவர்' vividly to life for Tamil-speaking children.",
+          "hook_0_to_3s": "படார்! வீசிய காற்றில் தூக்கணாங்குருவி கட்டிய முதல் புல் முடிச்சு பனை ஓலையிலிருந்து அறுந்து பறந்தது.",
+          "story": "குரு என்ற மஞ்சள் தலை தூக்கணாங்குருவி, குளத்தின் மேல் ஊஞ்சலாடும் அழகான கூடு கட்ட நினைத்தது. மூன்று முறை வேகமான காற்று அதன் புற்களைப் பிரித்துவிட்டது. கீழே இருந்த தவளைகள், 'சும்மா தரையில் குச்சிகளைப் போட்டுத் தங்கிடு!' என்று கத்தின. ஆனால் குரு அசையவில்லை. மனதில் நினைத்த வடிவத்தை அப்படியே வைத்துக்கொண்டு, ஒவ்வொரு புல்லையும் இன்னும் இறுக்கமாகப் பின்னியது. கடைசியில் மழை புகாது, காற்றில் அழகாக ஆடும் கூடு அது நினைத்தபடியே உருவானது!",
+          "kural_recitation": {
+            "tamil_text": "எண்ணிய எண்ணியாங்கு எய்துவர் எண்ணியார்\nதிண்ணியர் ஆகப் பெறின்.",
+            "native_pronunciation_guide": "எண்-ணிய · எண்-ணியாங்-கு · எய்-து-வர் · எண்-ணி-யார் | திண்-ணி-யர் · ஆகப் · பெ-றின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரு செயலைச் செய்யத் திட்டமிட்டவர்கள், அதை நிறைவேற்றுவதில் உறுதியான மனவலிமையோடு செயல்பட்டால், தாங்கள் நினைத்த வெற்றியை நினைத்தபடியே அப்படியே அடைவார்கள் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "தெளிவாகத் திட்டமிட்டு உறுதியாக உழைத்தால், நினைத்த கனவு அப்படியே கைகூடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்! காற்றில் குருவின் முதல் புல் முடிச்சு பறந்தது! 🍃💨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மூன்று முறை காற்று பிரித்தது; தவளைகள் விட்டுவிடு என்றன."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "குரு மனதில் நினைத்தபடியே ஒவ்வொரு புல்லையும் இறுக்கமாகப் பின்னியது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நினைத்த வடிவத்திலேயே அழகான ஊஞ்சல் கூடு உருவானது! 🪺"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எண்ணிய எண்ணியாங்கு எய்துவர் எண்ணியார் / திண்ணியர் ஆகப் பெறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "செயலில் உறுதி இருந்தால், எண்ணியதை எண்ணியவாறே அடையலாம்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "தெளிவாகத் திட்டமிட்டு உறுதியாக உழைத்தால் கனவு கைகூடும்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 666,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the baya weaverbird's famous architectural teardrop nest over a South Asian pond to show Thiruvalluvar's insight that steadfast execution ('திண்ணியர் ஆகப் பெறின்') brings a plan to life exactly as envisioned.",
+          "hook_0_to_3s": "Snip! A gust of monsoon wind tore the tiny weaverbird's very first grass loop right off the palm frond.",
+          "story": "Kuru, a golden-crowned weaverbird, pictured a teardrop nest with a neat round door swinging safely above the pond. Three times the gusty breeze unraveled his green reeds, and the pond frogs croaked that he should just settle for a flat pile of twigs on the mud. Kuru didn't budge. Knot by careful knot, tucking each grass blade tighter than the last, he kept his exact picture in mind until the finished basket swayed smoothly in the wind—rainproof, cozy, and woven to the last straw just as he had imagined.",
+          "kural_recitation": {
+            "tamil_text": "எண்ணிய எண்ணியாங்கு எய்துவர் எண்ணியார்\nதிண்ணியர் ஆகப் பெறின்.",
+            "native_pronunciation_guide": "EN-ni-ya EN-ni-yaan-gu EY-dhu-var EN-ni-yaar / THIN-ni-yar AA-gap PE-rin"
+          },
+          "meaning": "Thiruvalluvar teaches a powerful secret about big dreams: people who plan a goal can achieve it in the exact way they pictured, if they stay firm and steady while doing the work. Clear thinking plus unshakeable follow-through turns plans into reality.",
+          "closing_line": "Picture it clearly, hold your nerve firmly, and watch the dream take shape.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Snip! The wind tore Kuru's first grass loop right off! 🍃💨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Three gusts undid his reeds, and the frogs told him to quit."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Kuru kept his exact plan in mind and knotted each blade tighter."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Built to the last straw—exactly the way he pictured it! 🪺"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எண்ணிய எண்ணியாங்கு எய்துவர் எண்ணியார் / திண்ணியர் ஆகப் பெறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Firm determination turns what you picture into what you achieve."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Picture it clearly, hold your nerve firmly, and watch it take shape! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 667,
+      "chapter_number": 67,
+      "chapter_name_tamil": "வினைத்திட்பம்",
+      "chapter_name_english": "Power in Action",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Thumb-Sized Pin That Held Up a Giant Chariot!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Never look down on anyone because of their small size or modest appearance; quiet, small-looking people can be the essential linchpin that holds mighty efforts together.",
+      "master_script": {
+        "hook_0_to_3s": "What is smaller than your thumb, hides near the dust, yet holds up a wooden temple chariot taller than a house?",
+        "story": "At the village wheelwright's courtyard, massive carved cedar chariot wheels stood taller than three grown-ups, draped with marigolds and brass bells. A visiting merchant chuckled at a palm-sized iron pin resting on the anvil, calling it a forgettable scrap of metal. Without arguing, the master wheelwright slid that small linchpin straight through the end of the axle. When the festival drums thundered and dozens of villagers pulled the thick ropes, the giant chariot rolled down the street without a single wobble—every ton of carved wood kept steady by the tiny pin nobody noticed.",
+        "kural_narration": {
+          "tamil_line1": "உருவுகண்டு எள்ளாமை வேண்டும் உருள்பெருந்தேர்க்கு",
+          "tamil_line2": "அச்சாணி அன்னார் உடைத்து.",
+          "pronunciation_syllables": "U-ru-vu-kan-du El-laa-mai Veen-dum U-rul-pe-run-dherk-ku | Ach-chaa-ni An-naar U-dait-thu",
+          "iso_15919": "uruvukaṇṭu eḷḷāmai vēṇṭum uruḷperuntērkku / accāṇi aṉṉār uṭaittu.",
+          "recitation_cadence_note": "Majestic, grounded tempo (~88 BPM). Articulate 'உருவுகண்டு எள்ளாமை வேண்டும்' with gentle firmness, let 'உருள்பெருந்தேர்க்கு' roll like heavy wooden wheels, pause crisply, and spotlight the jewel-word 'அச்சாணி' ('Ach-chaa-ni') before closing warmly on 'அன்னார் உடைத்து'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns us never to tease or judge someone by how small or ordinary they look. Just as a mighty rolling chariot depends completely on a small iron axle-pin to stay together, our world is full of quiet, modest people with huge inner strength.",
+        "memorable_closing_line": "Big wheels only roll because a small, steady pin refuses to let go."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich classical South Indian folktale illustration in 2.5D depth, featuring hand-carved temple woodgrain, glowing blacksmith embers, festive marigold garlands, and sunlit temple-street dust motes.",
+          "color_palette": [
+            "#C8553D (Temple Terracotta Red)",
+            "#F28F3B (Festival Marigold Orange)",
+            "#3D405B (Forged Iron Slate)",
+            "#F4D35E (Brass Bell Gold)",
+            "#FAF3DD (Carved Sandalwood Cream)"
+          ],
+          "character_design": "Master wheelwright: weathered carpenter-artisan in a clean cotton veshti with sawdust on his forearms and steady hands. Visiting merchant: tall, richly dressed traveler in a silk shawl looking skeptical. Hero object: a compact, finely forged iron linchpin ('அச்சாணி') gleaming with quiet strength.",
+          "motion_graphics_and_icons": "X-ray cutaway highlight zooming right down into the giant wooden wheel hub to show the tiny iron linchpin glowing bright gold under load; Olai Chuvadi scroll bordered by carved temple-wheel motifs."
+        },
+        "audio_direction": {
+          "bgm": "Begins with a mysterious low tanpura drone and metallic anvil-chime riddle pulse (96 BPM); shifts at 0:12 into festive South Indian thavil and nadaswaram rhythm as the chariot rolls; softens at 0:24 into classical veena and bamboo flute for the Kural; swells with celebratory temple bells at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp blacksmith hammer-on-anvil ping + wood creak"
+            },
+            {
+              "time": "0:07",
+              "cue": "Dismissive chuckle + clink of small iron pin on stone"
+            },
+            {
+              "time": "0:13",
+              "cue": "Solid mechanical 'clunk-lock!' as the linchpin slides into the axle"
+            },
+            {
+              "time": "0:16",
+              "cue": "Deep festival thavil drum roll + heavy wooden wheels rumbling smoothly"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant brass temple bell + golden scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Festive crowd cheer + crisp marigold-shower chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded serif-friendly lettering with forged-slate outline, warm cream fill, and '#F28F3B' / '#F4D35E' marigold-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Low-angle dramatic shot looking up a towering carved wooden temple chariot decorated with garlands, then snapping down to a mysterious glowing silhouette smaller than a thumb near the wheel hub.",
+            "graphics_and_overlays": "Bold riddle card: 'SMALLER THAN A THUMB · HOLDS UP A GIANT!'",
+            "audio_and_sfx": "Anvil chime + booming distant festival drum.",
+            "on_screen_caption_en": "Smaller than your thumb, yet it holds up a giant chariot—what is it? 🤔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "In the sunlit courtyard, a silk-draped merchant points at a small iron pin on the anvil and laughs dismissively while admiring the towering marigold-decked wheels.",
+            "graphics_and_overlays": "Scale comparison doodle: giant 15-foot wheel vs. tiny 3-inch iron pin.",
+            "audio_and_sfx": "Playful plucked strings + skeptical laugh + metallic clink.",
+            "on_screen_caption_en": "A visitor laughed at the tiny iron pin on the anvil, calling it scrap."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The calm wheelwright slides the small linchpin firmly into the axle tip. Festival drums boom, villagers pull the ropes, and the massive chariot glides forward smoothly down the street.",
+            "graphics_and_overlays": "Glowing X-ray zoom into the axle showing the tiny pin locking the giant wheel in place.",
+            "audio_and_sfx": "Solid 'clunk-lock!' + thunderous thavil drums + steady wooden wheel rumble.",
+            "on_screen_caption_en": "Locked in the axle, that tiny pin kept the giant chariot rolling steady!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The visiting merchant lowers his eyes in quiet respect as the wheel turns smoothly past, the gleaming iron linchpin flashing like a tiny gold star at the center.",
+            "graphics_and_overlays": "Shimmering label: 'அச்சாணி (Achchaani) = The Linchpin!'",
+            "audio_and_sfx": "Warm nadaswaram phrase tapering into serene flute.",
+            "on_screen_caption_en": "Every ton of carved wood depended on the pin nobody noticed."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls above the festive temple street. Each Tamil seer glows in 4+3 cadence with a spinning golden chariot-wheel highlight marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden wheel-marker highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and gentle tanpura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "உருவுகண்டு எள்ளாமை வேண்டும் உருள்பெருந்தேர்க்கு / அச்சாணி அன்னார் உடைத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Warm vignettes of everyday 'linchpins': the smallest player on a team making a clever pass, a quiet classmate fixing a jammed class projector, and a tiny key unlocking a heavy library door.",
+            "graphics_and_overlays": "Clean icon flow: 'Don't Judge by Size ➔ Respect Quiet Strength!'",
+            "audio_and_sfx": "Uplifting acoustic strings + bright temple-bell chimes.",
+            "on_screen_caption_en": "Never judge by size—quiet people often hold big things together!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Sunlit petals drift across the rolling chariot wheel as the camera zooms back into the steadfast iron linchpin, looping cleanly back to Scene 1's riddle silhouette.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #667 · Chapter 67: Power in Action'",
+            "audio_and_sfx": "Joyful thavil flourish + warm brass bell ring.",
+            "on_screen_caption_en": "Big wheels only roll because a small, steady pin refuses to let go. ⚙️✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 667,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the iconic Tamil திருத்தேர் (temple chariot) and அச்சாணி (linchpin) imagery directly from Thiruvalluvar's couplet, celebrating quiet, unassuming strength in natural, rhythmic Tamil for children.",
+          "hook_0_to_3s": "கட்டைவிரலை விடச் சின்னது, புழுதிக்கு அருகில் ஒளிந்திருக்கும்—ஆனால் வீடு போல உயரமான தேரைத் தாங்கி நிறுத்தும்; அது என்ன?",
+          "story": "ஊர்த் தச்சரின் முற்றத்தில், மூன்று ஆள் உயரத்துக்குச் செதுக்கிய பெரிய தேர்ச் சக்கரங்கள் மலர் மாலைகளோடு நின்றன. அங்கே வந்த வணிகர் ஒருவர், பட்டறையில் கிடந்த சின்ன இரும்பு ஆணியைப் பார்த்து, 'இந்தத் துண்டு இரும்பால் என்ன பயன்?' என்று சிரித்தார். தச்சர் பேசாமல் அந்தச் சிறிய அச்சாணியை அச்சின் நுனியில் உறுதியாகப் பொருத்தினார். மேளம் முழங்க ஊர் மக்கள் வடம் பிடித்து இழுத்தபோது, பிரம்மாண்டமான தேர் சிறிதும் ஆடாமல் அழகாக உருண்டது—யாரும் கவனிக்காத அந்தச் சின்ன ஆணிதான் அத்தனை பாரத்தையும் தாங்கி நின்றது!",
+          "kural_recitation": {
+            "tamil_text": "உருவுகண்டு எள்ளாமை வேண்டும் உருள்பெருந்தேர்க்கு\nஅச்சாணி அன்னார் உடைத்து.",
+            "native_pronunciation_guide": "உரு-வு-கண்-டு · எள்-ளா-மை · வேண்-டும் · உருள்-பெ-ருந்-தேர்க்-கு | அச்-சா-ணி · அன்-னார் · உடைத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உருளும் பெரிய தேரைத் தாங்கி நிறுத்தும் அச்சாணி அளவில் சிறியதாக இருந்தாலும் மிகப் பெரிய பணியைச் செய்கிறது. அதுபோல, தோற்றத்தில் சிறியவர்களாகவோ எளிமையானவர்களாகவோ இருப்பவர்களைப் பார்த்து ஒருபோதும் கேலி செய்யக் கூடாது என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "சிறிய அச்சாணி உறுதியாக நிற்பதால்தான், பெரிய தேர் அசையாமல் உருள்கிறது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கட்டைவிரலை விடச் சின்னது, ஆனால் பெரிய தேரைத் தாங்கும்—எது? 🤔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பட்டறையில் கிடந்த சின்ன ஆணியைப் பார்த்து வணிகர் சிரித்தார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அச்சில் பொருத்தியதும் அந்தச் சின்ன ஆணி பெரிய தேரைத் தாங்கியது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "யாரும் கவனிக்காத அச்சாணிதான் அத்தனை பாரத்தையும் தாங்கியது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உருவுகண்டு எள்ளாமை வேண்டும் உருள்பெருந்தேர்க்கு / அச்சாணி அன்னார் உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உருவத்தைப் பார்த்து யாரையும் குறைத்து மதிப்பிடக் கூடாது!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "சிறிய அச்சாணி உறுதியாக நிற்பதால்தான் பெரிய தேர் உருள்கிறது. ⚙️✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 667,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's famous metaphor of the 'அச்சாணி' (linchpin of a rolling temple chariot) alive through a lively village chariot festival vignette, making 'don't judge by outward appearance' concrete and memorable for kids.",
+          "hook_0_to_3s": "What is smaller than your thumb, hides near the dust, yet holds up a wooden temple chariot taller than a house?",
+          "story": "At the village wheelwright's courtyard, massive carved cedar chariot wheels stood taller than three grown-ups, draped with marigolds and brass bells. A visiting merchant chuckled at a palm-sized iron pin resting on the anvil, calling it a forgettable scrap of metal. Without arguing, the master wheelwright slid that small linchpin straight through the end of the axle. When the festival drums thundered and dozens of villagers pulled the thick ropes, the giant chariot rolled down the street without a single wobble—every ton of carved wood kept steady by the tiny pin nobody noticed.",
+          "kural_recitation": {
+            "tamil_text": "உருவுகண்டு எள்ளாமை வேண்டும் உருள்பெருந்தேர்க்கு\nஅச்சாணி அன்னார் உடைத்து.",
+            "native_pronunciation_guide": "OO-ru-vu-kan-du EL-laa-mai VEEN-dum OO-rul-pe-run-dherk-ku / ACH-chaa-ni AN-naar OO-dait-thu"
+          },
+          "meaning": "Thiruvalluvar warns us never to tease or judge someone by how small or ordinary they look. Just as a mighty rolling chariot depends completely on a small iron axle-pin to stay together, our world is full of quiet, modest people with huge inner strength.",
+          "closing_line": "Big wheels only roll because a small, steady pin refuses to let go.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Smaller than your thumb, yet it holds up a giant chariot—what is it? 🤔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A visitor laughed at the tiny iron pin on the anvil, calling it scrap."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Locked in the axle, that tiny pin kept the giant chariot rolling steady!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Every ton of carved wood depended on the pin nobody noticed."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உருவுகண்டு எள்ளாமை வேண்டும் உருள்பெருந்தேர்க்கு / அச்சாணி அன்னார் உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Never judge by size—quiet people often hold big things together!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Big wheels only roll because a small, steady pin refuses to let go. ⚙️✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 668,
+      "chapter_number": 67,
+      "chapter_name_tamil": "வினைத்திட்பம்",
+      "chapter_name_english": "Power in Action",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "No Snoozing Now! From Garden Map to Green Rows",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Once you have thought through a worthy task with a clear, calm mind, carry it out steadily without wavering or putting it off.",
+      "master_script": {
+        "hook_0_to_3s": "'Put the comic book down—we already drew the whole garden map yesterday!'",
+        "story": "Ten-year-old Kavya and her friend Farhan had spent all Sunday calmly checking the sunny patch behind their apartment wall, sketching neat rows, and picking hardy marigold seeds. When Monday morning arrived, Farhan stretched lazily on the steps and muttered, 'Maybe we should wait till next Saturday... or paint pebbles instead?' Kavya tapped their clear checklist and tossed him a hand trowel. 'We already thought it through—no second-guessing and no snoozing now!' Laughing, Farhan jumped up, and before the morning sun grew hot, the two of them turned the bare dusty strip into tidy watered seedbeds in one brisk hour.",
+        "kural_narration": {
+          "tamil_line1": "கலங்காது கண்ட வினைக்கண் துளங்காது",
+          "tamil_line2": "தூக்கங் கடிந்து செயல்.",
+          "pronunciation_syllables": "Ka-lan-gaa-dhu Kan-da Vi-naik-kan Thu-lan-gaa-dhu | Thook-kang Ka-din-dhu Se-yal",
+          "iso_15919": "kalaṅkātu kaṇṭa viṉaikkaṇ tuḷaṅkātu / tūkkaṅ kaṭintu ceyal.",
+          "recitation_cadence_note": "Crisp, wakeful, energetic tempo (~94 BPM). Let the echoing pair 'கலங்காது' and 'துளங்காது' ring with steady clarity, pause cleanly after 'துளங்காது', and deliver 'தூக்கங் கடிந்து செயல்' ('Thookkang · kadindhu · seyal') with brisk, get-moving momentum."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar gives a sharp two-step rule for getting things done: first, decide on a task with a clear, unconfused mind; then, once you know it is the right plan, don't wobble with doubt or drag your feet with laziness—get straight to work!",
+        "memorable_closing_line": "Decide with a clear head, then move your feet before doubt catches up."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright, lively 2.5D animated neighborhood storybook with crisp morning sunlight, hand-drawn chalk-and-notebook garden sketches, rich soil textures, and energetic buddy-comedy timing.",
+          "color_palette": [
+            "#FF9F1C (Marigold Seed Gold)",
+            "#2EC4B6 (Morning Mint Teal)",
+            "#E76F51 (Terracotta Wall Coral)",
+            "#264653 (Notebook Ink Navy)",
+            "#F4F1DE (Sunlit Courtyard Cream)"
+          ],
+          "character_design": "Kavya (age 10): energetic girl in a teal cotton tee, denim overalls, and a neat braided ponytail holding a clipboard garden map. Farhan (age 9): curly-haired friend in a yellow striped shirt and sneakers, clutching a comic book before swapping it for a bright red trowel.",
+          "motion_graphics_and_icons": "Pop-up comic speech bubbles, an animated 'SNOOZE' clock getting swatted away by a trowel, and a fast-forward checklist ticking off 'Dig · Plant · Water' as golden sprouts pop up."
+        },
+        "audio_direction": {
+          "bgm": "Starts with a jaunty acoustic guitar and finger-snap banter groove (110 BPM); kicks into an upbeat hand-clap and marimba montage rhythm at 0:12; eases at 0:24 into crisp Tamil veena and flute; finishes with a sunny, forward-moving guitar chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comic book snapping shut + playful whistle pop"
+            },
+            {
+              "time": "0:07",
+              "cue": "Sleepy yawn + cartoon alarm-snooze boing"
+            },
+            {
+              "time": "0:12",
+              "cue": "Crisp clipboard tap + metal trowel catch clink"
+            },
+            {
+              "time": "0:16",
+              "cue": "Snappy soil-digging scoops + cheerful watering-can pour"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clean chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "High-five clap + bright morning bird chirp"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded kid-friendly font with ink-navy outline, crisp white fill, and '#FF9F1C' / '#2EC4B6' gold-to-mint karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Kavya leans right into frame waving a colorful hand-drawn garden map while playfully plucking a comic book out of lounging Farhan's hands on the apartment steps.",
+            "graphics_and_overlays": "Pop-up speech tag: 'MAP IS READY—LET'S GO!' with a bouncing trowel icon.",
+            "audio_and_sfx": "Comic-book snap + jaunty acoustic guitar riff.",
+            "on_screen_caption_en": "'Put the comic down—we already drew the garden map!' 🗺️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick flashback shows them calmly sketching rows on Sunday; back to Monday morning, Farhan yawns and floats cartoon thought-bubbles of 'Next Saturday?' and 'Painted rocks?' over his head.",
+            "graphics_and_overlays": "Wobbling thought-bubbles stamped with a playful 'DELAY ALERT!' clock.",
+            "audio_and_sfx": "Sleepy stretch + cartoon clock-ticking sound.",
+            "on_screen_caption_en": "They planned it clearly—yet Monday morning, Farhan started stalling."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavya taps their neat checklist and tosses Farhan the red trowel; he grins, catches it, and swats the floating 'Snooze' bubble away as both friends dive into digging tidy trenches.",
+            "graphics_and_overlays": "Fast-motion checklist ticking green: 'No Doubt ✓ · No Delay ✓'",
+            "audio_and_sfx": "Clipboard tap + crisp trowel catch + upbeat hand-clap rhythm.",
+            "on_screen_caption_en": "'No second-guessing and no snoozing!' Both friends jumped right in."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "In a snappy time-lapse before the sun climbs high, dusty dirt transforms into dark, watered rows dotted with neat marigold seed markers while the friends bump elbows.",
+            "graphics_and_overlays": "Clock hands zip forward one crisp hour beside a sprouting seed icon.",
+            "audio_and_sfx": "Gentle watering-can shower + bright ascending marimba chord.",
+            "on_screen_caption_en": "One focused hour turned a dusty patch into neat seeded rows! 🌱"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls above the freshly watered marigold bed. Each Tamil seer glows in 4+3 rhythm with a lively golden leaf-sprout karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden sprout highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and crisp bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கலங்காது கண்ட வினைக்கண் துளங்காது / தூக்கங் கடிந்து செயல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Crisp split-panels: a kid calmly planning homework and starting right away, another lacing up sneakers without hesitating, and marigolds bursting into orange bloom along the wall.",
+            "graphics_and_overlays": "Clean icon flow: 'Clear Mind ➔ No Wavering ➔ No Delay ➔ Done!'",
+            "audio_and_sfx": "Upbeat acoustic strings + energetic hand-drum pulse.",
+            "on_screen_caption_en": "Once you decide clearly, act steadily without doubt or delay!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kavya and Farhan high-five beside their watered seedbeds while Kavya holds the garden map back toward the camera, looping cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #668 · Chapter 67: Power in Action'",
+            "audio_and_sfx": "Crisp high-five clap + bright guitar resolve.",
+            "on_screen_caption_en": "Decide with a clear head, then move your feet before doubt catches up! 🚀"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 668,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures everyday playful Tamil friend banter to distinguish clear planning ('கலங்காது கண்ட வினை') from hesitation ('துளங்காது') and procrastination ('தூக்கங் கடிந்து') in a relatable apartment-garden story.",
+          "hook_0_to_3s": "'காமிக் புத்தகத்தைக் கீழே வைடா—நேத்தே தோட்டத்து வரைபடம் எல்லாம் போட்டு முடிச்சாச்சு!'",
+          "story": "பத்து வயது காவியாவும் அவள் நண்பன் ஃபர்ஹானும் ஞாயிற்றுக்கிழமை முழுவதும் அமைதியாக ஆலோசித்து, அடுக்குமாடி சுவருக்குப் பின்னால் சாமந்திப் பூ விதைக்க அழகான திட்டம் போட்டார்கள். திங்கள் காலை வந்ததும் ஃபர்ஹான் படியில் சோம்பலாக உட்கார்ந்து, 'அடுத்த வாரம் பார்க்கலாமா... இல்லைன்னா கல்லுல ஓவியம் வரையலாமா?' என்று இழுத்தான். காவியா திட்டப் பட்டியலைக் காட்டி மண்வெட்டியை நீட்டினாள்: 'தெளிவா முடிவு பண்ணியாச்சு—இனி தயக்கமும் வேண்டாம், தாமதமும் வேண்டாம்!' சிரித்தபடியே ஃபர்ஹான் எழுந்துகொள்ள, வெயில் ஏறுவதற்குள் ஒரே மணி நேரத்தில் அழகான பாத்திகள் தயாராகிவிட்டன.",
+          "kural_recitation": {
+            "tamil_text": "கலங்காது கண்ட வினைக்கண் துளங்காது\nதூக்கங் கடிந்து செயல்.",
+            "native_pronunciation_guide": "கலங்-கா-து · கண்-ட · வினைக்-கண் · துளங்-கா-து | தூக்-கங் · கடிந்-து · செ-யல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மனக் குழப்பம் இல்லாமல் தெளிவாக ஆராய்ந்து முடிவு செய்த ஒரு செயலை, இடையில் தடுமாறாமலும் சோம்பலால் தாமதிக்காமலும் சுறுசுறுப்பாகச் செய்து முடிக்க வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "தெளிவான மனதோடு முடிவு எடு; தயக்கம் வருமுன் செயலில் இறங்கு.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'காமிக் புத்தகத்தை வை—நேத்தே தோட்டத் திட்டம் போட்டாச்சு!' 🗺️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தெளிவாகத் திட்டமிட்டும், திங்கள் காலை ஃபர்ஹான் தாமதிக்கப் பார்த்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "'தயக்கமும் வேண்டாம், தாமதமும் வேண்டாம்!' இருவரும் இறங்கினர்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "ஒரே மணி நேரத்தில் காய்ந்த மண் அழகான விதைப் பாத்தியானது! 🌱"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கலங்காது கண்ட வினைக்கண் துளங்காது / தூக்கங் கடிந்து செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தெளிவாக முடிவு செய்த செயலைத் தடுமாறாமல் விரைந்து முடிக்க வேண்டும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "தெளிவான மனதோடு முடிவு எடு; தயக்கம் வருமுன் செயலில் இறங்கு! 🚀"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 668,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates 'கலங்காது கண்ட வினை' (a clearly resolved plan), 'துளங்காது' (without wavering), and 'தூக்கங் கடிந்து' (casting off sluggish delay) into lively peer-to-peer banter between two young friends starting a neighborhood garden.",
+          "hook_0_to_3s": "'Put the comic book down—we already drew the whole garden map yesterday!'",
+          "story": "Ten-year-old Kavya and her friend Farhan had spent all Sunday calmly checking the sunny patch behind their apartment wall, sketching neat rows, and picking hardy marigold seeds. When Monday morning arrived, Farhan stretched lazily on the steps and muttered, 'Maybe we should wait till next Saturday... or paint pebbles instead?' Kavya tapped their clear checklist and tossed him a hand trowel. 'We already thought it through—no second-guessing and no snoozing now!' Laughing, Farhan jumped up, and before the morning sun grew hot, the two of them turned the bare dusty strip into tidy watered seedbeds in one brisk hour.",
+          "kural_recitation": {
+            "tamil_text": "கலங்காது கண்ட வினைக்கண் துளங்காது\nதூக்கங் கடிந்து செயல்.",
+            "native_pronunciation_guide": "KA-lan-gaa-dhu KAN-da VI-naik-kan THU-lan-gaa-dhu / THOOK-kang KA-din-dhu SE-yal"
+          },
+          "meaning": "Thiruvalluvar gives a sharp two-step rule for getting things done: first, decide on a task with a clear, unconfused mind; then, once you know it is the right plan, don't wobble with doubt or drag your feet with laziness—get straight to work!",
+          "closing_line": "Decide with a clear head, then move your feet before doubt catches up.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'Put the comic down—we already drew the garden map!' 🗺️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "They planned it clearly—yet Monday morning, Farhan started stalling."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "'No second-guessing and no snoozing!' Both friends jumped right in."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "One focused hour turned a dusty patch into neat seeded rows! 🌱"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கலங்காது கண்ட வினைக்கண் துளங்காது / தூக்கங் கடிந்து செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Once you decide clearly, act steadily without doubt or delay!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Decide with a clear head, then move your feet before doubt catches up! 🚀"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 669,
+      "chapter_number": 67,
+      "chapter_name_tamil": "வினைத்திட்பம்",
+      "chapter_name_english": "Power in Action",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Five Lumps of Clay and One Cool Pitcher",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even when a worthwhile task brings real effort, soreness, or setbacks along the way, hold steady courage and finish what yields lasting joy in the end.",
+      "master_script": {
+        "hook_0_to_3s": "Cold wet clay splattered across Nilan's knuckles as his fourth spinning pot collapsed into a grey pancake.",
+        "story": "In the shaded courtyard pottery shed, ten-year-old Nilan's wrists ached and his knees felt stiff from turning the heavy stone wheel. Every time his fingers pressed a hair too hard, the wet wall wobbled and slumped. Pushing aside the urge to rinse his hands and walk away, he took one steady breath, braced his elbows against his ribs, and centered a fifth lump of clay. Slowly, cool symmetrical walls rose smooth and tall between his palms. Two afternoons later, when the kiln-fired terracotta pitcher poured crisp, cool water for his thirsty neighbors in the summer heat, his sore arms were long forgotten.",
+        "kural_narration": {
+          "tamil_line1": "துன்பம் உறவரினும் செய்க துணிவாற்றி",
+          "tamil_line2": "இன்பம் பயக்கும் வினை.",
+          "pronunciation_syllables": "Thun-bam U-ra-va-ri-num Sey-ga Thu-ni-vaat-ri | In-bam Pa-yak-kum Vi-nai",
+          "iso_15919": "tuṉpam uṟavariṉum ceyka tuṇivāṟṟi / iṉpam payakkum viṉai.",
+          "recitation_cadence_note": "Calm, resilient, heartfelt tempo (~88 BPM). Acknowledge the weight of 'துன்பம் உறவரினும்' with steady poise, lift courageously on 'செய்க துணிவாற்றி' ('Seyga · thunivaatri'), pause gently, and let 'இன்பம் பயக்கும் வினை' glow with quiet, earned warmth."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar reminds us that truly rewarding work often feels tough at the start. Even if trouble or tiredness piles up while you are doing it, summon steady courage and keep going whenever the finished result brings lasting happiness.",
+        "memorable_closing_line": "Hard beginnings fade fast when the finish brings joy that stays."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Tactile, atmospheric 2.5D slice-of-life animation inspired by sunlit hand-painted watercolors, highlighting glistening wet grey clay, warm terracotta kiln glow, and dappled courtyard neem-tree shadows.",
+          "color_palette": [
+            "#B5654D (Kiln Terracotta Clay)",
+            "#7D8491 (Wet Potter's Clay Grey)",
+            "#E9C46A (Afternoon Courtyard Sun)",
+            "#3A7CA5 (Cool Pitcher Water Blue)",
+            "#F7F4EA (Limestone Courtyard Cream)"
+          ],
+          "character_design": "Nilan (age 10): focused boy with rolled-up cotton sleeves, clay smudges on his forearms and apron, bare feet braced near a traditional heavy stone potter's wheel in an airy terracotta-tiled courtyard shed.",
+          "motion_graphics_and_icons": "Subtle glowing concentric wheel-spin rings steadying from wobbly ovals into a perfect circle; gentle cooling blue droplets rippling outward when the finished pitcher pours; golden Olai Chuvadi framed by subtle terracotta motifs."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a quiet, meditative solo acoustic guitar and soft clay-wheel hum (84 BPM); deepens with gentle cello warmth at 0:11 as Nilan steadies his breath; moves into serene Tamil bamboo flute and veena at 0:24; brightens into a peaceful, sunlit strings-and-santoor finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Wet clay splat + spinning stone wheel slowing down"
+            },
+            {
+              "time": "0:07",
+              "cue": "Soft sigh + gentle rhythmic stone-wheel hum"
+            },
+            {
+              "time": "0:13",
+              "cue": "Calm deep breath + smooth gliding wet-hands-on-clay swirl"
+            },
+            {
+              "time": "0:20",
+              "cue": "Warm kiln shimmer transitioning to crisp cool water pouring into steel tumblers"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft resonant chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Refreshing water trickle + peaceful courtyard sparrows"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded serif-blend font with warm charcoal outline, soft cream fill, and '#B5654D' / '#E9C46A' terracotta-to-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro close-up of a spinning grey clay cylinder wobbling and slumping flat with a wet splat across Nilan's clay-coated knuckles as neem-leaf shadows sway on the floor.",
+            "graphics_and_overlays": "Quiet hand-lettered counter in corner: 'Pot #4: Collapsed.'",
+            "audio_and_sfx": "Wet clay splat + decelerating stone-wheel rumble.",
+            "on_screen_caption_en": "Splat—Nilan's fourth spinning clay pot collapsed into a pancake. 🏺"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nilan flexes his aching wrists and glances toward the courtyard water bucket, tempted to wash off the mud and quit for the day.",
+            "graphics_and_overlays": "Soft glowing fatigue lines around his wrists + quiet thought: 'My arms ache...'",
+            "audio_and_sfx": "Gentle solo guitar + quiet courtyard breeze.",
+            "on_screen_caption_en": "His wrists ached, and quitting looked so much easier."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Nilan exhales slowly, braces his elbows firmly against his sides, and centers a fifth lump of clay. Smooth, even walls rise gracefully between his steady palms.",
+            "graphics_and_overlays": "Wobbly concentric motion rings snapping into one calm, glowing golden circle.",
+            "audio_and_sfx": "Steady breath + smooth wet clay shaping + warm cello entrance.",
+            "on_screen_caption_en": "One steady breath, braced elbows—the fifth pot rose smooth and tall."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Warm dissolve to two afternoons later: the finished red terracotta pitcher rests on a shady veranda, pouring shimmering cold water into cups for grateful neighbors escaping the sun.",
+            "graphics_and_overlays": "Cool blue sparkle ripples: 'Effort Today ➔ Lasting Joy Tomorrow'",
+            "audio_and_sfx": "Crisp, refreshing water pour + grateful neighborhood chatter.",
+            "on_screen_caption_en": "When the cool pitcher served thirsty neighbors, the sore arms faded away. 💧"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls gently across the sunlit terracotta courtyard. Each Tamil seer glows in 4+3 rhythm with a warm golden water-drop karaoke highlight.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden droplet highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil bamboo flute and veena accompanying clear Kural recitation.",
+            "on_screen_caption_en": "துன்பம் உறவரினும் செய்க துணிவாற்றி / இன்பம் பயக்கும் வினை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle montage of rewarding effort: tired feet climbing a steep trail to a breathtaking sunrise view, careful hands practicing a tricky melody until it rings true, and Nilan's cool pitcher gleaming in the shade.",
+            "graphics_and_overlays": "Clean icon flow: 'Tough Middle + Steady Courage ➔ Joy That Lasts!'",
+            "audio_and_sfx": "Peaceful strings and shimmering santoor rising warmly.",
+            "on_screen_caption_en": "Push through tough moments with courage when the finish brings true joy."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Nilan sets a fresh lump of cool grey clay back on the stone wheel with quiet confidence as sunlight glints off the finished terracotta pitcher beside him, looping smoothly to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #669 · Chapter 67: Power in Action'",
+            "audio_and_sfx": "Warm santoor resolve + soft courtyard bird call.",
+            "on_screen_caption_en": "Hard beginnings fade fast when the finish brings joy that stays. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 669,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds the contrast between temporary effort ('துன்பம்') and lasting reward ('இன்பம் பயக்கும் வினை') in the familiar Tamil craft of shaping a cooling மண்பானை (terracotta water pitcher) on a potter's wheel.",
+          "hook_0_to_3s": "நான்காவதாகச் சுற்றிய மண்பானையும் தட்டையாகச் சரிந்து, ஈரக் களிமண் நிலனின் விரல்களில் தெறித்தது.",
+          "story": "நிழலான குயவர் கொட்டகையில், கனமான சக்கரத்தைச் சுற்றியதில் பத்து வயது நிலனின் மணிக்கட்டு வலித்தது; முழங்காலும் சோர்ந்து போனது. விரல் சற்று அழுந்தினாலே ஈர மண் வளைந்து விழுந்தது. கை கழுவிவிட்டுப் போய்விடலாமா என்று தோன்றிய எண்ணத்தை ஒதுக்கிவிட்டு, அவன் ஆழமாக மூச்சு எடுத்து முழங்கைகளை உறுதியாகப் பிடித்து ஐந்தாவது மண் உருண்டையை வைத்தான். மெதுவாக அழகான பானை உயர்ந்து நின்றது. இரண்டு நாட்களுக்குப் பிறகு சுட்ட அந்த மண்பானை கோடை வெயிலில் தாகத்தோடு வந்த அக்கம்பக்கத்தினருக்குக் குளிர்ந்த நீர் தந்தபோது, அன்றைய கைவலி சுத்தமாக மறந்துவிட்டது.",
+          "kural_recitation": {
+            "tamil_text": "துன்பம் உறவரினும் செய்க துணிவாற்றி\nஇன்பம் பயக்கும் வினை.",
+            "native_pronunciation_guide": "துன்-பம் · உற-வரி-னும் · செய்-க · துணி-வாற்-றி | இன்-பம் · பயக்-கும் · வினை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "முடிவில் நிலைத்த இன்பத்தைத் தரும் நல்ல செயலைச் செய்யும்போது, இடையில் மிகுந்த கஷ்டமும் சோர்வும் வந்தாலும் மனம் தளராமல் துணிவோடு அதைச் செய்து முடிக்க வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "முடிவில் நிலைத்த மகிழ்ச்சி காத்திருந்தால், தொடக்கத்துச் சிரமம் சீக்கிரம் மறைந்துவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "நான்காவது மண்பானையும் சரிந்து ஈரக் களிமண் கையில் தெறித்தது. 🏺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மணிக்கட்டு வலித்தது; விட்டுவிட்டுப் போவதே எளிதாகத் தோன்றியது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆழமாக மூச்சு எடுத்து முழங்கை ஊன்ற, ஐந்தாவது பானை உயர்ந்து நின்றது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அந்த மண்பானை குளிர்ந்த நீர் தந்தபோது கைவலி மறந்துவிட்டது. 💧"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "துன்பம் உறவரினும் செய்க துணிவாற்றி / இன்பம் பயக்கும் வினை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நல்ல பயன் தரும் செயலைக் கஷ்டம் வந்தாலும் துணிவோடு முடிக்க வேண்டும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "முடிவில் நிலைத்த மகிழ்ச்சி இருந்தால் தொடக்கத்துச் சிரமம் மறைந்துவிடும். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 669,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a quiet South Indian courtyard pottery-wheel slice-of-life story to show Parimelazhagar's classical distinction between temporary effort-pain ('முயற்சித்துன்பம்') and lasting, rewarding joy ('பரிணாம இன்பம்').",
+          "hook_0_to_3s": "Cold wet clay splattered across Nilan's knuckles as his fourth spinning pot collapsed into a grey pancake.",
+          "story": "In the shaded courtyard pottery shed, ten-year-old Nilan's wrists ached and his knees felt stiff from turning the heavy stone wheel. Every time his fingers pressed a hair too hard, the wet wall wobbled and slumped. Pushing aside the urge to rinse his hands and walk away, he took one steady breath, braced his elbows against his ribs, and centered a fifth lump of clay. Slowly, cool symmetrical walls rose smooth and tall between his palms. Two afternoons later, when the kiln-fired terracotta pitcher poured crisp, cool water for his thirsty neighbors in the summer heat, his sore arms were long forgotten.",
+          "kural_recitation": {
+            "tamil_text": "துன்பம் உறவரினும் செய்க துணிவாற்றி\nஇன்பம் பயக்கும் வினை.",
+            "native_pronunciation_guide": "THUN-bam OO-ra-va-ri-num SEY-ga THU-ni-vaat-ri / IN-bam PA-yak-kum VI-nai"
+          },
+          "meaning": "Thiruvalluvar reminds us that truly rewarding work often feels tough at the start. Even if trouble or tiredness piles up while you are doing it, summon steady courage and keep going whenever the finished result brings lasting happiness.",
+          "closing_line": "Hard beginnings fade fast when the finish brings joy that stays.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Splat—Nilan's fourth spinning clay pot collapsed into a pancake. 🏺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "His wrists ached, and quitting looked so much easier."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One steady breath, braced elbows—the fifth pot rose smooth and tall."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "When the cool pitcher served thirsty neighbors, the sore arms faded away. 💧"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "துன்பம் உறவரினும் செய்க துணிவாற்றி / இன்பம் பயக்கும் வினை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Push through tough moments with courage when the finish brings true joy."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Hard beginnings fade fast when the finish brings joy that stays. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 670,
+      "chapter_number": 67,
+      "chapter_name_tamil": "வினைத்திட்பம்",
+      "chapter_name_english": "Power in Action",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Fancy Cardboard Cruiser That Folded Like a Taco!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "No matter how many other talents, tools, or strengths you possess, the world will not value or rely on you if you lack steady follow-through in action.",
+      "master_script": {
+        "hook_0_to_3s": "A sparkling gold toolbox means nothing if you drop the wrench at the first squeaky bolt!",
+        "story": "For the school pond regatta, eleven-year-old Vikram rolled in with a chrome toolkit, waterproof blueprints, a brass captain's whistle, and a three-foot cardboard cruiser—easily the flashiest setup on the grass. Yet the instant the tape stuck to his fingers, he shrugged, left half the bottom unsealed, and wandered off to show everyone his shiny compass instead. At the starting whistle, his grand vessel took one proud bob, folded straight down the middle like a soggy taco, and soaked his sneakers in a comic splash! Across the pond, a plain milk-carton raft sailed cleanly to the finish line, earning all the cheers.",
+        "kural_narration": {
+          "tamil_line1": "எனைத்திட்பம் எய்தியக் கண்ணும் வினைத்திட்பம்",
+          "tamil_line2": "வேண்டாரை வேண்டாது உலகு.",
+          "pronunciation_syllables": "E-naith-thit-pam Ey-dhi-yak Kan-num Vi-naith-thit-pam | Veen-daa-rai Veen-daa-dhu U-la-gu",
+          "iso_15919": "eṉaittiṭpam eytiyak kaṇṇum viṉaittiṭpam / vēṇṭārai vēṇṭātu ulaku.",
+          "recitation_cadence_note": "Crisp, witty, authoritative tempo (~92 BPM). Contrast the rhyming pair 'எனைத்திட்பம்' ('all other strengths') and 'வினைத்திட்பம்' ('strength in action') clearly, pause cleanly after 'வினைத்திட்பம்', and land the punchy echo 'வேண்டாரை வேண்டாது உலகு' ('Veendaarai · veendaadhu · ulagu') with memorable clarity."
+        },
+        "kid_friendly_meaning": "In the final verse of Chapter 67, Thiruvalluvar sums it all up: you might have every other strength—fancy tools, clever ideas, or big advantages—but if you don't value firmness in actually finishing your work, the world won't count on you.",
+        "memorable_closing_line": "Talent opens the door, but steady action earns the world's respect."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, bouncy 2.5D animated comedy with expressive slapstick physics, sparkling metallic gear effects, splashy cartoon pond water, and vibrant park-regatta bunting flags.",
+          "color_palette": [
+            "#0096C7 (Regatta Pond Blue)",
+            "#FFB703 (Chrome Toolbox Gold)",
+            "#FB5607 (Bunting Flag Orange)",
+            "#2B2D42 (Blueprint Ink Charcoal)",
+            "#F8F9FA (Milk-Carton Sail White)"
+          ],
+          "character_design": "Vikram (age 11): confident, flashy kid in a striped sailor cap, oversized utility belt, and gleaming chrome toolbox rolling on tiny wheels. Contrasting rival boat: a simple, neatly taped milk-carton raft with a paper triangle sail built by a focused classmate.",
+          "motion_graphics_and_icons": "Glittering RPG-style stat bars showing 'Tools: 100%', 'Blueprints: 100%', 'Follow-Through: 10%!' right before the cardboard cruiser folds with a comic 'SQUELCH!' bubble; golden Olai Chuvadi scroll floating over shimmering pond ripples."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a cheeky brass-and-woodblock march (112 BPM) fit for a proud inventor; hits a classic comedic slide-whistle and splash freeze-frame at 0:15; transitions at 0:24 into crisp, dignified Tamil veena and mridangam; concludes with a lively upbeat acoustic fanfare at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sparkling gold-glint chime + squeaky bolt twist + metal wrench clatter"
+            },
+            {
+              "time": "0:06",
+              "cue": "Sticky tape-tangle rip + casual shoulder-shrug boing"
+            },
+            {
+              "time": "0:13",
+              "cue": "Piercing brass whistle tweet + triumphant mini-horn"
+            },
+            {
+              "time": "0:15",
+              "cue": "Comedic slide-whistle downward + giant soggy cardboard 'SQUELCH-SPLASH!'"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clean temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful crowd applause + bright sailboat bell"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold bouncy rounded sans-serif font with charcoal outline, crisp white fill, and '#FFB703' / '#0096C7' gold-to-blue karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A dazzling gold-chrome toolbox pops open with lens flares, then a cartoon wrench squeaks once on a bolt and gets tossed lazily aside into the grass.",
+            "graphics_and_overlays": "Flashing badge: 'FANCY TOOLS? ZERO ACTION!'",
+            "audio_and_sfx": "Sparkling chime + loud bolt squeak + metallic wrench clatter.",
+            "on_screen_caption_en": "A shiny toolbox means nothing if you drop the wrench! 🔧"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "At the sunny school pond, Vikram parades past with blueprints, a brass whistle, and a giant cardboard cruiser, then shrugs when packing tape curls on his thumb and wanders off to flash his shiny compass.",
+            "graphics_and_overlays": "Floating stat bars: 'Gear: 100% · Tape Job: 35%...'",
+            "audio_and_sfx": "Cheeky brass march + sticky tape rip + casual whistle.",
+            "on_screen_caption_en": "Vikram brought the fanciest gear—yet skipped sealing half his boat."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Tweet! Vikram launches his grand cruiser. It takes one dramatic bob, buckles cleanly down the middle like a giant soggy taco, and splashes pond water straight onto his sneakers!",
+            "graphics_and_overlays": "Comic impact starburst: 'SOGGY TACO SINK!' with flying water droplets.",
+            "audio_and_sfx": "Referee whistle + downward slide-whistle + huge comedic splash.",
+            "on_screen_caption_en": "One proud bob—and his grand boat folded like a soggy taco! 💦"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Beside Vikram's dripping sneakers, a plain, carefully sealed milk-carton raft glides smoothly past the red finish buoy as classmates cheer and clap along the grassy bank.",
+            "graphics_and_overlays": "Clean check-banner over the milk-carton raft: 'FOLLOW-THROUGH WINS!'",
+            "audio_and_sfx": "Joyful crowd cheers + bright celebratory chime.",
+            "on_screen_caption_en": "Everyone cheered the plain raft that actually finished the lap! ⛵"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls above the sparkling regatta pond. Each Tamil seer lights up in 4+3 cadence with a brisk golden sailboat karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden sailboat highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and crisp mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "எனைத்திட்பம் எய்தியக் கண்ணும் வினைத்திட்பம் / வேண்டாரை வேண்டாது உலகு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful side-by-side icons: fancy paints, trophies, and gadgets fading gray when left unused, while a glowing 'Firmness in Action' gear turns the whole machine forward.",
+            "graphics_and_overlays": "Clean icon flow: 'All Other Strengths - Action = Ignored · Steady Action = Respected!'",
+            "audio_and_sfx": "Uplifting acoustic strings + steady rhythmic woodblock.",
+            "on_screen_caption_en": "Without firmness in action, no other strength wins the world's trust."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "A laughing, towel-wrapped Vikram opens his shiny toolbox again—this time firmly taping every seam of a sturdy new boat as a wrench glints brightly to loop cleanly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #670 · Chapter 67: Power in Action'",
+            "audio_and_sfx": "Upbeat acoustic fanfare + crisp sailboat bell ding.",
+            "on_screen_caption_en": "Talent opens the door, but steady action earns the world's respect! 🏆"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 670,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a lighthearted school-pond cardboard boat race mishap to spotlight the classic rhyme between 'எனைத்திட்பம்' (all other strengths/resources) and 'வினைத்திட்பம்' (firmness in action) in lively, kid-friendly Tamil.",
+          "hook_0_to_3s": "முதல் திருகாணியிலேயே சாவியைக் கீழே போட்டுவிட்டால், பளபளக்கும் தங்கக் கருவிப்பெட்டியால் என்ன பயன்!",
+          "story": "பள்ளிக் குளத்துப் படகுப் போட்டிக்குப் பதினொரு வயது விக்ரம் பளபளக்கும் கருவிப்பெட்டி, நீர்ப்புகா வரைபடம், பித்தளை விசில், பெரிய அட்டைப் படகு என ஆடம்பரமாக வந்தான். ஆனால் டேப் விரலில் ஒட்டியதுமே சலித்துக்கொண்டு, படகின் அடிப்பகுதியை முழுதாக ஒட்டாமல் விட்டுவிட்டுத் தன் திசைகாட்டியைப் பெருமையாகக் காட்டச் சென்றுவிட்டான். விசில் ஊதியதும் அவன் பெரிய படகு ஒரு ஆட்டம் போட்டு, ஈரமான தோசை போல நடுவில் மடங்கி அவன் காலணிகளை நனைத்தது! மறுபுறம் எளிமையான பால் அட்டைப் படகு அழகாகக் கரை சேர்ந்து எல்லோரின் கைதட்டலையும் வென்றது.",
+          "kural_recitation": {
+            "tamil_text": "எனைத்திட்பம் எய்தியக் கண்ணும் வினைத்திட்பம்\nவேண்டாரை வேண்டாது உலகு.",
+            "native_pronunciation_guide": "எனைத்-திட்-பம் · எய்-தியக் · கண்-ணும் · வினைத்-திட்-பம் | வேண்-டா-ரை · வேண்-டா-து · உல-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "வேறு எத்தனை விதமான திறமைகளும் வசதிகளும் வலிமைகளும் இருந்தாலும், எடுத்த செயலை உறுதியாகச் செய்து முடிக்கும் வினைத்திட்பம் இல்லாதவர்களை இந்த உலகம் மதித்துப் போற்றாது என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "திறமை கதவைத் திறக்கும்; ஆனால் செயல் உறுதிதான் உலகத்தின் மதிப்பைப் பெற்றுத் தரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சாவியைப் போட்டால் பளபளக்கும் கருவிப்பெட்டியால் என்ன பயன்! 🔧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஆடம்பரப் பொருட்கள் இருந்தும் விக்ரம் படகை முழுதாக ஒட்டவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஒரு ஆட்டம் போட்டு அவன் படகு ஈரத் தோசை போல மடங்கியது! 💦"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "முழுதாகக் கட்டிய எளிமையான படகு கைதட்டலை வென்றது! ⛵"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எனைத்திட்பம் எய்தியக் கண்ணும் வினைத்திட்பம் / வேண்டாரை வேண்டாது உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "செயல் உறுதி இல்லாவிட்டால் மற்ற வலிமைகளுக்கு மதிப்பில்லை."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "திறமை கதவைத் திறக்கும்; செயல் உறுதிதான் மதிப்பைத் தரும்! 🏆"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 670,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a slapstick school pond boat-race mishap to illustrate Thiruvalluvar's closing capstone for Chapter 67: every other strength ('எனைத்திட்பம்') counts for little without firmness in actual execution ('வினைத்திட்பம்').",
+          "hook_0_to_3s": "A sparkling gold toolbox means nothing if you drop the wrench at the first squeaky bolt!",
+          "story": "For the school pond regatta, eleven-year-old Vikram rolled in with a chrome toolkit, waterproof blueprints, a brass captain's whistle, and a three-foot cardboard cruiser—easily the flashiest setup on the grass. Yet the instant the tape stuck to his fingers, he shrugged, left half the bottom unsealed, and wandered off to show everyone his shiny compass instead. At the starting whistle, his grand vessel took one proud bob, folded straight down the middle like a soggy taco, and soaked his sneakers in a comic splash! Across the pond, a plain milk-carton raft sailed cleanly to the finish line, earning all the cheers.",
+          "kural_recitation": {
+            "tamil_text": "எனைத்திட்பம் எய்தியக் கண்ணும் வினைத்திட்பம்\nவேண்டாரை வேண்டாது உலகு.",
+            "native_pronunciation_guide": "E-naith-thit-pam EY-dhi-yak KAN-num VI-naith-thit-pam / VEEN-daa-rai VEEN-daa-dhu OO-la-gu"
+          },
+          "meaning": "In the final verse of Chapter 67, Thiruvalluvar sums it all up: you might have every other strength—fancy tools, clever ideas, or big advantages—but if you don't value firmness in actually finishing your work, the world won't count on you.",
+          "closing_line": "Talent opens the door, but steady action earns the world's respect.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A shiny toolbox means nothing if you drop the wrench! 🔧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Vikram brought the fanciest gear—yet skipped sealing half his boat."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One proud bob—and his grand boat folded like a soggy taco! 💦"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Everyone cheered the plain raft that actually finished the lap! ⛵"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எனைத்திட்பம் எய்தியக் கண்ணும் வினைத்திட்பம் / வேண்டாரை வேண்டாது உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Without firmness in action, no other strength wins the world's trust."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Talent opens the door, but steady action earns the world's respect! 🏆"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
