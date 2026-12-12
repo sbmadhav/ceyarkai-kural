@@ -1,0 +1,129 @@
+{
+  "kural_number": 1011,
+  "chapter_number": 102,
+  "chapter_name_tamil": "நாணுடைமை",
+  "chapter_name_english": "Shame",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "Two Kinds of Blushing: Shyness vs. Conscience",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "True moral shame is shrinking back from unworthy actions, which is completely different from ordinary bashfulness or shyness.",
+  "master_script": {
+    "hook_0_to_3s": "\"You blushed on stage, so you must be shy about everything!\"",
+    "story": "Nithin teased Kavya after the school craft fair, where her cheeks had turned pink during the applause for her clay lantern. Minutes later, while packing up the classroom, Nithin spotted an unguarded jar of extra gold-star stickers on the teacher's desk. Nobody was looking. His fingers hovered over the lid, then suddenly curled back as his ears turned bright red. Kavya caught the moment and laughed softly. \"See? Getting bashful in front of a crowd is one thing. Pulling your hand back from taking what isn't yours—that's real conscience.\"",
+    "kural_narration": {
+      "tamil_line1": "கருமத்தால் நாணுதல் நாணுத் திருநுதல்",
+      "tamil_line2": "நல்லவர் நாணுப் பிற.",
+      "pronunciation_syllables": "Ka-ru-mat-thaal Naa-nu-dhal Naa-nuth Thi-ru-nu-dhal | Nal-la-var Naa-nup Pi-ra",
+      "iso_15919": "karumattāl nāṇutal nāṇut tirunutal / nallavar nāṇup piṟa.",
+      "recitation_cadence_note": "Clear, thoughtful, conversational cadence (~88 BPM). Emphasize 'கருமத்தால்' ('karumaththaal' — by one's deeds) and 'நாணுதல் நாணுத்' cleanly, pause lightly after 'திருநுதல்', then deliver 'நல்லவர் நாணுப் பிற' with a crisp, distinguishing lift."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar draws a sharp line between two kinds of blushing. Ordinary shyness—like feeling bashful on a stage—is just a natural, gentle habit. Real 'Naanam' is the inner brake that makes a good person shrink away from doing something wrong!",
+    "memorable_closing_line": "Shyness fades in a crowd, but a good conscience stops a wrong hand in the dark."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Warm, expressive 2.5D storybook animation with crisp classroom daylight, soft pastel paper-craft textures, and playful expressive blush glows.",
+      "color_palette": [
+        "#E76F51 (Honest Blush Coral)",
+        "#2A9D8F (Classroom Teal)",
+        "#E9C46A (Gold-Star Amber)",
+        "#264653 (Chalkboard Slate)",
+        "#FAF3E0 (Craft Paper Cream)"
+      ],
+      "character_design": "Kavya (age 10): braided hair with a teal ribbon, paint-smudged apron over a cotton kurti, carrying a miniature terracotta lantern. Nithin (age 9): wavy hair, striped t-shirt, expressive eyebrows and oversized backpack. Sunlit school craft room with wooden desks, paper garlands, and a glass sticker jar.",
+      "motion_graphics_and_icons": "Split-screen comparison badges ('Stage Shyness' vs. 'Moral Brake'), glowing gold-star sparkles, subtle conscience-compass icon above Nithin's hand, and an Olai Chuvadi scroll framed in warm terracotta borders."
+    },
+    "audio_direction": {
+      "bgm": "Playful marimba and acoustic guitar banter (106 BPM) during the teasing; dips to a quiet plucked-bass suspense beat at 0:11; warms into Tamil bamboo flute and veena at 0:24; resolves with bright, confident strings at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Soft auditorium applause fading into playful school-bell chime"
+        },
+        {
+          "time": "0:07",
+          "cue": "Glass jar lid clink + tiny sparkle shimmer"
+        },
+        {
+          "time": "0:13",
+          "cue": "Gentle comic 'halt' pluck + warm blush whoosh"
+        },
+        {
+          "time": "0:24",
+          "cue": "Palm-leaf scroll unfurl + resonant veena chord"
+        },
+        {
+          "time": "0:43",
+          "cue": "Clean wooden clap + warm marimba cadence"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif with '#264653' slate outline, crisp white fill, and '#E9C46A' gold-amber syllable highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Nithin grins and playfully pokes the air while walking beside Kavya out of the craft hall; Kavya holds her painted clay lantern with lightly rosy cheeks.",
+        "graphics_and_overlays": "Comic speech bubble popping in: 'Blushed on stage = shy about EVERYTHING?!'",
+        "audio_and_sfx": "Fading applause + bouncy marimba riff.",
+        "on_screen_caption_en": "\"You blushed on stage, so you must be shy about everything!\""
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Inside the empty craft room, Nithin spots a tall glass jar brimming with shiny gold-star stickers on the teacher's desk. He glances left, glances right, and reaches toward the lid.",
+        "graphics_and_overlays": "Sparkling star-jar glint + subtle arrow pointing to the unattended desk.",
+        "audio_and_sfx": "Ti-ptoe pizzicato bass + faint glass shimmer.",
+        "on_screen_caption_en": "Nobody was looking at the extra gold-star stickers..."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Just inches from the lid, Nithin's fingers curl back on their own and his ears turn bright coral-pink. Kavya peeks from the doorway and smiles knowingly.",
+        "graphics_and_overlays": "Soft glowing 'STOP' conscience-compass icon appearing over Nithin's hand.",
+        "audio_and_sfx": "Clean plucked-string halt + warm blush chime.",
+        "on_screen_caption_en": "Nithin pulled his hand back on his own—ears turning red!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Kavya sets her lantern on a desk as two illustrated cards float between them: a shy smile on stage on the left, and an honest hand stepping back on the right.",
+        "graphics_and_overlays": "Split card graphic: 'Stage Shyness ≠ Moral Conscience (Naanam)'.",
+        "audio_and_sfx": "Warm bamboo flute rising smoothly.",
+        "on_screen_caption_en": "Shrinking from a wrong deed is real conscience!"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "An Olai Chuvadi golden palm-leaf scroll unfurls across the sunlit classroom window, illuminating each Tamil seer in 4+3 cadence.",
+        "graphics_and_overlays": "Full canonical Tamil couplet + bouncing gold-star syllable marker + phonetic guide.",
+        "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear recitation.",
+        "on_screen_caption_en": "கருமத்தால் நாணுதல் நாணுத் திருநுதல் / நல்லவர் நாணுப் பிற."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "A lively visual contrast shows a child feeling bashful at a birthday song, then transitions to a child returning an extra eraser and refusing to cheat in a game.",
+        "graphics_and_overlays": "Clean badge flow: 'Ordinary Shyness (Natural)' vs. 'True Naanam (Refusing Wrong Deeds)'.",
+        "audio_and_sfx": "Uplifting acoustic guitar + gentle chime accents.",
+        "on_screen_caption_en": "Real Naanam is the inner brake that stops us from doing wrong."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "Nithin neatly straightens the sticker jar on the teacher's desk and walks out laughing with Kavya, holding the classroom door open.",
+        "graphics_and_overlays": "End badge: 'Thirukkural #1011 · Chapter 102: Shame (Naanudaimai)'.",
+        "audio_and_sfx": "Warm marimba-and-strings resolution.",
+        "on_screen_caption_en": "A good conscience stops a wrong hand in the dark."
+      }
+    ]
+  }
+}

@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 101,
+  "kural_range": [
+    1001,
+    1010
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 1001,
+      "chapter_number": 101,
+      "chapter_name_tamil": "நன்றியில்செல்வம்",
+      "chapter_name_english": "Wealth without Benefaction",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Squirrel Who Never Tasted His Own Feast!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Piling up abundant wealth without ever enjoying or making good use of it leaves a person with nothing truly achieved—as if they were already gone.",
+      "master_script": {
+        "hook_0_to_3s": "Three whole tree hollows stuffed to the bark with crunchy cashews—and Squirrel Subbu won't nibble a single one!",
+        "story": "Every sunny morning, Subbu the squirrel hauled plump cashews and sweet tamarind seeds into three packed hollows. Whenever his tummy rumbled, he patted the mounds and muttered, 'Too precious to eat—better keep it piled high!' Rainy months rolled into cool autumn, and the untouched nuts went dry and stale. One breezy morning, Subbu sat shivering beside a mountain of snacks he had never tasted once. A passing hornbill tilted her head: hoarding a feast you never enjoy is just like having no feast at all.",
+        "kural_narration": {
+          "tamil_line1": "வைத்தான்வாய் சான்ற பெரும்பொருள் அஃதுண்ணான்",
+          "tamil_line2": "செத்தான் செயக்கிடந்தது இல்.",
+          "pronunciation_syllables": "Vait-thaan-vaai Saan-dra Pe-rum-po-rul Aq-dhun-naan | Set-thaan Se-yak-ki-dan-dha-dhu Il",
+          "iso_15919": "vaittāṉvāy cāṉṟa perumporuḷ aḵtuṇṇāṉ / cettāṉ ceyakkiṭantatu il.",
+          "recitation_cadence_note": "Reflective, storytelling tempo (~88 BPM). Deliver the first four seers ('Vaiththaanvaai · saandra · perumporul · aqdhunnaan') with building weight to evoke a brimming storehouse, pause briefly after 'aqdhunnaan', then land crisply and thoughtfully on 'Seththaan · seyakkitandhadhu · il'."
+        },
+        "kid_friendly_meaning": "In Chapter 101, Thiruvalluvar warns against wealth that does no good. If someone fills their whole home with huge treasures yet never enjoys them or puts them to use, he says it is as if they are not even living—because nothing meaningful was done with all that treasure.",
+        "memorable_closing_line": "Treasure locked away unused is treasure you never truly had."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm handcrafted 2.5D woodland fable animation with painterly bark textures, golden-hour dappled sunbeams, and expressive forest animal silhouettes.",
+          "color_palette": [
+            "#D97706 (Roasted Cashew Amber)",
+            "#3F6212 (Banyan Canopy Moss)",
+            "#FEF3C7 (Morning Sunbeam Cream)",
+            "#78350F (Hollow Bark Umber)",
+            "#0F766E (Hornbill Feather Teal)"
+          ],
+          "character_design": "Subbu the squirrel: russet-brown fur with three neat cream stripes down his back, twitchy nose, oversized puffy tail, hugging a twig-ledger. Wise hornbill: sleek charcoal-and-cream plumage with a warm golden casque perched on a sunlit branch.",
+          "motion_graphics_and_icons": "Stacking cashew counters ticking up over three tree hollows, cobweb dust-puffs drifting over untouched nuts, golden Olai Chuvadi scroll framed by autumn leaves, and a gentle balance scale tilting from 'Hoarded' to 'Enjoyed'."
+        },
+        "audio_direction": {
+          "bgm": "Playful plucked acoustic strings and light marimba (102 BPM) during Subbu's frantic nut-collecting; slows into a wistful woodwind hum at 0:11 as seasons pass; transitions to serene Tamil veena and bamboo flute at 0:24; resolves into a warm, sunlit acoustic cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Brisk scampering paws + rattling cascade of cashews"
+            },
+            {
+              "time": "0:06",
+              "cue": "Soft comic tummy rumble + quick wood-knock seal"
+            },
+            {
+              "time": "0:12",
+              "cue": "Gentle autumn wind whoosh + dry leaves rustling"
+            },
+            {
+              "time": "0:18",
+              "cue": "Soft hornbill wing-flap + resonant wooden chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm tanpura drone + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crisp cashew crunch + cheerful woodland flute trill"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold storybook typeface with deep bark-brown outline, crisp cream fill, and '#D97706' / '#FEF3C7' amber-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of three towering tree hollows overflowing with golden cashews while Subbu stands guard in front with crossed paws, refusing to take even a single bite.",
+            "graphics_and_overlays": "Counter badges popping beside each hollow: 'HOLLOW 1: FULL! · HOLLOW 2: FULL! · HOLLOW 3: FULL!'",
+            "audio_and_sfx": "Cascading nut rattle + playful plucked string stinger.",
+            "on_screen_caption_en": "Three hollows stuffed with cashews—and Subbu won't eat one! 🐿️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Subbu hustles up the trunk with more tamarind seeds. His tummy lets out a cartoon rumble, yet he pats the nut mound and shakes his head firmly, sealing the hollow with twigs.",
+            "graphics_and_overlays": "Thought bubble showing a glowing cashew labeled 'TOO PRECIOUS TO EAT!'",
+            "audio_and_sfx": "Lively marimba rhythm + comical tummy grumble + twig snap.",
+            "on_screen_caption_en": "Every time he felt hungry, he muttered, 'Better save it!'"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Time-lapse leaves shift from monsoon green to dry autumn ochre. Cobwebs stretch across the hollows and the untouched cashews turn dusty and shriveled while Subbu shivers outside.",
+            "graphics_and_overlays": "Calendar leaves blowing past as sparkles fade off the stale nut pile.",
+            "audio_and_sfx": "Soft rushing wind + wistful woodwind melody.",
+            "on_screen_caption_en": "Seasons passed—and the untouched nuts went dry and stale."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A colorful hornbill glides onto a branch beside Subbu, nodding gently toward the dusty pile as a sunlit leaf floats upward and unfolds into a golden palm-leaf scroll.",
+            "graphics_and_overlays": "Clean callout: 'Hoarded & Unused = Like Having Nothing!'",
+            "audio_and_sfx": "Soft wingbeats + warm bamboo flute transition.",
+            "on_screen_caption_en": "A feast you never enjoy is just like having none at all."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An ornate Olai Chuvadi scroll unfurls beneath sunlit banyan branches. Each Tamil seer glows in 4+3 cadence as a golden leaf-spark traces the couplet.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing amber karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft tanpura backing clear Kural recitation.",
+            "on_screen_caption_en": "வைத்தான்வாய் சான்ற பெரும்பொருள் அஃதுண்ணான் / செத்தான் செயக்கிடந்தது இல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-screen woodland montage: on the left, a padlocked storeroom gathering dust; on the right, Subbu happily cracking fresh cashews on a sunny branch and tossing a few down to forest friends.",
+            "graphics_and_overlays": "Visual icon flow: 'Piled Up + Never Used ➔ Wasted · Enjoyed & Used Well ➔ True Life!'",
+            "audio_and_sfx": "Warm uplifting strings + bright chime accents.",
+            "on_screen_caption_en": "Wealth piled high but never enjoyed does nobody any good!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Subbu crunches a fresh golden cashew with happy cheeks on a sunny banyan limb, waving toward the three neat hollows as the camera frames back cleanly to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1001 · Chapter 101: Wealth without Benefaction'",
+            "audio_and_sfx": "Crisp crunch + bright acoustic-flute finale.",
+            "on_screen_caption_en": "Treasure locked away unused is treasure you never truly had. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1001,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's 'வைத்தான்வாய் சான்ற பெரும்பொருள்' to life through a playful South Indian woodland fable of a squirrel hoarding cashews (முந்திரி) and tamarind seeds (புளியங்கொட்டை) without ever tasting them.",
+          "hook_0_to_3s": "மூன்று மரப்பொந்துகள் நிறைய மொறுமொறு முந்திரிப் பருப்புகள்—ஆனா சுப்பு அணில் ஒண்ணைக்கூட சாப்பிடவே மாட்டேங்குது!",
+          "story": "தினமும் காலையில் சுப்பு அணில் முந்திரிப் பருப்புகளையும் புளியங்கொட்டைகளையும் கொண்டு வந்து மூன்று மரப்பொந்துகளில் குவிச்சு வைக்கும். வயிறு பசிக்கும்போதெல்லாம், 'ஐயோ, இது ரொம்ப மதிப்பானது—சாப்பிடக் கூடாது, சேர்த்துதான் வைக்கணும்!'னு சொல்லிப் பொந்தை மூடிவிடும். மழைக்காலம் போய் குளிர்காலம் வந்ததும், யாரும் தொடாத பருப்புகள் எல்லாம் காய்ந்து கெட்டுப்போனது. ஒரு நாள் குளிரில் நடுங்கிக்கிட்டே உட்கார்ந்த சுப்புவைப் பார்த்து இருவாச்சிப் பறவை சொன்னது: 'சேர்த்து வச்ச விருந்தை அனுபவிக்கவே இல்லைன்னா, அது இல்லாததுக்குச் சமம்!'",
+          "kural_recitation": {
+            "tamil_text": "வைத்தான்வாய் சான்ற பெரும்பொருள் அஃதுண்ணான்\nசெத்தான் செயக்கிடந்தது இல்.",
+            "native_pronunciation_guide": "வைத்-தான்-வாய் · சான்-ற · பெரும்-பொருள் · அஃ-துண்-ணான் | செத்-தான் · செயக்-கி-டந்-த-து · இல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நன்றியில்செல்வம் அதிகாரத்தில் திருவள்ளுவர் சொல்கிறார்: வீடு நிறையப் பெரும் பொருளைச் சேர்த்து வைத்தும், அதை அனுபவித்துப் பயன்படுத்தாதவர் இருந்தாலும் இல்லாதவருக்குச் சமம்—அந்தப் பொருளால் அவர் சாதித்தது ஒன்றுமில்லை!",
+          "closing_line": "பூட்டி வைத்துப் பயன்படுத்தாத செல்வம், நமக்குக் கிடைத்தும் கிடைக்காதது போலத்தான்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மூன்று பொந்து நிறைய முந்திரி—ஒண்ணைக்கூட சாப்பிடாத சுப்பு! 🐿️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பசித்தாலும் 'சேர்த்துதான் வைக்கணும்!'னு பூட்டி வைத்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "காலம் கடந்ததும் தொடாத பருப்புகள் காய்ந்து போயின."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அனுபவிக்காத விருந்து இல்லாததுக்குச் சமம்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வைத்தான்வாய் சான்ற பெரும்பொருள் அஃதுண்ணான் / செத்தான் செயக்கிடந்தது இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "சேர்த்த செல்வத்தைப் பயன்படுத்தாவிட்டால் பயன் ஒன்றுமில்லை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பயன்படுத்தாத செல்வம் கிடைத்தும் கிடைக்காதது போலத்தான். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1001,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic animal fable of a cashew-hoarding squirrel and a wise hornbill to convey Thiruvalluvar's vivid metaphor—that hoarding abundant wealth without enjoying or using it renders a person as good as lifeless—gently and clearly for ages 5–12.",
+          "hook_0_to_3s": "Three whole tree hollows stuffed to the bark with crunchy cashews—and Squirrel Subbu won't nibble a single one!",
+          "story": "Every sunny morning, Subbu the squirrel hauled plump cashews and sweet tamarind seeds into three packed hollows. Whenever his tummy rumbled, he patted the mounds and muttered, 'Too precious to eat—better keep it piled high!' Rainy months rolled into cool autumn, and the untouched nuts went dry and stale. One breezy morning, Subbu sat shivering beside a mountain of snacks he had never tasted once. A passing hornbill tilted her head: hoarding a feast you never enjoy is just like having no feast at all.",
+          "kural_recitation": {
+            "tamil_text": "வைத்தான்வாய் சான்ற பெரும்பொருள் அஃதுண்ணான்\nசெத்தான் செயக்கிடந்தது இல்.",
+            "native_pronunciation_guide": "VAIT-thaan-vaai SAAN-dra PE-rum-po-rul AQ-dhun-naan / SET-thaan SE-yak-ki-dan-dha-dhu IL"
+          },
+          "meaning": "In Chapter 101, Thiruvalluvar warns against wealth that does no good. If someone fills their whole home with huge treasures yet never enjoys them or puts them to use, he says it is as if they are not even living—because nothing meaningful was done with all that treasure.",
+          "closing_line": "Treasure locked away unused is treasure you never truly had.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Three hollows stuffed with cashews—and Subbu won't eat one! 🐿️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Every time he felt hungry, he muttered, 'Better save it!'"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Seasons passed—and the untouched nuts went dry and stale."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "A feast you never enjoy is just like having none at all."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வைத்தான்வாய் சான்ற பெரும்பொருள் அஃதுண்ணான் / செத்தான் செயக்கிடந்தது இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Wealth piled high but never enjoyed does nobody any good!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Treasure locked away unused is treasure you never truly had. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1002,
+      "chapter_number": 101,
+      "chapter_name_tamil": "நன்றியில்செல்வம்",
+      "chapter_name_english": "Wealth without Benefaction",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Padlocked Marble Box Mishap!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Thinking that money or possessions alone bring everything—and clinging to them stingily without sharing—shrinks our spirit into a gloomy, joyless state.",
+      "master_script": {
+        "hook_0_to_3s": "'Hands off my shiny marble jar—every single one stays locked in this box!'",
+        "story": "Ten-year-old Kavin won thirty swirling glass marbles and convinced himself they could buy every smile on his street. So he locked them inside a brass tin and refused to lend even one for a courtyard game. While hopping sideways over a rain puddle to guard his tin, Kavin slipped, flipped the little brass key straight down a storm grate, and landed with a splash! There he sat, grumbling like a cranky storybook goblin hugging a rattling box nobody wanted to play near. Clinging tight to treasure without sharing turns a bright day small and gloomy.",
+        "kural_narration": {
+          "tamil_line1": "பொருளானாம் எல்லாமென்று ஈயாது இவறும்",
+          "tamil_line2": "மருளானாம் மாணாப் பிறப்பு",
+          "pronunciation_syllables": "Po-ru-laa-naam El-laa-men-dru Ee-yaa-dhu I-va-rum | Ma-ru-laa-naam Maa-naap Pi-rap-pu",
+          "iso_15919": "poruḷāṉām ellāmeṉṟu īyātu ivaṟum / maruḷāṉām māṇāp piṟappu",
+          "recitation_cadence_note": "Clear, expressive tempo (~90 BPM). Give rhythmic lift to 'Porulaanaam · ellaamendru' and crisp contrast on 'eeyaadhu · ivarum', pause gently, then voice 'Marulaanaam · maanaap · pirappu' with solemn clarity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar explains a tricky illusion: some people believe riches alone can give them everything, so they hoard greedily and never share with anyone. That selfish confusion traps them in a small, joyless, ignoble life—like a restless little goblin guarding a locked chest.",
+        "memorable_closing_line": "Clenching your fists around treasure leaves no room for joy to land."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bouncy, comedic 2.5D animated short with exaggerated slapstick timing, glistening glass-marble reflections, and sunlit neighborhood street colors.",
+          "color_palette": [
+            "#2563EB (Swirling Marble Cobalt)",
+            "#F59E0B (Brass Padlock Gold)",
+            "#10B981 (Courtyard Neem Green)",
+            "#64748B (Storm Grate Slate)",
+            "#FFFBEB (Chalk Circle Cream)"
+          ],
+          "character_design": "Kavin (age 10): messy windswept hair, sporty teal T-shirt and shorts, clutching an oversized brass biscuit tin with a tiny padlock. Playful cartoon shadow-goblin silhouette briefly appears behind him as a visual metaphor for stinginess.",
+          "motion_graphics_and_icons": "Sparkling marble orbit turning into a grumpy tiny padlock icon, comic dotted-line arc tracking the flying key into the grate, golden Olai Chuvadi scroll, and an open-hand sharing sunburst."
+        },
+        "audio_direction": {
+          "bgm": "Mischievous pizzicato bass and bouncy xylophone (110 BPM) for Kavin's stingy swagger; comedic slide-whistle drop at 0:11; shifts to warm, thoughtful Tamil veena and mridangam pulse at 0:24; ends on an upbeat, open-hearted guitar chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Clinking glass marbles + sharp padlock snap"
+            },
+            {
+              "time": "0:07",
+              "cue": "Sneaky tiptoe xylophone steps"
+            },
+            {
+              "time": "0:12",
+              "cue": "Comic puddle slip-splash + metallic 'ting-ting-plop!' of key dropping through grate"
+            },
+            {
+              "time": "0:19",
+              "cue": "Hollow rattling tin shake + playful low bassoon sigh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Crisp temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Rolling marbles scattering joyfully + bright chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded comic-storybook lettering with deep slate outline, crisp white fill, and '#F59E0B' / '#2563EB' gold-to-cobalt highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Kavin snaps a shiny brass padlock onto a tin overflowing with dazzling glass marbles, pulling it dramatically away from two puzzled neighborhood kids.",
+            "graphics_and_overlays": "Comic speech stamp: 'ALL MINE! LOCKED TIGHT!' with a clanking padlock icon.",
+            "audio_and_sfx": "Glass marble clink + loud metallic padlock click.",
+            "on_screen_caption_en": "'Hands off my shiny marbles—every one stays locked up!' 🔒"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavin marches past a chalk marble ring where friends invite him to join, daydreaming that his thirty marbles make him king of the street while clutching the tin tightly.",
+            "graphics_and_overlays": "Daydream bubble: '30 Marbles = Everything!' fading into a tiny padlock.",
+            "audio_and_sfx": "Bouncy pizzicato groove + rattling tin footsteps.",
+            "on_screen_caption_en": "Kavin thought hoarding marbles would bring him everything."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Hopping sideways over a puddle to guard the tin, Kavin's sandal skids! He lands with a goofy splash while the tiny brass key arcs in slow motion straight through a roadside grate.",
+            "graphics_and_overlays": "Dotted comic flight-path arrow following the key: 'PLOP!'",
+            "audio_and_sfx": "Slide whistle + big puddle splash + metallic key plink.",
+            "on_screen_caption_en": "Splash! He tripped—and dropped the key down a grate!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Soggy Kavin hugs the rattling locked tin alone while his shadow briefly curls into a grumpy little storybook goblin—then softens as a golden scroll unfurls above him.",
+            "graphics_and_overlays": "Soft label: 'Stingy Hoarding = Small, Joyless Spirit'",
+            "audio_and_sfx": "Playful bassoon sigh melting into warm bamboo flute.",
+            "on_screen_caption_en": "Clinging without sharing made him feel like a grumpy goblin."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "The golden Olai Chuvadi scroll gleams over the sunlit street. Each Tamil seer lights up in crisp 4+3 rhythm with a swirling cobalt marble karaoke bead.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing marble karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and subtle mridangam supporting clear recitation.",
+            "on_screen_caption_en": "பொருளானாம் எல்லாமென்று ஈயாது இவறும் / மருளானாம் மாணாப் பிறப்பு"
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side contrast: a hunched, frowning shadow clutching a locked chest versus bright, laughing kids rolling colorful marbles together in a sunlit chalk circle.",
+            "graphics_and_overlays": "Clean icon flow: 'Hoarding Illusion ➔ Gloomy Life · Sharing Freely ➔ Bright Joy!'",
+            "audio_and_sfx": "Uplifting acoustic guitar + cheerful marimba chords.",
+            "on_screen_caption_en": "Believing wealth alone is everything traps us in a joyless state!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Using a spare key later, Kavin opens the tin with both hands and pours shimmering marbles into the chalk ring as friends cheer, looping cleanly back to the glittering jar.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1002 · Chapter 101: Wealth without Benefaction'",
+            "audio_and_sfx": "Joyful marble scatter + bright warm chime finish.",
+            "on_screen_caption_en": "Clenching your fists around treasure leaves no room for joy! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1002,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the familiar childhood game of கோலிக்குண்டு (glass marbles) and a playful comic slip to express Thiruvalluvar's 'மருள்' (delusion of hoarding) and 'மாணாப் பிறப்பு' (a joyless, ignoble state) in warm Tamil for ages 5–12.",
+          "hook_0_to_3s": "'என் பளபள கோலிக்குண்டு டப்பாவை யாரும் தொடாதீங்க—எல்லாத்தையும் பூட்டித்தான் வைப்பேன்!'",
+          "story": "பத்து வயசு கவின் முப்பது வண்ணக் கோலிக்குண்டுகளை ஜெயிச்சதும், இதாலேயே எல்லா சந்தோஷமும் கிடைக்கும்னு நம்பிப் பித்தளை டப்பாவில் பூட்டி வச்சுக்கிட்டான். தெரு நண்பர்களுக்கு ஒண்ணைக்கூட இரவல் தர மறுத்துட்டான். டப்பாவைக் காப்பாத்திக்கிட்டே மழைநீர்க் குட்டையைத் தாண்டும்போது கால் வழுக்கி, சின்ன சாவி நேரா வடிகால் சல்லடைக்குள் விழுந்துடுச்சு! கலகலன்னு சத்தமிடும் பூட்டிய டப்பாவைக் கட்டிக்கிட்டு, கதைகளில் வரும் முணுமுணுக்கும் குட்டிப் பூதம் போலத் தனியா உட்கார்ந்தான் கவின். பகிராமல் இறுக்கிப் பிடிப்பது நல்ல நாளையே சிறிதாக்கிவிடும்.",
+          "kural_recitation": {
+            "tamil_text": "பொருளானாம் எல்லாமென்று ஈயாது இவறும்\nமருளானாம் மாணாப் பிறப்பு",
+            "native_pronunciation_guide": "பொரு-ளா-னாம் · எல்-லா-மென்-று · ஈ-யா-து · இவ-றும் | மரு-ளா-னாம் · மா-ணாப் · பிறப்-பு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பொருள் இருந்தால் எல்லாமே நடந்துவிடும் என்ற மயக்கத்தில், யாருக்கும் எதுவும் கொடுக்காமல் இறுகப் பிடித்துக்கொள்ளும் கஞ்சத்தனம் ஒருவரைச் சிறப்பில்லாத, மகிழ்ச்சியற்ற இழிவான நிலைக்கே கொண்டு சேர்க்கும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "செல்வத்தை இறுக்கிப் பிடித்திருக்கும் கைகளில் மகிழ்ச்சி வந்து அமர இடமில்லை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'என் கோலிக்குண்டு டப்பாவைத் தொடாதீங்க—பூட்டி வைப்பேன்!' 🔒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பொருளாலேயே எல்லாம் கிடைக்கும்னு கவின் நினைச்சான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சறுக்கி விழுந்ததில் சாவி வடிகாலுக்குள் போச்சு!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பகிராததால் பூட்டிய டப்பாவுடன் தனியா உட்கார்ந்தான்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பொருளானாம் எல்லாமென்று ஈயாது இவறும் / மருளானாம் மாணாப் பிறப்பு"
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கொடுக்காமல் பதுக்கும் மயக்கம் சிறப்பில்லாத வாழ்வைத் தரும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "இறுக்கிப் பிடித்த கைகளில் மகிழ்ச்சி அமர இடமில்லை. ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1002,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates the classical commentary image of 'maanaap pirappu' (an ignoble, restless spirit/goblin-like state born of miserly delusion) into a lively slapstick marble-box mishap that keeps the moral memorable and age-appropriate for kids 5–12.",
+          "hook_0_to_3s": "'Hands off my shiny marble jar—every single one stays locked in this box!'",
+          "story": "Ten-year-old Kavin won thirty swirling glass marbles and convinced himself they could buy every smile on his street. So he locked them inside a brass tin and refused to lend even one for a courtyard game. While hopping sideways over a rain puddle to guard his tin, Kavin slipped, flipped the little brass key straight down a storm grate, and landed with a splash! There he sat, grumbling like a cranky storybook goblin hugging a rattling box nobody wanted to play near. Clinging tight to treasure without sharing turns a bright day small and gloomy.",
+          "kural_recitation": {
+            "tamil_text": "பொருளானாம் எல்லாமென்று ஈயாது இவறும்\nமருளானாம் மாணாப் பிறப்பு",
+            "native_pronunciation_guide": "PO-ru-laa-naam EL-laa-men-dru EE-yaa-dhu I-va-rum / MA-ru-laa-naam MAA-naap PI-rap-pu"
+          },
+          "meaning": "Thiruvalluvar explains a tricky illusion: some people believe riches alone can give them everything, so they hoard greedily and never share with anyone. That selfish confusion traps them in a small, joyless, ignoble life—like a restless little goblin guarding a locked chest.",
+          "closing_line": "Clenching your fists around treasure leaves no room for joy to land.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'Hands off my shiny marbles—every one stays locked up!' 🔒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin thought hoarding marbles would bring him everything."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Splash! He tripped—and dropped the key down a grate!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Clinging without sharing made him feel like a grumpy goblin."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பொருளானாம் எல்லாமென்று ஈயாது இவறும் / மருளானாம் மாணாப் பிறப்பு"
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Believing wealth alone is everything traps us in a joyless state!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Clenching your fists around treasure leaves no room for joy! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1003,
+      "chapter_number": 101,
+      "chapter_name_tamil": "நன்றியில்செல்வம்",
+      "chapter_name_english": "Wealth without Benefaction",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Heavy Coin Cart That Sank in the Mud!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "People who care only about hoarding more and more wealth—without ever seeking a good name through generous deeds—merely add an empty burden to the earth.",
+      "master_script": {
+        "hook_0_to_3s": "Clink, clank, thud! Another brass trunk hits the stone floor of Merchant Velan's courtyard.",
+        "story": "In an old river town, Merchant Velan spent decades stacking iron-bound chests of coins while the village well cracked dry and travelers passed by thirsty. Whenever elders asked for help fixing the well, Velan waved them off—he wanted a bigger vault, not a good name. One festival morning, the cart hauling his newest coin chest sank axle-deep into river mud. Velan shouted for help, yet the whole street stayed still; nobody rushed to push for a man who never cared about kindness. Even the creaking earth seemed tired of carrying greed.",
+        "kural_narration": {
+          "tamil_line1": "ஈட்டம் இவறி இசைவேண்டா ஆடவர்",
+          "tamil_line2": "தோற்றம் நிலக்குப் பொறை.",
+          "pronunciation_syllables": "Eet-tam I-va-ri I-sai-ven-daa Aa-da-var | Thot-ram Ni-lak-kup Po-rai",
+          "iso_15919": "īṭṭam ivaṟi icaivēṇṭā āṭavar / tōṟṟam nilakkup poṟai.",
+          "recitation_cadence_note": "Steady, resonant folktale cadence (~86 BPM). Articulate 'Eettam · ivari · isaiventaa · aatavar' with deliberate clarity, take a clean breath, and land with memorable gravity on 'Thotram · nilakkup · porai'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar paints a bold picture: when people chase only piling up riches and care nothing for earning true honor through generosity, their presence is simply a heavy weight on the earth. Real greatness comes from lifting others up, not stacking coins higher.",
+        "memorable_closing_line": "Lighten the world with kindness instead of weighing it down with greed."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich classical Indian folktale 2.5D animation with terracotta rooftops, river-town sandstone, warm brass highlights, and expressive silhouettes.",
+          "color_palette": [
+            "#B45309 (Hammered Brass Ochre)",
+            "#7C2D12 (Riverbank Terracotta)",
+            "#1D4ED8 (Village Well Indigo)",
+            "#D6D3D1 (Cracked Courtyard Stone)",
+            "#FDE68A (Lantern Festival Gold)"
+          ],
+          "character_design": "Merchant Velan: stout bearded trader in an ornate silk shawl, carrying a thick brass-clasped ledger and frowning over heavy trunks. Background villagers in colorful handloom cottons carrying clay water pots along a bustling river lane.",
+          "motion_graphics_and_icons": "Heavy iron-chest weight icons pressing down a cartoon curved horizon line of the Earth, juxtaposed with feather-light golden kindness ripples lifting the horizon back up, plus the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Rhythmic tabla and low bowed strings (94 BPM) evoking a bustling heritage river town; slows to a creaking, heavy bass pulse at 0:11 when the cart sinks; opens into noble Tamil veena and nadaswaram-soft flute at 0:24; resolves with an uplifting folk melody at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Metallic coin clink + heavy wooden trunk thud on stone"
+            },
+            {
+              "time": "0:06",
+              "cue": "Dry pulley creak over an empty village well"
+            },
+            {
+              "time": "0:12",
+              "cue": "Squelching mud splash + groaning wooden cart axle"
+            },
+            {
+              "time": "0:19",
+              "cue": "Hushed village wind + single resonant stone chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm tanpura hum + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Fresh splashing well water + joyful bell cadence"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic rounded display font with deep terracotta outline, crisp ivory fill, and '#FDE68A' / '#B45309' gold-ochre karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A heavy brass-bound trunk drops onto Merchant Velan's courtyard tiles with a dramatic dust puff as Velan ticks off another huge stack on his ledger.",
+            "graphics_and_overlays": "Bold comic sound-effects popping in air: 'CLINK! CLANK! THUD!'",
+            "audio_and_sfx": "Sharp coin rattle + heavy chest thud + tabla hit.",
+            "on_screen_caption_en": "Clink, clank, thud! Another brass trunk hits Velan's floor! 💰"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Outside Velan's grand wall, villagers peer down a dry, cracked stone well. When an elder gestures for help repairing it, Velan waves him away and hugs his coin keys.",
+            "graphics_and_overlays": "Split thought-bubble: 'Fix Village Well? ✗ · Bigger Vault? ✓'",
+            "audio_and_sfx": "Dry pulley squeak + stern wooden door latch.",
+            "on_screen_caption_en": "Velan cared only for stacking coins—never for a good name."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Velan's overloaded coin cart sinks deep into riverbank mud. He waves frantically at passersby, but the villagers simply watch quietly from the lane without stepping in.",
+            "graphics_and_overlays": "Sinking cart-wheel lines: 'STUCK IN THE MUD!'",
+            "audio_and_sfx": "Mud squelch + creaking wood + awkward silence.",
+            "on_screen_caption_en": "When his coin cart sank, nobody stepped forward to push."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Wide shot of the bowed, muddy earth under the heavy iron chest—visualizing a burden—as a golden ribbon rises from the horizon to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Clean callout: 'Greed Without Good Deeds = Heavy Burden on Earth'",
+            "audio_and_sfx": "Low resonant chime transitioning into serene bamboo flute.",
+            "on_screen_caption_en": "Piling up riches without kindness only weighs the earth down."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An illuminated Olai Chuvadi scroll floats above the terracotta river town. Each Tamil seer glows in steady 4+3 rhythm with a warm golden lamp karaoke marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing lantern-gold highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft percussion supporting clear recitation.",
+            "on_screen_caption_en": "ஈட்டம் இவறி இசைவேண்டா ஆடவர் / தோற்றம் நிலக்குப் பொறை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animation compares a curved globe drooping under giant locked trunks versus the same globe springing upward with blooming trees, repaired wells, and smiling helpers.",
+            "graphics_and_overlays": "Visual icon flow: 'Hoarding Only ➔ Earth's Burden · Generous Deeds ➔ True Honor!'",
+            "audio_and_sfx": "Bright folk strings + shimmering water chimes.",
+            "on_screen_caption_en": "Hoarding without seeking honor through kindness burdens the world!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "In a bright epilogue, Velan opens one brass trunk to fund stone repairs on the village well as sparkling water fills clay pots, framing smoothly back to the courtyard.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1003 · Chapter 101: Wealth without Benefaction'",
+            "audio_and_sfx": "Clear pouring water + joyful festive bell cadence.",
+            "on_screen_caption_en": "Lighten the world with kindness, not weigh it down with greed. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1003,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Set in a classic Tamil river village with a cracked public well (ஊர்க் கிணறு) and brass coin trunks, illustrating 'நிலக்குப் பொறை' (burden to the earth) with natural folktale clarity.",
+          "hook_0_to_3s": "கலீர், கடீர், தடால்! வணிகர் வேலனின் முற்றத்தில் இன்னொரு பித்தளைப் பெட்டி வந்து விழுந்தது.",
+          "story": "பழைய ஆற்றங்கரை ஊரில் வணிகர் வேலன் நாணயப் பெட்டிகளை அடுக்கிக்கொண்டே போனார். ஊர்க் கிணறு வற்றிப் போனபோதும், வழிப்போக்கர்கள் தாகத்தில் தவித்தபோதும், 'எனக்குப் புகழெல்லாம் வேண்டாம், பொக்கிஷம் பெரிதானால் போதும்!'னு கையை விரித்துவிட்டார். ஒரு திருவிழா காலையில் அவருடைய புதிய காசுப் பெட்டி வண்டி சேற்றில் அச்சு வரை புதைந்துவிட்டது. வேலன் உதவிக்குக் கூப்பிட்டும் ஒருவரும் ஓடி வரவில்லை—நல்ல பெயரைத் தேடாதவருக்கு யார் கை கொடுப்பார்கள்? பேராசையைச் சுமக்க பூமியே சலித்துப்போனது போல் இருந்தது.",
+          "kural_recitation": {
+            "tamil_text": "ஈட்டம் இவறி இசைவேண்டா ஆடவர்\nதோற்றம் நிலக்குப் பொறை.",
+            "native_pronunciation_guide": "ஈட்-டம் · இவ-றி · இசை-வேண்-டா · ஆட-வர் | தோற்-றம் · நிலக்-குப் · பொறை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நல்ல செயல்கள் மூலம் புகழை விரும்பாமல், எப்போதும் பொருளைச் சேர்த்து வைப்பதிலேயே குறியாக இருப்பவர்களின் வாழ்வு இந்தப் பூமிக்கு வெறும் பாரம்தான் என்று திருவள்ளுவர் உணர்த்துகிறார்.",
+          "closing_line": "பேராசையால் பூமிக்குப் பாரமாகாமல், கருணையால் உலகத்தை இலகுவாக்குவோம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கலீர், தடால்! வேலன் வீட்டில் இன்னொரு காசுப் பெட்டி! 💰"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஊர்க் கிணற்றுக்கு உதவாமல் பெட்டிகளையே அடுக்கினார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "காசு வண்டி சேற்றில் சிக்கியதும் யாரும் உதவ வரவில்லை."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கருணை இல்லாத பேராசை பூமிக்கே சுமையாகிறது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஈட்டம் இவறி இசைவேண்டா ஆடவர் / தோற்றம் நிலக்குப் பொறை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "புகழை விரும்பாமல் பொருள் மட்டும் சேர்ப்பது பூமிக்குப் பாரம்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பேராசையை விட்டு கருணையால் உலகத்தை இலகுவாக்குவோம். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1003,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a timeless river-town folktale of a coin-hoarding merchant whose cart sinks in the mud to make Thiruvalluvar's vivid image—'nilakkup porai' (a burden to the earth)—concrete and engaging for ages 5–12.",
+          "hook_0_to_3s": "Clink, clank, thud! Another brass trunk hits the stone floor of Merchant Velan's courtyard.",
+          "story": "In an old river town, Merchant Velan spent decades stacking iron-bound chests of coins while the village well cracked dry and travelers passed by thirsty. Whenever elders asked for help fixing the well, Velan waved them off—he wanted a bigger vault, not a good name. One festival morning, the cart hauling his newest coin chest sank axle-deep into river mud. Velan shouted for help, yet the whole street stayed still; nobody rushed to push for a man who never cared about kindness. Even the creaking earth seemed tired of carrying greed.",
+          "kural_recitation": {
+            "tamil_text": "ஈட்டம் இவறி இசைவேண்டா ஆடவர்\nதோற்றம் நிலக்குப் பொறை.",
+            "native_pronunciation_guide": "EET-tam I-va-ri I-sai-ven-daa AA-da-var / THOT-ram NI-lak-kup PO-rai"
+          },
+          "meaning": "Thiruvalluvar paints a bold picture: when people chase only piling up riches and care nothing for earning true honor through generosity, their presence is simply a heavy weight on the earth. Real greatness comes from lifting others up, not stacking coins higher.",
+          "closing_line": "Lighten the world with kindness instead of weighing it down with greed.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Clink, clank, thud! Another brass trunk hits Velan's floor! 💰"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Velan cared only for stacking coins—never for a good name."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "When his coin cart sank, nobody stepped forward to push."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Piling up riches without kindness only weighs the earth down."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஈட்டம் இவறி இசைவேண்டா ஆடவர் / தோற்றம் நிலக்குப் பொறை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Hoarding without seeking honor through kindness burdens the world!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Lighten the world with kindness, not weigh it down with greed. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1004,
+      "chapter_number": 101,
+      "chapter_name_tamil": "நன்றியில்செல்வம்",
+      "chapter_name_english": "Wealth without Benefaction",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Cool Water Pot on Market Lane",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Someone who never helps or welcomes anyone leaves behind no loving memory—only kindness and generosity create a legacy people cherish.",
+      "master_script": {
+        "hook_0_to_3s": "When the shutters finally close on a shop, what stays warm in the whole neighborhood's memory?",
+        "story": "At the corner of Market Lane stood two little stalls. Old Man Murugan kept his mango crates behind a tall iron grill, shooing away sparrows and never slipping a spare slice to a tired delivery boy. Across the lane, bookbinder Selvi always kept a red clay pot of cool drinking water outside and lent extra pencils to schoolchildren. Years later, when both wooden shutters stayed closed for good, kids walking home still pointed and told fond stories about Selvi's cool water pot—while nobody had a single warm memory of Murugan.",
+        "kural_narration": {
+          "tamil_line1": "எச்சமென்று என்எண்ணுங் கொல்லோ ஒருவரால்",
+          "tamil_line2": "நச்சப் படாஅ தவன்.",
+          "pronunciation_syllables": "Ech-cha-men-dru En-en-nung Kol-lo O-ru-va-raal | Nach-chap Pa-daa-a Tha-van",
+          "iso_15919": "eccameṉṟu eṉeṇṇuṅ kollō oruvarāl / naccap paṭāa tavaṉ.",
+          "recitation_cadence_note": "Gentle, contemplative tempo (~86 BPM). Give a questioning, wondering lilt to 'Echchamendru · enennung · kollo · oruvaraal', pause softly, then elongate the classic Tamil vowel glide (இன்னிசை அளபெடை) on 'padaaa' in 'Nachchap · padaaa · thavan'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks a quiet, powerful question: if a person never shares or helps anyone, so that not a single soul feels fond of them, what lasting legacy do they imagine they will leave behind? The true treasure we leave in the world is the love and gratitude in people's hearts.",
+        "memorable_closing_line": "The only legacy that outlives us is the warmth people remember."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Tender, sunlit slice-of-life 2.5D watercolor-storybook animation with nostalgic South Indian street textures, warm terracotta clay pots, and soft golden afternoon shadows.",
+          "color_palette": [
+            "#C2410C (Red Clay Pot Terracotta)",
+            "#F59E0B (Ripe Mango Saffron)",
+            "#0284C7 (Cool Water Sky Blue)",
+            "#475569 (Closed Iron Shutter Gray)",
+            "#FEF9C3 (Afternoon Sunbeam Ivory)"
+          ],
+          "character_design": "Old Man Murugan: stern, hunched fruit seller peering from behind dark iron bars. Bookbinder Selvi: cheerful middle-aged craftswoman in a handloom cotton sari with twine and notebooks, setting out a freshly damp terracotta water pot and brass tumbler.",
+          "motion_graphics_and_icons": "Soft glowing memory-lantern bubbles floating above Selvi's stall showing pencils and water cups, contrasting with empty gray silence over Murugan's locked stall, leading into the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Warm fingerpicked acoustic guitar and gentle santoor (88 BPM) capturing a quiet afternoon market lane; softens into reflective cello and bamboo flute at 0:18; transitions to classical Tamil veena at 0:24; ends on a tender, lingering major chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft rolling wooden shop-shutter closing + gentle street chime"
+            },
+            {
+              "time": "0:06",
+              "cue": "Sparrow flutter + stern shooing clap + iron gate clink"
+            },
+            {
+              "time": "0:10",
+              "cue": "Refreshing trickle of water poured from clay pot into brass tumbler"
+            },
+            {
+              "time": "0:18",
+              "cue": "Footsteps of schoolchildren + warm distant laughter"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle breeze chime + warm acoustic harmonic"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded storybook font with deep slate-brown outline, soft ivory fill, and '#C2410C' / '#FEF9C3' terracotta-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Golden late-afternoon sunlight washes over two side-by-side neighborhood shops on Market Lane as wooden shutters gently slide down for the evening.",
+            "graphics_and_overlays": "Soft glowing text overlay: 'WHAT STAYS BEHIND IN MEMORY?'",
+            "audio_and_sfx": "Gentle shutter slide + warm santoor arpeggio.",
+            "on_screen_caption_en": "When a shop closes, what stays warm in everyone's memory? 🏮"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "On the left, Murugan shoos away sparrows from his gated mango crates and ignores a thirsty delivery boy. On the right, Selvi hands a cool brass cup of water and a spare pencil to passing kids.",
+            "graphics_and_overlays": "Subtle contrast tags: 'Closed Gate' vs. 'Cool Water & Kindness'.",
+            "audio_and_sfx": "Gate clink + refreshing water pour + cheerful kids' thank-you.",
+            "on_screen_caption_en": "Murugan kept everything gated; Selvi shared cool water and pencils."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Seasons turn gently. Both shutters are now closed and quiet. A group of schoolchildren walking past pause by Selvi's stall, smiling and pointing to where her clay water pot stood, while walking silently past Murugan's.",
+            "graphics_and_overlays": "Glowing golden memory-bubbles rising over Selvi's doorway.",
+            "audio_and_sfx": "Soft footsteps + warm children's chatter + tender flute note.",
+            "on_screen_caption_en": "Years later, kids still told warm stories about Selvi's water pot."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "A single golden memory-lantern drifts up from the lane and unfurls into the classical Olai Chuvadi scroll against the amber evening sky.",
+            "graphics_and_overlays": "Quiet callout: 'Unloved by All = What Legacy Remains?'",
+            "audio_and_sfx": "Gentle bamboo flute ascending into tanpura hum.",
+            "on_screen_caption_en": "Without kindness, what lasting legacy can anyone leave behind?"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "The golden Olai Chuvadi scroll glows softly above Market Lane. Each Tamil seer illuminates in lyrical 4+3 cadence with a warm lantern-spark karaoke dot.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + glowing lantern highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena accompanying unhurried, clear recitation.",
+            "on_screen_caption_en": "எச்சமென்று என்எண்ணுங் கொல்லோ ஒருவரால் / நச்சப் படாஅ தவன்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Warm montage of small generous legacies—a shared umbrella, a planted shade tree, a community water pot—glowing brightly in neighbors' hearts long afterward.",
+            "graphics_and_overlays": "Visual icon flow: 'Kindness Shared ➔ Fond Memories ➔ Lasting Legacy!'",
+            "audio_and_sfx": "Uplifting acoustic strings + soft wind-chime shimmer.",
+            "on_screen_caption_en": "True legacy is the love and gratitude left in people's hearts!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "A child sets a fresh red clay water pot by the lane's shade tree in Selvi's honor as golden afternoon light glints across Market Lane, looping back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1004 · Chapter 101: Wealth without Benefaction'",
+            "audio_and_sfx": "Gentle breeze chime + warm acoustic guitar resolution.",
+            "on_screen_caption_en": "The only legacy that outlives us is the warmth people remember. 💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1004,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights the cherished Tamil hospitality of keeping a cool terracotta water pot (தண்ணீர்ப் பானை) outside one's shop, naturally illuminating 'எச்சம்' (lasting legacy) and 'நச்சப்படாஅதவன்' (one unloved because he never helps).",
+          "hook_0_to_3s": "ஒரு கடையின் கதவு நிரந்தரமா மூடும்போது, ஊர் மக்கள் மனதில் அன்பா நிலைச்சு நிற்பது எது?",
+          "story": "கடைத்தெரு முனையில் இரண்டு சின்ன கடைகள் இருந்தன. முருகன் தன் மாம்பழக் கூடைகளைப் பெரிய இரும்புக் கம்பிக்குப் பின்னால் பூட்டி வைத்து, குருவிகளைக் கூட விரட்டிவிடுவார்; களைத்த பையனுக்கு ஒரு துண்டுகூடத் தரமாட்டார். எதிர்க் கடையில் புத்தகம் தைக்கும் செல்வி, வாசலில் எப்போதும் குளிர்ந்த மண்பானைத் தண்ணீர் வைத்து, பள்ளிக் குழந்தைகளுக்குப் பென்சிலும் இரவல் தருவார். பல வருடங்கள் கழித்து இரண்டு கடைகளும் மூடிய பிறகும், குழந்தைகள் செல்வியின் தண்ணீர்ப் பானையைப் பற்றி அன்பாகப் பேசிக்கொண்டே இருந்தார்கள்—முருகனைப் பற்றி ஒரு நல்ல நினைவுகூட யாரிடமும் இல்லை.",
+          "kural_recitation": {
+            "tamil_text": "எச்சமென்று என்எண்ணுங் கொல்லோ ஒருவரால்\nநச்சப் படாஅ தவன்.",
+            "native_pronunciation_guide": "எச்-ச-மென்-று · என்-எண்-ணுங் · கொல்-லோ · ஒரு-வ-ரால் | நச்-சப் · படா-அ · தவன் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறருக்கு உதவாததால் ஒருவராலும் விரும்பப்படாதவர், தன் காலத்திற்குப் பிறகு இந்த உலகில் எஞ்சி நிற்கும் அடையாளம் என்று எதைத்தான் நினைப்பார் எனத் திருவள்ளுவர் கேட்கிறார். அன்பும் உதவியுமே நிலைத்து நிற்கும் உண்மையான எச்சம்!",
+          "closing_line": "நம்மைத் தாண்டி நிலைத்து நிற்கும் ஒரே சொத்து, மக்கள் நினைவில் வாழும் அன்புதான்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கடை மூடிய பிறகும் மக்கள் மனதில் நிலைப்பது எது? 🏮"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "முருகன் பூட்டி வைத்தார்; செல்வி தண்ணீரும் அன்பும் பகிர்ந்தார்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பல வருடங்கள் கழித்தும் செல்வியின் மண்பானை நினைவில் இருந்தது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அன்பு இல்லாமல் நாம் விட்டுச் செல்லும் அடையாளம் என்ன?"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எச்சமென்று என்எண்ணுங் கொல்லோ ஒருவரால் / நச்சப் படாஅ தவன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உதவி செய்து சேர்க்கும் அன்பே நிலைத்து நிற்கும் எச்சம்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நம்மைத் தாண்டி வாழ்வது மக்கள் நினைவில் நிற்கும் அன்புதான். 💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1004,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's quiet rhetorical question about legacy ('echcham' — what endures after one is gone) through a gentle neighborhood contrast between a guarded mango stall and a welcoming clay water pot, making the concept tender and clear for ages 5–12.",
+          "hook_0_to_3s": "When the shutters finally close on a shop, what stays warm in the whole neighborhood's memory?",
+          "story": "At the corner of Market Lane stood two little stalls. Old Man Murugan kept his mango crates behind a tall iron grill, shooing away sparrows and never slipping a spare slice to a tired delivery boy. Across the lane, bookbinder Selvi always kept a red clay pot of cool drinking water outside and lent extra pencils to schoolchildren. Years later, when both wooden shutters stayed closed for good, kids walking home still pointed and told fond stories about Selvi's cool water pot—while nobody had a single warm memory of Murugan.",
+          "kural_recitation": {
+            "tamil_text": "எச்சமென்று என்எண்ணுங் கொல்லோ ஒருவரால்\nநச்சப் படாஅ தவன்.",
+            "native_pronunciation_guide": "ECH-cha-men-dru EN-en-nung KOL-lo O-ru-va-raal / NACH-chap PA-daa-a THA-van"
+          },
+          "meaning": "Thiruvalluvar asks a quiet, powerful question: if a person never shares or helps anyone, so that not a single soul feels fond of them, what lasting legacy do they imagine they will leave behind? The true treasure we leave in the world is the love and gratitude in people's hearts.",
+          "closing_line": "The only legacy that outlives us is the warmth people remember.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "When a shop closes, what stays warm in everyone's memory? 🏮"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Murugan kept everything gated; Selvi shared cool water and pencils."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Years later, kids still told warm stories about Selvi's water pot."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Without kindness, what lasting legacy can anyone leave behind?"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எச்சமென்று என்எண்ணுங் கொல்லோ ஒருவரால் / நச்சப் படாஅ தவன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "True legacy is the love and gratitude left in people's hearts!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "The only legacy that outlives us is the warmth people remember. 💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1005,
+      "chapter_number": 101,
+      "chapter_name_tamil": "நன்றியில்செல்வம்",
+      "chapter_name_english": "Wealth without Benefaction",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "One Hundred Star Stickers Worth Zero!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "If someone neither gives to others nor enjoys what they own themselves, even millions stacked sky-high are no better than having nothing at all.",
+      "master_script": {
+        "hook_0_to_3s": "Imagine owning a hundred glowing star stickers and still having zero.",
+        "story": "'Count them—one hundred shiny foil stars!' bragged nine-year-old Ananya, snapping her sticker album shut. Her younger brother Dev looked up from their cardboard rocket and asked, 'Can we stick two on the nose cone, or trade one with Priya?' 'Never! They're strictly for keeping!' Ananya replied. Dev tapped the closed album cover with a crooked grin: 'So you don't use them yourself, and you don't share them either—how is your shut album any different from my empty notebook?' Ananya paused, clicked the clasp open, and peeled off a bright gold star for the rocket.",
+        "kural_narration": {
+          "tamil_line1": "கொடுப்பதூஉம் துய்ப்பதூஉம் இல்லார்க்கு அடுக்கிய",
+          "tamil_line2": "கோடியுண் டாயினும் இல்.",
+          "pronunciation_syllables": "Ko-dup-pa-dhoo-um Thuy-ppa-dhoo-um Il-laark-ku A-duk-ki-ya | Ko-di-yun Daa-yi-num Il",
+          "iso_15919": "koṭuppatūum tuyppatūum illārkku aṭukkiya / kōṭiyuṇ ṭāyiṉum il.",
+          "recitation_cadence_note": "Crisp, musical tempo (~90 BPM). Honor the twin classical vowel elongations (இன்னிசை அளபெடை) in 'Koduppadhooum' and 'Thuyppadhooum' so 'giving' and 'enjoying' ring out evenly, pause briefly after 'adukkiya', then land cleanly on 'Kodiyun · daayinum · il'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar makes the math wonderfully simple: wealth has two real jobs—sharing with others and enjoying it wisely yourself. For people who do neither, even stacks of crores—tens of millions—amount to owning zero!",
+        "memorable_closing_line": "Use it well and share it freely: that is what makes wealth real."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant, tactile 2.5D kids'-craft animation with foil-sticker shimmer, corrugated cardboard textures, and cozy sunlit bedroom craft-table lighting.",
+          "color_palette": [
+            "#FACC15 (Foil Star Gold)",
+            "#7C3AED (Sticker Album Violet)",
+            "#F97316 (Cardboard Rocket Orange)",
+            "#14B8A6 (Craft Mat Teal)",
+            "#FFFDF7 (Sketchbook Cream)"
+          ],
+          "character_design": "Ananya (age 9): braided ponytail with a purple ribbon, wearing a bright mustard tunic and clutching a glittery violet binder. Dev (age 7): curly hair, paint-smudged teal tee, holding scissors and a half-decorated cardboard spaceship.",
+          "motion_graphics_and_icons": "Playful chalkboard equation popping in midair: '100 Stickers (0 Used + 0 Shared) = 0!', peeling foil star sparkles, golden Olai Chuvadi scroll framed by paper stars, and a two-wing balance icon ('Share' + 'Enjoy')."
+        },
+        "audio_direction": {
+          "bgm": "Upbeat ukulele, acoustic claps, and light glockenspiel (108 BPM) during sibling banter; clever paused-beat pluck at 0:14 for Dev's punchline; transitions to clear Tamil veena and flute at 0:24; finishes with a sparkling craft-time crescendo at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Shimmery foil-star chime + crisp album snap-shut"
+            },
+            {
+              "time": "0:06",
+              "cue": "Cardboard tape rip + playful binder clasp click"
+            },
+            {
+              "time": "0:14",
+              "cue": "Two gentle finger-taps on notebook cover + cheeky marimba ping"
+            },
+            {
+              "time": "0:20",
+              "cue": "Crisp sticker peel sound + bright sparkle whoosh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm tanpura hum + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Playful cardboard rocket 'woosh!' + joyful glockenspiel chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Playful bold rounded sans-serif with deep violet outline, crisp cream fill, and '#FACC15' / '#F97316' star-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A dazzling fan of 100 holographic foil star stickers flashes across screen—then snaps shut inside a violet binder as a giant chalkboard '100 ➔ 0' pops beside it.",
+            "graphics_and_overlays": "Crisp neon-gold math graphic: '100 STARS = ZERO?!'",
+            "audio_and_sfx": "Sparkling foil shimmer + sudden binder snap.",
+            "on_screen_caption_en": "Imagine owning 100 glowing star stickers and still having zero! ⭐"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "At a sunlit craft table, Ananya proudly hugs her shut sticker binder while Dev holds up their plain cardboard rocket, pointing to its nose cone and gesturing toward their friend Priya's drawing.",
+            "graphics_and_overlays": "Two tiny bubble icons: 'Decorate Rocket? ✗ · Trade with Friend? ✗'",
+            "audio_and_sfx": "Lively ukulele + emphatic album clasp click.",
+            "on_screen_caption_en": "Ananya refused to stick them on the rocket or share a single one!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Dev places his completely empty notebook right next to Ananya's closed binder and taps both covers side by side with a playful grin, making Ananya freeze in mid-thought.",
+            "graphics_and_overlays": "Side-by-side labels: 'Closed Album (Unused)' = 'Empty Notebook (0)'",
+            "audio_and_sfx": "Two playful cover taps + comic marimba 'ding!'",
+            "on_screen_caption_en": "Dev grinned: 'How is a shut album different from an empty book?'"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ananya smiles sheepishly, flips open the clasp, and peels off a gleaming gold foil star—it floats upward like a shooting star and unrolls the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Clean callout: 'Neither Shared Nor Enjoyed = Owning Nothing!'",
+            "audio_and_sfx": "Crisp sticker peel + warm bamboo flute swirl.",
+            "on_screen_caption_en": "Ananya clicked open the clasp and peeled a gold star free!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "The golden Olai Chuvadi scroll gleams above the craft table surrounded by twinkling foil stars. Each Tamil seer lights up in balanced 4+3 cadence with a golden star karaoke marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing star highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft chime percussion supporting clear recitation.",
+            "on_screen_caption_en": "கொடுப்பதூஉம் துய்ப்பதூஉம் இல்லார்க்கு அடுக்கிய / கோடியுண் டாயினும் இல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated towering stacks of glowing golden crores shrink into a hollow zero when locked in a box—then burst into bright color when split into two glowing badges: 'Give to Others' and 'Enjoy Wisely'.",
+            "graphics_and_overlays": "Visual icon flow: 'Millions Stacked (No Giving + No Enjoying) = 0!'",
+            "audio_and_sfx": "Uplifting ukulele and strings + bright glockenspiel run.",
+            "on_screen_caption_en": "Without giving or enjoying, even millions stacked high equal zero!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ananya and Dev launch their star-covered cardboard rocket across the sunny room while handing Priya a glittering gold star, looping smoothly back to the glowing stars of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1005 · Chapter 101: Wealth without Benefaction'",
+            "audio_and_sfx": "Playful rocket whoosh + bright joyful chord finish.",
+            "on_screen_caption_en": "Use it well and share it freely: that makes wealth real! 🚀✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1005,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses playful brother-sister banter over 100 foil star stickers and a cardboard rocket to make Thiruvalluvar's memorable arithmetic—'அடுக்கிய கோடியுண்டாயினும் இல்'—effortlessly relatable in natural Tamil.",
+          "hook_0_to_3s": "நூறு மின்னும் நட்சத்திர ஸ்டிக்கர் இருந்தும், கையில் பூஜ்ஜியம் இருக்கிற மாதிரி கற்பனை பண்ணிப் பாருங்க.",
+          "story": "'எண்ணிப் பார்—நூறு தங்க நட்சத்திர ஸ்டிக்கர்!'னு பெருமையா சொல்லி ஒன்பது வயசு அனன்யா தன் ஆல்பத்தைப் பூட்டினாள். அட்டை ராக்கெட் செஞ்சுக்கிட்டிருந்த தம்பி தேவ், 'ராக்கெட்ல ரெண்டு ஒட்டலாமா, இல்ல பிரியாவுக்கு ஒண்ணு கொடுக்கலாமா?'னு கேட்டான். 'முடியாது! இது பத்திரமா வைக்கிறதுக்குத்தான்!'னு அனன்யா மறுத்தாள். தேவ் மூடிய ஆல்பத்தைத் தட்டிச் சிரிச்சுக்கிட்டே கேட்டான்: 'நீயும் பயன்படுத்தல, யாருக்கும் தரவும் இல்ல—அப்புறம் உன் மூடிய ஆல்பத்துக்கும் என் காலி நோட்டுக்கும் என்ன வித்தியாசம்?' அனன்யா யோசித்து ஆல்பத்தைத் திறந்து, ராக்கெட்டுக்கு ஒரு தங்க நட்சத்திரத்தை உரித்துக் கொடுத்தாள்.",
+          "kural_recitation": {
+            "tamil_text": "கொடுப்பதூஉம் துய்ப்பதூஉம் இல்லார்க்கு அடுக்கிய\nகோடியுண் டாயினும் இல்.",
+            "native_pronunciation_guide": "கொடுப்-ப-தூ-உம் · துய்ப்-ப-தூ-உம் · இல்-லார்க்-கு · அடுக்-கி-ய | கோடி-யுண் · டா-யி-னும் · இல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "திருவள்ளுவர் மிக எளிமையா கணக்குப் போட்டுச் சொல்கிறார்: பிறருக்குக் கொடுத்து உதவுவதும், தானும் மகிழ்ந்து அனுபவிப்பதும் இல்லாதவர்களிடம் கோடி கோடியாகச் செல்வம் அடுக்கி இருந்தாலும் அது இல்லாததுக்குச் சமம்!",
+          "closing_line": "நல்லபடிப் பயன்படுத்துவதும் அன்போடு பகிர்வதுமே செல்வத்தை நிஜமாக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "100 நட்சத்திர ஸ்டிக்கர் இருந்தும் பூஜ்ஜியம் மாதிரி இருந்தால்? ⭐"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ராக்கெட்டில் ஒட்டவும் இல்லை, யாருக்கும் தரவும் இல்லை!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "'மூடிய ஆல்பமும் காலி நோட்டும் ஒண்ணுதானே!' என்றான் தேவ்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அனன்யா ஆல்பத்தைத் திறந்து தங்க நட்சத்திரத்தை எடுத்தாள்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொடுப்பதூஉம் துய்ப்பதூஉம் இல்லார்க்கு அடுக்கிய / கோடியுண் டாயினும் இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கொடுக்கவும் அனுபவிக்கவும் இல்லாவிட்டால் கோடி இருந்தும் பூஜ்ஜியமே!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பயன்படுத்துவதும் பகிர்வதுமே செல்வத்தை நிஜமாக்கும்! 🚀✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1005,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures the crisp logic of 'koduppadhooum thuyppadhooum illaarkku' (neither giving nor enjoying) through lively sibling banter over a shut album of 100 foil star stickers, making 'crores equal zero' instantly clear for ages 5–12.",
+          "hook_0_to_3s": "Imagine owning a hundred glowing star stickers and still having zero.",
+          "story": "'Count them—one hundred shiny foil stars!' bragged nine-year-old Ananya, snapping her sticker album shut. Her younger brother Dev looked up from their cardboard rocket and asked, 'Can we stick two on the nose cone, or trade one with Priya?' 'Never! They're strictly for keeping!' Ananya replied. Dev tapped the closed album cover with a crooked grin: 'So you don't use them yourself, and you don't share them either—how is your shut album any different from my empty notebook?' Ananya paused, clicked the clasp open, and peeled off a bright gold star for the rocket.",
+          "kural_recitation": {
+            "tamil_text": "கொடுப்பதூஉம் துய்ப்பதூஉம் இல்லார்க்கு அடுக்கிய\nகோடியுண் டாயினும் இல்.",
+            "native_pronunciation_guide": "KO-dup-pa-dhoo-um THUY-ppa-dhoo-um IL-laark-ku A-duk-ki-ya / KO-di-yun DAA-yi-num IL"
+          },
+          "meaning": "Thiruvalluvar makes the math wonderfully simple: wealth has two real jobs—sharing with others and enjoying it wisely yourself. For people who do neither, even stacks of crores—tens of millions—amount to owning zero!",
+          "closing_line": "Use it well and share it freely: that is what makes wealth real.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Imagine owning 100 glowing star stickers and still having zero! ⭐"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ananya refused to stick them on the rocket or share a single one!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Dev grinned: 'How is a shut album different from an empty book?'"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Ananya clicked open the clasp and peeled a gold star free!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொடுப்பதூஉம் துய்ப்பதூஉம் இல்லார்க்கு அடுக்கிய / கோடியுண் டாயினும் இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Without giving or enjoying, even millions stacked high equal zero!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Use it well and share it freely: that makes wealth real! 🚀✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1006,
+      "chapter_number": 101,
+      "chapter_name_tamil": "நன்றியில்செல்வம்",
+      "chapter_name_english": "Wealth without Benefaction",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Padlocked Crayon Box That Melted Into One Brick!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Wealth that you neither enjoy yourself nor share with worthy people in need is like a sickness that spoils the very treasure you hold.",
+      "master_script": {
+        "hook_0_to_3s": "\"Not one single crayon leaves this lockbox!\"",
+        "story": "Ten-year-old Karthik won a gleaming 120-crayon art trunk at the school fair and snapped a brass padlock on it right away. He refused to color with them himself in case the tips wore down, and he waved off classmates who needed blue and green for the school play backdrop. Two hot months later, Karthik finally pried open the rusted latch for a poster contest. Thunk! Out slid one giant, dusty, melted rainbow brick welded to the tin. By keeping his treasure from himself and everyone who needed it, Karthik had become the very thing that ruined it.",
+        "kural_narration": {
+          "tamil_line1": "ஏதம் பெருஞ்செல்வம் தான்துவ்வான் தக்கார்க்கொன்று",
+          "tamil_line2": "ஈதல் இயல்பிலா தான்.",
+          "pronunciation_syllables": "Ee-dham Pe-run-jel-vam Thaan-dhuv-vaan Thak-kaark-kon-dru | Ee-dhal I-yal-pi-laa Thaan",
+          "iso_15919": "ētam peruñcelvam tāṉtuvvāṉ takkārkkoṉṟu / ītal iyalpilā tāṉ.",
+          "recitation_cadence_note": "Crisp, cautionary tempo (~88 BPM). Deliver the first four seers ('Edham · perunjelvam · thaandhuvvaan · thakkaarkkondru') with steady clarity, pause cleanly before 'ஈதல்' ('eedhal'), and let 'இயல்பிலா தான்' ('iyalpilaa thaan') land with a thoughtful, resonant finish."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns that if someone neither enjoys what they have nor has the generous habit of helping worthy people, they are like a disease to their own great wealth. Unused, unshared treasure loses its true purpose and spoils in their hands.",
+        "memorable_closing_line": "A treasure nobody enjoys and nobody shares is already broken."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive 2.5D comic-storybook animation with lively squash-and-stretch slapstick timing, warm sunny classroom lighting, and rich waxy crayon textures.",
+          "color_palette": [
+            "#E63946 (Crayon Crimson)",
+            "#FFB703 (Brass Padlock Gold)",
+            "#219EBC (Backdrop Sky Blue)",
+            "#457B9D (Tin Box Slate)",
+            "#FFF8E7 (Drawing Paper Cream)"
+          ],
+          "character_design": "Karthik (age 10): neat side-parted hair, striped cotton polo shirt, clutching an oversized metal art trunk with a comically chunky brass padlock. Two classmates holding big paint-streaked poster boards in a sunlit Indian school art room.",
+          "motion_graphics_and_icons": "Animated lock-click icons, calendar pages fluttering in summer heat ripples, a comic 'THUNK!' impact burst when the melted crayon brick drops, and a golden Olai Chuvadi scroll edged with vibrant unmelted color ribbons."
+        },
+        "audio_direction": {
+          "bgm": "Playful staccato marimba and bassoon groove (108 BPM) for Karthik's overprotective hoarding; shifts at 0:18 to a comical trombone slide and ticking heat-wave shimmer; transitions at 0:24 into classical Tamil veena and mridangam pulse; ends at 0:43 with an upbeat acoustic guitar and flute bounce.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Heavy metallic brass padlock 'CLACK!' + tin box slam"
+            },
+            {
+              "time": "0:07",
+              "cue": "Squeaky refusal hand-wave + pencil-tap sigh from classmates"
+            },
+            {
+              "time": "0:13",
+              "cue": "Rusty hinge creak + comical heavy 'THUNK!' of a melted wax lump hitting the desk"
+            },
+            {
+              "time": "0:20",
+              "cue": "Soft cartoon wobble-boing as Karthik pokes the rainbow brick"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crisp crayon-scribble swoosh + bright xylophone chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded comic font with deep navy outline, clean white fill, and '#FFB703' to '#E63946' syllable karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a gleaming 120-crayon art trunk slamming shut as ten-year-old Karthik clicks an oversized brass padlock onto the latch, eyeing the camera protectively.",
+            "graphics_and_overlays": "Comic stamp slamming onto screen: 'LOCKED TIGHT!'",
+            "audio_and_sfx": "Heavy padlock 'CLACK!' + cheeky bassoon pluck.",
+            "on_screen_caption_en": "\"Not one single crayon leaves this lockbox!\" 🔒"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Karthik sets the locked trunk high on a sunny windowsill without even drawing a doodle himself, then shakes his head when two classmates politely ask to borrow blue and green for the stage backdrop.",
+            "graphics_and_overlays": "Split pop-up icons: 'Use it myself? NOPE!' · 'Share with friends? NOPE!'",
+            "audio_and_sfx": "Playful marimba groove + squeaky head-shake + soft disappointed sigh.",
+            "on_screen_caption_en": "Karthik wouldn't use the crayons OR lend even one to classmates."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Two hot summer months flip past on a wall calendar. Karthik finally unlocks the trunk for a poster contest and tips it over—THUNK! One lumpy, melted rainbow brick slides out onto his desk!",
+            "graphics_and_overlays": "Wavy heat lines + bold comic burst: 'THUNK! ONE GIANT WAX BRICK!'",
+            "audio_and_sfx": "Calendar whoosh + rusty latch squeak + heavy comedic 'THUNK!'",
+            "on_screen_caption_en": "Months later, he opened it—and out slid one melted wax brick! 🫠"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Karthik stares wryly at the useless rainbow lump while his classmates' finished backdrop sparkles across the room, realizing his own hoarding spoiled the prize.",
+            "graphics_and_overlays": "Gentle thought-bubble dissolving into a golden palm-leaf scroll.",
+            "audio_and_sfx": "Soft cartoon wobble + warm transitional veena strum.",
+            "on_screen_caption_en": "By locking it away from everyone, he spoiled his own treasure."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls across the sunlit classroom wall. Each Tamil seer glows in 4+3 rhythm with a bouncing golden-amber dot.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing karaoke marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஏதம் பெருஞ்செல்வம் தான்துவ்வான் தக்கார்க்கொன்று / ஈதல் இயல்பிலா தான்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split animation: on one side, a locked chest gathers cobwebs and cracks; on the other, open hands share crayons, books, and fruit, turning a dull courtyard vibrant with color.",
+            "graphics_and_overlays": "Clean icon flow: 'No Enjoyment + No Sharing = Spoiled Wealth'",
+            "audio_and_sfx": "Warm acoustic strings + bright flute melody.",
+            "on_screen_caption_en": "Wealth never enjoyed or shared loses its purpose and spoils."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Karthik tosses the old padlock aside and opens a fresh shared crayon caddy right in the middle of the art table as colorful lines dance around the frame.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1006 · Chapter 101: Wealth without Benefaction'",
+            "audio_and_sfx": "Upbeat guitar chord + playful crayon-swish chime.",
+            "on_screen_caption_en": "A treasure nobody enjoys and nobody shares is already broken. 🎨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1006,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses lively everyday school Tamil to illustrate 'ஏதம்' (a disease/harm to wealth) through a comic crayon-box mishap that makes Parimelazhagar and Mu. Varadarajan's commentary clear for ages 5–12.",
+          "hook_0_to_3s": "\"இந்தப் பெட்டியிலிருந்து ஒரே ஒரு வண்ணப் பென்சில்கூட வெளியே போகாது!\"",
+          "story": "பத்து வயது கார்த்திக் பள்ளிப் போட்டியில் நூற்று இருபது மெழுகு வண்ணங்கள் கொண்ட பெரிய பெட்டியைப் பரிசாக வென்றான். முனை தேய்ந்துவிடும் என்று அவனும் வரையவில்லை; நாடகத் திரை வரைய நீலமும் பச்சையும் கேட்ட நண்பர்களுக்கும் கொடுக்காமல் பூட்டுப் போட்டு வெயில் படும் ஜன்னலில் வைத்துவிட்டான். இரண்டு கோடை மாதங்கள் கழித்து ஓவியப் போட்டிக்காகப் பூட்டைத் திறந்தபோது—டொக்! எல்லா வண்ணங்களும் உருகி ஒரே வண்ணக் கட்டியாகப் பெட்டியோடு ஒட்டிக்கொண்டன. தானும் பயன்படுத்தாமல் பிறருக்கும் உதவாமல் இருந்ததால், தன் பொக்கிஷத்தை அவனே கெடுத்துவிட்டான்.",
+          "kural_recitation": {
+            "tamil_text": "ஏதம் பெருஞ்செல்வம் தான்துவ்வான் தக்கார்க்கொன்று\nஈதல் இயல்பிலா தான்.",
+            "native_pronunciation_guide": "ஏ-தம் · பெருஞ்-செல்-வம் · தான்-துவ்-வான் · தக்-கார்க்-கொன் | றீ-த · லியல்-பி-லா · தான் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தானும் அனுபவிக்காமல், தகுதியானவர்களுக்குக் கொடுத்து உதவும் இயல்பும் இல்லாமல் வாழ்கிறவன், தன்னிடமுள்ள பெரிய செல்வத்திற்கே ஒரு நோயைப் போன்றவன் என்கிறார் திருவள்ளுவர். பயன்படாத செல்வம் அதன் மதிப்பையே இழந்துவிடும்.",
+          "closing_line": "தானும் மகிழாமல் பிறருக்கும் தராமல் பூட்டி வைக்கும் செல்வம் அன்றே வீணாகிவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"ஒரே ஒரு வண்ணம்கூட இந்தப் பெட்டியை விட்டுப் போகாது!\" 🔒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தானும் வரையாமல், கேட்ட நண்பர்களுக்கும் கார்த்திக் தரவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மாதங்கள் கழித்துத் திறந்தால்... ஒரே உருகிய மெழுகுக் கட்டி! 🫠"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பூட்டி வைத்ததால் தன் பரிசை அவனே வீணாக்கிவிட்டான்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஏதம் பெருஞ்செல்வம் தான்துவ்வான் தக்கார்க்கொன்று / ஈதல் இயல்பிலா தான்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நுகராமலும் உதவாமலும் வாழ்பவன் தன் செல்வத்திற்கே நோயாவான்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பகிர்ந்து கொள்ளாத செல்வம் பூட்டியிருக்கும்போதே வீணாகும். 🎨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1006,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's vivid metaphor of a miser being a 'disease' (ஏதம்) to great wealth into a funny, relatable school-fair crayon trunk mishap for ages 5–12.",
+          "hook_0_to_3s": "\"Not one single crayon leaves this lockbox!\"",
+          "story": "Ten-year-old Karthik won a gleaming 120-crayon art trunk at the school fair and snapped a brass padlock on it right away. He refused to color with them himself in case the tips wore down, and he waved off classmates who needed blue and green for the school play backdrop. Two hot months later, Karthik finally pried open the rusted latch for a poster contest. Thunk! Out slid one giant, dusty, melted rainbow brick welded to the tin. By keeping his treasure from himself and everyone who needed it, Karthik had become the very thing that ruined it.",
+          "kural_recitation": {
+            "tamil_text": "ஏதம் பெருஞ்செல்வம் தான்துவ்வான் தக்கார்க்கொன்று\nஈதல் இயல்பிலா தான்.",
+            "native_pronunciation_guide": "EE-dham pe-run-JEL-vam THAAN-dhuv-vaan thak-KAARK-kon-dru / EE-dhal i-yal-pi-LAA thaan"
+          },
+          "meaning": "Thiruvalluvar warns that if someone neither enjoys what they have nor has the generous habit of helping worthy people, they are like a disease to their own great wealth. Unused, unshared treasure loses its true purpose and spoils in their hands.",
+          "closing_line": "A treasure nobody enjoys and nobody shares is already broken.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Not one single crayon leaves this lockbox!\" 🔒"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Karthik wouldn't use the crayons OR lend even one to classmates."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Months later, he opened it—and out slid one melted wax brick! 🫠"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "By locking it away from everyone, he spoiled his own treasure."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஏதம் பெருஞ்செல்வம் தான்துவ்வான் தக்கார்க்கொன்று / ஈதல் இயல்பிலா தான்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Wealth never enjoyed or shared loses its purpose and spoils."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "A treasure nobody enjoys and nobody shares is already broken. 🎨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1007,
+      "chapter_number": 101,
+      "chapter_name_tamil": "நன்றியில்செல்வம்",
+      "chapter_name_english": "Wealth without Benefaction",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Silk Quilt That Faded Behind Glass",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Wealth kept away from people in genuine need fades into emptiness, just like rare beauty and grace growing old all alone without ever being shared.",
+      "master_script": {
+        "hook_0_to_3s": "Dust settled in pale velvet rings across the glass lid of the display cabinet.",
+        "story": "In a quiet corner of an old weaving shop, the master weaver kept his finest silk-and-cotton quilt sealed behind glass. Every December, chilly street musicians and stray-puppy caretakers walked past the lane, yet the owner never parted with a single spare shawl from his towering shelves. Years slipped by silently. One crisp morning, his eleven-year-old nephew Nilan finally lifted the glass lid to admire the famous quilt. The once-brilliant saffron and indigo threads had faded to brittle grey—aged away in loneliness without ever warming a single shoulder.",
+        "kural_narration": {
+          "tamil_line1": "அற்றார்க்கொன்று ஆற்றாதான் செல்வம் மிகநலம்",
+          "tamil_line2": "பெற்றாள் தமியள்மூத் தற்று.",
+          "pronunciation_syllables": "At-raark-kon-dru Aat-raa-dhaan Sel-vam Mi-ka-na-lam | Pet-raal Tha-mi-yal-mooth That-ru",
+          "iso_15919": "aṟṟārkkoṉṟu āṟṟātāṉ celvam mikanalam / peṟṟāḷ tamiyaḷmūt taṟṟu.",
+          "recitation_cadence_note": "Gentle, reflective tempo (~84 BPM). Let 'Atraarkkondru · aatraadhaan · selvam · mikanalam' glide with quiet poignancy, pause softly after 'mikanalam', and give tender clarity to 'பெற்றாள் தமியள்மூத் தற்று' ('petraal thamiyalmooth thatru')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar paints a gentle, unforgettable picture: the wealth of someone who refuses to help people with nothing is like a person blessed with rare beauty and grace growing old all alone. When goodness is never shared, both the giver and the treasure miss out on its joy.",
+        "memorable_closing_line": "Beauty and plenty only stay alive when they reach someone who needs them."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Poetic, painterly 2.5D slice-of-life animation with soft morning sunbeams, drifting dust motes, rich handloom fabric textures, and gentle shifts from muted dust-grey to warm woven saffron.",
+          "color_palette": [
+            "#D97706 (Handloom Saffron)",
+            "#3730A3 (Deep Indigo Thread)",
+            "#94A3B8 (Faded Cabinet Grey)",
+            "#FEF3C7 (Morning Sunbeam Cream)",
+            "#78350F (Teakwood Loom Brown)"
+          ],
+          "character_design": "Nilan (age 11): calm observant eyes, simple cotton kurta, gently resting his fingertips on a carved teakwood display cabinet inside a traditional South Indian handloom workshop filled with wooden bobbins and stacked cloth.",
+          "motion_graphics_and_icons": "Drifting sunlit dust motes, subtle hourglass sand grains showing passing winters, vibrant threads gradually desaturating behind glass, and a warm golden Olai Chuvadi scroll woven with luminous border threads."
+        },
+        "audio_direction": {
+          "bgm": "Quiet solo acoustic guitar and soft bansuri flute (82 BPM) evoking a peaceful workshop morning; adds gentle cello harmonics during the winter passage at 0:11; transitions at 0:24 into serene Tamil veena; warms at 0:43 with a hopeful harp and flute cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft ambient breeze + tiny crystal chime as dust motes float in a sunbeam"
+            },
+            {
+              "time": "0:07",
+              "cue": "Distant chilly winter wind + soft footsteps passing on a cobblestone lane"
+            },
+            {
+              "time": "0:14",
+              "cue": "Gentle wooden cabinet latch click + faint dry rustle of aged silk"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm resonant veena pluck + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:36",
+              "cue": "Soft blooming harp arpeggio as warm shawls wrap around chilly travelers"
+            },
+            {
+              "time": "0:43",
+              "cue": "Peaceful wooden loom shuttle glide + warm concluding chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean humanist sans-serif with warm teak outline, soft ivory fill, and '#D97706' saffron-gold syllable karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro pan across a carved teakwood display cabinet in a quiet weaving workshop as pale sunlit dust settles over a glass lid sealing a folded silk quilt.",
+            "graphics_and_overlays": "Soft floating dust motes catching a diagonal morning sunbeam.",
+            "audio_and_sfx": "Gentle ambient hush + delicate glass chime.",
+            "on_screen_caption_en": "Dust settled in pale rings across the glass display cabinet."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Outside the shop window, December mist curls around chilly street musicians and a kid wrapping a stray pup in a thin cloth, while inside, stacks of untouched shawls sit neatly behind locked glass.",
+            "graphics_and_overlays": "Subtle frosted window corner + silent passing-season leaf drift.",
+            "audio_and_sfx": "Soft winter breeze + gentle cello note.",
+            "on_screen_caption_en": "Winter after winter passed, yet not one spare shawl was shared."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Years later, eleven-year-old Nilan lifts the glass lid. As he gently unfolds a corner of the prized quilt, its once-vivid saffron and indigo colors look pale, faded, and brittle.",
+            "graphics_and_overlays": "Brief ghostly flashback of the quilt's bright original colors fading to muted grey.",
+            "audio_and_sfx": "Quiet latch click + dry rustle of aged fabric.",
+            "on_screen_caption_en": "Years later, Nilan opened the case—the bright silk had faded grey."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nilan sets a soft hand on the faded cloth, looking thoughtfully toward the open lane outside as a golden thread lifts from the loom to unroll the palm-leaf scroll.",
+            "graphics_and_overlays": "Single glowing thread spinning into the Olai Chuvadi scroll.",
+            "audio_and_sfx": "Warm bansuri flute phrase rising smoothly.",
+            "on_screen_caption_en": "Its beauty aged away in silence, never warming a single soul."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls over the sunlit handloom. Each Tamil seer lights up in 4+3 rhythm with a warm saffron-gold karaoke glow.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden dot + phonetic guide below.",
+            "audio_and_sfx": "Serene classical Tamil veena accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அற்றார்க்கொன்று ஆற்றாதான் செல்வம் மிகநலம் / பெற்றாள் தமியள்மூத் தற்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A poetic split vignette: a solitary lotus blooming unseen in a walled courtyard fades softly, while another shared basket of warm shawls brings bright color back to chilly village streets.",
+            "graphics_and_overlays": "Gentle visual caption: 'Unshared Plenty = Rare Beauty Growing Old Alone'",
+            "audio_and_sfx": "Hopeful harp arpeggios + soft flute harmony.",
+            "on_screen_caption_en": "Unshared wealth fades away, like rare beauty growing old alone."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Nilan carefully folds two fresh, vivid saffron shawls from the active loom and steps out into the crisp morning lane to share them, the shop's warm light glowing behind him.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1007 · Chapter 101: Wealth without Benefaction'",
+            "audio_and_sfx": "Peaceful loom shuttle glide + warm acoustic cadence.",
+            "on_screen_caption_en": "Beauty and plenty stay alive when they reach someone in need. 🧣"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1007,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses quiet, sensory Tamil handloom imagery (நெசவுக்கூடம், மார்கழிப் பனி, மங்கலான பட்டு) to convey Thiruvalluvar's classic simile of 'மிகநலம் பெற்றாள் தமியள் மூத்தற்று' warmly for ages 5–12.",
+          "hook_0_to_3s": "கண்ணாடிப் பெட்டியின் மேல் மெல்லிய தூசு வளையம் வளையமாகப் படிந்திருந்தது.",
+          "story": "பழைய நெசவுக்கூடத்தின் ஒரு மூலையில், மிக அழகான பட்டுப் போர்வை ஒன்று கண்ணாடிப் பெட்டிக்குள் பூட்டி வைக்கப்பட்டிருந்தது. ஒவ்வொரு மார்கழிப் பனியிலும் தெருவில் குளிரில் நடுங்கும் இசைக்கலைஞர்களும் நாய்க்குட்டிகளைக் காக்கும் சிறுவர்களும் அந்த வழியாகச் செல்வார்கள்; ஆனால் கடைக்காரர் தன் அடுக்குகளிலிருந்து ஒரே ஒரு சால்வையைக்கூட யாருக்கும் கொடுக்கவில்லை. ஆண்டுகள் அமைதியாகக் கழிந்தன. ஒரு பனிக்காலையில் பதினொரு வயது நிலன் அந்தப் பெட்டியைத் திறந்து பார்த்தபோது, ஒருகாலத்தில் மின்னிய காவி, நீல நூல்கள் வெளிறிப் போயிருந்தன—யாருக்கும் கதகதப்பு தராமலேயே அதன் அழகு தனிமையில் மங்கிவிட்டது.",
+          "kural_recitation": {
+            "tamil_text": "அற்றார்க்கொன்று ஆற்றாதான் செல்வம் மிகநலம்\nபெற்றாள் தமியள்மூத் தற்று.",
+            "native_pronunciation_guide": "அற்-றார்க்-கொன் · றாற்-றா-தான் · செல்-வம் · மிக-ந-லம் | பெற்-றாள் · தமி-யள்-மூத் · தற்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "எதுவுமில்லாத வறியவர்களுக்கு ஒரு சிறு உதவி கூடச் செய்யாதவரிடம் உள்ள செல்வம், மிகுந்த அழகும் நற்பண்பும் பெற்ற ஒருத்தி தனிமையிலேயே வாழ்ந்து முதுமையடைந்தது போன்றது என்கிறார் திருவள்ளுவர். பகிரப்படாத வளம் யாருக்கும் பயனின்றி மங்கிப்போகும்.",
+          "closing_line": "தேவையுள்ளவர்களைச் சென்றடையும்போதுதான் அழகும் செல்வமும் உயிர்ப்புடன் இருக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கண்ணாடிப் பெட்டியின் மேல் மெல்லிய தூசு படிந்திருந்தது."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பல மார்கழிப் பனிகள் கழிந்தும் ஒரு சால்வைகூடப் பகிரப்படவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "ஆண்டுகள் கழித்து நிலன் திறந்தபோது பட்டு வெளிறிப் போயிருந்தது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "யாருக்கும் பயன்படாமலேயே அதன் அழகு தனிமையில் மங்கிவிட்டது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அற்றார்க்கொன்று ஆற்றாதான் செல்வம் மிகநலம் / பெற்றாள் தமியள்மூத் தற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வறியவர்க்கு உதவாத செல்வம் தனிமையில் மங்கும் அழகு போன்றது."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "தேவையுள்ளவரைச் சேரும்போதுதான் செல்வமும் அழகும் உயிர்க்கும். 🧣"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1007,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Honors Thiruvalluvar's poetic simile of rare beauty and grace (மிகநலம்) aging in solitude through a gentle, age-appropriate handloom workshop slice-of-life vignette for ages 5–12.",
+          "hook_0_to_3s": "Dust settled in pale velvet rings across the glass lid of the display cabinet.",
+          "story": "In a quiet corner of an old weaving shop, the master weaver kept his finest silk-and-cotton quilt sealed behind glass. Every December, chilly street musicians and stray-puppy caretakers walked past the lane, yet the owner never parted with a single spare shawl from his towering shelves. Years slipped by silently. One crisp morning, his eleven-year-old nephew Nilan finally lifted the glass lid to admire the famous quilt. The once-brilliant saffron and indigo threads had faded to brittle grey—aged away in loneliness without ever warming a single shoulder.",
+          "kural_recitation": {
+            "tamil_text": "அற்றார்க்கொன்று ஆற்றாதான் செல்வம் மிகநலம்\nபெற்றாள் தமியள்மூத் தற்று.",
+            "native_pronunciation_guide": "at-RAARK-kon-dru aat-RAA-dhaan SEL-vam mi-ka-NA-lam / pet-RAAL tha-mi-yal-MOOTH that-ru"
+          },
+          "meaning": "Thiruvalluvar paints a gentle, unforgettable picture: the wealth of someone who refuses to help people with nothing is like a person blessed with rare beauty and grace growing old all alone. When goodness is never shared, both the giver and the treasure miss out on its joy.",
+          "closing_line": "Beauty and plenty only stay alive when they reach someone who needs them.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Dust settled in pale rings across the glass display cabinet."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Winter after winter passed, yet not one spare shawl was shared."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Years later, Nilan opened the case—the bright silk had faded grey."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Its beauty aged away in silence, never warming a single soul."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அற்றார்க்கொன்று ஆற்றாதான் செல்வம் மிகநலம் / பெற்றாள் தமியள்மூத் தற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Unshared wealth fades away, like rare beauty growing old alone."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Beauty and plenty stay alive when they reach someone in need. 🧣"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1008,
+      "chapter_number": 101,
+      "chapter_name_tamil": "நன்றியில்செல்வம்",
+      "chapter_name_english": "Wealth without Benefaction",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why Every Bird Dodged the Brightest Tree in Town!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Wealth held by someone nobody can love or trust—because they never help anyone—is as useless as a poison-fruit tree growing right in the middle of a village.",
+      "master_script": {
+        "hook_0_to_3s": "Swoosh! Every parakeet in the village square swerved hard left, dodging the brightest tree in sight.",
+        "story": "Right in the center of town stood a towering etty poison-nut tree loaded with glowing orange-gold fruit. A bragging bandicoot perched on its root, boasting about how rich the tree looked—yet not a single squirrel, bulbul, or weaverbird dared land on its branches, because one bitter nibble made anyone sick. Across the lane, a modest tamarind tree with half as many pods hosted chattering mynas, playful squirrels, and resting butterflies all afternoon. Even right in the middle of town, a tree heavy with fruit brings zero joy if nobody can safely come near it.",
+        "kural_narration": {
+          "tamil_line1": "நச்சப் படாதவன் செல்வம் நடுவூருள்",
+          "tamil_line2": "நச்சு மரம்பழுத் தற்று.",
+          "pronunciation_syllables": "Nach-chap Pa-taa-dha-van Sel-vam Na-du-voo-rul | Nach-chu Ma-ram-pa-zhuth That-ru",
+          "iso_15919": "naccap paṭātavaṉ celvam naṭuvūruḷ / naccu marampaḻut taṟṟu.",
+          "recitation_cadence_note": "Crisp, rhythmic storytelling cadence (~90 BPM). Highlight the brilliant wordplay between 'நச்சப் படாதவன்' ('nachchap pataadhavan'—not loved/desired) and 'நச்சு மரம்' ('nachchu maram'—poison tree) with a clean pause at 'நடுவூருள்' ('naduvoorul')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar uses a clever Tamil pun: when someone never helps others and isn't loved by anyone around them, their big pile of wealth is just like a poison tree full of ripe fruit right in the middle of the village. People walk right past it because it brings no good to anyone.",
+        "memorable_closing_line": "Better a small fruit tree everyone can trust than a glittering poison tree in the middle of town."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 2.5D storybook wildlife fable with sunlit South Indian village-square architecture, expressive feathered and furry animal characters, and dramatic color contrast between eerie glowing orange poison-fruit and warm earthy tamarind greens.",
+          "color_palette": [
+            "#22C55E (Parakeet Wing Green)",
+            "#F97316 (Etty Poison-Fruit Orange)",
+            "#581C87 (Bitter Warning Violet)",
+            "#92400E (Tamarind Pod Umber)",
+            "#FEF9C3 (Village Square Sunlight)"
+          ],
+          "character_design": "Flock of emerald rose-ringed parakeets with bright red beaks; a round, smug grey-brown bandicoot with twitching whiskers at the root of the tall etty tree; lively mynas and striped palm squirrels chattering happily in a friendly tamarind tree across the dusty square.",
+          "motion_graphics_and_icons": "Swoosh wind-arcs as birds bank sharply left, subtle purple-green 'yuck!' aroma wisps around the glossy orange poison fruit, cheerful musical chirps around the tamarind tree, and a golden Olai Chuvadi scroll framed by friendly green leaves."
+        },
+        "audio_direction": {
+          "bgm": "Lively wooden flute and hand-percussion fable groove (112 BPM) as the parakeets zip across the square; adds a sneaky low bassoon motif around the poison tree at 0:06; brightens at 0:13 with joyful tabla and acoustic guitar at the tamarind tree; shifts at 0:24 to classical Tamil veena and bamboo flute.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp flock-of-wings 'SWOOSH!' + startled parakeet squawks banking left"
+            },
+            {
+              "time": "0:06",
+              "cue": "Smug bandicoot squeak + eerie shimmering hum from glowing orange fruit"
+            },
+            {
+              "time": "0:13",
+              "cue": "Happy squirrel chirps, myna chatter, and rustling tamarind leaves"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:35",
+              "cue": "Gentle bell highlight emphasizing the 'Nachchap' / 'Nachchu' Tamil wordplay"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful chorus of village birds + bright flute flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded storybook font with deep forest-green outline, crisp white fill, and '#F97316' to '#22C55E' syllable karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Dynamic aerial shot following a flock of bright green parakeets zooming into a sunlit village square—then suddenly banking hard left in unison to avoid a tall tree loaded with glossy orange fruit.",
+            "graphics_and_overlays": "Curved white flight-path arrows swerving away with a bold 'SWOOSH!'",
+            "audio_and_sfx": "Whooshing wingbeats + lively parakeet calls.",
+            "on_screen_caption_en": "Swoosh! Every parakeet swerved away from the brightest tree! 🦜"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "At the base of the towering etty poison-nut tree, a plump bandicoot points proudly at its shiny orange fruit, while a passing palm squirrel wrinkles its nose and scurries straight past.",
+            "graphics_and_overlays": "Subtle purple warning shimmer around the fruit: 'Shiny outside · Bitter poison inside!'",
+            "audio_and_sfx": "Sneaky bassoon pluck + tiny disgusted squirrel squeak.",
+            "on_screen_caption_en": "The etty tree was packed with fruit—yet no creature dared nibble it."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Camera pans across the lane to a modest tamarind tree with half as many pods, bursting with laughing mynas, nibbling squirrels, and fluttering butterflies enjoying its cool shade.",
+            "graphics_and_overlays": "Warm sunlit music notes and happy leaf sparkles drifting around the tamarind branches.",
+            "audio_and_sfx": "Cheerful bird chorus + playful tabla rhythm.",
+            "on_screen_caption_en": "Across the lane, a modest tamarind tree welcomed every bird and squirrel!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Wide shot of the village square contrasting the lonely, untouched poison tree in the dead center with the lively tamarind tree beside it as a golden leaf lifts into the scroll.",
+            "graphics_and_overlays": "Split contrast label dissolving into the golden Olai Chuvadi scroll.",
+            "audio_and_sfx": "Smooth bamboo flute transition over soft breeze.",
+            "on_screen_caption_en": "Fruit right in the heart of town means nothing if nobody can trust it."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls above the village square. Each Tamil seer glows in 4+3 rhythm, with special golden sparkles linking 'நச்சப்' and 'நச்சு'.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + glowing wordplay link + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and gentle flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நச்சப் படாதவன் செல்வம் நடுவூருள் / நச்சு மரம்பழுத் தற்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated comparison: a grumpy, ungenerous miser's shiny coin-tower turns into the untouched poison tree in the middle of town, while kindness turns a small tree into a welcoming shade for all.",
+            "graphics_and_overlays": "Clean icon flow: 'Unloved Wealth = Poison Tree in the Village Square'",
+            "audio_and_sfx": "Warm acoustic guitar + gentle chime accent.",
+            "on_screen_caption_en": "Wealth without kindness is like a poison tree right in town."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "The flock of green parakeets swoops happily back into the welcoming tamarind tree, settling beside the squirrels as sunlight warms the whole village square.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1008 · Chapter 101: Wealth without Benefaction'",
+            "audio_and_sfx": "Joyful flute flourish + crisp village bird chirp.",
+            "on_screen_caption_en": "Better a small trusted tree than a glittering poison tree in town. 🌳"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1008,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Highlights Thiruvalluvar's beloved 'நச்சப் / நச்சு' wordplay and classic எட்டி மரம் (poison-nut tree) imagery through a lively Tamil village-square animal fable for ages 5–12.",
+          "hook_0_to_3s": "சர்ர்! ஊர் மைதானத்தில் பறந்த பச்சைக்கிளிகள் எல்லாம் அந்தப் பளபளப்பான மரத்தைத் தவிர்த்து இடதுபுறம் திரும்பின.",
+          "story": "ஊரின் நடுவே உயர்ந்து நின்ற எட்டி மரம் முழுக்க ஆரஞ்சு நிறப் பழங்கள் கொத்துக் கொத்தாய்ப் பழுத்திருந்தன. வேரில் அமர்ந்திருந்த பெருச்சாளி அந்த மரத்தின் வளத்தைப் பற்றிப் பெருமை பேசியது; ஆனால் ஒரு அணிலோ, சின்னக் குருவியோ அதன் கிளையில் உட்காரக்கூடத் துணியவில்லை—ஏனென்றால் ஒரே ஒரு கசப்பான கடி போதும், உடம்பு சரியில்லாமல் போய்விடும்! எதிர்ப்புறம் இருந்த சின்னப் புளியமரத்தில் பாதி காய்கள் மட்டுமே இருந்தாலும், மைனாக்களும் அணில்களும் வண்ணத்துப்பூச்சிகளும் மாலை முழுக்கக் கொண்டாடின. ஊரின் நடுவே இருந்தாலும் நெருங்க முடியாத பழங்களால் யாருக்கும் மகிழ்ச்சி இல்லை.",
+          "kural_recitation": {
+            "tamil_text": "நச்சப் படாதவன் செல்வம் நடுவூருள்\nநச்சு மரம்பழுத் தற்று.",
+            "native_pronunciation_guide": "நச்-சப் · படா-த-வன் · செல்-வம் · நடு-வூ-ருள் | நச்-சு · மரம்-ப-ழுத் · தற்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறருக்கு உதவாததால் ஒருவராலும் விரும்பப்படாதவரிடம் சேரும் செல்வம், ஊரின் நடுவே நச்சு மரம் பழுத்தது போன்றது என்கிறார் திருவள்ளுவர். பழம் நிறைய இருந்தாலும் அது யாருக்கும் பயன்படாது.",
+          "closing_line": "ஊர் நடுவே மின்னும் நச்சு மரத்தைவிட, எல்லோரும் நம்பி அமரும் சின்ன மரமே உயர்ந்தது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சர்ர்! கிளிகள் எல்லாம் அந்தப் பளபள மரத்தைத் தவிர்த்துப் பறந்தன! 🦜"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "எட்டி மரத்தில் பழம் நிறைந்திருந்தும் ஒரு உயிரும் நெருங்கவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "எதிர்ப்புறச் சின்னப் புளியமரத்தில் பறவைகளும் அணில்களும் மகிழ்ந்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நெருங்கவே முடியாத பழங்கள் ஊர் நடுவில் இருந்தாலும் பயனில்லை."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நச்சப் படாதவன் செல்வம் நடுவூருள் / நச்சு மரம்பழுத் தற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "யாராலும் விரும்பப்படாதவனின் செல்வம் ஊர் நடுவின் நச்சு மரம் போன்றது."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "எல்லோரும் நம்பி அமரும் சின்ன மரமே நச்சு மரத்தைவிட உயர்ந்தது. 🌳"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1008,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's famous etty (poison-nut) tree simile and 'nachchap / nachchu' wordplay to life as a lively animal fable set in a South Indian village square for ages 5–12.",
+          "hook_0_to_3s": "Swoosh! Every parakeet in the village square swerved hard left, dodging the brightest tree in sight.",
+          "story": "Right in the center of town stood a towering etty poison-nut tree loaded with glowing orange-gold fruit. A bragging bandicoot perched on its root, boasting about how rich the tree looked—yet not a single squirrel, bulbul, or weaverbird dared land on its branches, because one bitter nibble made anyone sick. Across the lane, a modest tamarind tree with half as many pods hosted chattering mynas, playful squirrels, and resting butterflies all afternoon. Even right in the middle of town, a tree heavy with fruit brings zero joy if nobody can safely come near it.",
+          "kural_recitation": {
+            "tamil_text": "நச்சப் படாதவன் செல்வம் நடுவூருள்\nநச்சு மரம்பழுத் தற்று.",
+            "native_pronunciation_guide": "NACH-chap pa-TAA-dha-van SEL-vam na-du-VOO-rul / NACH-chu ma-ram-pa-ZHUTH that-ru"
+          },
+          "meaning": "Thiruvalluvar uses a clever Tamil pun: when someone never helps others and isn't loved by anyone around them, their big pile of wealth is just like a poison tree full of ripe fruit right in the middle of the village. People walk right past it because it brings no good to anyone.",
+          "closing_line": "Better a small fruit tree everyone can trust than a glittering poison tree in the middle of town.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Swoosh! Every parakeet swerved away from the brightest tree! 🦜"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "The etty tree was packed with fruit—yet no creature dared nibble it."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Across the lane, a modest tamarind tree welcomed every bird and squirrel!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Fruit right in the heart of town means nothing if nobody can trust it."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நச்சப் படாதவன் செல்வம் நடுவூருள் / நச்சு மரம்பழுத் தற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Wealth without kindness is like a poison tree right in town."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Better a small trusted tree than a glittering poison tree in town. 🌳"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1009,
+      "chapter_number": 101,
+      "chapter_name_tamil": "நன்றியில்செல்வம்",
+      "chapter_name_english": "Wealth without Benefaction",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Who Ate the Secret Banyan-Root Candy Stash?",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Wealth hoarded by abandoning love, starving yourself of joy, and ignoring fairness ends up being taken and enjoyed by complete strangers.",
+      "master_script": {
+        "hook_0_to_3s": "Who ends up eating the snacks you hide from yourself and your best friend?",
+        "story": "\"Two more tamarind candies, Dev, and we beat our record!\" whispered nine-year-old Veni, stuffing their festival treats deep into a hollow banyan root instead of sharing with their cousin or tasting one themselves. \"My stomach is literally growling, Veni—what's the point of a secret stash if we're both grumpy?\" Dev shot back. Next morning, they marched over to count their shiny foil pile—and froze! High up in the banyan branches, a troop of cheeky bonnet macaques sat happily unwrapping every last candy. Leaving out kindness, fairness, and even a little joy only builds a feast for strangers.",
+        "kural_narration": {
+          "tamil_line1": "அன்பொரீஇத் தற்செற்று அறநோக்காது ஈட்டிய",
+          "tamil_line2": "ஒண்பொருள் கொள்வார் பிறர்.",
+          "pronunciation_syllables": "An-po-ree-ith Thar-set-ru A-ra-nook-kaa-dhu Eet-ti-ya | On-po-rul Kol-vaar Pi-rar",
+          "iso_15919": "aṉporīit taṟceṟṟu aṟanōkkātu īṭṭiya / oṇporuḷ koḷvār piṟar.",
+          "recitation_cadence_note": "Brisk, emphatic tempo (~90 BPM). Articulate the rhythmic trio of warnings—'Anporeeith' (forsaking love), 'Tharsetru' (starving oneself), and 'Aranokkaadhu' (ignoring dharma)—before pausing briefly and landing with ironic punch on 'ஒண்பொருள் கொள்வார் பிறர்' ('onporul kolvaar pirar')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar explains that if someone pushes away love, starves themselves of simple comfort, and forgets what is fair just to pile up shining treasure, they won't even get to enjoy it—strangers will walk off with the whole hoard.",
+        "memorable_closing_line": "Hoard without love or kindness, and someone else will throw the party with your stash."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, sunlit 2.5D storybook animation with expressive sibling-banter acting, dappled banyan-tree shade, gleaming candy-wrapper highlights, and cheeky monkey silhouettes.",
+          "color_palette": [
+            "#F59E0B (Tamarind Candy Amber)",
+            "#15803D (Banyan Canopy Green)",
+            "#DC2626 (Shiny Foil Wrapper Red)",
+            "#7C2D12 (Banyan Bark Umber)",
+            "#FEF3C7 (Morning Courtyard Gold)"
+          ],
+          "character_design": "Veni (age 9): braided hair with ribbon, determined eyes, clutching a jingling tin of foil-wrapped tamarind candies; Dev (age 8): tousled hair, hands on hips, patting his rumbling tummy; three mischievous bonnet macaques perched overhead with puffy cheeks.",
+          "motion_graphics_and_icons": "Sneaky tiptoe dots leading to the banyan root, a comic tummy-growl vibration wave on Dev, shiny red foil wrappers floating down like confetti from the canopy, and a golden Olai Chuvadi scroll framed by banyan leaves."
+        },
+        "audio_direction": {
+          "bgm": "Mischievous plucked ukulele and light hand-claps (110 BPM) during Veni and Dev's banyan-root debate; hits a comedic cymbal stop at 0:13 when wrappers drift down from above; transitions at 0:24 into classical Tamil veena and soft mridangam; concludes at 0:43 with a cheerful folk guitar bounce.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crinkling foil candy wrappers + curious marimba question riff"
+            },
+            {
+              "time": "0:06",
+              "cue": "Comical loud stomach-growl rumble from Dev"
+            },
+            {
+              "time": "0:12",
+              "cue": "Fluttering candy wrappers + cheeky monkey chattering overhead"
+            },
+            {
+              "time": "0:18",
+              "cue": "Dry comic rimshot as a final wrapper lands right on Veni's shoe"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm bronze chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Happy shared-snack crunch + upbeat guitar chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Energetic rounded font with deep espresso outline, crisp white fill, and '#F59E0B' amber-to-red syllable karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of colorful foil-wrapped tamarind candies being stuffed deep into a dark hollow banyan root while a pair of curious monkey eyes peeks from the leaves above.",
+            "graphics_and_overlays": "Playful floating question tag: 'WHO EATS THE SECRET STASH?'",
+            "audio_and_sfx": "Foil wrapper crinkle + curious marimba riff.",
+            "on_screen_caption_en": "Who eats the snacks you hide from yourself and your best friend? 🍬"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nine-year-old Veni counts the tin obsessively while shaking her head at their passing cousin, as eight-year-old Dev holds his growling stomach and gestures toward the empty candy-free path.",
+            "graphics_and_overlays": "Comic rumble lines around Dev's tummy: 'GRRR-OWL!'",
+            "audio_and_sfx": "Mischievous ukulele + comical stomach growl.",
+            "on_screen_caption_en": "Veni hid every candy—no sharing with cousins, no tasting for Dev!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Next morning, Veni and Dev march back to the hollow root—it's completely empty! Shiny red foil wrappers flutter down onto their noses; they look up to see three bonnet macaques feasting happily on the banyan branch.",
+            "graphics_and_overlays": "Floating wrappers with a cheeky banner: 'MONKEY PARTY!'",
+            "audio_and_sfx": "Cymbal stop + joyful monkey chatter + crinkling foil.",
+            "on_screen_caption_en": "Next morning, cheeky monkeys were throwing a party with their stash! 🐒"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Dev gives Veni an 'I told you so' shrug and Veni bursts out laughing at the absurdity, as a floating banyan leaf turns into the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Three quick crossed-out icons: 'No Love · No Joy · No Fairness ➔ Strangers Take It!'",
+            "audio_and_sfx": "Playful comic pluck fading into warm veena.",
+            "on_screen_caption_en": "Skipping love, joy, and fairness only builds a feast for strangers."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A glowing Olai Chuvadi unfurls beneath the dappled banyan canopy. Each Tamil seer illuminates in 4+3 rhythm with a warm amber karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அன்பொரீஇத் தற்செற்று அறநோக்காது ஈட்டிய / ஒண்பொருள் கொள்வார் பிறர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A towering stack of glowing coins built in a cold, lonely room vanishes into the hands of passing strangers, contrasting with a warm table where friends share fruit and laughter.",
+            "graphics_and_overlays": "Clean summary strip: 'Hoard Without Love or Fairness ➔ Others Enjoy It'",
+            "audio_and_sfx": "Warm folk strings + gentle bell accent.",
+            "on_screen_caption_en": "Wealth hoarded without love, comfort, or fairness goes to strangers."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Veni, Dev, and their cousin sit on the courtyard steps happily sharing a fresh handful of tamarind candies while one monkey watches politely from a distant wall.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1009 · Chapter 101: Wealth without Benefaction'",
+            "audio_and_sfx": "Upbeat folk guitar cadence + cheerful chime.",
+            "on_screen_caption_en": "Hoard without kindness, and someone else throws the party! 🎉"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1009,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses playful sibling dialogue in natural Tamil over புளி மிட்டாய் (tamarind candies) hidden in an ஆலமரப் பொந்து (banyan hollow) to make 'அன்பொரீஇத் தற்செற்று அறநோக்காது' memorable for ages 5–12.",
+          "hook_0_to_3s": "நண்பனுக்கும் தராமல் நீயும் சாப்பிடாமல் ஒளித்து வைக்கும் மிட்டாய்களைக் கடைசியில் யார் சாப்பிடுவார்கள்?",
+          "story": "\"இன்னும் ரெண்டு புளி மிட்டாய் சேர்த்தால் நம் சாதனை முறியும் தேவ்!\" என்று ஒன்பது வயது வேணி பண்டிகை மிட்டாய்களை அத்தை மகனுக்கும் தராமல், தானும் ருசிக்காமல் ஆலமரப் பொந்தில் ஒளித்து வைத்தாள். \"வயிறு பசியில் கடகடங்குது வேணி—நாமே வருத்தப்பட்டுச் சேர்த்தால் என்ன லாபம்?\" என்று தேவ் வாதாடினான். மறுநாள் காலை எண்ண வந்தபோது பொந்து காலி! மேலே ஆலமரக் கிளையில் குறும்புக் குரங்குகள் ஒவ்வொரு மிட்டாயையும் உரித்து ஜாலியாகச் சாப்பிட்டுக் கொண்டிருந்தன. அன்பும் அறமும் சிறு மகிழ்ச்சியும் இல்லாமல் சேர்த்து வைத்தால், அதை அனுபவிப்பவர்கள் வேறொருவரே.",
+          "kural_recitation": {
+            "tamil_text": "அன்பொரீஇத் தற்செற்று அறநோக்காது ஈட்டிய\nஒண்பொருள் கொள்வார் பிறர்.",
+            "native_pronunciation_guide": "அன்-பொ-ரீ-இத் · தற்-செற் · றற-நோக்-கா · தீட்-டி-ய | ஒண்-பொ-ருள் · கொள்-வார் · பி-றர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறரிடம் அன்பு செலுத்தாமல், தன்னையும் வருத்திக்கொண்டு, அறவழியையும் நினையாமல் சேர்த்து வைத்த ஒளிமிக்க செல்வத்தை, கடைசியில் வேறொருவரே எடுத்து அனுபவிப்பார்கள் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "அன்பும் அறமும் இல்லாமல் சேர்த்து வைத்தால், உன் குவியலில் வேறொருவர்தான் விருந்து வைப்பார்கள்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "யாரும் சாப்பிடாமல் ஒளித்து வைக்கும் மிட்டாய்களை யார் உண்பார்கள்? 🍬"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அத்தை மகனுக்கும் தராமல், தேவும் சாப்பிடாமல் வேணி ஒளித்து வைத்தாள்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மறுநாள் காலை குறும்புக் குரங்குகள் விருந்து கொண்டாடின! 🐒"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அன்பும் அறமும் இன்றிச் சேர்த்தால் பிறருக்கே விருந்தாகும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அன்பொரீஇத் தற்செற்று அறநோக்காது ஈட்டிய / ஒண்பொருள் கொள்வார் பிறர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்பு, இன்பம், அறம் இன்றிச் சேர்த்த செல்வத்தைப் பிறரே கொள்வர்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "அன்பின்றிப் பதுக்கினால் வேறொருவர்தான் விருந்து வைப்பார்கள்! 🎉"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1009,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures all three classical conditions in Kural 1009—forsaking love (அன்பொரீஇ), starving oneself (தற்செற்று), and ignoring fairness (அறநோக்காது)—through witty peer banter over a banyan-root candy stash for ages 5–12.",
+          "hook_0_to_3s": "Who ends up eating the snacks you hide from yourself and your best friend?",
+          "story": "\"Two more tamarind candies, Dev, and we beat our record!\" whispered nine-year-old Veni, stuffing their festival treats deep into a hollow banyan root instead of sharing with their cousin or tasting one themselves. \"My stomach is literally growling, Veni—what's the point of a secret stash if we're both grumpy?\" Dev shot back. Next morning, they marched over to count their shiny foil pile—and froze! High up in the banyan branches, a troop of cheeky bonnet macaques sat happily unwrapping every last candy. Leaving out kindness, fairness, and even a little joy only builds a feast for strangers.",
+          "kural_recitation": {
+            "tamil_text": "அன்பொரீஇத் தற்செற்று அறநோக்காது ஈட்டிய\nஒண்பொருள் கொள்வார் பிறர்.",
+            "native_pronunciation_guide": "an-po-REE-ith thar-SET-ru a-ra-NOOK-kaa-dhu EET-ti-ya / on-po-RUL kol-VAAR pi-RAR"
+          },
+          "meaning": "Thiruvalluvar explains that if someone pushes away love, starves themselves of simple comfort, and forgets what is fair just to pile up shining treasure, they won't even get to enjoy it—strangers will walk off with the whole hoard.",
+          "closing_line": "Hoard without love or kindness, and someone else will throw the party with your stash.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Who eats the snacks you hide from yourself and your best friend? 🍬"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Veni hid every candy—no sharing with cousins, no tasting for Dev!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Next morning, cheeky monkeys were throwing a party with their stash! 🐒"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Skipping love, joy, and fairness only builds a feast for strangers."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அன்பொரீஇத் தற்செற்று அறநோக்காது ஈட்டிய / ஒண்பொருள் கொள்வார் பிறர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Wealth hoarded without love, comfort, or fairness goes to strangers."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Hoard without kindness, and someone else throws the party! 🎉"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 1010,
+      "chapter_number": 101,
+      "chapter_name_tamil": "நன்றியில்செல்வம்",
+      "chapter_name_english": "Wealth without Benefaction",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Mystery of the Village Baker's Empty Grain Chest",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When generous, noble people temporarily run short after helping others, their hardship is as brief as a rain cloud resting dry before filling up and pouring again.",
+      "master_script": {
+        "hook_0_to_3s": "An empty wooden grain chest in the village baker's house had the whole street puzzled.",
+        "story": "After a fierce river flood, village grain-keeper and baker Chellappa handed out sack after sack of millet and warm flatbreads until his own storeroom echoed hollow. Younger neighbors worried he had given away his livelihood for good, whispering by the well. Then a seasoned farmer pointed up at the pale afternoon sky: after pouring rain over thirsty rice fields, a monsoon cloud drifts thin and empty for a short spell—never forever. Sure enough, grateful traders and villagers soon filled Chellappa's courtyard with fresh harvests and bakery orders, and his generous chest brimmed once more.",
+        "kural_narration": {
+          "tamil_line1": "சீருடைச் செல்வர் சிறுதுனி மாரி",
+          "tamil_line2": "வறங்கூர்ந் தனையது உடைத்து.",
+          "pronunciation_syllables": "See-ru-taich Chel-var Si-ru-dhu-ni Maa-ri | Va-ran-goorn Tha-nai-ya-dhu U-tait-hthu",
+          "iso_15919": "cīruṭaic celvar ciṟutuṉi māri / vaṟaṅkūrn taṉaiyatu uṭaittu.",
+          "recitation_cadence_note": "Hopeful, lyrical folktale cadence (~88 BPM). Give warm dignity to 'சீருடைச் செல்வர்' ('seerutaich chelvar'), pause cleanly after 'மாரி' ('maari'—rain cloud), and let 'வறங்கூர்ந் தனையது உடைத்து' ('varangoorn thanaiyadhu utaiththu') resolve with reassuring calm."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar closes this chapter with a comforting promise: when generous people who share their wealth run low for a short while, it is only like a rain cloud temporarily running dry after watering the earth. Just as the cloud fills up and rains again, their goodness brings plenty right back.",
+        "memorable_closing_line": "A generous heart running low is just a rain cloud resting before its next shower."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm, timeless 2.5D folktale animation with golden earthen village courtyards, softly glowing monsoon clouds shifting from pale dry white to deep silver-blue rain, and rich hand-painted wood and grain textures.",
+          "color_palette": [
+            "#0284C7 (Monsoon Cloud Blue)",
+            "#F59E0B (Harvest Millet Gold)",
+            "#9A3412 (Earthen Oven Terracotta)",
+            "#E2E8F0 (Resting Cloud Silver)",
+            "#166534 (Revived Paddy Green)"
+          ],
+          "character_design": "Chellappa (age 50s): calm, sturdy village baker and grain-keeper with flour-dusted forearms and a clean cotton dhoti; curious neighbors peeking past a carved wooden doorway; a weathered village farmer gesturing gently toward the sky above lush green paddy fields.",
+          "motion_graphics_and_icons": "Subtle echo rings inside the empty wooden grain chest, a graceful time-lapse sky arc showing a thin white cloud gathering ocean mist into a lush raincloud, and a golden Olai Chuvadi scroll bordered by silver raindrop motifs."
+        },
+        "audio_direction": {
+          "bgm": "Curious plucked santoor and soft tabla folktale pulse (96 BPM) opening the mystery of the empty chest; swells at 0:11 into airy flute harmonics as the camera tilts to the sky; shifts at 0:24 to serene classical Tamil veena; finishes at 0:43 with an uplifting symphonic flute and strings resolution.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Hollow wooden lid knock + soft mysterious echo inside the empty chest"
+            },
+            {
+              "time": "0:06",
+              "cue": "Soft village murmurs + rustling burlap grain sacks"
+            },
+            {
+              "time": "0:12",
+              "cue": "Gentle high-altitude wind whoosh + shimmering mist gathering into clouds"
+            },
+            {
+              "time": "0:18",
+              "cue": "Joyful wooden cart wheels + cascading golden millet pouring into baskets"
+            },
+            {
+              "time": "0:24",
+              "cue": "Crystalline water-bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soft refreshing rain-patter fade + warm concluding chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic rounded storybook font with deep indigo outline, crisp white fill, and '#0284C7' to '#F59E0B' syllable karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Inside a cozy terracotta village bakery, the lid of a grand carved wooden grain chest lifts open to reveal it completely empty, while puzzled neighbors peek in through the sunlit doorway.",
+            "graphics_and_overlays": "Soft mystery vignette: 'WHERE DID ALL THE GRAIN GO?'",
+            "audio_and_sfx": "Hollow wooden knock + curious santoor pluck.",
+            "on_screen_caption_en": "An empty grain chest in the baker's house puzzled the whole street."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Brief warm flashback of baker Chellappa handing sacks of millet and warm flatbreads to flood-hit families, cutting back to younger neighbors whispering worriedly by the village well.",
+            "graphics_and_overlays": "Warm glow trail connecting Chellappa's sacks to grateful neighbors.",
+            "audio_and_sfx": "Gentle tabla pulse + soft murmured chatter.",
+            "on_screen_caption_en": "Chellappa shared every sack after the flood—neighbors feared he'd stay empty."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A seasoned farmer points upward: high above green rice fields, a thin, pale white cloud slowly gathers golden ocean mist, swelling once more into a rich blue rain cloud.",
+            "graphics_and_overlays": "Smooth sky animation: 'Empty Cloud ➔ Refills ➔ Pours Again!'",
+            "audio_and_sfx": "Airy bamboo flute + soft gathering-cloud breeze.",
+            "on_screen_caption_en": "Look up—even a rain cloud drifts thin for a while after watering fields!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Grateful villagers and traders arrive in Chellappa's courtyard with carts of fresh harvest millet and bakery orders, filling his wooden chest to the brim as a silver cloud ribbon unrolls the scroll.",
+            "graphics_and_overlays": "Golden grain shimmer transforming into the Olai Chuvadi scroll.",
+            "audio_and_sfx": "Cascading grain rustle + warm veena entrance.",
+            "on_screen_caption_en": "Soon grateful neighbors filled Chellappa's courtyard and chest again!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls across a sunlit monsoon sky above emerald rice fields. Each Tamil seer glows in 4+3 rhythm with a bouncing silver-gold raindrop marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing raindrop marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "சீருடைச் செல்வர் சிறுதுனி மாரி / வறங்கூர்ந் தனையது உடைத்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Poetic split visual: a generous rain cloud pours, rests briefly pale, then fills again with rainbow mist, mirrored below by Chellappa's bakery lamps glowing warmly for the whole village.",
+            "graphics_and_overlays": "Clean icon flow: 'Brief Dip of the Generous = Rain Cloud Resting Dry'",
+            "audio_and_sfx": "Uplifting orchestral strings + crystalline water-bell chime.",
+            "on_screen_caption_en": "When generous hearts run low, it's brief—like a rain cloud refilling."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Chellappa lifts the lid of his overflowing millet chest and shares a warm flatbread with a passing child as gentle silver rain sparkles across the courtyard beyond.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #1010 · Chapter 101: Wealth without Benefaction'",
+            "audio_and_sfx": "Warm acoustic-flute finale + gentle rain shimmer.",
+            "on_screen_caption_en": "A generous heart running low is just a rain cloud resting. 🌧️💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 1010,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Draws on timeless Tamil rural imagery (தானியப் பெட்டி, நெல்வயல், மழைமேகம்) to illuminate Thiruvalluvar's reassurance that the brief scarcity of generous givers ('சீருடைச் செல்வர் சிறுதுனி') passes swiftly like a resting raincloud.",
+          "hook_0_to_3s": "ஊர் அடுமனைக்காரர் வீட்டில் காலியாக இருந்த பெரிய தானியப் பெட்டி தெரு முழுக்கப் புதிராக இருந்தது.",
+          "story": "ஆற்று வெள்ளம் வந்தபோது அடுமனைக்காரரும் தானியக் காவலருமான செல்லப்பா, தன் கிடங்கு காலியாகும் வரை தினை மூட்டைகளையும் சுடச்சுட ரொட்டிகளையும் ஊருக்குப் பகிர்ந்து கொடுத்தார். அவர் இனி கஷ்டப்படுவாரோ என்று கிணற்றடியில் இளைஞர்கள் கவலையோடு பேசிக்கொண்டனர். அப்போது முதிய உழவர் ஒருவர் வானத்தைக் காட்டினார்: வயல்களுக்கு மழை பொழிந்த பிறகு மழைமேகம் சிறிது நேரம் வெளிறிக் காணப்படும்—ஆனால் அது நிரந்தரம் இல்லை! சொன்னபடியே, நன்றியுள்ள வணிகர்களும் ஊர்மக்களும் புது அறுவடைத் தானியங்களையும் ஆணைகளையும் கொண்டு வர, செல்லப்பாவின் பெட்டி மீண்டும் நிரம்பி வழிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "சீருடைச் செல்வர் சிறுதுனி மாரி\nவறங்கூர்ந் தனையது உடைத்து.",
+            "native_pronunciation_guide": "சீ-ரு-டைச் · செல்-வர் · சிறு-து-னி · மா-ரி | வறங்-கூர்ந் · தனை-ய · துடைத்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறருக்குக் கொடுத்துப் புகழ் பெற்ற நல்ல செல்வர்களுக்குச் சிறிது காலம் வறுமை வந்தால், அது உலகைக் காக்கும் மழைமேகம் சற்று நேரம் வறண்டு போனது போன்றதே என்கிறார் திருவள்ளுவர். மேகம் மீண்டும் நிறைந்து மழை பொழிவது போல, அவர்களது வளமும் விரைவில் திரும்பி வரும்.",
+          "closing_line": "கொடை உள்ளம் கொண்டவர் சற்றுக் குறைவது, அடுத்த மழைக்காக மேகம் இளைப்பாறுவது போன்றதே.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அடுமனைக்காரர் வீட்டின் காலி தானியப் பெட்டி ஊருக்கே புதிரானது."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வெள்ளத்தில் எல்லாவற்றையும் பகிர்ந்த செல்லப்பாவுக்காக ஊர் கவலைப்பட்டது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மழை பொழிந்த மேகம் சிறிது நேரம் மெலிந்திருப்பது நிரந்தரமல்ல!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "விரைவில் ஊர்மக்களின் அன்பால் செல்லப்பாவின் பெட்டி மீண்டும் நிரம்பியது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சீருடைச் செல்வர் சிறுதுனி மாரி / வறங்கூர்ந் தனையது உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கொடையாளர்க்கு வரும் சிறு வறுமை மேகம் சற்று வறண்டது போன்றதே."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "கொடை உள்ளத்தின் சிறு குறைவு மேகம் இளைப்பாறுவது போன்றதே. 🌧️💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 1010,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Parimelazhagar and V.V.S. Aiyar's interpretation of Kural 1010—that the brief want of generous people is as temporary as a rain cloud running dry—through a warm village-baker folktale vignette for ages 5–12.",
+          "hook_0_to_3s": "An empty wooden grain chest in the village baker's house had the whole street puzzled.",
+          "story": "After a fierce river flood, village grain-keeper and baker Chellappa handed out sack after sack of millet and warm flatbreads until his own storeroom echoed hollow. Younger neighbors worried he had given away his livelihood for good, whispering by the well. Then a seasoned farmer pointed up at the pale afternoon sky: after pouring rain over thirsty rice fields, a monsoon cloud drifts thin and empty for a short spell—never forever. Sure enough, grateful traders and villagers soon filled Chellappa's courtyard with fresh harvests and bakery orders, and his generous chest brimmed once more.",
+          "kural_recitation": {
+            "tamil_text": "சீருடைச் செல்வர் சிறுதுனி மாரி\nவறங்கூர்ந் தனையது உடைத்து.",
+            "native_pronunciation_guide": "SEE-ru-taich CHEL-var si-ru-DHU-ni MAA-ri / va-ran-GOORN tha-nai-ya-dhu u-TAIT-hthu"
+          },
+          "meaning": "Thiruvalluvar closes this chapter with a comforting promise: when generous people who share their wealth run low for a short while, it is only like a rain cloud temporarily running dry after watering the earth. Just as the cloud fills up and rains again, their goodness brings plenty right back.",
+          "closing_line": "A generous heart running low is just a rain cloud resting before its next shower.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "An empty grain chest in the baker's house puzzled the whole street."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Chellappa shared every sack after the flood—neighbors feared he'd stay empty."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Look up—even a rain cloud drifts thin for a while after watering fields!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Soon grateful neighbors filled Chellappa's courtyard and chest again!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சீருடைச் செல்வர் சிறுதுனி மாரி / வறங்கூர்ந் தனையது உடைத்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "When generous hearts run low, it's brief—like a rain cloud refilling."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A generous heart running low is just a rain cloud resting. 🌧️💛"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
