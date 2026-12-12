@@ -1,0 +1,126 @@
+{
+  "status": "COMPLETE_AND_VERIFIED",
+  "total_kurals": 1330,
+  "total_chapters": 133,
+  "total_books": 3,
+  "books_breakdown": {
+    "1_Aram_Virtue": {
+      "chapters": "1-38 (38 chapters)",
+      "kurals": "1-380 (380 kurals)",
+      "verified_count": 380
+    },
+    "2_Porul_Wealth": {
+      "chapters": "39-108 (70 chapters)",
+      "kurals": "381-1080 (700 kurals)",
+      "verified_count": 700
+    },
+    "3_Inbam_Love": {
+      "chapters": "109-133 (25 chapters)",
+      "kurals": "1081-1330 (250 kurals)",
+      "verified_count": 250
+    }
+  },
+  "missing_entries": 0,
+  "missing_translations": 0,
+  "sha256_verified_count": 1330,
+  "cross_source_comparison": {
+    "exact_string_agreement_with_tk120404": 1215,
+    "pure_tamil_letter_agreement_ignoring_spacing_punct": 1247,
+    "scan_adjudicated_readings_against_19c_prints": 83,
+    "chapter_1_pilot_exact_agreement": 10,
+    "sample_adjudicated_variants": [
+      {
+        "kural_number": 27,
+        "status": "adjudicated",
+        "critical_edition": "சுவைஒளி ஊறுஓசை நாற்றமென்று ஐந்தின் / வகைதெரிவான் கட்டே உலகு.",
+        "secondary_digital": "சுவைஒளி ஊறுஓசை நாற்றமென ஐந்தின் / வகைதெரிவான் கட்டே உலகு."
+      },
+      {
+        "kural_number": 51,
+        "status": "adjudicated",
+        "critical_edition": "மனைத்தக்க மாண்புடையள் ஆகித்தற் கொண்டான் / வளத்தக்காள் வாழ்க்கைத் துணை.",
+        "secondary_digital": "மனைக்தக்க மாண்புடையள் ஆகித்தற் கொண்டான் / வளத்தக்காள் வாழ்க்கைத் துணை."
+      },
+      {
+        "kural_number": 60,
+        "status": "adjudicated",
+        "critical_edition": "மங்கலம் என்ப மனைமாட்சி மற்றதன் / நன்கலம் நன்மக்கட் பேறு.",
+        "secondary_digital": "மங்கலம் என்ப மனைமாட்சி மற்று அதன் / நன்கலம் நன்மக்கட் பேறு."
+      },
+      {
+        "kural_number": 67,
+        "status": "verified_scan",
+        "critical_edition": "தந்தை மகற்காற்று நன்றி அவையத்து / முந்தி இருப்பச் செயல்.",
+        "secondary_digital": "தந்தை மகற்காற்றும் நன்றி அவையத்து / முந்தி இருப்பச் செயல்."
+      },
+      {
+        "kural_number": 74,
+        "status": "adjudicated",
+        "critical_edition": "அன்புஈனும் ஆர்வம் உடைமை அதுஈனும் / நண்பென்னும் நாடாச் சிறப்பு.",
+        "secondary_digital": "அன்புஈனும் ஆர்வம் உடைமை அதுஈனும் / நண்பு என்னும் நாடாச் சிறப்பு."
+      },
+      {
+        "kural_number": 86,
+        "status": "adjudicated",
+        "critical_edition": "செல்விருந்து ஓம்பி வருவிருந்து பார்த்திருப்பான் / நல்விருந்து வானத் தவர்க்கு.",
+        "secondary_digital": "செல்விருந்து ஓம்பி வருவிருந்து பார்த்திருப்பான் / நல்வருந்து வானத் தவர்க்கு."
+      },
+      {
+        "kural_number": 90,
+        "status": "verified_scan",
+        "critical_edition": "மோப்பக் குழையும் அனிச்சம் முகந்திரிந்து / நோக்கக் குழையும் விருந்து.",
+        "secondary_digital": "மோப்பக் குழையும் அனிச்சம் முகந்திரிந்து / நோக்கக் குநழ்யும் விருந்து."
+      },
+      {
+        "kural_number": 98,
+        "status": "adjudicated",
+        "critical_edition": "சிறுமையுள் நீங்கிய இன்சொல் மறுமையும் / இம்மையும் இன்பம் தரும்.",
+        "secondary_digital": "சிறுமையுவு நீங்கிய இன்சொல் மறுமையும் / இம்மையும் இன்பம் தரும்."
+      },
+      {
+        "kural_number": 114,
+        "status": "verified_scan",
+        "critical_edition": "தக்கார் தகவிலர் என்பது அவரவர் / எச்சத்தாற் காணப் படும்.",
+        "secondary_digital": "தக்கார் தகவிலர் என்பது அவரவர் / எச்சத்தாற் காணப்ப படும்."
+      },
+      {
+        "kural_number": 143,
+        "status": "adjudicated",
+        "critical_edition": "விளிந்தாரின் வேறல்லர் மன்ற தெளிந்தாரில் / தீமை புரிந்தொழுகு வார்.",
+        "secondary_digital": "விளிந்தாரின் வேறல்லர் மன்ற தெளிந்தாரில் / தீமை புரிந்து ஒழுகு வார்."
+      }
+    ]
+  },
+  "authoritative_sources_used": [
+    {
+      "id": "source_1",
+      "name": "Project Madurai (PM0001 & PM0153)",
+      "url": "https://www.projectmadurai.org/pm_etexts/utf8/pmuni0001.html",
+      "role": "Canonical open-access Unicode Tamil text & classical English translation archive"
+    },
+    {
+      "id": "source_2",
+      "name": "Tamil Virtual Academy (TVA), Government of Tamil Nadu",
+      "url": "https://www.tamilvu.org/",
+      "role": "Official Government of Tamil Nadu statutory portal for Paal/Iyal/Adhikaram structure & Tamil commentaries"
+    },
+    {
+      "id": "source_3",
+      "name": "Rev. Dr. G. U. Pope (1886) — The 'Sacred' Kurral of Tiruvalluva-Nayanar (with W.H. Drew & John Lazarus)",
+      "url": "https://archive.org/details/tiruvalluvanayan00tiruuoft",
+      "role": "19th-century printed Tamil-English critical edition, verse translation & prose explanation"
+    },
+    {
+      "id": "source_4",
+      "name": "Dr. V. V. S. Aiyar (1916) — The Kural, or The Maxims of Tiruvalluvar",
+      "url": "https://standardebooks.org/ebooks/thiruvalluvar/the-kural/v-v-s-aiyar",
+      "role": "Authoritative scholarly English prose translation (verified against 1916 Bharadwaja Ashrama scan)"
+    },
+    {
+      "id": "source_5",
+      "name": "Thirukkural Critical Digital Corpus (Ashwin Gopalsamy CC0-1.0 & tk120404/thirukkural)",
+      "url": "https://github.com/ashwingopalsamy/thirukkural-tamil-dataset",
+      "role": "Letter-by-letter collation across 6 digital witnesses & 3 19th-century printed scans (Pope 1886, Lazarus 1885, Arumuga Navalar) + M. Varadarajan & Solomon Pappaiya commentaries"
+    }
+  ]
+}

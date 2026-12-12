@@ -1,0 +1,4 @@
+# Core validation, migration, SRT export, and compilation use ONLY the Python 3.10+ standard library.
+# Optional Google Cloud / Gemini SDKs (all pipeline commands also include zero-dependency REST fallbacks):
+google-genai>=1.0.0
+google-cloud-texttospeech>=2.21.0
