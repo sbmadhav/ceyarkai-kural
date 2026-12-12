@@ -1,0 +1,133 @@
+{
+  "kural_number": 317,
+  "chapter_number": 32,
+  "chapter_name_tamil": "இன்னாசெய்யாமை",
+  "chapter_name_english": "Not doing Evil",
+  "book_name": "Aram (Virtue) — அறத்துப்பால்",
+  "video_title": "\"It's Just a Teeny-Tiny Prank!\"",
+  "target_duration_seconds": 49,
+  "target_age_group": "5–12 years",
+  "core_moral": "The highest goodness is never to knowingly hurt anyone — not even a little, not at any time, not even in your thoughts.",
+  "master_script": {
+    "hook_0_to_3s": "\"It's just a teeny-tiny prank, Kavin! Nobody gets hurt!\"",
+    "story": "Ishaan, ten, holds a rubber lizard over the new boy's lunchbox. 'Just a little one. Only once. He won't even know it was us.' Kavin, his best friend, counts on his fingers. 'Little still makes him jump. Once is still once. And you'd know.' Ishaan grumbles, 'It's only in my head anyway.' Kavin shrugs: 'That's where it starts.' Ishaan stares at the lizard for a long moment, then tucks it away and slides over to make room for the new boy instead.",
+    "kural_narration": {
+      "tamil_line1": "எனைத்தானும் எஞ்ஞான்றும் யார்க்கும் மனத்தானாம்",
+      "tamil_line2": "மாணாசெய் யாமை தலை.",
+      "pronunciation_syllables": "E-nai-th-thaa-num En-gnaan-drum Yaar-kkum Ma-na-th-thaa-naam | Maa-naa-sei Yaa-mai Tha-lai",
+      "iso_15919": "eṉaittāṉum eññāṉṟum yārkkum maṉattāṉām / māṇācey yāmai talai.",
+      "recitation_cadence_note": "Bright, rhythmic counting tempo (~92 BPM). Tap out 'எனைத்தானும் · எஞ்ஞான்றும் · யார்க்கும்' like three fingers being counted, slow down on 'மனத்தானாம்', and crown the line with a clear, proud 'தலை'."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar says the very best goodness is never to hurt anyone on purpose — not even a tiny bit, not at any time, not to anyone at all, and not even by planning it in your mind. Any amount, any day, anyone — the answer is still no.",
+    "memorable_closing_line": "Kindness doesn't come with a 'just a little' setting."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Bold, bouncy 2D cartoon with thick ink outlines, comic-panel split screens, and playful doodles in the margins of a school notebook.",
+      "color_palette": [
+        "#2A9D8F (School Uniform Teal)",
+        "#F4A261 (Lunchbox Orange)",
+        "#E9C46A (Counting-Finger Yellow)",
+        "#264653 (Chalkboard Slate)",
+        "#90BE6D (Rubber Lizard Green)"
+      ],
+      "character_design": "Ishaan (10): spiky hair, mischievous grin, untucked teal uniform, rubber lizard in hand. Kavin (9): round glasses, calm eyebrows, counts on his fingers when thinking. New boy Joel (9): shy, oversized school bag, eating alone on the corridor bench.",
+      "motion_graphics_and_icons": "Animated finger-count pop-ups ('Little? Once? Secret?'), comic split-panels, thought-bubble with a tiny lizard that shrinks to nothing, golden palm-leaf scroll that appears like a notebook page turning gold."
+    },
+    "audio_direction": {
+      "bgm": "Cheeky clarinet and snare (110 BPM) during the banter; softens to a ukulele at 0:11; warm nadaswaram-inspired melody at 0:18; mridangam and veena for recitation at 0:24; sunny ukulele finale at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Rubber squeak + school bell ring"
+        },
+        {
+          "time": "0:05",
+          "cue": "Lunchbox latch click + playground chatter"
+        },
+        {
+          "time": "0:09",
+          "cue": "Three comic 'boop' finger-count pops"
+        },
+        {
+          "time": "0:15",
+          "cue": "Thought-bubble deflating 'pfffft'"
+        },
+        {
+          "time": "0:24",
+          "cue": "Notebook page flip into golden scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Bench scoot + friendly lunchbox clink"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly sans-serif with soft drop shadow; Tamil Kural lines in a classic Tamil serif on the golden scroll with seer-by-seer karaoke highlight; max two lines per caption, 1.2s minimum on screen.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Ishaan dangles a wobbly rubber lizard right at the camera with a huge grin in a sunny school corridor.",
+        "graphics_and_overlays": "Comic burst: 'TEENY-TINY PRANK?'",
+        "audio_and_sfx": "Rubber squeak + school bell.",
+        "on_screen_caption_en": "\"It's just a teeny-tiny prank, Kavin!\" 🦎"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Split panel: Ishaan sneaking toward shy Joel's open lunchbox on the bench; Kavin tagging along, already raising his eyebrows.",
+        "graphics_and_overlays": "Ishaan's excuse cards flip up: 'Just a little · Only once · He won't know'.",
+        "audio_and_sfx": "Clarinet tiptoe + lunchbox latch click.",
+        "on_screen_caption_en": "\"Just a little. Only once. He won't know!\""
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Kavin counts on his fingers, calmly answering each excuse; each finger flashes a counter-card.",
+        "graphics_and_overlays": "Counter-cards: 'Little still hurts · Once is still once · YOU would know'.",
+        "audio_and_sfx": "Three comic 'boop' pops.",
+        "on_screen_caption_en": "Kavin counts: little still hurts, once still counts..."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Ishaan mutters 'It's only in my head!'; Kavin taps his own temple — 'That's where it starts.' Ishaan's thought-bubble lizard shrinks and vanishes.",
+        "graphics_and_overlays": "Thought-bubble deflating to a sparkle.",
+        "audio_and_sfx": "Ukulele softens + 'pfffft' deflate.",
+        "on_screen_caption_en": "\"It's only in my head!\" — \"That's where it starts.\""
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A radiant Olai Chuvadi (golden palm-leaf scroll) unfurls in the story's world; each Tamil seer glows in 4+3 rhythm with a bouncing golden karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + seer-by-seer highlight + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+        "on_screen_caption_en": "எனைத்தானும் எஞ்ஞான்றும் யார்க்கும் மனத்தானாம் / மாணாசெய் யாமை தலை."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Four friendly icons spin into a ring: a tiny pebble (any amount), a clock (any time), a crowd of faces (anyone), and a brain with a heart (even in thought) — all circled by a glowing 'No harm' halo.",
+        "graphics_and_overlays": "Icon ring: 'Any amount · Any time · Anyone · Even in thought = NO harm'.",
+        "audio_and_sfx": "Warm nadaswaram line + soft chimes.",
+        "on_screen_caption_en": "Not a little, not ever, not anyone, not even in thought."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:49",
+        "visual_action": "Ishaan tucks the lizard into his bag and scoots over on the bench; Joel shyly shares his murukku; Kavin gives a tiny nod to camera, looping to Scene 1.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #317 · Chapter 32: Not doing Evil'.",
+        "audio_and_sfx": "Sunny ukulele finale + lunchbox clink.",
+        "on_screen_caption_en": "Kindness doesn't come with a 'just a little' setting. 💛"
+      }
+    ]
+  }
+}

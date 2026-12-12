@@ -1,0 +1,133 @@
+{
+  "kural_number": 628,
+  "chapter_number": 63,
+  "chapter_name_tamil": "இடுக்கணழியாமை",
+  "chapter_name_english": "Hopefulness in Trouble",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "One Flat Tyre, One Goat, Forty Runaway Coconuts",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "If you don't keep chasing comfort and accept that troubles are a normal part of life, sorrow can't knock you down.",
+  "master_script": {
+    "hook_0_to_3s": "Riddle: a flat tyre, a sneezing goat, and forty rolling coconuts add up to one great morning.",
+    "story": "Ravi, twelve, was pedalling his newspaper route when—pssshhh—his front tyre went flat. He hopped off to push. A goat sneezed. Ravi jumped. His bicycle tipped straight into Selvi Akka's coconut stall, and forty coconuts went rolling down the lane like bowling balls! Ravi chased them, skidded through a puddle, and landed in the mud wearing a soggy newspaper hat. Selvi Akka braced herself for tears. Instead, Ravi burst out laughing. \"I never expect a smooth road, Akka. Bumps are just part of the route!\" Soon half the lane was giggling and helping roll the coconuts home.",
+    "kural_narration": {
+      "tamil_line1": "இன்பம் விழையான் இடும்பை இயல்பென்பான்",
+      "tamil_line2": "துன்பம் உறுதல் இலன்.",
+      "pronunciation_syllables": "In-bam Vi-zhai-yaan I-dum-bai I-yal-ben-baan | Thun-bam U-ru-dhal I-lan",
+      "iso_15919": "iṉpam viḻaiyāṉ iṭumpai iyalpeṉpāṉ / tuṉpam uṟutal ilaṉ.",
+      "recitation_cadence_note": "Bright, bouncy, good-humoured tempo (~96 BPM). Keep 'Inbam Vizhaiyaan' light, give a knowing nod-stress to 'Iyalbenbaan' (he who calls trouble natural), pause, then deliver 'Thunbam Urudhal Ilan' clearly and confidently, like a cheerful promise."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar says a person who doesn't keep chasing comfort and fun, and who accepts that troubles are a natural part of life, never gets crushed by sorrow. When you expect a few bumps, they can't knock your heart down!",
+    "memorable_closing_line": "Expect a few puddles, and you'll still enjoy the ride."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Zippy cartoon slapstick animation with squash-and-stretch physics, bold outlines, speed lines, and a bustling, colourful Tamil street-market backdrop.",
+      "color_palette": [
+        "#8D5524 (Coconut Husk Brown)",
+        "#06D6A0 (Tender Coconut Green)",
+        "#EF476F (Market Awning Pink)",
+        "#FFD23F (Bicycle Bell Yellow)",
+        "#073B4C (Puddle Deep Teal)"
+      ],
+      "character_design": "Ravi (age 12): lanky, gap-toothed grin, khaki shorts, canvas newspaper satchel, rickety black bicycle with a bell. Selvi Akka: a sturdy, quick-witted coconut seller in a bright cotton saree with a sickle tucked safely in its sheath. A dramatic white goat with a hair-trigger sneeze. Setting: a narrow sloping market lane with stalls and puddles.",
+      "motion_graphics_and_icons": "Domino chain-reaction arrows linking each mishap, rolling coconut counters, speed lines and 'PSSHHH!' sound-words, a 'Bumps = part of the route' road-sign icon, and a golden scroll unrolling like a newspaper."
+    },
+    "audio_direction": {
+      "bgm": "Fast comic tavil-and-brass street band (120 BPM) for the domino mishap; a sudden comic pause at 0:15, then cheerful whistling melody; graceful veena for the Kural at 0:24; a happy clap-along finish at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Bicycle bell ring + long tyre 'pssshhh'"
+        },
+        {
+          "time": "0:05",
+          "cue": "Goat sneeze 'ah-CHOO!' + crash"
+        },
+        {
+          "time": "0:08",
+          "cue": "Rolling coconut 'tonk-tonk-tonk' + bowling-pin clatter"
+        },
+        {
+          "time": "0:13",
+          "cue": "Puddle splat + squelch"
+        },
+        {
+          "time": "0:24",
+          "cue": "Paper-rustle into palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Crowd giggles + bicycle bell double-ring"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone, lower-middle placement. Chunky comic-book font, white fill with teal outline, '#FFD23F' bell-yellow karaoke syllable highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Quick-cut triptych: a flat tyre, a goat mid-sneeze, and coconuts tumbling—then Ravi's muddy grinning face pops into frame.",
+        "graphics_and_overlays": "Riddle card: 'Flat tyre + Goat + 40 coconuts = ?'",
+        "audio_and_sfx": "Bell ring + tyre hiss + comic sting.",
+        "on_screen_caption_en": "Flat tyre + goat + 40 coconuts = a great morning?! 🥥"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Ravi pedals his route; pssshhh, the tyre goes flat; he pushes; the goat sneezes; he jumps; the bike crashes into the coconut stall.",
+        "graphics_and_overlays": "Domino arrows linking each mishap with numbered pop-ups.",
+        "audio_and_sfx": "Brass band + sneeze + crash.",
+        "on_screen_caption_en": "Pssshhh... ah-CHOO... CRASH!"
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Forty coconuts roll downhill like bowling balls; Ravi chases, skids through a puddle, and lands in mud wearing a newspaper hat.",
+        "graphics_and_overlays": "Coconut counter spinning: '40 rolling!'",
+        "audio_and_sfx": "Tonk-tonk rolling + splat.",
+        "on_screen_caption_en": "Forty coconuts, one puddle, one newspaper hat!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Selvi Akka winces, waiting for tears; instead Ravi bursts out laughing and gives a muddy thumbs-up.",
+        "graphics_and_overlays": "Road-sign icon: 'Bumps = part of the route'.",
+        "audio_and_sfx": "Comic pause + whistled melody.",
+        "on_screen_caption_en": "\"I never expect a smooth road—bumps are part of the route!\""
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi unrolls like a fresh newspaper over the market lane; each Tamil seer glows in 4+3 rhythm with a rolling coconut karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + phonetic guide below.",
+        "audio_and_sfx": "Veena with clear Kural recitation.",
+        "on_screen_caption_en": "இன்பம் விழையான் இடும்பை இயல்பென்பான் / துன்பம் உறுதல் இலன்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Split icons: a kid chasing endless treats tumbles into a sulk, while a kid who expects bumps bounces back up smiling.",
+        "graphics_and_overlays": "Icon flow: 'Not chasing comfort + Troubles are natural ➔ No crushing sorrow'.",
+        "audio_and_sfx": "Uplifting strings + light percussion.",
+        "on_screen_caption_en": "Expect troubles as natural, and sorrow can't crush you."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "The whole lane rolls coconuts back up the hill together; Ravi rings his bell and rides off—straight toward a sneezy goat, looping to Scene 1.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #628 · Chapter 63: Hopefulness in Trouble'.",
+        "audio_and_sfx": "Giggles + double bell ring.",
+        "on_screen_caption_en": "Expect a few puddles—still enjoy the ride! 🚲"
+      }
+    ]
+  }
+}

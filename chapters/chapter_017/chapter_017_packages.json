@@ -1,0 +1,2297 @@
+{
+  "chapter_number": 17,
+  "kural_range": [
+    161,
+    170
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 161,
+      "chapter_number": 17,
+      "chapter_name_tamil": "அழுக்காறாமை",
+      "chapter_name_english": "Not Envying",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Rule Number One Inside Your Heart",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "True good conduct begins on the inside: keeping your heart completely free from envy should be treasured and practiced just like every daily rule of discipline.",
+      "master_script": {
+        "hook_0_to_3s": "Polite words and neat shoes look great, until a hidden smudge sneaks inside your heart.",
+        "story": "Every morning at dawn, ten-year-old Kavin ticked off his notebook of good-habit rules: fold the sleeping mat, line up his sandals, greet elders politely. Out on the swept brick courtyard, his cousin Nila swiftly drew an eight-pointed peacock kolam in crisp rice flour. A sour tightness pinched Kavin's chest, wishing a gust of wind would blur her lines. Nearby, his older sister wiped black soot from the inside of a brass oil lamp before lighting the wick. Watching the clear flame steady itself, Kavin quietly erased the scowl from his face and added a new top line to his notebook: keep the heart clean of envy.",
+        "kural_narration": {
+          "tamil_line1": "ஒழுக்காறாக் கொள்க ஒருவன்தன் நெஞ்சத்து",
+          "tamil_line2": "அழுக்காறு இலாத இயல்பு.",
+          "pronunciation_syllables": "O-zhuk-kaa-raak Kol-ka O-ru-van-dhan Nen-jath-thu | A-zhuk-kaa-ru I-laa-dha I-yal-pu",
+          "iso_15919": "oḻukkāṟāk koḷka oruvaṉtaṉ neñcattu / aḻukkāṟu ilāta iyalpu.",
+          "recitation_cadence_note": "Calm, poised morning cadence (~88 BPM). Articulate 'Ozhukkaaraak · kolka · oruvandhan · nenjaththu' with steady clarity, pause gently at the line break, and land warmly on 'Azhukkaaru · ilaadha · iyalpu'."
+        },
+        "kid_friendly_meaning": "Opening Chapter Seventeen on freedom from envy, poet Thiruvalluvar teaches that good manners and daily discipline aren't only outside habits. Treating an unenvying, generous heart as our main rule of life is the truest form of good conduct.",
+        "memorable_closing_line": "A heart free of envy is the very first rule of good conduct."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm tactile 2.5D/3D South Indian dawn courtyard animation with soft chalky rice-flour textures, glowing polished brass highlights, and gentle morning mist.",
+          "color_palette": [
+            "#E07A5F (Terracotta Courtyard Brick)",
+            "#F2CC8F (Polished Brass Lamp Gold)",
+            "#81B29A (Morning Neem Leaf Sage)",
+            "#3D405B (Slate Notebook Ink)",
+            "#FAF9F6 (Crisp Rice-Flour White)"
+          ],
+          "character_design": "Kavin (age 10): neat cotton kurta, pocket rule-notebook tucked under one arm, observant dark eyes. Cousin Nila (age 9): braided hair with ribbon, deftly pinching rice flour for a peacock kolam. Older sister seated by a traditional brass kuthuvilakku oil lamp.",
+          "motion_graphics_and_icons": "Hand-lettered checklist ticks hovering over neat sandals, a smoky green smudge cloud near Kavin's chest dissolving into warm lamp-gold light, and a radiant Olai Chuvadi palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Quiet dawn tanpura drone and soft plucked acoustic guitar (88 BPM); subtle low cello tension when Kavin scowls at the kolam; clears at 0:18 into bright bamboo flute and bell harmonics, leading into classical veena at 0:24 and a warm uplifting acoustic cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp pencil check-tick on paper + soft morning koel call"
+            },
+            {
+              "time": "0:06",
+              "cue": "Fine whisper of rice flour sifting onto swept courtyard stone"
+            },
+            {
+              "time": "0:12",
+              "cue": "Soft cotton cloth polishing brass lamp + match lighting steady wick"
+            },
+            {
+              "time": "0:19",
+              "cue": "Pencil scribbling a fresh top rule + warm resonant chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple bell harmonic + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle brass chime + warm morning breeze rustle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with deep slate outline, warm cream fill, and '#F2CC8F' brass-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of ten-year-old Kavin's crisp checklist of good habits beside neatly aligned sandals, while a faint smoky green smudge icon flickers over a heart doodle.",
+            "graphics_and_overlays": "Checklist card: 'Neat Shoes ✓ Polite Words ✓ — Inside the Heart?'",
+            "audio_and_sfx": "Crisp pencil tick + subtle curious chime.",
+            "on_screen_caption_en": "Good manners shine outside, until envy smudges the heart."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "In the dawn courtyard, Nila finishes a symmetrical white peacock kolam. Kavin watches from the steps, brow furrowing as he clutches his rule notebook tightly.",
+            "graphics_and_overlays": "Tiny stormy scowl-cloud hovering beside Kavin's shoulder.",
+            "audio_and_sfx": "Soft rice-flour swish + low muted cello pluck.",
+            "on_screen_caption_en": "Kavin kept every neat rule, yet felt sour over Nila's kolam."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin notices his older sister wiping dark soot out of a brass lamp bowl before lighting the wick; once clean inside, the golden flame glows bright and steady.",
+            "graphics_and_overlays": "Soft golden light rings expanding from the clean brass bowl.",
+            "audio_and_sfx": "Cloth-on-brass polish sound + warm match-flame glow.",
+            "on_screen_caption_en": "A lamp only shines clearly when the soot inside is wiped away."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin relaxes his shoulders, compliments Nila's peacock feathers with a genuine nod, and writes '1. Keep an unenvying heart' at the very top of his notebook.",
+            "graphics_and_overlays": "Golden rule banner rising into the unfurling palm-leaf scroll.",
+            "audio_and_sfx": "Warm bamboo flute phrase + crisp pencil write.",
+            "on_screen_caption_en": "Keeping the heart free of envy became his number-one rule!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls above the sunlit kolam and glowing brass lamp. Each Tamil seer lights up in 4+3 cadence with a bouncing golden flame marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden lamp-flame highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam pulse accompanying Kural recitation.",
+            "on_screen_caption_en": "ஒழுக்காறாக் கொள்க ஒருவன்தன் நெஞ்சத்து / அழுக்காறு இலாத இயல்பு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-to-whole illustration showing outer good habits (helping hands, tidy desk, polite greeting) anchored around a clear, glowing gold heart free of jealousy.",
+            "graphics_and_overlays": "Clean diagram: 'Clear Unenvying Heart = True Rule of Good Conduct (Ozhukkaaru)'",
+            "audio_and_sfx": "Gentle uplifting strings and flute harmony.",
+            "on_screen_caption_en": "Thiruvalluvar says an unenvying heart is true daily discipline."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kavin adds a tiny border dot beside Nila's kolam at her invitation, closing his neat rulebook in the warm morning sun to loop cleanly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #161 · Chapter 17: Not Envying'.",
+            "audio_and_sfx": "Warm acoustic guitar chord + soft brass bell chime.",
+            "on_screen_caption_en": "A heart free of envy is the very first rule of good conduct."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 161,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அதிகாலைக் கோலம், பித்தளை குத்துவிளக்கின் உட்புறக் கரியைத் துடைத்துத் திரியேற்றும் அமைதியான வீட்டுக் காட்சியின் வழியே, 'அழுக்காறு இலாத இயல்பே சிறந்த ஒழுக்க நெறி' என்ற பரிமேலழகர் மற்றும் மு.வ உரைக் கருத்தைக் குழந்தைகளுக்கு இயல்பாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "பணிவான பேச்சும் நேர்த்தியான பழக்கமும் வெளியே அழகுதான்; ஆனால் நெஞ்சுக்குள் பொறாமைக் கரி படிந்தால்?",
+          "story": "தினமும் விடியற்காலையில் பத்து வயது கவின் தன் குறிப்பேட்டில் நல்ல பழக்கங்களை வரிசையாகக் குறித்துக்கொள்வான்: பாயை மடித்து வைப்பது, செருப்பை நேராக அடுக்குவது, பெரியவர்களை வணங்குவது. வாசலில் அவன் தங்கை நிலா அரிசி மாவால் அழகான மயில் கோலம் போட்டதைப் பார்த்ததும், கவின் மனசுக்குள் சின்னப் பொறாமை எட்டிப் பார்த்தது. பக்கத்தில் அக்கா பித்தளை விளக்கின் உட்புறக் கரியைச் சுத்தமாகத் துடைத்துத் தீபம் ஏற்றினாள். சுடர் தெளிவாக எரிவதைப் பார்த்த கவின், தன் குறிப்பேட்டின் முதல் வரியில் புதிதாக எழுதினான்: மனத்தில் பொறாமை இல்லாமல் வாழ்வது.",
+          "kural_recitation": {
+            "tamil_text": "ஒழுக்காறாக் கொள்க ஒருவன்தன் நெஞ்சத்து\nஅழுக்காறு இலாத இயல்பு.",
+            "native_pronunciation_guide": "ஒழுக்-கா-றாக் · கொள்-க · ஒரு-வன்-தன் · நெஞ்-சத்-து | அழுக்-கா-று · இலா-த · இயல்-பு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அழுக்காறாமை அதிகாரத்தின் முதல் குறளில் திருவள்ளுவர் ஒரு முக்கியமான உண்மையைச் சொல்கிறார். வெளிப்புறப் பழக்கங்கள் மட்டும் ஒழுக்கம் ஆகாது; தன் நெஞ்சத்தில் பொறாமை இல்லாமல் வாழும் தூய இயல்பையே ஒவ்வொருவரும் முதன்மையான ஒழுக்க நெறியாகக் கடைப்பிடிக்க வேண்டும்.",
+          "closing_line": "நெஞ்சில் பொறாமை இல்லாதிருப்பதே நாம் போற்ற வேண்டிய முதல் ஒழுக்கம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "வெளியே நல்ல பழக்கம் சரி; நெஞ்சுக்குள் பொறாமைக் கரி படிந்தால்?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நிலாவின் அழகான மயில் கோலத்தைப் பார்த்துக் கவினுக்குப் பொறாமை வந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "உள்ளே இருக்கும் கரியைத் துடைத்தால்தான் விளக்கு தெளிவாக ஒளிரும்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மனத்தில் பொறாமை இல்லாதிருப்பதே கவினின் முதல் விதியானது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒழுக்காறாக் கொள்க ஒருவன்தன் நெஞ்சத்து / அழுக்காறு இலாத இயல்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பொறாமை இல்லாத உள்ளமே சிறந்த ஒழுக்க நெறி என்கிறார் வள்ளுவர்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நெஞ்சில் பொறாமை இல்லாதிருப்பதே நாம் போற்றும் முதல் ஒழுக்கம்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 161,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Connects Thiruvalluvar's pairing of 'ozhukkaaru' (disciplined good conduct) and 'azhukkaaru ilaadha iyalpu' (an unenvying nature) to a quiet morning routine of kolam drawing and cleaning a brass oil lamp from the inside.",
+          "hook_0_to_3s": "Polite words and neat shoes look great, until a hidden smudge sneaks inside your heart.",
+          "story": "Every morning at dawn, ten-year-old Kavin ticked off his notebook of good-habit rules: fold the sleeping mat, line up his sandals, greet elders politely. Out on the swept brick courtyard, his cousin Nila swiftly drew an eight-pointed peacock kolam in crisp rice flour. A sour tightness pinched Kavin's chest, wishing a breeze would blur her lines. Nearby, his older sister wiped black soot from the inside of a brass lamp before lighting the wick. Watching the clear flame steady itself, Kavin let his frown fade and wrote a new top line in his notebook: keep the heart clean of envy.",
+          "kural_recitation": {
+            "tamil_text": "ஒழுக்காறாக் கொள்க ஒருவன்தன் நெஞ்சத்து\nஅழுக்காறு இலாத இயல்பு.",
+            "native_pronunciation_guide": "O-zhuk-kaa-raak KOL-ka O-ru-van-dhan NEN-jath-thu / A-zhuk-kaa-ru I-laa-dha I-yal-pu"
+          },
+          "meaning": "Opening Chapter Seventeen on freedom from envy, poet Thiruvalluvar reminds us that good conduct isn't only about outward rules. Cherishing a heart completely free from jealousy should be practiced as our very first rule of virtuous living.",
+          "closing_line": "A heart free of envy is the very first rule of good conduct.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Good manners shine outside, until envy smudges the heart."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin kept every neat rule, yet felt sour over Nila's kolam."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "A lamp only shines clearly when the soot inside is wiped away."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Keeping the heart free of envy became his number-one rule!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒழுக்காறாக் கொள்க ஒருவன்தன் நெஞ்சத்து / அழுக்காறு இலாத இயல்பு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Thiruvalluvar says an unenvying heart is true daily discipline."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "A heart free of envy is the very first rule of good conduct."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 162,
+      "chapter_number": 17,
+      "chapter_name_tamil": "அழுக்காறாமை",
+      "chapter_name_english": "Not Envying",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Old Jeweler's Empty Silver Bowl",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Among every rare treasure or blessing a person can earn, nothing compares to having a heart free of envy toward everyone—including rivals.",
+      "master_script": {
+        "hook_0_to_3s": "A ruby, a sea-pearl, and an empty silver bowl gleamed on the old jeweler's table.",
+        "story": "In Madurai's ancient gem lane, master jeweler Muthu tested two apprentices, eleven-year-old Valli and her sharpest rival Chezhiyan, with a final riddle: 'Point to the rarest treasure in this room.' Chezhiyan solved the opening weight puzzle first, winning the crowd's applause. Instead of sulking, Valli clapped whole-heartedly for her competitor's quick thinking, her eyes genuinely clear of resentment. Catching her reaction in the polished silver bowl, Master Muthu placed the bowl in Valli's hands. Gems can be bought, he explained, whereas cheering even a rival without a speck of envy is a blessing beyond compare.",
+        "kural_narration": {
+          "tamil_line1": "விழுப்பேற்றின் அஃதொப்பது இல்லையார் மாட்டும்",
+          "tamil_line2": "அழுக்காற்றின் அன்மை பெறின்.",
+          "pronunciation_syllables": "Vi-zhup-pet-rin Aq-dhop-pa-dhu Il-lai-yaar Maat-tum | A-zhuk-kaat-rin An-mai Pe-rin",
+          "iso_15919": "viḻuppēṟṟiṉ aḵtoppatu illaiyār māṭṭum / aḻukkāṟṟiṉ aṉmai peṟiṉ.",
+          "recitation_cadence_note": "Regal, clear storytelling cadence (~90 BPM). Articulate the subtle Ayutha Ezhuthu in 'Aq-dhop-pa-dhu' crisply, give thoughtful weight to 'illaiyaar maattum' (toward anyone at all), and finish gracefully on 'azhukkaatrin anmai perin'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks us to imagine all the greatest prizes and blessings in the world. If a person gains the rare gift of feeling zero envy toward anyone—friend, stranger, or competitor—no other treasure on earth can match its worth.",
+        "memorable_closing_line": "No jewel on earth shines brighter than a heart that envies no one at all."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich classical South Indian folktale 2.5D/3D storybook look with carved teakwood pillars, velvet gem trays, warm oil-lantern reflections, and mirror-bright silver highlights.",
+          "color_palette": [
+            "#9B2226 (Madurai Pigeon-Blood Ruby)",
+            "#C0C5CE (Mirror-Polished Silver Bowl)",
+            "#E9C46A (Lantern Sandstone Gold)",
+            "#1D3557 (Deep Velvet Indigo)",
+            "#F4F1DE (Gulf-of-Mannar Pearl Cream)"
+          ],
+          "character_design": "Valli (age 11): keen eyes, indigo artisan apron over mustard pavadai-sattai, calm confident posture. Chezhiyan (age 11): sharp-witted rival apprentice holding brass balance scales. Master Muthu: silver-haired gem-cutter with round spectacles.",
+          "motion_graphics_and_icons": "Floating riddle question runes over the ruby, pearl, and silver bowl; mirror ripple inside the silver bowl reflecting Valli's clear golden heart; luminous Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Mysterious santoor and soft tabla pulse (92 BPM) for the bazaar riddle; warm clarinet and harp lift at 0:11 when Valli applauds her rival; transitions to classical veena and flute at 0:24; closes with a noble chamber-strings flourish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crystalline gem chime + velvet box lid opening"
+            },
+            {
+              "time": "0:07",
+              "cue": "Brass balance scale click + appreciative murmur and Valli's crisp handclaps"
+            },
+            {
+              "time": "0:14",
+              "cue": "Resonant silver-bowl ring shimmering across the workshop"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm tanpura swell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Clear bell harmonic + sparkling treasure chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with deep indigo outline, pearl-cream fill, and '#E9C46A' gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of three velvet cushions on a carved teak table: a glowing red ruby, a lustrous white pearl, and an empty mirror-bright silver bowl.",
+            "graphics_and_overlays": "Floating folktale riddle tag: 'WHICH IS THE RAREST TREASURE?'",
+            "audio_and_sfx": "Sparkling santoor arpeggio + crystal gem chime.",
+            "on_screen_caption_en": "A ruby, a pearl, and an empty bowl sat on the jeweler's table."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rival apprentice Chezhiyan balances tiny brass weights first while watchers nod; camera shifts to eleven-year-old Valli standing right beside her toughest competitor.",
+            "graphics_and_overlays": "Subtle vs-badge 'Rival Test' dissolving as Valli claps sincerely.",
+            "audio_and_sfx": "Brass scale clink + Valli's clear, steady applause.",
+            "on_screen_caption_en": "When her rival solved round one first, Valli cheered him sincerely."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Master Muthu tilts the empty silver bowl so its mirror surface reflects Valli's clear, unclouded face and hands the bowl directly to her.",
+            "graphics_and_overlays": "Silver reflection glowing with a warm golden unenvying-heart emblem.",
+            "audio_and_sfx": "Pure silver-bowl ring + warm harp chord.",
+            "on_screen_caption_en": "The empty silver bowl reflected the real treasure: zero envy!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Chezhiyan grins in respect as both apprentices peer into the gleaming bowl, watching a golden light ribbon rise to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Callout: 'Free of Envy Toward Everyone = Greatest Blessing (Vizhupperu)'",
+            "audio_and_sfx": "Gentle bamboo flute melody lifting upward.",
+            "on_screen_caption_en": "Being free from envy toward anyone outshines every rare gem."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An ornate Olai Chuvadi scroll unfurls across the lantern-lit gem workshop. Tamil seers illuminate in 4+3 cadence with a bouncing silver-gold pearl marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + pearl karaoke marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and santoor accompanying Kural recitation.",
+            "on_screen_caption_en": "விழுப்பேற்றின் அஃதொப்பது இல்லையார் மாட்டும் / அழுக்காற்றின் அன்மை பெறின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A grand balance scale weighs chests of rubies, crowns, and trophies on one side against a single radiant, envy-free heart on the other—and the pure heart outweighs them all.",
+            "graphics_and_overlays": "Visual equation: 'Zero Envy Toward Anyone > All Worldly Prizes'",
+            "audio_and_sfx": "Warm orchestral strings + gentle scale-tip chime.",
+            "on_screen_caption_en": "No prize on earth equals a heart free of envy toward everyone."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Valli sets the gleaming silver bowl back beside the ruby and pearl on the teak table as lantern light glints across all three, looping seamlessly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #162 · Chapter 17: Not Envying'.",
+            "audio_and_sfx": "Noble string cadence + crystalline silver chime.",
+            "on_screen_caption_en": "No jewel shines brighter than a heart that envies no one at all."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 162,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பழங்கால மதுரை நவரத்தினக் கடைப் புதிர் கதையின் வழியாக, போட்டியாளரிடம்கூட ('யார் மாட்டும்' — பகைவர் மாட்டும் எனப் பரிமேலழகர் குறிப்பது போல்) பொறாமை கொள்ளாத உயர்ந்த பண்பே உலகின் ஈடு இணையற்ற செல்வம் என்பதை உணர்த்துகிறது.",
+          "hook_0_to_3s": "மாணிக்கம், கடல் முத்து, வெறும் வெள்ளிப் பாத்திரம்—முதிய நகை ஆசாரியின் மேசையில் மூன்றும் மின்னின.",
+          "story": "மதுரை இரத்தின வீதியில் தலைமை ஆசாரி முத்து, பதினொரு வயது வள்ளிக்கும் அவளுடைய கடும் போட்டியாளன் செழியனுக்கும் ஒரு புதிர் வைத்தார்: 'இந்த அறையிலேயே மிக அரிய செல்வம் எது?' முதல் எடைக் கணக்கைச் செழியன் முந்தித் தீர்த்ததும், வள்ளி முகம் சுளிக்காமல் மனதாரக் கைதட்டிப் பாராட்டினாள். பளபளப்பான வெள்ளிப் பாத்திரத்தில் வள்ளியின் தெளிவான முகத்தைப் பார்த்த ஆசாரி, அந்தப் பாத்திரத்தை அவளிடமே கொடுத்தார். முத்தையும் மாணிக்கத்தையும் விலைக்கு வாங்கலாம்; ஆனால் போட்டியாளரிடம்கூடப் பொறாமை இல்லாத உள்ளமே இணையற்ற பேறு என்றார்.",
+          "kural_recitation": {
+            "tamil_text": "விழுப்பேற்றின் அஃதொப்பது இல்லையார் மாட்டும்\nஅழுக்காற்றின் அன்மை பெறின்.",
+            "native_pronunciation_guide": "விழுப்-பேற்-றின் · அஃ-தொப்-ப-து · இல்-லை-யார் · மாட்-டும் | அழுக்-காற்-றின் · அன்-மை · பெறின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவர் வாழ்வில் பெறக்கூடிய உயர்ந்த செல்வங்களையும் சிறப்புகளையும் எண்ணிப் பாருங்கள் என்கிறார் திருவள்ளுவர். நண்பர், அயலார், போட்டியாளர் என யாரிடத்திலும் துளியும் பொறாமை இல்லாத பண்பை ஒருவர் பெற்றுவிட்டால், அதற்கு இணையான சிறந்த பேறு உலகில் வேறொன்றும் இல்லை.",
+          "closing_line": "யாரிடமும் பொறாமை கொள்ளாத உள்ளத்தை விடப் பிரகாசமான இரத்தினம் உலகில் இல்லை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மாணிக்கம், முத்து, வெறும் வெள்ளிப் பாத்திரம் மேசையில் மின்னின."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "போட்டியாளன் செழியன் வென்றதும் வள்ளி மனதாரக் கைதட்டிப் பாராட்டினாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "வெள்ளிப் பாத்திரம் காட்டிய உண்மையான செல்வம்: பொறாமையற்ற மனம்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "யாரிடமும் பொறாமை கொள்ளாத பண்பே நவரத்தினங்களை விட உயர்ந்தது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "விழுப்பேற்றின் அஃதொப்பது இல்லையார் மாட்டும் / அழுக்காற்றின் அன்மை பெறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "யாரிடத்தும் பொறாமை இல்லாதிருப்பதற்கு இணையான பேறு வேறில்லை!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பொறாமை இல்லாத உள்ளத்தை விட உயர்ந்த இரத்தினம் எதுவுமில்லை."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 162,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Dramatizes Parimelazhagar's emphasis on 'yaar maattum' (toward anyone at all, even competitors) and 'vizhupperu' (supreme blessing/treasure) through a classic Madurai gem-master's apprentice riddle.",
+          "hook_0_to_3s": "A ruby, a sea-pearl, and an empty silver bowl gleamed on the old jeweler's table.",
+          "story": "In Madurai's old gem bazaar, master jeweler Muthu tested two apprentices, eleven-year-old Valli and her sharpest rival Chezhiyan, with one riddle: 'Find the rarest treasure in this room.' When Chezhiyan solved the opening weight puzzle first, Valli didn't sulk. She clapped whole-heartedly for her competitor's quick thinking, without a trace of resentment. Catching her clear reflection in the silver bowl, Master Muthu placed it in Valli's hands. Jewels can be bought, he told them, whereas cheering even a rival without envy is a treasure nothing else can match.",
+          "kural_recitation": {
+            "tamil_text": "விழுப்பேற்றின் அஃதொப்பது இல்லையார் மாட்டும்\nஅழுக்காற்றின் அன்மை பெறின்.",
+            "native_pronunciation_guide": "Vi-zhup-PET-rin Aq-DHOP-pa-dhu IL-lai-yaar MAAT-tum / A-zhuk-KAAT-rin AN-mai PE-rin"
+          },
+          "meaning": "Thiruvalluvar asks us to weigh every wonderful prize and blessing in life. If someone gains the rare quality of holding zero envy toward anyone at all—whether friend, neighbor, or rival—there is no greater treasure in the world.",
+          "closing_line": "No jewel on earth shines brighter than a heart that envies no one at all.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A ruby, a pearl, and an empty bowl sat on the jeweler's table."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "When her rival solved round one first, Valli cheered him sincerely."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The empty silver bowl reflected the real treasure: zero envy!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Being free from envy toward anyone outshines every rare gem."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "விழுப்பேற்றின் அஃதொப்பது இல்லையார் மாட்டும் / அழுக்காற்றின் அன்மை பெறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "No prize on earth equals a heart free of envy toward everyone."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "No jewel shines brighter than a heart that envies no one at all."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 163,
+      "chapter_number": 17,
+      "chapter_name_tamil": "அழுக்காறாமை",
+      "chapter_name_english": "Not Envying",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Weaverbird Who Turned His Back on the Reeds",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Resenting someone else's thriving instead of celebrating it only blocks your own path to goodness and prosperity.",
+      "master_script": {
+        "hook_0_to_3s": "High on a swaying palmyra frond, a little weaverbird crossed his wings in a grumpy huff.",
+        "story": "Along a breezy riverbank, neighbor weaverbird Ponni finished weaving a snug, rain-tight golden nest from supple sweet-grass fibers. One branch over, Manjal stared at her handiwork with narrowed eyes. Too envious to chirp a single note of praise, he deliberately flew the opposite way from the sunny reed bank where Ponni gathered grass, pecking brittle dry twigs instead. By afternoon his half-built nest sagged with gaps. Swallowing his pride, Manjal fluttered over to admire Ponni's tight knots, and she gladly led him straight to the strongest river reeds.",
+        "kural_narration": {
+          "tamil_line1": "அறன்ஆக்கம் வேண்டாதான் என்பான் பிறனாக்கம்",
+          "tamil_line2": "பேணாது அழுக்கறுப் பான்.",
+          "pronunciation_syllables": "A-ran-aak-kam Ven-taa-dhaan En-paan Pi-ran-aak-kam | Pe-naa-dhu A-zhuk-ka-rup Paan",
+          "iso_15919": "aṟaṉākkam vēṇṭātāṉ eṉpāṉ piṟaṉākkam / pēṇātu aḻukkaṟup pāṉ.",
+          "recitation_cadence_note": "Lively, rhythmic fable cadence (~92 BPM). Highlight the rhyming balance between 'Aranaakkam' (virtue and one's own prosperity) and 'Piranaakkam' (another's prosperity), landing crisply on 'penaadhu azhukkarup paan'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar points out a funny truth: when someone refuses to be happy for a neighbor's success and feels jealous instead, they act just like a person who doesn't want goodness or growth in their own life either.",
+        "memorable_closing_line": "When you refuse to celebrate someone else's growth, you shut the door on your own."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant nature-fable 2.5D/3D storybook animation with woven golden grass textures, sunlit emerald palmyra fronds, and sparkling riverside reeds.",
+          "color_palette": [
+            "#F4A261 (Woven Sweet-Grass Amber)",
+            "#2A9D8F (Riverbank Reed Teal)",
+            "#E9C46A (Baya Weaverbird Crown Yellow)",
+            "#6D597A (Sulky Twig Dusk Violet)",
+            "#FEFAE0 (Sunlit Sky Cream)"
+          ],
+          "character_design": "Manjal: plump baya weaverbird with bright yellow crown feathers, expressive ruffled wings, and a comically stubborn beak. Ponni: nimble neighbor weaverbird weaving neat golden figure-eight grass knots on a swaying palmyra leaf.",
+          "motion_graphics_and_icons": "Crisp golden weave-sparkles around Ponni's nest, drooping brittle twig icons around sulking Manjal, glowing green pathway arrows pointing toward thriving river reeds, and an Olai Chuvadi palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Playful woodwind and plucked mandolin river-fable theme (96 BPM); comical bassoon grumble as Manjal turns his back; brightens with cheerful flute trills when he praises Ponni; serene classical veena at 0:24; breezy pastoral finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Ruffled feather puff + comical grumpy chirp on a swaying palm leaf"
+            },
+            {
+              "time": "0:06",
+              "cue": "Snug grass-fiber weaving zip vs. dry brittle twig snap"
+            },
+            {
+              "time": "0:14",
+              "cue": "Friendly two-note bird trill + lush river-reed rustle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle river chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful twin weaverbird harmony + soft breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with deep forest-slate outline, sunlit cream fill, and '#E9C46A' weaverbird-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "High on a swaying palmyra frond, yellow-crowned weaverbird Manjal crosses his wings in a grumpy huff while a sturdy golden nest swings cheerfully next door.",
+            "graphics_and_overlays": "Tiny ruffled-feather grumble icon over Manjal's head.",
+            "audio_and_sfx": "Feather puff + comical bassoon note.",
+            "on_screen_caption_en": "High on a palm frond, a little weaverbird crossed his wings in a huff."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Refusing to admire neighbor Ponni's rain-tight nest, envious Manjal flies away from her lush reed bank and tries poking dry, snapping twigs into a saggy frame.",
+            "graphics_and_overlays": "Split arrow showing Manjal turning away from 'Strong Reeds' toward 'Brittle Twigs'.",
+            "audio_and_sfx": "Dry twig snaps + sagging nest creak.",
+            "on_screen_caption_en": "Too jealous to praise Ponni's nest, Manjal avoided her reed patch."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Looking at his leaky nest, Manjal drops his grudge, hops over to chirp appreciation for Ponni's neat figure-eight knots, and Ponni happily gestures toward tall golden reeds below.",
+            "graphics_and_overlays": "Sparkling musical chirp notes turning into golden grass ribbons.",
+            "audio_and_sfx": "Bright flute trill + welcoming bird chirp.",
+            "on_screen_caption_en": "Once he celebrated Ponni's craft, she showed him the best reeds!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Both weaverbirds carry supple golden blades up to the palmyra tree as a shimmering strand of sunlit grass unfurls into the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Banner: 'Welcoming Others' Growth Opens Your Own Goodness & Growth!'",
+            "audio_and_sfx": "Warm acoustic mandolin and flute swell.",
+            "on_screen_caption_en": "Envying another's success only blocks your own goodness and growth."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An Olai Chuvadi scroll unfurls between two swaying palmyra fronds above the sparkling river. Tamil seers glow in 4+3 rhythm with a bouncing golden feather marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden feather karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying Kural recitation.",
+            "on_screen_caption_en": "அறன்ஆக்கம் வேண்டாதான் என்பான் பிறனாக்கம் / பேணாது அழுக்கறுப் பான்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated garden scene where cheering another creature's blooming branch lets sunlight reach both branches, whereas pulling a shade-curtain of envy leaves one's own branch in shadow.",
+            "graphics_and_overlays": "Icon comparison: 'Envy Others' Growth ➔ Lose Virtue & Growth | Celebrate Others ➔ Thrive Together'",
+            "audio_and_sfx": "Gentle uplifting strings and woodwinds.",
+            "on_screen_caption_en": "Envying a neighbor's success is like saying no to your own thriving."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Manjal tucks a final golden grass loop into his sturdy new nest beside Ponni's on the swaying palmyra frond, looping smoothly back to the tree in Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #163 · Chapter 17: Not Envying'.",
+            "audio_and_sfx": "Cheerful twin chirp + bright pastoral chord.",
+            "on_screen_caption_en": "Refusing to celebrate another's growth shuts the door on your own."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 163,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆற்றங்கரைப் பனைமரத்தில் கூடு கட்டும் தூக்கணாங்குருவிகளின் நீதிக்கதை வழியாக, பிறர் உயர்வைக் கண்டு மகிழாமல் பொறாமைப்படுபவன் தனக்குரிய அறத்தையும் ஆக்கத்தையும் தானே வேண்டாம் என்று தடுப்பவன் ஆகிறான் என்ற வள்ளுவர் கருத்தை விளக்குகிறது.",
+          "hook_0_to_3s": "ஆடும் பனை ஓலையின் உச்சியில் சின்னத் தூக்கணாங்குருவி ஒன்று கோபமாய்ச் சிறகை மடக்கி அமர்ந்திருந்தது.",
+          "story": "ஆற்றங்கரைப் பனைமரத்தில் பக்கத்துக் குருவி பொன்னி, வளைந்து கொடுக்கும் பசும்புல்லால் மழைக்கு நனையாத உறுதியான கூட்டைப் பின்னி முடித்தது. அடுத்த கிளையிலிருந்த மஞ்சள் குருவிக்கு அதைப் பாராட்ட மனமே வரவில்லை. பொறாமையால் பொன்னி புல் எடுத்த ஆற்றங்கரைப் பக்கம் போகாமல், காய்ந்த குச்சிகளைப் பொறுக்கிச் சொருகியது; மதியத்திற்குள் அதன் கூடு தொங்கிப் போனது. தன் பிடிவாதத்தை விட்டுவிட்டுப் பொன்னியின் அழகான முடிச்சுகளை மஞ்சள் குருவி பாராட்டியதும், பொன்னி மகிழ்ச்சியோடு உறுதியான நாணல் புல் இருக்கும் இடத்தைக் காட்டியது.",
+          "kural_recitation": {
+            "tamil_text": "அறன்ஆக்கம் வேண்டாதான் என்பான் பிறனாக்கம்\nபேணாது அழுக்கறுப் பான்.",
+            "native_pronunciation_guide": "அறன்-ஆக்-கம் · வேண்-டா-தான் · என்-பான் · பிறன்-ஆக்-கம் | பே-ணா-து · அழுக்-கறுப் · பான் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மற்றவர்களுடைய வளர்ச்சியையும் நன்மையையும் கண்டு மனம் மகிழாமல் பொறாமைப்படுகிறவன், உண்மையில் தனக்கே நல்ல அறமும் முன்னேற்றமும் வேண்டாம் என்று மறுப்பவனைப் போன்றவன் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "பிறர் வளர்ச்சியைக் கொண்டாட மறுப்பது நம் சொந்த வளர்ச்சிக்கே கதவை மூடுவதாகும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பனை ஓலையில் மஞ்சள் தூக்கணாங்குருவி முகத்தைத் திருப்பிக்கொண்டு அமர்ந்தது."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பொன்னியின் கூட்டைப் பார்த்துப் பொறாமைப்பட்டுக் காய்ந்த குச்சிகளைப் பொறுக்கியது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பொன்னியின் திறமையைப் பாராட்டியதும் உறுதியான நாணல் புல் கிடைத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பிறர் உயர்வில் பொறாமை கொள்வது நம் சொந்த நன்மையையே தடுக்கும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறன்ஆக்கம் வேண்டாதான் என்பான் பிறனாக்கம் / பேணாது அழுக்கறுப் பான்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிறர் ஆக்கத்தைப் போற்றாதவன் தன் அறத்தையும் ஆக்கத்தையும் இழப்பான்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பிறர் வளர்ச்சியைப் போற்ற மறுப்பது நம் வளர்ச்சிக்கே கதவை மூடுவதாகும்."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 163,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a pure animal fable of two baya weaverbirds (thookkanaanguruvi) weaving nests on a riverside palmyra tree to illustrate how failing to rejoice in another's prosperity ('piranaakkam penaadhu') turns away one's own virtue and thriving ('aranaakkam').",
+          "hook_0_to_3s": "High on a swaying palmyra frond, a little weaverbird crossed his wings in a grumpy huff.",
+          "story": "Along a breezy riverbank, neighbor weaverbird Ponni finished weaving a snug, rain-tight golden nest from supple sweet-grass fibers. One branch over, Manjal stared at her handiwork with narrowed eyes. Too envious to chirp a single note of praise, he deliberately flew away from the sunny reed bank where Ponni gathered grass, pecking brittle dry twigs instead. By afternoon his half-built nest sagged full of gaps. Swallowing his pride, Manjal fluttered over to admire Ponni's tight knots, and she gladly led him straight to the strongest river reeds.",
+          "kural_recitation": {
+            "tamil_text": "அறன்ஆக்கம் வேண்டாதான் என்பான் பிறனாக்கம்\nபேணாது அழுக்கறுப் பான்.",
+            "native_pronunciation_guide": "A-ran-AAK-kam VEN-taa-dhaan EN-paan Pi-ran-AAK-kam / PE-naa-dhu A-zhuk-ka-rup PAAN"
+          },
+          "meaning": "Thiruvalluvar shares a sharp insight: anyone who fails to rejoice in a neighbor's good fortune and envies it instead is acting like someone who does not want goodness or true growth for themselves either.",
+          "closing_line": "When you refuse to celebrate someone else's growth, you shut the door on your own.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "High on a palm frond, a little weaverbird crossed his wings in a huff."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Too jealous to praise Ponni's nest, Manjal avoided her reed patch."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Once he celebrated Ponni's craft, she showed him the best reeds!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Envying another's success only blocks your own goodness and growth."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறன்ஆக்கம் வேண்டாதான் என்பான் பிறனாக்கம் / பேணாது அழுக்கறுப் பான்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Envying a neighbor's success is like saying no to your own thriving."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Refusing to celebrate another's growth shuts the door on your own."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 164,
+      "chapter_number": 17,
+      "chapter_name_tamil": "அழுக்காறாமை",
+      "chapter_name_english": "Not Envying",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Hands Off the Kite Spool!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Wise people never let envy push them into unfair deeds, because they think ahead and see the harm and disgrace that crooked actions bring.",
+      "master_script": {
+        "hook_0_to_3s": "'Psst, just tangle one loop on her kite spool so ours wins!' whispered Rohan.",
+        "story": "Up on the breezy apartment terrace, nine-year-old Tarun and his friend Rohan watched classmate Farah's bright dragon-tail kite climb higher than every kite on the block. While Farah stepped aside for water, her spare wooden spool rested right beside Rohan's sneaker. Rohan nudged Tarun to knot her string before round two. Tarun paused and pictured what would happen next: a snapped kite crashing into thorny branches, broken trust on the terrace, and the ugly sting of cheating. 'Not a chance,' Tarun said firmly, stepping back. 'Sabotage wrecks our own name. Come on, let's ask Farah how she balanced that tail.'",
+        "kural_narration": {
+          "tamil_line1": "அழுக்காற்றின் அல்லவை செய்யார் இழுக்காற்றின்",
+          "tamil_line2": "ஏதம் படுபாக்கு அறிந்து.",
+          "pronunciation_syllables": "A-zhuk-kaat-rin Al-la-vai Sey-yaar I-zhuk-kaat-rin | E-dham Pa-tu-paak-ku A-rin-dhu",
+          "iso_15919": "aḻukkāṟṟiṉ allavai ceyyār iḻukkāṟṟiṉ / ētam paṭupākku aṟintu.",
+          "recitation_cadence_note": "Clear, resolute cadence (~90 BPM). Emphasize the crisp internal rhyme between 'Azhukkaatrin' (out of envy) and 'Izhukkaatrin' (along the crooked path of wrongdoing), landing thoughtfully on 'edham patupaakku arindhu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar explains how wise people handle a flash of jealousy: they never do anything unfair or harmful out of envy, because they look ahead and clearly understand the trouble, shame, and hurt that follow a wrong path.",
+        "memorable_closing_line": "Wise minds never let jealousy steer them onto a crooked road."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp sky-bright 2.5D/3D rooftop terrace animation with fluttering paper kites, taut cotton string lines, comic thought-bubble foresight panels, and golden afternoon clouds.",
+          "color_palette": [
+            "#219EBC (Breezy Terrace Sky Blue)",
+            "#FB8500 (Dragon-Tail Kite Tangerine)",
+            "#FFB703 (Afternoon Sunbeam Gold)",
+            "#4A4E69 (Rooftop Parapet Slate)",
+            "#F1FAEE (Cloud-Wisp White)"
+          ],
+          "character_design": "Tarun (age 9): striped polo t-shirt, holding a turquoise kite reel, thoughtful steady gaze. Rohan (age 9): baseball cap turned sideways, mischievous nudge turning sheepish. Farah (age 9): cheerful kite-maker with a long-tailed tangerine paper kite.",
+          "motion_graphics_and_icons": "Fast-forward comic thought-cloud showing tangled string -> crashed kite -> shame, snapped cleanly away by Tarun's 'NOPE' hand wave; aerodynamic tail-balance arrows; glowing Olai Chuvadi scroll in the sky."
+        },
+        "audio_direction": {
+          "bgm": "Crisp acoustic guitar and light snare breeze-groove (98 BPM); sneaky muted pizzicato during Rohan's whisper; decisive warm horn and guitar strum when Tarun refuses; serene classical veena and flute at 0:24; soaring joyful kite-sky finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Hushed sneaker shuffle + paper kite fluttering briskly in the wind"
+            },
+            {
+              "time": "0:08",
+              "cue": "Quick rewind/fast-forward thought-bubble 'whoosh-clank!' as Tarun thinks ahead"
+            },
+            {
+              "time": "0:15",
+              "cue": "Firm shoe step back + friendly terrace chatter as Farah shares kite-tail tips"
+            },
+            {
+              "time": "0:24",
+              "cue": "Breezy wind-chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Two kites swooping upward in crisp wind + bright guitar harmonic"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with deep navy outline, crisp white fill, and '#FFB703' sunbeam-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "On a windy rooftop terrace, Rohan points slyly at an unattended wooden kite spool while a bright tangerine dragon-tail kite soars high overhead.",
+            "graphics_and_overlays": "Whisper speech-tag: 'JUST TANGLE ONE LOOP...?'",
+            "audio_and_sfx": "Sneaky pizzicato pluck + brisk kite flutter.",
+            "on_screen_caption_en": "'Psst, tangle one loop on her kite spool so ours wins!' said Rohan."
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nine-year-old Tarun looks from Farah's high-flying kite to her spare spool; above him, a fast-forward thought bubble previews a snapped kite in thorns and broken trust.",
+            "graphics_and_overlays": "Thought-preview strip: 'Crooked Trick ➔ Ruined Kite ➔ Shame & Hurt'",
+            "audio_and_sfx": "Fast-forward thought whoosh + low warning marimba tap.",
+            "on_screen_caption_en": "Tarun looked ahead and saw the mess a jealous trick would cause."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Tarun firmly pulls Rohan back from the spool; instead, both boys walk over to Farah, who happily shows them how two extra paper ribbons steady a kite tail.",
+            "graphics_and_overlays": "Clean green checkmark over 'Fair Play' + tail-balance diagram.",
+            "audio_and_sfx": "Confident guitar chord + cheerful paper-ribbon rustle.",
+            "on_screen_caption_en": "'No sabotage!' Tarun chose fair play and asked how she balanced it."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Tarun and Rohan launch their newly balanced turquoise kite cleanly alongside Farah's tangerine kite, their strings tracing golden arcs toward the unfurling scroll.",
+            "graphics_and_overlays": "Callout: 'Know the Harm of Wrong Paths ➔ Never Act Unfairly Out of Envy'",
+            "audio_and_sfx": "Soaring bamboo flute over gentle terrace breeze.",
+            "on_screen_caption_en": "Seeing where wrong paths lead keeps wise minds away from unfair acts."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls against the blue sky framed by gently bobbing paper kites. Tamil seers glow in 4+3 cadence with a bouncing golden kite-diamond marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden kite marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft percussion accompanying Kural recitation.",
+            "on_screen_caption_en": "அழுக்காற்றின் அல்லவை செய்யார் இழுக்காற்றின் / ஏதம் படுபாக்கு அறிந்து."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Fork-in-the-road rooftop chalk map: a crooked thorny path labeled 'Envy & Unfair Tricks' is crossed out, while a clear sunlit path labeled 'Wisdom & Fair Effort' climbs skyward.",
+            "graphics_and_overlays": "Visual guide: 'Wise People See Trouble Ahead ➔ Refuse Envious Wrongdoing'",
+            "audio_and_sfx": "Uplifting strings and bright acoustic strum.",
+            "on_screen_caption_en": "Wise people never do wrong out of envy, knowing the harm it brings."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Tarun, Rohan, and Farah fly three colorful kites side by side in the golden afternoon breeze, panning smoothly down to the neat wooden spool to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #164 · Chapter 17: Not Envying'.",
+            "audio_and_sfx": "Crisp skyward kite swoosh + bright acoustic finish.",
+            "on_screen_caption_en": "Wise minds never let jealousy steer them onto a crooked road."
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 164,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மொட்டைமாடியில் காற்றாடி விடும் இரண்டு நண்பர்கள் பெரியவர் யாரும் அறிவுரை சொல்லாமலே தங்களுக்குள் பேசி நேர்மையான முடிவை எடுக்கும் காட்சியின் மூலம், 'இழுக்காற்றின் ஏதம் படுபாக்கு அறிந்து அழுக்காற்றின் அல்லவை செய்யார்' என்ற குறள் கருத்தை உயிர்ப்பிக்கிறது.",
+          "hook_0_to_3s": "'ஏய் தருண், அவ நூல்கண்டில் ஒரே ஒரு முடிச்சு போட்டுடு, நம்ம காற்றாடிதான் ஜெயிக்கும்!' என்று கிசுகிசுத்தான் ரோகன்.",
+          "story": "காற்றடிக்கும் மொட்டைமாடியில் ஒன்பது வயது தருணும் ரோகனும், சக மாணவி ஃபராவின் நீள வால் காற்றாடி எல்லாவற்றையும் விட உயரப் பறப்பதைப் பார்த்தார்கள். ஃபரா தண்ணீர் குடிக்க நகர்ந்தபோது, அவளுடைய நூல்கண்டு ரோகன் காலருகே இருந்தது. அடுத்த சுற்றுக்கு முன் நூலைச் சிக்க வைத்துவிடலாம் என்று ரோகன் தூண்டினான். தருண் ஒரு நொடி யோசித்தான்: நூல் அறுந்து முள்மரத்தில் விழும் காற்றாடி, உடைந்து போகும் நட்பு, ஏமாற்றிய அவமானம் எல்லாம் கண்முன் தெரிந்தன. 'வேண்டவே வேண்டாம், குறுக்கு வழி நமக்குத்தான் அவமானம். வா, வாலை எப்படிச் சமன் செய்தாள் என்று அவளிடமே கேட்போம்!' என்று ரோகனை அழைத்துச் சென்றான் தருண்.",
+          "kural_recitation": {
+            "tamil_text": "அழுக்காற்றின் அல்லவை செய்யார் இழுக்காற்றின்\nஏதம் படுபாக்கு அறிந்து.",
+            "native_pronunciation_guide": "அழுக்-காற்-றின் · அல்-ல-வை · செய்-யார் · இழுக்-காற்-றின் | ஏ-தம் · படு-பாக்-கு · அறிந்-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பொறாமை என்னும் தவறான வழியில் நடந்தால் நமக்குத் துன்பமும் பழியும்தான் வந்து சேரும் என்பதை முன்னதாகவே தெளிவாக அறிந்திருப்பதால், அறிவுடையவர்கள் ஒருபோதும் பொறாமையால் அறமல்லாத தீய செயல்களைச் செய்ய மாட்டார்கள் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "தீய வழியின் துன்பத்தை அறிந்தவர் பொறாமையால் ஒருபோதும் தவறு செய்ய மாட்டார்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'அவ நூல்கண்டில் ஒரு முடிச்சு போட்டுடு, நாம ஜெயிக்கலாம்!' என்றான் ரோகன்."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பொறாமையால் செய்யும் சூழ்ச்சி தரும் பழியைத் தருண் முன்னே யோசித்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "'குறுக்கு வழி வேண்டாம்!' என நேர்மையாகக் காற்றாடி நுட்பத்தைக் கேட்டான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தவறான வழியின் துன்பம் அறிந்தால் மனம் தீமைப் பக்கம் போகாது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அழுக்காற்றின் அல்லவை செய்யார் இழுக்காற்றின் / ஏதம் படுபாக்கு அறிந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "துன்பம் வரும் என்பதை அறிந்து அறிவுடையோர் பொறாமையால் தீமை செய்யார்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "அறிவுடைய மனம் பொறாமையால் ஒருபோதும் குறுக்கு வழியில் செல்லாது."
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 164,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's insight—that wise people refuse unfair deeds ('allavai seyyaar') out of envy because they foresee the harm of transgression ('izhukkaatrin edham patupaakku arindhu')—through realistic peer-to-peer kite-terrace banter without any adult lecture.",
+          "hook_0_to_3s": "'Psst, just tangle one loop on her kite spool so ours wins!' whispered Rohan.",
+          "story": "Up on the breezy apartment terrace, nine-year-old Tarun and his friend Rohan watched classmate Farah's dragon-tail kite climb higher than every kite on the block. While Farah stepped aside for water, her spare wooden spool rested right by Rohan's sneaker. Rohan nudged Tarun to knot her string before round two. Tarun paused and pictured what comes next: a snapped kite crashing into thorny branches, broken trust, and the sting of cheating. 'Not a chance,' Tarun said firmly, stepping back. 'Sabotage wrecks our own name. Come on, let's ask Farah how she balanced that tail.'",
+          "kural_recitation": {
+            "tamil_text": "அழுக்காற்றின் அல்லவை செய்யார் இழுக்காற்றின்\nஏதம் படுபாக்கு அறிந்து.",
+            "native_pronunciation_guide": "A-zhuk-KAAT-rin AL-la-vai SEY-yaar I-zhuk-KAAT-rin / E-dham PA-tu-paak-ku A-rin-dhu"
+          },
+          "meaning": "Thiruvalluvar explains why truly wise people never let jealousy push them into unfair tricks or mean words: they think ahead and clearly understand the trouble, shame, and harm that come from taking a crooked path.",
+          "closing_line": "Wise minds never let jealousy steer them onto a crooked road.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'Psst, tangle one loop on her kite spool so ours wins!' said Rohan."
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Tarun looked ahead and saw the mess a jealous trick would cause."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "'No sabotage!' Tarun chose fair play and asked how she balanced it."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Seeing where wrong paths lead keeps wise minds away from unfair acts."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அழுக்காற்றின் அல்லவை செய்யார் இழுக்காற்றின் / ஏதம் படுபாக்கு அறிந்து."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Wise people never do wrong out of envy, knowing the harm it brings."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Wise minds never let jealousy steer them onto a crooked road."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 165,
+      "chapter_number": 17,
+      "chapter_name_tamil": "அழுக்காறாமை",
+      "chapter_name_english": "Not Envying",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Sideways Sack-Race Tumble!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "People who carry envy need no outside opponents to defeat them; even when everyone else leaves them completely unharmed, their own jealousy trips them up.",
+      "master_script": {
+        "hook_0_to_3s": "How can you lose a sack race when nobody on the field gets in your way?",
+        "story": "At the school playground carnival, twelve-year-old Boopathi hopped briskly inside his burlap sack down a wide-open chalk lane. Not a single racer bumped or bothered him; everyone minded their own track. Two lanes over, though, Arivu hit a springy kangaroo rhythm. Instead of watching his own path, Boopathi craned his neck sideways, glaring in jealousy at every bounce Arivu took. Hop-twist-wobble! Boopathi's left shoe snagged his own sack seam, spun him past a rubber cone, and plopped him nose-first into a basket of soft marigold petals. Brushing orange petals off his eyebrows with a sheepish chuckle, Boopathi saw the truth: zero rivals tripped him—his own sideways envy did the whole job.",
+        "kural_narration": {
+          "tamil_line1": "அழுக்காறு உடையார்க்கு அதுசாலும் ஒன்னார்",
+          "tamil_line2": "வழுக்கியும் கேடீன் பது.",
+          "pronunciation_syllables": "A-zhuk-kaa-ru U-tai-yaark-ku A-dhu-saa-lum On-naar | Va-zhuk-ki-yum Ke-teen Pa-dhu",
+          "iso_15919": "aḻukkāṟu uṭaiyārkku atucālum oṉṉār / vaḻukkiyum kēṭīṉ patu.",
+          "recitation_cadence_note": "Witty, crisp classical cadence (~92 BPM). Give pointed emphasis to 'adhu saalum' (that envy alone is plenty!) before delivering 'onnaar vazhukkiyum keteen padhu' with lively clarity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar delivers a witty warning: someone who holds onto envy doesn't even need enemies or opponents to bring trouble. Even if rivals leave them completely alone, their own jealousy is more than enough to trip them into ruin.",
+        "memorable_closing_line": "Nobody needs an opponent to trip them when jealousy ties their own shoelaces together!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive slapstick 2.5D/3D playground carnival animation with lively squash-and-stretch hops, textured burlap sacks, fluttering festival buntings, and bright marigold petal bursts.",
+          "color_palette": [
+            "#FF9F1C (Festival Marigold Orange)",
+            "#2EC4B6 (Carnival Bunting Turquoise)",
+            "#CB997E (Woven Burlap Sack Tan)",
+            "#588157 (Playground Lawn Green)",
+            "#FFFFFF (Crisp Chalk-Lane White)"
+          ],
+          "character_design": "Boopathi (age 12): lanky, animated eyebrows, sports jersey tucked into a bouncy jute sack, neck comically craned sideways. Arivu (age 12): focused, cheerful hopper two lanes away keeping eyes forward.",
+          "motion_graphics_and_icons": "Dotted sideways laser-glare arrows from Boopathi's eyes while a curved wobble-spiral forms around his ankles, soft marigold petal confetti burst, and a glowing Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Bouncy comedic tuba, xylophone, and acoustic percussion carnival march (106 BPM); funny slide-whistle wobble and soft 'poof!' tumble at 0:13; shifts smoothly at 0:24 into poised classical Tamil veena and mridangam; wraps with a cheerful brass-and-marimba wink at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rhythmic burlap-sack 'boing-boing!' hops + festive playground whistle"
+            },
+            {
+              "time": "0:08",
+              "cue": "Comical creaking-neck turn + xylophone tiptoe wobble"
+            },
+            {
+              "time": "0:13",
+              "cue": "Cartoon spin-whoosh + soft cushioned 'plop!' into fluffy marigold petals"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Playful tuba-marimba button + friendly chuckle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly font with deep forest-navy outline, crisp white fill, and '#FF9F1C' marigold-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Twelve-year-old Boopathi spins mid-hop inside a burlap sack in a completely empty, wide-open chalk lane with zero obstacles anywhere near him.",
+            "graphics_and_overlays": "Freeze-frame comic arrow pointing to empty lane: 'ZERO OBSTACLES... STILL TRIPPING?!'",
+            "audio_and_sfx": "Bouncy tuba boing + record-scratch xylophone gliss.",
+            "on_screen_caption_en": "How do you lose a sack race when nobody gets in your way?"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Every racer hops peacefully in separate lanes, yet Boopathi twists his head ninety degrees sideways to glare enviously at Arivu's smooth kangaroo bounces.",
+            "graphics_and_overlays": "Sideways green dotted glare-line while Boopathi's feet drift crooked.",
+            "audio_and_sfx": "Rhythmic sack hops + comical creaky neck-turn sound.",
+            "on_screen_caption_en": "Boopathi glared sideways at Arivu instead of watching his own lane!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Hop-twist-wobble! Boopathi's shoe tangles his own sack hem, spinning him past a soft cone straight into a giant basket of fluffy orange marigold petals!",
+            "graphics_and_overlays": "Swirling marigold petal poof + comic stars turning into petals.",
+            "audio_and_sfx": "Slide-whistle spin + cushioned petal 'poof-plop!'",
+            "on_screen_caption_en": "Wobble, spin, plop! His own sideways jealousy tripped him into marigolds!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Sitting up with marigold petals balanced on his nose, Boopathi laughs at himself as a golden petal drifts skyward and unfurls into the palm-leaf scroll.",
+            "graphics_and_overlays": "Banner: 'No Rivals Needed — Envy Trips Its Own Owner!'",
+            "audio_and_sfx": "Good-natured chuckle + warm flute transition.",
+            "on_screen_caption_en": "Nobody bumped him; his own envy did all the tripping by itself."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "An Olai Chuvadi scroll unfurls over the festive bunting-lined field. Tamil seers illuminate in 4+3 cadence with a bouncing golden marigold-blossom marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + marigold karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying Kural recitation.",
+            "on_screen_caption_en": "அழுக்காறு உடையார்க்கு அதுசாலும் ஒன்னார் / வழுக்கியும் கேடீன் பது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split cartoon panel: on the left, opponents walk away peacefully doing nothing; on the right, a green envy-cloud ties the envious runner's own shoelaces together.",
+            "graphics_and_overlays": "Visual summary: 'Even If Rivals Do Nothing ➔ Envy Alone Brings Ruin (Adhu Saalum)'",
+            "audio_and_sfx": "Playful pizzicato strings rising into warm brass harmony.",
+            "on_screen_caption_en": "Even if opponents leave you alone, envy by itself brings downfall."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Boopathi dusts off the last marigold petal, pulls his sack back up at the chalk line with eyes facing straight ahead, looping cleanly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #165 · Chapter 17: Not Envying'.",
+            "audio_and_sfx": "Cheerful carnival marimba button + bright whistle.",
+            "on_screen_caption_en": "Who needs rivals to trip you when jealousy ties your own shoelaces!"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 165,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளி விளையாட்டு விழாவின் சாக்குப் பை ஓட்ட நகைச்சுவைக் காட்சியின் வழியே, 'பொறாமை உடையவர்க்கு வேறு பகைவர் வேண்டா; பகைவர் தீங்கு செய்யாவிட்டாலும் அந்தப் பொறாமையே கேட்டைத் தந்துவிடும்' என்ற மு.வ மற்றும் பரிமேலழகர் உரையைச் சுவையாகப் புரிய வைக்கிறது.",
+          "hook_0_to_3s": "மைதானத்தில் யாருமே குறுக்கே வராதபோது, சாக்குப் பை ஓட்டத்தில் ஒருவன் எப்படித் தோற்க முடியும்?",
+          "story": "பள்ளி விளையாட்டு விழாவில் பன்னிரண்டு வயது பூபதி தன் தனிச் சுண்ணாம்புக் கோட்டுக்குள் சாக்குப் பையில் துள்ளிக் குதித்து ஓடினான். யாரும் அவனை இடிக்கவும் இல்லை, தடுக்கவும் இல்லை. ஆனால் இரண்டு கோடு தள்ளி ஓடிய அறிவு கங்காரு போலத் துள்ளுவதைப் பார்த்ததும், பூபதி தன் வழியைப் பார்க்காமல் கழுத்தைத் திருப்பிப் பொறாமையோடு முறைத்துக்கொண்டே குதித்தான். தடுமாறிச் சுழன்று, நேராகக் சாமந்திப் பூக்கூடைக்குள் பொத்தென்று விழுந்தான்! மூக்கில் ஒட்டிய பூவிதழ்களைத் தட்டிவிட்டுச் சிரித்த பூபதிக்கு உண்மை புரிந்தது—யாரும் அவனைத் தள்ளிவிடவில்லை; அவன் பொறாமையே அவனைக் கவிழ்த்துவிட்டது!",
+          "kural_recitation": {
+            "tamil_text": "அழுக்காறு உடையார்க்கு அதுசாலும் ஒன்னார்\nவழுக்கியும் கேடீன் பது.",
+            "native_pronunciation_guide": "அழுக்-கா-று · உடை-யார்க்-கு · அது-சா-லும் · ஒன்-னார் | வழுக்-கி-யும் · கே-டீன் · பது (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மனத்தில் பொறாமை கொண்டவர்களுக்கு அவர்களை வீழ்த்த வெளியே பகைவர்களே தேவையில்லை என்கிறார் திருவள்ளுவர். எதிரிகள் தீங்கு செய்யாமல் விட்டுவிட்டாலும்கூட, அவர்களுக்குள் இருக்கும் பொறாமையே தவறாமல் தோல்வியையும் கேட்டையும் தேடித் தந்துவிடும்!",
+          "closing_line": "தன் காலையே கட்டிப்போடும் பொறாமை இருக்கும்போது வேறு எதிரி எதற்கு!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "யாரும் குறுக்கே வராத சாக்கு ஓட்டத்தில் எப்படி விழ முடியும்?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தன் வழியைப் பார்க்காமல் அறிவைப் பொறாமையோடு திரும்பிப் பார்த்தான் பூபதி!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கால் சிக்கிச் சுழன்று சாமந்திப் பூக்கூடைக்குள் பொத்தென்று விழுந்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "யாரும் தடுக்கவில்லை; அவன் பொறாமையே அவனைத் தடுக்கி விழ வைத்தது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அழுக்காறு உடையார்க்கு அதுசாலும் ஒன்னார் / வழுக்கியும் கேடீன் பது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பகைவர் தீங்கு செய்யாவிட்டாலும் பொறாமையே ஒருவருக்குக் கேடு தரும்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "தன் காலையே கட்டிப்போடும் பொறாமை இருக்கும்போது வேறு பகை எதற்கு!"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 165,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's sharp maxim—'adhu saalum, onnaar vazhukkiyum keteen padhu' (envy alone suffices to ruin a person even if rivals never touch them)—into a lighthearted playground sack-race slapstick mishap.",
+          "hook_0_to_3s": "How can you lose a sack race when nobody on the field gets in your way?",
+          "story": "At the school playground carnival, twelve-year-old Boopathi hopped briskly inside his burlap sack down a wide-open chalk lane. Not a single racer bumped or bothered him; everyone minded their own track. Two lanes over, though, Arivu hit a springy kangaroo rhythm. Instead of watching his own path, Boopathi craned his neck sideways, glaring in jealousy at every bounce Arivu took. Hop-twist-wobble! Boopathi's left shoe snagged his own sack seam, spun him past a rubber cone, and plopped him nose-first into a basket of soft marigold petals. Brushing petals off his eyebrows with a sheepish chuckle, Boopathi realized zero rivals tripped him—his own sideways envy did the whole job.",
+          "kural_recitation": {
+            "tamil_text": "அழுக்காறு உடையார்க்கு அதுசாலும் ஒன்னார்\nவழுக்கியும் கேடீன் பது.",
+            "native_pronunciation_guide": "A-zhuk-KAA-ru U-tai-YAARK-ku A-dhu-SAA-lum ON-naar / Va-ZHUK-ki-yum KE-teen PA-dhu"
+          },
+          "meaning": "Thiruvalluvar gives a witty warning: people who carry envy inside their hearts don't need any outside opponents to defeat them. Even if rivals leave them completely unharmed, their own jealousy is plenty enough to trip them up.",
+          "closing_line": "Nobody needs an opponent to trip them when jealousy ties their own shoelaces together!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "How do you lose a sack race when nobody gets in your way?"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Boopathi glared sideways at Arivu instead of watching his own lane!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Wobble, spin, plop! His own sideways jealousy tripped him into marigolds!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Nobody bumped him; his own envy did all the tripping by itself."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அழுக்காறு உடையார்க்கு அதுசாலும் ஒன்னார் / வழுக்கியும் கேடீன் பது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even if opponents leave you alone, envy by itself brings downfall."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Who needs rivals to trip you when jealousy ties your own shoelaces!"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 166,
+      "chapter_number": 17,
+      "chapter_name_tamil": "அழுக்காறாமை",
+      "chapter_name_english": "Not Envying",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Crow Who Envied a Gift to the Sparrows",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Grudging the gifts and kindness given to others harms not only the envious heart, it strips away shared warmth, food, and security from one's own circle.",
+      "master_script": {
+        "hook_0_to_3s": "\"Caw! Stop dropping figs to those sparrows!\" screeched Kari the crow from the highest banyan branch.",
+        "story": "Old Banyan Tree gently shook down ripe red figs and fluffy silk-cotton so a wet little sparrow family could eat and line their nest before the monsoon chill. Even though Kari's own twig-basket was already full, he bristled with envy watching someone else receive a gift! Flapping furiously, Kari yanked and rattled the giving branch to block the sparrows—and accidentally tipped his own family's woven basket right into the rushing stream below! Away floated their stored berries and warm cotton lining. Shivering beside his hungry cousins, Kari realized his grudge against a neighbor's gift had left his own nest bare.",
+        "kural_narration": {
+          "tamil_line1": "கொடுப்பது அழுக்கறுப்பான் சுற்றம் உடுப்பதூஉம்",
+          "tamil_line2": "உண்பதூஉம் இன்றிக் கெடும்.",
+          "pronunciation_syllables": "Ko-dup-pa-dhu A-zhuk-ka-rup-paan Sut-ram U-dup-pa-dhoo-um | Un-pa-dhoo-um In-drik Ke-dum",
+          "iso_15919": "koṭuppatu aḻukkaṟuppāṉ cuṟṟam uṭuppatūum / uṇpatūum iṉṟik keṭum.",
+          "recitation_cadence_note": "Clear, cautionary storytelling rhythm (~88 BPM). Articulate the classical alapedai elongated vowels in 'உடுப்பதூஉம்' ('uduppadhoo-um') and 'உண்பதூஉம்' ('unpadhoo-um') smoothly and musically across the 4+3 seer pattern, landing firmly on 'இன்றிக் கெடும்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar warns against one of the sharpest forms of envy: getting upset when someone else receives help or a gift. When a person begrudges generosity shown to others, they cut off goodwill everywhere, hurting even their own family's comfort, warmth, and daily bread.",
+        "memorable_closing_line": "When you cheer for gifts given to others, warmth and plenty stay home with you too."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush 2.5D illustrated forest-fable animation with textured banyan bark, papery silk-cotton fluff, jewel-red figs, and atmospheric pre-monsoon cloudlight breaking into warm sunbeams.",
+          "color_palette": [
+            "#2D6A4F (Banyan Canopy Green)",
+            "#D90429 (Ripe Banyan Fig Red)",
+            "#3D405B (Glossy Crow Slate)",
+            "#F4A261 (Warm Nest Amber)",
+            "#FAF3DD (Silk-Cotton Cream)"
+          ],
+          "character_design": "Kari the crow: glossy blue-black feathers, expressive arched brow ridges, perched beside a woven twig-and-cotton family pouch with three younger cousin crows; down on a lower twig, a tiny brown sparrow family tucking fluffy white kapok fibers around their chicks.",
+          "motion_graphics_and_icons": "Prickly green envy-sparks snapping off Kari's wings, gentle golden gift-arrows accompanying falling figs, comical splash-ripples as the seed basket tumbles, and a glowing Olai Chuvadi scroll suspended between mossy banyan roots."
+        },
+        "audio_direction": {
+          "bgm": "Starts with lively woodwind and tabla-rim forest mischief (102 BPM); tenses with agitated plucked strings during Kari's branch-shaking tantrum; settles into classical Tamil nadaswaram-softened bamboo flute and veena at 0:24; finishes with warm acoustic marimba harmony at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp crow 'caw!' + rustle of heavy banyan leaves"
+            },
+            {
+              "time": "0:05",
+              "cue": "Soft 'plop-poof' of figs and cotton fluff landing in sparrow nest"
+            },
+            {
+              "time": "0:12",
+              "cue": "Frantic wing-flaps + creaking branch rattle + comical tumble 'whoosh-splash!'"
+            },
+            {
+              "time": "0:19",
+              "cue": "Chilly breeze whistle + contrite low crow chirp"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Friendly sparrow-and-crow duet trill + warm harp arpeggio"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-third safe zone. Bold rounded storybook font with deep forest-slate stroke, cream fill, and '#F4A261' warm amber active-word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of Kari the crow puffing out his chest on a high banyan limb, glaring down and screeching as soft cotton tufts and red figs drift past him toward tiny sparrows below.",
+            "graphics_and_overlays": "Spiky comic speech burst: 'STOP GIVING THEM GIFTS!'",
+            "audio_and_sfx": "Indignant crow caw + crisp woodblock snap.",
+            "on_screen_caption_en": "\"Stop dropping figs to those sparrows!\" screeched Kari. 🐦‍⬛"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Wide shot showing Kari's own cousin-nest already brimming with berries and fluffy cotton, yet Kari scowls green with envy watching the shivering sparrow family catch a single fig.",
+            "graphics_and_overlays": "Split badge: 'Kari's Nest: FULL' vs. green squiggle over his head: 'Still jealous!'",
+            "audio_and_sfx": "Gentle leaf rustle shifting into grumpy bassoon notes.",
+            "on_screen_caption_en": "Kari's nest was full, yet he envied the sparrows getting help."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kari stomps and shakes the banyan branch to block more figs from falling—jolting his own family's twig basket off its fork so their berries and warm cotton lining splash into the stream!",
+            "graphics_and_overlays": "Motion arc tracking the tumbling basket + 'WHOOSH—SPLASH!' water droplets.",
+            "audio_and_sfx": "Branch creak + frantic wing beats + comical stream splash.",
+            "on_screen_caption_en": "Shaking the branch knocked his own family's food and lining away!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kari and his shivering cousin-crows huddle in their bare twig frame while golden light rises from the kind Banyan canopy, forming the glowing palm-leaf scroll.",
+            "graphics_and_overlays": "Fading icons of cotton ('warmth/clothing') and berries ('food') dissolving into golden scroll light.",
+            "audio_and_sfx": "Cool breeze sigh transitioning to serene bamboo flute.",
+            "on_screen_caption_en": "Grudging another's gift left his own circle cold and hungry."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls across the emerald banyan roots. Each Tamil seer lights up in 4+3 cadence with a glowing fig-leaf marker highlighting the musical elongated vowels.",
+            "graphics_and_overlays": "Canonical Tamil couplet on golden palm leaf + seer-by-seer karaoke glow.",
+            "audio_and_sfx": "Classical veena and mridangam soft pulse accompanying clear Kural recitation.",
+            "on_screen_caption_en": "கொடுப்பது அழுக்கறுப்பான் சுற்றம் உடுப்பதூஉம் / உண்பதூஉம் இன்றிக் கெடும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "The kind sparrows flutter up carrying dry cotton tufts back to Kari's cousins; humbled, Kari bows his beak and helps pass figs down to younger birds across the tree.",
+            "graphics_and_overlays": "Visual contrast diagram: 'Envy Others' Gifts ➔ Lose Shared Support' vs. 'Rejoice in Giving ➔ Everyone Thrives!'",
+            "audio_and_sfx": "Warm acoustic strings + gentle marimba melody.",
+            "on_screen_caption_en": "Envying kindness shown to others harms even our own loved ones."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Sunbeams break through the clouds over a cozy, cotton-lined banyan canopy where crows and sparrows share ripe figs side by side, framing the high branch cleanly for Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #166 · Chapter 17: Not Envying' + golden banyan leaf.",
+            "audio_and_sfx": "Cheerful bird chorus + bright harp flourish.",
+            "on_screen_caption_en": "Cheer for gifts given to others, and plenty stays home with you! 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 166,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆலமரத்துப் பழங்களும் இலவம் பஞ்சும் கொண்ட பறவைக் கதையின் வழியே, பிறருக்குக் கொடுப்பதைக் கண்டு பொறாமைப்பட்டால் தன் சுற்றத்திற்கும் உணவும் கதகதப்பும் இல்லாமல் போகும் என்ற வள்ளுவரின் கருத்தைக் குழந்தைகளுக்கு மென்மையாக விளக்குகிறது.",
+          "hook_0_to_3s": "\"கா! அந்தச் சிட்டுக்குருவிகளுக்கு ஆலம்பழம் போடாதே!\" என்று உச்சி கிளையிலிருந்து கத்தியது கரி என்ற காகம்.",
+          "story": "மழைக் குளிரில் நடுங்கிய சின்னச் சிட்டுக்குருவிக் குடும்பத்திற்குப் பழங்களும் மெத்தென்ற இலவம் பஞ்சும் உதிர்த்தது முதிய ஆலமரம். கரியின் கூட்டில் ஏற்கனவே நிறைய பழங்கள் இருந்தும், மற்றவர்களுக்கு உதவி கிடைப்பதைக் கண்டு அதற்குப் பொறாமை பொங்கியது! குருவிகளுக்குப் பழம் விழக்கூடாது என்று கிளையை ஆவேசமாக உலுக்கியதில், கரியின் குடும்பக் கூடையே தலைகுப்புறக் கவிழ்ந்து கீழே ஓடிய ஓடையில் விழுந்துவிட்டது! சேமித்த பழங்களும் கதகதப்பான பஞ்சும் நீரோடு போய்விட்டன. பசியோடும் குளிரோடும் நடுங்கிய தன் சுற்றத்தைப் பார்த்தபோதுதான், பிறருக்குக் கிடைக்கும் உதவியைப் பார்த்துப் பொறாமைப்பட்டது தன் குடும்பத்தையே பாதித்துவிட்டது என்று கரிக்குப் புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "கொடுப்பது அழுக்கறுப்பான் சுற்றம் உடுப்பதூஉம்\nஉண்பதூஉம் இன்றிக் கெடும்.",
+            "native_pronunciation_guide": "கொடுப்ப · தழுக்கறுப்பான் · சுற்ற · முடுப்பதூஉ | முண்பதூஉ · மின்றிக் · கெடும் (4 + 3 சீர் இன்னிசை அளபெடைச் சந்தம்)"
+          },
+          "meaning": "மற்றவர்களுக்கு அன்போடு கொடுக்கப்படும் உதவியையோ பரிசையோ பார்த்து ஒருவன் பொறாமைப்பட்டால், அந்தத் தீய குணம் அவனை மட்டுமல்ல, அவனைச் சார்ந்திருக்கும் குடும்பத்தாரையும் உணவுக்கும் உடைக்கும் தவிக்க வைத்துவிடும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "பிறருக்குக் கிடைக்கும் உதவியைக் கண்டு மகிழ்ந்தால் நம் வீட்டிலும் அன்பும் வளமும் நிலைத்திருக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"குருவிகளுக்குப் பழம் போடாதே!\" என்று கத்தியது காகம். 🐦‍⬛"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தன் கூடு நிறைந்திருந்தும் குருவிகளுக்கு உதவி கிடைத்ததில் பொறாமை!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கிளையை உலுக்கியதில் தன் குடும்ப உணவும் பஞ்சும் ஓடையில் விழுந்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பிறர் பெறும் உதவியை வெறுத்ததால் தன் சுற்றமே குளிரில் வாடியது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொடுப்பது அழுக்கறுப்பான் சுற்றம் உடுப்பதூஉம் / உண்பதூஉம் இன்றிக் கெடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிறருக்குக் கொடுப்பதைக் கண்டு பொறாமைப்பட்டால் சுற்றமும் துன்பப்படும்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பிறர் நலம் கண்டு மகிழ்ந்தால் நம் இல்லத்திலும் வளம் நிலைக்கும்! 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 166,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's vivid warning about losing 'உடுப்பதூஉம் உண்பதூஉம்' (clothing and food for one's kin) into a gentle banyan-tree bird fable where envying a neighbor's gift costs a crow flock its warm cotton nest-lining and stored berries.",
+          "hook_0_to_3s": "\"Caw! Stop dropping figs to those sparrows!\" screeched Kari the crow from the highest banyan branch.",
+          "story": "Old Banyan Tree gently shook down ripe red figs and fluffy silk-cotton so a wet little sparrow family could eat and line their nest before the rain. Even though Kari's own basket was already full, he bristled with envy watching someone else receive a gift! Flapping furiously, Kari rattled the branch to block the sparrows, and accidentally tipped his own family's woven basket right into the stream below! Away floated their stored berries and warm cotton lining. Shivering beside his hungry cousins, Kari realized his grudge against a neighbor's gift had left his own nest bare.",
+          "kural_recitation": {
+            "tamil_text": "கொடுப்பது அழுக்கறுப்பான் சுற்றம் உடுப்பதூஉம்\nஉண்பதூஉம் இன்றிக் கெடும்.",
+            "native_pronunciation_guide": "KO-dup-pa-dhu UH-zhuk-ka-rup-paan SUT-ram OO-dup-pa-dhoo-um / OON-pa-dhoo-um IN-drik KE-dum"
+          },
+          "meaning": "Poet Thiruvalluvar warns against getting upset when someone else receives help or a gift. When a person begrudges generosity shown to others, that bitter habit ruins shared goodwill and hurts even their own family's warmth, comfort, and daily food.",
+          "closing_line": "When you cheer for gifts given to others, warmth and plenty stay home with you too.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Stop dropping figs to those sparrows!\" screeched Kari. 🐦‍⬛"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kari's nest was full, yet he envied the sparrows getting help."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Shaking the branch knocked his own family's food and lining away!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Grudging another's gift left his own circle cold and hungry."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கொடுப்பது அழுக்கறுப்பான் சுற்றம் உடுப்பதூஉம் / உண்பதூஉம் இன்றிக் கெடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Envying kindness shown to others harms even our own loved ones."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Cheer for gifts given to others, and plenty stays home with you! 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 167,
+      "chapter_number": 17,
+      "chapter_name_tamil": "அழுக்காறாமை",
+      "chapter_name_english": "Not Envying",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Why Lady Good Fortune Walked Next Door",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "When envy twists a person's mind, radiant Good Fortune turns away in displeasure and leaves them to gloomy Misfortune instead.",
+      "master_script": {
+        "hook_0_to_3s": "Old Tamil folktales say Lady Good Fortune has a gloomy older sister, and one sour habit makes them trade places.",
+        "story": "On Festival Street stood two potter workshops. Whenever shoppers praised Velan's painted clay lamps, his neighbor Senguttuvan burned with envy. Instead of shaping his own clay, Senguttuvan slammed his wooden shutters, grumbled through the cracks, and let his wheel gather cobwebs. In the old village tale, radiant Thirumagal—Lady Good Fortune—paused at Senguttuvan's smoky doorway. Displeased by his envious scowl, she pointed out his dusty shop to her gloomy elder sister, Lady Misfortune, and walked straight next door where Velan cheerfully applauded every neighbor's craft!",
+        "kural_narration": {
+          "tamil_line1": "அவ்வித்து அழுக்காறு உடையானைச் செய்யவள்",
+          "tamil_line2": "தவ்வையைக் காட்டி விடும்.",
+          "pronunciation_syllables": "Av-vith-thu A-zhuk-kaa-ru U-dai-yaa-naich Chey-ya-val | Thav-vai-yaik Kaat-ti Vi-dum",
+          "iso_15919": "avvittu aḻukkāṟu uṭaiyāṉaic ceyyavaḷ / tavvaiyaik kāṭṭi viṭum.",
+          "recitation_cadence_note": "Poised, folkloric cadence (~88 BPM). Give crisp geminated consonant weight to 'அவ்வித்து' ('avviththu') and 'தவ்வையைக்' ('thavvaiyaik'), letting 'செய்யவள்' glow brightly at the end of line 1 before the decisive close 'காட்டி விடும்'."
+        },
+        "kid_friendly_meaning": "Using a classic Tamil poetic image, Thiruvalluvar says 'Seyyaval'—radiant Lady Prosperity—cannot bear a heart twisted by envy. When someone spends their energy resenting others' success, Good Fortune walks out and hands their neglected life over to her elder sister, gloomy Misfortune.",
+        "memorable_closing_line": "Keep envy out of your workshop, and Good Fortune will happily stay for tea."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm folk-art 2.5D storybook animation inspired by South Indian terracotta pottery, brass oil lamps, and glowing lotus-gold vs. dusty cobweb-grey atmospheric lighting.",
+          "color_palette": [
+            "#C85A32 (Terracotta Clay Orange)",
+            "#FFB703 (Lotus Lamp Gold)",
+            "#6C757D (Cobweb Shutter Grey)",
+            "#4A7C59 (Sour Smoke Moss)",
+            "#FFF8E7 (Warm Lime-Plaster Cream)"
+          ],
+          "character_design": "Senguttuvan: middle-aged potter in clay-smudged dhoti peering sourly through slatted shutters; Velan: cheerful potter painting lotus motifs on clay agal lamps; Thirumagal (Seyyaval): luminous golden figure carrying a blooming pink lotus; Thavvai: sleepy, cobweb-draped grey-cloaked elder sister yawning beside an idle potter's wheel.",
+          "motion_graphics_and_icons": "Greenish grumble-puffs curling from Senguttuvan's shutter slats, golden lotus footprints leading away to Velan's bright threshold, cobweb spirals appearing over the idle wheel, and a golden Olai Chuvadi glowing above rows of lit festival lamps."
+        },
+        "audio_direction": {
+          "bgm": "Opens with folkloric tanpura drone, plucked mandolin, and clay-pot ghatam percussion (96 BPM); shifts into minor-key bass clarinet as gloom settles in Senguttuvan's shop; blossoms into classical Saraswati veena at 0:24; ends with festive flute and bright ankle-bell rhythm at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Mystical brass lamp chime + gentle ghatam clay tap"
+            },
+            {
+              "time": "0:06",
+              "cue": "Wooden shop shutters slamming shut + grumpy mutter"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft golden shimmer footsteps departing + dusty cobweb 'poof'"
+            },
+            {
+              "time": "0:19",
+              "cue": "Cheerful spinning potter's wheel hum next door"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm veena glissando + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Sparkling diya-flame crackle + joyful festival bell chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Folk-storybook serif-rounded bold lettering with deep terracotta-brown outline, warm cream fill, and '#FFB703' lotus-gold word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Split folkloric silhouette over a Tamil potter's lane: a radiant lotus-gold figure on one side and her sleepy, cobweb-cloaked elder sister on the other, rotating around a glowing clay lamp.",
+            "graphics_and_overlays": "Storybook title ribbon: 'TWO SISTERS: FORTUNE & MISFORTUNE'",
+            "audio_and_sfx": "Ghatam clay tap + shimmering folkloric chime.",
+            "on_screen_caption_en": "Folktales say Good Fortune has a gloomy older sister... 🪔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "As townsfolk admire Velan's painted clay lamps next door, Senguttuvan scowls with envy, slams his shop shutters, and leaves his own wet clay drying out on an untouched wheel.",
+            "graphics_and_overlays": "Sour green grumble clouds rising over Senguttuvan's idle potter's wheel.",
+            "audio_and_sfx": "Happy market chatter cut off by a loud wooden shutter slam.",
+            "on_screen_caption_en": "Envying his neighbor's lamps, Senguttuvan quit tending his own wheel."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Radiant golden Lady Prosperity pauses at Senguttuvan's sour, darkened doorway, shakes her head, gestures to her yawning grey-cloaked elder sister to step inside, and walks away.",
+            "graphics_and_overlays": "Golden lotus footprints turning away while grey cobweb swirls drift onto the idle wheel.",
+            "audio_and_sfx": "Fading golden bell notes + dusty sighing breeze.",
+            "on_screen_caption_en": "Displeased by envy, Good Fortune pointed her gloomy sister inside!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Golden footsteps brighten Velan's open workshop next door, where Velan claps happily for a young apprentice's first lamp as lotus light rises into the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing arrow: 'Cheerful Heart = Prosperity Welcomed!' flowing into the scroll.",
+            "audio_and_sfx": "Spinning potter's wheel hum blending into gentle bamboo flute.",
+            "on_screen_caption_en": "Good Fortune moved next door where every neighbor's success was cheered."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls above a courtyard of twinkling terracotta agal lamps. Each Tamil seer illuminates in 4+3 cadence with a tiny floating lotus flame.",
+            "graphics_and_overlays": "Canonical Tamil couplet on golden palm leaf + lotus-flame karaoke tracker.",
+            "audio_and_sfx": "Classical Saraswati veena and soft ghatam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அவ்வித்து அழுக்காறு உடையானைச் செய்யவள் / தவ்வையைக் காட்டி விடும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Senguttuvan flings open his shutters, sweeps away the cobwebs, compliments Velan's lamps, and starts spinning fresh clay of his own as warm golden sunlight pours back onto his workbench.",
+            "graphics_and_overlays": "Icon equation: 'Envy Wastes Your Effort ➔ Gloom' | 'Focus & Goodwill ➔ Flourishing Craft!'",
+            "audio_and_sfx": "Upbeat mandolin and rhythmic potter-wheel spin.",
+            "on_screen_caption_en": "Wasting energy on envy drives away your own progress and joy."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Both neighboring workshops glow side by side with hundreds of lit clay lamps along Festival Street, zooming smoothly onto a single spinning lamp to loop back to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #167 · Chapter 17: Not Envying' + glowing agal lamp.",
+            "audio_and_sfx": "Festive flute and brass bell flourish.",
+            "on_screen_caption_en": "Keep envy out of your workshop, and Good Fortune stays! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 167,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திருமகள் ('செய்யவள்') மற்றும் அவளுடைய மூத்த சகோதரி மூதேவி ('தவ்வை') பற்றிய மரபார்ந்த தமிழ்க் குறியீட்டை, இரண்டு மண்விளக்குக் கலைஞர்களின் நாட்டுப்புறக் கதை வழியே குழந்தைகளுக்கு எளிமையாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "தமிழ் நாட்டுப்புறக் கதைகளில் செல்வத் திருமகளுக்குச் சோம்பலான ஓர் அக்கா உண்டு; ஒரே ஒரு கெட்ட பழக்கம் அவர்களை இடம் மாற வைத்துவிடும்.",
+          "story": "திருவிழாத் தெருவில் அடுத்தடுத்து இரண்டு மண்பாண்டக் கூடங்கள் இருந்தன. வேலன் வனைந்த அழகிய அகல் விளக்குகளை மக்கள் பாராட்டும்போதெல்லாம், பக்கத்துக் கடைச் செங்குட்டுவனுக்குப் பொறாமை கொப்பளித்தது. தன் சக்கரத்தில் களிமண் வனைவதை விட்டுவிட்டு, கதவைச் சாத்திக்கொண்டு பொருமியபடியே இருந்ததால் அவன் கூடம் முழுக்க ஒட்டடை படிந்தது. நாட்டுப்புறக் கதையில் சொல்வதுபோல, அங்கே வந்த திருமகள் செங்குட்டுவனின் பொறாமை நிறைந்த முகத்தைக் கண்டு வெறுத்துப் போய், தன் அக்காளான வறுமைக்கு அந்தக் கடையை அடையாளம் காட்டிவிட்டு, பிறர் திறமையையும் மனதாரப் பாராட்டும் வேலனின் கூடத்திற்குச் சென்றுவிட்டாள்!",
+          "kural_recitation": {
+            "tamil_text": "அவ்வித்து அழுக்காறு உடையானைச் செய்யவள்\nதவ்வையைக் காட்டி விடும்.",
+            "native_pronunciation_guide": "அவ்வித் · தழுக்கா · றுடையானைச் · செய்யவள் | தவ்வையைக் · காட்டி · விடும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறருடைய உயர்வைக் கண்டு மனம் கோணிப் பொறாமைப்படுபவனைச் செல்வத் திருமகள் விரும்ப மாட்டாள்; அவனைத் தன் மூத்த சகோதரியாகிய வறுமையிடம் ஒப்படைத்துவிட்டு அவள் விலகிச் சென்றுவிடுவாள் என்று நயமாகக் கூறுகிறார் திருவள்ளுவர்.",
+          "closing_line": "பொறாமையை வாசலோடு நிறுத்திவிட்டால் முயற்சியும் திருமகளும் நம் இல்லத்தில் மகிழ்ச்சியோடு தங்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "திருமகளுக்கும் அவள் அக்காவுக்கும் இடம் மாற்றும் பழக்கம் எது? 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வேலனின் விளக்குகள் மேல் பொறாமைப்பட்டுத் தன் தொழிலை மறந்தான் செங்குட்டுவன்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பொறாமையைக் கண்டு வெறுத்த திருமகள் தன் அக்காவைக் காட்டி விலகினாள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பிறரைப் பாராட்டும் வேலனின் உழைப்புக் கூடத்தில் வளம் நிறைந்தது."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அவ்வித்து அழுக்காறு உடையானைச் செய்யவள் / தவ்வையைக் காட்டி விடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பொறாமையில் நேரத்தை வீணாக்கினால் நம் வளர்ச்சியும் மகிழ்ச்சியும் விலகிவிடும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பொறாமையை விலக்கினால் திருமகள் மகிழ்ச்சியோடு நம்மிடம் தங்குவாள்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 167,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Introduces Thiruvalluvar's classic Tamil folkloric allegory of 'Seyyaval' (Thirumagal / Lady Prosperity) and 'Thavvai' (her gloomy elder sister Misfortune) through a potter-street tale showing how envy makes us neglect our own craft.",
+          "hook_0_to_3s": "Old Tamil folktales say Lady Good Fortune has a gloomy older sister, and one sour habit makes them trade places.",
+          "story": "On Festival Street stood two potter workshops. Whenever shoppers praised Velan's painted clay lamps, his neighbor Senguttuvan burned with envy. Instead of shaping his own clay, Senguttuvan slammed his wooden shutters, grumbled through the cracks, and let his wheel gather cobwebs. In the old village tale, radiant Lady Good Fortune paused at Senguttuvan's smoky doorway. Displeased by his envious scowl, she pointed out his dusty shop to her gloomy elder sister, Misfortune, and walked right next door where Velan cheerfully applauded every neighbor's craft!",
+          "kural_recitation": {
+            "tamil_text": "அவ்வித்து அழுக்காறு உடையானைச் செய்யவள்\nதவ்வையைக் காட்டி விடும்.",
+            "native_pronunciation_guide": "UV-vith-thu UH-zhuk-kaa-ru OO-dai-yaa-naich CHEY-ya-val / THUV-vai-yaik KAAT-ti VI-dum"
+          },
+          "meaning": "Using a beloved Tamil folktale image, poet Thiruvalluvar says radiant Lady Prosperity cannot stand a heart twisted by envy. When someone wastes their energy resenting another's success, Good Fortune walks out and leaves them to her elder sister, gloomy Misfortune.",
+          "closing_line": "Keep envy out of your workshop, and Good Fortune will happily stay for tea.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Folktales say Good Fortune has a gloomy older sister... 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Envying his neighbor's lamps, Senguttuvan quit tending his own wheel."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Displeased by envy, Good Fortune pointed her gloomy sister inside!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Good Fortune moved next door where every neighbor's success was cheered."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அவ்வித்து அழுக்காறு உடையானைச் செய்யவள் / தவ்வையைக் காட்டி விடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Wasting energy on envy drives away your own progress and joy."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Keep envy out of your workshop, and Good Fortune stays! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 168,
+      "chapter_number": 17,
+      "chapter_name_tamil": "அழுக்காறாமை",
+      "chapter_name_english": "Not Envying",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Sneaky Troublemaker That Wrecked Manoj's Sandcastle!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Envy acts like an unmatched inner villain: first it ruins the blessings and joy you already possess, and then it drags you into a mess of bad choices.",
+      "master_script": {
+        "hook_0_to_3s": "SPLAT! Three gleaming sandcastle towers collapsed into one soggy heap of mud.",
+        "story": "Five minutes earlier at the beach contest, ten-year-old Manoj owned a magnificent three-towered fortress sparkling with cowrie shells! Then he spotted Maya sticking one tiny paper pinwheel onto her sand bridge. Instantly, green-eyed Envy whispered, 'Outdo her right now!' Too rushed to fetch fresh sand, Manoj furiously scooped a giant trench straight out from under his OWN castle walls! Wobble, crack, SPLAT—down crashed his shell towers, his bucket flipped upside-down onto his head, and Manoj slid ankle-deep into the hot, muddy pit he had dug himself.",
+        "kural_narration": {
+          "tamil_line1": "அழுக்காறு எனஒரு பாவி திருச்செற்றுத்",
+          "tamil_line2": "தீயுழி உய்த்து விடும்.",
+          "pronunciation_syllables": "A-zhuk-kaa-ru E-na-o-ru Paa-vi Thi-ruch-chet-ruth | Thee-yu-zhi Uyth-thu Vi-dum",
+          "iso_15919": "aḻukkāṟu eṉaoru pāvi tirucceṟṟut / tīyuḻi uyttu viṭum.",
+          "recitation_cadence_note": "Dramatic, expressive storytelling cadence (~90 BPM). Highlight Thiruvalluvar's vivid personification 'அழுக்காறு எனஒரு பாவி' ('Envy, that unmatched villain!') with crisp dramatic weight, then build crisp consonant momentum through 'திருச்செற்றுத் தீயுழி உய்த்து விடும்'."
+        },
+        "kid_friendly_meaning": "Here poet Thiruvalluvar does something dramatic: he calls Envy itself 'Paavi'—an unmatched villain! Even though envy hides inside our own thoughts, it acts like our worst enemy, destroying the good treasures we already have and pushing us straight down a miserable path of foolish mistakes.",
+        "memorable_closing_line": "Envy is a sneaky saboteur that wrecks your own treasure first!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright, expressive 3D slapstick coastal animation with sparkling golden beach sand, pearly cowrie shells, turquoise surf, and a comical doodle-gremlin shadow representing sneaky Envy.",
+          "color_palette": [
+            "#F4D35E (Sunlit Beach Sand Gold)",
+            "#00A896 (Marina Surf Turquoise)",
+            "#70E000 (Sneaky Envy Lime)",
+            "#EE6C4D (Plastic Bucket Coral)",
+            "#FAF0CA (Cowrie Shell Pearl)"
+          ],
+          "character_design": "Manoj (age 10): energetic boy in rolled-up denim shorts and a sun-patterned tee, sand smudged on his nose, holding a coral-red plastic spade; Maya (age 10) nearby smiling over a simple sand bridge with a spinning paper pinwheel.",
+          "motion_graphics_and_icons": "Mischievous lime-green cartoon gremlin shadow whispering into Manoj's ear, comic 'WOBBLE! CRACK! SPLAT!' impact stars, tumbling cowrie-shell trail, and a radiant golden Olai Chuvadi hovering over calm turquoise waves."
+        },
+        "audio_direction": {
+          "bgm": "Kicks off with slapstick xylophone and tuba 'splat' sting, rewinds with zippy surf-ukulele and upright bass (112 BPM); accelerates playfully as Manoj digs; transitions at 0:24 to classical Tamil veena and gentle ocean breeze; closes with bright brass-and-ukulele cheer at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical wet sand 'SPLAT!' + bucket bonk + seagull squawk"
+            },
+            {
+              "time": "0:04",
+              "cue": "Quick tape-rewind 'zwoop!' to sunlit ocean waves + pinwheel whirr"
+            },
+            {
+              "time": "0:12",
+              "cue": "Sneaky cartoon gremlin chuckle + rapid plastic-spade digging 'shhk-shhk-shhk!'"
+            },
+            {
+              "time": "0:17",
+              "cue": "Rumbling sand wobble + mud slide 'ker-splosh!'"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear temple chime + golden palm-leaf scroll unfurl over gentle surf"
+            },
+            {
+              "time": "0:43",
+              "cue": "Shared friendly laughter + cheerful ukulele strum"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-third safe zone. Chunky playful comic-rounded font with deep ocean-navy outline, crisp white fill, and '#F4D35E' golden sand active-word bounce.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze-frame mid-splat on a sunny beach: three ornate cowrie-shell sandcastle towers crumble into wet mud while a coral bucket plops upside-down onto ten-year-old Manoj's head.",
+            "graphics_and_overlays": "Big comic splash lettering: 'SPLAT! WHAT HAPPENED?!'",
+            "audio_and_sfx": "Wet mud splat + hollow plastic bucket bonk.",
+            "on_screen_caption_en": "SPLAT! Three gleaming sand towers crashed into mud! 🏖️💥"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rewind five minutes: Manoj's three-tower shell fortress gleams proudly—until he spots Maya placing one spinning paper pinwheel on her small bridge, and a tiny lime-green Envy doodle whispers in his ear.",
+            "graphics_and_overlays": "Sparkle tag on Manoj's castle: 'Already Awesome!' vs. lime doodle bubble: 'Outdo her NOW!'",
+            "audio_and_sfx": "Tape-rewind zip + pinwheel whirr + mischievous pizzicato.",
+            "on_screen_caption_en": "Manoj had a grand fortress, until envy whispered over one pinwheel!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "In a frantic blur, Manoj scoops wet sand straight out from underneath his own castle's foundation to dig a huge moat—undercutting all three towers until they topple and slide him into a muddy trench!",
+            "graphics_and_overlays": "Dotted red warning arrows under his castle base: 'DIGGING UNDER YOUR OWN TREASURE!'",
+            "audio_and_sfx": "Fast spade scrapes + dramatic wobble + comical mud slide.",
+            "on_screen_caption_en": "Digging frantically in envy, he undercut his OWN castle walls!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Lifting the bucket off his eyes in the muddy pit, Manoj watches the little green Envy shadow puff away in embarrassment as warm golden light rises over the waves into the palm-leaf scroll.",
+            "graphics_and_overlays": "Pop-up label: 'Envy = The Villain That Wrecks Your Own Good Things!'",
+            "audio_and_sfx": "Deflating balloon squeak + calming bamboo flute over surf.",
+            "on_screen_caption_en": "Sneaky envy ruined his treasure and dropped him in a muddy mess!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls above the sunlit turquoise waves. Each Tamil seer glows in 4+3 cadence with a bouncing pearly cowrie-shell karaoke indicator.",
+            "graphics_and_overlays": "Canonical Tamil couplet on golden palm leaf + cowrie-shell karaoke highlight.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அழுக்காறு எனஒரு பாவி திருச்செற்றுத் / தீயுழி உய்த்து விடும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Maya tosses Manoj a spare pinwheel with a grin; laughing at his sandy hair, Manoj teams up with her to connect a sturdy sand bridge between their two creations.",
+            "graphics_and_overlays": "Two-step warning badge: 'Envy ('Paavi'): 1. Wrecks What You Have ➔ 2. Leads Into Trouble!'",
+            "audio_and_sfx": "Cheerful acoustic ukulele and light hand-percussion.",
+            "on_screen_caption_en": "Thiruvalluvar calls Envy a villain that wrecks our joy and leads to trouble."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Two connected sandcastles—cowrie towers and spinning pinwheels—gleam together in the afternoon sun before a quick playful zoom onto the coral bucket loops back to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #168 · Chapter 17: Not Envying' + cowrie shell icon.",
+            "audio_and_sfx": "Upbeat beach-ukulele finale + crisp wave sparkle.",
+            "on_screen_caption_en": "Envy is a sneaky saboteur that wrecks your own treasure first! 🐚"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 168,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'அழுக்காறு எனஒரு பாவி' என்று பொறாமையை ஒப்பற்ற வில்லனாக உருவகப்படுத்தும் வள்ளுவரின் நயத்தை, கடற்கரை மணல் கோட்டைப் போட்டியில் நிகழும் நகைச்சுவையான சொந்தத் தவறின் வழியே குழந்தைகளுக்குக் காட்டுகிறது.",
+          "hook_0_to_3s": "பொத்! சிப்பிகள் பதித்த மூன்று அழகிய மணல் கோபுரங்களும் ஒரே நொடியில் சேற்றுக் குவியலாய்ச் சரிந்தன!",
+          "story": "ஐந்து நிமிடத்திற்கு முன்புதான் கடற்கரைப் போட்டியில் பத்து வயது மனோஜ் சிப்பிகள் மின்னும் மூன்று அடுக்கு மணல் கோட்டையைக் கட்டி முடித்திருந்தான்! பக்கத்தில் மாயா தன் சின்ன மணல் பாலத்தின் மேல் ஒரே ஒரு காகிதக் காற்றாடியைச் செருகியதைப் பார்த்ததும், மனோஜுக்குள் பொறாமை எட்டிப் பார்த்தது. அவளை விடப் பெரிய அகழி தோண்டத் துடித்த அவசரத்தில், புது மணல் எடுக்காமல் தன் கோட்டையின் அடியிலிருந்தே வேகவேகமாக மணலை வாரி எடுத்தான்! அவ்வளவுதான்—மடமடவெனக் கோபுரங்கள் சரிந்து, வாளி தலைமேல் கவிழ்ந்து, தானே தோண்டிய சுடுமணல் பள்ளத்தில் கணுக்கால் வரை சிக்கிக்கொண்டான் மனோஜ்!",
+          "kural_recitation": {
+            "tamil_text": "அழுக்காறு எனஒரு பாவி திருச்செற்றுத்\nதீயுழி உய்த்து விடும்.",
+            "native_pronunciation_guide": "அழுக்கா · றெனஒரு · பாவி · திருச்செற்றுத் | தீயுழி · உய்த்து · விடும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பொறாமை என்ற குணத்தைத் திருவள்ளுவர் 'ஒப்பற்ற பாவி' என்றே அழைக்கிறார்! ஏனென்றால் நம் மனத்திற்குள்ளேயே ஒளிந்திருக்கும் அந்த வில்லன், நம்மிடம் ஏற்கனவே இருக்கும் நல்வளங்களைச் சிதைப்பதோடு, நம்மைத் தவறான வழியிலும் தள்ளித் துன்பப்பட வைத்துவிடுவான்.",
+          "closing_line": "பொறாமை எனும் உள்ளிருக்கும் எதிரி முதலில் சிதைப்பது நம் கையில் இருக்கும் செல்வத்தைத்தான்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பொத்! மூன்று அழகிய மணல் கோபுரங்களும் சேறாய்ச் சரிந்தனவே! 🏖️💥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அழகான கோட்டை இருந்தும், ஒரு காற்றாடியைப் பார்த்துப் பொறாமை வந்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அவசரப் பொறாமையால் தன் கோட்டையின் அடியிலேயே பள்ளம் தோண்டினான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பொறாமை அவன் கோட்டையையும் கெடுத்துப் பள்ளத்திலும் தள்ளிவிட்டது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அழுக்காறு எனஒரு பாவி திருச்செற்றுத் / தீயுழி உய்த்து விடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பொறாமை எனும் பாவி நம் வளத்தைக் கெடுத்துத் தீய வழியில் தள்ளிவிடும்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பொறாமை முதலில் சிதைப்பது நம் கையில் உள்ள செல்வத்தையே! 🐚"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 168,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's striking personification 'அழுக்காறு எனஒரு பாவி' (Envy, that unmatched villain!) through a slapstick beach-sandcastle mishap where rushing to outdo a neighbor makes a boy undercut his own prized fortress.",
+          "hook_0_to_3s": "SPLAT! Three gleaming sandcastle towers collapsed into one soggy heap of mud.",
+          "story": "Five minutes earlier at the beach contest, ten-year-old Manoj owned a magnificent three-towered fortress sparkling with cowrie shells! Then he spotted Maya sticking one tiny paper pinwheel onto her sand bridge. Instantly, green-eyed Envy whispered, 'Outdo her right now!' Too rushed to fetch fresh sand, Manoj furiously scooped a giant trench straight out from under his OWN castle walls! Wobble, crack, SPLAT! Down crashed his shell towers, his bucket flipped onto his head, and Manoj slid ankle-deep into the hot, muddy pit he had dug himself.",
+          "kural_recitation": {
+            "tamil_text": "அழுக்காறு எனஒரு பாவி திருச்செற்றுத்\nதீயுழி உய்த்து விடும்.",
+            "native_pronunciation_guide": "UH-zhuk-kaa-ru EH-na-o-ru PAA-vi THI-ruch-chet-ruth / THEE-yu-zhi OOYTH-thu VI-dum"
+          },
+          "meaning": "Poet Thiruvalluvar dramatically calls Envy 'Paavi,' an unmatched villain! Even though envy hides inside our own thoughts, it acts like a sneaky enemy that destroys the good treasures we already have and pushes us straight into a mess of bad choices.",
+          "closing_line": "Envy is a sneaky saboteur that wrecks your own treasure first!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SPLAT! Three gleaming sand towers crashed into mud! 🏖️💥"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Manoj had a grand fortress, until envy whispered over one pinwheel!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Digging frantically in envy, he undercut his OWN castle walls!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Sneaky envy ruined his treasure and dropped him in a muddy mess!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அழுக்காறு எனஒரு பாவி திருச்செற்றுத் / தீயுழி உய்த்து விடும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Thiruvalluvar calls Envy a villain that wrecks our joy and leads to trouble."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Envy is a sneaky saboteur that wrecks your own treasure first! 🐚"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 169,
+      "chapter_number": 17,
+      "chapter_name_tamil": "அழுக்காறாமை",
+      "chapter_name_english": "Not Envying",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Why Did the Grumbler Win the Raffle Bat?",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "When an envious person temporarily prospers or an upright, envy-free person hits a setback, wise observers pause and look deeper into hidden causes rather than doubting goodness.",
+      "master_script": {
+        "hook_0_to_3s": "\"That makes zero sense!\" muttered eleven-year-old Kavin, bouncing his cricket ball off the garden wall.",
+        "story": "Walking home from cricket practice, Kavin vented to his best friend Nila: 'Sour Rohit sulks whenever anyone else scores, yet he won today's lucky-draw bat—while fair-minded Amir cheered every teammate and cracked his bat on a stray stone!' Nila stopped beside two plants along the lane: a prickly weed shooting up tall in yesterday's spilled puddle, and a sturdy mango sapling with one wind-bent twig. 'Nobody uproots mango trees to plant weeds, Kavin,' she reasoned. 'When a crooked attitude catches a fluke or an honest friend hits a bump, smart people pause and investigate why, instead of thinking envy paid off!' Kavin caught his ball with a thoughtful grin.",
+        "kural_narration": {
+          "tamil_line1": "அவ்விய நெஞ்சத்தான் ஆக்கமும் செவ்வியான்",
+          "tamil_line2": "கேடும் நினைக்கப் படும்.",
+          "pronunciation_syllables": "Av-vi-ya Nen-jath-thaan Aak-ka-mum Sev-vi-yaan | Ke-dum Ni-naik-kap Pa-dum",
+          "iso_15919": "avviya neñcattāṉ ākkamum cevviyāṉ / kēṭum niṉaikkap paṭum.",
+          "recitation_cadence_note": "Reflective, balanced cadence (~86 BPM). Emphasize the poetic rhyme and moral contrast between 'அவ்விய நெஞ்சத்தான் ஆக்கமும்' (the envious heart's gain) and 'செவ்வியான் கேடும்' (the upright person's loss), resolving thoughtfully on 'நினைக்கப் படும்'."
+        },
+        "kid_friendly_meaning": "Sometimes life looks puzzling: a jealous person gets a lucky break, or a kind, envy-free person faces a sudden setback. Thiruvalluvar says thoughtful people don't jump to the wrong conclusion—they pause and ponder the deeper causes, knowing envy never truly earns success and goodness never causes ruin.",
+        "memorable_closing_line": "Don't let a lucky fluke fool you; pause, look deeper, and trust an honest heart."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp, sunlit afternoon 2.5D neighborhood-lane animation with warm brick walls, dappled tree shadows, dynamic split-screen thought bubbles, and underground root-cutaway graphics.",
+          "color_palette": [
+            "#264653 (Evening Indigo Shadow)",
+            "#2A9D8F (Mango Sapling Teal-Green)",
+            "#E9C46A (Afternoon Sunlight Ochre)",
+            "#E76F51 (Cricket Ball Terracotta Red)",
+            "#F4F1DE (Chalk Wall Cream)"
+          ],
+          "character_design": "Kavin (age 11): sporty cricket jersey, canvas sneakers, tossing a red rubber cricket ball with a furrowed brow; Nila (age 11): braided hair with teal ribbons, backpack and wicket-keeping gloves clipped to the strap, sharp observant eyes and calm gestures.",
+          "motion_graphics_and_icons": "Floating '?' balance-scale doodle comparing a raffle ticket and a cracked bat, X-ray soil cutaway revealing shallow weed roots vs. deep golden mango roots, and a luminous Olai Chuvadi hovering under the mango canopy."
+        },
+        "audio_direction": {
+          "bgm": "Begins with inquisitive marimba, snapped fingers, and acoustic bass groove (98 BPM) matching the bounce of Kavin's cricket ball; shifts into thoughtful guitar harmonics as Nila points out the two plants; flows into serene Tamil veena and flute at 0:24; ends with confident acoustic-percussion stride at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rhythmic rubber cricket-ball 'thock-catch!' against brick wall"
+            },
+            {
+              "time": "0:05",
+              "cue": "Thought-bubble 'pop!' with raffle drum spin + wooden bat crack"
+            },
+            {
+              "time": "0:12",
+              "cue": "Footsteps halting on gravel + gentle rustle of mango leaves"
+            },
+            {
+              "time": "0:18",
+              "cue": "Subtle underground 'glow-hum' revealing deep golden sapling roots"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crisp high-five slap + cheerful cricket-ball catch"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Clean geometric rounded sans-serif with deep indigo stroke, cream fill, and '#E9C46A' warm ochre word-by-word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Eleven-year-old Kavin bounces a red cricket ball sharply off a sunlit brick wall and catches it one-handed with a puzzled frown while walking beside Nila.",
+            "graphics_and_overlays": "Tilted balance-scale doodle above Kavin's head: 'ZERO SENSE?!'",
+            "audio_and_sfx": "Crisp ball-bounce 'thock!' + quirky pizzicato pluck.",
+            "on_screen_caption_en": "\"That makes zero sense!\" muttered Kavin after practice. 🏏"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Twin flashback bubbles float beside the friends: grumpy Rohit clutching a lucky-raffle bat vs. cheerful Amir holding a bat cracked by a freak stone bounce.",
+            "graphics_and_overlays": "Split comic cards: 'Envious Grumbler = Lucky Prize?' vs. 'Fair Teammate = Broken Bat?'",
+            "audio_and_sfx": "Raffle ticket flutter + sharp wooden crack sound.",
+            "on_screen_caption_en": "A jealous grumbler won a raffle, while a fair teammate cracked his bat!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Nila halts by the garden wall and points to a tall weed in a drying puddle next to a sturdy mango sapling with one bent twig; an X-ray soil view reveals the mango's deep golden roots.",
+            "graphics_and_overlays": "Root-cutaway labels: 'Shallow Fluke' vs. 'Deep Honest Roots'.",
+            "audio_and_sfx": "Gravel stop + soft leaf breeze + warm acoustic chord.",
+            "on_screen_caption_en": "Nila pointed out shallow puddle weeds versus a deep-rooted mango sapling."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin nods thoughtfully as the balance-scale doodle levels out into a magnifying glass of inquiry, rising smoothly into the golden palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing badge: 'Unusual Outcome? Pause & Look Deeper!'",
+            "audio_and_sfx": "Gentle chime + warm bamboo flute intro.",
+            "on_screen_caption_en": "Wise minds pause and look deeper instead of trusting a fluke!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls beneath dappled mango-tree shade. Each Tamil seer lights up in 4+3 cadence with a glowing mango-leaf karaoke pointer.",
+            "graphics_and_overlays": "Canonical Tamil couplet on golden palm leaf + balanced karaoke highlight.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அவ்விய நெஞ்சத்தான் ஆக்கமும் செவ்வியான் / கேடும் நினைக்கப் படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "At the next day's match, the whole team rallies around Amir, lending him the team captain's bat while lonely Rohit sits apart by the bench.",
+            "graphics_and_overlays": "Flow graphic: 'Envious Heart ≠ True Success' · 'Upright Heart = Lasting Trust!'",
+            "audio_and_sfx": "Warm acoustic guitar strums + teammates' encouraging claps.",
+            "on_screen_caption_en": "Odd twists make wise people think deeper, never doubt an honest heart."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavin and Nila exchange a crisp high-five along the brick garden wall as Kavin tosses the red cricket ball back toward the wall, looping seamlessly into Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #169 · Chapter 17: Not Envying' + magnifying glass & mango leaf.",
+            "audio_and_sfx": "Confident marimba-guitar finish + crisp ball catch.",
+            "on_screen_caption_en": "Don't let a fluke fool you; look deeper and trust an honest heart! 🌱"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 169,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பொறாமைக்காரனுக்குத் தற்காலிக உயர்வோ நல்லவனுக்குத் தற்காலிகத் தடையோ வந்தால் அறிவுடையோர் அதன் உண்மைக் காரணத்தை ஆராய்வார்கள் என்ற பரிமேலழகர், மு.வ. உரைகளின் சாரத்தை இரண்டு நண்பர்களின் கிரிக்கெட் உரையாடல் வழியே எளிமையாக்குகிறது.",
+          "hook_0_to_3s": "\"இது சுத்தமா நியாயமே இல்லை நிலா!\" என்று சுவரில் கிரிக்கெட் பந்தை எறிந்தபடி அலுத்துக்கொண்டான் பதினொரு வயது கவின்.",
+          "story": "பயிற்சி முடிந்து வீடு திரும்பும்போது கவின் தன் தோழி நிலாவிடம் கேட்டான்: 'மற்றவர்கள் ரன் எடுத்தாலே பொருமுகிற ரோஹித்துக்குக் குலுக்கலில் புது மட்டை கிடைத்தது; ஆனால் எல்லோரையும் பாராட்டுகிற அமீரின் மட்டை கல் பட்டு விரிசல் விழுந்துவிட்டதே!' நிலா தெருவோரம் நின்ற இரண்டு செடிகளைக் காட்டினாள்: தேங்கிய நீரில் திடீரென வளர்ந்த முட்செடியும், காற்றில் ஒரு கிளை வளைந்த ஆழமான மாங்கன்றும்! 'ஒரு நாள் அதிர்ஷ்டத்தைப் பார்த்து யாரும் மாங்கன்றைப் பிடுங்கிவிட்டு முட்செடியை நடுவதில்லை கவின். பொறாமைக்காரன் வென்றாலோ நல்லவன் சறுக்கினாலோ அறிவுள்ளவர்கள் அதன் பின்னால் உள்ள காரணத்தை ஆழமாக யோசிப்பார்களே தவிர, பொறாமையை நம்ப மாட்டார்கள்!' என்றாள் நிலா. கவினும் தெளிவோடு தலையசைத்தான்.",
+          "kural_recitation": {
+            "tamil_text": "அவ்விய நெஞ்சத்தான் ஆக்கமும் செவ்வியான்\nகேடும் நினைக்கப் படும்.",
+            "native_pronunciation_guide": "அவ்விய · நெஞ்சத்தா · னாக்கமும் · செவ்வியான் | கேடும் · நினைக்கப் · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பொறாமை பிடித்த மனத்தவனுக்குச் செல்வம் சேர்வதும், பொறாமை இல்லாத நேர்மையானவனுக்குத் துன்பம் வருவதும் இயல்புக்கு மாறானவை; அப்படி நடந்தால் அறிவுடையோர் அவசரப்படாமல் அதன் ஆழமான காரணத்தை ஆராய்ந்து பார்ப்பார்கள் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "தற்காலிகச் சறுக்கலைக் கண்டு மயங்காமல் ஆழமாகச் சிந்தித்து நேர்மையான மனத்தையே நம்புவோம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"இது நியாயமே இல்லை!\" என்று பந்தை எறிந்தான் கவின். 🏏"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பொறாமைக்காரனுக்குப் பரிசு; எல்லோரையும் வாழ்த்தும் நண்பனுக்கோ மட்டை விரிசல்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "திடீர் முட்செடியையும் ஆழ வேரூன்றிய மாங்கன்றையும் ஒப்பிட்டுக் காட்டினாள் நிலா."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அதிர்ஷ்ட மாயையை நம்பாமல் ஆழமான காரணத்தை ஆராய்வதே அறிவு!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அவ்விய நெஞ்சத்தான் ஆக்கமும் செவ்வியான் / கேடும் நினைக்கப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பொறாமைக்காரன் உயர்வும் நல்லவன் தாழ்வும் ஆராய்ந்து பார்க்கத்தக்கவை."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "தற்காலிக மாயையில் மயங்காமல் நேர்மையான நன்மனத்தையே நம்புவோம்! 🌱"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 169,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames Thiruvalluvar's philosophical insight on 'அவ்விய நெஞ்சத்தான் ஆக்கமும் செவ்வியான் கேடும்' (why an envious person's gain or an upright person's setback prompts deep reflection) through relatable after-practice banter between two cricket teammates.",
+          "hook_0_to_3s": "\"That makes zero sense!\" muttered eleven-year-old Kavin, bouncing his cricket ball off the garden wall.",
+          "story": "Walking home from cricket practice, Kavin vented to his best friend Nila: 'Sour Rohit sulks whenever anyone else scores, yet he won today's lucky-draw bat, while fair-minded Amir cheered every teammate and cracked his bat on a stray stone!' Nila stopped beside two plants along the lane: a prickly weed shooting up tall in yesterday's spilled puddle, and a sturdy mango sapling with one wind-bent twig. 'Nobody uproots mango trees to plant weeds, Kavin,' she reasoned. 'When a crooked attitude catches a fluke or an honest friend hits a bump, smart people pause and investigate why, instead of thinking envy paid off!' Kavin caught his ball with a thoughtful grin.",
+          "kural_recitation": {
+            "tamil_text": "அவ்விய நெஞ்சத்தான் ஆக்கமும் செவ்வியான்\nகேடும் நினைக்கப் படும்.",
+            "native_pronunciation_guide": "UV-vi-ya NEN-jath-thaan AAK-ka-mum SEV-vi-yaan / KAY-dum NI-naik-kap PUH-dum"
+          },
+          "meaning": "Sometimes life looks puzzling: a jealous person gets a lucky break, or a kind, envy-free person hits a sudden setback. Poet Thiruvalluvar says thoughtful people don't jump to the wrong conclusion; they pause and look deeper into hidden causes, knowing envy never truly earns greatness.",
+          "closing_line": "Don't let a lucky fluke fool you; pause, look deeper, and trust an honest heart.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"That makes zero sense!\" muttered Kavin after practice. 🏏"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A jealous grumbler won a raffle, while a fair teammate cracked his bat!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Nila pointed out shallow puddle weeds versus a deep-rooted mango sapling."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Wise minds pause and look deeper instead of trusting a fluke!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அவ்விய நெஞ்சத்தான் ஆக்கமும் செவ்வியான் / கேடும் நினைக்கப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Odd twists make wise people think deeper, never doubt an honest heart."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Don't let a fluke fool you; look deeper and trust an honest heart! 🌱"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 170,
+      "chapter_number": 17,
+      "chapter_name_tamil": "அழுக்காறாமை",
+      "chapter_name_english": "Not Envying",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "What Yazhini Noticed in Her Morning Market Sketchbook",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "No one in the world has ever grown truly great through envy, and no one free from envy has ever been parted from true abundance and goodwill.",
+      "master_script": {
+        "hook_0_to_3s": "Morning sunlight slanted across two market stalls while nine-year-old Yazhini sketched quietly from the stone steps.",
+        "story": "Every Saturday at the flower market, Yazhini observed two opposite corners fill her sketchbook. On the shadowy side, a grumpy garland-seller spent all morning glaring at nearby carts, pulling his awning low to block their light, and arguing over inches—month after month, his stall stayed cramped and empty. Across the lane, cheerful Auntie Meena clapped whenever the jasmine-seller next door made a sale, shared cool buttermilk, and guided shoppers to neighbors whenever her marigolds sold out. Week after week, helpers, friends, and heaped flower baskets multiplied around Meena. Closing her sketchbook softly, Yazhini saw life's steady law drawn right in front of her.",
+        "kural_narration": {
+          "tamil_line1": "அழுக்கற்று அகன்றாரும் இல்லை அஃதுஇல்லார்",
+          "tamil_line2": "பெருக்கத்தில் தீர்ந்தாரும் இல்.",
+          "pronunciation_syllables": "A-zhuk-kat-ru A-kan-draa-rum Il-lai Aq-dhu-il-laar | Pe-ruk-kath-thil Theern-dhaa-rum Il",
+          "iso_15919": "aḻukkaṟṟu akaṉṟārum illai aḵtuillār / perukkattil tīrntārum il.",
+          "recitation_cadence_note": "Serene, authoritative chapter-closing cadence (~86 BPM). Articulate the classical Āytam letter in 'அஃதுஇல்லார்' ('aqdhu-illaar') cleanly and gently, balancing the twin universal truths ('இல்லை' ... 'இல்') with warm conviction."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar closes Chapter Seventeen with a timeless double promise: nobody in history has ever grown truly great by being envious, and nobody with an open, envy-free heart has ever lost true richness, friendship, and growth.",
+        "memorable_closing_line": "No one ever grew great through envy, and a generous heart never runs out of room to grow."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Gentle watercolor-and-pencil-infused 2.5D slice-of-life animation blending warm Madurai morning sunlight, fragrant marigold and jasmine baskets, stone temple-street steps, and live colored-pencil sketchbook transitions.",
+          "color_palette": [
+            "#FF9F1C (Marigold Garland Orange)",
+            "#FFBF69 (Morning Sunbeam Apricot)",
+            "#2EC4B6 (Market Awning Teal)",
+            "#5C677D (Shadowed Stone Slate)",
+            "#FFFFFF (Fresh Jasmine Blossom White)"
+          ],
+          "character_design": "Yazhini (age 9): quiet observant girl in a cotton pavadai-shirt with pencil behind her ear, sitting cross-legged on carved stone steps with a spiral sketchbook; grumpy vendor hunched beneath a low grey tarp; Auntie Meena in a bright teal-and-marigold sari laughing alongside neighboring flower weavers.",
+          "motion_graphics_and_icons": "Graphite-and-watercolor sketch lines coming alive on Yazhini's page, shrinking grey border around the envious stall vs. expanding golden marigold circle around Meena's stall, and a radiant Olai Chuvadi floating amidst drifting jasmine petals."
+        },
+        "audio_direction": {
+          "bgm": "Opens with gentle morning acoustic guitar, soft pencil-sketch rhythm, and distant temple-street ambience (90 BPM); warms with bamboo flute and light kanjira pulse over Auntie Meena's bustling flower circle; settles into classical Tamil veena at 0:24; concludes with an uplifting chamber-folk swell at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft graphite pencil strokes on paper + gentle morning koel bird call"
+            },
+            {
+              "time": "0:06",
+              "cue": "Canvas tarp tug-creak + low grumpy mutter"
+            },
+            {
+              "time": "0:12",
+              "cue": "Warm friendly laughter + clay buttermilk cup clink + rustle of flower garlands"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft sketchbook page close + shimmering chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant veena chord + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Breeze fluttering jasmine petals + peaceful acoustic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Warm storybook sans-serif with deep slate-indigo outline, jasmine-white fill, and '#FF9F1C' marigold-gold word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Over-the-shoulder view of nine-year-old Yazhini perched quietly on sunlit stone steps, her colored pencil sketching two contrasting flower stalls across a lively morning square.",
+            "graphics_and_overlays": "Hand-lettered sketchbook margin note: 'Saturday Market · Two Stalls'",
+            "audio_and_sfx": "Crisp pencil-on-paper strokes + morning koel bird call.",
+            "on_screen_caption_en": "From the stone steps, Yazhini quietly sketched two market stalls. 🎨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "In the left corner, a sour vendor tugs his tarp down to block a neighbor's sunlight and glares at nearby carts, leaving his cramped stall dark and unvisited.",
+            "graphics_and_overlays": "Pencil hatch-lines tightening like a shrinking box around the envious corner.",
+            "audio_and_sfx": "Canvas tarp creak + quiet, lonely bass note.",
+            "on_screen_caption_en": "One vendor spent all morning blocking neighbors; his corner stayed empty."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Across the lane, Auntie Meena applauds her neighbor's jasmine sale, pours cool buttermilk, and points extra shoppers next door—while baskets of marigolds and smiling regulars crowd around her.",
+            "graphics_and_overlays": "Warm watercolor marigold rings expanding outward to include neighboring stalls.",
+            "audio_and_sfx": "Cheerful market chatter + clay cup clink + bright flute phrase.",
+            "on_screen_caption_en": "Auntie Meena cheered every neighbor's sale, and her circle kept growing!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Yazhini closes her sketchbook with a quiet, knowing smile as golden morning light lifts floating marigold and jasmine petals into the glowing palm-leaf scroll.",
+            "graphics_and_overlays": "Sketchbook summary stamp: 'Envy Shrinks · Generosity Expands!'",
+            "audio_and_sfx": "Soft notebook close + serene bamboo flute transition.",
+            "on_screen_caption_en": "Right in her sketchbook, Yazhini saw life's clearest pattern."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls above the sunlit flower market square. Each Tamil seer glows in 4+3 cadence with a drifting jasmine-blossom karaoke marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on golden palm leaf + jasmine-blossom karaoke tracker.",
+            "audio_and_sfx": "Classical Tamil veena and gentle kanjira accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அழுக்கற்று அகன்றாரும் இல்லை அஃதுஇல்லார் / பெருக்கத்தில் தீர்ந்தாரும் இல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Auntie Meena gifts Yazhini a fresh jasmine strand for her sketchbook ribbon, and even invites the quiet corner vendor over for a cup of buttermilk in the sunshine.",
+            "graphics_and_overlays": "Twin timeless truths: 'Envious ➔ Never Truly Great' | 'Free from Envy ➔ Never Left Empty!'",
+            "audio_and_sfx": "Warm chamber strings and acoustic guitar harmony.",
+            "on_screen_caption_en": "No one grows great by envy, and an envy-free heart never loses abundance."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Morning sunlight bathes the bustling flower lane as Yazhini opens to a fresh blank page on the stone steps, ready to sketch again in a seamless loop to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #170 · Chapter 17 Finale: Not Envying' + marigold blossom.",
+            "audio_and_sfx": "Peaceful acoustic-flute finale + gentle petal breeze.",
+            "on_screen_caption_en": "No one grew great through envy; a generous heart keeps growing! 🌼"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 170,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அழுக்காறாமை அதிகாரத்தின் முத்தாய்ப்பான இக்குறளை, காலைப் பூச்சந்தையின் படிக்கட்டில் அமர்ந்து ஓவியம் வரையும் சிறுமியின் அமைதியான கவனிப்பின் வழியே குழந்தைகளின் மனத்தில் பதிய வைக்கிறது.",
+          "hook_0_to_3s": "காலை வெயில் பூச்சந்தையின் இரண்டு கடைகள் மேல் சாய்வாக விழ, கல் படிக்கட்டில் அமர்ந்து அமைதியாக ஓவியம் வரைந்துகொண்டிருந்தாள் ஒன்பது வயது யாழினி.",
+          "story": "ஒவ்வொரு சனிக்கிழமையும் பூச்சந்தையில் எதிரெதிரே இருந்த இரண்டு கடைகளை யாழினி தன் ஓவிய நோட்டில் கவனித்து வந்தாள். நிழல் படிந்த மூலையில் இருந்த கடைக்காரர், பக்கத்து வண்டிகளை முறைப்பதிலும், அடுத்தவர் கடைக்கு வெளிச்சம் போகாமல் பந்தலைத் தாழ்த்திக் கட்டுவதிலுமே பொழுதைக் கழித்தார்; மாதக்கணக்கில் அவர் கடை வெறிச்சோடியே கிடந்தது. எதிர் வரிசையில் இருந்த மீனா அத்தையோ, பக்கத்துக் கடையில் மல்லிகை விற்றாலும் கைதட்டி மகிழ்வார், குளிர்ந்த மோர் பகிர்வார், தன்னிடம் சாமந்தி தீர்ந்தால் வாடிக்கையாளரை அடுத்த கடைக்கு வழிகாட்டுவார். வாராவாரம் மீனா அத்தையைச் சுற்றி நண்பர்களும் பூக்கூடைகளும் பெருகிக்கொண்டே போயின. நோட்டை மெதுவாக மூடிய யாழினிக்கு வாழ்க்கையின் தெளிவான உண்மை புரிந்தது.",
+          "kural_recitation": {
+            "tamil_text": "அழுக்கற்று அகன்றாரும் இல்லை அஃதுஇல்லார்\nபெருக்கத்தில் தீர்ந்தாரும் இல்.",
+            "native_pronunciation_guide": "அழுக்கற் · றகன்றாரு · மில்லைஅஃ · தில்லார் | பெருக்கத்தில் · தீர்ந்தாரு · மில் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அழுக்காறாமை அதிகாரத்தின் நிறைவாகத் திருவள்ளுவர் ஓர் உறுதியான உண்மையைச் சொல்கிறார்: பொறாமைப்பட்டு உலகில் உயர்ந்தவரும் யாரும் இல்லை; பொறாமை இல்லாத பரந்த மனம் கொண்டோர் நல்வளத்திலிருந்து நீங்கித் தாழ்ந்ததும் இல்லை!",
+          "closing_line": "பொறாமையால் உயர்ந்தவர் யாருமில்லை; பொறாமையற்ற நன்மனம் என்றும் வளம் குறையாமல் தழைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படிக்கட்டில் அமர்ந்து இரண்டு பூக்கடைகளை வரைந்தாள் யாழினி. 🎨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பக்கத்துக் கடை மேல் பொறாமைப்பட்டவரின் கடை வெறிச்சோடிக் கிடந்தது."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பிறர் விற்பனையையும் வாழ்த்திய மீனா அத்தையின் கடை நாளுக்கு நாள் செழித்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தன் ஓவிய நோட்டிலேயே வாழ்க்கையின் மாறாத உண்மையைக் கண்டாள் யாழினி."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அழுக்கற்று அகன்றாரும் இல்லை அஃதுஇல்லார் / பெருக்கத்தில் தீர்ந்தாரும் இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பொறாமையால் உயர்ந்தவரும் இல்லை; பொறாமையற்றோர் வளம் இழந்ததும் இல்லை."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பொறாமையற்ற பரந்த மனம் என்றும் வளம் குறையாமல் செழிக்கும்! 🌼"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 170,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Chapter 17's grand concluding law—that envy never leads to true greatness and an envy-free heart never loses abundance—through a quiet morning flower-market sketch observed by a nine-year-old artist.",
+          "hook_0_to_3s": "Morning sunlight slanted across two market stalls while nine-year-old Yazhini sketched quietly from the stone steps.",
+          "story": "Every Saturday at the flower market, Yazhini observed two opposite corners fill her sketchbook. On the shadowy side, a grumpy garland-seller spent all morning glaring at nearby carts, pulling his awning low to block their light, and arguing over inches. Month after month, his stall stayed cramped and empty. Across the lane, cheerful Auntie Meena clapped whenever the jasmine-seller next door made a sale, shared cool buttermilk, and guided shoppers to neighbors whenever her marigolds sold out. Week after week, helpers, friends, and heaped flower baskets multiplied around Meena. Closing her sketchbook softly, Yazhini saw life's steady law drawn right in front of her.",
+          "kural_recitation": {
+            "tamil_text": "அழுக்கற்று அகன்றாரும் இல்லை அஃதுஇல்லார்\nபெருக்கத்தில் தீர்ந்தாரும் இல்.",
+            "native_pronunciation_guide": "UH-zhuk-kat-ru UH-kan-draa-rum IL-lai UHQ-dhu-il-laar / PEH-ruk-kath-thil THEERN-dhaa-rum IL"
+          },
+          "meaning": "Poet Thiruvalluvar closes Chapter Seventeen with a clear double truth: nobody in all the world has ever grown truly great through envy, and nobody with an open, envy-free heart has ever been parted from true richness and goodwill.",
+          "closing_line": "No one ever grew great through envy, and a generous heart never runs out of room to grow.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "From the stone steps, Yazhini quietly sketched two market stalls. 🎨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One vendor spent all morning blocking neighbors; his corner stayed empty."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Auntie Meena cheered every neighbor's sale, and her circle kept growing!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Right in her sketchbook, Yazhini saw life's clearest pattern."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அழுக்கற்று அகன்றாரும் இல்லை அஃதுஇல்லார் / பெருக்கத்தில் தீர்ந்தாரும் இல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "No one grows great by envy, and an envy-free heart never loses abundance."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "No one grew great through envy; a generous heart keeps growing! 🌼"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

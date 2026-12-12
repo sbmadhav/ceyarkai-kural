@@ -1,0 +1,133 @@
+{
+  "kural_number": 417,
+  "chapter_number": 42,
+  "chapter_name_tamil": "கேள்வி",
+  "chapter_name_english": "Hearing",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Mystery of the Smudged Star Chart",
+  "target_duration_seconds": 49,
+  "target_age_group": "5–12 years",
+  "core_moral": "People who combine careful personal study with a rich store of wisdom gained from listening will never speak foolish nonsense—even on the rare occasion they misread something.",
+  "master_script": {
+    "hook_0_to_3s": "One tiny speck of lamp-soot on a star chart fooled two apprentices at once.",
+    "story": "In an ancient Chola observatory courtyard, eleven-year-old Meenakshi and her fellow apprentice Velan unrolled a palm-leaf sky map and spotted a dark mark beside the Pleiades. Both mistakenly thought it was a brand-new comet! Velan, who always skipped the master astronomers' evening talks, dashed toward the town bell shouting that a rogue star was crashing into the harvest fields! Meenakshi, trained through careful study and hours of attentive listening, spoke with calm precision instead: 'An unrecorded light appears near Krittika; let us sight the brass ring against the eastern sky to confirm its path.' One look through the ring proved the sky was clear—and only lamp-soot sat on the leaf. Even while mistaken, Meenakshi never uttered a foolish word.",
+    "kural_narration": {
+      "tamil_line1": "பிழைத்துணர்ந்தும் பேதைமை சொல்லா ரிழைத்துணர்ந்",
+      "tamil_line2": "தீண்டிய கேள்வி யவர்.",
+      "pronunciation_syllables": "Pi-zhaith-thu-narn-dhum Pe-dhai-mai Sol-laa Ri-zhaith-thu-narn | Theen-di-ya Kel-vi Ya-var",
+      "iso_15919": "piḻaittuṇarntum pētaimai collā riḻaittuṇarn / tīṇṭiya kēḷvi yavar.",
+      "recitation_cadence_note": "Measured, scholarly, poised cadence (~86 BPM). Note the classical sandhi split across lines ('சொல்லா ரிழைத்துணர்ந் / தீண்டிய'): flow smoothly from 'ri-zhaith-thu-narn' into 'theen-di-ya' with clear retroflex 'ழ' ('zh') and 'ண' ('n'), conveying calm discernment."
+    },
+    "kid_friendly_meaning": "Everyone misreads a clue once in a while! Yet Thiruvalluvar points out that people who think things through carefully and store up deep wisdom from listening to knowledgeable teachers never blurt out wild, foolish talk—even when they misunderstand something at first.",
+    "memorable_closing_line": "Deep listening and careful thought keep your words sensible even when you make a mistake."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Rich historical-vignette 2.5D animation set in a twilight South Indian stone astronomy courtyard lit by brass oil lamps, indigo starfields, and engraved armillary spheres.",
+      "color_palette": [
+        "#1D3557 (Night Observatory Indigo)",
+        "#E9C46A (Starlight Brass Gold)",
+        "#E76F51 (Oil Lamp Terracotta)",
+        "#2A9D8F (Veranda Courtyard Jade)",
+        "#F1FAEE (Moonlit Chalk White)"
+      ],
+      "character_design": "Meenakshi (age 11): calm, observant eyes, braided hair tied with a cotton cord,jade-and-cream apprentice tunic, carrying a small brass sighting ring. Velan (age 12): flustered posture, crooked headband, waving a smudged palm-leaf chart dramatically.",
+      "motion_graphics_and_icons": "Glowing constellation lines connecting the Pleiades, magnifying circle revealing a tiny speck of black lamp-soot vs. a fiery cartoon comet bubble popping harmlessly, and a star-bordered Olai Chuvadi scroll."
+    },
+    "audio_direction": {
+      "bgm": "Begins with mysterious plucked harp, soft tanpura drone, and night-cricket ambience (92 BPM); adds comical scurrying tabla taps for Velan's panic at 0:08 before settling into poised flute and strings as Meenakshi sights the sky; flows into classical veena at 0:24 and a noble finale at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Dry palm-leaf chart unrolling + intriguing harp harmonic"
+        },
+        {
+          "time": "0:07",
+          "cue": "Comical hurried footsteps + popping cartoon panic-bubble"
+        },
+        {
+          "time": "0:14",
+          "cue": "Smooth brass armillary ring rotating into place with a clear metallic click"
+        },
+        {
+          "time": "0:19",
+          "cue": "Soft puff of air brushing away the tiny speck of lamp-soot"
+        },
+        {
+          "time": "0:24",
+          "cue": "Serene bell chime + golden palm-leaf scroll unfurl under starlight"
+        },
+        {
+          "time": "0:43",
+          "cue": "Twinkling constellation chime + warm string resolution"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Crisp storybook serif-sans hybrid with midnight-indigo border, moonlit-white text, and '#E9C46A' starlight-gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Close-up of an ancient palm-leaf star map beside a flickering oil lamp: a tiny black fleck of soot lands right next to a cluster of drawn stars as two apprentices lean in.",
+        "graphics_and_overlays": "Glowing magnifying ring pointing to the tiny dark dot: 'COMET OR CLUE?'",
+        "audio_and_sfx": "Mysterious harp pluck + soft oil-lamp crackle.",
+        "on_screen_caption_en": "One tiny speck of soot on a star chart fooled two apprentices. 🔭✨"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Misreading the smudge, Velan sprints toward the courtyard bell waving his arms wildly, shouting that the sky is falling, while Meenakshi holds up a calm hand beside the sighting ring.",
+        "graphics_and_overlays": "Split thought bubbles: Velan's wild 'SKY FALLING!' vs. Meenakshi's neat 'Verify Horizon First'.",
+        "audio_and_sfx": "Hurried tabla taps contrasting with a steady, calm flute note.",
+        "on_screen_caption_en": "Velan panicked with wild rumors, while Meenakshi stayed measured."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Speaking respectfully, Meenakshi aligns the brass sighting ring toward the clear eastern stars—then gently brushes the palm leaf with her fingertip, lifting off the speck of soot!",
+        "graphics_and_overlays": "Clear starlight beam through the brass ring + tiny soot fleck drifting away.",
+        "audio_and_sfx": "Smooth brass click + light breeze puff + relieved woodwind chord.",
+        "on_screen_caption_en": "She suggested checking the sky first and found the lamp-soot smudge!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Velan sheepishly lowers the bell rope while Meenakshi's calm notebook notes shimmer into starlight ribbons that weave into the golden palm-leaf scroll.",
+        "graphics_and_overlays": "Callout badge: 'Careful Study + Deep Listening = Sensible Speech'.",
+        "audio_and_sfx": "Warm tanpura and bamboo flute transition.",
+        "on_screen_caption_en": "Even while mistaken, her trained mind never spoke foolishly. 🌟"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A radiant Olai Chuvadi hovers beneath the starry Chola observatory arch. Each Tamil seer illuminates in 4+3 meter with a guiding golden star-marker.",
+        "graphics_and_overlays": "Canonical Tamil couplet on scroll + starlight karaoke marker + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and soft temple-chime pulse accompanying Kural recitation.",
+        "on_screen_caption_en": "பிழைத்துணர்ந்தும் பேதைமை சொல்லா ரிழைத்துணர்ந் / தீண்டிய கேள்வி யவர்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Animated storybook diagram: an anchor of 'Careful Thinking' and a treasure chest of 'Wise Listening' keep a ship of words steady even when a sudden wave of misunderstanding hits.",
+        "graphics_and_overlays": "Clean visual triad: 'Study Deeply + Listen Well ➔ No Foolish Words'.",
+        "audio_and_sfx": "Poised orchestral strings + bright harp arpeggio.",
+        "on_screen_caption_en": "Deep learners don't blurt out nonsense even if they misread a clue!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:49",
+        "visual_action": "Velan sits attentively beside Meenakshi at the evening astronomy circle, listening closely as starlight reflects in the brass oil lamp, looping smoothly back to Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #417 · Chapter 42: Hearing (கேள்வி)'.",
+        "audio_and_sfx": "Twinkling starlight chime + warm symphonic close.",
+        "on_screen_caption_en": "Deep listening keeps your words sensible even when mistakes happen! 🌌"
+      }
+    ]
+  }
+}

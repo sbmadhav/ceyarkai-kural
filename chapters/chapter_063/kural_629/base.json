@@ -1,0 +1,133 @@
+{
+  "kural_number": 629,
+  "chapter_number": 63,
+  "chapter_name_tamil": "இடுக்கணழியாமை",
+  "chapter_name_english": "Hopefulness in Trouble",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Flower Seller Who Hummed the Same Song",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "If you don't get carried away by joy in good times, sorrow won't overwhelm you in hard times.",
+  "master_script": {
+    "hook_0_to_3s": "Rain drummed on the tin roof of the bus shelter, and the flower seller was humming the same song as yesterday.",
+    "story": "Rain drummed on the tin roof of the bus shelter. Fathima, nine, waited for the school bus beside Mani Anna's flower stand, where he was humming the same soft song as yesterday. Yesterday was the temple festival: his jasmine garlands sold out by seven, and people lined up for more. He didn't shout or dance—he just tucked his earnings away and kept humming. Today the storm had soaked every basket and crushed half his flowers. Still the same tune. Mani Anna simply restrung the surviving buds into smaller garlands. Fathima tilted her head. \"Your song never changes.\" He kept threading. \"Good days and rainy days both pass, kanne. My song stays.\"",
+    "kural_narration": {
+      "tamil_line1": "இன்பத்துள் இன்பம் விழையாதான் துன்பத்துள்",
+      "tamil_line2": "துன்பம் உறுதல் இலன்.",
+      "pronunciation_syllables": "In-bath-thul In-bam Vi-zhai-yaa-dhaan Thun-bath-thul | Thun-bam U-ru-dhal I-lan",
+      "iso_15919": "iṉpattuḷ iṉpam viḻaiyātāṉ tuṉpattuḷ / tuṉpam uṟutal ilaṉ.",
+      "recitation_cadence_note": "Calm, balanced, rain-soft tempo (~80 BPM). Mirror the twin halves: let 'Inbaththul Inbam' and 'Thunbaththul Thunbam' rhyme like two even steps of a swing, keep the voice level on both—neither excited nor sad—and land gently on 'Ilan'."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar says the person who doesn't get carried away chasing joy when happy times come will also not sink into sorrow when hard times come. Staying balanced in both keeps your heart steady and hopeful!",
+    "memorable_closing_line": "Don't grab the sunshine too tightly, and the rain won't knock you over."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Quiet, cinematic 2D slice-of-life animation with soft rain textures, warm lamp-glow, reflective wet streets, and gentle camera pans.",
+      "color_palette": [
+        "#F8F4E3 (Jasmine Bud Ivory)",
+        "#D62828 (Kanakambaram Orange-Red)",
+        "#577590 (Rainy Street Slate)",
+        "#90BE6D (Banana Leaf Wrap Green)",
+        "#F9C74F (Festival Lamp Gold)"
+      ],
+      "character_design": "Fathima (age 9): neat school uniform, navy raincoat with the hood pushed back, a lunchbox tucked under her arm, curious steady eyes. Mani Anna: a lean, unhurried flower seller with a towel on his shoulder, a needle and thread in hand, and baskets of jasmine and kanakambaram on banana leaves. Setting: a tin-roofed village bus shelter beside a temple street.",
+      "motion_graphics_and_icons": "Floating musical-note ribbons that stay the same colour in both sunny flashback and rainy present, a balanced swing-scale icon, falling raindrop ripples on puddles, and a golden scroll unfurling like a jasmine string."
+    },
+    "audio_direction": {
+      "bgm": "Soft acoustic guitar and gentle humming melody (84 BPM) under rain; a brighter festival-bell flashback at 0:03 that returns to the same melody at 0:11; tender veena for the Kural at 0:24; a quiet, hopeful piano ending at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Rain drumming on tin roof + soft humming"
+        },
+        {
+          "time": "0:04",
+          "cue": "Temple bells + festival crowd murmur (flashback)"
+        },
+        {
+          "time": "0:11",
+          "cue": "Thunder rumble + wet basket drip"
+        },
+        {
+          "time": "0:16",
+          "cue": "Needle pulling thread + jasmine rustle"
+        },
+        {
+          "time": "0:24",
+          "cue": "Gentle rain chime + palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Bus brakes hiss + door creak"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone, lower-middle placement. Soft rounded font, white fill with slate outline, '#F9C74F' lamp-gold karaoke syllable highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Slow pan across a rain-streaked tin roof down to Mani Anna humming as he threads jasmine, Fathima watching from the bench.",
+        "graphics_and_overlays": "Musical-note ribbons drifting from his lips.",
+        "audio_and_sfx": "Rain on tin + soft humming.",
+        "on_screen_caption_en": "Rain on the roof... and the same song as yesterday. 🌧️"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Sunny flashback: festival crowds, garlands sold out by seven, Mani Anna calmly tucking coins away and humming.",
+        "graphics_and_overlays": "Label: 'Yesterday: Sold out!' with the same note-ribbons.",
+        "audio_and_sfx": "Temple bells + crowd murmur.",
+        "on_screen_caption_en": "Yesterday: every garland sold out. He just kept humming."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Back to the rainy present: soaked baskets, crushed flowers—yet the same note-ribbons float up as he restrings the surviving buds.",
+        "graphics_and_overlays": "Label: 'Today: Half ruined' with identical note-ribbons.",
+        "audio_and_sfx": "Thunder + dripping + humming.",
+        "on_screen_caption_en": "Today: half the flowers ruined. Same song."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Fathima tilts her head and speaks; Mani Anna keeps threading, the small new garlands glowing in lamplight.",
+        "graphics_and_overlays": "Swing-scale icon balanced perfectly: sun on one side, rain on the other.",
+        "audio_and_sfx": "Soft guitar swell.",
+        "on_screen_caption_en": "\"Good days and rainy days both pass. My song stays.\""
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi unfurls like a long jasmine string across the shelter; each Tamil seer glows in 4+3 rhythm with a jasmine-bud karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + phonetic guide below.",
+        "audio_and_sfx": "Veena with clear Kural recitation.",
+        "on_screen_caption_en": "இன்பத்துள் இன்பம் விழையாதான் துன்பத்துள் / துன்பம் உறுதல் இலன்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Mirrored split screen: a heart that doesn't over-grab joy stays the same size through sunshine and storm.",
+        "graphics_and_overlays": "Icon flow: 'No craving in joy ➔ No drowning in sorrow'.",
+        "audio_and_sfx": "Gentle strings + rain chimes.",
+        "on_screen_caption_en": "Not carried away by joy = not crushed by sorrow."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "The bus arrives; Fathima boards, humming Mani Anna's tune, and looks back as rain begins drumming again, looping to Scene 1.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #629 · Chapter 63: Hopefulness in Trouble'.",
+        "audio_and_sfx": "Bus brakes + soft piano.",
+        "on_screen_caption_en": "Hold sunshine lightly, and rain can't knock you over. ☀️🌧️"
+      }
+    ]
+  }
+}

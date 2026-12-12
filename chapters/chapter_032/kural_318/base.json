@@ -1,0 +1,133 @@
+{
+  "kural_number": 318,
+  "chapter_number": 32,
+  "chapter_name_tamil": "இன்னாசெய்யாமை",
+  "chapter_name_english": "Not doing Evil",
+  "book_name": "Aram (Virtue) — அறத்துப்பால்",
+  "video_title": "The Bus Stop Elbow",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "If you have felt how much something hurts, there is no good reason to ever make someone else feel it.",
+  "master_script": {
+    "hook_0_to_3s": "The bus stop smelled of wet tar and jasmine, and Farhan's elbow still remembered yesterday.",
+    "story": "Yesterday, a big boy shoved past Farhan in the bus queue, and his elbow scraped the cold railing. Today, eleven-year-old Farhan is first in line when the bus rumbles in. Behind him, a tiny girl clutches a lunch bag, and it would be so easy to hurry ahead and let the crowd squash her. Farhan rubs his elbow. He knows that sting. Why would he hand it to someone else? He steps aside quietly and holds the door. 'After you.'",
+    "kural_narration": {
+      "tamil_line1": "தன்னுயிர்க்கு இன்னாமை தானறிவான் என்கொலோ",
+      "tamil_line2": "மன்னுயிர்க்கு இன்னா செயல்.",
+      "pronunciation_syllables": "Than-nu-yir-kku In-naa-mai Thaa-na-ri-vaan En-ko-lo | Man-nu-yir-kku In-naa Se-yal",
+      "iso_15919": "taṉṉuyirkku iṉṉāmai tāṉaṟivāṉ eṉkolō / maṉṉuyirkku iṉṉā ceyal.",
+      "recitation_cadence_note": "Calm, reflective, rain-soft tempo (~80 BPM). Let 'தன்னுயிர்க்கு இன்னாமை' sound like a gentle memory, raise a wondering lilt on 'என்கொலோ', pause, and then deliver 'மன்னுயிர்க்கு இன்னா செயல்' softly and clearly."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar asks a gentle question: if you already know how pain feels to your own heart, how could you ever cause that same pain to another living being? Knowing your own hurt is the strongest reason to protect others.",
+    "memorable_closing_line": "If it hurt you, you already know enough to never do it."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Quiet, cinematic 2.5D slice-of-life with soft monsoon light, reflections in puddles, and gentle depth-of-field on everyday details.",
+      "color_palette": [
+        "#5C677D (Wet Tar Grey)",
+        "#F7F7F2 (Jasmine String White)",
+        "#E07A5F (City Bus Terracotta)",
+        "#81B29A (Rain-Washed Leaf Green)",
+        "#F2CC8F (Streetlamp Honey)"
+      ],
+      "character_design": "Farhan (11): lanky, quiet, school bag on one shoulder, a small plaster on his left elbow. Little girl Revathi (6): two ribbon plaits, a too-big lunch bag. A flower seller stringing jasmine in the background; a friendly bus conductor with a ticket punch.",
+      "motion_graphics_and_icons": "Soft memory-ghost overlay of yesterday's shove, a gentle pulse on Farhan's plaster, puddle reflections that ripple when he decides, golden palm-leaf scroll rising like steam from the warm wet road."
+    },
+    "audio_direction": {
+      "bgm": "Minimal soft piano and rain ambience (76 BPM); a lone violin enters at 0:11 for the memory; warm flute at 0:18; veena and tanpura for recitation at 0:24; tender piano-strings resolve at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Light rain on a tin bus-shelter roof + distant horn"
+        },
+        {
+          "time": "0:04",
+          "cue": "Memory whoosh + metal railing scrape"
+        },
+        {
+          "time": "0:10",
+          "cue": "Bus engine rumble + air-brake hiss"
+        },
+        {
+          "time": "0:16",
+          "cue": "Soft heartbeat + plaster pulse chime"
+        },
+        {
+          "time": "0:24",
+          "cue": "Tanpura drone + scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Bus door fold + conductor's ticket-punch click"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly sans-serif with soft drop shadow; Tamil Kural lines in a classic Tamil serif on the golden scroll with seer-by-seer karaoke highlight; max two lines per caption, 1.2s minimum on screen.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Close-up of raindrops on a jasmine string at a bus shelter; camera drifts to Farhan's plastered elbow as he quietly stares at the road.",
+        "graphics_and_overlays": "Faint caption shimmer; no big graphics — let the mood breathe.",
+        "audio_and_sfx": "Rain on tin roof + distant horn.",
+        "on_screen_caption_en": "Wet tar, jasmine, and an elbow that remembers. 🌧️"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Translucent memory overlay: yesterday's crowd, a big boy shoving Farhan, his elbow scraping the railing. Back to today: Farhan first in line; tiny Revathi wobbling behind him.",
+        "graphics_and_overlays": "Ghostly memory frame with soft blue tint.",
+        "audio_and_sfx": "Memory whoosh + railing scrape.",
+        "on_screen_caption_en": "Yesterday, someone shoved Farhan in this very queue..."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "The bus rumbles in; the crowd surges; Farhan could dash ahead. He pauses, glancing at Revathi's small hands gripping her lunch bag.",
+        "graphics_and_overlays": "Puddle reflection showing two paths: rushing ahead / stepping aside.",
+        "audio_and_sfx": "Engine rumble + air-brake hiss.",
+        "on_screen_caption_en": "He could rush ahead... but he knows that sting."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Farhan rubs his elbow, steps aside and holds the door. 'After you.' Revathi climbs up safely; the conductor gives a small nod.",
+        "graphics_and_overlays": "Plaster glows warm gold for a moment.",
+        "audio_and_sfx": "Soft flute + heartbeat calm.",
+        "on_screen_caption_en": "\"After you.\""
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A radiant Olai Chuvadi (golden palm-leaf scroll) unfurls in the story's world; each Tamil seer glows in 4+3 rhythm with a bouncing golden karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + seer-by-seer highlight + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+        "on_screen_caption_en": "தன்னுயிர்க்கு இன்னாமை தானறிவான் என்கொலோ / மன்னுயிர்க்கு இன்னா செயல்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Gentle animated circle: one heart feeling pain, then reaching out to many hearts of people, birds, and animals with a protective umbrella instead of a push.",
+        "graphics_and_overlays": "Icons: 'My hurt ➔ I understand ➔ I protect all lives'.",
+        "audio_and_sfx": "Warm strings + soft rain chimes.",
+        "on_screen_caption_en": "Knowing your own pain is the reason to protect others."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "Through the bus window, Farhan and Revathi watch rain trickle down the glass; the jasmine string sways at the stop as the bus pulls away, looping to Scene 1.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #318 · Chapter 32: Not doing Evil'.",
+        "audio_and_sfx": "Tender piano resolve + ticket-punch click.",
+        "on_screen_caption_en": "If it hurt you, you already know enough to never do it. 🚌"
+      }
+    ]
+  }
+}

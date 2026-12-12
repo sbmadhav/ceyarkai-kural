@@ -1,0 +1,133 @@
+{
+  "kural_number": 624,
+  "chapter_number": 63,
+  "chapter_name_tamil": "இடுக்கணழியாமை",
+  "chapter_name_english": "Hopefulness in Trouble",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Salt Cart, the Mud, and the Ox Who Never Quit!",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "Like a strong ox that keeps pulling through every muddy patch, a person who keeps steadily trying makes trouble itself give up.",
+  "master_script": {
+    "hook_0_to_3s": "Here's a riddle: four strong legs, two curved horns, and not one 'I quit' in its whole body.",
+    "story": "Long ago, salt merchant Maran drove his cart from the coast to the hill villages, pulled by an old ox named Kaali. One monsoon morning, the cart sank wheel-deep in a sticky riverbed. Other travellers shook their heads and turned back. Kaali lowered her horns, dug in her hooves, and leaned. One step. Rest. Another step. Rest. Maran pushed from behind, humming to her. By noon the mud gave a loud, sulky slurp and let go. The villagers on the hill got their salt that evening.",
+    "kural_narration": {
+      "tamil_line1": "மடுத்தவா யெல்லாம் பகடன்னான் உற்ற",
+      "tamil_line2": "இடுக்கண் இடர்ப்பாடு உடைத்து.",
+      "pronunciation_syllables": "ma-DUT-tha-vaa YEL-laam pa-ga-DAN-naan UT-ra | i-DUK-kan i-DAR-paa-du u-DAIT-thu",
+      "iso_15919": "maṭuttavā yellām pakaṭaṉṉāṉ uṟṟa / iṭukkaṇ iṭarppāṭu uṭaittu.",
+      "recitation_cadence_note": "Steady, earthy, plodding tempo (~84 BPM) like hooves in mud. Give weight to each seer of 'மடுத்தவா யெல்லாம் பகடன்னான் உற்ற', pause briefly after 'உற்ற', then press firmly through 'இடுக்கண் இடர்ப்பாடு உடைத்து', landing solidly on 'உடைத்து'."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar paints a picture of a strong ox pulling a heavy cart through every muddy, blocked path without giving up. He says a person who keeps trying like that ox makes the trouble itself suffer and give up, instead of giving up themselves.",
+    "memorable_closing_line": "Mud can slow a steady ox, but it can never stop one."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Hand-painted folktale look inspired by Tanjore and village-mural art, with earthy textures, golden outlines, and misty monsoon light.",
+      "color_palette": [
+        "#7F5539 (Riverbed Mud Brown)",
+        "#DDB892 (Salt Sack Sand)",
+        "#E6E6E6 (Sea Salt White)",
+        "#386641 (Hill Village Green)",
+        "#BC6C25 (Ox Hide Copper)"
+      ],
+      "character_design": "Maran: a weathered middle-aged salt merchant with a white veshti, faded red turban, and kind crinkled eyes. Kaali: a sturdy old ox with curved horns painted in faded blue and red, a brass bell, and patient deep eyes. Setting: a muddy monsoon riverbed below terraced hill villages, with other carts turning back.",
+      "motion_graphics_and_icons": "Folk-art swirl clouds, a golden step-counter that ticks with each hoof-step, mud-blob characters that grumble and finally let go, and a golden scroll tied to the cart's yoke."
+    },
+    "audio_direction": {
+      "bgm": "Earthy thavil and kombu-horn intro (90 BPM); slow, heavy cello-and-mridangam 'push' rhythm from 0:11, each beat a hoof-step; serene nadaswaram and veena under the Kural at 0:24; joyful village folk-drum celebration at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Brass ox-bell clang + deep moo"
+        },
+        {
+          "time": "0:06",
+          "cue": "Thick squelch as wheels sink + travellers' tutting"
+        },
+        {
+          "time": "0:11",
+          "cue": "Heavy hoof-dig thud + snort of breath"
+        },
+        {
+          "time": "0:17",
+          "cue": "Huge sulky mud SLURP + wheel pop"
+        },
+        {
+          "time": "0:24",
+          "cue": "Temple-bell chime + palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Village drums + children cheering"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone, lower-middle placement. Rounded bold kid-friendly sans-serif with soft drop shadow; key words pop in palette accent colours; Tamil Kural captions use a clear Tamil Unicode font (e.g., Noto Sans Tamil) on the golden scroll during 0:24–0:33.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Silhouette riddle: strong legs, curved horns, and a swinging brass bell emerge from monsoon mist.",
+        "graphics_and_overlays": "Riddle text: '4 legs · 2 horns · 0 quitting' with a question mark.",
+        "audio_and_sfx": "Ox-bell clang + kombu horn.",
+        "on_screen_caption_en": "Riddle: 4 legs, 2 horns, and zero 'I quit'! 🐂"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Maran's salt cart sinks wheel-deep in a sticky riverbed; other travellers shake their heads and turn their carts back.",
+        "graphics_and_overlays": "Mud-blob characters grabbing the wheels with sticky arms.",
+        "audio_and_sfx": "Deep squelch + tutting voices.",
+        "on_screen_caption_en": "The salt cart sank deep in monsoon mud..."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Kaali lowers her horns, digs in her hooves, and leans forward. One step. Rest. Another step. Maran pushes from behind, humming.",
+        "graphics_and_overlays": "Golden step-counter ticking: 1... 2... 3...",
+        "audio_and_sfx": "Hoof thuds + heavy breathing + steady mridangam.",
+        "on_screen_caption_en": "Kaali leaned in: one step, rest, another step."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "At noon the mud gives a loud sulky slurp and lets go; the cart rolls up the hill road toward the village.",
+        "graphics_and_overlays": "Mud-blobs flop back defeated with tiny 'hmph' faces.",
+        "audio_and_sfx": "Giant SLURP + wheel pop + triumphant swell.",
+        "on_screen_caption_en": "The mud gave up before Kaali did! 💪"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi unfurls from the cart's yoke against a rain-washed sky; each seer glows in 4+3 rhythm with a bobbing brass-bell marker.",
+        "graphics_and_overlays": "Full Tamil couplet on the scroll + phonetic guide.",
+        "audio_and_sfx": "Nadaswaram and veena with clear Kural recitation.",
+        "on_screen_caption_en": "மடுத்தவா யெல்லாம் பகடன்னான் உற்ற / இடுக்கண் இடர்ப்பாடு உடைத்து."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Montage: a child pushing through a hard maths sum, a girl practising cycling after falls; each obstacle labelled 'Trouble' cracks and crumbles as they keep going.",
+        "graphics_and_overlays": "Icon flow: 'Keep pulling ➔ Obstacle cracks ➔ Trouble gives up'.",
+        "audio_and_sfx": "Building strings + crumbling-stone sfx.",
+        "on_screen_caption_en": "Keep pulling like the ox—and trouble itself gives up!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "Village children carry salt home at sunset as Kaali munches hay; Maran rings her bell, and the mist rolls back in, looping to the riddle.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #624 · Chapter 63: Hopefulness in Trouble'.",
+        "audio_and_sfx": "Village drums + cheering.",
+        "on_screen_caption_en": "Mud can slow a steady ox, but never stop one. 🌄"
+      }
+    ]
+  }
+}

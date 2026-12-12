@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 32,
+  "kural_range": [
+    311,
+    320
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 311,
+      "chapter_number": 32,
+      "chapter_name_tamil": "இன்னாசெய்யாமை",
+      "chapter_name_english": "Not doing Evil",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Bell-Maker Who Said No to a Cart of Gold",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even if harming someone could bring great wealth and fame, a pure heart refuses—never hurting others is its unbreakable rule.",
+      "master_script": {
+        "hook_0_to_3s": "The finest bell-maker in old Madurai once said no to a whole cart of gold.",
+        "story": "Long ago, gray-bearded Sengodan cast temple bells that sang clearer than koels. One night a rich merchant rolled up a cart heaped with gold coins. 'Just crack young Muthu's new bell before the festival,' he whispered, 'and all this glory is yours.' Sengodan ran his thumb over the cool bronze, then slowly pushed the cart back. 'A bell rung over someone's tears never sounds sweet.' At dawn, Muthu's bell rang out across the town, and the first to clap was Sengodan.",
+        "kural_narration": {
+          "tamil_line1": "சிறப்பீனும் செல்வம் பெறினும் பிறர்க்குஇன்னா",
+          "tamil_line2": "செய்யாமை மாசற்றார் கோள்.",
+          "pronunciation_syllables": "Si-rap-pee-num Sel-vam Pe-ri-num Pi-rark-kin-naa | Sey-yaa-mai Maa-sat-raar Kol",
+          "iso_15919": "ciṟappīṉum celvam peṟiṉum piṟarkkuiṉṉā / ceyyāmai mācaṟṟār kōḷ.",
+          "recitation_cadence_note": "Dignified, steady temple-bell tempo (~84 BPM). Let 'Sirappeenum · selvam · perinum' glitter like rising wealth, slow slightly on 'pirarkkinnaa', breathe, then deliver 'seyyaamai' with calm firmness and land 'maasatraar kol' like a final bell stroke."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says that even if hurting someone could bring you huge wealth and fame, people with a clean, pure heart simply refuse. Not harming others is their firm rule, and no price can change it.",
+        "memorable_closing_line": "No pile of gold is heavy enough to tip a pure heart."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm 2.5D folktale animation with hand-painted textures inspired by Tamil temple murals, glowing forge light, and bronze sheen against dusky indigo night skies.",
+          "color_palette": [
+            "#B08D57 (Temple Bronze)",
+            "#FFC93C (Merchant Gold)",
+            "#2E3A59 (Madurai Night Indigo)",
+            "#E4572E (Forge Ember)",
+            "#FFF4E0 (Dawn Sandstone)"
+          ],
+          "character_design": "Sengodan (about 70): gray beard, soot-smudged veshti, gentle crinkled eyes, strong bronze-worker hands. Muthu (about 19): eager apprentice bell-caster with a head-cloth. The merchant: plump, silk-turbaned, rings on every finger. Setting: an open-air bell foundry beside a temple gopuram.",
+          "motion_graphics_and_icons": "Coins that clink into a tilting balance-scale icon, sound-wave rings rippling from bells, a golden Olai Chuvadi scroll that rings like a bell as each seer lights up."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a single resonant temple bell and low tanpura drone; at 0:03 a hushed nadaswaram-and-mridangam folktale groove; tension strings at 0:11; serene veena at 0:24; bright festival bells and thavil at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Deep bronze bell strike + coin shimmer"
+            },
+            {
+              "time": "0:05",
+              "cue": "Wooden cart wheels creaking + jingling coins"
+            },
+            {
+              "time": "0:12",
+              "cue": "Thumb sliding over cool bronze + cart pushed back"
+            },
+            {
+              "time": "0:19",
+              "cue": "Dawn birdsong + clear festival bell peal"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl with soft bell chime"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crowd applause + celebratory thavil roll"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Rounded bold font, white fill with deep indigo outline; karaoke highlight sweeps from '#B08D57' bronze to '#FFC93C' gold.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of Sengodan's soot-dusted hand resting on a huge bronze bell; a cart of gold glints in the doorway behind him.",
+            "graphics_and_overlays": "Hand-drawn label: 'Said NO to all this gold?!' with arrow to the cart.",
+            "audio_and_sfx": "Bell strike + coin shimmer.",
+            "on_screen_caption_en": "He said NO to a whole cart of gold! 🔔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Night at the foundry: the silk-turbaned merchant leans in, whispering, pointing toward Muthu's freshly cast bell gleaming under a lantern.",
+            "graphics_and_overlays": "Thought bubble: cracked bell = pile of gold + fame stars.",
+            "audio_and_sfx": "Creaking cart + sly woodwind.",
+            "on_screen_caption_en": "'Crack Muthu's bell, and the gold is yours!'"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Sengodan runs his thumb along the bronze, pauses, then slowly pushes the heavy cart back toward the merchant, who stumbles in surprise.",
+            "graphics_and_overlays": "A balance scale tips: 'Gold' rises light as a feather, 'Kindness' sinks heavy.",
+            "audio_and_sfx": "Cart wheels rolling back + low string swell.",
+            "on_screen_caption_en": "Sengodan pushed the gold right back."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Dawn: Muthu's bell rings out over rooftops; Sengodan claps first, smiling in the crowd.",
+            "graphics_and_overlays": "Ripple rings carry the words 'No tears in this song.'",
+            "audio_and_sfx": "Clear bell peal + birdsong.",
+            "on_screen_caption_en": "A bell rung over tears never sounds sweet. 🌅"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls beneath the temple gopuram; each seer glows in a 4+3 rhythm with a tiny bronze-bell karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide underneath.",
+            "audio_and_sfx": "Veena and soft temple bells under clear Kural recitation.",
+            "on_screen_caption_en": "சிறப்பீனும் செல்வம் பெறினும் பிறர்க்குஇன்னா / செய்யாமை மாசற்றார் கோள்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split screen: a mountain of treasure on one side, a kind face on the other; a child sets the treasure aside and helps a friend.",
+            "graphics_and_overlays": "Icon flow: 'Big Wealth + Hurting Others = NO DEAL · Pure Heart = Never Harm'.",
+            "audio_and_sfx": "Uplifting strings + gentle chimes.",
+            "on_screen_caption_en": "Even for wealth and fame, pure hearts never harm others."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Sengodan and Muthu ring the bell together as festival flowers fall; the camera rises back to the bronze bell close-up to loop.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #311 · Chapter 32: Not doing Evil'.",
+            "audio_and_sfx": "Festival bells + thavil finish.",
+            "on_screen_caption_en": "No pile of gold can tip a pure heart. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 311,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Draws on the Tamil heritage of temple bell-casting (மணி வார்ப்பு) in Madurai, turning 'சிறப்பீனும் செல்வம்' into a merchant's cart of gold so children feel why 'மாசற்றார்' never trade kindness for riches.",
+          "hook_0_to_3s": "பழைய மதுரையின் சிறந்த மணி செய்பவர் ஒருநாள் ஒரு வண்டி நிறையத் தங்கத்தையே வேண்டாம் என்றார்!",
+          "story": "முன்னொரு காலத்தில், நரைத்த தாடியுடன் செங்கோடன் என்பவர் கோயில் மணிகள் வார்த்து வந்தார்; அவை குயிலைவிட இனிமையாக ஒலிக்கும். ஒருநாள் இரவு, ஒரு பணக்கார வணிகர் தங்கக் காசுகள் நிறைந்த வண்டியுடன் வந்தார். 'திருவிழாவுக்கு முன், இளைஞன் முத்துவின் புதிய மணியை மட்டும் உடைத்துவிடு; இந்தச் செல்வமும் புகழும் உனக்கே!' என்று கிசுகிசுத்தார். செங்கோடன் குளிர்ந்த வெண்கலத்தைத் தடவிப் பார்த்தார்; பிறகு வண்டியை மெதுவாகத் திருப்பித் தள்ளினார். 'இன்னொருவர் கண்ணீரின் மேல் ஒலிக்கும் மணி ஒருநாளும் இனிக்காது.' விடியற்காலையில் முத்துவின் மணி ஊர் முழுக்க ஒலித்தது; முதலில் கைதட்டியவர் செங்கோடன்தான்!",
+          "kural_recitation": {
+            "tamil_text": "சிறப்பீனும் செல்வம் பெறினும் பிறர்க்குஇன்னா\nசெய்யாமை மாசற்றார் கோள்.",
+            "native_pronunciation_guide": "சிறப்-பீ-னும் · செல்-வம் · பெறி-னும் · பிறர்க்-கின்-னா | செய்-யா-மை · மா-சற்-றார் · கோள் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பெரும் புகழும் செல்வமும் கிடைக்கும் என்றாலும், மற்றவர்களுக்குத் துன்பம் செய்யாமல் இருப்பதே மாசற்ற, தூய மனம் கொண்டவர்களின் உறுதியான கொள்கை என்கிறார் திருவள்ளுவர். எந்த விலைக்கும் அவர்கள் அதை மாற்ற மாட்டார்கள்!",
+          "closing_line": "எவ்வளவு தங்கம் குவிந்தாலும், தூய மனம் சாயாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஒரு வண்டித் தங்கத்தை வேண்டாம் என்றவர்! 🔔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'முத்துவின் மணியை உடைத்தால் இந்தத் தங்கம் உனக்கே!'"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "செங்கோடன் வண்டியைத் திருப்பித் தள்ளினார்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கண்ணீரின் மேல் ஒலிக்கும் மணி இனிக்காது! 🌅"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சிறப்பீனும் செல்வம் பெறினும் பிறர்க்குஇன்னா / செய்யாமை மாசற்றார் கோள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "செல்வம் கிடைத்தாலும் பிறருக்குத் தீங்கு செய்யாதே!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "தங்கக் குவியலால் தூய மனம் சாயாது! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 311,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets Thiruvalluvar's 'wealth that brings glory' (சிறப்பீனும் செல்வம்) inside a classic Madurai bell-foundry folktale, letting a merchant's tempting cart of gold show kids what 'the pure in heart' (மாசற்றார்) refuse to trade.",
+          "hook_0_to_3s": "The finest bell-maker in old Madurai once said no to a whole cart of gold.",
+          "story": "Long ago, gray-bearded Sengodan cast temple bells that sang clearer than koels. One night a rich merchant rolled up a cart heaped with gold coins. 'Just crack young Muthu's new bell before the festival,' he whispered, 'and all this glory is yours.' Sengodan ran his thumb over the cool bronze, then slowly pushed the cart back. 'A bell rung over someone's tears never sounds sweet.' At dawn, Muthu's bell rang out across the town, and the first to clap was Sengodan.",
+          "kural_recitation": {
+            "tamil_text": "சிறப்பீனும் செல்வம் பெறினும் பிறர்க்குஇன்னா\nசெய்யாமை மாசற்றார் கோள்.",
+            "native_pronunciation_guide": "si-RAP-pee-num SEL-vam PE-ri-num pi-RARK-kin-naa / SEY-yaa-mai MAA-sat-raar KOHL"
+          },
+          "meaning": "Thiruvalluvar says that even if hurting someone could bring you huge wealth and fame, people with a clean, pure heart simply refuse. Not harming others is their firm rule, and no price can change it.",
+          "closing_line": "No pile of gold is heavy enough to tip a pure heart.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "He said NO to a whole cart of gold! 🔔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "'Crack Muthu's bell, and the gold is yours!'"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Sengodan pushed the gold right back."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "A bell rung over tears never sounds sweet. 🌅"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சிறப்பீனும் செல்வம் பெறினும் பிறர்க்குஇன்னா / செய்யாமை மாசற்றார் கோள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even for wealth and fame, pure hearts never harm others."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "No pile of gold can tip a pure heart. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 312,
+      "chapter_number": 32,
+      "chapter_name_tamil": "இன்னாசெய்யாமை",
+      "chapter_name_english": "Not doing Evil",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Figs, a Grumpy Monkey, and a Very Patient Elephant",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even when someone hurts you out of anger or spite, a spotless heart does not hurt them back.",
+      "master_script": {
+        "hook_0_to_3s": "Thwack! A ripe fig bounced right off the old elephant's forehead.",
+        "story": "High in the banyan tree sat Kuttan, a monkey who was jealous of Malar, the gentle elephant everyone loved. Fig after fig, he pelted her. Malar could have shaken the whole tree with one tug of her trunk. Instead she calmly gathered the fallen figs into a neat pile beneath the branches. That evening a storm swept Kuttan's snack stash into the river. Hungry and soggy, he crept down and found the fig pile still waiting. Malar just nudged it toward him.",
+        "kural_narration": {
+          "tamil_line1": "கறுத்துஇன்னா செய்தவக் கண்ணும் மறுத்தின்னா",
+          "tamil_line2": "செய்யாமை மாசற்றார் கோள்.",
+          "pronunciation_syllables": "Ka-rut-thin-naa Sey-dha-vak Kan-num Ma-rut-thin-naa | Sey-yaa-mai Maa-sat-raar Kol",
+          "iso_15919": "kaṟuttuiṉṉā ceytavak kaṇṇum maṟuttiṉṉā / ceyyāmai mācaṟṟār kōḷ.",
+          "recitation_cadence_note": "Calm, swaying elephant-step tempo (~80 BPM). Give 'Karuththinnaa' a slight sharpness, then soften into 'seydhavak kannum'; let 'maruththinnaa' echo gently like a refusal, pause, and close 'seyyaamai maasatraar kol' slow and peaceful."
+        },
+        "kid_friendly_meaning": "Even when someone is angry and hurts you on purpose, people with a spotless heart do not hurt them back. Thiruvalluvar says refusing revenge is their firm way of life.",
+        "memorable_closing_line": "Real strength could shake the whole tree, and chooses to stay still."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush 3D jungle-fable animation with soft volumetric light through banyan leaves, chunky expressive animals, and painterly monsoon skies.",
+          "color_palette": [
+            "#6A994E (Banyan Leaf Green)",
+            "#8E5572 (Ripe Fig Plum)",
+            "#A3A3A3 (Elephant Stone Gray)",
+            "#F2CC8F (Sun-Dapple Honey)",
+            "#3D5A80 (Storm River Blue)"
+          ],
+          "character_design": "Malar: a gentle old elephant with a jasmine garland on one ear, wise drooping eyelids, and a wrinkled smile. Kuttan: a scrawny, spiky-furred young bonnet macaque with a jealous squint and a fig-stained grin. Setting: a giant banyan tree by a jungle river.",
+          "motion_graphics_and_icons": "Fig projectiles with cartoon motion trails, a 'calm meter' over Malar that stays full, rain streaks, and a golden scroll that hangs from banyan roots."
+        },
+        "audio_direction": {
+          "bgm": "Bouncy pizzicato and bamboo marimba jungle groove (100 BPM), cheeky woodblock hits for each fig; deep warm cello for Malar; storm drums at 0:11; soft flute and veena at 0:24; tender kalimba finish.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comic 'thwack' + fig bounce boing"
+            },
+            {
+              "time": "0:05",
+              "cue": "Rapid-fire fig plops + monkey cackle"
+            },
+            {
+              "time": "0:12",
+              "cue": "Rolling thunder + rain whoosh"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soggy footsteps + soft trunk nudge"
+            },
+            {
+              "time": "0:24",
+              "cue": "Leaf rustle + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle kalimba chime + happy monkey chirp"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Chunky rounded font, cream fill with deep green outline; karaoke highlight shifts from '#6A994E' leaf green to '#F2CC8F' honey.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Slow-motion: a fat purple fig bonks off Malar's forehead and bounces away; she blinks once, unbothered.",
+            "graphics_and_overlays": "Comic onomatopoeia burst: 'THWACK!'",
+            "audio_and_sfx": "Thwack + boing.",
+            "on_screen_caption_en": "Thwack! A fig hits the elephant! 🐘"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kuttan, perched high, hurls fig after fig with a jealous scowl as other animals fawn over Malar below.",
+            "graphics_and_overlays": "Tiny green 'jealousy' cloud above Kuttan's head.",
+            "audio_and_sfx": "Fig plops + cheeky woodblocks.",
+            "on_screen_caption_en": "Jealous Kuttan keeps throwing figs..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Malar's trunk curls around the trunk of the tree, ready to shake it, then lets go and gathers the figs into a tidy pile instead.",
+            "graphics_and_overlays": "Ghostly preview of the tree shaking, wiped away by a calm sparkle.",
+            "audio_and_sfx": "Deep cello note + soft rustle.",
+            "on_screen_caption_en": "Malar didn't hit back. She stacked the figs."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Night storm; Kuttan's stash washes away. Dripping, he climbs down and finds the fig pile waiting; Malar nudges it toward him.",
+            "graphics_and_overlays": "Raindrops turn into gentle sparkles around the fig pile.",
+            "audio_and_sfx": "Rain + thunder fading to warm hum.",
+            "on_screen_caption_en": "After the storm, the figs were still waiting. 🍃"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "Golden Olai Chuvadi hangs from banyan aerial roots; each seer glows in 4+3 rhythm with a bouncing fig karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide underneath.",
+            "audio_and_sfx": "Veena + soft flute under clear Kural recitation.",
+            "on_screen_caption_en": "கறுத்துஇன்னா செய்தவக் கண்ணும் மறுத்தின்னா / செய்யாமை மாசற்றார் கோள்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Montage of kids in everyday moments: a teased child who stays kind, a shoved player who keeps playing fair.",
+            "graphics_and_overlays": "Icon flow: 'Someone hurts you in anger ➔ You do NOT hurt back = Spotless Heart'.",
+            "audio_and_sfx": "Warm strings + light chimes.",
+            "on_screen_caption_en": "Even if someone hurts you in anger, don't hurt them back."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kuttan rides on Malar's head under a rainbow, sharing figs; a fig drops toward the camera to loop into the opening thwack.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #312 · Chapter 32: Not doing Evil'.",
+            "audio_and_sfx": "Kalimba + happy chirp.",
+            "on_screen_caption_en": "Strong enough to shake the tree, kind enough to stay still. 🌳"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 312,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Echoes Panchatantra-style Tamil animal tales (குரங்கும் யானையும்) under a familiar ஆலமரம், so children see 'மறுத்து இன்னா செய்யாமை'—not returning harm—as a gentle elephant's quiet strength.",
+          "hook_0_to_3s": "டப்! பழுத்த அத்திப்பழம் ஒன்று வயதான யானையின் நெற்றியில் பட்டுத் துள்ளியது!",
+          "story": "ஆலமரத்தின் உச்சியில் இருந்த குட்டன் என்ற குரங்குக்கு, எல்லோருக்கும் பிடித்த மென்மையான யானை மலரைப் பார்த்தாலே பொறாமை. ஒன்றன்பின் ஒன்றாக அத்திப்பழங்களை அவள் மேல் வீசியது. மலர் தன் தும்பிக்கையால் ஒரே இழுப்பில் முழு மரத்தையும் உலுக்கியிருக்கலாம். ஆனால் அவள் அமைதியாக, கீழே விழுந்த பழங்களை எல்லாம் ஒரு குவியலாகச் சேர்த்து வைத்தாள். அன்று மாலை புயலில் குட்டனின் உணவெல்லாம் ஆற்றில் அடித்துச் செல்லப்பட்டது. பசியோடும் நனைந்தும் கீழே இறங்கிய குட்டன், அந்தப் பழக்குவியல் இன்னும் காத்திருப்பதைப் பார்த்தது. மலர் அதைத் தும்பிக்கையால் மெதுவாக அதன் பக்கம் தள்ளினாள்.",
+          "kural_recitation": {
+            "tamil_text": "கறுத்துஇன்னா செய்தவக் கண்ணும் மறுத்தின்னா\nசெய்யாமை மாசற்றார் கோள்.",
+            "native_pronunciation_guide": "கறுத்-தின்-னா · செய்-தவக் · கண்-ணும் · மறுத்-தின்-னா | செய்-யா-மை · மா-சற்-றார் · கோள் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவர் நம்மேல் கோபம் கொண்டு வேண்டுமென்றே துன்பம் செய்தாலும், திரும்ப அவருக்குத் துன்பம் செய்யாமல் இருப்பதே மாசற்றவர்களின் கொள்கை என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "மரத்தையே உலுக்கும் வலிமை இருந்தும் அமைதியாக இருப்பதே உண்மையான வலிமை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "டப்! யானையின் நெற்றியில் அத்திப்பழம்! 🐘"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பொறாமைக் குரங்கு குட்டன் பழங்களை வீசியது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மலர் திரும்பத் தாக்கவில்லை; பழங்களைச் சேர்த்தாள்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "புயலுக்குப் பின்னும் பழக்குவியல் காத்திருந்தது! 🍃"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கறுத்துஇன்னா செய்தவக் கண்ணும் மறுத்தின்னா / செய்யாமை மாசற்றார் கோள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கோபத்தில் தீமை செய்தவருக்கும் திரும்பத் தீமை செய்யாதே!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "வலிமை இருந்தும் அமைதி காப்பதே பெரிய வலிமை! 🌳"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 312,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic Indian jungle-fable pairing (a jealous monkey and a patient elephant) to show Thiruvalluvar's 'கறுத்து இன்னா செய்தவக் கண்ணும்'—harm done in hatred—met with no revenge at all.",
+          "hook_0_to_3s": "Thwack! A ripe fig bounced right off the old elephant's forehead.",
+          "story": "High in the banyan tree sat Kuttan, a monkey who was jealous of Malar, the gentle elephant everyone loved. Fig after fig, he pelted her. Malar could have shaken the whole tree with one tug of her trunk. Instead she calmly gathered the fallen figs into a neat pile beneath the branches. That evening a storm swept Kuttan's snack stash into the river. Hungry and soggy, he crept down and found the fig pile still waiting. Malar just nudged it toward him.",
+          "kural_recitation": {
+            "tamil_text": "கறுத்துஇன்னா செய்தவக் கண்ணும் மறுத்தின்னா\nசெய்யாமை மாசற்றார் கோள்.",
+            "native_pronunciation_guide": "ka-RUT-thin-naa SEY-dha-vak KAN-num ma-RUT-thin-naa / SEY-yaa-mai MAA-sat-raar KOHL"
+          },
+          "meaning": "Even when someone is angry and hurts you on purpose, people with a spotless heart do not hurt them back. Thiruvalluvar says refusing revenge is their firm way of life.",
+          "closing_line": "Real strength could shake the whole tree, and chooses to stay still.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Thwack! A fig hits the elephant! 🐘"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Jealous Kuttan keeps throwing figs..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Malar didn't hit back. She stacked the figs."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "After the storm, the figs were still waiting. 🍃"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "கறுத்துஇன்னா செய்தவக் கண்ணும் மறுத்தின்னா / செய்யாமை மாசற்றார் கோள்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even if someone hurts you in anger, don't hurt them back."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Strong enough to shake the tree, kind enough to stay still. 🌳"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 313,
+      "chapter_number": 32,
+      "chapter_name_tamil": "இன்னாசெய்யாமை",
+      "chapter_name_english": "Not doing Evil",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Sandcastle Revenge That Never Happened",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Hurting back someone who hated and harmed you for no reason only brings you sorrow you cannot escape—revenge always circles home.",
+      "master_script": {
+        "hook_0_to_3s": "'Hold my bucket. I'm flattening his castle right now!'",
+        "story": "Ten-year-old Arjun glared at the big boy who had kicked over his sand fort for no reason at all. His friend Leela didn't take the bucket. 'Then tomorrow he kicks ours, you kick his, and the whole holiday turns into a sand-kicking war.' 'But I never did anything to him!' 'Exactly. You didn't start it. Why start it now?' Arjun huffed at the waves for a long moment. Then he grabbed the spade and dug a deeper moat. 'Fine. But our new fort gets a crocodile.'",
+        "kural_narration": {
+          "tamil_line1": "செய்யாமல் செற்றார்க்கும் இன்னாத செய்தபின்",
+          "tamil_line2": "உய்யா விழுமந் தரும்.",
+          "pronunciation_syllables": "Sey-yaa-mal Set-raark-kum In-naa-dha Sey-dha-pin | Uy-yaa Vi-zhu-man Tha-rum",
+          "iso_15919": "ceyyāmal ceṟṟārkkum iṉṉāta ceytapiṉ / uyyā viḻuman tarum.",
+          "recitation_cadence_note": "Breezy seaside tempo (~92 BPM). Roll 'Seyyaamal · setraarkkum' like small waves, stress 'innaadha' as a warning, pause after 'seydhapin', then drop low and serious on 'uyyaa vizhuman tharum'."
+        },
+        "kid_friendly_meaning": "Even if someone hated you and hurt you when you did nothing wrong, hurting them back will only bring you sorrow you cannot escape. Thiruvalluvar warns that revenge keeps coming back around.",
+        "memorable_closing_line": "Revenge is a boomerang: throw it, and it flies straight back to you."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright, breezy 2D-cel animation with sun-bleached beach tones, crisp outlines, and playful squash-and-stretch character acting.",
+          "color_palette": [
+            "#4CC9F0 (Marina Wave Blue)",
+            "#F4D58D (Warm Sand)",
+            "#F28482 (Sunburn Coral)",
+            "#2A9D8F (Sea-Glass Teal)",
+            "#FFFFFF (Seafoam White)"
+          ],
+          "character_design": "Arjun (10): spiky wet hair, oversized sunglasses pushed up, red swim shorts, clutching a yellow bucket. Leela (11): practical, braid tucked under a sun hat, arms folded, dry sense of humor. The big boy: tall, hoodie on the beach, seen mostly from behind. Setting: Chennai's Marina Beach at late afternoon.",
+          "motion_graphics_and_icons": "A looping boomerang icon tracing the revenge cycle, sand-kick dust puffs, a doodled crocodile that comes to life on the new fort, and a sandy-gold Kural scroll."
+        },
+        "audio_direction": {
+          "bgm": "Light ukulele-and-tabla beach groove (108 BPM); comic tuba sting at the hook; bickering pizzicato dialogue bed; reflective strings at 0:18; soft veena at 0:24; sunny whistle finale.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Bucket clank + angry sand stomp"
+            },
+            {
+              "time": "0:04",
+              "cue": "Sand fort crumbling whoosh"
+            },
+            {
+              "time": "0:12",
+              "cue": "Cartoon boomerang whirr looping around"
+            },
+            {
+              "time": "0:19",
+              "cue": "Spade digging + gull cry"
+            },
+            {
+              "time": "0:24",
+              "cue": "Wave wash + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Toy crocodile snap + friends laughing"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Playful rounded font, white fill with teal outline; karaoke highlight moves from '#4CC9F0' wave blue to '#F4D58D' sand gold.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Arjun thrusts his yellow bucket at the camera, sandy-faced and furious, the ruined fort behind him.",
+            "graphics_and_overlays": "Comic speech bubble: 'Hold my bucket!'",
+            "audio_and_sfx": "Bucket clank + tuba sting.",
+            "on_screen_caption_en": "'I'm flattening his castle right now!' 🏖️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flashback beat: the big boy kicks Arjun's fort without a word and strolls away; Arjun stares at the rubble.",
+            "graphics_and_overlays": "Label: 'Reason? NONE.'",
+            "audio_and_sfx": "Crumbling sand whoosh.",
+            "on_screen_caption_en": "His fort got kicked over for no reason..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Leela refuses the bucket and sketches in the sand: kick ➔ kick back ➔ kick again, looping into a spiral.",
+            "graphics_and_overlays": "Animated boomerang circling the spiral.",
+            "audio_and_sfx": "Boomerang whirr + bickering pizzicato.",
+            "on_screen_caption_en": "Leela: 'Kick back, and the war never ends!'"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Arjun huffs at the waves, then grabs the spade and digs a deeper moat with Leela.",
+            "graphics_and_overlays": "The spiral in the sand gets washed away by a gentle wave.",
+            "audio_and_sfx": "Spade digging + gulls.",
+            "on_screen_caption_en": "They built a new fort instead. 🐊"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "Sandy-gold Olai Chuvadi rises from the sea foam; each seer lights up in 4+3 rhythm with a seashell karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide underneath.",
+            "audio_and_sfx": "Veena + gentle wave wash under clear Kural recitation.",
+            "on_screen_caption_en": "செய்யாமல் செற்றார்க்கும் இன்னாத செய்தபின் / உய்யா விழுமந் தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A boomerang labeled 'Revenge' flies out from a child's hand and swoops back to knock over that child's own tower.",
+            "graphics_and_overlays": "Icon flow: 'Hurt back ➔ Trouble returns ➔ Sorrow you can't escape'.",
+            "audio_and_sfx": "Whirr + soft thump + reflective strings.",
+            "on_screen_caption_en": "Hurting back brings sorrow you can't escape."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Arjun and Leela's new fort has a sand crocodile that winks; the big boy pauses, impressed. Camera pushes into the bucket to loop.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #313 · Chapter 32: Not doing Evil'.",
+            "audio_and_sfx": "Croc snap + laughter + whistle.",
+            "on_screen_caption_en": "Revenge is a boomerang. 🪃"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 313,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Set on Chennai's மெரினா கடற்கரை with everyday Tamil banter between friends, making 'உய்யா விழுமம்' (sorrow with no escape) concrete as an endless மணல் கோட்டை revenge loop.",
+          "hook_0_to_3s": "'என் வாளியைப் பிடி. அவன் மணல் கோட்டையை இப்பவே தரைமட்டமாக்குறேன்!'",
+          "story": "பத்து வயது அர்ஜுன், ஒரு காரணமும் இல்லாமல் தன் மணல் கோட்டையை உதைத்துத் தள்ளிய பெரிய பையனை முறைத்தான். தோழி லீலா வாளியை வாங்கவில்லை. 'அப்புறம் நாளைக்கு அவன் நம்மளோடதை உதைப்பான், நீ அவனோடதை உதைப்ப; லீவு முழுக்க மணல் உதைச்சே முடியும்.' 'ஆனா நான் அவனுக்கு ஒண்ணுமே பண்ணலையே!' 'அதான்! நீ சண்டையை ஆரம்பிக்கல. இப்ப ஏன் ஆரம்பிக்கணும்?' அர்ஜுன் கொஞ்ச நேரம் அலைகளையே பார்த்துக்கொண்டிருந்தான். பிறகு மண்வெட்டியை எடுத்து இன்னும் ஆழமான அகழி தோண்டினான். 'சரி. ஆனா நம்ம புதுக் கோட்டைக்கு ஒரு முதலை வேணும்!'",
+          "kural_recitation": {
+            "tamil_text": "செய்யாமல் செற்றார்க்கும் இன்னாத செய்தபின்\nஉய்யா விழுமந் தரும்.",
+            "native_pronunciation_guide": "செய்-யா-மல் · செற்-றார்க்-கு · மின்-னா-த · செய்-த-பி | னுய்-யா · விழு-மந் · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் எந்தத் தீங்கும் செய்யாதபோதும் நம்மை வெறுத்துத் தீங்கு செய்தவருக்கு, நாம் திரும்பத் தீங்கு செய்தால், அது நமக்கே தப்பிக்க முடியாத துன்பத்தைத் தரும் என்று எச்சரிக்கிறார் திருவள்ளுவர்.",
+          "closing_line": "பழிவாங்குதல் ஒரு பூமராங்; வீசினால் நம்மிடமே திரும்பி வரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'அவன் கோட்டையை இப்பவே உடைக்கிறேன்!' 🏖️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "காரணமே இல்லாமல் அர்ஜுனின் கோட்டை உடைந்தது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "லீலா: 'திருப்பி உதைச்சா, சண்டை முடியவே முடியாது!'"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சண்டைக்குப் பதில் புதுக் கோட்டை கட்டினார்கள்! 🐊"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செய்யாமல் செற்றார்க்கும் இன்னாத செய்தபின் / உய்யா விழுமந் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பழிக்குப் பழி, தப்ப முடியாத துன்பம் தரும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பழிவாங்குதல் ஒரு பூமராங்! 🪃"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 313,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds 'செய்யாமல் செற்றார்' (those who hate you without cause) in a relatable beach squabble between two friends, letting kids reason out themselves why revenge brings 'உய்யா விழுமம்'—inescapable sorrow.",
+          "hook_0_to_3s": "'Hold my bucket. I'm flattening his castle right now!'",
+          "story": "Ten-year-old Arjun glared at the big boy who had kicked over his sand fort for no reason at all. His friend Leela didn't take the bucket. 'Then tomorrow he kicks ours, you kick his, and the whole holiday turns into a sand-kicking war.' 'But I never did anything to him!' 'Exactly. You didn't start it. Why start it now?' Arjun huffed at the waves for a long moment. Then he grabbed the spade and dug a deeper moat. 'Fine. But our new fort gets a crocodile.'",
+          "kural_recitation": {
+            "tamil_text": "செய்யாமல் செற்றார்க்கும் இன்னாத செய்தபின்\nஉய்யா விழுமந் தரும்.",
+            "native_pronunciation_guide": "SEY-yaa-mal SET-raark-kum IN-naa-dha SEY-dha-pin / UY-yaa vi-ZHU-man THA-rum"
+          },
+          "meaning": "Even if someone hated you and hurt you when you did nothing wrong, hurting them back will only bring you sorrow you cannot escape. Thiruvalluvar warns that revenge keeps coming back around.",
+          "closing_line": "Revenge is a boomerang: throw it, and it flies straight back to you.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'I'm flattening his castle right now!' 🏖️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "His fort got kicked over for no reason..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Leela: 'Kick back, and the war never ends!'"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "They built a new fort instead. 🐊"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செய்யாமல் செற்றார்க்கும் இன்னாத செய்தபின் / உய்யா விழுமந் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Hurting back brings sorrow you can't escape."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Revenge is a boomerang. 🪃"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 314,
+      "chapter_number": 32,
+      "chapter_name_tamil": "இன்னாசெய்யாமை",
+      "chapter_name_english": "Not doing Evil",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Dev's Revenge Machine Goes SPLOOSH!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "The best way to 'punish' someone who hurt you is to do them a kindness that makes them ashamed—and then let both the harm and the help be forgotten.",
+      "master_script": {
+        "hook_0_to_3s": "Riddle: what punishes someone who was mean to you without a single push or shout?",
+        "story": "When neighbor Kabir snapped Dev's kite string on purpose, Dev built the ultimate revenge machine: a water bucket on a rope, tied to a skateboard, tied to the garden gate. Kabir walked up. The cat pounced on the rope. The skateboard zoomed. SPLOOSH! Dev got soaked from head to toe. Dripping, he spotted Kabir's own kite tangled in the mango tree. He climbed up, freed it, and handed it over. Kabir stared at his shoes. 'Sorry about your string. Fly them together?'",
+        "kural_narration": {
+          "tamil_line1": "இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண",
+          "tamil_line2": "நன்னயஞ் செய்து விடல்.",
+          "pronunciation_syllables": "In-naa-sey Thaa-rai O-rut-tha La-var-naa-na | Nan-na-yanj Chey-dhu Vi-dal",
+          "iso_15919": "iṉṉācey tārai oṟuttal avarnāṇa / naṉṉayañ ceytu viṭal.",
+          "recitation_cadence_note": "Playful, bouncy tempo (~96 BPM). Let 'Innaasey · thaarai' sound firm, add a sly lift on 'oruththa' and 'lavarnaana', pause, then turn warm and bright on 'nannayanj' and finish 'seydhu vidal' with a soft, letting-go fall."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says the best way to punish someone who hurt you is to do them a kindness so good that they feel ashamed, and then forget both the harm and the help.",
+        "memorable_closing_line": "The sweetest payback is a good turn."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Zany, high-energy 2D cartoon with Rube-Goldberg-style physics gags, bold outlines, and saturated summer-afternoon colors.",
+          "color_palette": [
+            "#FF6B6B (Kite Red)",
+            "#FFD93D (Mango Yellow)",
+            "#6BCB77 (Garden Green)",
+            "#4D96FF (Splash Blue)",
+            "#FDF6EC (Courtyard Cream)"
+          ],
+          "character_design": "Dev (9): messy hair, gap-toothed grin, safety goggles pushed on his forehead, overalls with a wrench in the pocket. Kabir (10): skinny, cap backwards, a little prickly but secretly lonely. Pattu: a fluffy orange cat with chaos energy. Setting: two neighboring houses sharing a courtyard with a mango tree.",
+          "motion_graphics_and_icons": "Dotted-line blueprints of the revenge machine, cartoon chain-reaction arrows, giant 'SPLOOSH!' splash type, two kites that loop together into a heart-shaped trail."
+        },
+        "audio_direction": {
+          "bgm": "Mischievous bassoon-and-clarinet caper (112 BPM) that accelerates through the domino gag; a cymbal-crash splash at 0:11; sheepish trombone slide; warm acoustic guitar at 0:18; veena at 0:24; breezy flute and kite-wind finale.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Riddle chime + question pluck"
+            },
+            {
+              "time": "0:05",
+              "cue": "Kite string snap + hammer taps on contraption"
+            },
+            {
+              "time": "0:11",
+              "cue": "Cat yowl + skateboard zoom + giant SPLOOSH"
+            },
+            {
+              "time": "0:15",
+              "cue": "Dripping water plinks + mango leaves rustling"
+            },
+            {
+              "time": "0:24",
+              "cue": "Wind gust + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Two kites fluttering + friendly laughter"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Bouncy comic font, white fill with blue outline; karaoke highlight flips from '#FF6B6B' kite red to '#FFD93D' mango yellow.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Dev, goggles on, holds a snapped kite string up to the camera like a detective's clue.",
+            "graphics_and_overlays": "Big riddle card: 'Punish with NO push and NO shout?'",
+            "audio_and_sfx": "Riddle chime.",
+            "on_screen_caption_en": "Riddle: how do you punish meanness without a push or shout? 🪁"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick-cut montage: Kabir snaps the string; Dev furiously hammers together a bucket-rope-skateboard-gate contraption.",
+            "graphics_and_overlays": "Blueprint overlay: 'OPERATION PAYBACK'.",
+            "audio_and_sfx": "String snap + hammer taps + sneaky clarinet.",
+            "on_screen_caption_en": "Dev built a revenge machine..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kabir opens the gate; Pattu the cat pounces on the rope; the skateboard zooms; the bucket swings back and dumps on Dev.",
+            "graphics_and_overlays": "Giant 'SPLOOSH!' splash type.",
+            "audio_and_sfx": "Cat yowl + zoom + splash + trombone slide.",
+            "on_screen_caption_en": "SPLOOSH! Dev soaked himself! 💦"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Dripping Dev notices Kabir's kite stuck in the mango tree, climbs up, frees it, and holds it out. Kabir looks down at his shoes.",
+            "graphics_and_overlays": "Small blush marks bloom on Kabir's cheeks.",
+            "audio_and_sfx": "Dripping plinks + soft acoustic guitar.",
+            "on_screen_caption_en": "Dev rescued Kabir's stuck kite instead."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls on a kite string between the two houses; each seer glows in 4+3 rhythm with a tiny kite karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide underneath.",
+            "audio_and_sfx": "Veena + light wind under clear Kural recitation.",
+            "on_screen_caption_en": "இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண / நன்னயஞ் செய்து விடல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Diagram: a frowning face gets a gift and turns pink with shame, then both a 'harm' note and a 'help' note blow away in the breeze.",
+            "graphics_and_overlays": "Icon flow: 'Do good ➔ They feel ashamed ➔ Forget both = Best Punishment'.",
+            "audio_and_sfx": "Gentle strings + breezy chimes.",
+            "on_screen_caption_en": "Do good to them, then forget both the harm and the help."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Dev and Kabir fly their kites side by side, strings looping together; Pattu snoozes on the dismantled machine. Zoom into a kite to loop.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #314 · Chapter 32: Not doing Evil'.",
+            "audio_and_sfx": "Kite flutter + laughter + flute.",
+            "on_screen_caption_en": "The sweetest payback is a good turn. 🌈"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 314,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses the beloved Tamil summer pastime of பட்டம் விடுதல் in a shared courtyard with a மாமரம், so children laugh through a failed revenge plan and remember 'அவர்நாண நன்னயஞ் செய்து விடல்'.",
+          "hook_0_to_3s": "புதிர்: ஒரு தள்ளும் இல்லாமல், ஒரு கத்தலும் இல்லாமல், தீங்கு செய்தவனைத் தண்டிப்பது எப்படி?",
+          "story": "பக்கத்து வீட்டு கபீர் வேண்டுமென்றே தன் பட்ட நூலை அறுத்ததும், தேவ் ஒரு 'பழிவாங்கும் இயந்திரம்' செய்தான்: கயிற்றில் தண்ணீர் வாளி, அதோடு ஸ்கேட்போர்டு, அதோடு தோட்டக் கதவு! கபீர் வந்தான். பூனை கயிற்றின் மேல் பாய்ந்தது. ஸ்கேட்போர்டு பறந்தது. சளப்! தலை முதல் கால் வரை நனைந்தது தேவ்தான்! சொட்டச் சொட்ட நின்றபோது, கபீரின் பட்டம் மாமரத்தில் சிக்கியிருப்பதைப் பார்த்தான். மரத்தில் ஏறி அதை விடுவித்துக் கொடுத்தான். கபீர் தலைகுனிந்தான். 'உன் நூலை அறுத்ததுக்கு மன்னிச்சுடு... ரெண்டு பேரும் சேர்ந்து பறக்க விடலாமா?'",
+          "kural_recitation": {
+            "tamil_text": "இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண\nநன்னயஞ் செய்து விடல்.",
+            "native_pronunciation_guide": "இன்-னா-செய் · தா-ரை · ஒறுத்-த · லவர்-நா-ண | நன்-னயஞ் · செய்-து · விடல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நமக்குத் தீமை செய்தவரைத் தண்டிக்கச் சிறந்த வழி, அவரே வெட்கப்படும்படி அவருக்கு நன்மை செய்வதுதான்; பிறகு அவர் செய்த தீமையையும் நாம் செய்த நன்மையையும் மறந்துவிட வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "மிக இனிய பழிவாங்கல், ஒரு நல்ல உதவிதான்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "புதிர்: கத்தாமல், தள்ளாமல் தண்டிப்பது எப்படி? 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தேவ் ஒரு 'பழிவாங்கும் இயந்திரம்' செய்தான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சளப்! நனைந்தது தேவ்தான்! 💦"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சிக்கிய பட்டத்தை மீட்டுக் கொடுத்தான் தேவ்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண / நன்னயஞ் செய்து விடல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தீமைக்குப் பதில் நன்மை செய்; பிறகு இரண்டையும் மறந்துவிடு!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "மிக இனிய பழிவாங்கல், ஒரு நல்ல உதவி! 🌈"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 314,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's famous advice—'shame the wrongdoer with kindness' (நன்னயஞ் செய்து விடல்)—into a slapstick backyard kite-war comedy that kids can laugh at and remember.",
+          "hook_0_to_3s": "Riddle: what punishes someone who was mean to you without a single push or shout?",
+          "story": "When neighbor Kabir snapped Dev's kite string on purpose, Dev built the ultimate revenge machine: a water bucket on a rope, tied to a skateboard, tied to the garden gate. Kabir walked up. The cat pounced on the rope. The skateboard zoomed. SPLOOSH! Dev got soaked from head to toe. Dripping, he spotted Kabir's own kite tangled in the mango tree. He climbed up, freed it, and handed it over. Kabir stared at his shoes. 'Sorry about your string. Fly them together?'",
+          "kural_recitation": {
+            "tamil_text": "இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண\nநன்னயஞ் செய்து விடல்.",
+            "native_pronunciation_guide": "IN-naa-sey THAA-rai o-RUT-tha la-var-NAA-na / NAN-na-yanj CHEY-dhu VI-dal"
+          },
+          "meaning": "Thiruvalluvar says the best way to punish someone who hurt you is to do them a kindness so good that they feel ashamed, and then forget both the harm and the help.",
+          "closing_line": "The sweetest payback is a good turn.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Riddle: how do you punish meanness without a push or shout? 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Dev built a revenge machine..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "SPLOOSH! Dev soaked himself! 💦"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Dev rescued Kabir's stuck kite instead."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்னாசெய் தாரை ஒறுத்தல் அவர்நாண / நன்னயஞ் செய்து விடல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Do good to them, then forget both the harm and the help."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "The sweetest payback is a good turn. 🌈"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 315,
+      "chapter_number": 32,
+      "chapter_name_tamil": "இன்னாசெய்யாமை",
+      "chapter_name_english": "Not doing Evil",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Nila and the Ant Line at the Bus Stop",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Knowledge is truly useful only when it makes us feel another creature's pain as our own and protect it.",
+      "master_script": {
+        "hook_0_to_3s": "After the rain, the bus stop smelled of wet jasmine and hot roadside tea.",
+        "story": "Nila, eleven, had memorized her whole science chapter on ants: six legs, two stomachs, colonies of thousands. Waiting for the school bus, she noticed a thin line of ants carrying crumbs across the wet pavement, right where people were stepping. She remembered how much her toe had throbbed when someone trod on it last week. Quietly, she set her lunchbox beside the trail like a tiny wall, and the hurrying feet curved around it. The bus rumbled up just as the last ant reached the grass. Only then did she pick up her box.",
+        "kural_narration": {
+          "tamil_line1": "அறிவினான் ஆகுவ துண்டோ பிறிதின்நோய்",
+          "tamil_line2": "தந்நோய்போல் போற்றாக் கடை.",
+          "pronunciation_syllables": "A-ri-vi-naa Naa-ku-va Thun-doa Pi-ri-dhin-noi | Than-noi-pol Pot-raak Ka-dai",
+          "iso_15919": "aṟiviṉāṉ ākuva tuṇṭō piṟitiṉnōy / tannōypōl pōṟṟāk kaṭai.",
+          "recitation_cadence_note": "Gentle, reflective tempo (~76 BPM), like soft rain dripping off a shelter roof. Ask 'Arivinaa · naakuva · thundoa' with a light questioning lift, linger tenderly on 'piridhinnoi', breathe, then let 'thannoipol' sound warm and close softly on 'potraak kadai'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks: what good is all your knowledge if you don't feel another creature's pain as if it were your own and protect it? True wisdom means guarding others from hurt just as you guard yourself.",
+        "memorable_closing_line": "Knowing a lot is good. Caring a lot is wise."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Quiet, cinematic 2.5D slice-of-life animation with rain-glossed reflections, soft bokeh streetlights, and macro close-ups at ant level.",
+          "color_palette": [
+            "#5C6B73 (Rain-Wet Asphalt)",
+            "#9DB4C0 (Overcast Sky)",
+            "#E0FBFC (Jasmine Mist)",
+            "#C2A878 (Masala Tea Amber)",
+            "#7FB069 (Roadside Grass Green)"
+          ],
+          "character_design": "Nila (11): neat twin braids with ribbons, school uniform and a slightly-too-big backpack, observant eyes, a steel lunchbox. Commuters: an auto driver, a vegetable vendor, office workers with umbrellas. The ants: tiny, glossy, each carrying a crumb. Setting: a small-town bus shelter beside a tea stall.",
+          "motion_graphics_and_icons": "Floating science-notebook doodles (six legs, two stomachs) that fade into real ants, a soft 'ouch' memory ripple around Nila's toe, a heart-outline shield around the ant trail, and a rain-dewed golden scroll."
+        },
+        "audio_direction": {
+          "bgm": "Soft lo-fi piano with rain ambience and a light ghatam pulse (78 BPM); a gentle music-box motif for the ants; warm cello at 0:11; serene veena at 0:24; tender piano-and-flute resolution.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rain dripping from tin roof + tea glass clink"
+            },
+            {
+              "time": "0:05",
+              "cue": "Notebook page turn + distant traffic hiss"
+            },
+            {
+              "time": "0:12",
+              "cue": "Hurried footsteps splashing on wet pavement"
+            },
+            {
+              "time": "0:17",
+              "cue": "Soft steel lunchbox set-down 'tok'"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle raindrop chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bus air-brake sigh + soft piano chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Calm rounded font, white fill with slate-gray outline; karaoke highlight drifts from '#9DB4C0' sky blue to '#7FB069' grass green.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Slow pan across a dripping bus-shelter roof, jasmine garlands on a vendor's cart, steam rising from tea glasses; Nila waits with her backpack.",
+            "graphics_and_overlays": "Soft drifting steam curls, no text overlay beyond caption.",
+            "audio_and_sfx": "Rain drips + tea glass clink.",
+            "on_screen_caption_en": "A quiet bus stop after the rain... 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nila flips through her science notebook; ant-fact doodles float up, then the camera drops to ground level to reveal a real ant trail.",
+            "graphics_and_overlays": "Doodle labels: '6 legs · 2 stomachs · 1000s in a colony'.",
+            "audio_and_sfx": "Page turn + music-box motif.",
+            "on_screen_caption_en": "Nila knew every fact about ants..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Macro shot: busy shoes and sandals splash down inches from the ant line; Nila winces, remembering her own stubbed toe.",
+            "graphics_and_overlays": "Memory ripple: a tiny 'OUCH' bubble around her toe.",
+            "audio_and_sfx": "Splashing footsteps + warm cello.",
+            "on_screen_caption_en": "The ants' path ran right under hurrying feet!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nila quietly sets her steel lunchbox beside the trail; the feet curve around it like water around a stone.",
+            "graphics_and_overlays": "Heart-outline shield glows around the ants.",
+            "audio_and_sfx": "Lunchbox 'tok' + soft chime.",
+            "on_screen_caption_en": "Her lunchbox became a tiny wall. 🐜"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A rain-dewed golden Olai Chuvadi unfurls across the shelter's glass; each seer glows in 4+3 rhythm with a tiny ant karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet + phonetic guide underneath.",
+            "audio_and_sfx": "Veena + soft rain under clear Kural recitation.",
+            "on_screen_caption_en": "அறிவினான் ஆகுவ துண்டோ பிறிதின்நோய் / தந்நோய்போல் போற்றாக் கடை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "A glowing book transforms into a heart; kids gently move a beetle off a path, share an umbrella, and fill a bowl for a thirsty dog.",
+            "graphics_and_overlays": "Icon flow: 'Knowledge + Feeling Others' Pain = True Wisdom'.",
+            "audio_and_sfx": "Warm strings + soft chimes.",
+            "on_screen_caption_en": "Knowledge helps only if you feel others' pain as your own."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The bus arrives as the last ant reaches the grass; Nila picks up her box and boards, glancing back with a small smile. The roof drips again to loop.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #315 · Chapter 32: Not doing Evil'.",
+            "audio_and_sfx": "Air-brake sigh + piano chord.",
+            "on_screen_caption_en": "Knowing a lot is good. Caring a lot is wise. 💚"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 315,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures a familiar Tamil town scene—பேருந்து நிறுத்தம், மல்லிகை, டீக்கடை—and follows பரிமேலழகர் in extending 'பிறிதின்நோய்' to the smallest உயிர்கள், like ants we might step on without thinking.",
+          "hook_0_to_3s": "மழைக்குப் பிறகு, பேருந்து நிறுத்தத்தில் நனைந்த மல்லிகையும் சூடான டீயும் மணத்தன.",
+          "story": "பதினொரு வயது நிலா, எறும்புகள் பற்றிய அறிவியல் பாடம் முழுவதையும் மனப்பாடம் செய்திருந்தாள்: ஆறு கால்கள், இரண்டு வயிறுகள், ஆயிரக்கணக்கில் கூட்டம். பள்ளிப் பேருந்துக்காகக் காத்திருந்தபோது, ஈரமான நடைபாதையில் உணவுத் துகள்களைச் சுமந்து செல்லும் எறும்பு வரிசையைப் பார்த்தாள்; மக்கள் கால் வைக்கும் இடத்திலேயே! போன வாரம் யாரோ தன் கால் விரலை மிதித்தபோது எவ்வளவு வலித்தது என்று நினைவுக்கு வந்தது. அமைதியாக, தன் சாப்பாட்டுப் பெட்டியை வரிசையின் அருகே ஒரு சின்னச் சுவர் போல வைத்தாள்; அவசரக் கால்கள் அதைச் சுற்றிப் போயின. கடைசி எறும்பு புல்லுக்குள் போனபோது பேருந்து வந்து நின்றது. அதன் பிறகுதான் அவள் பெட்டியை எடுத்தாள்.",
+          "kural_recitation": {
+            "tamil_text": "அறிவினான் ஆகுவ துண்டோ பிறிதின்நோய்\nதந்நோய்போல் போற்றாக் கடை.",
+            "native_pronunciation_guide": "அறி-வி-னா · னா-கு-வ · துண்-டோ · பிறி-தின்-நோய் | தந்-நோய்-போல் · போற்-றாக் · கடை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மற்ற உயிர்களின் துன்பத்தைத் தன் துன்பம் போல நினைத்துக் காக்காவிட்டால், நாம் கற்ற அறிவால் என்ன பயன் என்று கேட்கிறார் திருவள்ளுவர். உண்மையான அறிவு என்பது பிறர் வலியை உணர்ந்து அவர்களைக் காப்பதுதான்!",
+          "closing_line": "நிறையத் தெரிந்துகொள்வது நல்லது; நிறைய அக்கறை கொள்வதே அறிவு.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழைக்குப் பின் ஒரு அமைதியான பேருந்து நிறுத்தம்... 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "எறும்புகள் பற்றி எல்லாம் தெரிந்த நிலா..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அவசரக் கால்களுக்கு அடியில் எறும்பு வரிசை!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சாப்பாட்டுப் பெட்டி, எறும்புகளுக்கு ஒரு சின்னச் சுவர்! 🐜"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிவினான் ஆகுவ துண்டோ பிறிதின்நோய் / தந்நோய்போல் போற்றாக் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிறர் வலியைத் தன் வலியாக உணர்வதே உண்மையான அறிவு!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நிறைய அக்கறை கொள்வதே அறிவு! 💚"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 315,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Grounds 'பிறிதின்நோய் தந்நோய்போல்'—treating another creature's pain as your own—in an everyday Indian bus-stop moment, echoing Parimelazhagar's note about protecting even tiny creatures that we might hurt through carelessness.",
+          "hook_0_to_3s": "After the rain, the bus stop smelled of wet jasmine and hot roadside tea.",
+          "story": "Nila, eleven, had memorized her whole science chapter on ants: six legs, two stomachs, colonies of thousands. Waiting for the school bus, she noticed a thin line of ants carrying crumbs across the wet pavement, right where people were stepping. She remembered how much her toe had throbbed when someone trod on it last week. Quietly, she set her lunchbox beside the trail like a tiny wall, and the hurrying feet curved around it. The bus rumbled up just as the last ant reached the grass. Only then did she pick up her box.",
+          "kural_recitation": {
+            "tamil_text": "அறிவினான் ஆகுவ துண்டோ பிறிதின்நோய்\nதந்நோய்போல் போற்றாக் கடை.",
+            "native_pronunciation_guide": "a-RI-vi-naa NAA-ku-va THUN-doh pi-RI-dhin-noy / THAN-noy-pohl POHT-raak KA-dai"
+          },
+          "meaning": "Thiruvalluvar asks: what good is all your knowledge if you don't feel another creature's pain as if it were your own and protect it? True wisdom means guarding others from hurt just as you guard yourself.",
+          "closing_line": "Knowing a lot is good. Caring a lot is wise.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A quiet bus stop after the rain... 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Nila knew every fact about ants..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "The ants' path ran right under hurrying feet!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Her lunchbox became a tiny wall. 🐜"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிவினான் ஆகுவ துண்டோ பிறிதின்நோய் / தந்நோய்போல் போற்றாக் கடை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Knowledge helps only if you feel others' pain as your own."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Knowing a lot is good. Caring a lot is wise. 💚"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 316,
+      "chapter_number": 32,
+      "chapter_name_tamil": "இன்னாசெய்யாமை",
+      "chapter_name_english": "Not doing Evil",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Squirrel Who Remembered the Sting",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Whatever has hurt you, you now know is hurtful — so never do that same thing to anyone else.",
+      "master_script": {
+        "hook_0_to_3s": "I still remember exactly how those falling mango seeds stung my tail.",
+        "story": "Last summer, Minnal the squirrel was pelted with hard mango seeds by giggling monkeys, and her tail ached for days. Today, perched high in the banyan tree, she holds a fat pinecone right above slow old Aamai the tortoise. One flick, and the other squirrels would laugh. But Minnal feels that old sting tingle in her tail. She sets the pinecone down softly and calls, 'Hey Aamai, shade's nicer over here!' Pain she had felt became a promise she kept.",
+        "kural_narration": {
+          "tamil_line1": "இன்னா எனத்தான் உணர்ந்தவை துன்னாமை",
+          "tamil_line2": "வேண்டும் பிறன்கண் செயல்.",
+          "pronunciation_syllables": "In-naa E-na-th-thaan U-nar-ndha-vai Thun-naa-mai | Vaen-dum Pi-ran-kan Se-yal",
+          "iso_15919": "iṉṉā eṉattāṉ uṇarntavai tuṉṉāmai / vēṇṭum piṟaṉkaṇ ceyal.",
+          "recitation_cadence_note": "Gentle, thoughtful forest tempo (~84 BPM). Let 'இன்னா' fall softly like a remembered ache, lift slightly on 'உணர்ந்தவை', pause after 'துன்னாமை', then land firmly and kindly on 'வேண்டும் பிறன்கண் செயல்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: once you have felt something painful yourself, you know exactly how much it hurts. So take care never to do that same painful thing to anyone else. Your own 'ouch' is your best teacher!",
+        "memorable_closing_line": "The sting you remember is a map of where never to step."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Soft hand-painted 2D woodland fable with dappled banyan-tree light, chunky textured brushstrokes, and expressive animal faces.",
+          "color_palette": [
+            "#6B8E23 (Banyan Leaf Olive)",
+            "#C68642 (Squirrel Fur Amber)",
+            "#F4E1B5 (Dappled Sunlight Cream)",
+            "#8D6E63 (Tortoise Shell Brown)",
+            "#E63946 (Remembered Sting Red)"
+          ],
+          "character_design": "Minnal: a small three-striped Indian palm squirrel with a bushy tail that has a tiny healed kink, big dark eyes, quick twitchy paws. Aamai: a wrinkly, slow, cheerful star tortoise with a mossy shell. A rowdy troop of cartoon bonnet macaques appears only in a sepia flashback.",
+          "motion_graphics_and_icons": "Sepia flashback ripple, red 'ouch' sparkle on Minnal's tail that pulses when she remembers, pinecone hovering with a wobble meter, golden Olai Chuvadi scroll unrolling between banyan aerial roots."
+        },
+        "audio_direction": {
+          "bgm": "Plucky marimba and hand drum (96 BPM) for treetop scampering; drops to a hushed cello for the flashback at 0:03; warm bansuri at 0:18; veena-led recitation at 0:24; gentle full-forest finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Hard seed 'thok!' + squirrel squeak echo"
+            },
+            {
+              "time": "0:05",
+              "cue": "Sepia flashback whoosh + distant monkey giggles"
+            },
+            {
+              "time": "0:12",
+              "cue": "Pinecone creak as Minnal lifts it + rustle of leaves"
+            },
+            {
+              "time": "0:16",
+              "cue": "Soft tingling chime as old sting glows"
+            },
+            {
+              "time": "0:24",
+              "cue": "Palm-leaf scroll unfurl + forest bird trill"
+            },
+            {
+              "time": "0:43",
+              "cue": "Happy tortoise yawn + leaves applauding in wind"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly sans-serif with soft drop shadow; Tamil Kural lines in a classic Tamil serif on the golden scroll with seer-by-seer karaoke highlight; max two lines per caption, 1.2s minimum on screen.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Minnal's face fills the frame, ears flat, as she rubs her kinked tail and stares straight into the camera from a banyan branch.",
+            "graphics_and_overlays": "Hand-drawn red sparkle pulsing on the tail kink.",
+            "audio_and_sfx": "Single 'thok!' seed impact + squeak echo.",
+            "on_screen_caption_en": "\"I still remember how those mango seeds stung!\" 🐿️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Sepia flashback: giggling monkeys toss mango seeds at a tiny Minnal; then back to today — Minnal, high above, holding a fat pinecone directly over napping Aamai while other squirrels nudge her and snicker.",
+            "graphics_and_overlays": "Flashback film-grain border; wobble meter labelled 'Drop it?'",
+            "audio_and_sfx": "Cello hush, monkey giggles fading, squirrel snickers.",
+            "on_screen_caption_en": "Today, Minnal holds a pinecone over sleepy Aamai..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Close-up: Minnal's tail kink glows red and tingles; she looks at the pinecone, then at Aamai's soft wrinkly head, and her paws slowly relax.",
+            "graphics_and_overlays": "Split-screen: young Minnal hurting / Aamai about to hurt.",
+            "audio_and_sfx": "Tingling chime + heartbeat thump.",
+            "on_screen_caption_en": "Her old sting tingles — she knows how much it hurts."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Minnal sets the pinecone gently in a fork of the branch and scampers down to guide Aamai into cooler shade; the snickering squirrels go quiet and follow.",
+            "graphics_and_overlays": "Red sparkle turns into a golden promise-star.",
+            "audio_and_sfx": "Warm bansuri melody rises.",
+            "on_screen_caption_en": "She chooses never to pass that pain along. 🌟"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi (golden palm-leaf scroll) unfurls in the story's world; each Tamil seer glows in 4+3 rhythm with a bouncing golden karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + seer-by-seer highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இன்னா எனத்தான் உணர்ந்தவை துன்னாமை / வேண்டும் பிறன்கண் செயல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Icon flow over the forest floor: a squirrel holding a remembered 'ouch' bubble, an arrow to another animal, a big friendly 'NO' stamp, then both animals smiling side by side.",
+            "graphics_and_overlays": "Clean icons: 'Felt it ➔ Know it ➔ Never do it to others'.",
+            "audio_and_sfx": "Uplifting strings + soft wood-block taps.",
+            "on_screen_caption_en": "What hurt you, never do to others."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Minnal and Aamai share a fallen mango in the shade as the sun dips; Minnal flicks her tail to the camera, looping back to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #316 · Chapter 32: Not doing Evil'.",
+            "audio_and_sfx": "Gentle forest finale + tortoise yawn.",
+            "on_screen_caption_en": "The sting you remember is a map of where never to step. 🗺️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 316,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆலமரம், அணில், ஆமை, மாங்கொட்டை போன்ற தமிழ்நாட்டுக் குழந்தைகளுக்குப் பழக்கமான இயற்கைப் படிமங்களால் 'இன்னா எனத் தான் உணர்ந்தவை' என்ற கருத்தை எளிய நீதிக்கதையாக்குகிறது.",
+          "hook_0_to_3s": "அந்த மாங்கொட்டைகள் என் வாலில் விழுந்து குத்தின வலி இன்னும் எனக்கு நல்லா நினைவிருக்கு.",
+          "story": "போன கோடையில, சேட்டைக் குரங்குகள் மின்னல் அணில் மேல கெட்டியான மாங்கொட்டைகளை வீசின; பல நாள் அதன் வால் வலித்தது. இன்னைக்கு, ஆலமரத்தின் உச்சியில, தூங்கிக்கிட்டிருக்கும் ஆமைத் தாத்தாவுக்கு நேர் மேல ஒரு பெரிய பைன்காயைப் பிடிச்சிருக்கு மின்னல். போட்டா மத்த அணில்களெல்லாம் சிரிக்கும். ஆனா பழைய வலி வாலில் சுருக்குன்னு குத்துது. மின்னல் காயை மெதுவா வைச்சுட்டு, 'ஆமைத் தாத்தா, இங்கே நிழல் இன்னும் குளுமையா இருக்கு!'ன்னு கூப்பிட்டது. தான் பட்ட வலியை அது யாருக்கும் தராது.",
+          "kural_recitation": {
+            "tamil_text": "இன்னா எனத்தான் உணர்ந்தவை துன்னாமை\nவேண்டும் பிறன்கண் செயல்.",
+            "native_pronunciation_guide": "இன்-னா · என-த்-தான் · உணர்ந்-த-வை · துன்-னா-மை | வேண்-டும் · பிறன்-கண் · செ-யல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "திருவள்ளுவர் சொல்கிறார்: ஒரு செயல் துன்பம் தரும் என்று நம் சொந்த வாழ்க்கையில் அனுபவித்து அறிந்தால், அதே செயலை மற்றவர்களுக்கு ஒருபோதும் செய்யக்கூடாது. நாம் பட்ட வலியே நமக்கு நல்ல ஆசிரியர்!",
+          "closing_line": "நீ பட்ட வலி, நீ எங்கே கால் வைக்கக்கூடாது என்று காட்டும் வரைபடம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'அந்த மாங்கொட்டை வலி இன்னும் நினைவிருக்கு!' 🐿️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இன்னைக்கு மின்னல் கையில, தூங்கும் ஆமை மேல ஒரு பைன்காய்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பழைய வலி குத்துது — அது எவ்வளவு வலிக்கும்னு அதுக்குத் தெரியும்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அந்த வலியை யாருக்கும் தர மாட்டேன்! 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்னா எனத்தான் உணர்ந்தவை துன்னாமை / வேண்டும் பிறன்கண் செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உனக்கு வலித்ததை மற்றவருக்குச் செய்யாதே."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நீ பட்ட வலி — நீ செல்லக்கூடாத வழியின் வரைபடம். 🗺️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 316,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Retells the Kural as a jungle fable with an Indian palm squirrel and a star tortoise beneath a banyan, letting children feel 'what hurt me, I won't do to you' without any adult lecture.",
+          "hook_0_to_3s": "I still remember exactly how those falling mango seeds stung my tail.",
+          "story": "Last summer, Minnal the squirrel was pelted with hard mango seeds by giggling monkeys, and her tail ached for days. Today, perched high in the banyan tree, she holds a fat pinecone right above slow old Aamai the tortoise. One flick, and the other squirrels would laugh. But Minnal feels that old sting tingle in her tail. She sets the pinecone down softly and calls, 'Hey Aamai, shade's nicer over here!' Pain she had felt became a promise she kept.",
+          "kural_recitation": {
+            "tamil_text": "இன்னா எனத்தான் உணர்ந்தவை துன்னாமை\nவேண்டும் பிறன்கண் செயல்.",
+            "native_pronunciation_guide": "IN-naa EH-nath-thaan OO-narn-dha-vai THUN-naa-mai / VAEN-dum PI-ran-gan SEH-yal"
+          },
+          "meaning": "Thiruvalluvar says: once you have felt something painful yourself, you know exactly how much it hurts. So take care never to do that same painful thing to anyone else. Your own 'ouch' is your best teacher!",
+          "closing_line": "The sting you remember is a map of where never to step.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"I still remember how those mango seeds stung!\" 🐿️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Today, Minnal holds a pinecone over sleepy Aamai..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Her old sting tingles — she knows how much it hurts."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "She chooses never to pass that pain along. 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்னா எனத்தான் உணர்ந்தவை துன்னாமை / வேண்டும் பிறன்கண் செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "What hurt you, never do to others."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "The sting you remember is a map of where never to step. 🗺️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 317,
+      "chapter_number": 32,
+      "chapter_name_tamil": "இன்னாசெய்யாமை",
+      "chapter_name_english": "Not doing Evil",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "\"It's Just a Teeny-Tiny Prank!\"",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "The highest goodness is never to knowingly hurt anyone — not even a little, not at any time, not even in your thoughts.",
+      "master_script": {
+        "hook_0_to_3s": "\"It's just a teeny-tiny prank, Kavin! Nobody gets hurt!\"",
+        "story": "Ishaan, ten, holds a rubber lizard over the new boy's lunchbox. 'Just a little one. Only once. He won't even know it was us.' Kavin, his best friend, counts on his fingers. 'Little still makes him jump. Once is still once. And you'd know.' Ishaan grumbles, 'It's only in my head anyway.' Kavin shrugs: 'That's where it starts.' Ishaan stares at the lizard for a long moment, then tucks it away and slides over to make room for the new boy instead.",
+        "kural_narration": {
+          "tamil_line1": "எனைத்தானும் எஞ்ஞான்றும் யார்க்கும் மனத்தானாம்",
+          "tamil_line2": "மாணாசெய் யாமை தலை.",
+          "pronunciation_syllables": "E-nai-th-thaa-num En-gnaan-drum Yaar-kkum Ma-na-th-thaa-naam | Maa-naa-sei Yaa-mai Tha-lai",
+          "iso_15919": "eṉaittāṉum eññāṉṟum yārkkum maṉattāṉām / māṇācey yāmai talai.",
+          "recitation_cadence_note": "Bright, rhythmic counting tempo (~92 BPM). Tap out 'எனைத்தானும் · எஞ்ஞான்றும் · யார்க்கும்' like three fingers being counted, slow down on 'மனத்தானாம்', and crown the line with a clear, proud 'தலை'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says the very best goodness is never to hurt anyone on purpose — not even a tiny bit, not at any time, not to anyone at all, and not even by planning it in your mind. Any amount, any day, anyone — the answer is still no.",
+        "memorable_closing_line": "Kindness doesn't come with a 'just a little' setting."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bold, bouncy 2D cartoon with thick ink outlines, comic-panel split screens, and playful doodles in the margins of a school notebook.",
+          "color_palette": [
+            "#2A9D8F (School Uniform Teal)",
+            "#F4A261 (Lunchbox Orange)",
+            "#E9C46A (Counting-Finger Yellow)",
+            "#264653 (Chalkboard Slate)",
+            "#90BE6D (Rubber Lizard Green)"
+          ],
+          "character_design": "Ishaan (10): spiky hair, mischievous grin, untucked teal uniform, rubber lizard in hand. Kavin (9): round glasses, calm eyebrows, counts on his fingers when thinking. New boy Joel (9): shy, oversized school bag, eating alone on the corridor bench.",
+          "motion_graphics_and_icons": "Animated finger-count pop-ups ('Little? Once? Secret?'), comic split-panels, thought-bubble with a tiny lizard that shrinks to nothing, golden palm-leaf scroll that appears like a notebook page turning gold."
+        },
+        "audio_direction": {
+          "bgm": "Cheeky clarinet and snare (110 BPM) during the banter; softens to a ukulele at 0:11; warm nadaswaram-inspired melody at 0:18; mridangam and veena for recitation at 0:24; sunny ukulele finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rubber squeak + school bell ring"
+            },
+            {
+              "time": "0:05",
+              "cue": "Lunchbox latch click + playground chatter"
+            },
+            {
+              "time": "0:09",
+              "cue": "Three comic 'boop' finger-count pops"
+            },
+            {
+              "time": "0:15",
+              "cue": "Thought-bubble deflating 'pfffft'"
+            },
+            {
+              "time": "0:24",
+              "cue": "Notebook page flip into golden scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bench scoot + friendly lunchbox clink"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly sans-serif with soft drop shadow; Tamil Kural lines in a classic Tamil serif on the golden scroll with seer-by-seer karaoke highlight; max two lines per caption, 1.2s minimum on screen.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Ishaan dangles a wobbly rubber lizard right at the camera with a huge grin in a sunny school corridor.",
+            "graphics_and_overlays": "Comic burst: 'TEENY-TINY PRANK?'",
+            "audio_and_sfx": "Rubber squeak + school bell.",
+            "on_screen_caption_en": "\"It's just a teeny-tiny prank, Kavin!\" 🦎"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Split panel: Ishaan sneaking toward shy Joel's open lunchbox on the bench; Kavin tagging along, already raising his eyebrows.",
+            "graphics_and_overlays": "Ishaan's excuse cards flip up: 'Just a little · Only once · He won't know'.",
+            "audio_and_sfx": "Clarinet tiptoe + lunchbox latch click.",
+            "on_screen_caption_en": "\"Just a little. Only once. He won't know!\""
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavin counts on his fingers, calmly answering each excuse; each finger flashes a counter-card.",
+            "graphics_and_overlays": "Counter-cards: 'Little still hurts · Once is still once · YOU would know'.",
+            "audio_and_sfx": "Three comic 'boop' pops.",
+            "on_screen_caption_en": "Kavin counts: little still hurts, once still counts..."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ishaan mutters 'It's only in my head!'; Kavin taps his own temple — 'That's where it starts.' Ishaan's thought-bubble lizard shrinks and vanishes.",
+            "graphics_and_overlays": "Thought-bubble deflating to a sparkle.",
+            "audio_and_sfx": "Ukulele softens + 'pfffft' deflate.",
+            "on_screen_caption_en": "\"It's only in my head!\" — \"That's where it starts.\""
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi (golden palm-leaf scroll) unfurls in the story's world; each Tamil seer glows in 4+3 rhythm with a bouncing golden karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + seer-by-seer highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "எனைத்தானும் எஞ்ஞான்றும் யார்க்கும் மனத்தானாம் / மாணாசெய் யாமை தலை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Four friendly icons spin into a ring: a tiny pebble (any amount), a clock (any time), a crowd of faces (anyone), and a brain with a heart (even in thought) — all circled by a glowing 'No harm' halo.",
+            "graphics_and_overlays": "Icon ring: 'Any amount · Any time · Anyone · Even in thought = NO harm'.",
+            "audio_and_sfx": "Warm nadaswaram line + soft chimes.",
+            "on_screen_caption_en": "Not a little, not ever, not anyone, not even in thought."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Ishaan tucks the lizard into his bag and scoots over on the bench; Joel shyly shares his murukku; Kavin gives a tiny nod to camera, looping to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #317 · Chapter 32: Not doing Evil'.",
+            "audio_and_sfx": "Sunny ukulele finale + lunchbox clink.",
+            "on_screen_caption_en": "Kindness doesn't come with a 'just a little' setting. 💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 317,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பள்ளி வராந்தா, டிபன் பாக்ஸ், முறுக்கு போன்ற அன்றாடப் பள்ளி வாழ்க்கை விவரங்களுடன், 'எனைத்தானும், எஞ்ஞான்றும், யார்க்கும், மனத்தானாம்' என்ற நான்கு சொற்களையும் இரண்டு நண்பர்களின் உரையாடலாக விளக்குகிறது.",
+          "hook_0_to_3s": "\"இது சின்னூண்டு குறும்புதான்டா கவின்! யாருக்கும் வலிக்காது!\"",
+          "story": "பத்து வயசு இஷான், புதுப் பையனின் டிபன் பாக்ஸ் மேல ஒரு ரப்பர் பல்லியைத் தொங்கவிட்டான். 'கொஞ்சம்தான். ஒரே ஒரு தடவைதான். நாம்தான்னு அவனுக்குத் தெரியவே தெரியாது.' அவன் நண்பன் கவின் விரல்விட்டு எண்ணினான்: 'கொஞ்சமா இருந்தாலும் அவன் பயப்படுவான். ஒரு தடவையும் தடவைதான். உனக்குத் தெரியுமே!' இஷான் முணுமுணுத்தான், 'இது என் மனசுக்குள்ளதானே.' கவின் தோளைக் குலுக்கினான்: 'அங்கேதான் ஆரம்பிக்குது.' இஷான் பல்லியைக் கொஞ்ச நேரம் பார்த்தான்; பிறகு பையில் வைத்துவிட்டு, புதுப் பையனுக்கு பெஞ்சில் இடம் விட்டான்.",
+          "kural_recitation": {
+            "tamil_text": "எனைத்தானும் எஞ்ஞான்றும் யார்க்கும் மனத்தானாம்\nமாணாசெய் யாமை தலை.",
+            "native_pronunciation_guide": "எனைத்-தா-னும் · எஞ்-ஞான்-றும் · யார்க்-கும் · மனத்-தா-னாம் | மா-ணா-செய் · யா-மை · த-லை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "எவ்வளவு சிறியதாக இருந்தாலும், எந்த நேரத்திலும், யாருக்கும், மனத்தால் நினைத்துக்கூடத் தீங்கு செய்யாமல் இருப்பதே எல்லாவற்றிலும் உயர்ந்த நல்ல குணம் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "அன்புக்கு 'கொஞ்சம் மட்டும்' என்று ஒரு பட்டன் கிடையாது.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"இது சின்னூண்டு குறும்புதான்டா!\" 🦎"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"கொஞ்சம்தான், ஒரு தடவைதான், அவனுக்குத் தெரியாது!\""
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கவின் எண்ணினான்: கொஞ்சமும் வலிக்கும், ஒரு தடவையும் தடவைதான்..."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"மனசுக்குள்ளதானே!\" — \"அங்கேதான் ஆரம்பிக்குது.\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எனைத்தானும் எஞ்ஞான்றும் யார்க்கும் மனத்தானாம் / மாணாசெய் யாமை தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கொஞ்சமும் வேண்டாம், எப்போதும் வேண்டாம், யாருக்கும் வேண்டாம், மனதிலும் வேண்டாம்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "அன்புக்கு 'கொஞ்சம் மட்டும்' பட்டன் கிடையாது. 💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 317,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a relatable school-corridor prank and two friends reasoning it out on their own to unpack Valluvar's four absolutes — எனைத்தானும் (any degree), எஞ்ஞான்றும் (any time), யார்க்கும் (anyone), மனத்தானாம் (even in thought).",
+          "hook_0_to_3s": "\"It's just a teeny-tiny prank, Kavin! Nobody gets hurt!\"",
+          "story": "Ishaan, ten, holds a rubber lizard over the new boy's lunchbox. 'Just a little one. Only once. He won't even know it was us.' Kavin, his best friend, counts on his fingers. 'Little still makes him jump. Once is still once. And you'd know.' Ishaan grumbles, 'It's only in my head anyway.' Kavin shrugs: 'That's where it starts.' Ishaan stares at the lizard for a long moment, then tucks it away and slides over to make room for the new boy instead.",
+          "kural_recitation": {
+            "tamil_text": "எனைத்தானும் எஞ்ஞான்றும் யார்க்கும் மனத்தானாம்\nமாணாசெய் யாமை தலை.",
+            "native_pronunciation_guide": "EH-nai-th-THAA-num EN-gnaan-drum YAAR-kkum MUH-nuth-thaa-naam / MAA-naa-sei YAA-mai THUH-lai"
+          },
+          "meaning": "Thiruvalluvar says the very best goodness is never to hurt anyone on purpose — not even a tiny bit, not at any time, not to anyone at all, and not even by planning it in your mind. Any amount, any day, anyone — the answer is still no.",
+          "closing_line": "Kindness doesn't come with a 'just a little' setting.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"It's just a teeny-tiny prank, Kavin!\" 🦎"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "\"Just a little. Only once. He won't know!\""
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Kavin counts: little still hurts, once still counts..."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"It's only in my head!\" — \"That's where it starts.\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எனைத்தானும் எஞ்ஞான்றும் யார்க்கும் மனத்தானாம் / மாணாசெய் யாமை தலை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Not a little, not ever, not anyone, not even in thought."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Kindness doesn't come with a 'just a little' setting. 💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 318,
+      "chapter_number": 32,
+      "chapter_name_tamil": "இன்னாசெய்யாமை",
+      "chapter_name_english": "Not doing Evil",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Bus Stop Elbow",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "If you have felt how much something hurts, there is no good reason to ever make someone else feel it.",
+      "master_script": {
+        "hook_0_to_3s": "The bus stop smelled of wet tar and jasmine, and Farhan's elbow still remembered yesterday.",
+        "story": "Yesterday, a big boy shoved past Farhan in the bus queue, and his elbow scraped the cold railing. Today, eleven-year-old Farhan is first in line when the bus rumbles in. Behind him, a tiny girl clutches a lunch bag, and it would be so easy to hurry ahead and let the crowd squash her. Farhan rubs his elbow. He knows that sting. Why would he hand it to someone else? He steps aside quietly and holds the door. 'After you.'",
+        "kural_narration": {
+          "tamil_line1": "தன்னுயிர்க்கு இன்னாமை தானறிவான் என்கொலோ",
+          "tamil_line2": "மன்னுயிர்க்கு இன்னா செயல்.",
+          "pronunciation_syllables": "Than-nu-yir-kku In-naa-mai Thaa-na-ri-vaan En-ko-lo | Man-nu-yir-kku In-naa Se-yal",
+          "iso_15919": "taṉṉuyirkku iṉṉāmai tāṉaṟivāṉ eṉkolō / maṉṉuyirkku iṉṉā ceyal.",
+          "recitation_cadence_note": "Calm, reflective, rain-soft tempo (~80 BPM). Let 'தன்னுயிர்க்கு இன்னாமை' sound like a gentle memory, raise a wondering lilt on 'என்கொலோ', pause, and then deliver 'மன்னுயிர்க்கு இன்னா செயல்' softly and clearly."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks a gentle question: if you already know how pain feels to your own heart, how could you ever cause that same pain to another living being? Knowing your own hurt is the strongest reason to protect others.",
+        "memorable_closing_line": "If it hurt you, you already know enough to never do it."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Quiet, cinematic 2.5D slice-of-life with soft monsoon light, reflections in puddles, and gentle depth-of-field on everyday details.",
+          "color_palette": [
+            "#5C677D (Wet Tar Grey)",
+            "#F7F7F2 (Jasmine String White)",
+            "#E07A5F (City Bus Terracotta)",
+            "#81B29A (Rain-Washed Leaf Green)",
+            "#F2CC8F (Streetlamp Honey)"
+          ],
+          "character_design": "Farhan (11): lanky, quiet, school bag on one shoulder, a small plaster on his left elbow. Little girl Revathi (6): two ribbon plaits, a too-big lunch bag. A flower seller stringing jasmine in the background; a friendly bus conductor with a ticket punch.",
+          "motion_graphics_and_icons": "Soft memory-ghost overlay of yesterday's shove, a gentle pulse on Farhan's plaster, puddle reflections that ripple when he decides, golden palm-leaf scroll rising like steam from the warm wet road."
+        },
+        "audio_direction": {
+          "bgm": "Minimal soft piano and rain ambience (76 BPM); a lone violin enters at 0:11 for the memory; warm flute at 0:18; veena and tanpura for recitation at 0:24; tender piano-strings resolve at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Light rain on a tin bus-shelter roof + distant horn"
+            },
+            {
+              "time": "0:04",
+              "cue": "Memory whoosh + metal railing scrape"
+            },
+            {
+              "time": "0:10",
+              "cue": "Bus engine rumble + air-brake hiss"
+            },
+            {
+              "time": "0:16",
+              "cue": "Soft heartbeat + plaster pulse chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Tanpura drone + scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bus door fold + conductor's ticket-punch click"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly sans-serif with soft drop shadow; Tamil Kural lines in a classic Tamil serif on the golden scroll with seer-by-seer karaoke highlight; max two lines per caption, 1.2s minimum on screen.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of raindrops on a jasmine string at a bus shelter; camera drifts to Farhan's plastered elbow as he quietly stares at the road.",
+            "graphics_and_overlays": "Faint caption shimmer; no big graphics — let the mood breathe.",
+            "audio_and_sfx": "Rain on tin roof + distant horn.",
+            "on_screen_caption_en": "Wet tar, jasmine, and an elbow that remembers. 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Translucent memory overlay: yesterday's crowd, a big boy shoving Farhan, his elbow scraping the railing. Back to today: Farhan first in line; tiny Revathi wobbling behind him.",
+            "graphics_and_overlays": "Ghostly memory frame with soft blue tint.",
+            "audio_and_sfx": "Memory whoosh + railing scrape.",
+            "on_screen_caption_en": "Yesterday, someone shoved Farhan in this very queue..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The bus rumbles in; the crowd surges; Farhan could dash ahead. He pauses, glancing at Revathi's small hands gripping her lunch bag.",
+            "graphics_and_overlays": "Puddle reflection showing two paths: rushing ahead / stepping aside.",
+            "audio_and_sfx": "Engine rumble + air-brake hiss.",
+            "on_screen_caption_en": "He could rush ahead... but he knows that sting."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Farhan rubs his elbow, steps aside and holds the door. 'After you.' Revathi climbs up safely; the conductor gives a small nod.",
+            "graphics_and_overlays": "Plaster glows warm gold for a moment.",
+            "audio_and_sfx": "Soft flute + heartbeat calm.",
+            "on_screen_caption_en": "\"After you.\""
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi (golden palm-leaf scroll) unfurls in the story's world; each Tamil seer glows in 4+3 rhythm with a bouncing golden karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + seer-by-seer highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "தன்னுயிர்க்கு இன்னாமை தானறிவான் என்கொலோ / மன்னுயிர்க்கு இன்னா செயல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Gentle animated circle: one heart feeling pain, then reaching out to many hearts of people, birds, and animals with a protective umbrella instead of a push.",
+            "graphics_and_overlays": "Icons: 'My hurt ➔ I understand ➔ I protect all lives'.",
+            "audio_and_sfx": "Warm strings + soft rain chimes.",
+            "on_screen_caption_en": "Knowing your own pain is the reason to protect others."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Through the bus window, Farhan and Revathi watch rain trickle down the glass; the jasmine string sways at the stop as the bus pulls away, looping to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #318 · Chapter 32: Not doing Evil'.",
+            "audio_and_sfx": "Tender piano resolve + ticket-punch click.",
+            "on_screen_caption_en": "If it hurt you, you already know enough to never do it. 🚌"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 318,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மழைக்கால பஸ் நிறுத்தம், மல்லிகைச் சரம், நடத்துநரின் டிக்கெட் பஞ்ச் போன்ற அன்றாடக் காட்சிகளில், 'தன்னுயிர்க்கு இன்னாமை தானறிவான்' என்ற வள்ளுவரின் வியப்புக் கேள்வியை அமைதியாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "பஸ் நிறுத்தத்தில் ஈரத் தார் வாசமும் மல்லிகை வாசமும் கலந்து வீசியது; ஃபர்ஹானின் முழங்கைக்கு நேற்று நடந்தது இன்னும் நினைவிருந்தது.",
+          "story": "நேற்று பஸ் வரிசையில் ஒரு பெரிய பையன் ஃபர்ஹானைத் தள்ளிவிட்டு முன்னால் போனான்; அவன் முழங்கை குளிர்ந்த கம்பியில் உரசியது. இன்னைக்கு பதினொரு வயசு ஃபர்ஹான்தான் வரிசையில் முதல் ஆள். பின்னால் ஒரு குட்டிப் பெண் தன் சாப்பாட்டுப் பையை இறுக்கிப் பிடிச்சிருக்கா. முந்திக்கிட்டு ஓடினா கூட்டம் அவளை நெருக்கிடும். ஃபர்ஹான் முழங்கையைத் தடவினான். அந்த வலி அவனுக்குத் தெரியும். அதை ஏன் இன்னொருத்தருக்குத் தரணும்? அமைதியா ஒதுங்கி, கதவைப் பிடிச்சான். 'நீ முதல்ல ஏறு.'",
+          "kural_recitation": {
+            "tamil_text": "தன்னுயிர்க்கு இன்னாமை தானறிவான் என்கொலோ\nமன்னுயிர்க்கு இன்னா செயல்.",
+            "native_pronunciation_guide": "தன்-னு-யிர்க்-கு · இன்-னா-மை · தா-னறி-வான் · என்-கொ-லோ | மன்-னு-யிர்க்-கு · இன்-னா · செ-யல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறர் தரும் துன்பம் தன் உயிருக்கு எவ்வளவு வலிக்கும் என்று அனுபவித்து அறிந்தவன், அதே துன்பத்தை மற்ற உயிர்களுக்கு ஏன் செய்ய வேண்டும்? என்று திருவள்ளுவர் மென்மையாகக் கேட்கிறார். நம் வலியை அறிவதே பிறரைக் காப்பதற்கான காரணம்.",
+          "closing_line": "உனக்கு வலித்தது என்றால், அதை ஒருபோதும் செய்யக்கூடாது என்று உனக்கு ஏற்கெனவே தெரியும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "ஈரத் தார், மல்லிகை, நினைவில் இருக்கும் ஒரு முழங்கை. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நேற்று இதே வரிசையில் யாரோ ஃபர்ஹானைத் தள்ளினார்கள்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "முந்திக்கொண்டு ஓடலாம்... ஆனால் அந்த வலி அவனுக்குத் தெரியும்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"நீ முதல்ல ஏறு.\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தன்னுயிர்க்கு இன்னாமை தானறிவான் என்கொலோ / மன்னுயிர்க்கு இன்னா செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நம் வலியை அறிவதே பிறரைக் காப்பதற்கான காரணம்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "உனக்கு வலித்ததை ஒருபோதும் பிறருக்குச் செய்யாதே. 🚌"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 318,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets the Kural in an ordinary rainy bus queue so children see how their own small hurts (a shove, a scrape) can become quiet empathy, mirroring Valluvar's wondering 'என்கொலோ' — how could one ever?",
+          "hook_0_to_3s": "The bus stop smelled of wet tar and jasmine, and Farhan's elbow still remembered yesterday.",
+          "story": "Yesterday, a big boy shoved past Farhan in the bus queue, and his elbow scraped the cold railing. Today, eleven-year-old Farhan is first in line when the bus rumbles in. Behind him, a tiny girl clutches a lunch bag, and it would be so easy to hurry ahead and let the crowd squash her. Farhan rubs his elbow. He knows that sting. Why would he hand it to someone else? He steps aside quietly and holds the door. 'After you.'",
+          "kural_recitation": {
+            "tamil_text": "தன்னுயிர்க்கு இன்னாமை தானறிவான் என்கொலோ\nமன்னுயிர்க்கு இன்னா செயல்.",
+            "native_pronunciation_guide": "THUN-nu-yir-kku IN-naa-mai THAA-na-ri-vaan EN-ko-lo / MUN-nu-yir-kku IN-naa SEH-yal"
+          },
+          "meaning": "Thiruvalluvar asks a gentle question: if you already know how pain feels to your own heart, how could you ever cause that same pain to another living being? Knowing your own hurt is the strongest reason to protect others.",
+          "closing_line": "If it hurt you, you already know enough to never do it.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Wet tar, jasmine, and an elbow that remembers. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Yesterday, someone shoved Farhan in this very queue..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He could rush ahead... but he knows that sting."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"After you.\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தன்னுயிர்க்கு இன்னாமை தானறிவான் என்கொலோ / மன்னுயிர்க்கு இன்னா செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Knowing your own pain is the reason to protect others."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "If it hurt you, you already know enough to never do it. 🚌"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 319,
+      "chapter_number": 32,
+      "chapter_name_tamil": "இன்னாசெய்யாமை",
+      "chapter_name_english": "Not doing Evil",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Pit Dug at Breakfast",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Harm you do to others in the morning comes back to you by afternoon, all on its own.",
+      "master_script": {
+        "hook_0_to_3s": "What can you send away at breakfast that always finds its way home by lunch?",
+        "story": "Long ago, in a village of clay roofs, a jealous jaggery trader named Sengodan woke early and dug a hidden pit on the market road, hoping his rival's bullock cart would tip over. All morning he chuckled. But by afternoon, rushing home with a cart piled high with jaggery blocks, Sengodan forgot his own trap. Crunch! His wheel sank, the jaggery tumbled, and the village ants held a feast. His rival, passing by, quietly helped him pull the cart out.",
+        "kural_narration": {
+          "tamil_line1": "பிறர்க்கின்னா முற்பகல் செய்யின் தமக்குஇன்னா",
+          "tamil_line2": "பிற்பகல் தாமே வரும்.",
+          "pronunciation_syllables": "Pi-rar-kkin-naa Mur-pa-gal Sei-yin Tha-mak-kin-naa | Pir-pa-gal Thaa-mae Va-rum",
+          "iso_15919": "piṟarkkiṉṉā muṟpakal ceyyiṉ tamakkuiṉṉā / piṟpakal tāmē varum.",
+          "recitation_cadence_note": "Storyteller's folktale tempo (~88 BPM). Read 'பிறர்க்கின்னா முற்பகல் செய்யின்' with a sly morning lilt, turn on 'தமக்குஇன்னா' like a boomerang reversing, and let 'பிற்பகல் தாமே வரும்' arrive slowly and certainly, like the afternoon sun."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says: if you do harm to others in the morning, harm will come back to you by the afternoon — all by itself, without anyone sending it. Hurtful deeds are like boomerangs; they always return.",
+        "memorable_closing_line": "Harm sent out at breakfast comes home for lunch."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm folk-art animation inspired by Tamil kalamkari and temple-wall murals, with flat ochre layers, decorative borders, and a sun that visibly travels across the sky.",
+          "color_palette": [
+            "#D98E04 (Jaggery Gold)",
+            "#7F4F24 (Market Road Earth)",
+            "#FFE8A3 (Morning Sun Butter)",
+            "#C1440E (Afternoon Sun Rust)",
+            "#1D3557 (Mural Indigo Outline)"
+          ],
+          "character_design": "Sengodan: a round-bellied jaggery trader with a curled moustache, mustard veshti and a sneaky shovel. His rival Muthaiyan: tall, calm, white turban, gentle bullocks with painted horns. A marching line of cheerful red ants as comic chorus.",
+          "motion_graphics_and_icons": "A smiling sun disc sliding from left (முற்பகல்) to right (பிற்பகல்) across the top border, a boomerang-shaped dotted path from the pit back to Sengodan, jaggery blocks tumbling in slow-motion, golden Olai Chuvadi framed by mural borders."
+        },
+        "audio_direction": {
+          "bgm": "Village nadaswaram and thavil groove (100 BPM) for the morning mischief; playful pizzicato at 0:11 as the sun moves; comic tuba-thump at 0:16; veena and mridangam recitation at 0:24; cheerful folk-band finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rooster crow + riddle chime"
+            },
+            {
+              "time": "0:05",
+              "cue": "Shovel 'chunk-chunk' + sly chuckle"
+            },
+            {
+              "time": "0:12",
+              "cue": "Clock-tick sun slide + bullock bells"
+            },
+            {
+              "time": "0:16",
+              "cue": "Wheel CRUNCH + jaggery blocks thudding"
+            },
+            {
+              "time": "0:24",
+              "cue": "Temple bell + scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Ants' tiny trumpet fanfare + cart creak"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly sans-serif with soft drop shadow; Tamil Kural lines in a classic Tamil serif on the golden scroll with seer-by-seer karaoke highlight; max two lines per caption, 1.2s minimum on screen.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A mural-style sun rises over clay-roofed huts; a boomerang spins across the sky and lands back where it started as the narrator poses the riddle.",
+            "graphics_and_overlays": "Decorative riddle banner: 'Sent at breakfast… home by lunch?'",
+            "audio_and_sfx": "Rooster crow + riddle chime.",
+            "on_screen_caption_en": "What do you send at breakfast that comes home by lunch? 🪃"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Dawn: Sengodan sneaks onto the market road with a shovel, digs a pit, covers it with palm fronds, and chuckles as he eyes Muthaiyan's house.",
+            "graphics_and_overlays": "Sun disc at the left border labelled 'Forenoon'.",
+            "audio_and_sfx": "Shovel chunk-chunk + sly chuckle.",
+            "on_screen_caption_en": "At dawn, jealous Sengodan dug a hidden pit..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "The sun slides across the top border; Sengodan hurries home in the afternoon with a towering load of jaggery, whistling, completely forgetting the pit.",
+            "graphics_and_overlays": "Dotted boomerang path from pit curving back toward Sengodan's cart.",
+            "audio_and_sfx": "Bullock bells + ticking sun slide.",
+            "on_screen_caption_en": "By afternoon, he rushed home… and forgot his own trap."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "CRUNCH! His wheel drops into the pit; jaggery blocks tumble; delighted ants march in for a feast. Muthaiyan arrives and quietly helps lift the cart.",
+            "graphics_and_overlays": "Sun disc at the right border labelled 'Afternoon'; boomerang lands with a 'thunk'.",
+            "audio_and_sfx": "Wheel crunch + comic tuba + ant trumpets.",
+            "on_screen_caption_en": "CRUNCH! The harm came right back to him. 🐜"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi (golden palm-leaf scroll) unfurls in the story's world; each Tamil seer glows in 4+3 rhythm with a bouncing golden karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + seer-by-seer highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "பிறர்க்கின்னா முற்பகல் செய்யின் தமக்குஇன்னா / பிற்பகல் தாமே வரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split mural panel: left half, morning — a hand pushing harm outward; right half, afternoon — the same harm curving back to that same person, sun travelling overhead.",
+            "graphics_and_overlays": "Icon flow: 'Harm in the morning ➔ Comes back by afternoon ➔ All by itself'.",
+            "audio_and_sfx": "Pizzicato strings + gentle temple bells.",
+            "on_screen_caption_en": "Harm done in the morning returns by afternoon, on its own."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Sengodan, sticky with jaggery, sheepishly fills the pit with Muthaiyan; the ants wave tiny flags; the sun sets and the boomerang spins back to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #319 · Chapter 32: Not doing Evil'.",
+            "audio_and_sfx": "Cheerful folk-band finale.",
+            "on_screen_caption_en": "Harm sent out at breakfast comes home for lunch. 🍯"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 319,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'பிறருக்குக் குழி வெட்டினால் தானே அதில் விழுவான்' என்ற பழமொழியோடு இணைந்த கிராமக் கதையாக, வெல்லக் கடை வியாபாரி, மாட்டு வண்டி, எறும்புகள் ஆகியவற்றின் மூலம் 'முற்பகல் செய்யின் பிற்பகல் விளையும்' என்ற கருத்தைக் குழந்தைகளுக்கு உணர்த்துகிறது.",
+          "hook_0_to_3s": "காலைச் சாப்பாட்டு நேரத்தில் அனுப்பினால், மதியச் சாப்பாட்டுக்குள் தானாகவே வீடு திரும்பி வருவது எது?",
+          "story": "முன்னொரு காலத்தில், ஓட்டு வீடுகள் நிறைந்த ஒரு கிராமத்தில், பொறாமைக்கார வெல்ல வியாபாரி செங்கோடன் விடியற்காலையிலேயே எழுந்து, சந்தைப் பாதையில் ஒரு மறைவான குழி வெட்டினான்; போட்டியாளர் முத்தையனின் மாட்டு வண்டி கவிழட்டும் என்று! காலை முழுக்க சிரித்துக்கொண்டே இருந்தான். ஆனால் மதியம், வெல்லக் கட்டிகள் நிறைந்த வண்டியோடு அவசரமாக வீடு திரும்பும்போது, தான் வெட்டிய குழியையே மறந்துவிட்டான். நொறுக்! சக்கரம் குழியில் இறங்கியது, வெல்லம் சிதறியது, ஊர் எறும்புகளுக்கு விருந்து! அந்த வழியே வந்த முத்தையன் அமைதியாக வண்டியைத் தூக்க உதவினான்.",
+          "kural_recitation": {
+            "tamil_text": "பிறர்க்கின்னா முற்பகல் செய்யின் தமக்குஇன்னா\nபிற்பகல் தாமே வரும்.",
+            "native_pronunciation_guide": "பிறர்க்-கின்-னா · முற்-ப-கல் · செய்-யின் · தமக்-கு-இன்-னா | பிற்-ப-கல் · தா-மே · வ-ரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "காலையில் மற்றவர்களுக்குத் தீங்கு செய்தால், அதே தீங்கு மாலைக்குள் யாரும் அனுப்பாமலே தானாகவே நம்மைத் தேடி வந்து சேரும் என்கிறார் திருவள்ளுவர். தீய செயல்கள் எறிந்தவரிடமே திரும்பி வரும் பூமராங் போன்றவை.",
+          "closing_line": "காலையில் அனுப்பிய தீங்கு, மதிய உணவுக்குள் வீடு திரும்பும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "காலையில் அனுப்பினால் மதியத்துக்குள் வீடு திரும்புவது எது? 🪃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "விடியற்காலையில் செங்கோடன் ஒரு மறைவான குழி வெட்டினான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மதியம் அவசரமாக வீடு திரும்பினான்… தன் குழியையே மறந்து!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நொறுக்! தீங்கு அவனிடமே திரும்பி வந்தது. 🐜"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிறர்க்கின்னா முற்பகல் செய்யின் தமக்குஇன்னா / பிற்பகல் தாமே வரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "காலையில் செய்த தீங்கு மாலைக்குள் தானாகவே திரும்பும்."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "காலையில் அனுப்பிய தீங்கு, மதியத்துக்குள் வீடு திரும்பும். 🍯"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 319,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Frames the Kural's 'forenoon / afternoon' image as a Tamil village folktale about a jaggery trader and a hidden pit, echoing the familiar proverb 'தான் வெட்டிய குழியில் தானே விழுவான்' for young viewers.",
+          "hook_0_to_3s": "What can you send away at breakfast that always finds its way home by lunch?",
+          "story": "Long ago, in a village of clay roofs, a jealous jaggery trader named Sengodan woke early and dug a hidden pit on the market road, hoping his rival's bullock cart would tip over. All morning he chuckled. But by afternoon, rushing home with a cart piled high with jaggery blocks, Sengodan forgot his own trap. Crunch! His wheel sank, the jaggery tumbled, and the village ants held a feast. His rival, passing by, quietly helped him pull the cart out.",
+          "kural_recitation": {
+            "tamil_text": "பிறர்க்கின்னா முற்பகல் செய்யின் தமக்குஇன்னா\nபிற்பகல் தாமே வரும்.",
+            "native_pronunciation_guide": "PI-rar-kkin-NAA MUR-pa-gal SEI-yin THUH-muk-kin-NAA / PIR-pa-gal THAA-mae VUH-rum"
+          },
+          "meaning": "Thiruvalluvar says: if you do harm to others in the morning, harm will come back to you by the afternoon — all by itself, without anyone sending it. Hurtful deeds are like boomerangs; they always return.",
+          "closing_line": "Harm sent out at breakfast comes home for lunch.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "What do you send at breakfast that comes home by lunch? 🪃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "At dawn, jealous Sengodan dug a hidden pit..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "By afternoon, he rushed home… and forgot his own trap."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "CRUNCH! The harm came right back to him. 🐜"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பிறர்க்கின்னா முற்பகல் செய்யின் தமக்குஇன்னா / பிற்பகல் தாமே வரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Harm done in the morning returns by afternoon, on its own."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Harm sent out at breakfast comes home for lunch. 🍯"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 320,
+      "chapter_number": 32,
+      "chapter_name_tamil": "இன்னாசெய்யாமை",
+      "chapter_name_english": "Not doing Evil",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Bucket That Came Back for Bala",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Every harm lands back on the one who causes it, so anyone who wants a trouble-free life simply doesn't cause trouble for others.",
+      "master_script": {
+        "hook_0_to_3s": "SPLOOSH! CLANG! MEEEOW! The trap worked perfectly — on the wrong person.",
+        "story": "Bala, eight, balanced a bucket of water on top of the door, giggling. 'When Anu walks in, she's soaked!' Then he remembered his cricket bat was inside. He dashed back in. SPLOOSH! Bucket on his head. He skidded on the wet floor, crashed into the shelf, a ball of wool rolled out, the cat chased it, and Bala ended up tangled like a dosa in a fishing net. Anu walked in, dry as toast. 'Trouble really knows your address, huh?'",
+        "kural_narration": {
+          "tamil_line1": "நோயெல்லாம் நோய்செய்தார் மேலவாம் நோய்செய்யார்",
+          "tamil_line2": "நோயின்மை வேண்டு பவர்.",
+          "pronunciation_syllables": "Noi-el-laam Noi-sei-dhaar Mae-la-vaam Noi-sei-yaar | Noi-in-mai Vaen-du Pa-var",
+          "iso_15919": "nōyellām nōyceytār mēlavām nōyceyyār / nōyiṉmai vēṇṭu pavar.",
+          "recitation_cadence_note": "Playful, bouncy tempo (~98 BPM). Enjoy the repeating 'நோய்' sounds like a drumbeat — 'நோயெல்லாம் · நோய்செய்தார் · மேலவாம் · நோய்செய்யார்' — then slow down and smile into 'நோயின்மை வேண்டு பவர்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar says all the troubles we cause end up landing on our own heads. So people who want a life free from trouble make one simple choice: they never cause trouble for anyone else.",
+        "memorable_closing_line": "Trouble you set up for others always knows your home address."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "High-energy squash-and-stretch 3D cartoon slapstick with exaggerated physics, speed lines, and a cosy Chennai-style apartment interior.",
+          "color_palette": [
+            "#FF6B6B (Bucket Red)",
+            "#4ECDC4 (Splash Aqua)",
+            "#FFE66D (Cricket Ball Yellow)",
+            "#F7FFF7 (Fresh Tile White)",
+            "#6A4C93 (Wool Ball Purple)"
+          ],
+          "character_design": "Bala (8): cowlick hair, gap-toothed giggle, oversized cricket jersey. Anu (11, his sister): unbothered, carrying library books, perfect deadpan expression. Pappu the ginger cat: plump, dramatic, obsessed with wool.",
+          "motion_graphics_and_icons": "Speed lines, cartoon 'SPLOOSH' and 'CLANG' text bursts, a dotted domino-chain diagram mapping each mishap, a boomerang-shaped trouble arrow that loops back to Bala, golden Olai Chuvadi scroll dripping a single comic water drop."
+        },
+        "audio_direction": {
+          "bgm": "Zany xylophone and slide-whistle romp (120 BPM) for the setup; a frantic cartoon-chase cue at 0:11; a sly bassoon for Anu's entrance at 0:18; calm veena recitation at 0:24; bouncy brass finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "SPLOOSH + metal bucket CLANG + cat MEEEOW"
+            },
+            {
+              "time": "0:05",
+              "cue": "Sneaky tiptoe pizzicato + bucket wobble creak"
+            },
+            {
+              "time": "0:11",
+              "cue": "Running footsteps + door swing + giant splash"
+            },
+            {
+              "time": "0:14",
+              "cue": "Squeaky skid, shelf crash, wool-ball boing"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle bell + scroll unfurl (one comic drip)"
+            },
+            {
+              "time": "0:43",
+              "cue": "Slide-whistle down + cat purr"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded bold kid-friendly sans-serif with soft drop shadow; Tamil Kural lines in a classic Tamil serif on the golden scroll with seer-by-seer karaoke highlight; max two lines per caption, 1.2s minimum on screen.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Freeze-frame: Bala mid-air under a flying bucket, water splashing, Pappu the cat yowling — then rewind-scratch effect.",
+            "graphics_and_overlays": "Comic bursts: 'SPLOOSH! CLANG! MEEEOW!'",
+            "audio_and_sfx": "Splash + clang + meow + rewind scratch.",
+            "on_screen_caption_en": "SPLOOSH! The trap worked… on the wrong person! 🪣"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rewind: Bala on a stool balancing a red bucket of water on top of the half-open door, snickering as he points toward Anu's footsteps on the stairs.",
+            "graphics_and_overlays": "Plan doodle: 'Bucket + Door = Soaked Anu!'",
+            "audio_and_sfx": "Tiptoe pizzicato + bucket wobble creak.",
+            "on_screen_caption_en": "Bala set a bucket trap for his sister Anu..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Bala remembers his cricket bat inside, dashes through the door — SPLOOSH! — slips on the wet tiles, crashes into the shelf; a wool ball rolls out; Pappu pounces; Bala spins into a tangled heap.",
+            "graphics_and_overlays": "Domino-chain diagram ticking through each mishap with numbered boxes.",
+            "audio_and_sfx": "Footsteps, splash, skid, crash, boing.",
+            "on_screen_caption_en": "…then forgot and ran right through it! 💦"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Anu strolls in perfectly dry with library books, raises one eyebrow at her soggy, wool-wrapped brother: 'Trouble really knows your address, huh?'",
+            "graphics_and_overlays": "Boomerang trouble-arrow curving from the bucket straight back to Bala.",
+            "audio_and_sfx": "Sly bassoon + drip-drip.",
+            "on_screen_caption_en": "\"Trouble really knows your address, huh?\""
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi (golden palm-leaf scroll) unfurls in the story's world; each Tamil seer glows in 4+3 rhythm with a bouncing golden karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + seer-by-seer highlight + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நோயெல்லாம் நோய்செய்தார் மேலவாம் நோய்செய்யார் / நோயின்மை வேண்டு பவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Clean animated diagram: trouble-arrows shot from a 'trouble-maker' always loop back to them; a calm kid who sends none walks freely under a clear sky.",
+            "graphics_and_overlays": "Icons: 'Cause trouble ➔ It returns to you · Want no trouble? ➔ Cause none!'",
+            "audio_and_sfx": "Bright strings + soft marimba.",
+            "on_screen_caption_en": "All harm returns to its maker — so make none."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Bala and Anu mop the floor together laughing; Pappu naps inside the empty bucket; Bala winks at camera as the bucket wobbles, looping to Scene 1.",
+            "graphics_and_overlays": "Badge: 'Thirukkural #320 · Chapter 32: Not doing Evil'.",
+            "audio_and_sfx": "Bouncy brass finale + slide-whistle + purr.",
+            "on_screen_caption_en": "Trouble you set up for others always knows your home address. 🏠"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 320,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அடுக்கக வீட்டு வாசல், தண்ணீர் வாளி, கிரிக்கெட் மட்டை, பூனை, கம்பளிப் பந்து எனக் குழந்தைகளுக்குப் பழக்கமான வீட்டுக் காட்சிகளில் நகைச்சுவைச் சங்கிலியாக, 'நோயெல்லாம் நோய்செய்தார் மேலவாம்' என்ற கருத்தைச் சிரிக்கச் சிரிக்க உணர்த்துகிறது.",
+          "hook_0_to_3s": "சளக்! டணார்! மியாவ்! பொறி சூப்பரா வேலை செஞ்சுது — ஆனா தப்பான ஆள் மேல!",
+          "story": "எட்டு வயசு பாலா, சிரிச்சுக்கிட்டே கதவு மேல ஒரு வாளி தண்ணீரை வைச்சான். 'அனு உள்ளே வந்ததும் முழுசா நனைஞ்சுடுவா!' அப்போதான் தன் கிரிக்கெட் மட்டை உள்ளே இருக்கிறது நினைவுக்கு வந்தது. ஓடிப்போனான். சளக்! வாளி அவன் தலையிலேயே! ஈரத் தரையில் வழுக்கி, அலமாரியில் மோதினான்; ஒரு கம்பளிப் பந்து உருண்டது, பூனை அதைத் துரத்தியது, பாலா வலையில் சிக்கிய தோசை மாதிரி சுருண்டு கிடந்தான். அனு உலர்ந்த உடையோடு உள்ளே வந்தாள். 'கஷ்டத்துக்கு உன் வீட்டு அட்ரஸ் நல்லாத் தெரியும் போல!'",
+          "kural_recitation": {
+            "tamil_text": "நோயெல்லாம் நோய்செய்தார் மேலவாம் நோய்செய்யார்\nநோயின்மை வேண்டு பவர்.",
+            "native_pronunciation_guide": "நோ-யெல்-லாம் · நோய்-செய்-தார் · மே-ல-வாம் · நோய்-செய்-யார் | நோ-யின்-மை · வேண்-டு · ப-வர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறருக்குத் துன்பம் செய்தவர்கள் மேலேயே எல்லாத் துன்பங்களும் திரும்பி வந்து சேரும். அதனால், துன்பம் இல்லாமல் வாழ விரும்புகிறவர்கள் யாருக்கும் துன்பம் செய்ய மாட்டார்கள் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "பிறருக்கு நீ வைக்கும் கஷ்டத்துக்கு, உன் வீட்டு முகவரி நன்றாகத் தெரியும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சளக்! பொறி வேலை செஞ்சுது… தப்பான ஆள் மேல! 🪣"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அக்கா அனுவுக்காக பாலா ஒரு வாளிப் பொறி வைத்தான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "…பிறகு மறந்துபோய் அதன் வழியே ஓடினான்! 💦"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"கஷ்டத்துக்கு உன் அட்ரஸ் நல்லாத் தெரியும் போல!\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நோயெல்லாம் நோய்செய்தார் மேலவாம் நோய்செய்யார் / நோயின்மை வேண்டு பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தீங்கு செய்தவரிடமே திரும்பும் — அதனால் தீங்கு செய்யாதே."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பிறருக்கு வைக்கும் கஷ்டம் உன் வீட்டு முகவரியைத் தேடி வரும். 🏠"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 320,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Valluvar's playful word-repetition of 'நோய்' (harm) into a domino-effect home slapstick — a bucket prank that boomerangs — so kids laugh first and remember the rule that harm returns to its maker.",
+          "hook_0_to_3s": "SPLOOSH! CLANG! MEEEOW! The trap worked perfectly — on the wrong person.",
+          "story": "Bala, eight, balanced a bucket of water on top of the door, giggling. 'When Anu walks in, she's soaked!' Then he remembered his cricket bat was inside. He dashed back in. SPLOOSH! Bucket on his head. He skidded on the wet floor, crashed into the shelf, a ball of wool rolled out, the cat chased it, and Bala ended up tangled like a dosa in a fishing net. Anu walked in, dry as toast. 'Trouble really knows your address, huh?'",
+          "kural_recitation": {
+            "tamil_text": "நோயெல்லாம் நோய்செய்தார் மேலவாம் நோய்செய்யார்\nநோயின்மை வேண்டு பவர்.",
+            "native_pronunciation_guide": "NOI-el-laam NOI-sei-dhaar MAE-luh-vaam NOI-sei-yaar / NOI-in-mai VAEN-du PUH-var"
+          },
+          "meaning": "Thiruvalluvar says all the troubles we cause end up landing on our own heads. So people who want a life free from trouble make one simple choice: they never cause trouble for anyone else.",
+          "closing_line": "Trouble you set up for others always knows your home address.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SPLOOSH! The trap worked… on the wrong person! 🪣"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Bala set a bucket trap for his sister Anu..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "…then forgot and ran right through it! 💦"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "\"Trouble really knows your address, huh?\""
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நோயெல்லாம் நோய்செய்தார் மேலவாம் நோய்செய்யார் / நோயின்மை வேண்டு பவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "All harm returns to its maker — so make none."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Trouble you set up for others always knows your home address. 🏠"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

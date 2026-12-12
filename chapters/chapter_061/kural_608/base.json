@@ -1,0 +1,133 @@
+{
+  "kural_number": 608,
+  "chapter_number": 61,
+  "chapter_name_tamil": "மடியின்மை",
+  "chapter_name_english": "Unsluggishness",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Squirrels Who Stopped Gathering",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "When laziness settles into a family, it slowly makes them dependent on, and bossed around by, those who wish them ill.",
+  "master_script": {
+    "hook_0_to_3s": "From the top branch of the old banyan tree, I, Kutti the squirrel, watched my family lose our home.",
+    "story": "We used to be the busiest squirrels on the banyan tree, gathering nuts from sunrise to sunset. Then Uncle Mani found a sunny branch and said, 'Why rush? Tomorrow is fine.' Soon everyone napped beside him. Our nut store shrank to dust. When the rains came, we were hungry, and the bossy crows on the next branch had plenty. 'Want food?' cawed their leader. 'Then fetch our twigs and polish our nest.' So we did, every single day. Being lazy hadn't given us rest. It had given the crows a crew of helpers.",
+    "kural_narration": {
+      "tamil_line1": "மடிமை குடிமைக்கண் தங்கின்தன் ஒன்னார்க்கு",
+      "tamil_line2": "அடிமை புகுத்தி விடும்.",
+      "pronunciation_syllables": "Ma-ti-mai Ku-ti-maik-kan Than-gin-dhan On-naark-ku | A-ti-mai Pu-kuth-thi Vi-tum",
+      "iso_15919": "maṭimai kuṭimaikkaṇ taṅkiṉtaṉ oṉṉārkku / aṭimai pukutti viṭum.",
+      "recitation_cadence_note": "Storybook-fable tempo (~84 BPM), gentle but grave. Keep 'மடிமை குடிமைக்கண்' soft and drowsy, give 'தங்கின்தன் ஒன்னார்க்கு' a darker, lower tone, then pause and deliver 'அடிமை புகுத்தி விடும்' slowly and clearly as the warning."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar says: if laziness makes its home in a family, it will soon push that family under the control of its enemies. When we stop working for ourselves, we end up working for others who do not care for us.",
+    "memorable_closing_line": "Laziness is a quiet guest that slowly takes over the whole house."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Lush watercolour-and-gouache nature fable in 2.5D parallax, with golden-hour light through banyan aerial roots and soft monsoon greys for the turn.",
+      "color_palette": [
+        "#2D6A4F (Banyan Leaf Green)",
+        "#B5838D (Squirrel Fur Rosewood)",
+        "#F2CC8F (Sunny Branch Gold)",
+        "#3D405B (Crow Feather Slate)",
+        "#81B29A (Monsoon Moss)"
+      ],
+      "character_design": "Kutti (young squirrel narrator): big curious eyes, three stripes, a tiny leaf satchel. Uncle Mani: plump, droopy-eyed squirrel sprawled on a sunny branch. Crow leader: glossy, puffed-up, wears a bottlecap like a crown. Setting: an enormous village banyan tree with hanging roots, nut hollows, and a crow nest on the neighbouring branch.",
+      "motion_graphics_and_icons": "Nut-store gauge that drains from full to empty, drifting 'Tomorrow…' clouds, rain streak overlays, crow speech bubbles with bold caws, and twig-carrying chore tally marks."
+    },
+    "audio_direction": {
+      "bgm": "Bright tabla-and-flute forest bustle (100 BPM) at the start; slows into a lazy hammock waltz as napping spreads; darker cello and rain drone at the crow scene; reflective veena for the Kural at 0:24; a hopeful bamboo flute rebuild at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Rustling banyan leaves + soft squirrel chitter"
+        },
+        {
+          "time": "0:06",
+          "cue": "Nuts clicking into hollows, then a long contented yawn"
+        },
+        {
+          "time": "0:12",
+          "cue": "Thunder rumble + rain + hollow empty-store echo"
+        },
+        {
+          "time": "0:18",
+          "cue": "Sharp crow caw + twig snap"
+        },
+        {
+          "time": "0:24",
+          "cue": "Palm-leaf scroll unfurl + deep temple bell"
+        },
+        {
+          "time": "0:43",
+          "cue": "Quick paws scampering + nut drop 'plink'"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical, lower-middle safe zone. Soft hand-lettered storybook font, cream fill with deep green outline; karaoke highlight in '#F2CC8F' acorn-gold rolling across each seer.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Kutti peers down from the highest banyan branch straight into camera, tail drooping, as an empty nut hollow yawns open beside her.",
+        "graphics_and_overlays": "Narration tag: 'Kutti remembers…' with a drifting leaf.",
+        "audio_and_sfx": "Leaf rustle + soft chitter.",
+        "on_screen_caption_en": "Kutti the squirrel remembers how it all went wrong… 🐿️"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Flashback: squirrels race up and down roots stuffing hollows with nuts. Uncle Mani stretches on a sunny branch: 'Why rush? Tomorrow is fine.' One by one, the others curl up beside him.",
+        "graphics_and_overlays": "Nut-store gauge draining; 'Tomorrow…' clouds multiplying.",
+        "audio_and_sfx": "Busy tabla slowing into lazy waltz + yawn.",
+        "on_screen_caption_en": "\"Why rush? Tomorrow is fine,\" yawned Uncle Mani."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Monsoon clouds roll in. The squirrel family huddles, tummies rumbling, over an empty hollow while the crows' nest next door bulges with food.",
+        "graphics_and_overlays": "Gauge hits EMPTY with a hollow echo.",
+        "audio_and_sfx": "Thunder + rain + empty echo.",
+        "on_screen_caption_en": "The rains came. Our nut store was empty. 🌧️"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "The crow leader caws: 'Want food? Fetch our twigs!' The squirrels haul twigs and polish the nest as tally marks pile up.",
+        "graphics_and_overlays": "Tally marks: 'Chores for the crows: Day 1, 2, 3…'",
+        "audio_and_sfx": "Crow caw + twig snaps + low cello.",
+        "on_screen_caption_en": "\"Want food? Fetch our twigs!\" cawed the crows."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi scroll unfurls among the banyan's aerial roots; each seer glows in 4+3 rhythm with a rolling acorn marker.",
+        "graphics_and_overlays": "Full Tamil couplet + acorn karaoke + phonetic guide.",
+        "audio_and_sfx": "Veena with clear Kural recitation.",
+        "on_screen_caption_en": "மடிமை குடிமைக்கண் தங்கின்தன் ஒன்னார்க்கு / அடிமை புகுத்தி விடும்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Pull back to show a cosy home where a drowsy cloud seeps in under the door, then the family inside bows to shadowy rivals. The cloud is swept out and the family stands tall again.",
+        "graphics_and_overlays": "Icon flow: 'Laziness moves in ➔ family weakens ➔ rivals take charge'.",
+        "audio_and_sfx": "Soft strings + gentle chimes.",
+        "on_screen_caption_en": "When laziness moves into a family, rivals take charge."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "Kutti wakes her family at sunrise and they scamper off gathering nuts together, the crows staring in surprise. Loop to Kutti on the top branch.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #608 · Chapter 61: Unsluggishness'.",
+        "audio_and_sfx": "Scampering paws + nut plink + flute rise.",
+        "on_screen_caption_en": "Laziness is a quiet guest that takes over the house. 🏡"
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "kural_number": 587,
+  "chapter_number": 59,
+  "chapter_name_tamil": "ஒற்றாடல்",
+  "chapter_name_english": "Detectives",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "How Valli the Owlet Solved the Midnight Mango Case",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "A sharp detective knows how to listen patiently to uncover hidden facts and verifies every detail until zero doubt remains.",
+  "master_script": {
+    "hook_0_to_3s": "Rustle-plink! Every night, three ripe mangoes vanished from the orchard without a single snapped twig.",
+    "story": "At sunrise, the noisy parakeets traded wild guesses—blaming a gusty breeze, a river otter, or even the slow tortoise. Little spotted owlet Valli refused to guess. That evening she perched quietly near the mossy jackfruit hollow and chatted kindly with the night crickets and fruit bats until a boastful palm squirrel casually let slip how he had rolled the fallen mangoes indoors for winter. Before reporting a single word to the flock, Valli peered inside the hollow bark and counted all nine golden mangoes herself so not one shred of doubt remained.",
+    "kural_narration": {
+      "tamil_line1": "மறைந்தவை கேட்கவற் றாகி அறிந்தவை",
+      "tamil_line2": "ஐயப்பாடு இல்லதே ஒற்று.",
+      "pronunciation_syllables": "Ma-rain-dha-vai Ket-ka-var Raa-ki A-rin-dha-vai | Ai-yap-paa-tu Il-la-dhe Ot-ru",
+      "iso_15919": "maṟaintavai kēṭkavaṟ ṟāki aṟintavai / aiyappāṭu illatē oṟṟu.",
+      "recitation_cadence_note": "Crisp, attentive, crystal-clear cadence (~90 BPM). Let the first four seers ('Maraindhavai · ketkavar · raaki · arindhavai') step forward like careful clues, pause cleanly, and emphasize 'aiyappaatu illadhe' with unmistakable certainty."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar teaches that a true detective has two special gifts: the patience to listen and draw out hidden secrets, and the clarity to confirm what was learned so there is zero confusion or doubt.",
+    "memorable_closing_line": "Good detectives never guess; they listen closely until every fact is crystal clear."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Lush 3D/2.5D woodland fable animation with moonlit mango foliage, glowing fireflies, velvety bark textures, and warm sunrise orchard light.",
+      "color_palette": [
+        "#FFB703 (Ripe Alfonso Mango Gold)",
+        "#2A9D8F (Moonlit Canopy Teal)",
+        "#264653 (Starry Orchard Navy)",
+        "#E9C46A (Firefly Lantern Amber)",
+        "#F4A261 (Spotted Owlet Feather Tan)"
+      ],
+      "character_design": "Valli (spotted owlet): big amber eyes, speckled cinnamon-white feathers, tilting head attentively on a mossy branch. Chattering green parakeets, a bewildered tortoise, and a stripe-backed Indian palm squirrel beside a hollow jackfruit trunk.",
+      "motion_graphics_and_icons": "Wobbly question-mark bubbles over the guessing parakeets popping into a crisp golden checkmark when Valli verifies the nine mangoes, sound-wave ripples as she listens, and a glowing Olai Chuvadi scroll."
+    },
+    "audio_direction": {
+      "bgm": "Starts with playful pizzicato strings and woodblock plucks (102 BPM) under nocturnal cricket ambience; shifts into a clever, light marimba and flute detective groove at 0:11; transitions to serene classical Tamil veena and bamboo flute at 0:24; ends on a bright, uplifting acoustic finale at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Leafy 'rustle-plink!' + soft mango thud on moss"
+        },
+        {
+          "time": "0:04",
+          "cue": "Chattering parakeet squawks + comical hollow 'boing' guess bubbles"
+        },
+        {
+          "time": "0:12",
+          "cue": "Gentle owl 'hoo' + soft chittering squirrel whisper"
+        },
+        {
+          "time": "0:19",
+          "cue": "Three crisp xylophone counting chimes + bright crystal 'ding!'"
+        },
+        {
+          "time": "0:24",
+          "cue": "Warm temple bell + golden palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Cheerful bird chorus + clean harp glissando"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded friendly storybook font with deep navy outline, crisp white text, and '#FFB703' mango-gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Under a starry orchard canopy, three golden mangoes roll silently into the shadows beneath a mango tree while not a single twig overhead snaps.",
+        "graphics_and_overlays": "Glowing dotted outlines where the three mangoes vanished: '3 MANGOES GONE!'",
+        "audio_and_sfx": "Leafy 'rustle-plink!' + curious pizzicato sting.",
+        "on_screen_caption_en": "Rustle-plink! Three ripe mangoes vanished without a snapped twig! 🥭"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Noisy parakeets point wing-tips wildly at the wind and a sleepy tortoise, while spotted owlet Valli shakes her head calmly and perches quietly to listen.",
+        "graphics_and_overlays": "Wobbly speech icons: 'The wind?' 'A river ghost?' crossed out calmly.",
+        "audio_and_sfx": "Flustered parakeet chatter fading into calm night-cricket ambience.",
+        "on_screen_caption_en": "The parakeets made wild guesses, but owlet Valli chose to listen."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Listening patiently by the jackfruit tree, Valli hears a striped palm squirrel proudly describing his cozy winter pantry tucked inside the mossy trunk hollow.",
+        "graphics_and_overlays": "Soft golden sound-wave rings flowing toward Valli's attentive ears.",
+        "audio_and_sfx": "Playful squirrel chitter + warm marimba detective melody.",
+        "on_screen_caption_en": "Listening patiently, she heard the squirrel mention his secret pantry!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Valli hops over and peeks inside the hollow log, counting all nine intact mangoes with her own eyes before nodding with total certainty as a firefly swirl opens the golden scroll.",
+        "graphics_and_overlays": "Crisp golden counter: '9 / 9 Confirmed · Zero Doubt!'",
+        "audio_and_sfx": "Three xylophone counting notes + crystal-clear confirmation chime.",
+        "on_screen_caption_en": "She checked every single mango herself until zero doubt remained. 🦉"
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A glowing golden Olai Chuvadi unfurls across the moonlit mango branches surrounded by fireflies, highlighting each Tamil seer in 4+3 rhythm.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing firefly syllable marker + phonetic guide.",
+        "audio_and_sfx": "Classical Tamil veena and soft bamboo flute accompanying clear Kural recitation.",
+        "on_screen_caption_en": "மறைந்தவை கேட்கவற் றாகி அறிந்தவை / ஐயப்பாடு இல்லதே ஒற்று."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "At dawn, Valli calmly shows the orchard flock the safe mango stash, and the squirrel happily shares ripe slices with the birds and tortoise.",
+        "graphics_and_overlays": "Two-step badge diagram: '1. Uncover Hidden Facts ➔ 2. Clear Every Doubt!'",
+        "audio_and_sfx": "Warm acoustic guitar and flute harmony.",
+        "on_screen_caption_en": "A true detective uncovers hidden facts and clears away all doubt!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "Valli winks wisely from her mango branch as morning sunlight gleams across the orchard leaves, looping smoothly back to the mango tree in Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #587 · Chapter 59: Detectives'.",
+        "audio_and_sfx": "Bright morning bird trill + harp glissando.",
+        "on_screen_caption_en": "Never guess; listen closely until every fact is crystal clear! ✨"
+      }
+    ]
+  }
+}

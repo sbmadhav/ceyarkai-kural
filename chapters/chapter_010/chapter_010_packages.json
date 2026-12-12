@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 10,
+  "kural_range": [
+    91,
+    100
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 91,
+      "chapter_number": 10,
+      "chapter_name_tamil": "இனியவைகூறல்",
+      "chapter_name_english": "The Utterance of Pleasant Words",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Jackal's Flattery vs. The Hornbill's Honest Warning",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Words are truly sweet not when they flatter with hidden trickery, but when they flow from an honest, discerning heart filled with genuine love.",
+      "master_script": {
+        "hook_0_to_3s": "Flattery tastes sweet for a second, until you spot the trap underneath.",
+        "story": "At the edge of a teak forest, a sly jackal bowed low before a spotted fawn. 'Oh royal prince of the woods,' the jackal purred, 'come taste the tender grass down by that shady gully!' The fawn took a proud step forward, unaware that the muddy gully hid a steep trap. High on a fig branch, a wise old hornbill called down plainly and kindly: 'Little friend, turn back right now! That bank is crumbling!' Startled awake, the fawn hopped back to safety. The jackal's syrupy praise hid deceit, while the hornbill's honest, caring voice held true sweetness.",
+        "kural_narration": {
+          "tamil_line1": "இன்சொலால் ஈரம் அளைஇப் படிறுஇலவாம்",
+          "tamil_line2": "செம்பொருள் கண்டார்வாய்ச் சொல்.",
+          "pronunciation_syllables": "In-so-laal Ee-ram A-lai-ip Pa-di-ru-i-la-vaam | Sem-po-rul Kan-daar-vaaych Chol",
+          "iso_15919": "iṉcolāl īram aḷaiip paṭiṟuilavām / cemporuḷ kaṇṭārvāyc col.",
+          "recitation_cadence_note": "Warm, clear, reassuring tempo (~88 BPM). Let 'Insolaal · eeram · alaiip · padiru-ilavaam' flow gently with tender resonance on 'ஈரம்' (love/compassion), pause softly after 'padiru-ilavaam', and deliver 'செம்பொருள் கண்டார்வாய்ச் சொல்' with grounded wisdom."
+        },
+        "kid_friendly_meaning": "Opening Chapter Ten on pleasant speech, Thiruvalluvar defines what truly makes words sweet! Fake flattery with a sneaky motive doesn't count. Real pleasant words—'Insol'—are words blended with genuine kindness, completely free of trickery, spoken by people who care about what is true and right.",
+        "memorable_closing_line": "Words are truly sweet only when they carry honest truth and a caring heart."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm 2.5D illustrated woodland fable aesthetic with dappled sunbeams filtering through lush South Indian teak and banyan foliage, tactile brushstroke textures, and expressive animal animation.",
+          "color_palette": [
+            "#2D6A4F (Sunlit Teak Canopy Green)",
+            "#FFB703 (Warm Fig-Branch Amber)",
+            "#8ECAE6 (Clear Forest Stream Sky)",
+            "#BC6C25 (Spotted Fawn Cinnamon)",
+            "#FFF8E7 (Palm-Leaf Scroll Cream)"
+          ],
+          "character_design": "Spotted chital fawn with curious dark eyes and twitching ears; slick ash-gray jackal with an overly toothy, squinting grin hiding behind tall reeds; dignified Malabar pied hornbill perched on a sunlit fig bough with warm, trustworthy eyes.",
+          "motion_graphics_and_icons": "Sticky purple-gray speech bubble from the jackal cracking to reveal a tiny snare icon, contrasted with a warm golden-green leaf speech ribbon from the hornbill carrying a heart-and-shield emblem, transitioning into the radiant Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with sneaky bassoon and tiptoeing pizzicato strings (98 BPM) as the jackal flatters; pivots at 0:11 with a clear woodland flute call as the hornbill warns; settles at 0:24 into serene classical veena and bamboo flute for the Kural; closes at 0:43 with warm acoustic strings.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rustling forest reeds + sneaky low woodwind slide"
+            },
+            {
+              "time": "0:05",
+              "cue": "Loose pebbles skittering down a hidden muddy ravine edge"
+            },
+            {
+              "time": "0:11",
+              "cue": "Resonant, friendly hornbill wing-flutter + crisp bell chime"
+            },
+            {
+              "time": "0:18",
+              "cue": "Nimble fawn hoof-hop onto safe mossy ground + warm harp glissando"
+            },
+            {
+              "time": "0:24",
+              "cue": "Gentle temple bell + golden palm-leaf scroll unfurling"
+            },
+            {
+              "time": "0:43",
+              "cue": "Uplifting woodland birdsong + warm acoustic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Rounded bold storybook sans-serif with deep forest-green stroke, warm cream fill, and '#FFB703' amber active-word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a sugary-looking speech bubble floating toward a young spotted fawn in a sunlit forest, while its shadow on the forest floor forms a jagged snare.",
+            "graphics_and_overlays": "Split badge: 'SUGARY FLATTERY ≠ TRUE KINDNESS!'",
+            "audio_and_sfx": "Tiptoeing pizzicato pluck + subtle suspenseful reed rustle.",
+            "on_screen_caption_en": "Flattery sounds sweet, until you spot the trap underneath! 🌿"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A sly jackal bows exaggeratedly beside a crumbling muddy gully, gesturing for the flattered little fawn to step closer toward the slippery edge.",
+            "graphics_and_overlays": "Jackal's speech bubble dripping syrupy sparkles with a tiny warning icon blinking on the crumbling bank.",
+            "audio_and_sfx": "Oily bassoon melody + pebbles sliding down the hidden slope.",
+            "on_screen_caption_en": "A sly jackal used syrupy praise to lure a fawn toward a trap..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "High on a sunlit fig branch, an old hornbill leans forward and calls out a clear, caring warning; the fawn pauses, spots the cracking mud, and hops safely backward.",
+            "graphics_and_overlays": "Warm golden sound-waves from the hornbill highlighting the unsafe ledge.",
+            "audio_and_sfx": "Clear flute call + nimble hoof-hop onto firm grass.",
+            "on_screen_caption_en": "High above, an honest hornbill warned the fawn just in time!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "The jackal slinks off while the grateful fawn looks up at the kind hornbill; a glowing golden fig leaf drifts between them and transforms into the Olai Chuvadi scroll.",
+            "graphics_and_overlays": "Three glowing icons uniting: 'Love (ஈரம்) + Zero Deceit + Truth = Insol!'",
+            "audio_and_sfx": "Warm harp arpeggio leading into soft bamboo flute.",
+            "on_screen_caption_en": "True sweet speech blends honest truth with real care—zero tricks!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden palm-leaf scroll unfurls across the sunlit teak canopy. Each Tamil seer lights up in 4+3 cadence with a glowing amber leaf karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + syllable-by-syllable golden highlight + transliteration bar.",
+            "audio_and_sfx": "Serene veena and bamboo flute accompanying measured Tamil recitation.",
+            "on_screen_caption_en": "இன்சொலால் ஈரம் அளைஇப் படிறுஇலவாம் / செம்பொருள் கண்டார்வாய்ச் சொல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook triptych showing words growing like clear spring water from a compassionate heart, washing away masks of trickery, and helping forest creatures thrive together.",
+            "graphics_and_overlays": "Visual equation: 'Kind Heart + No Trickery + Wise Truth = Pleasant Words'",
+            "audio_and_sfx": "Gentle orchestral strings with bright santoor accents.",
+            "on_screen_caption_en": "Real pleasant words carry love and honesty, never hidden tricks."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "The fawn trots happily beside the sunny stream while the hornbill glides overhead through dappled golden light, framing a clean visual loop back to the forest clearing.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #91 · Chapter 10: Pleasant Words'",
+            "audio_and_sfx": "Warm acoustic guitar and flute cadence + cheerful forest chime.",
+            "on_screen_caption_en": "Words are truly sweet when they carry truth and a caring heart! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 91,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் மற்றும் மு. வரதராசனார் உரைகளின்படி 'ஈரம்' (அன்பு), 'படிறு இன்மை' (வஞ்சனையின்மை), 'செம்பொருள்' (மெய்ப்பொருள்/அறம்) ஆகிய மூன்றையும் காட்டுமான், தந்திர நரி, இருவாச்சிப் பறவை கதையின் வழியே குழந்தைகளுக்கு எளிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "வஞ்சகம் கலந்த புகழ்ச்சி கேட்க இனிப்பாகத் தோன்றும், ஆனால் அதன் அடியில் ஆபத்து ஒளிந்திருக்கும்.",
+          "story": "தேக்கு மரக் காட்டின் ஓரத்தில் ஒரு தந்திர நரி புள்ளிமான் குட்டியிடம் குனிந்து, 'காட்டின் இளவரசே! அந்தப் பள்ளத்தாக்கில் இருக்கும் பசுமையான புல்லை வந்து சுவைத்துப் பார்!' என்று தேன் ஒழுகப் பேசியது. மண்ணும் சேறும் சரியும் அந்தப் படுகுழியை அறியாமல் மான் குட்டி முன்னால் அடி எடுத்து வைத்தது. உடனே அத்தி மரக் கிளையிலிருந்த முதிய இருவாச்சிப் பறவை அன்போடும் நேர்மையோடும், 'சின்ன நண்பா, நில்! முன்னால் கரை இடியப் போகிறது, திரும்பி விடு!' என்று குரல் கொடுத்தது. மான் குட்டி துள்ளிப் பாதுகாப்பான இடத்திற்குத் தப்பியது. நரியின் போலியான புகழ்ச்சியில் வஞ்சகம் இருந்தது; பறவையின் உண்மையான அக்கறையில்தான் நிஜமான இன்சொல் இருந்தது.",
+          "kural_recitation": {
+            "tamil_text": "இன்சொலால் ஈரம் அளைஇப் படிறுஇலவாம்\nசெம்பொருள் கண்டார்வாய்ச் சொல்.",
+            "native_pronunciation_guide": "இன்-சொலா · லீர · மளை-இப் · படி-றில-வாம் | செம்-பொருள் · கண்-டார்-வாய்ச் · சொல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இனியவை கூறல் அதிகாரத்தின் முதல் குறளில் திருவள்ளுவர் 'இன்சொல்' என்றால் என்னவென்று தெளிவுபடுத்துகிறார். உள்நோக்கத்தோடு புகழ்வது இனிய சொல் ஆகாது; உண்மையான அன்பு கலந்து, கொஞ்சமும் வஞ்சனை இல்லாமல், அறத்தை உணர்ந்த நல்லவர்களின் வாயிலிருந்து வரும் வாய்மையான சொல்லே உண்மையான இன்சொல் ஆகும்!",
+          "closing_line": "உண்மையான அன்பும் வஞ்சனையற்ற நேர்மையும் கலந்த சொல்லே என்றும் இனிய சொல்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "போலியான புகழ்ச்சியின் அடியில் ஆபத்து ஒளிந்திருக்கும்! 🌿"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தந்திர நரி தேன் ஒழுகப் பேசி மான் குட்டியைப் பள்ளத்திற்கு அழைத்தது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மரக்கிளையிலிருந்து இருவாச்சிப் பறவை அன்போடு உண்மையைச் சொல்லி எச்சரித்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அன்பும் வஞ்சனையற்ற உண்மையும் கலந்ததே நிஜமான இன்சொல்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்சொலால் ஈரம் அளைஇப் படிறுஇலவாம் / செம்பொருள் கண்டார்வாய்ச் சொல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அறம் அறிந்தவர் அன்போடும் நேர்மையோடும் பேசும் சொல்லே இனிய சொல்."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "அன்பும் வாய்மையும் நிறைந்த சொல்லே என்றும் இனிய சொல்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 91,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a classic Panchatantra-style woodland fable contrasting a sly jackal's syrupy flattery with a hornbill's caring honesty to clarify Thiruvalluvar's three pillars of 'Insol': tenderness (eeram), zero deceit (padiru inmai), and discernment of truth (semporul).",
+          "hook_0_to_3s": "Flattery tastes sweet for a second, until you spot the trap underneath.",
+          "story": "At the edge of a teak forest, a sly jackal bowed low before a spotted fawn. 'Oh royal prince of the woods,' the jackal purred, 'come taste the tender grass down by that shady gully!' The fawn stepped forward, not noticing the muddy bank was a steep trap. High on a fig branch, a wise old hornbill called down plainly and kindly: 'Little friend, turn back right now! That bank is crumbling!' The fawn hopped back to safety at once. The jackal's sugary praise hid trickery, while the hornbill's honest, caring warning held true sweetness.",
+          "kural_recitation": {
+            "tamil_text": "இன்சொலால் ஈரம் அளைஇப் படிறுஇலவாம்\nசெம்பொருள் கண்டார்வாய்ச் சொல்.",
+            "native_pronunciation_guide": "IN-so-laal EE-ram UH-lai-ip PUH-di-ru-i-la-vaam / SEM-po-rul KUN-daar-vaaych CHOL"
+          },
+          "meaning": "Opening Chapter Ten on pleasant speech, poet Thiruvalluvar explains what makes words truly sweet! Fake flattery with a sneaky motive doesn't count. True pleasant words are filled with genuine care, completely free from trickery, and spoken by wise hearts who value the truth.",
+          "closing_line": "Words are truly sweet only when they carry honest truth and a caring heart.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Flattery sounds sweet, until you spot the trap underneath! 🌿"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A sly jackal used syrupy praise to lure a fawn toward a trap..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "High above, an honest hornbill warned the fawn just in time!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "True sweet speech blends honest truth with real care—zero tricks!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்சொலால் ஈரம் அளைஇப் படிறுஇலவாம் / செம்பொருள் கண்டார்வாய்ச் சொல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Real pleasant words carry love and honesty, never hidden tricks."
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Words are truly sweet when they carry truth and a caring heart! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 92,
+      "chapter_number": 10,
+      "chapter_name_tamil": "இனியவைகூறல்",
+      "chapter_name_english": "The Utterance of Pleasant Words",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Two Fruit Stalls: The Extra Guava vs. The Warm Welcome",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Speaking kind, pleasant words with a bright and welcoming smile brings even greater joy than offering a generous material gift.",
+      "master_script": {
+        "hook_0_to_3s": "Two fruit stalls stood side by side under the afternoon sun.",
+        "story": "Ten-year-old Kavin walked through the neighborhood market carrying his mother's woven basket. At the first stall, the vendor willingly tossed a ripe extra guava into Kavin's bag for free, yet barely lifted his eyes from his ledger, keeping a stiff, silent face. Next door at the second stall, Auntie Selvi had no spare fruit to give away, yet her whole face lit up the instant Kavin arrived: 'Welcome, Kavin! Did you master that new song on your flute today?' All the way home, Kavin barely thought about the free guava, while Auntie Selvi's cheerful eyes and kind words kept him humming down the street.",
+        "kural_narration": {
+          "tamil_line1": "அகன்அமர்ந்து ஈதலின் நன்றே முகனமர்ந்து",
+          "tamil_line2": "இன்சொலன் ஆகப் பெறின்.",
+          "pronunciation_syllables": "A-ka-na-marn-dhu Ee-dha-lin Nan-dre Mu-ka-na-marn-dhu | In-so-lan Aa-kap Pe-rin",
+          "iso_15919": "akaṉamarntu ītaliṉ naṉṟē mukaṉamarntu / iṉcolaṉ ākap peṟiṉ.",
+          "recitation_cadence_note": "Bright, affectionate, conversational cadence (~90 BPM). Balance the rhyming contrast between 'அகன்அமர்ந்து' (glad heart in giving) and 'முகனமர்ந்து' (glad face in greeting), highlighting 'நன்றே' (even better!) with uplifting warmth."
+        },
+        "kid_friendly_meaning": "Giving someone a gift from a glad heart is wonderful! Yet poet Thiruvalluvar shares an even sweeter secret: greeting people with a bright, welcoming smile and gentle words is worth even more than a gift. Not everyone has extra treasures in their pockets, yet anyone can offer a warm face and kind speech!",
+        "memorable_closing_line": "A warm smile and kind words outshine even the finest gift."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Cozy, sun-drenched 2.5D slice-of-life Tamil marketplace animation with colorful striped awnings, woven palm baskets, warm afternoon light, and subtle emotional lighting shifts.",
+          "color_palette": [
+            "#F77F00 (Marigold Awning Orange)",
+            "#FCBF49 (Sunlit Mango Gold)",
+            "#43AA8B (Fresh Guava Leaf Green)",
+            "#577590 (Cool Ledger Slate)",
+            "#FFF3B0 (Warm Smile Glow)"
+          ],
+          "character_design": "Kavin (age 10): neat short hair, turquoise cotton shirt, wooden flute tucked beside a woven market bag. First vendor: tidy mustache, glasses buried in an account notebook with a flat, distracted expression. Auntie Selvi: silver-streaked braid with kanakambaram flowers, crinkled laughing eyes, warm cotton sari.",
+          "motion_graphics_and_icons": "Subtle contrast between a plain green guava icon dropping quietly into a basket (cool slate tint) versus warm golden musical-note ripples radiating from Auntie Selvi's smiling greeting, blossoming into the golden palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with gentle afternoon acoustic guitar and tabla tap (96 BPM) in a bustling market; stays muted during the stiff first stall, then blooms with bright bamboo flute and glockenspiel at 0:11 when Auntie Selvi greets Kavin; transitions to classical veena at 0:24; ends with a cheerful humming flute motif at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft marketplace murmur + rustle of woven palm basket"
+            },
+            {
+              "time": "0:06",
+              "cue": "Soft thud of a guava landing in bag + dry pen scratch on ledger"
+            },
+            {
+              "time": "0:12",
+              "cue": "Warm wind-chime sparkle as Auntie Selvi's smile lights up the scene"
+            },
+            {
+              "time": "0:19",
+              "cue": "Lighthearted four-note bamboo flute hum from Kavin's step"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant tanpura drone + golden Olai Chuvadi unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle bell flourish + sunny acoustic strum"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded font with deep indigo outline, crisp ivory text, and '#FCBF49' mango-gold active phrase highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Wide shot of 10-year-old Kavin standing before two side-by-side fruit stalls under striped market awnings: one shaded in cool slate-blue, the other bathed in warm golden sunlight.",
+            "graphics_and_overlays": "Subtle split label above awnings: 'STALL 1: FREE EXTRA' vs. 'STALL 2: WARM WELCOME'",
+            "audio_and_sfx": "Gentle market ambience + curious acoustic guitar pluck.",
+            "on_screen_caption_en": "Two fruit stalls stood side by side in the afternoon sun. 🥭"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "At the first stall, the vendor drops a free extra guava into Kavin's basket without looking up from his ledger; Kavin gives a polite nod that goes unnoticed.",
+            "graphics_and_overlays": "Small '+1 Free Guava' tag floating up without any warmth or sparkle.",
+            "audio_and_sfx": "Dry ledger page flip + muted plop of fruit into woven bag.",
+            "on_screen_caption_en": "One vendor gave a free guava, without even looking up..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Next door, Auntie Selvi looks right at Kavin with crinkling kind eyes and a bright smile, asking cheerfully about his flute practice; warm golden light fills the frame.",
+            "graphics_and_overlays": "Soft golden warmth-waves and tiny floating flute notes drifting around Kavin.",
+            "audio_and_sfx": "Bright glockenspiel sparkle + cheerful bamboo flute motif.",
+            "on_screen_caption_en": "Next door, Auntie Selvi's bright smile and kind words lit up his day!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Walking down the tree-lined lane, Kavin hums happily with a light bounce in his step as the golden musical notes swirl upward into the unfurling palm-leaf scroll.",
+            "graphics_and_overlays": "Gentle balance scale tipping toward 'Smiling Face + Kind Words' over 'Material Gift'.",
+            "audio_and_sfx": "Breezy flute hum transitioning into serene tanpura.",
+            "on_screen_caption_en": "Her warm greeting stayed in his heart longer than the free fruit!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi scroll unfurls above the sunlit market lane. Each Tamil seer glows in 4+3 cadence with a bouncing golden sunbeam marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + synced golden syllable highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam pulse accompanying recitation.",
+            "on_screen_caption_en": "அகன்அமர்ந்து ஈதலின் நன்றே முகனமர்ந்து / இன்சொலன் ஆகப் பெறின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side storybook vignette: a wrapped gift box shines warmly on the left, while a child and elder sharing a radiant smile and kind greeting shine even brighter on the right.",
+            "graphics_and_overlays": "Comparison banner: 'Generous Gift = Good ⭐ · Welcoming Smile + Sweet Words = Even Better 🌟'",
+            "audio_and_sfx": "Warm strings and gentle bell chimes building softly.",
+            "on_screen_caption_en": "A welcoming face and sweet words bring more joy than any gift!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavin waves back down the sunny market lane with an easy grin as golden afternoon light frames the twin stalls again for a seamless loop.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #92 · Chapter 10: Pleasant Words'",
+            "audio_and_sfx": "Cheerful flute flourish + warm acoustic guitar chord.",
+            "on_screen_caption_en": "A warm smile and kind words outshine even the finest gift. ☀️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 92,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'அகன் அமர்ந்து ஈதல்' (மனம் மகிழ்ந்து பொருள் கொடுத்தல்) என்பதைவிட 'முகன் அமர்ந்து இன்சொலன் ஆதல்' (முகம் மலர்ந்து இனிமையாகப் பேசுதல்) மேலானது என்ற வள்ளுவரின் கருத்தை, பக்கத்துப் பக்கத்துப் பழக்கடை அனுபவத்தின் வழியே இயல்பாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "மதிய வெயிலில் அடுத்தடுத்து இரண்டு பழக்கடைகள் இருந்தன.",
+          "story": "பத்து வயது கவின் அம்மாவின் கூடையை எடுத்துக்கொண்டு தெருமுனைச் சந்தைக்கு நடந்தான். முதல் கடையில் கடைக்காரர் மனமுவந்து ஒரு கொய்யாப்பழத்தை இலவசமாகக் கூடையில் போட்டார்; ஆனால் கணக்கு நோட்டிலிருந்து தலை நிமிராமலும் சிரிக்காமலும் இறுக்கமாக இருந்தார். அடுத்த கடையில் செல்வி அக்காவிடம் இலவசமாகக் கொடுக்க உபரிப் பழம் எதுவும் இல்லை; ஆனால் கவினைப் பார்த்ததுமே முகம் மலர்ந்து, 'வா கவின்! புல்லாங்குழலில் புதுப் பாட்டு பழகிட்டியா?' என்று அன்போடு கேட்டார். வீடு திரும்பும் வழியெல்லாம் இலவசக் கொய்யாவை மறந்த கவின், செல்வி அக்காவின் மலர்ந்த சிரிப்பையும் இனிய சொற்களையும் நினைத்து மகிழ்ச்சியாக முணுமுணுத்தபடியே நடந்தான்.",
+          "kural_recitation": {
+            "tamil_text": "அகன்அமர்ந்து ஈதலின் நன்றே முகனமர்ந்து\nஇன்சொலன் ஆகப் பெறின்.",
+            "native_pronunciation_guide": "அக-னமர்ந் · தீத-லின் · நன்-றே · முக-னமர்ந் | தின்-சொல · னாகப் · பெறின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மனம் மகிழ்ந்து ஒருவருக்கு வேண்டிய பொருளைப் பரிசாகக் கொடுப்பது நல்ல குணம்தான்! ஆனால் அதைவிடச் சிறந்தது எது தெரியுமா? ஒருவரைப் பார்த்தவுடனே முகம் மலர்ந்து, அன்பான இனிய சொற்களைப் பேசுவதுதான் ஈகையைவிட மேலான பண்பு என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "மலர்ந்த முகமும் இனிய சொல்லும் எந்தப் பரிசை விடவும் மேலானவை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "சந்தையில் அடுத்தடுத்து இரண்டு பழக்கடைகள் இருந்தன. 🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "முதல் கடைக்காரர் நிமிர்ந்துகூடப் பார்க்காமல் இலவசக் கொய்யா தந்தார்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "செல்வி அக்காவின் மலர்ந்த முகமும் அன்பான சொல்லும் உள்ளத்தை நிறைத்தன!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "இலவசப் பழத்தைவிட இனிய வரவேற்பே கவினுக்குப் பெரும் மகிழ்ச்சி தந்தது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அகன்அமர்ந்து ஈதலின் நன்றே முகனமர்ந்து / இன்சொலன் ஆகப் பெறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பொருள் கொடுப்பதைவிட முகம் மலர்ந்து இனிமையாகப் பேசுவதே சிறந்தது!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "மலர்ந்த முகமும் இனிய சொல்லும் எந்தப் பரிசையும் மிஞ்சும். ☀️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 92,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's poetic wordplay between 'Akan amarndhu' (giving with a willing heart) and 'Mukan amarndhu' (greeting with a welcoming face) through a quiet, relatable walk past two neighborhood fruit stalls.",
+          "hook_0_to_3s": "Two fruit stalls stood side by side under the afternoon sun.",
+          "story": "Ten-year-old Kavin walked through the neighborhood market carrying his mother's woven basket. At the first stall, the vendor willingly tossed a ripe extra guava into Kavin's bag for free, yet barely lifted his eyes from his notebook, keeping a stiff, silent face. Next door, Auntie Selvi had no extra fruit to spare, yet her whole face lit up the moment Kavin arrived: 'Welcome, Kavin! Did you learn that new song on your flute today?' Walking home, Kavin hardly thought about the free guava, while Auntie Selvi's bright smile and kind words kept him humming all afternoon.",
+          "kural_recitation": {
+            "tamil_text": "அகன்அமர்ந்து ஈதலின் நன்றே முகனமர்ந்து\nஇன்சொலன் ஆகப் பெறின்.",
+            "native_pronunciation_guide": "UH-ka-na-marn-dhu EE-dha-lin NUN-dre MU-ka-na-marn-dhu / IN-so-lan AA-kap PE-rin"
+          },
+          "meaning": "Giving a gift from a generous heart is a wonderful thing! Yet poet Thiruvalluvar reveals something even better: greeting others with a bright, welcoming smile and pleasant words. Even when our pockets are empty, a cheerful face and kind speech can brighten anyone's day!",
+          "closing_line": "A warm smile and kind words outshine even the finest gift.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Two fruit stalls stood side by side in the afternoon sun. 🥭"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One vendor gave a free guava, without even looking up..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Next door, Auntie Selvi's bright smile and kind words lit up his day!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Her warm greeting stayed in his heart longer than the free fruit!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அகன்அமர்ந்து ஈதலின் நன்றே முகனமர்ந்து / இன்சொலன் ஆகப் பெறின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A welcoming face and sweet words bring more joy than any gift!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "A warm smile and kind words outshine even the finest gift. ☀️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 93,
+      "chapter_number": 10,
+      "chapter_name_tamil": "இனியவைகூறல்",
+      "chapter_name_english": "The Utterance of Pleasant Words",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Spare Paintbrush: Sharing Supplies vs. Sharing Welcome",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "True virtue lives right inside a welcoming face, gentle eyes, and kind words spoken sincerely from the heart.",
+      "master_script": {
+        "hook_0_to_3s": "\"Fine, take my spare paintbrush, just let me finish my corner!\"",
+        "story": "Eleven-year-old Nila slid an extra brush across the school art table without even lifting her eyes from her mural. Across from her, Rahul, who had joined the class that very morning, froze and quietly pushed the brush back. Beside Nila, her friend Tariq tapped his water cup and whispered, 'You shared a brush, Nila, not a welcome.' Catching herself, Nila put down her palette, met Rahul's eyes with a genuine smile, and spoke from her heart: 'I'm really glad you're at our table, Rahul. Want to paint the river waves together?' Rahul's shoulders relaxed at once, and he picked up the brush with a quiet grin.",
+        "kural_narration": {
+          "tamil_line1": "முகத்தான் அமர்ந்து இனிதுநோக்கி அகத்தானாம்",
+          "tamil_line2": "இன்சொ லினதே அறம்.",
+          "pronunciation_syllables": "Mu-kath-thaan A-marn-dhu I-ni-dhu-nok-ki A-kath-thaa-naam | In-so Li-na-dhe A-ram",
+          "iso_15919": "mukattāṉ amarntu iṉitunōkki akattāṉām / iṉco liṉatē aṟam.",
+          "recitation_cadence_note": "Sincere, gentle, uplifting cadence (~88 BPM). Let the three sequential actions—'முகத்தான் அமர்ந்து' (glad face), 'இனிதுநோக்கி' (kind gaze), and 'அகத்தானாம் இன்சொல்' (words rising from the heart)—build smoothly toward a luminous landing on 'அறம்' (true virtue)."
+        },
+        "kid_friendly_meaning": "People sometimes wonder if doing good requires grand, complicated deeds. Poet Thiruvalluvar makes virtue simple and immediate! When your face welcomes someone gladly, your eyes look at them with kindness, and your words rise sincerely from the heart, true goodness—'Aram'—lives right there!",
+        "memorable_closing_line": "True goodness begins when kind eyes and sincere words come straight from the heart."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive 2.5D watercolor-and-gouache classroom animation with vibrant poster paints, sunny classroom windows, and warm emotional color transitions.",
+          "color_palette": [
+            "#3A86FF (River Mural Cobalt)",
+            "#FFBE0B (Warm Sunlight Ochre)",
+            "#FB5607 (Terracotta Paint Pot)",
+            "#06D6A0 (Fresh Mint Welcome)",
+            "#FDFCDC (Art Paper Ivory)"
+          ],
+          "character_design": "Nila (age 11): braided hair with a blue paint smudge on her sleeve, apron over school uniform; Rahul (age 11): neat backpack still on one shoulder, hesitant eyes warming into an easy smile; Tariq (age 11): round spectacles, friendly observant expression.",
+          "motion_graphics_and_icons": "Chilly gray arrow as the brush slides coldly across the table, replaced by a trio of glowing watercolor badges—Welcoming Face, Gentle Gaze, Heartfelt Voice—blending into a river of gold that unfurls the Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with slightly awkward muted marimba taps (100 BPM) at the quiet art table; softens with a thoughtful harp pluck when Tariq whispers; blossoms at 0:13 into warm acoustic guitar, cello, and flute as Nila looks up kindly; shifts to classical veena at 0:24; finishes brightly at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Dry wooden paintbrush clatter sliding across art table"
+            },
+            {
+              "time": "0:08",
+              "cue": "Gentle ceramic water-cup tap as Tariq nudges Nila"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft palette set-down + warm bell shimmer as eye contact connects"
+            },
+            {
+              "time": "0:19",
+              "cue": "Smooth watercolor brushstroke whoosh across poster paper"
+            },
+            {
+              "time": "0:24",
+              "cue": "Serene chime + golden palm-leaf scroll unfurling"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful ensemble chord + bright chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Playful bold rounded sans-serif with deep navy outline, cream fill, and '#06D6A0' / '#FFBE0B' watercolor-to-gold highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up across a colorful classroom art table as 11-year-old Nila slides a spare paintbrush toward the camera without looking up from her painting.",
+            "graphics_and_overlays": "Speech bubble with frosty blue edges: 'Take my spare brush...'",
+            "audio_and_sfx": "Sharp wooden brush slide across table + muted marimba tap.",
+            "on_screen_caption_en": "\"Fine, take my spare brush, just let me finish!\" 🎨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "New classmate Rahul hesitates and slides the brush back quietly, while Tariq leans toward Nila and whispers a gentle reminder over his paint cup.",
+            "graphics_and_overlays": "Whisper bubble from Tariq: 'You shared a brush, not a welcome.'",
+            "audio_and_sfx": "Soft cup clink + thoughtful acoustic guitar harmonic.",
+            "on_screen_caption_en": "New student Rahul hesitated—a brush without warmth felt cold."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Nila sets her palette down, looks warmly into Rahul's eyes with a sincere smile, and invites him from her heart to paint the river waves together; Rahul's face relaxes into a grin.",
+            "graphics_and_overlays": "Warm golden watercolor ripples connecting both sides of the mural.",
+            "audio_and_sfx": "Warm cello and flute swell + soft chime.",
+            "on_screen_caption_en": "Nila looked up with kind eyes and welcomed him from her heart!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nila, Rahul, and Tariq paint swirling blue-and-gold river waves side by side; a glowing gold brushstroke rises off the paper to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Three-step glow: 'Glad Face ➔ Kind Look ➔ Heartfelt Words = Aram!'",
+            "audio_and_sfx": "Fluid brush whoosh transitioning into gentle bamboo flute.",
+            "on_screen_caption_en": "Glad face, kind eyes, heartfelt words: true virtue lives right there!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi scroll unfurls above the sunlit classroom mural. Each Tamil seer lights up in 4+3 cadence with a glowing golden paintbrush-drop marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + synced karaoke highlight + phonetic transliteration.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear recitation.",
+            "on_screen_caption_en": "முகத்தான் அமர்ந்து இனிதுநோக்கி அகத்தானாம் / இன்சொ லினதே அறம்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated diagram of a child's welcoming smile, gentle eyes, and glowing heart sending warm ribbons of speech toward friends around a playground and home.",
+            "graphics_and_overlays": "Icon trio: 'Welcoming Face + Loving Gaze + Sincere Heart = True Goodness (அறம்)'",
+            "audio_and_sfx": "Uplifting string ensemble and bright glockenspiel notes.",
+            "on_screen_caption_en": "Goodness lives in a glad face, a kind gaze, and sincere words!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "The three friends hold up their finished river mural sparkling in the window light, resting a clean paintbrush back on the table to loop smoothly into Scene 1.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #93 · Chapter 10: Pleasant Words'",
+            "audio_and_sfx": "Sunny acoustic-orchestral cadence + gentle chime.",
+            "on_screen_caption_en": "True goodness begins with kind eyes and words from the heart! 💛"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 93,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'முகத்தான் அமர்ந்து' (முகம் மலர்ந்து), 'இனிது நோக்கி' (இனிமையாகப் பார்த்து), 'அகத்தானாம் இன்சொல்' (உள்ளத்திலிருந்து வரும் இனிய சொல்) என்ற மூன்றின் இணைவில்தான் அறம் வாழ்கிறது என்பதைப் பள்ளி ஓவிய வகுப்புத் தோழர்களின் உரையாடல் வழியே சித்தரிக்கிறது.",
+          "hook_0_to_3s": "\"இந்தா என் கூடுதல் தூரிகையை எடுத்துக்கோ, என்னைத் தொந்தரவு செய்யாதே!\"",
+          "story": "பதினொரு வயது நிலா தன் ஓவியத்திலிருந்து தலையைக்கூட நிமிர்த்தாமல் ஒரு தூரிகையை மேசையின் குறுக்கே தள்ளினாள். அன்று காலைதான் புதிதாக வகுப்பில் சேர்ந்திருந்த ராகுல் தயங்கி நின்று, அமைதியாக அந்தத் தூரிகையைத் திருப்பி வைத்துவிட்டான். அருகிலிருந்த நண்பன் தாரிக் மெதுவாக நிலாவின் முழங்கையைத் தட்டி, 'நீ தூரிகையைக் கொடுத்தாய் நிலா, ஆனால் அன்பான வரவேற்பைக் கொடுக்கவில்லையே' என்று கிசுகிசுத்தான். தன் தவறை உணர்ந்த நிலா வண்ணத் தட்டைக் கீழே வைத்து, முகம் மலர ராகுலின் கண்களை இனிமையாகப் பார்த்து, 'நம் மேசைக்கு வந்தது ரொம்ப சந்தோஷம் ராகுல், வா இருவரும் சேர்ந்து ஆற்று அலைகளை வரையலாம்!' என்று மனம் கலந்து கூறினாள். உடனே ராகுலின் தயக்கம் மறைந்து, மகிழ்ச்சியோடு தூரிகையைக் கையில் எடுத்தான்.",
+          "kural_recitation": {
+            "tamil_text": "முகத்தான் அமர்ந்து இனிதுநோக்கி அகத்தானாம்\nஇன்சொ லினதே அறம்.",
+            "native_pronunciation_guide": "முகத்-தா · னமர்ந்-தினிது · நோக்-கி · அகத்-தானா | மின்-சொ · லின-தே · அறம் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "அறம் என்பது எங்கோ தூரத்தில் இருக்கும் பெரிய விஷயம் என்று நாம் நினைக்க வேண்டாம்! பிறரைப் பார்த்ததும் முகம் மலர்ந்து, கண்களால் இனிமையாக நோக்கி, உள்ளத்தின் ஆழத்திலிருந்து அன்போடு இனிய சொற்களைப் பேசும் பண்பிற்குள்ளேயே உண்மையான அறம் குடியிருக்கிறது என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "மலர்ந்த முகமும் கனிந்த பார்வையும் உள்ளம் கலந்த இன்சொல்லுமே உண்மையான அறம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"இந்தா தூரிகையை எடுத்துக்கோ, என்னைத் தொந்தரவு செய்யாதே!\" 🎨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அன்பில்லாமல் நீட்டிய தூரிகையைப் புது மாணவன் ராகுல் தொடத் தயங்கினான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நிலா முகம் மலர்ந்து இனிமையாகப் பார்த்து உள்ளத்திலிருந்து வரவேற்றாள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மலர்ந்த முகம், இனிய பார்வை, உள்ளத்து இன்சொல்: அங்கேதான் அறம் வாழ்கிறது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "முகத்தான் அமர்ந்து இனிதுநோக்கி அகத்தானாம் / இன்சொ லினதே அறம்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "முகம் மலர்ந்து இனிது நோக்கி உளமாரப் பேசும் இன்சொல்லினதே அறம்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "கனிந்த பார்வையும் உளமார்ந்த இன்சொல்லுமே உண்மையான அறம்! 💛"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 93,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's triad—'Mukaththaan amarndhu' (welcoming face), 'Inidhu nokki' (looking kindly), and 'Akaththaanaam insol' (kind words rising from the heart)—into a peer-to-peer school art table moment where kids work out real hospitality themselves.",
+          "hook_0_to_3s": "\"Fine, take my spare paintbrush, just let me finish my corner!\"",
+          "story": "Eleven-year-old Nila slid an extra brush across the school art table without even lifting her eyes from her poster. Across from her, Rahul, who had joined the class that morning, froze and quietly pushed the brush back. Beside Nila, her classmate Tariq tapped his water cup and whispered, 'You shared a brush, Nila, not a welcome.' Catching herself, Nila set down her palette, looked Rahul kindly in the eyes with a real smile, and said from her heart, 'I'm glad you're at our table, Rahul. Want to paint the river waves together?' Rahul's shoulders relaxed right away, and he picked up the brush with a quiet grin.",
+          "kural_recitation": {
+            "tamil_text": "முகத்தான் அமர்ந்து இனிதுநோக்கி அகத்தானாம்\nஇன்சொ லினதே அறம்.",
+            "native_pronunciation_guide": "MU-kath-thaan UH-marn-dhu I-ni-dhu-nok-ki UH-kath-thaa-naam / IN-so LI-na-dhe UH-ram"
+          },
+          "meaning": "We sometimes think goodness requires huge, complicated acts. Poet Thiruvalluvar shows how close true virtue really is! When your face welcomes someone gladly, your eyes look at them kindly, and your pleasant words come sincerely from deep inside your heart, true righteousness—'Aram'—lives right there!",
+          "closing_line": "True goodness begins when kind eyes and sincere words come straight from the heart.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Fine, take my spare brush, just let me finish!\" 🎨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "New student Rahul hesitated—a brush without warmth felt cold."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Nila looked up with kind eyes and welcomed him from her heart!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Glad face, kind eyes, heartfelt words: true virtue lives right there!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "முகத்தான் அமர்ந்து இனிதுநோக்கி அகத்தானாம் / இன்சொ லினதே அறம்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Goodness lives in a glad face, a kind gaze, and sincere words!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "True goodness begins with kind eyes and words from the heart! 💛"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 94,
+      "chapter_number": 10,
+      "chapter_name_tamil": "இனியவைகூறல்",
+      "chapter_name_english": "The Utterance of Pleasant Words",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Thirty Runaway Oranges and a Whole Street of Friends!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Those who speak joy-giving, pleasant words to everyone earn boundless goodwill, ensuring painful lack or helplessness never touches them.",
+      "master_script": {
+        "hook_0_to_3s": "CRASH-CLATTER-ROLL! Thirty bright oranges bounced down the narrow lane!",
+        "story": "Nine-year-old Mani tripped right over his own untied shoelace, sending his basket of thirty plump oranges somersaulting past bicycle wheels, under a vegetable cart, and straight around a snoozing goat! Before Mani could even dust off his knees, an entire rescue squad sprang out of nowhere. The cycle mechanic blocked rolling carts with his wrench, the flower vendor scooped ten oranges into her apron, and even the stern-looking tea master plucked three from under the goat's chin without a single scratch! Why did the whole lane rush to save Mani's day? Because every morning, Mani greeted every single person on that street—no matter who they were—with cheerful, respectful words. A person rich in everyone's goodwill never faces painful lack!",
+        "kural_narration": {
+          "tamil_line1": "துன்புறூஉம் துவ்வாமை இல்லாகும் யார்மாட்டும்",
+          "tamil_line2": "இன்புறூஉம் இன்சொ லவர்க்கு.",
+          "pronunciation_syllables": "Thun-pu-roo-um Thuv-vaa-mai Il-laa-kum Yaar-maat-tum | In-pu-roo-um In-so La-vark-ku",
+          "iso_15919": "tuṉpuṟūum tuvvāmai illākum yārmāṭṭum / iṉpuṟūum iṉco lavarkku.",
+          "recitation_cadence_note": "Lively, musical, rhythmic tempo (~92 BPM). Enjoy the classic Tamil அளபெடை (lengthened vowel melody) in 'துன்புறூஉம்' and 'இன்புறூஉம்', giving confident emphasis to 'யார்மாட்டும்' (toward everyone without exception) and a bright finish on 'இன்சொலவர்க்கு'."
+        },
+        "kid_friendly_meaning": "Listen to the musical rhythm of 'Thunpurooum' and 'Inpurooum' in this Kural! Poet Thiruvalluvar promises that someone who speaks joy-bringing, kind words to EVERYONE—without picking and choosing—will never suffer painful poverty or lonely helplessness, because the whole world becomes their friend!",
+        "memorable_closing_line": "Speak words that gladden every heart, and you will never run short of friends or help."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Energetic, slapstick-friendly 2.5D/3D South Indian street animation with lively squash-and-stretch physics on bouncing oranges, expressive neighborhood characters, and warm morning sunlight.",
+          "color_palette": [
+            "#FF6B35 (Tangerine Bounce Orange)",
+            "#FFD166 (Morning Sunbeam Gold)",
+            "#118AB2 (Cycle Shop Teal)",
+            "#06D6A0 (Banana-Leaf Emerald)",
+            "#FAF3DD (Chai Steam Cream)"
+          ],
+          "character_design": "Mani (age 9): cheerful gap-toothed smile, striped polo shirt, one comical untied sneaker lace; friendly cycle mechanic in grease-dabbed overalls; flower vendor in bright magenta sari; bushy-browed tea master gently lifting an orange past a placidly chewing white goat.",
+          "motion_graphics_and_icons": "Comical dotted bounce-trails following rolling oranges, rapid-fire '30/30 Oranges Rescued!' counter ticking up with sparkles, flashback mini-bubbles of Mani's cheerful morning greetings ('Vanakkam Anna!'), morphing into the golden palm-leaf scroll."
+        },
+        "audio_direction": {
+          "bgm": "Bursts open with playful slapstick xylophone, woodblocks, and upright bass (112 BPM) during the orange tumble; shifts at 0:11 into an upbeat, heartwarming acoustic brass-and-tabla street groove as neighbors help; transitions at 0:24 to classical veena and mridangam; concludes with a celebratory community flourish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Wicker basket tip + thirty rapid comical boing-roll percussion taps"
+            },
+            {
+              "time": "0:06",
+              "cue": "Sleepy goat 'maa!' + bicycle bell ding-ding!"
+            },
+            {
+              "time": "0:12",
+              "cue": "Rhythmic pop-pop-pop as neighbors catch oranges right on beat"
+            },
+            {
+              "time": "0:19",
+              "cue": "Triumphant '30/30!' chime + cheerful neighborhood chuckle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm temple bell + golden Olai Chuvadi scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Upbeat tabla-and-flute finale + friendly bicycle bell"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bouncy bold display font with deep teal-brown outline, crisp white fill, and '#FF6B35' tangerine-orange karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Dynamic low-angle shot of thirty bright oranges bouncing in every direction down a lively morning street as 9-year-old Mani wobbles over his untied shoelace!",
+            "graphics_and_overlays": "Comic action text burst: '30 RUNAWAY ORANGES!'",
+            "audio_and_sfx": "Playful xylophone tumble + rapid bouncing woodblock pops.",
+            "on_screen_caption_en": "CRASH-ROLL! Thirty bright oranges bounced down the lane! 🍊"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Oranges zigzag between rolling pushcart wheels and curl right around a sleepy white goat chewing beside the tea stall while Mani scrambles up.",
+            "graphics_and_overlays": "Dotted orange trajectory lines zooming toward puddles and wheels.",
+            "audio_and_sfx": "Comical upright bass walk + bicycle bell + funny goat bleat.",
+            "on_screen_caption_en": "Mani tripped on his shoelace, sending oranges past carts and a goat!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "In synchronized teamwork, the cycle mechanic halts a cart, the flower seller catches rolling oranges in her apron, and the tea master rescues three from beside the goat, refilling Mani's basket!",
+            "graphics_and_overlays": "Sparkling counter ticking up: '28... 29... 30/30 SAVED!'",
+            "audio_and_sfx": "Upbeat tabla groove + crisp catch pops + happy chime.",
+            "on_screen_caption_en": "In seconds, every neighbor jumped in to rescue every single orange!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Quick warm montage of Mani greeting every worker on the lane kindly each morning ('யார்மாட்டும்' — toward everyone); their shared goodwill glows gold and unfurls the scroll.",
+            "graphics_and_overlays": "Heart-ribbon connecting the whole street: 'Kind Words to All = Rich in Friends!'",
+            "audio_and_sfx": "Warm acoustic guitar and flute swell leading into tanpura.",
+            "on_screen_caption_en": "Because Mani spoke kindly to everyone, the whole lane had his back!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi scroll unfurls above the cheerful street. Each Tamil seer glows in 4+3 cadence with a bouncing golden orange-blossom marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + musical vowel-glide wave on 'றூஉம்' + phonetic bar.",
+            "audio_and_sfx": "Classical veena and light mridangam accompanying rhythmic recitation.",
+            "on_screen_caption_en": "துன்புறூஉம் துவ்வாமை இல்லாகும் யார்மாட்டும் / இன்புறூஉம் இன்சொ லவர்க்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Circular community illustration showing one child's cheerful words rippling outward to elders, workers, and peers, returning as an abundant circle of care and support.",
+            "graphics_and_overlays": "Visual flow: 'Joyful Words to Everyone ➔ Abundant Goodwill ➔ Zero Helplessness!'",
+            "audio_and_sfx": "Bright strings and celebratory flute harmony.",
+            "on_screen_caption_en": "Painful lack never touches those whose kind words bring joy to all!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Mani ties his shoelace tight, lifts his full basket of thirty gleaming oranges, and waves to his smiling neighbors down the sunlit lane for a clean loop.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #94 · Chapter 10: Pleasant Words'",
+            "audio_and_sfx": "Joyful acoustic-percussion finish + friendly bicycle bell ding!",
+            "on_screen_caption_en": "Speak words that gladden every heart, and help is always near! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 94,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் மற்றும் கலைஞர் உரைகளின்படி, 'யார்மாட்டும் இன்புறூஉம் இன்சொலவர்க்கு' பகையின்றி எல்லோருடைய நட்பும் ஆதரவும் நிறைந்திருப்பதால் துன்பம் தரும் வறுமை ('துவ்வாமை') அணுகாது என்பதை நகைச்சுவையான ஆரஞ்சுப் பழக் கூடை சம்பவத்தின் மூலம் விளக்குகிறது.",
+          "hook_0_to_3s": "படபட-உருளுருள்! முப்பது ஆரஞ்சுப் பழங்களும் சந்து முழுக்கத் துள்ளி ஓடின!",
+          "story": "ஒன்பது வயது மணி அவிழ்ந்திருந்த தன் காலணி நாடாவில் கால் தடுக்கி விழ, கூடையில் இருந்த முப்பது ஆரஞ்சுப் பழங்களும் சைக்கிள் சக்கரங்களுக்கு நடுவிலும், தள்ளுவண்டிக்கு அடியிலும், தூங்கிக்கொண்டிருந்த வெள்ளாட்டின் காலடியிலும் உருண்டு ஓடின! மணி முழங்காலைத் தட்டி எழுவதற்குள் தெருவே ஓடி வந்தது. சைக்கிள் கடைக்காரர் வண்டிகளைத் தடுத்து நிறுத்தினார், பூக்கார அம்மா பத்துப் பழங்களை மடியில் அள்ளினார், எப்போதும் கண்டிப்பாகத் தோன்றும் டீ மாஸ்டர்கூட ஆட்டின் தாடைக்குக் கீழே கிடந்த மூன்று பழங்களை ஒரு கீறல்கூட இல்லாமல் எடுத்துக் கொடுத்தார்! ஏன் எல்லோரும் ஓடிவந்து உதவினார்கள் தெரியுமா? தினமும் காலையில் அந்தத் தெருவில் இருக்கும் அனைவரிடமும் மணி பாரபட்சமின்றி அன்பான இனிய சொற்களைப் பேசி மகிழ்விப்பான். எல்லோர் அன்பையும் பெற்றவருக்கு வறுமையோ ஆதரவின்மையோ ஒருபோதும் வராது!",
+          "kural_recitation": {
+            "tamil_text": "துன்புறூஉம் துவ்வாமை இல்லாகும் யார்மாட்டும்\nஇன்புறூஉம் இன்சொ லவர்க்கு.",
+            "native_pronunciation_guide": "துன்-புறூஉம் · துவ்-வாமை · இல்-லாகும் · யார்-மாட்டு | மின்-புறூஉ · மின்-சொ · லவர்க்கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'துன்புறூஉம்', 'இன்புறூஉம்' என்று இசையோடு ஒலிக்கும் அழகான குறள் இது! உயர்ந்தவர் தாழ்ந்தவர் என்று பிரித்துப் பார்க்காமல், எல்லோரிடத்திலும் மகிழ்ச்சி தரும் இனிய சொற்களைப் பேசுபவர்களுக்கு உலகமே நட்பாகிவிடும்; அதனால் துன்பத்தை மிகுவிக்கும் வறுமை அவர்களுக்கு ஒருபோதும் வராது என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "எல்லோர் மனமும் மகிழ இனிய சொல் பேசினால் நட்புக்கும் உதவிக்கும் என்றும் பஞ்சமில்லை.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படபடவென முப்பது ஆரஞ்சுப் பழங்களும் தெருவில் உருண்டு ஓடின! 🍊"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மணி கால் தடுக்கி விழ, பழங்கள் வண்டிக்கும் ஆட்டுக்கும் நடுவே ஓடின!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நொடிப்பொழுதில் தெருவே ஓடிவந்து முப்பது பழங்களையும் மீட்டுத் தந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "யாரிடமும் இன்சொல் பேசும் மணிக்குத் தெரு முழுக்க நண்பர்கள்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "துன்புறூஉம் துவ்வாமை இல்லாகும் யார்மாட்டும் / இன்புறூஉம் இன்சொ லவர்க்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "எவரிடமும் இன்பம் தரும் இன்சொல் பேசுவோர்க்குத் துன்ப வறுமை வராது!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "எல்லோரிடமும் இன்சொல் பேசினால் நட்பும் துணையும் என்றும் நிறையும்! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 94,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Parimelazhagar's insight—that someone who speaks joy-bringing words toward everyone ('yaarmaattum') has only friends and zero foes, so painful destitution ('thuvvaamai') never touches them—through a lively comic mishap with thirty runaway oranges.",
+          "hook_0_to_3s": "CRASH-CLATTER-ROLL! Thirty bright oranges bounced down the narrow lane!",
+          "story": "Nine-year-old Mani tripped right over his untied shoelace, sending his basket of thirty plump oranges tumbling past bicycle wheels, under a pushcart, and straight around a snoozing goat! Before Mani could even brush off his knees, the whole street sprang into action. The cycle mechanic blocked rolling carts, the flower seller scooped oranges into her apron, and even the stern-looking tea master rescued three from under the goat's chin! Why did everyone rush to help? Because every morning, Mani greeted every single person on that lane with cheerful, respectful words. Someone rich in everyone's goodwill never faces painful lack!",
+          "kural_recitation": {
+            "tamil_text": "துன்புறூஉம் துவ்வாமை இல்லாகும் யார்மாட்டும்\nஇன்புறூஉம் இன்சொ லவர்க்கு.",
+            "native_pronunciation_guide": "THUN-pu-roo-um THUV-vaa-mai IL-laa-gum YAAR-maat-tum / IN-pu-roo-um IN-so LUH-vark-ku"
+          },
+          "meaning": "Hear the musical echo between 'Thunpurooum'—sorrow-bringing—and 'Inpurooum'—joy-bringing! Poet Thiruvalluvar promises that people who speak pleasant, gladdening words to everyone without exception earn such rich goodwill and friendship that painful poverty and helplessness never come near them!",
+          "closing_line": "Speak words that gladden every heart, and you will never run short of friends or help.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CRASH-ROLL! Thirty bright oranges bounced down the lane! 🍊"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Mani tripped on his shoelace, sending oranges past carts and a goat!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "In seconds, every neighbor jumped in to rescue every single orange!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Because Mani spoke kindly to everyone, the whole lane had his back!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "துன்புறூஉம் துவ்வாமை இல்லாகும் யார்மாட்டும் / இன்புறூஉம் இன்சொ லவர்க்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Painful lack never touches those whose kind words bring joy to all!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Speak words that gladden every heart, and help is always near! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 95,
+      "chapter_number": 10,
+      "chapter_name_tamil": "இனியவைகூறல்",
+      "chapter_name_english": "The Utterance of Pleasant Words",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Master Goldsmith's Riddle: Which Jewel Shines Brightest?",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Humility and pleasant speech are the only true ornaments of a person; gold and gems alone add no real beauty without them.",
+      "master_script": {
+        "hook_0_to_3s": "Which jewel in the royal workshop outshines gold, pearls, and rubies combined?",
+        "story": "In an ancient Chola temple town, Master Goldsmith Silamban needed one apprentice to welcome guests to the royal festival pavilion. Two youths stepped forward. The first wore heavy golden cuffs, three ruby rings, and a tilted-up chin; when an elderly potter wandered near the doorway asking for shade, the boy snapped, 'Step aside, old man, can't you see we're busy?' The second apprentice, Velan, wore plain white cotton without a single trinket, yet he bowed respectfully, offered the potter cool water from a clay cup, and spoke in gentle, welcoming words. Master Silamban pointed straight to Velan: gold cuffs only sit on the wrist, while humility and sweet speech adorn the whole person.",
+        "kural_narration": {
+          "tamil_line1": "பணிவுடையன் இன்சொலன் ஆதல் ஒருவற்கு",
+          "tamil_line2": "அணியல்ல மற்றுப் பிற.",
+          "pronunciation_syllables": "Pa-ni-vu-dai-yan In-so-lan Aa-dhal O-ru-var-ku | A-ni-yal-la Mat-rup Pi-ra",
+          "iso_15919": "paṇivuṭaiyaṉ iṉcolaṉ ātal oruvaṟku / aṇiyalla maṟṟup piṟa.",
+          "recitation_cadence_note": "Poised, noble, crystal-clear cadence (~88 BPM). Pair the twin virtues 'பணிவுடையன்' (humility) and 'இன்சொலன்' (pleasant speech) like matched jewels on the first line, then deliver 'அணியல்ல மற்றுப் பிற' with gentle, memorable finality."
+        },
+        "kid_friendly_meaning": "This famous Kural is one of the brightest gems in all of Tamil literature! Poet Thiruvalluvar says people may wear sparkling necklaces, crowns, or bracelets—yet none of those are our real ornaments. Being humble toward everyone and speaking kind, pleasant words are the ONLY true jewels that make a person shine!",
+        "memorable_closing_line": "Gold only glitters on the outside, while humility and kind words adorn who you truly are."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich 2.5D heritage folktale animation inspired by Chola-era South Indian temple towns, glowing brass oil lamps, carved sandstone pillars, and warm jewel-toned storytelling.",
+          "color_palette": [
+            "#FFD700 (Burnished Chola Gold)",
+            "#9B2226 (Royal Ruby Crimson)",
+            "#F4F1DE (Unbleached Cotton Ivory)",
+            "#E07A5F (Terracotta Clay Cup)",
+            "#264653 (Carved Granite Indigo)"
+          ],
+          "character_design": "Master Silamban: silver topknot, spectacles perched on nose, artisan's apron over traditional veshti. First apprentice: layered gold cuffs and ruby rings, stiff haughty posture. Velan (age 12): simple clean cotton attire, respectful folded hands (Vanakkam), warm attentive eyes; elderly village potter carrying a walking staff.",
+          "motion_graphics_and_icons": "Flashy ruby-and-gold sparkles around the boastful apprentice dimming like dull tin when he snaps harshly, contrasted with a soft, radiant golden aura blooming around plain-dressed Velan as he bows and speaks kindly, transforming into the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with an intriguing classical santoor and plucked veena riddle motif (92 BPM); turns brittle and metallic when the boastful youth snaps; warms at 0:12 with tender bamboo flute and strings as Velan welcomes the potter; rises into full classical grace at 0:24; closes with a regal yet gentle cadence at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crystalline jewel-chime glissando inside the artisan workshop"
+            },
+            {
+              "time": "0:06",
+              "cue": "Clanking heavy gold bangles + harsh metallic dull thud as the proud boy snaps"
+            },
+            {
+              "time": "0:13",
+              "cue": "Cool water pouring into an earthen clay cup + warm harp shimmer"
+            },
+            {
+              "time": "0:19",
+              "cue": "Approving artisan bell tap from Master Silamban"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant tanpura + golden palm-leaf scroll unfurling"
+            },
+            {
+              "time": "0:43",
+              "cue": "Luminous santoor and flute resolution"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Classic rounded serif-inspired kid-friendly font with deep indigo border, warm ivory fill, and '#FFD700' royal-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Inside a sunlit Chola goldsmith workshop filled with glittering necklaces, pearls, and rubies, Master Silamban holds up an empty velvet tray with a knowing smile.",
+            "graphics_and_overlays": "Glowing riddle banner: 'WHICH JEWEL OUTSHINES ALL GOLD?'",
+            "audio_and_sfx": "Sparkling santoor flourish + jewel chime.",
+            "on_screen_caption_en": "Which jewel outshines gold, pearls, and rubies combined? 👑"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A jewel-covered apprentice raises his chin and snaps rudely at a tired elderly potter near the doorway; the boy's flashy gold cuffs instantly lose their visual sparkle.",
+            "graphics_and_overlays": "Jagged speech bubble dimming the sparkle icons around his rings.",
+            "audio_and_sfx": "Jangling bangles + flat metallic thud.",
+            "on_screen_caption_en": "One gold-covered apprentice snapped rudely at a tired old potter..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Plain-dressed Velan bows respectfully with folded hands, offers cool water in a clay cup, and speaks gently to the potter; warm golden light radiates naturally around Velan.",
+            "graphics_and_overlays": "Soft golden halo icons: 'Humility (பணிவு) + Kind Words (இன்சொல்)'.",
+            "audio_and_sfx": "Refreshing water pour + tender bamboo flute melody.",
+            "on_screen_caption_en": "Plain-dressed Velan bowed humbly and welcomed him with gentle words!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Master Silamban chooses Velan to lead the festival pavilion as golden light ribbons lift from Velan's respectful greeting to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Artisan's verdict tag: 'True Ornaments = Humility & Sweet Speech!'",
+            "audio_and_sfx": "Clear bell chime leading into classical tanpura drone.",
+            "on_screen_caption_en": "Master Silamban chose Velan: character outshines every trinket!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi scroll unfurls between carved Chola pillars. Each Tamil seer glows in 4+3 cadence with a bouncing golden pearl marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + synced golden syllable highlight + transliteration guide.",
+            "audio_and_sfx": "Classical Tamil veena and santoor accompanying poised recitation.",
+            "on_screen_caption_en": "பணிவுடையன் இன்சொலன் ஆதல் ஒருவற்கு / அணியல்ல மற்றுப் பிற."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful visual contrast: heavy gold crowns and rings fade into translucent outlines on one side, while a child's humble bow and kind greeting glow like timeless stars on the other.",
+            "graphics_and_overlays": "Clean comparison: 'Gold & Gems = Outer Trinkets · Humility + Sweet Words = True Ornaments!'",
+            "audio_and_sfx": "Warm orchestral strings with delicate veena plucks.",
+            "on_screen_caption_en": "Humility and sweet speech are our true jewels; nothing else compares!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "At the festive pavilion entrance, Velan greets arriving villagers with folded hands and gentle words while warm lamp-light loops back to the gleaming workshop.",
+            "graphics_and_overlays": "End badge: 'Thirukkural #95 · Chapter 10: Pleasant Words'",
+            "audio_and_sfx": "Graceful santoor-and-flute finale + soft festival chime.",
+            "on_screen_caption_en": "Gold glitters outside; humility and kind words adorn who you are! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 95,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தமிழ்நாட்டில் குழந்தைகள் முதல் பெரியவர்கள் வரை அனைவரும் போற்றும் 'பணிவுடையன் இன்சொலன் ஆதல்' குறளை, சோழர் காலப் பொற்கொல்லர் பட்டறைக் கதையின் வழியே 'புற நகைகளை விடப் பணிவும் இன்சொல்லுமே உண்மையான அணிகலன்' என்று அழகாக எடுத்துரைக்கிறது.",
+          "hook_0_to_3s": "அரண்மனைப் பொற்பட்டறையில் தங்கம், முத்து, மாணிக்கம் எல்லாவற்றையும் மிஞ்சும் ஆபரணம் எது?",
+          "story": "பழங்காலச் சோழர் ஊரில் திருவிழா மண்டபத்திற்கு வரும் விருந்தினர்களை வரவேற்கத் தலைமைப் பொற்கொல்லர் சிலம்பனாருக்கு ஒரு சீடன் தேவைப்பட்டான். இரண்டு இளைஞர்கள் முன்னால் வந்தனர். முதல் சீடன் கைநிறையத் தங்கக் காப்புகளும் மாணிக்க மோதிரங்களும் அணிந்து தலைநிமிர்ந்து நின்றான்; வாசலில் நிழல் தேடி வந்த முதிய குயவரைப் பார்த்து, 'பெரியவரே நகர்ந்து போங்கள், வேலை நடக்கிறது தெரியவில்லையா?' என்று கடுகடுத்தான். இரண்டாவது சீடன் வேலன் ஒரு நகைகூட அணியாமல் எளிய பருத்தி ஆடை உடுத்தியிருந்தான்; ஆனால் முதியவரைப் பணிவோடு வணங்கி, மண் குவளையில் குளிர்ந்த நீர் கொடுத்து இனிய சொற்களால் வரவேற்றான். சிலம்பனார் உடனே வேலனைத் தேர்ந்தெடுத்தார்: தங்கக் காப்பு கைக்கு மட்டும்தான் அழகு; பணிவும் இன்சொல்லும்தான் ஒரு மனிதருக்கே உண்மையான அழகு!",
+          "kural_recitation": {
+            "tamil_text": "பணிவுடையன் இன்சொலன் ஆதல் ஒருவற்கு\nஅணியல்ல மற்றுப் பிற.",
+            "native_pronunciation_guide": "பணி-வுடைய · னின்-சொல · னாத · லொரு-வற் | கணி-யல்ல · மற்-றுப் · பிற (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "திருக்குறளிலேயே மிகவும் புகழ்பெற்ற முத்தான குறள் இது! தங்கச் சங்கிலியும் வைர மோதிரமும் ஒருவருக்கு உண்மையான அழகைத் தராது; பெரியோர் சிறியோர் என எல்லோரிடமும் பணிவுடன் நடந்துகொள்வதும், இனிமையான சொற்களைப் பேசுவதுமே ஒருவருக்குச் சிறந்த அணிகலன்; மற்றவை உண்மையான அணிகளே அல்ல என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "தங்கம் வெளித்தோற்றத்திற்கு மட்டுமே மினுக்கும்; பணிவும் இன்சொல்லுமே நம் பண்பை அழகுபடுத்தும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தங்கம், முத்து, மாணிக்கத்தையும் மிஞ்சும் சிறந்த ஆபரணம் எது? 👑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தங்க நகை அணிந்த சீடன் முதிய குயவரிடம் கடுமையாகப் பேசினான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "எளிய உடையணிந்த வேலன் பணிவோடும் இன்சொல்லோடும் நீர் தந்து வரவேற்றான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வெறும் நகையை விடப் பண்பே சிறந்தது என வேலன் தேர்ந்தெடுக்கப்பட்டான்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பணிவுடையன் இன்சொலன் ஆதல் ஒருவற்கு / அணியல்ல மற்றுப் பிற."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பணிவும் இன்சொல்லுமே உண்மையான அணிகலன்; மற்றவை அணிகள் அல்ல!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பணிவும் இனிய சொல்லுமே ஒருவருக்கு என்றும் அழியாத அணிகலன்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 95,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Sets one of Tamil Nadu's most beloved Kurals ('Panivudaiyan insolan aadhal...') inside an evocative Chola-era goldsmith's workshop riddle, contrasting outer gold bracelets with the inner ornaments of humility and gentle speech.",
+          "hook_0_to_3s": "Which jewel in the royal workshop outshines gold, pearls, and rubies combined?",
+          "story": "In an old Chola temple town, Master Goldsmith Silamban needed one apprentice to welcome guests to the festival pavilion. Two youths stepped forward. The first wore heavy golden cuffs, three ruby rings, and a proud chin; when an elderly potter paused near the doorway asking for shade, the boy snapped, 'Step aside, old man, we're busy!' The second apprentice, Velan, wore plain cotton clothes without a single trinket, yet he bowed respectfully, offered cool water in a clay cup, and spoke in gentle, welcoming words. Master Silamban pointed straight to Velan: gold cuffs only sit on the wrist, while humility and kind speech adorn the whole person.",
+          "kural_recitation": {
+            "tamil_text": "பணிவுடையன் இன்சொலன் ஆதல் ஒருவற்கு\nஅணியல்ல மற்றுப் பிற.",
+            "native_pronunciation_guide": "PUH-ni-vu-dai-yan IN-so-lan AA-dhal O-ru-var-ku / UH-ni-yal-la MUT-rup PI-ra"
+          },
+          "meaning": "This beloved Kural is one of the brightest treasures in Tamil poetry! Thiruvalluvar reminds us that necklaces, rings, and crowns are only outer decorations. Being humble toward everyone and speaking kind, pleasant words are the ONLY true ornaments that make a person genuinely shine!",
+          "closing_line": "Gold only glitters on the outside, while humility and kind words adorn who you truly are.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Which jewel outshines gold, pearls, and rubies combined? 👑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "One gold-covered apprentice snapped rudely at a tired old potter..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Plain-dressed Velan bowed humbly and welcomed him with gentle words!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Master Silamban chose Velan: character outshines every trinket!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "பணிவுடையன் இன்சொலன் ஆதல் ஒருவற்கு / அணியல்ல மற்றுப் பிற."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Humility and sweet speech are our true jewels; nothing else compares!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Gold glitters outside; humility and kind words adorn who you are! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 96,
+      "chapter_number": 10,
+      "chapter_name_tamil": "இனியவைகூறல்",
+      "chapter_name_english": "The Utterance of Pleasant Words",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "One Gentle Sentence Dried Five Soggy Moods",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When we thoughtfully look for what truly helps others and speak it in kind, pleasant words, negativity fades away and goodness multiplies.",
+      "master_script": {
+        "hook_0_to_3s": "Rain drummed on the tin roof of the bus shelter while five tired commuters grumbled over one dry bench.",
+        "story": "Every drizzle gust pushed people closer together, elbows bumped wet umbrellas, and a boy with a damp sketchbook got nudged right toward the splash zone. Twelve-year-old Kavya paused to think about what would genuinely help everyone stay dry. Turning her backpack sideways on her knees, she offered in a calm, friendly voice, 'If we rest our bags upright on our laps, all six of us fit under the roof!' Within seconds, the muttering vanished. Neighbors scooted smoothly, someone shared dry wrapping paper for the boy's drawings, and warm conversation replaced the complaints.",
+        "kural_narration": {
+          "tamil_line1": "அல்லவை தேய அறம்பெருகும் நல்லவை",
+          "tamil_line2": "நாடி இனிய சொலின்",
+          "pronunciation_syllables": "Al-la-vai The-ya A-ram-pe-ru-kum Nal-la-vai | Naa-di I-ni-ya So-lin",
+          "iso_15919": "allavai tēya aṟamperukum nallavai / nāṭi iṉiya coliṉ",
+          "recitation_cadence_note": "Gentle, reassuring, measured tempo (~88 BPM). Let 'Allavai theya' soften gradually like fading rain-shadow, brighten warmly on 'aramperukum', pause briefly after 'nallavai', and land with clear, affectionate grace on 'naadi iniya solin'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that good words take both care and sweetness! When we thoughtfully look for what truly helps others and express it in a pleasant, gentle voice, wrongness and sour moods shrink away like fading shadows while goodness and kindness grow stronger all around us.",
+        "memorable_closing_line": "Seek out what truly helps and say it kindly, and goodness grows wherever you speak."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Atmospheric 2.5D watercolor-meets-storybook cinema with cool slate-blue evening drizzle outside and expanding amber lantern warmth under a neighborhood bus shelter.",
+          "color_palette": [
+            "#FFB703 (Warm Shelter Lantern Amber)",
+            "#457B9D (Evening Drizzle Slate)",
+            "#2A9D8F (Kindness Ripple Teal)",
+            "#F4A261 (Cozy Terracotta Scarf)",
+            "#F8F9FA (Sketchbook Paper Cream)"
+          ],
+          "character_design": "Kavya (age 12): observant dark eyes, braided hair tucked under a teal rain hood, navy school satchel, calm posture. Diverse everyday commuters at a Tamil Nadu town bus stop, including a younger schoolboy clutching a cardboard art folder and folded umbrellas.",
+          "motion_graphics_and_icons": "Prickly gray grumble-clouds above the bench visibly shrinking ('Allavai theya') while warm golden lantern rings expand outward ('Aram perukum'), seamlessly blossoming into the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with steady rain-stick percussion and muted cello plucks (94 BPM); softens at 0:11 into warm acoustic guitar harmonics and gentle vibraphone as Kavya speaks; transitions at 0:24 to serene Tamil bamboo flute and veena; concludes at 0:43 with an uplifting string-and-harp cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Steady rain patter on corrugated tin roof + low commuter sighs"
+            },
+            {
+              "time": "0:06",
+              "cue": "Umbrella nylon rustle + splash of passing puddle spray"
+            },
+            {
+              "time": "0:12",
+              "cue": "Zipper click as Kavya turns her bag + clear, gentle chime note"
+            },
+            {
+              "time": "0:18",
+              "cue": "Soft wooden bench scoot + warm paper rustle as dry wrap is shared"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell shimmer + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Friendly bus bell 'ting-ting!' + warm harmonic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Clean rounded sans-serif with deep slate outline, warm cream text fill, and '#FFB703' / '#2A9D8F' karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Wide vertical shot of a rain-streaked neighborhood bus shelter at dusk: five damp commuters crowd onto a single wooden bench with spiky gray grumble-doodles hovering overhead.",
+            "graphics_and_overlays": "Subtle tally meter at top corner: 'Grumbles: Rising · Dry Space: Shrinking'",
+            "audio_and_sfx": "Tin-roof rain drum + muffled grumpy murmurs.",
+            "on_screen_caption_en": "Five tired passengers grumbled over one dry bench in the rain. 🌧️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A younger boy clutching a damp art folder gets nudged to the wet edge as dripping umbrellas bump elbows; twelve-year-old Kavya notices and thoughtfully studies the crowded bench.",
+            "graphics_and_overlays": "Soft thought-lantern icon glowing beside Kavya: 'What helps everyone here?'",
+            "audio_and_sfx": "Puddle splash + soft pizzicato thinking motif.",
+            "on_screen_caption_en": "Kavya paused to think about what would truly help everyone."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Kavya turns her backpack upright onto her lap and gestures kindly with an inviting smile; down the bench, shoulders relax, bags turn sideways, and the boy slides safely under cover.",
+            "graphics_and_overlays": "Warm amber ripple spreading seat-by-seat as gray grumble clouds shrink and vanish.",
+            "audio_and_sfx": "Warm acoustic guitar chord + gentle bench-slide sound.",
+            "on_screen_caption_en": "One helpful, kind suggestion made room for all six of them!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "An older commuter offers dry brown paper to protect the boy's sketchbook while everyone chats pleasantly under the glowing shelter lamp, whose golden halo rises to form the scroll.",
+            "graphics_and_overlays": "Visual balance scale: 'Sourness Wanes ↘ · Goodness Grows ↗'",
+            "audio_and_sfx": "Gentle bamboo flute phrase rising over soft drizzle.",
+            "on_screen_caption_en": "Crankiness faded away, and small acts of kindness multiplied. ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls beneath the warm bus-shelter lantern. Each Tamil seer lights up in 4+3 cadence with a glowing amber-teal droplet marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing lantern-spark karaoke guide + phonetic line.",
+            "audio_and_sfx": "Classical Tamil veena and soft flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அல்லவை தேய அறம்பெருகும் நல்லவை / நாடி இனிய சொலின்"
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook vignette: a thoughtful heart icon ('Seek What Helps') combines with a musical speech ribbon ('Speak Gently'), causing dark shadow-thorns to dissolve as green sprouts bloom.",
+            "graphics_and_overlays": "Icon equation: 'Helpful Thought + Sweet Words = Shadows Shrink & Goodness Grows'",
+            "audio_and_sfx": "Warm orchestral strings + delicate vibraphone chimes.",
+            "on_screen_caption_en": "Seek what helps others and say it kindly: harm shrinks, goodness grows!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "The town bus pulls up with warm headlights reflecting in the wet street; everyone boards smoothly in good spirits as rainwater drips off the tin roof, ready to loop seamlessly to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #96 · Chapter 10: Pleasant Words'",
+            "audio_and_sfx": "Friendly bus bell + uplifting acoustic-string resolution.",
+            "on_screen_caption_en": "Seek out what truly helps and say it kindly, and goodness grows. 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 96,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் மற்றும் மு. வரதராசனார் உரைகளின்படி 'நல்லவை நாடி இனிய சொலின்' (பிறருக்கு நன்மை தருபவற்றை மனத்தால் ஆராய்ந்து இனிமையாகச் சொல்லுதல்) என்பதை மழைக்காலப் பேருந்து நிறுத்தக் காட்சியின் வழியாகக் குழந்தைகளுக்கு இயல்பாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "மழை தூறும் மாலை நேரப் பேருந்து நிறுத்தத்தில், ஒரேயொரு காய்ந்த இருக்கைக்காக ஐந்து பயணிகள் முணுமுணுத்துக் கொண்டிருந்தார்கள்.",
+          "story": "சாரல் காற்று வீசியதும் குடைகள் ஒன்றோடொன்று இடித்தன; ஓவிய நோட்டு வைத்திருந்த சிறுவன் ஓரத்துத் தண்ணீர்ப் பக்கம் தள்ளப்பட்டான். பன்னிரண்டு வயது காவியா யாரையும் கடிந்துகொள்ளாமல், எல்லோருக்கும் எது நன்மை தரும் என்று அமைதியாக யோசித்தாள். தன் பையை மடியில் நேராக வைத்துக்கொண்டு, 'நாம் எல்லோரும் பைகளை மடியில் வைத்துக்கொண்டால், ஆறு பேருமே நனையாமல் உட்காரலாமே!' என்று கனிவாகச் சொன்னாள். அடுத்த நொடியே சலிப்பும் சச்சரவும் மறைந்தன; எல்லோரும் நகர்ந்து இடம் கொடுத்தார்கள், சிறுவனின் நோட்டு நனையாமல் சுற்றிவைக்கக் காகிதமும் கிடைத்தது!",
+          "kural_recitation": {
+            "tamil_text": "அல்லவை தேய அறம்பெருகும் நல்லவை\nநாடி இனிய சொலின்",
+            "native_pronunciation_guide": "அல்-ல-வை · தே-ய · அறம்-பெரு-கும் · நல்-ல-வை | நா-டி · இனி-ய · சொ-லின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறருக்கு உண்மையிலேயே நன்மை தரும் செயல்களை மனத்தால் தேர்ந்து, அவற்றை இனிய சொற்களால் கனிவோடு சொன்னால், தீமையும் கசப்பும் தேய்ந்து குறையும்; நன்மையும் அறமும் நாளுக்கு நாள் வளர்ந்து பெருகும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "நல்லதை நாடி இனிமையாகச் சொன்னால், தீமை தேய்ந்து நன்மை தழைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மழை நேரப் பேருந்து நிறுத்தத்தில் இடத்திற்காகச் சலசலப்பு எழுந்தது. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "எல்லோருக்கும் எது உதவும் என்று காவியா அமைதியாக யோசித்தாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கனிவான ஒரே ஒரு யோசனை ஆறு பேருக்கும் இடம் தந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "முணுமுணுப்பு தேய்ந்து மறைந்தது; அன்பும் உதவியும் பெருகின. ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அல்லவை தேய அறம்பெருகும் நல்லவை / நாடி இனிய சொலின்"
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நன்மையை நாடி இனிமையாகப் பேசினால் பாவம் தேய்ந்து அறம் வளரும்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "நல்லதை நாடி இனிமையாகச் சொன்னால் நன்மை தழைக்கும். 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 96,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates 'நல்லவை நாடி இனிய சொலின்' (thoughtfully seeking what benefits others and speaking it sweetly) into a quiet, relatable rainy bus-stop slice-of-life where one considerate suggestion shrinks bad moods ('அல்லவை தேய') and multiplies everyday kindness ('அறம்பெருகும்').",
+          "hook_0_to_3s": "Rain drummed on the tin roof of the bus shelter while five tired commuters grumbled over one dry bench.",
+          "story": "Every drizzle gust pushed people closer together, elbows bumped wet umbrellas, and a boy with a damp sketchbook got nudged right toward the splash zone. Twelve-year-old Kavya paused to think about what would genuinely help everyone stay dry. Turning her backpack sideways on her knees, she offered in a calm, friendly voice, 'If we rest our bags upright on our laps, all six of us fit under the roof!' Within seconds, the muttering vanished. Neighbors scooted smoothly, someone shared dry wrapping paper for the boy's drawings, and warm conversation replaced the complaints.",
+          "kural_recitation": {
+            "tamil_text": "அல்லவை தேய அறம்பெருகும் நல்லவை\nநாடி இனிய சொலின்",
+            "native_pronunciation_guide": "UHL-luh-vai THAY-yuh UH-rum-peh-roo-koom NUHL-luh-vai / NAA-dee EE-nee-yuh SOH-lin"
+          },
+          "meaning": "Thiruvalluvar teaches that good speech takes both care and sweetness! When we thoughtfully look for what truly helps others and express it in a pleasant, gentle voice, wrongness and sour moods shrink away while goodness and kindness grow stronger all around us.",
+          "closing_line": "Seek out what truly helps and say it kindly, and goodness grows wherever you speak.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Five tired passengers grumbled over one dry bench in the rain. 🌧️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavya paused to think about what would truly help everyone."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One helpful, kind suggestion made room for all six of them!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Crankiness faded away, and small acts of kindness multiplied. ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அல்லவை தேய அறம்பெருகும் நல்லவை / நாடி இனிய சொலின்"
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Seek what helps others and say it kindly: harm shrinks, goodness grows!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Seek out what truly helps and say it kindly, and goodness grows. 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 97,
+      "chapter_number": 10,
+      "chapter_name_tamil": "இனியவைகூறல்",
+      "chapter_name_english": "The Utterance of Pleasant Words",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Parakeet Who Turned Warning Calls into Friendships",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Words that give real help while never losing their gentle courtesy create lasting friendships and bring goodness to speaker and listener alike.",
+      "master_script": {
+        "hook_0_to_3s": "High in a riverside fig tree, the loudest squawk never won a single friend.",
+        "story": "Whenever young palm squirrels climbed onto brittle twigs, a bossy crow would screech insults that sent them tumbling in panic and sparked noisy tree-wide feuds. One breezy morning, a green parakeet spotted a squirrel stepping toward a cracked bark limb. Keeping her voice calm and musical, she trilled a clear warning and tapped a sturdy forked bough right beside her perch to show the safe path. Grateful squirrels soon left sun-ripened figs near her hollow, and weaverbirds braided leaf-shade above her nest, filling the whole canopy with harmony.",
+        "kural_narration": {
+          "tamil_line1": "நயன்ஈன்று நன்றி பயக்கும் பயன்ஈன்று",
+          "tamil_line2": "பண்பின் தலைப்பிரியாச் சொல்.",
+          "pronunciation_syllables": "Na-ya-neen-dru Nan-dri Pa-yak-kum Pa-ya-neen-dru | Pan-pin Tha-laip-pi-ri-yaach Chol",
+          "iso_15919": "nayaṉīṉṟu naṉṟi payakkum payaṉīṉṟu / paṇpiṉ talaippiriyāc col.",
+          "recitation_cadence_note": "Bright, melodious, balanced cadence (~90 BPM). Bring out the musical internal rhyme between 'nayaneendru' and 'payaneendru', pause lightly after the fourth seer, and deliver 'panpin thalaippiriyaach chol' with steady, courteous warmth."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar points out two gifts inside truly noble speech: it genuinely helps the listener, and it never steps away from gentle courtesy! Words that combine real usefulness with sweet manners build warm friendships today and bring lasting blessings to everyone.",
+        "memorable_closing_line": "Helpful words wrapped in kindness build friendships that bless every tomorrow."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush 3D painterly nature-fable animation drenched in dappled riverside sunlight, emerald fig leaves, textured tree bark, and warm golden fruit tones.",
+          "color_palette": [
+            "#2D6A4F (Canopy Fig Emerald)",
+            "#52B788 (Parakeet Plume Green)",
+            "#E76F51 (Ripe River-Fig Coral)",
+            "#E9C46A (Sunbeam Canopy Gold)",
+            "#6D597A (Shaded Bark Plum)"
+          ],
+          "character_design": "No human characters. Expressive rose-ringed green parakeet with bright coral beak and alert head-tilt; nimble three-striped Indian palm squirrel; contrast cameo of a ruffled crow on an upper twig; golden weaverbirds tending woven nests along a shimmering Tamil riverbank.",
+          "motion_graphics_and_icons": "Jagged red squawk zigzags contrasted with smooth emerald-gold flute waves from the parakeet, a glowing dotted safe-branch trail under the squirrel's paws, and fig-leaf garlands framing the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Starts with lively woodwind staccato and light tabla-shaker groove (100 BPM) in the treetops; shifts at 0:11 to a sweet carnatic flute and plucked harp duet as the parakeet guides the squirrel; settles into stately veena and tanpura at 0:24; swells into a sunny forest ensemble at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rustling banyan-fig leaves + sharp comical crow 'CAW!' echo"
+            },
+            {
+              "time": "0:06",
+              "cue": "Dry twig creak under tiny squirrel paws"
+            },
+            {
+              "time": "0:12",
+              "cue": "Musical parakeet double-trill + gentle beak-tap on solid wood"
+            },
+            {
+              "time": "0:19",
+              "cue": "Happy squirrel chatter + soft leaf-weaving rustle"
+            },
+            {
+              "time": "0:24",
+              "cue": "River-breeze chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful canopy birdsong chorus + warm harp flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Rounded organic storybook font with dark bark-brown outline, ivory fill, and '#52B788' / '#E9C46A' leaf-to-gold syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Sunlight filters through a towering riverside fig tree as a ruffled crow squawks harshly from an upper bough, making little birds scatter while leaving its branch completely empty.",
+            "graphics_and_overlays": "Jagged comic sound-burst 'SQUAWK!' fading into an empty branch outline.",
+            "audio_and_sfx": "Harsh caw + fluttering wings + playful woodwind wink.",
+            "on_screen_caption_en": "In the riverside fig tree, the loudest squawk never won a friend. 🌳"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "A young three-striped palm squirrel scampers toward a cracking dry twig high above the water while an observant green parakeet spots the fracture in the bark.",
+            "graphics_and_overlays": "Subtle glowing crack indicator on the brittle twig.",
+            "audio_and_sfx": "Tense dry-wood creak + light pizzicato pulse.",
+            "on_screen_caption_en": "A young squirrel stepped toward a cracking twig high above the river..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Instead of screeching, the parakeet sings a gentle, clear trill and taps a thick, sturdy branch beside her nest; the squirrel hops smoothly along the safe fork to safety.",
+            "graphics_and_overlays": "Golden musical wave notes forming a stepping-stone arc onto the sturdy bough.",
+            "audio_and_sfx": "Melodious parakeet trill + reassuring woody tap + warm harp glissando.",
+            "on_screen_caption_en": "With a gentle trill, the parakeet guided the squirrel to a safe branch!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Squirrels roll ripe coral figs to the parakeet's hollow while weaverbirds weave cool leaf-shade overhead; golden sunlight ribbons gather from the canopy into the floating scroll.",
+            "graphics_and_overlays": "Floating canopy tokens: 'Useful Help + Gentle Courtesy = Harmony & Blessing'",
+            "audio_and_sfx": "Happy squirrel chirps + serene flute bridge.",
+            "on_screen_caption_en": "Useful guidance spoken with kindness won friends across the whole tree! 🦜"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls amidst sunlit fig leaves above the sparkling river. Each Tamil seer glows in 4+3 rhythm as a tiny golden feather marker glides across.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden feather karaoke highlight + syllable guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நயன்ஈன்று நன்றி பயக்கும் பயன்ஈன்று / பண்பின் தலைப்பிரியாச் சொல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Illustrated medallion showing two interlocking leaves—'Real Helpfulness' and 'Sweet Courtesy'—sprouting into two bright blossoms: 'Warm Friendship' and 'Lasting Goodness'.",
+            "graphics_and_overlays": "Diagram badges: 'Helpful (பயன்) + Courteous (பண்பு) ➔ Goodwill & Lasting Merit'",
+            "audio_and_sfx": "Lush string harmony + gentle bell-tree shimmer.",
+            "on_screen_caption_en": "Speech that truly helps and stays courteous brings friendship and blessings!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "The parakeet, palm squirrels, and weaverbirds share morning figs in the sunlit canopy as the camera glides upward toward the high branches, looping smoothly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #97 · Chapter 10: Pleasant Words'",
+            "audio_and_sfx": "Joyful forest birdsong + bright acoustic finale.",
+            "on_screen_caption_en": "Helpful words wrapped in kindness build friendships for every tomorrow! 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 97,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "ஆற்றங்கரை அத்திமரத்தில் வாழும் கிளி, அணில், தூக்கணாங்குருவி ஆகிய பறவை-விலங்கு கதையின் வழியே, 'பயன்ஈன்று பண்பின் தலைப்பிரியாச் சொல்' உலகத்தாரோடு ஒற்றுமையையும் ('நயன்') நிலையான நன்மையையும் ('நன்றி') தரும் என்ற பரிமேலழகர் மற்றும் சாலமன் பாப்பையா உரைக் கருத்தை விளக்குகிறது.",
+          "hook_0_to_3s": "ஆற்றங்கரை அத்திமரக் கிளைகளில், கரடுமுரடாகக் கத்திய குரலுக்கு ஒரு நண்பர்கூடக் கிடைத்ததில்லை.",
+          "story": "சின்னஞ்சிறு அணில்கள் உடைந்த சுள்ளிகளில் கால் வைக்கும்போதெல்லாம், ஒரு காகம் கடுமையாகக் கத்தித் திட்டும்; அணில்களும் பதறி நடுங்கி விழும். ஒரு நாள் காலை, விரிசல் விழுந்த கிளையை நோக்கி ஒரு அணில் செல்வதைப் பச்சைக்கிளி பார்த்தது. அது கோபப்படாமல், இனிய குரலில் மென்மையாகக் கூவி எச்சரித்து, தன் கூட்டுக்கு அருகிலிருந்த உறுதியான கிளையை அலகால் தட்டிக் காட்டியது! நன்றியுள்ள அணில்கள் கனிந்த அத்திப்பழங்களைப் பகிர்ந்தன; தூக்கணாங்குருவிகள் கிளியின் கூட்டுக்கு இலை நிழல் பின்னின. மரம் முழுக்க நட்பும் மகிழ்ச்சியும் நிறைந்தன!",
+          "kural_recitation": {
+            "tamil_text": "நயன்ஈன்று நன்றி பயக்கும் பயன்ஈன்று\nபண்பின் தலைப்பிரியாச் சொல்.",
+            "native_pronunciation_guide": "நய-னீன்-று · நன்-றி · பயக்-கும் · பய-னீன்-று | பண்-பின் · தலைப்-பிரி-யாச் · சொல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறருக்கு உண்மையான பயனைத் தருவதோடு, இனிய பண்பிலிருந்து சிறிதும் விலகாத சொற்கள், பேசுவோருக்கும் கேட்போருக்கும் நல்ல நட்பையும் ஒற்றுமையையும் உருவாக்கி நிலையான நன்மையைத் தரும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "பயன்தரும் கருத்தை இனிய பண்போடு சொன்னால், நட்பும் நன்மையும் என்றும் நிலைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அத்திமரத்தில் கடுமையான கூச்சலுக்கு ஒரு நண்பர்கூடக் கிடைக்கவில்லை. 🌳"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "விரிசல் விழுந்த கிளையை நோக்கி ஒரு சின்ன அணில் தாவியது..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பச்சைக்கிளி இனிய குரலில் அழைத்து உறுதியான கிளையைக் காட்டியது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பயனும் பண்பும் இணைந்த சொல்லால் மரம் முழுக்க நட்பு மலர்ந்தது! 🦜"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நயன்ஈன்று நன்றி பயக்கும் பயன்ஈன்று / பண்பின் தலைப்பிரியாச் சொல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நற்பயனும் இனிய பண்பும் கொண்ட சொல் ஒற்றுமையும் நன்மையும் தரும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "பயன்தரும் சொல்லை இனிய பண்போடு சொன்னால் நன்மை நிலைக்கும்! 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 97,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a pure animal-world riverside fig-tree fable—contrasting a screeching crow with a courteous, helpful green parakeet—to embody 'பயன்ஈன்று பண்பின் தலைப்பிரியாச் சொல்' (speech that delivers real benefit without ever abandoning sweet courtesy) and its twin fruits: harmony/friendship ('நயன்') and lasting goodness ('நன்றி').",
+          "hook_0_to_3s": "High in a riverside fig tree, the loudest squawk never won a single friend.",
+          "story": "Whenever young palm squirrels climbed onto brittle twigs, a bossy crow would screech insults that sent them tumbling in panic and sparked noisy tree-wide feuds. One breezy morning, a green parakeet spotted a squirrel stepping toward a cracked bark limb. Keeping her voice calm and musical, she trilled a clear warning and tapped a sturdy forked bough right beside her perch to show the safe path. Grateful squirrels soon left sun-ripened figs near her hollow, and weaverbirds braided leaf-shade above her nest, filling the whole canopy with harmony.",
+          "kural_recitation": {
+            "tamil_text": "நயன்ஈன்று நன்றி பயக்கும் பயன்ஈன்று\nபண்பின் தலைப்பிரியாச் சொல்.",
+            "native_pronunciation_guide": "NUH-yuhn-een-droo NUHN-dree PUH-yuhk-koom PUH-yuhn-een-droo / PUHN-pin THUH-laip-pee-ree-yaach CHOHL"
+          },
+          "meaning": "Thiruvalluvar points out two gifts inside truly noble speech: it genuinely helps the listener, and it never steps away from gentle courtesy! Words that combine real usefulness with sweet manners build warm friendships today and bring lasting blessings to everyone.",
+          "closing_line": "Helpful words wrapped in kindness build friendships that bless every tomorrow.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "In the riverside fig tree, the loudest squawk never won a friend. 🌳"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "A young squirrel stepped toward a cracking twig high above the river..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "With a gentle trill, the parakeet guided the squirrel to a safe branch!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Useful guidance spoken with kindness won friends across the whole tree! 🦜"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நயன்ஈன்று நன்றி பயக்கும் பயன்ஈன்று / பண்பின் தலைப்பிரியாச் சொல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Speech that truly helps and stays courteous brings friendship and blessings!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Helpful words wrapped in kindness build friendships for every tomorrow! 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 98,
+      "chapter_number": 10,
+      "chapter_name_tamil": "இனியவைகூறல்",
+      "chapter_name_english": "The Utterance of Pleasant Words",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Mystery of the Lotus-Stamped Clay Lamps",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Sweet words that are completely free from pettiness, mockery, or hidden hurt bring joy in the present moment and leave enduring happiness for the future.",
+      "master_script": {
+        "hook_0_to_3s": "Why did villagers fifty miles away treasure simple clay lamps stamped with a tiny three-petal lotus?",
+        "story": "In old Thanjavur, young potter's apprentice Velan hunted everywhere in Master Senthil's kiln shed for a secret clay formula—yet found only ordinary river mud. Then he noticed an etched terracotta plaque above the spinning wheel: 'Leave not even a grain of sting inside your speech.' When Velan's wobbling pot collapsed, Senthil never teased or belittled him; he steadied Velan's thumbs with patient, encouraging words. That sting-free kindness made every day in the workshop joyful and kept Senthil's name cherished long after the lamps left his courtyard.",
+        "kural_narration": {
+          "tamil_line1": "சிறுமையுள் நீங்கிய இன்சொல் மறுமையும்",
+          "tamil_line2": "இம்மையும் இன்பம் தரும்.",
+          "pronunciation_syllables": "Si-ru-mai-yul Neen-gi-ya In-sol Ma-ru-mai-yum | Im-mai-yum In-pam Tha-rum",
+          "iso_15919": "ciṟumaiyuḷ nīṅkiya iṉcol maṟumaiyum / immaiyum iṉpam tarum.",
+          "recitation_cadence_note": "Serene, resonant, heritage-storyteller tempo (~86 BPM). Articulate 'Sirumaiyul neengiya insol' cleanly to underscore purity from meanness, let 'marumaiyum' and 'immaiyum' echo like twin lamp flames, and settle warmly on 'inpam tharum'."
+        },
+        "kid_friendly_meaning": "Sometimes people say polite-sounding words that still hide a tiny tease or put-down. Thiruvalluvar says truly sweet words are completely free from meanness or hurt! Speaking with pure, sting-free kindness fills our lives with joy right now and carries lasting goodness into every tomorrow.",
+        "memorable_closing_line": "Kind words without a trace of meanness brighten today and leave a joyful echo forever."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich 2.5D heritage folktale illustration set in a sun-warmed Thanjavur potter's courtyard, glowing terracotta textures, brass oil-lamp light, and soft kiln-smoke atmosphere.",
+          "color_palette": [
+            "#C85A32 (Fired Terracotta Clay)",
+            "#F4A261 (Glowing Agal Lamp Gold)",
+            "#3D405B (Kiln Charcoal Indigo)",
+            "#81B29A (Courtyard Tulsi Sage)",
+            "#F2CC8F (Sandstone Plaque Cream)"
+          ],
+          "character_design": "Velan (curious 11-year-old apprentice with clay smudges on apron, tied cotton headband, keen detective eyes) and Master Senthil (middle-aged village artisan in simple off-white veshti, calm hands shaping wet clay on a wooden kick-wheel). Rows of lotus-stamped agal lamps line carved brick shelves.",
+          "motion_graphics_and_icons": "Magnifying clue-circles around the three-petal lotus stamp, a glowing terracotta plaque translation reveal, twin lamp flames symbolizing 'Today (இம்மை)' and 'Forever Beyond (மறுமை)', and golden light streaming into the Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with intriguing mridangam finger-taps and plucked tanpura mystery motif (92 BPM); warms at 0:12 into expressive Saraswati veena and soft strings at the potter's wheel; flows into classical flute and veena at 0:24; closes at 0:43 with luminous temple-bell harmonics.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft clay-jar chime + curious pizzicato pluck"
+            },
+            {
+              "time": "0:06",
+              "cue": "Wooden potter's wheel hum + soft wet-clay squish"
+            },
+            {
+              "time": "0:13",
+              "cue": "Wobbling clay slump + reassuring, calm hand-pat on wheel rim"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm match-spark lighting twin clay lamps"
+            },
+            {
+              "time": "0:24",
+              "cue": "Bronze bell resonance + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Gentle courtyard evening chime + glowing string resolution"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Heritage-inspired rounded serif-sans hybrid with deep charcoal outline, warm cream fill, and '#F4A261' lamp-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a glowing terracotta oil lamp stamped with a tiny three-petal lotus as young apprentice Velan tilts his head curiously in a sunlit Thanjavur courtyard.",
+            "graphics_and_overlays": "Glowing clue ring around the lotus stamp: 'What is the workshop's secret?'",
+            "audio_and_sfx": "Mysterious tanpura pluck + soft bell shimmer.",
+            "on_screen_caption_en": "Why did distant villages treasure clay lamps with this lotus stamp? 🪔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Velan peeks into clay tubs expecting rare ingredients, then looks up as his wobbling pot slumps flat on the wheel—spotting an etched clay tablet hanging on the brick wall.",
+            "graphics_and_overlays": "Carved tablet glow: 'Zero sting or sneer in any word.'",
+            "audio_and_sfx": "Spinning wheel hum + comical soft clay flop.",
+            "on_screen_caption_en": "Searching for a secret glaze, Velan found a rule carved in clay..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Master Senthil kneels beside the wheel without a hint of mockery, calmly guiding Velan's thumbs until a smooth, graceful clay lamp rises under their hands.",
+            "graphics_and_overlays": "Soft golden speech waves free of sharp edges wrapping around the spinning lamp.",
+            "audio_and_sfx": "Warm veena melody + smooth wet-clay shaping sound.",
+            "on_screen_caption_en": "No teasing, no put-downs: only calm, encouraging words at the wheel!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Cheerful apprentices stamp lotus marks in the sunny workshop while evening lamps glow across distant village doorways; twin golden flames spiral upward into the scroll.",
+            "graphics_and_overlays": "Twin lamp icons: 'Joy Here Today (இம்மை) · Lasting Joy Beyond (மறுமை)'",
+            "audio_and_sfx": "Soft lamp-flame shimmer + serene bamboo flute transition.",
+            "on_screen_caption_en": "Sting-free kindness brought daily joy and a cherished legacy afar. ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls above rows of lit terracotta lamps at twilight. Each Tamil seer illuminates in 4+3 cadence with a drifting golden flame-petal marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + flame-petal karaoke guide + phonetic subtitle.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "சிறுமையுள் நீங்கிய இன்சொல் மறுமையும் / இம்மையும் இன்பம் தரும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Animated storybook tapestry: a speech bubble swept clean of tiny dark thorns ('No Meanness') lights up two connected arches—'Happiness Right Now' and 'Enduring Goodness Ahead'.",
+            "graphics_and_overlays": "Visual flow: 'Sweet Words Minus Pettiness = Joy Now & Forever'",
+            "audio_and_sfx": "Warm string ensemble + gentle bronze chimes.",
+            "on_screen_caption_en": "Kind words free from any meanness bring joy today and for all tomorrows!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Velan proudly stamps a fresh three-petal lotus onto his own finished clay lamp and lights its wick, framing the glowing lotus stamp to loop seamlessly back into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #98 · Chapter 10: Pleasant Words'",
+            "audio_and_sfx": "Resonant heritage chord + warm lamp-sparkle chime.",
+            "on_screen_caption_en": "Kind words without meanness brighten today and echo forever! 🪔🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 98,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தஞ்சாவூர் மண்பாண்டக் கூடத்து அகல்விளக்குக் கதையின் வழியாக, பிறருக்குச் சிறிதும் மனத்துன்பமோ இகழ்ச்சியோ தராத 'சிறுமையுள் நீங்கிய இன்சொல்' வாழும் காலத்திலும் ('இம்மை') என்றென்றைக்கும் ('மறுமை') இன்பமும் நற்பெயரும் தரும் என்பதைக் குழந்தைகளுக்குப் புரியவைக்கிறது.",
+          "hook_0_to_3s": "மூன்று இதழ் தாமரை முத்திரை பதித்த சாதாரண மண் விளக்குகளைப் பல ஊர் மக்களும் ஏன் அவ்வளவு அன்போடு போற்றினார்கள்?",
+          "story": "பழைய தஞ்சாவூரில் மண்பாண்டம் பழகச் சேர்ந்த சிறுவன் வேலன், ஆசான் செந்திலின் கூடத்தில் ஏதோ இரகசிய மண் கலவை இருக்கிறதோ என்று தேடினான்; ஆனால் அங்கே ஆற்றுக் களிமண் மட்டுமே இருந்தது! சக்கரத்தின் மேலே தொங்கிய சுடுமண் பலகையில், 'சொல்லில் ஒரு துளி குத்தல்கூட இருக்கக் கூடாது' என்று பொறிக்கப்பட்டிருந்தது. வேலன் வனைந்த குடம் சரிந்தபோதும் செந்தில் கேலி செய்யாமல், கனிவான சொற்களால் அவன் விரல்களை வழிநடத்தினார். சிறுமையற்ற அந்த இன்சொல் அன்றாட வாழ்விலும் மகிழ்ச்சியை நிறைத்தது; தலைமுறை தாண்டியும் அன்பான நற்பெயரை நிலைக்கச் செய்தது!",
+          "kural_recitation": {
+            "tamil_text": "சிறுமையுள் நீங்கிய இன்சொல் மறுமையும்\nஇம்மையும் இன்பம் தரும்.",
+            "native_pronunciation_guide": "சிறு-மை-யுள் · நீங்-கிய · இன்-சொல் · மறு-மை-யும் | இம்-மை-யும் · இன்-பம் · தரும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறர் மனத்தைப் புண்படுத்தும் கேலியோ சிறுமைக்குணமோ சிறிதும் இல்லாத தூய இனிய சொற்கள், பேசுவோருக்கு இன்று வாழும் வாழ்விலும் நிலையான எதிர்காலத்திலும் மாறாத இன்பத்தைத் தரும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "சிறுமை இல்லாத இனிய சொல் இன்றும் இனிக்கும், என்றென்றும் ஒளி தரும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தாமரை முத்திரை கொண்ட அகல்விளக்கை ஊரார் போற்றிய இரகசியம் என்ன? 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இரகசிய மண்ணைத் தேடிய வேலன் சுடுமண் பலகையின் வரிகளைப் பார்த்தான்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கேலியோ குத்தலோ இல்லாமல் கனிவான சொற்களால் ஆசான் வழிநடத்தினார்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சிறுமையற்ற இன்சொல் அன்றும் இன்பம் தந்தது, நற்பெயராய் நிலைத்தது! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சிறுமையுள் நீங்கிய இன்சொல் மறுமையும் / இம்மையும் இன்பம் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிறரைப் புண்படுத்தாத இன்சொல் இம்மையிலும் மறுமையிலும் இன்பம் தரும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "சிறுமை இல்லாத இனிய சொல் இன்றும் என்றும் ஒளி தரும்! 🪔🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 98,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Presents 'சிறுமையுள் நீங்கிய இன்சொல்' (sweet words wholly free from pettiness, mockery, or hurt) through a Thanjavur potter's workshop mini-mystery, naturally illustrating for ages 5–12 how meanness-free speech brings happiness both right now ('இம்மையும்') and enduringly into the future ('மறுமையும்').",
+          "hook_0_to_3s": "Why did villagers fifty miles away treasure simple clay lamps stamped with a tiny three-petal lotus?",
+          "story": "In old Thanjavur, young potter's apprentice Velan hunted everywhere in Master Senthil's kiln shed for a secret clay formula—yet found only ordinary river mud. Then he noticed an etched terracotta plaque above the spinning wheel: 'Leave not even a grain of sting inside your speech.' When Velan's wobbling pot collapsed, Senthil never teased or belittled him; he steadied Velan's thumbs with patient, encouraging words. That sting-free kindness made every day in the workshop joyful and kept Senthil's name cherished long after the lamps left his courtyard.",
+          "kural_recitation": {
+            "tamil_text": "சிறுமையுள் நீங்கிய இன்சொல் மறுமையும்\nஇம்மையும் இன்பம் தரும்.",
+            "native_pronunciation_guide": "SEE-roo-mai-yool NEEN-gee-yuh IN-sohl MUH-roo-mai-yoom / IM-mai-yoom IN-puhm THUH-room"
+          },
+          "meaning": "Sometimes people say polite-sounding words that still hide a tiny tease or put-down. Thiruvalluvar says truly sweet words are completely free from meanness or hurt! Speaking with pure, sting-free kindness fills our lives with joy right now and carries lasting goodness into every tomorrow.",
+          "closing_line": "Kind words without a trace of meanness brighten today and leave a joyful echo forever.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Why did distant villages treasure clay lamps with this lotus stamp? 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Searching for a secret glaze, Velan found a rule carved in clay..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "No teasing, no put-downs: only calm, encouraging words at the wheel!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Sting-free kindness brought daily joy and a cherished legacy afar. ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "சிறுமையுள் நீங்கிய இன்சொல் மறுமையும் / இம்மையும் இன்பம் தரும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Kind words free from any meanness bring joy today and for all tomorrows!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Kind words without meanness brighten today and echo forever! 🪔🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 99,
+      "chapter_number": 10,
+      "chapter_name_tamil": "இனியவைகூறல்",
+      "chapter_name_english": "The Utterance of Pleasant Words",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Backyard Cricket Pitch That Wouldn't Budge",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Once we experience firsthand how happy and cooperative pleasant words make us feel, choosing harsh, hurtful words toward others makes no sense at all.",
+      "master_script": {
+        "hook_0_to_3s": "'Drag your wooden crate out of my bowling lane right now!' barked eleven-year-old Tarun.",
+        "story": "Across the backyard chalk line, his sister Nila crossed her arms over her sketching crate and refused to move a single millimeter. Just then, neighbor Ravi jogged over carrying cricket stumps and called out cheerfully, 'Tarun, brilliant pitch chalking—could you help me angle this crate into a scoreboard table?' Tarun immediately lit up and lifted one handle. Nila raised an amused eyebrow: 'Funny how fast you jumped in when someone spoke nicely to you!' Catching his own double standard, Tarun chuckled, asked Nila politely, and the three set up the match together.",
+        "kural_narration": {
+          "tamil_line1": "இன்சொல் இனிதீன்றல் காண்பான் எவன்கொலோ",
+          "tamil_line2": "வன்சொல் வழங்கு வது.",
+          "pronunciation_syllables": "In-sol I-ni-dheen-dral Kaan-paan E-van-ko-lo | Van-sol Va-zhan-gu Va-dhu",
+          "iso_15919": "iṉcol iṉitīṉṟal kāṇpāṉ evaṉkolō / vaṉcol vaḻaṅku vatu.",
+          "recitation_cadence_note": "Expressive, conversational wonder (~92 BPM). Let 'Insol inidheendral kaanpaan' flow warmly, lift 'evankolo' with gentle, curious questioning inflection, and contrast cleanly on 'vansol vazhangu vadhu'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks a sharp, playful question: every single one of us knows how wonderful it feels when someone speaks kindly to us! After seeing and feeling firsthand the joy that sweet words create, why on earth would anyone still hand out harsh, prickly words?",
+        "memorable_closing_line": "Once you have tasted the joy of kind words, harsh ones make no sense at all!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Crisp, energetic 3D comic-storybook animation set in a sunny neighborhood backyard cricket court with chalk lines, potted hibiscus, and playful split-screen sibling reactions.",
+          "color_palette": [
+            "#219EBC (Sunny Sky Jersey Blue)",
+            "#FB8500 (Cricket Stump Marigold)",
+            "#8ECAE6 (Chalk-Line Breeze Cyan)",
+            "#D62828 (Prickly Bark Crimson)",
+            "#FFB703 (Scoreboard Trophy Gold)"
+          ],
+          "character_design": "No adults. Tarun (age 11, sporty blue t-shirt, chalk dust on palms, expressive eyebrows), Nila (age 9, younger sister in yellow overalls with sketchpad on a wooden crate, wry deadpan grin), and Ravi (age 11, friendly neighbor holding wooden stumps and tennis ball).",
+          "motion_graphics_and_icons": "Spiky red megaphone bolt bouncing uselessly off Nila's crossed-arm shield, followed by Ravi's smooth golden music-note speech bubble unlocking instant teamwork, morphing into the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Kicks off with bouncy acoustic bass, handclaps, and cheeky woodblock ticks (106 BPM) during sibling standoff; brightens at 0:11 with upbeat ukulele and xylophone as Ravi arrives; shifts to clear Tamil flute and veena at 0:24; finishes with a sporty brass-and-guitar cheer at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp whistle-squeak + comical metallic 'boing-block!' as Nila folds her arms"
+            },
+            {
+              "time": "0:08",
+              "cue": "Sneaker footsteps on courtyard gravel + tennis ball bounce"
+            },
+            {
+              "time": "0:13",
+              "cue": "Warm xylophone ding as Tarun eagerly lifts the crate handle"
+            },
+            {
+              "time": "0:18",
+              "cue": "Playful lightbulb 'ting!' + friendly sibling chuckle"
+            },
+            {
+              "time": "0:24",
+              "cue": "Crisp bamboo chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Clean wooden bat-on-ball 'tock!' + cheerful backyard cheer"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sports-comic font with deep navy outline, white fill, and '#FFB703' / '#219EBC' dynamic word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Tarun waves a piece of lane chalk and barks bossily toward a wooden crate sitting on his backyard bowling line, while his sister Nila sits beside it completely unimpressed.",
+            "graphics_and_overlays": "Spiky red speech burst: 'MOVE IT RIGHT NOW!' bouncing off an invisible wall.",
+            "audio_and_sfx": "Bossy drum-thud + comical rubbery bounce-back SFX.",
+            "on_screen_caption_en": "'Drag your crate out of my lane right now!' barked Tarun. 🏏"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nila folds her arms tightly with a firm shake of her head; neighbor Ravi jogs into the yard carrying wooden cricket stumps and greets Tarun with an upbeat compliment.",
+            "graphics_and_overlays": "Contrast meter: 'Bossy Bark = 0% Movement' vs. Ravi's warm golden speech bubble.",
+            "audio_and_sfx": "Cheeky woodblock standoff + upbeat ukulele strum on Ravi's entrance.",
+            "on_screen_caption_en": "Nila wouldn't budge—until Ravi arrived with a friendly request!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Hearing Ravi's pleasant words, Tarun instantly smiles and grabs one end of the crate; Nila raises one eyebrow playfully, pointing between Ravi's smile and Tarun's hands.",
+            "graphics_and_overlays": "Pop-up replay arrow over Tarun's head: 'Wait... kind words worked on ME!'",
+            "audio_and_sfx": "Bright xylophone glissando + playful eyebrow-raise 'plink!'",
+            "on_screen_caption_en": "Nila grinned: 'Look how fast YOU helped when Ravi asked nicely!'"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Tarun laughs at himself and asks Nila politely; all three turn the crate into a neat scoreboard stand, and the chalk scoreboard glow rises into the floating golden scroll.",
+            "graphics_and_overlays": "Floating question badge: 'When sweet words bring joy, why ever use harsh ones?'",
+            "audio_and_sfx": "Warm laughter + graceful flute bridge.",
+            "on_screen_caption_en": "Feeling the joy of kind words firsthand made harsh orders look silly! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls above the sunny backyard pitch. Each Tamil seer lights up in 4+3 cadence with a bouncing golden cricket-ball marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden ball karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இன்சொல் இனிதீன்றல் காண்பான் எவன்கொலோ / வன்சொல் வழங்கு வது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Playful side-by-side comic card: a character receiving a warm golden compliment ('Insol -> Instant Joy!') shrugging in puzzlement at a box of spiky gray rocks ('Vansol — Why?!').",
+            "graphics_and_overlays": "Clean graphic question: 'Sees Sweet Words Create Joy ➔ Why Ever Speak Harshly?'",
+            "audio_and_sfx": "Cheerful pizzicato strings + light marimba melody.",
+            "on_screen_caption_en": "When you see the happiness kind words bring, why ever speak harshly?"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Nila flips the scoreboard numbers while Tarun bowls a friendly underarm delivery to Ravi across the chalk line, framing the wooden crate cleanly to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #99 · Chapter 10: Pleasant Words'",
+            "audio_and_sfx": "Crisp bat-tap + joyful acoustic finale.",
+            "on_screen_caption_en": "Once you feel the joy of kind words, harsh ones make zero sense! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 99,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பெரியவர்களின் அறிவுரை இல்லாமல் அண்ணன்-தங்கை-நண்பன் மூவரும் வீட்டு முற்றத்து கிரிக்கெட் விளையாட்டில் தாங்களாகவே உணர்ந்து சிரிக்கும் உரையாடல் வழியே, 'பிறர் கூறும் இன்சொல் இன்பம் தருவதை அனுபவித்து அறிந்தவன் வன்சொல் பேசுவது ஏனோ?' என்ற பரிமேலழகர் உரை நயத்தை வெளிப்படுத்துகிறது.",
+          "hook_0_to_3s": "'உன் மரப்பெட்டியை இப்போதே என் பந்துவீசும் கோட்டிலிருந்து எடு!' என்று அதட்டினான் பதினொரு வயது தருண்.",
+          "story": "தங்கை நிலாவோ கைகளைக் கட்டிக்கொண்டு பெட்டியை ஒரு விரல்கூட நகர்த்தாமல் நின்றாள். அப்போது ஸ்டம்புகளுடன் ஓடிவந்த நண்பன் ரவி, 'தருண், ஆடுகளக் கோடு சூப்பரா போட்டிருக்கே! இந்தப் பெட்டியை நாம் சேர்ந்து ஓரமாக வைத்து மதிப்பெண் பலகையாக்கலாமா?' என்று அன்பாகக் கேட்டான். உடனே தருண் சிரித்தபடி பெட்டியின் ஒரு பக்கத்தைத் தூக்கினான்! நிலா புருவத்தை உயர்த்தி, 'ரவி இனிமையாகக் கேட்டதும் நீ மட்டும் எவ்வளவு வேகமாக உதவினாய் பார்த்தாயா?' என்றாள். தன் தவறை உணர்ந்து சிரித்த தருண் நிலாவிடம் கனிவாகப் பேச, மூவரும் உற்சாகமாக ஆட்டத்தைத் தொடங்கினார்கள்!",
+          "kural_recitation": {
+            "tamil_text": "இன்சொல் இனிதீன்றல் காண்பான் எவன்கொலோ\nவன்சொல் வழங்கு வது.",
+            "native_pronunciation_guide": "இன்-சொல் · இனி-தீன்-றல் · காண்-பான் · எவன்-கொலோ | வன்-சொல் · வழங்-கு · வது (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறர் பேசும் இனிய சொற்கள் நம் மனத்திற்கு எவ்வளவு மகிழ்ச்சி தருகின்றன என்பதை நேரில் உணர்ந்த பிறகும், ஒருவன் அடுத்தவரிடம் கடுமையான வன்சொற்களைப் பேசுவது என்ன பயன் கருதியோ என்று வியந்து கேட்கிறார் திருவள்ளுவர்!",
+          "closing_line": "இன்சொல் தரும் இன்பத்தை உணர்ந்த பின், கடுஞ்சொல்லுக்கு இடமே இல்லை!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'மரப்பெட்டியை இப்போதே இங்கிருந்து எடு!' என்று அதட்டினான் தருண். 🏏"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நிலா நகரவே இல்லை; நண்பன் ரவியோ கனிவாக ஒரு கேள்வி கேட்டான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "'ரவி அன்பாகக் கேட்டதும் நீ மட்டும் உடனே உதவினாயே!' என்றாள் நிலா."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "இன்சொல்லின் மகிழ்ச்சியை உணர்ந்ததும் கடுஞ்சொல் வீண் எனப் புரிந்தது! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்சொல் இனிதீன்றல் காண்பான் எவன்கொலோ / வன்சொல் வழங்கு வது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "இன்சொல் இன்பம் தருவதைக் கண்டவன் ஏன் கடுஞ்சொல் பேச வேண்டும்?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "இன்சொல்லின் இன்பம் அறிந்த பின் கடுஞ்சொல்லுக்கு இடமே இல்லை! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 99,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Parimelazhagar's exact psychological insight—someone who personally experiences the delight of hearing pleasant words from others ('இன்சொல் இனிது ஈன்றல் காண்பான்') realizing how absurd it is to speak harsh words ('வன்சொல்')—through brisk, relatable sibling-and-friend cricket banter with zero adult lecturing.",
+          "hook_0_to_3s": "'Drag your wooden crate out of my bowling lane right now!' barked eleven-year-old Tarun.",
+          "story": "Across the backyard chalk line, his sister Nila crossed her arms over her sketching crate and refused to move a single millimeter. Just then, neighbor Ravi jogged over carrying cricket stumps and called out cheerfully, 'Tarun, brilliant pitch chalking—could you help me angle this crate into a scoreboard table?' Tarun immediately lit up and lifted one handle. Nila raised an amused eyebrow: 'Funny how fast you jumped in when someone spoke nicely to you!' Catching his own double standard, Tarun chuckled, asked Nila politely, and the three set up the match together.",
+          "kural_recitation": {
+            "tamil_text": "இன்சொல் இனிதீன்றல் காண்பான் எவன்கொலோ\nவன்சொல் வழங்கு வது.",
+            "native_pronunciation_guide": "IN-sohl EE-nee-dheen-druhl KAAN-paan EH-vuhn-koh-loh / VUHN-sohl VUH-zhuhn-goo VUH-dhoo"
+          },
+          "meaning": "Thiruvalluvar asks a sharp, playful question: every single one of us knows how wonderful it feels when someone speaks kindly to us! After seeing and feeling firsthand the joy that sweet words create, why on earth would anyone still hand out harsh, prickly words?",
+          "closing_line": "Once you have tasted the joy of kind words, harsh ones make no sense at all!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "'Drag your crate out of my lane right now!' barked Tarun. 🏏"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Nila wouldn't budge—until Ravi arrived with a friendly request!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Nila grinned: 'Look how fast YOU helped when Ravi asked nicely!'"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Feeling the joy of kind words firsthand made harsh orders look silly! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இன்சொல் இனிதீன்றல் காண்பான் எவன்கொலோ / வன்சொல் வழங்கு வது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "When you see the happiness kind words bring, why ever speak harshly?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Once you feel the joy of kind words, harsh ones make zero sense! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 100,
+      "chapter_number": 10,
+      "chapter_name_tamil": "இனியவைகூறல்",
+      "chapter_name_english": "The Utterance of Pleasant Words",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Great Sour-Mango Face Scrunch!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Using harsh, hurtful words when pleasant words are right within reach is as foolish as ignoring sweet ripe fruit to bite into a bitter, unripe one.",
+      "master_script": {
+        "hook_0_to_3s": "CRUNCH—blech! One bite of a rock-hard green mango made Mani's cheeks pucker like a drawstring pouch.",
+        "story": "Seconds earlier at the orchard picnic, ten-year-old Mani had grumpily snapped at his cousin for blocking the picnic mat instead of simply asking for room. Still stomping in a huff, he marched past a woven basket overflowing with fragrant, honey-gold ripe mangoes, grabbed a tough unripe green fruit off a low twig, and chomped! His left eye squeezed shut, his shoulders shivered from the mouth-puckering sourness, and his cousins burst out laughing as they handed him a sweet golden slice. Mani burst out laughing too—his grumpy words had been the exact same sour choice!",
+        "kural_narration": {
+          "tamil_line1": "இனிய உளவாக இன்னாத கூறல்",
+          "tamil_line2": "கனிஇருப்பக் காய்கவர்ந் தற்று.",
+          "pronunciation_syllables": "I-ni-ya U-la-vaa-ga In-naa-dha Koo-ral | Ka-ni-i-rup-pak Kaai-ka-varn That-ru",
+          "iso_15919": "iṉiya uḷavāka iṉṉāta kūṟal / kaṉiiruppak kāykavarn taṟṟu.",
+          "recitation_cadence_note": "Crisp, iconic, memorable rhythm (~92 BPM)—this is one of the most famous couplets in all Tamil literature. Contrast the flowing sweetness of 'Iniya ulavaaga' against 'innaadha kooral', pause lightly, and give vivid rhythmic punch to 'kani-iruppak kaai-kavarn thatru'."
+        },
+        "kid_friendly_meaning": "Closing Chapter Ten with one of his most famous comparisons ever, Thiruvalluvar paints an unforgettable picture: kind, pleasant words are always right within our reach! Choosing harsh, hurtful words instead is just like pushing aside a basket of sweet, juicy ripe fruit to chew on a sour, unripe green one!",
+        "memorable_closing_line": "Why chew a sour green fruit when sweet, ripe words are right within reach?"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant, expressive 3D slapstick-storybook animation set in a sun-dappled Tamil mango orchard with woven palm mats, exaggerated squash-and-stretch sour-face comedy, and glowing golden fruit.",
+          "color_palette": [
+            "#FFB703 (Honey-Ripe Mango Gold)",
+            "#70E000 (Tart Unripe Green)",
+            "#FB5607 (Orchard Picnic Tangerine)",
+            "#3A86FF (Clear Summer Sky Blue)",
+            "#FFF3B0 (Sunlit Blossom Cream)"
+          ],
+          "character_design": "Mani (age 10, tousled curls, bright orange picnic shirt, hilariously rubbery sour-pucker facial expressions) alongside two cheerful cousins (ages 8 and 11) seated on a woven korai-grass mat beside a brimming bamboo basket of golden Banganapalli mangoes.",
+          "motion_graphics_and_icons": "Neon-lime sour-zigzags shooting out from Mani's puckered cheeks, a golden aroma swirl rising from the ripe mango basket, and a side-by-side 'Ripe Fruit = Sweet Words / Raw Fruit = Harsh Words' flip card leading into the Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Bursts open with comedic pizzicato bassoon, slide-whistle accent, and bouncy marimba (110 BPM); mellows into sunny acoustic guitar and laughter at 0:14; transitions cleanly at 0:24 into classic Tamil bamboo flute and veena; wraps at 0:43 with a joyful, memorable orchestral cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Loud crisp raw-fruit 'CRUNCH!' + comical accordion-squeeze sour pucker sound"
+            },
+            {
+              "time": "0:07",
+              "cue": "Grumpy stomp-stomp footsteps on orchard grass"
+            },
+            {
+              "time": "0:13",
+              "cue": "Full-body sour shiver 'brrrr-zing!' + cousins' infectious giggles"
+            },
+            {
+              "time": "0:19",
+              "cue": "Sweet tropical chime as Mani tastes the ripe golden mango slice"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm temple-chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Playful marimba flourish + bright orchard bird chirp"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Playful bouncy rounded font with deep orchard-brown outline, crisp cream fill, and '#FFB703' / '#70E000' mango-gold and tart-green karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Extreme close-up of ten-year-old Mani chomping into a hard neon-green raw mango—his cheeks suck inward, one eye squints shut, and his hair pops up in a hilarious sour-shiver!",
+            "graphics_and_overlays": "Comic burst bubble: 'CRUNCH... SOOO SOUR!!'",
+            "audio_and_sfx": "Crisp crunch + comedic slide-whistle sour pucker.",
+            "on_screen_caption_en": "CRUNCH—blech! One sour green mango puckered Mani's whole face! 🥭😝"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick flashback beat: Mani snaps a prickly complaint at his cousin by the picnic mat, then marches right past a basket of glowing golden ripe mangoes to yank a green raw one off a low branch.",
+            "graphics_and_overlays": "Dotted trail showing Mani walking right past a glowing 'SWEET & RIPE!' basket.",
+            "audio_and_sfx": "Bouncy bassoon stomp + comical record-scratch pass-by.",
+            "on_screen_caption_en": "Grumpy after snapping at his cousin, Mani walked right past ripe mangoes!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Mani does a wiggly sour-tongue dance across the grass while his cousins roll on the mat laughing and hold out a fragrant, honey-sweet slice of ripe golden mango.",
+            "graphics_and_overlays": "Sparkling golden aroma ribbons melting away the neon-green sour zigzags.",
+            "audio_and_sfx": "Funny shiver rattle + warm giggles + sweet harp chime.",
+            "on_screen_caption_en": "Laughing, his cousins handed him a juicy, honey-sweet ripe slice!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Mani tastes the sweet mango, chuckles at himself, and offers a friendly apology for snapping earlier; the golden mango glow floats upward to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Visual mirror: 'Ripe Fruit = Kind Words · Unripe Fruit = Harsh Words'",
+            "audio_and_sfx": "Warm acoustic chord + gentle bamboo flute lead-in.",
+            "on_screen_caption_en": "Snapping harsh words when kind ones are right there is the same sour mistake! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls beneath the sunny mango-orchard canopy. Each Tamil seer glows in 4+3 rhythm as a tiny golden mango icon bounces syllable by syllable.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + golden mango karaoke marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear, iconic Kural recitation.",
+            "on_screen_caption_en": "இனிய உளவாக இன்னாத கூறல் / கனிஇருப்பக் காய்கவர்ந் தற்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Charming animated comparison board: a hand reaching past a basket of glowing golden fruit ('Pleasant Words Ready to Use') toward a sour green fruit ('Harsh Words'), then switching happily back to the ripe basket.",
+            "graphics_and_overlays": "Icon comparison: 'Sweet Words Available ➔ Choosing Harsh Words = Eating Raw Over Ripe!'",
+            "audio_and_sfx": "Bright orchestral strings + cheerful marimba harmony.",
+            "on_screen_caption_en": "Using harsh words when kind ones are ready is like picking sour raw fruit over ripe!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Mani and his cousins clink golden ripe mango slices together on the picnic mat while one untouched green raw mango hangs humorously on the low twig above, ready to loop into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #100 · Chapter 10 Finale: Pleasant Words'",
+            "audio_and_sfx": "Joyful symphonic-marimba finish + bright chime.",
+            "on_screen_caption_en": "Why chew a sour green fruit when sweet, ripe words are right within reach? 🥭🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 100,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தமிழ் இலக்கியத்தின் மிகப் புகழ்பெற்ற உவமையான 'கனிஇருப்பக் காய்கவர்ந் தற்று' என்பதை மாந்தோப்புச் சுற்றுலாவில் கனிந்த மாம்பழக் கூடையைத் தாண்டிப் புளிப்புக் காயைக் கடித்து முகம் சுளிக்கும் நகைச்சுவைக் காட்சியின் மூலம் குழந்தைகளின் மனத்தில் பசுமரத்தாணி போல் பதிய வைக்கிறது.",
+          "hook_0_to_3s": "நறக்... உவ்வே! கல்லுப் போன்ற பச்சை மாங்காயை ஒரு கடி கடித்ததும் மணியின் முகம் சுருங்கிப் போனது!",
+          "story": "சற்று முன்புதான் மாந்தோப்புப் பாயில் உட்கார இடம் கேட்காமல், தன் தம்பியிடம் எரிச்சலோடு கடுமையாகக் கத்தியிருந்தான் பத்து வயது மணி. அந்தக் கோப வேகத்திலேயே கூடை நிறைய இருந்த தேன் போன்ற மாம்பழங்களைக் கவனிக்காமல், தாழ்வான கிளையிலிருந்த பச்சைக் காயைப் பறித்துக் கடித்துவிட்டான்! புளிப்பும் துவர்ப்பும் தாங்காமல் ஒரு கண் மூடிக்கொள்ள, உடம்பெல்லாம் சிலிர்த்து அவன் ஆடிய ஆட்டத்தைப் பார்த்து எல்லோரும் விழுந்து விழுந்து சிரித்தபடி இனிய மாம்பழத் துண்டை நீட்டினார்கள். மணியும் சிரித்துவிட்டான்—இனிய சொல் இருக்கக் கடுஞ்சொல் பேசியதும் இதே அசட்டுத்தனம்தானே!",
+          "kural_recitation": {
+            "tamil_text": "இனிய உளவாக இன்னாத கூறல்\nகனிஇருப்பக் காய்கவர்ந் தற்று.",
+            "native_pronunciation_guide": "இனி-ய · உள-வாக · இன்-னாத · கூ-றல் | கனி-இருப்-பக் · காய்-கவர்ந் · தற்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மனத்திற்கு மகிழ்ச்சி தரும் இனிய சொற்கள் நம்மிடம் தாராளமாக இருக்கும்போது, அவற்றை விட்டுவிட்டுப் புண்படுத்தும் கடுஞ்சொற்களைப் பேசுவது, சுவையான பழம் கையில் இருக்கும்போதே புளிப்பும் கசப்புமான காயைப் பறித்து உண்பதைப் போன்றது என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "தேன் போன்ற இனிய சொற்கள் கைவசம் இருக்க, கசப்பான காயை ஏன் சுவைக்க வேண்டும்?",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "நறக்! பச்சை மாங்காயைக் கடித்ததும் மணியின் முகம் சுருங்கியது! 🥭😝"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கோபத்தில் கத்தியபடி கனிந்த மாம்பழக் கூடையைத் தாண்டிச் சென்றான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "எல்லோரும் சிரித்தபடி தேன் போன்ற மாம்பழத் துண்டை நீட்டினார்கள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "இனிய சொல் இருக்கக் கடுஞ்சொல் பேசுவதும் இதே போன்ற தவறுதான்! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இனிய உளவாக இன்னாத கூறல் / கனிஇருப்பக் காய்கவர்ந் தற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "இனிய சொல் இருக்கக் கடுஞ்சொல் கூறுவது கனி இருக்கக் காய் தின்பது போலாம்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "கனி போன்ற இனிய சொல் இருக்கக் கசப்பான காய் எதற்கு? 🥭🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 100,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Tamil literature's most celebrated simile—'கனிஇருப்பக் காய்கவர்ந் தற்று' (picking unripe fruit when sweet ripe fruit is right at hand)—to life through a slapstick mango-orchard picnic mishap that children ages 5–12 instantly remember.",
+          "hook_0_to_3s": "CRUNCH—blech! One bite of a rock-hard green mango made Mani's cheeks pucker like a drawstring pouch.",
+          "story": "Seconds earlier at the orchard picnic, ten-year-old Mani had grumpily snapped at his cousin for blocking the picnic mat instead of simply asking for room. Still stomping in a huff, he marched past a woven basket overflowing with fragrant, honey-gold ripe mangoes, grabbed a tough unripe green fruit off a low twig, and chomped! His left eye squeezed shut, his shoulders shivered from the mouth-puckering sourness, and his cousins burst out laughing as they handed him a sweet golden slice. Mani burst out laughing too—his grumpy words had been the exact same sour choice!",
+          "kural_recitation": {
+            "tamil_text": "இனிய உளவாக இன்னாத கூறல்\nகனிஇருப்பக் காய்கவர்ந் தற்று.",
+            "native_pronunciation_guide": "EE-nee-yuh OO-luh-vaa-guh IN-naa-dhuh KOO-ruhl / KUH-nee-ee-roop-puhk KAAI-kuh-vuhrn THUHT-roo"
+          },
+          "meaning": "Closing Chapter Ten with one of his most famous comparisons ever, Thiruvalluvar paints an unforgettable picture: kind, pleasant words are always right within our reach! Choosing harsh, hurtful words instead is just like pushing aside a basket of sweet, juicy ripe fruit to chew on a sour, unripe green one!",
+          "closing_line": "Why chew a sour green fruit when sweet, ripe words are right within reach?",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CRUNCH—blech! One sour green mango puckered Mani's whole face! 🥭😝"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Grumpy after snapping at his cousin, Mani walked right past ripe mangoes!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Laughing, his cousins handed him a juicy, honey-sweet ripe slice!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Snapping harsh words when kind ones are right there is the same sour mistake! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இனிய உளவாக இன்னாத கூறல் / கனிஇருப்பக் காய்கவர்ந் தற்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Using harsh words when kind ones are ready is like picking sour raw fruit over ripe!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Why chew a sour green fruit when sweet, ripe words are right within reach? 🥭🌟"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

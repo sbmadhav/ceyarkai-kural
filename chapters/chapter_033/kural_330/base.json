@@ -1,0 +1,133 @@
+{
+  "kural_number": 330,
+  "chapter_number": 33,
+  "chapter_name_tamil": "கொல்லாமை",
+  "chapter_name_english": "Not killing",
+  "book_name": "Aram (Virtue) — அறத்துப்பால்",
+  "video_title": "What the Rain Taught at the Bus Stop",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "The wise of old taught that a life of suffering and sorrow can be the echo of harm done to other lives; cruelty never stays small, it returns to the one who causes it—so choose kindness, and never mock anyone who suffers.",
+  "master_script": {
+    "hook_0_to_3s": "Rain drummed on the tin roof of the bus stop, and Ponni counted the drips.",
+    "story": "Under the shelter sat Ponni, her brother Arul, and a shivering brown puppy. Last week, Arul had thrown pebbles at that same puppy just to see it run. Now the bus was late, the wind was cold, and the puppy pressed itself against the far wall, trembling whenever Arul moved. Ponni held out half her biscuit, and the puppy crept over and curled up on her feet, warm as a blanket. Arul hugged his wet knees alone. \"It remembers,\" he said quietly. Ponni nodded. \"Hurting something doesn't stay over there. It comes back and sits with you.\"",
+    "kural_narration": {
+      "tamil_line1": "உயிருடம்பின் நீக்கியா ரென்ப செயிருடம்பின்",
+      "tamil_line2": "செல்லாத்தீ வாழ்க்கை யவர்",
+      "pronunciation_syllables": "U-yi-ru-dam-bin Neek-ki-yaa Ren-ba Se-yi-ru-dam-bin | Sel-laath-thee Vaazhk-kai Ya-var",
+      "iso_15919": "uyiruṭampiṉ nīkkiyā reṉpa ceyiruṭampiṉ / cellāttī vāḻkkai yavar",
+      "recitation_cadence_note": "Quiet, reflective, rain-soaked tempo (~78 BPM). Speak 'Uyirudambin neekkiyaa renba' slowly and thoughtfully, take a soft breath after 'seyirudambin', then let 'sellaaththee vaazhkkai yavar' fall gently and sadly, like the last drops from a roof edge."
+    },
+    "kid_friendly_meaning": "In Thiruvalluvar's time, wise elders taught that people living with painful sickness and hard, unhappy lives may once have taken lives from bodies. For us today, the lesson is simple: harm doesn't stay small or far away—it comes back to the one who caused it. So let's always be kind, and never mock anyone who is suffering.",
+    "memorable_closing_line": "Kindness is a roof that keeps you dry; cruelty is a leak you build yourself."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Muted, painterly 2D slice-of-life animation with soft rain textures, reflective puddles, and cool blue-grey tones warmed by small pools of golden light, inspired by gentle Tamil short-film aesthetics.",
+      "color_palette": [
+        "#5C6B73 (Rainy Slate Grey)",
+        "#9DB4C0 (Misty Window Blue)",
+        "#C2A878 (Wet Puppy Brown)",
+        "#F2CC8F (Biscuit Warm Gold)",
+        "#E0E1DD (Soft Cloud White)"
+      ],
+      "character_design": "Ponni (age 11): calm, observant girl with a long plait, a faded school bag, and a half-eaten Marie biscuit. Arul (age 8, her brother): restless, wet-haired, oversized school shirt, fidgety hands, learning a quiet lesson. The puppy: a small, scruffy brown street puppy with one flopped ear and wary eyes. Setting: a tin-roofed village bus stop on a rainy afternoon.",
+      "motion_graphics_and_icons": "Slow drip-count numbers fading in, a gentle 'echo ripple' that travels out from an action and returns to its source, a warm glowing halo around Ponni's kind gesture, and a golden palm-leaf scroll appearing in the rain-washed light."
+    },
+    "audio_direction": {
+      "bgm": "Soft solo piano and rain ambience (72 BPM); a faint, sad cello line during the flashback; a warm, tender veena phrase when the puppy curls up; serene bamboo flute for the recitation at 0:24; a quiet, hopeful piano-and-strings close at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Rain drumming on tin roof + single drip plink"
+        },
+        {
+          "time": "0:05",
+          "cue": "Distant pebble skitter in flashback + puppy yelp (muffled)"
+        },
+        {
+          "time": "0:11",
+          "cue": "Puppy's soft whimper + biscuit crinkle"
+        },
+        {
+          "time": "0:17",
+          "cue": "Gentle puppy sigh as it curls up"
+        },
+        {
+          "time": "0:24",
+          "cue": "Rain softens + palm-leaf scroll unfurl chime"
+        },
+        {
+          "time": "0:43",
+          "cue": "Bus horn in the distance + last drip plink"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Soft rounded handwritten-style font with slate outline, white fill, and '#9DB4C0' / '#F2CC8F' misty-to-gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Close-up of raindrops falling from a rusty tin roof edge, each drip numbered softly; pull back to show Ponni counting them under the bus shelter.",
+        "graphics_and_overlays": "Faint drip counter: '1... 2... 3...'",
+        "audio_and_sfx": "Rain on tin + drip plink",
+        "on_screen_caption_en": "Rain on a tin roof. Ponni counts the drips. 🌧️"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Wide shot of the shelter: Ponni, Arul, and a shivering puppy pressed against the far wall; a desaturated flashback shows Arul throwing pebbles at the puppy last week.",
+        "graphics_and_overlays": "Flashback frame in grey sepia with a small 'last week' tag.",
+        "audio_and_sfx": "Muffled pebble skitter + sad cello",
+        "on_screen_caption_en": "Last week, Arul threw pebbles at this puppy..."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Ponni holds out half her biscuit; the puppy creeps over and curls up on her feet. Arul reaches out, and the puppy flinches away.",
+        "graphics_and_overlays": "Warm golden halo around Ponni and the puppy; cold blue tint around Arul.",
+        "audio_and_sfx": "Biscuit crinkle + tender veena",
+        "on_screen_caption_en": "The puppy chose the warm, kind feet."
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Arul hugs his wet knees alone and whispers, 'It remembers.' An echo ripple travels from the old pebble back to Arul.",
+        "graphics_and_overlays": "Echo ripple graphic: 'Harm ➔ ➔ ➔ returns to the harmer'",
+        "audio_and_sfx": "Soft rain + gentle piano",
+        "on_screen_caption_en": "\"Hurting something comes back and sits with you.\""
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "The rain softens and a golden Olai Chuvadi appears in the light beyond the shelter; each Tamil seer glows in 4+3 rhythm with a falling raindrop karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + raindrop highlight + phonetic guide below.",
+        "audio_and_sfx": "Bamboo flute accompanying clear Kural recitation",
+        "on_screen_caption_en": "உயிருடம்பின் நீக்கியா ரென்ப செயிருடம்பின் / செல்லாத்தீ வாழ்க்கை யவர்"
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Gentle storybook panel of wise elders under a banyan tree explaining that harm done to lives returns as hardship; then a modern panel shows children choosing to share, help, and protect animals.",
+        "graphics_and_overlays": "Icon flow: 'Harm to lives ➔ sorrow returns · Kindness ➔ warmth returns' + a small note: 'Never mock anyone who suffers'",
+        "audio_and_sfx": "Hopeful strings + soft chime",
+        "on_screen_caption_en": "The wise said: harm to lives returns as sorrow."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "Arul shyly offers his own biscuit; after a pause, the puppy sniffs and wags once. A bus headlight glows through the mist as the camera tilts up to the dripping roof to loop.",
+        "graphics_and_overlays": "Badge: 'Thirukkural #330 · Chapter 33: Not Killing' + raindrop sparkle.",
+        "audio_and_sfx": "Distant bus horn + last drip plink",
+        "on_screen_caption_en": "Kindness keeps you dry. Cruelty leaks back. ☔"
+      }
+    ]
+  }
+}

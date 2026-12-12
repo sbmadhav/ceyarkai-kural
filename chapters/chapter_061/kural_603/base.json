@@ -1,0 +1,133 @@
+{
+  "kural_number": 603,
+  "chapter_number": 61,
+  "chapter_name_tamil": "மடியின்மை",
+  "chapter_name_english": "Unsluggishness",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Weaver Bird Who Hugged His Laziness",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "A foolish one who keeps laziness close to his heart lets his family's home fall apart even before his own day is done.",
+  "master_script": {
+    "hook_0_to_3s": "\"I'm Thoongu the weaver bird, and I am VERY good at napping.\"",
+    "story": "High on a riverside palm, the nest of Thoongu (his name means 'sleep'!) swung in the breeze. 'One loose straw today, two tomorrow, no big deal,' he chirped, snuggling back into his afternoon nap. All around, the other weaver birds wove and tightened from dawn to dusk, but Thoongu hugged his laziness like a cosy pillow. Then the monsoon wind came howling. Strand by strand, his nest unravelled while he was still yawning on the branch. His mate and chicks fluttered safely into a kind neighbour's nest, but Thoongu's home was gone, long before he ever woke up to fix it.",
+    "kural_narration": {
+      "tamil_line1": "மடிமடிக் கொண்டொழுகும் பேதை பிறந்த",
+      "tamil_line2": "குடிமடியும் தன்னினும் முந்து.",
+      "pronunciation_syllables": "Ma-di-ma-dik Kon-do-zhu-gum Pay-dhai Pi-ran-dha | Ku-di-ma-di-yum Than-ni-num Mun-dhu",
+      "iso_15919": "maṭimaṭik koṇṭoḻukum pētai piṟanta / kuṭimaṭiyum taṉṉiṉum muntu.",
+      "recitation_cadence_note": "Storyteller's tempo (~88 BPM) with a gentle warning tone. Roll 'Madimadik · kondozhugum' slowly like a drowsy yawn, give a soft, pitying stress on 'pedhai', pause after 'pirandha', then land 'kudimadiyum · thanninum · mundhu' with firm, clear weight."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar warns: a person who holds destructive laziness close, like a fool hugging something harmful, will see his family's home and fortune crumble even before he himself is gone. Laziness doesn't only hurt you; it hurts everyone who depends on you.",
+    "memorable_closing_line": "A nest is woven one straw at a time, and lost one nap at a time."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Lush painterly 2.5D nature-documentary-meets-fable animation with golden riverside light, swaying palmyra fronds, and dramatic teal monsoon skies.",
+      "color_palette": [
+        "#D4A373 (Woven Straw Gold)",
+        "#6A994E (Palmyra Frond Green)",
+        "#264653 (Monsoon Storm Teal)",
+        "#F4A261 (Sunset River Amber)",
+        "#FEFAE0 (Morning Mist Ivory)"
+      ],
+      "character_design": "Thoongu: a round, fluffy yellow-and-brown weaver bird with droopy half-closed eyes and a tiny leaf for a blanket. His mate: sleek, alert, carrying a fresh strand of grass. Three fuzzy chicks peeking out. Busy neighbour weaver birds with tool-like beaks. A tall palmyra tree leaning over a wide Tamil Nadu river.",
+      "motion_graphics_and_icons": "Floating 'Zzz' letters that loosen nest straws, a 'loose-straw counter' ticking up, wind-swirl lines in the storm, and straws that re-weave themselves into the golden palm-leaf scroll."
+    },
+    "audio_direction": {
+      "bgm": "Lazy, swaying clarinet lullaby (76 BPM) for Thoongu's naps against chirpy flute for the busy neighbours; dark timpani and wind strings at 0:11 for the storm; tender veena and flute at 0:24; soft, hopeful harp finish at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Tiny bird snore + happy chirp"
+        },
+        {
+          "time": "0:05",
+          "cue": "Straw 'twang' coming loose"
+        },
+        {
+          "time": "0:11",
+          "cue": "Howling monsoon gust + thunder rumble"
+        },
+        {
+          "time": "0:16",
+          "cue": "Rapid wing flutters of the escaping family"
+        },
+        {
+          "time": "0:24",
+          "cue": "Palm-leaf scroll unfurl + soft bell"
+        },
+        {
+          "time": "0:44",
+          "cue": "Morning birdsong + single straw tug"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical lower-middle safe zone. Soft rounded hand-lettered font, ivory fill with deep teal outline, '#D4A373' / '#F4A261' straw-to-amber karaoke syllable highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Thoongu pops his head out of his swaying nest straight at the camera, introduces himself proudly, and immediately yawns.",
+        "graphics_and_overlays": "Floating 'Zzz' bubbles + name tag: 'Thoongu = Sleep'",
+        "audio_and_sfx": "Tiny bird snore + happy chirp.",
+        "on_screen_caption_en": "\"I'm Thoongu, and I'm VERY good at napping!\" 🐦"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Thoongu waves off a loose straw with his wing and curls up on the branch, while neighbour weaver birds zip back and forth tightening their nests.",
+        "graphics_and_overlays": "Loose-straw counter ticking: '1… 2… 5… 12…'",
+        "audio_and_sfx": "Straw 'twang' + busy chirping + lazy clarinet.",
+        "on_screen_caption_en": "\"One loose straw? No big deal!\" And Thoongu napped again..."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Teal storm clouds roll in; the monsoon wind tugs the nest, and straws whip away one by one while Thoongu blinks sleepily on his branch.",
+        "graphics_and_overlays": "Wind-swirl lines + flying straw particles.",
+        "audio_and_sfx": "Howling gust + thunder rumble + timpani rolls.",
+        "on_screen_caption_en": "Then the monsoon wind came, and the nest began to unravel! 🌪️"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "His mate guides the chicks safely into a neighbour's sturdy nest; Thoongu finally wakes to find only a bare branch where his home used to hang.",
+        "graphics_and_overlays": "A single straw floats down and drifts toward the golden scroll.",
+        "audio_and_sfx": "Rapid wing flutters, then a hush and a soft rain patter.",
+        "on_screen_caption_en": "His family flew to safety, but his home was gone before he woke."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A golden Olai Chuvadi unfurls across the rain-washed palm fronds; each Tamil seer glows in 4+3 rhythm with a woven-straw karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on the scroll + straw-knot highlight + phonetic guide below.",
+        "audio_and_sfx": "Tender veena and flute under clear Kural recitation.",
+        "on_screen_caption_en": "மடிமடிக் கொண்டொழுகும் பேதை பிறந்த / குடிமடியும் தன்னினும் முந்து."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Thoongu hugs a fluffy cloud labelled 'Laziness'; behind him a nest shaped like a family home unravels first, before he even notices; then the cloud bursts and he lets go.",
+        "graphics_and_overlays": "Icon flow: 'Hug Laziness ➔ Home Falls First ➔ Everyone Hurts'",
+        "audio_and_sfx": "Gentle cautionary strings + soft chime.",
+        "on_screen_caption_en": "Hug laziness close, and your family's home falls even before you do."
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "At sunrise Thoongu tugs his very first straw tight on a fresh branch, his chicks cheering, then the camera tilts back to the swaying palm to loop into Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #603 · Chapter 61: Unsluggishness'",
+        "audio_and_sfx": "Morning birdsong + hopeful harp finish.",
+        "on_screen_caption_en": "A nest is woven one straw at a time, and lost one nap at a time. 🪺"
+      }
+    ]
+  }
+}

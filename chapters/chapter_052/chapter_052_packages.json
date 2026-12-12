@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 52,
+  "kural_range": [
+    511,
+    520
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 511,
+      "chapter_number": 52,
+      "chapter_name_tamil": "தெரிந்துவினையாடல்",
+      "chapter_name_english": "Selection and Employment",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Why the Herd Picked the River Otter as Trail Captain",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Choose people for important responsibilities only when they carefully weigh both helpful and harmful outcomes and naturally choose what brings real good.",
+      "master_script": {
+        "hook_0_to_3s": "Three forest scouts raced back to the banyan council with news of water.",
+        "story": "Summer heat had shrunk the forest pond, so Elder Elephant sent three scouts to find a safe drinking path. Jackal trotted back grinning about juicy farm melons nearby, ignoring the thorn fence and barking watchdogs. Peacock only admired shiny wet pebbles without checking the sinking mud. River Otter swam both bends, spotted the slippery bank that could trap young calves, and cleared a gentle gravel ford upstream where every creature could drink in peace. Elder Elephant placed the reed collar on Otter right away.",
+        "kural_narration": {
+          "tamil_line1": "நன்மையும் தீமையும் நாடி நலம்புரிந்த",
+          "tamil_line2": "தன்மையான் ஆளப் படும்.",
+          "pronunciation_syllables": "Nan-mai-yum Thee-mai-yum Naa-di Na-lam-pu-rin-dha | Than-mai-yaan Aa-lap Pa-dum",
+          "iso_15919": "naṉmaiyum tīmaiyum nāṭi nalampurinta / taṉmaiyāṉ āḷap paṭum.",
+          "recitation_cadence_note": "Measured, wise storybook cadence (~88 BPM). Balance the twin opening words 'Nanmaiyum · Theemaiyum' like two pans of a scale, flow smoothly through 'naadi nalampurindha', pause briefly at the line break, and land with calm authority on 'Thanmaiyaan aalap padum'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches how to choose someone for an important job: look for the person who examines both the good results and the hidden harms of every choice, and whose very nature loves doing what is truly helpful for all.",
+        "memorable_closing_line": "True leaders weigh every outcome and still choose the path that helps everyone."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush 2.5D illustrated woodland fable with dappled banyan sunlight, warm terracotta dry-season earth, and cool jade-blue river shallows.",
+          "color_palette": [
+            "#2A9D8F (River Ford Jade)",
+            "#E9C46A (Dappled Banyan Gold)",
+            "#E76F51 (Dry Summer Terracotta)",
+            "#264653 (Deep Forest Slate)",
+            "#F4F1DE (Smooth Pebble Cream)"
+          ],
+          "character_design": "Wise grey Elder Elephant with a woven reed captain-collar; sleek chestnut River Otter with alert whiskers; hasty russet Jackal; proud Peacock preening near puddles—expressive animal fable cast with zero humans.",
+          "motion_graphics_and_icons": "Floating wooden balance-scale icons weighing 'Good vs. Harm', paw-print trail map lines glowing green at the gravel ford and red at the thorn fence, and a golden Olai Chuvadi scroll resting over rippling river water."
+        },
+        "audio_direction": {
+          "bgm": "Opens with brisk woodblock and bamboo marimba scout rhythm (102 BPM); shifts to playful bassoon for Jackal and Peacock; brightens into flowing harp and acoustic guitar as Otter maps the gravel ford; transitions at 0:24 to serene carnatic veena and flute; closes with a warm brass-and-strings forest fanfare at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rustling banyan leaves + three quick animal footstep/splash arrivals"
+            },
+            {
+              "time": "0:05",
+              "cue": "Distant farm dog bark + comic boing on Jackal's reckless shortcut map"
+            },
+            {
+              "time": "0:12",
+              "cue": "Crisp river splash + pebbles clicking neatly into place as Otter tests the shallow ford"
+            },
+            {
+              "time": "0:19",
+              "cue": "Gentle elephant rumble of approval + woven reed collar chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful water splash + warm woodland flute flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Rounded storybook sans-serif with deep forest-slate outline, warm cream fill, and '#E9C46A' golden karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Under a towering banyan tree beside a shrinking pond, Jackal, Peacock, and sleek River Otter skitter to a halt before Elder Elephant holding a woven reed captain's collar.",
+            "graphics_and_overlays": "Three glowing paw-and-feather scout badges popping up: '3 SCOUTS · 1 TRAIL CAPTAIN'.",
+            "audio_and_sfx": "Brisk woodblock beat + rustling leaves + curious flute trill.",
+            "on_screen_caption_en": "Three forest scouts raced back with news of water! 🐘🌿"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Split vignette: Jackal points eagerly toward a melon farm fenced with thorns and a barking watchdog, while Peacock admires wet pebbles right next to bubbling ankle-deep mud.",
+            "graphics_and_overlays": "Red warning icons blinking over 'Thorn Fence!' and 'Sinking Mud!'.",
+            "audio_and_sfx": "Playful bassoon stumble + distant bark + mud-bubble pop.",
+            "on_screen_caption_en": "Jackal ignored farm dangers; Peacock missed the sinking mud."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "River Otter dives and checks both riverbanks, marks off the steep slippery mud with driftwood, and nudges smooth flat stones to open a safe, shallow gravel crossing.",
+            "graphics_and_overlays": "Balanced golden scale icon: 'Checked Risks ⚖️ Chose Safe Good!'.",
+            "audio_and_sfx": "Refreshing river current + pebble clicks + bright guitar arpeggio.",
+            "on_screen_caption_en": "Otter weighed every risk and cleared a safe gravel crossing!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Deer fawns and baby elephants drink safely at the shallow ford while Elder Elephant drapes the woven reed captain collar onto Otter's shoulders.",
+            "graphics_and_overlays": "Golden sunbeams rising from the river into a glowing palm-leaf scroll.",
+            "audio_and_sfx": "Warm elephant rumble + gentle harp glissando.",
+            "on_screen_caption_en": "Elder Elephant chose the scout who always seeks real good. 🦦"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls over the sparkling river bend. Each Tamil seer lights up in 4+3 rhythm as a glowing river-pearl bounces across the couplet.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing pearl karaoke highlight + transliteration guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நன்மையும் தீமையும் நாடி நலம்புரிந்த / தன்மையான் ஆளப் படும்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook diagram comes alive: Otter inspects two glowing paths—a thorny shortcut versus a steady stone bridge—and guides the whole forest herd safely across the bridge.",
+            "graphics_and_overlays": "Icon flow: 'See Good & Harm ➔ Love Doing Good ➔ Worthy to Lead!'",
+            "audio_and_sfx": "Warm orchestral strings + soft marimba pulse.",
+            "on_screen_caption_en": "Pick leaders who weigh good and harm and choose what helps all!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "River Otter stands proudly on a smooth boulder wearing the reed collar as forest animals splash happily behind, tilting an ear toward the banyan tree to loop smoothly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #511 · Chapter 52: Selection and Employment'.",
+            "audio_and_sfx": "Uplifting woodland flute and strings cadence + crisp water chime.",
+            "on_screen_caption_en": "True leaders weigh every outcome and choose what helps everyone! 🌊"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 511,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் மற்றும் மு. வரதராசனார் உரைகளின்படி நன்மை-தீமை இரண்டையும் ஆராய்ந்து நன்மையையே விரும்பும் இயல்பை, காட்டு விலங்குகள் நீர்நிலை தேடும் அழகிய விலங்குக் கதையாகக் குழந்தைகளுக்கு எளிமைப்படுத்தியுள்ளது.",
+          "hook_0_to_3s": "ஆலமரத்து சபைக்கு மூன்று காட்டுத் தூதுவர்கள் தண்ணீர்ச் செய்தியோடு ஓடி வந்தார்கள்.",
+          "story": "கோடை வெயிலில் காட்டுக் குளம் வற்றியதால், பாதுகாப்பான நீர்ப்பாதையைக் கண்டறிய மூத்த யானை மூவரை அனுப்பியது. நரி முள்வேலியையும் காவல் நாய்களையும் கவனிக்காமல் தோட்டத்துத் தர்பூசணிப் பாதையைச் சொன்னது. மயிலோ புதைசேற்றை ஆராயாமல் பளபளக்கும் கூழாங்கற்களை மட்டும் புகழ்ந்தது. ஆனால் நீர்நாய் ஆற்றின் இரு வளைவுகளையும் நீந்திப் பார்த்து, கன்றுகள் வழுக்கும் சேற்றுக் கரையைத் தவிர்த்து, எல்லா உயிர்களும் பாதுகாப்பாக நீர் அருந்தும் கூழாங்கல் துறையைச் சீராக்கியது. மூத்த யானை உடனே வழிகாட்டி மாலையை நீர்நாய்க்குச் சூட்டியது.",
+          "kural_recitation": {
+            "tamil_text": "நன்மையும் தீமையும் நாடி நலம்புரிந்த\nதன்மையான் ஆளப் படும்.",
+            "native_pronunciation_guide": "நன்-மை-யும் · தீ-மை-யும் · நா-டி · நலம்-புரிந்-த | தன்-மை-யான் · ஆ-ளப் · படும் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரு பொறுப்பை ஒப்படைக்கும்போது யாரைத் தேர்ந்தெடுக்க வேண்டும் தெரியுமா? ஒரு செயலால் வரும் நன்மையையும் தீமையையும் நன்கு ஆராய்ந்து பார்த்து, எல்லோருக்கும் நன்மை தருவதை மட்டுமே விரும்பிச் செய்யும் இயல்புடையவரையே பொறுப்பில் அமர்த்த வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நன்மை தீமை இரண்டையும் சீர்தூக்கி, நலமான வழியைத் தேர்ந்தெடுப்பவரே சிறந்த பொறுப்பாளர்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "தண்ணீர்ச் செய்தியோடு ஓடி வந்த மூன்று காட்டுத் தூதுவர்கள்! 🐘🌿"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "நரி ஆபத்தைக் கவனிக்கவில்லை; மயில் புதைசேற்றை ஆராயவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நீர்நாய் ஆபத்தை நீக்கிப் பாதுகாப்பான நீர்த்துறையை அமைத்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நன்மையைத் தேர்ந்த நீர்நாய்க்கே வழிகாட்டிப் பொறுப்பு கிடைத்தது! 🦦"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நன்மையும் தீமையும் நாடி நலம்புரிந்த / தன்மையான் ஆளப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நன்மை தீமை ஆராய்ந்து நலமே செய்பவரைப் பொறுப்பில் தேர்ந்தெடுப்போம்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "விளைவுகளை ஆராய்ந்து நன்மை செய்பவரே சிறந்த தலைவர்! 🌊"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 511,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's counsel on testing and selecting trustworthy stewards into a Panchatantra-style woodland animal fable where a river otter weighs both benefits and hazards for the herd.",
+          "hook_0_to_3s": "Three forest scouts raced back to the banyan council with news of water.",
+          "story": "Summer heat had shrunk the forest pond, so Elder Elephant sent three scouts to find a safe drinking path. Jackal trotted back grinning about juicy farm melons nearby, ignoring the thorn fence and barking watchdogs. Peacock only admired shiny wet pebbles without checking the sinking mud. River Otter swam both bends, spotted the slippery bank that could trap young calves, and cleared a gentle gravel ford upstream where every creature could drink in peace. Elder Elephant placed the reed collar on Otter right away.",
+          "kural_recitation": {
+            "tamil_text": "நன்மையும் தீமையும் நாடி நலம்புரிந்த\nதன்மையான் ஆளப் படும்.",
+            "native_pronunciation_guide": "NAN-mai-yum THEE-mai-yum NAA-di NA-lam-pu-rin-dha / THAN-mai-yaan AA-lap PA-dum"
+          },
+          "meaning": "Thiruvalluvar teaches how to choose someone for an important role: select the person who carefully examines both the good results and the hidden harms of an action, and naturally chooses only what brings real good.",
+          "closing_line": "True leaders weigh every outcome and still choose the path that helps everyone.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Three forest scouts raced back with news of water! 🐘🌿"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Jackal ignored farm dangers; Peacock missed the sinking mud."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Otter weighed every risk and cleared a safe gravel crossing!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Elder Elephant chose the scout who always seeks real good. 🦦"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நன்மையும் தீமையும் நாடி நலம்புரிந்த / தன்மையான் ஆளப் படும்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Pick leaders who weigh good and harm and choose what helps all!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "True leaders weigh every outcome and choose what helps everyone! 🌊"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 512,
+      "chapter_number": 52,
+      "chapter_name_tamil": "தெரிந்துவினையாடல்",
+      "chapter_name_english": "Selection and Employment",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "One Giant Pumpkin Won't Feed the Whole School!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Entrust leadership of any project to the person who expands useful resources, nurtures steady growth, and spots problems early before they cause harm.",
+      "master_script": {
+        "hook_0_to_3s": "\"One giant pumpkin won't feed the whole school, Kavin!\"",
+        "story": "Eleven-year-old Kavin wanted to pour the entire watering can onto a single pumpkin vine for Friday's school harvest table. Across the raised bed, his classmate Meera tapped her notebook and challenged him to think bigger. First, she hooked a bamboo gutter to the shed roof so afternoon rain filled two extra barrels. Next, she paired fast-growing spinach and beans beside marigolds so every inch of soil produced fresh greens. Every morning she flipped leaves to move hungry caterpillars away before holes spread. By Friday, four full baskets sat on the table, and Kavin pinned the Garden Captain badge right onto Meera's apron.",
+        "kural_narration": {
+          "tamil_line1": "வாரி பெருக்கி வளம்படுத்து உற்றவை",
+          "tamil_line2": "ஆராய்வான் செய்க வினை.",
+          "pronunciation_syllables": "Vaa-ri Pe-ruk-ki Va-lam-pa-duth-thu Ut-ra-vai | Aa-raay-vaan Sey-ga Vi-nai",
+          "iso_15919": "vāri perukki vaḷampaṭuttu uṟṟavai / ārāyvāṉ ceyka viṉai.",
+          "recitation_cadence_note": "Energetic, constructive cadence (~92 BPM). Articulate the three building actions clearly—'Vaari perukki · valampaduththu · utravai'—pause briefly, and deliver 'aaraayvaan seyga vinai' with crisp, confident clarity."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar lists three skills of a great manager: finding honest ways to bring in more resources, turning those resources into lasting abundance, and watching closely every day to fix troubles early. That is the person who should run the work!",
+        "memorable_closing_line": "Grow the stream, tend the garden, and patch the leaks before they spread."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Bright 2.5D sunlit school-rooftop animation with tactile potting-soil textures, crisp leafy greens, marigold yellows, and playful chalk-style garden blueprints.",
+          "color_palette": [
+            "#40916C (Spinach Leaf Green)",
+            "#FFB703 (Marigold Sun Yellow)",
+            "#219EBC (Rain-Barrel Sky Blue)",
+            "#BC6C25 (Terracotta Planter Clay)",
+            "#FEFAE0 (Chalkboard Cream)"
+          ],
+          "character_design": "Kavin (age 11): rolled-up blue sleeves, holding an oversized tin watering can with theatrical enthusiasm. Meera (age 10): braided hair with a green ribbon, canvas garden apron, holding a pocket field-notebook and wooden ruler—two peers collaborating without adults.",
+          "motion_graphics_and_icons": "Three animated blueprint badges popping up in sequence: '1. Expand Supply (Rain Gutter)', '2. Multiply Growth (Companion Beds)', '3. Prevent Trouble (Leaf Check)', leading into a golden Olai Chuvadi scroll framed by vines."
+        },
+        "audio_direction": {
+          "bgm": "Starts with lively acoustic guitar and clapped cajon banter beat (108 BPM); adds bouncy pizzicato strings and kalimba as Meera's three-step garden system clicks together; shifts at 0:24 to classical Tamil flute and mridangam-lite pulse; finishes with a sunny harvest mandolin chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Tin watering-can slosh + playful notebook tap"
+            },
+            {
+              "time": "0:06",
+              "cue": "Bamboo gutter clicking into place + rainwater trickling into barrels"
+            },
+            {
+              "time": "0:13",
+              "cue": "Crisp leafy sprout pops + gentle leaf-flip rustle"
+            },
+            {
+              "time": "0:20",
+              "cue": "Wicker harvest baskets thudding softly + metal badge pin click"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful acoustic strum + garden breeze chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded font with dark soil-brown outline, cream white fill, and '#FFB703' marigold-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "On a sunny school rooftop garden, 11-year-old Kavin tilts a huge watering can over one tiny pumpkin sprout while 10-year-old Meera holds up her hand and taps her garden notebook.",
+            "graphics_and_overlays": "Speech-burst doodle: '1 GIANT PUMPKIN vs. WHOLE SCHOOL?'",
+            "audio_and_sfx": "Watering-can slosh + crisp acoustic guitar riff.",
+            "on_screen_caption_en": "\"One giant pumpkin won't feed the whole school, Kavin!\" 🎃"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavin scratches his head looking at their single half-empty bucket, while Meera fits a bamboo rain-gutter onto the tool-shed roof to fill two extra blue barrels.",
+            "graphics_and_overlays": "Step 1 badge popping up: 'Step 1: Expand Resources 💧'.",
+            "audio_and_sfx": "Bamboo click + cheerful water-fill glug.",
+            "on_screen_caption_en": "Meera added a rain gutter to double their garden water."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Fast-cut montage: Meera and Kavin plant rows of spinach, beans, and bright marigolds together, then Meera checks beneath leaves at dawn to gently relocate hungry caterpillars.",
+            "graphics_and_overlays": "Badges 2 & 3: 'Step 2: Grow Abundance 🌱 · Step 3: Spot Trouble Early 🔍'.",
+            "audio_and_sfx": "Bouncy kalimba notes + crisp leaf rustles.",
+            "on_screen_caption_en": "She planted rich rows and caught leaf pests before holes spread!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Four overflowing harvest baskets line the school table; Kavin grins with respect and pins the brass 'Garden Captain' badge onto Meera's canvas apron.",
+            "graphics_and_overlays": "Golden marigold petals swirling upward into the Olai Chuvadi scroll.",
+            "audio_and_sfx": "Satisfying badge-pin click + warm rising flute.",
+            "on_screen_caption_en": "Four full baskets! Kavin named Meera the true Garden Captain. 🧺"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant golden Olai Chuvadi unfurls above the lush rooftop garden beds. Each Tamil seer illuminates in 4+3 rhythm with a bouncing golden seed-sprout marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing golden sprout marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and flute backing clear Kural recitation.",
+            "on_screen_caption_en": "வாரி பெருக்கி வளம்படுத்து உற்றவை / ஆராய்வான் செய்க வினை."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Clean three-panel animated wheel showing rain barrels filling, green crops multiplying, and a magnifying glass catching a leaky pipe early so the whole harvest thrives.",
+            "graphics_and_overlays": "Icon trio: 'Grow Supply ➔ Build Plenty ➔ Prevent Problems = Right Leader!'",
+            "audio_and_sfx": "Uplifting strings and light percussion groove.",
+            "on_screen_caption_en": "Give big tasks to those who grow resources, build plenty, and fix risks!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Meera and Kavin clink two fresh carrots together beside the thriving beds as Kavin reaches for the watering can again, framing a clean visual loop back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #512 · Chapter 52: Selection and Employment'.",
+            "audio_and_sfx": "Sunny mandolin-and-flute finish + bright chime.",
+            "on_screen_caption_en": "Grow the stream, tend the garden, and patch leaks early! 🌿✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 512,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "'வாரி பெருக்கி', 'வளம்படுத்து', 'உற்றவை ஆராய்வான்' ஆகிய மூன்று நிர்வாகத் திறன்களையும் பள்ளி மாடித்தோட்டத்தில் இரண்டு நண்பர்கள் தாங்களாகவே விவாதித்து வெற்றிகரமாக அறுவடை செய்யும் கதையாகச் சித்தரிக்கிறது.",
+          "hook_0_to_3s": "\"ஒரே ஒரு பெரிய பூசணிக்காய் முழுப் பள்ளிக்கும் போதாது கவின்!\"",
+          "story": "வெள்ளிக்கிழமை பள்ளி அறுவடை விழாவுக்காகப் பதினொரு வயது கவின் வாளித் தண்ணீர் முழுவதையும் ஒரே ஒரு பூசணிக் கொடிக்கு ஊற்றப் போனான். எதிரே நின்ற தோழி மீரா தன் குறிப்பேட்டைத் தட்டி, இன்னும் புத்திசாலியாக யோசிக்கச் சொன்னாள். முதலில் கூரை மழைநீரை மூங்கில் குழாய் வழியே இரண்டு பீப்பாய்களில் சேமித்தாள். அடுத்து கீரை, அவரை, செண்டுமல்லி என நிலம் முழுக்கச் செழிப்பாகப் பயிரிட்டாள். தினமும் காலையில் இலைகளைப் புரட்டிப் பார்த்துப் புழுக்களை முன்கூட்டியே அகற்றினாள். வெள்ளியன்று நான்கு கூடை காய்கறிகள் நிரம்பியதும், கவின் தோட்டத் தலைவர் வில்லையை மீராவிடமே ஒப்படைத்தான்.",
+          "kural_recitation": {
+            "tamil_text": "வாரி பெருக்கி வளம்படுத்து உற்றவை\nஆராய்வான் செய்க வினை.",
+            "native_pronunciation_guide": "வா-ரி · பெருக்-கி · வளம்-படுத்-து · உற்-றவை | ஆ-ராய்-வான் · செய்-க · வினை (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரு செயலை நிர்வகிப்பவரிடம் மூன்று திறமைகள் இருக்க வேண்டும் என்கிறார் திருவள்ளுவர்: வளம் வரும் வழிகளைப் பெருக்குவது, கிடைத்த வளத்தால் செழிப்பை வளர்ப்பது, வரும் இடையூறுகளை நாள்தோறும் ஆராய்ந்து முன்கூட்டியே நீக்குவது. இத்தகைய திறமைசாலியிடமே பொறுப்பை ஒப்படைக்க வேண்டும்!",
+          "closing_line": "ஊற்றைப் பெருக்கி, தோட்டத்தை வளர்த்து, தடைகளை முன்கூட்டியே களைபவரே சிறந்த செயல்வீரர்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"ஒரே ஒரு பூசணிக்காய் முழுப் பள்ளிக்கும் போதாது கவின்!\" 🎃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மீரா மழைநீர்க் குழாய் அமைத்துத் தண்ணீரை இரட்டிப்பாக்கினாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "செழிப்பாகப் பயிரிட்டு, பூச்சித் தொல்லையையும் முன்கூட்டியே நீக்கினாள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நான்கு கூடை அறுவடை! மீராவே தோட்டத் தலைவர் ஆனாள். 🧺"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வாரி பெருக்கி வளம்படுத்து உற்றவை / ஆராய்வான் செய்க வினை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "வளம் பெருக்கி, செழிப்பாக்கி, தடை நீக்குபவரிடமே பணி ஒப்படைப்போம்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "வளம் பெருக்கித் தடைகளைக் களைபவரே சிறந்த நிர்வாகி! 🌿✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 512,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's three pillars of capable stewardship—expanding revenue/supply ('vaari perukki'), fostering prosperity ('valampaduththu'), and troubleshooting hazards ('utravai aaraayvaan')—into lively school-garden banter between two classmates.",
+          "hook_0_to_3s": "\"One giant pumpkin won't feed the whole school, Kavin!\"",
+          "story": "Eleven-year-old Kavin wanted to pour the entire watering can onto a single pumpkin vine for Friday's school harvest table. Across the raised bed, his classmate Meera tapped her notebook and challenged him to think bigger. First, she hooked a bamboo gutter to the shed roof so afternoon rain filled two extra barrels. Next, she paired fast-growing spinach and beans beside marigolds so every inch of soil produced fresh greens. Every morning she flipped leaves to move hungry caterpillars away before holes spread. By Friday, four full baskets sat on the table, and Kavin pinned the Garden Captain badge right onto Meera's apron.",
+          "kural_recitation": {
+            "tamil_text": "வாரி பெருக்கி வளம்படுத்து உற்றவை\nஆராய்வான் செய்க வினை.",
+            "native_pronunciation_guide": "VAA-ri PE-ruk-ki VA-lam-pa-duth-thu UT-ra-vai / AA-raay-vaan SEY-ga VI-nai"
+          },
+          "meaning": "Thiruvalluvar lists three skills of a capable person in charge: expanding good sources of supply, turning them into steady abundance, and checking daily to solve problems before they grow.",
+          "closing_line": "Grow the stream, tend the garden, and patch the leaks before they spread.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"One giant pumpkin won't feed the whole school, Kavin!\" 🎃"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Meera added a rain gutter to double their garden water."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "She planted rich rows and caught leaf pests before holes spread!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Four full baskets! Kavin named Meera the true Garden Captain. 🧺"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வாரி பெருக்கி வளம்படுத்து உற்றவை / ஆராய்வான் செய்க வினை."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Give big tasks to those who grow resources, build plenty, and fix risks!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Grow the stream, tend the garden, and patch leaks early! 🌿✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 513,
+      "chapter_number": 52,
+      "chapter_name_tamil": "தெரிந்துவினையாடல்",
+      "chapter_name_english": "Selection and Employment",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Silversmith's Four Silent Tests",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "True confidence in choosing someone rests on four steady qualities together: caring loyalty, sound knowledge, calm decisiveness, and freedom from greed.",
+      "master_script": {
+        "hook_0_to_3s": "Four silent tests sat on the silversmith's bench: a bird, a lock, a spark, and a stray coin.",
+        "story": "In old Madurai, Master Silversmith Chellappa needed one trustworthy apprentice to deliver the festival lamp-chest across the river. Without announcing any exam, he watched young Ilan arrive at dawn. First, Ilan gently splinted a pigeon's bruised wing by the doorway. Next, he studied a jammed brass puzzle-latch and slid its hidden pin open without forcing it. When a breeze tipped an oil wick toward dry straw, Ilan calmly scooped sand over the flame in two seconds. Finally, counting travel coppers, Ilan spotted an extra silver coin tucked inside and set it right back on the master's ledger. Chellappa handed Ilan the chest key with complete peace of mind.",
+        "kural_narration": {
+          "tamil_line1": "அன்பறிவு தேற்றம் அவாவின்மை இந்நான்கும்",
+          "tamil_line2": "நன்குடையான் கட்டே தெளிவு.",
+          "pronunciation_syllables": "An-ba-ri-vu Thet-ram A-vaa-vin-mai In-naan-gum | Nan-gu-dai-yaan Kat-te The-li-vu",
+          "iso_15919": "aṉpaṟivu tēṟṟam avāviṉmai innāṉkum / naṉkuṭaiyāṉ kaṭṭē teḷivu.",
+          "recitation_cadence_note": "Clear, jewel-like rhythmic cadence (~88 BPM). Count out the four virtues distinctly across the opening seers—'Anbu-arivu · thetram · avaavinmai · innaangum'—pause lightly, and affirm 'nangudaiyaan katte thelivu' with grounded certainty."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar names the four pillars of a truly trustworthy person: genuine care, sharp knowledge, steady clarity under pressure, and zero greed for what isn't theirs. When someone holds all four firmly, you can trust them without a single doubt!",
+        "memorable_closing_line": "Kind heart, sharp mind, steady nerve, honest hands: trust lives where all four meet."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich 2.5D South Indian heritage workshop illustration glowing with hammered brass, warm oil-lamp amber, cool sterling silver, and sandstone courtyard arches.",
+          "color_palette": [
+            "#D4A373 (Hammered Temple Brass)",
+            "#457B9D (Madurai Indigo Tunic)",
+            "#E63946 (Warm Lamp-Wick Coral)",
+            "#A8DADC (Polished Silver Gleam)",
+            "#1D3557 (Deep Ledger Ink Navy)"
+          ],
+          "character_design": "Master Chellappa: silver-streaked topknot, spectacles perched on nose, observing quietly from his carved wooden desk. Apprentice Ilan (age 12): neat cotton veshti and indigo vest, observant eyes, calm nimble hands.",
+          "motion_graphics_and_icons": "Four glowing brass medallions clicking into a four-leaf seal—Heart (Care), Gear-Key (Knowledge), Steady Shield (Clarity), Open Palm Returning Coin (No Greed)—unlocking the golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Begins with mysterious plucked santoor and soft tabla pulse (96 BPM) like a quiet morning riddle; adds a clear chime as each of the four tests is passed; blossoms at 0:24 into classical Tamil veena and nadaswaram-softened flute; resolves at 0:43 with a noble strings-and-bell cadence.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Four soft metallic chimes across the workbench"
+            },
+            {
+              "time": "0:05",
+              "cue": "Soft pigeon coo + delicate brass puzzle-lock click"
+            },
+            {
+              "time": "0:13",
+              "cue": "Quick oil-flame whoosh + crisp sand-scoop hush extinguishing it cleanly"
+            },
+            {
+              "time": "0:19",
+              "cue": "Silver coin clink placed honestly onto wooden ledger + heavy brass key handover"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear bronze bell ring + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Four-note harmonic chime sealing the four medallions"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Clean heritage serif-rounded hybrid font with deep navy outline, silver-cream fill, and '#D4A373' brass-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Top-down sweep across an old Madurai silversmith's bench at dawn: a bruised pigeon by the sill, a tangled brass puzzle-lock, a flickering oil lamp, and a stray silver coin inside a copper pouch.",
+            "graphics_and_overlays": "Four glowing mystery outlines pulsing 1-2-3-4 across the bench.",
+            "audio_and_sfx": "Mysterious santoor pluck + four crisp metallic chimes.",
+            "on_screen_caption_en": "Four silent tests waited on the silversmith's bench... 🔑✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "While Master Chellappa watches quietly over his ledger, 12-year-old Ilan binds the pigeon's wing with soft cloth, then studies the jammed brass chest latch and slides its hidden pin smoothly open.",
+            "graphics_and_overlays": "Medallions 1 & 2 light up: '1. Kindness (அன்பு) · 2. Knowledge (அறிவு)'.",
+            "audio_and_sfx": "Gentle pigeon coo + satisfying precision lock click.",
+            "on_screen_caption_en": "Ilan helped an injured bird and solved the jammed brass lock."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "A gust tips the oil wick toward dry packing straw; without panicking, Ilan smothers the spark with workshop sand, then counts the travel pouch and places the extra silver coin back on the master's desk.",
+            "graphics_and_overlays": "Medallions 3 & 4 light up: '3. Calm Clarity (தேற்றம்) · 4. Zero Greed (அவாவின்மை)'.",
+            "audio_and_sfx": "Quick flame hush + honest silver coin clink on wood.",
+            "on_screen_caption_en": "He smothered a sudden spark calmly and returned an extra silver coin!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "All four brass medallions lock into a gleaming seal above the festival lamp-chest as Master Chellappa places the heavy brass key directly into Ilan's palm with a quiet nod.",
+            "graphics_and_overlays": "Four-medallion seal opening into the golden Olai Chuvadi scroll.",
+            "audio_and_sfx": "Warm brass key clink + rising bamboo flute melody.",
+            "on_screen_caption_en": "All four virtues together earned the master's complete trust! 🛡️"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls beneath carved Madurai courtyard pillars. Each Tamil seer glows in 4+3 rhythm as a tiny silver lamp-flame marker dances across the words.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing lamp-flame karaoke highlight + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft tabla accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அன்பறிவு தேற்றம் அவாவின்மை இந்நான்கும் / நன்குடையான் கட்டே தெளிவு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Four illuminated pillars rise around Ilan carrying the lamp-chest safely across the river bridge: a glowing heart, an open book, a steady compass, and clean open hands.",
+            "graphics_and_overlays": "Four-pillar label: 'Care + Wisdom + Steady Clarity + No Greed = True Trust!'",
+            "audio_and_sfx": "Noble orchestral strings + gentle river-breeze bells.",
+            "on_screen_caption_en": "Care, wisdom, calm clarity, and zero greed make someone truly trustworthy!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Ilan sets the glowing festival lamp atop the temple riverbank steps at twilight, looking back toward the quiet workshop bench to loop seamlessly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #513 · Chapter 52: Selection and Employment'.",
+            "audio_and_sfx": "Four-note harmonic bell chime + warm acoustic resolution.",
+            "on_screen_caption_en": "Kind heart, sharp mind, steady nerve, honest hands: trust lives here! 🪔"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 513,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அன்பு, அறிவு, தேற்றம் (கலங்காத தெளிவு), அவாவின்மை (பேராசையின்மை) ஆகிய நான்கு பண்புகளையும் பழங்கால மதுரை வெள்ளிப் பட்டறையின் நான்கு மௌனச் சோதனைகளாக விறுவிறுப்பான புதிர்க் கதையாக்கியுள்ளது.",
+          "hook_0_to_3s": "வெள்ளிப் பட்டறை மேசையில் நான்கு மௌனப் புதிர்கள் காத்திருந்தன: ஒரு புறா, ஒரு பூட்டு, ஒரு தீப்பொறி, ஒரு நாணயம்.",
+          "story": "பழைய மதுரையில் திருவிழா விளக்குப் பேழையை ஆற்றைக் கடந்து கொண்டுசெல்ல நம்பகமான சீடன் ஒருவனைத் தேடினார் ஆசான் செல்லப்பா. எந்தத் தேர்வையும் சொல்லாமலே விடிகாலையில் வந்த இளனைக் கவனித்தார். முதலில் வாசலில் அடிபட்ட புறாவின் இறக்கைக்கு இளன் மென்மையாகக் கட்டுப்போட்டான். அடுத்து சிக்கிய பித்தளைப் புதிர்ப்பூட்டின் நுட்பத்தை அறிந்து உடைக்காமல் திறந்தான். காற்றில் சாய்ந்த விளக்குத் திரி வைக்கோல் பக்கம் சென்றதும் பதறாமல் இரண்டே நொடிகளில் மணல் தூவி அணைத்தான். கடைசியில் வழிச்செலவுப் பையில் கூடுதலாக இருந்த வெள்ளி நாணயத்தை உடனே ஆசானின் கணக்குப் பலகையில் திருப்பி வைத்தான். செல்லப்பா முழுத் தெளிவோடு பேழையின் சாவியை இளனிடம் கொடுத்தார்.",
+          "kural_recitation": {
+            "tamil_text": "அன்பறிவு தேற்றம் அவாவின்மை இந்நான்கும்\nநன்குடையான் கட்டே தெளிவு.",
+            "native_pronunciation_guide": "அன்-பறி-வு · தேற்-றம் · அவா-வின்-மை · இந்-நான்-கும் | நன்-குடை-யான் · கட்-டே · தெளி-வு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவரை நம்பிப் பெரிய பொறுப்பை ஒப்படைக்க நான்கு குணங்கள் நிலையாக இருக்க வேண்டும் என்கிறார் திருவள்ளுவர்: உள்ளத்தில் அன்பு, செயலை அறியும் கூர்மையான அறிவு, நெருக்கடியில் கலங்காத தெளிவு, பிறர் பொருளுக்கு ஆசைப்படாத நேர்மை. இந்நான்கும் உடையவரையே தயக்கமின்றித் தேர்ந்தெடுக்கலாம்!",
+          "closing_line": "அன்பான மனம், கூர்மையான அறிவு, கலங்காத உறுதி, நேர்மையான கைகள்: இந்நான்குமே நம்பிக்கையின் அடையாளம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பட்டறை மேசையில் காத்திருந்த நான்கு மௌனச் சோதனைகள்... 🔑✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இளன் புறாவுக்கு உதவினான்; சிக்கிய பித்தளைப் பூட்டையும் திறந்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பதறாமல் தீப்பொறியை அணைத்து, கூடுதல் வெள்ளி நாணயத்தைத் திருப்பி வைத்தான்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "நான்கு நற்குணங்களும் ஆசானுக்கு முழு நம்பிக்கையைத் தந்தன! 🛡️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அன்பறிவு தேற்றம் அவாவின்மை இந்நான்கும் / நன்குடையான் கட்டே தெளிவு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "அன்பு, அறிவு, தெளிவு, ஆசையின்மை கொண்டவரே பொறுப்புக்குத் தகுதியானவர்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "அன்பு, அறிவு, உறுதி, நேர்மை: இந்நான்குமே நம்பிக்கையின் அடிப்படை! 🪔"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 513,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's four-virtue selection test—affection/care ('anbu'), knowledge ('arivu'), clear-headed decisiveness ('thetram'), and non-covetousness ('avaavinmai')—to life as a classic Madurai artisan's four-clue workshop mystery.",
+          "hook_0_to_3s": "Four silent tests sat on the silversmith's bench: a bird, a lock, a spark, and a stray coin.",
+          "story": "In old Madurai, Master Silversmith Chellappa needed one trustworthy apprentice to deliver the festival lamp-chest across the river. Without announcing any exam, he watched young Ilan arrive at dawn. First, Ilan gently splinted a pigeon's bruised wing by the doorway. Next, he studied a jammed brass puzzle-latch and slid its hidden pin open without forcing it. When a breeze tipped an oil wick toward dry straw, Ilan calmly scooped sand over the flame in two seconds. Finally, counting travel coppers, Ilan spotted an extra silver coin tucked inside and set it right back on the master's ledger. Chellappa handed Ilan the chest key with complete peace of mind.",
+          "kural_recitation": {
+            "tamil_text": "அன்பறிவு தேற்றம் அவாவின்மை இந்நான்கும்\nநன்குடையான் கட்டே தெளிவு.",
+            "native_pronunciation_guide": "AN-ba-ri-vu THET-ram A-VAA-vin-mai IN-naan-gum / NAN-gu-dai-yaan KAT-te THE-li-vu"
+          },
+          "meaning": "Thiruvalluvar names four qualities that prove someone can be trusted with important work: genuine care, sound knowledge, calm decisiveness under pressure, and freedom from greed.",
+          "closing_line": "Kind heart, sharp mind, steady nerve, honest hands: trust lives where all four meet.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Four silent tests waited on the silversmith's bench... 🔑✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ilan helped an injured bird and solved the jammed brass lock."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He smothered a sudden spark calmly and returned an extra silver coin!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "All four virtues together earned the master's complete trust! 🛡️"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அன்பறிவு தேற்றம் அவாவின்மை இந்நான்கும் / நன்குடையான் கட்டே தெளிவு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Care, wisdom, calm clarity, and zero greed make someone truly trustworthy!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Kind heart, sharp mind, steady nerve, honest hands: trust lives here! 🪔"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 514,
+      "chapter_number": 52,
+      "chapter_name_tamil": "தெரிந்துவினையாடல்",
+      "chapter_name_english": "Selection and Employment",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Shiny Whistle That Turned Tarun Upside Down!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even after passing every test beforehand, many people change once real authority or duty begins, so true steadiness is proved only in action.",
+      "master_script": {
+        "hook_0_to_3s": "Fweee-peep! One shiny plastic whistle turned the quietest fourth-grader into a one-boy parade.",
+        "story": "Nine-year-old Tarun scored top marks on every Hall Monitor quiz: neatest rule chart, softest indoor voice, and straightest posture in class. Yet the second the silver whistle hung around his neck on Monday morning, everything changed. Puffing out his chest, Tarun marched backward down the corridor blowing triple referee trills and inventing a zigzag express lane past the gym door. Two steps later his heel clipped a rolled yoga mat, launching a crate of foam dodgeballs bouncing down the hall while Tarun landed plop inside the lost-and-found sweater bin, whistle still squeaking peep! Passing the test on paper was easy; staying humble on the actual job was the real test.",
+        "kural_narration": {
+          "tamil_line1": "எனைவகையான் தேறியக் கண்ணும் வினைவகையான்",
+          "tamil_line2": "வேறாகும் மாந்தர் பலர்.",
+          "pronunciation_syllables": "E-nai-va-gai-yaan The-ri-yak Kan-num Vi-nai-va-gai-yaan | Ve-raa-gum Maan-dhar Pa-lar",
+          "iso_15919": "eṉaivakaiyāṉ tēṟiyak kaṇṇum viṉaivakaiyāṉ / vēṟākum māntar palar.",
+          "recitation_cadence_note": "Observant, wryly wise cadence (~88 BPM). Build expectation across 'Enaivagaiyaan · theriyak · kannum', lean into the contrast on 'vinaivagaiyaan', and deliver 'veraagum maandhar palar' with thoughtful, grounded realism."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar shares a sharp real-life truth: someone can pass every single interview and rule-check ahead of time, yet still act completely different once the real power or pressure of the job begins. Wise leaders keep watching how people behave in real action!",
+        "memorable_closing_line": "Passing the quiz is step one, because real character shows up once the job begins."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive 2.5D cartoon school-corridor slapstick with snappy squash-and-stretch motion, glossy hallway tiles, bright locker primaries, and crisp comic motion lines.",
+          "color_palette": [
+            "#FF6B6B (Foam Dodgeball Coral)",
+            "#4ECDC4 (School Locker Mint)",
+            "#FFE66D (Gold Star Quiz Yellow)",
+            "#1A535C (Hallway Slate Teal)",
+            "#F7FFF7 (Crisp Notebook White)"
+          ],
+          "character_design": "Tarun (age 9): neat school polo shirt that goes from tucked-in perfection to lopsided comedy, oversized silver whistle on a red lanyard, clipboard under arm, landing unharmed in a fluffy mountain of colorful lost-and-found sweaters.",
+          "motion_graphics_and_icons": "A+ quiz checkmarks morphing into swirling dizzy whistle-notes, cartoon zigzag tape arrows across the corridor floor, bouncing foam balls, and a golden Olai Chuvadi scroll hovering calmly above the comedy."
+        },
+        "audio_direction": {
+          "bgm": "Starts with a jaunty brass-and-snare marching riff (114 BPM) interrupted by comic whistle trills; accelerates with pizzicato strings and xylophone tumbles during the dodgeball domino mishap; settles at 0:24 into poised classical Tamil veena and flute; wraps at 0:43 with a cheerful, self-aware clarinet wink.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp referee whistle 'Fweee-peep!' + snare drum rimshot"
+            },
+            {
+              "time": "0:06",
+              "cue": "Crisp rubber-stamp '100% PASS!' chime + swaggering marching footsteps"
+            },
+            {
+              "time": "0:13",
+              "cue": "Yoga-mat slip 'whoop!' + cascading popcorn-boings of twenty foam dodgeballs"
+            },
+            {
+              "time": "0:19",
+              "cue": "Soft fabric 'plop!' into sweater bin + tiny tired whistle squeak"
+            },
+            {
+              "time": "0:24",
+              "cue": "Serene bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Playful clarinet cadence + tidy clipboard click"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bouncy bold comic-sans-rounded font with deep teal outline, crisp white fill, and '#FFE66D' bright yellow karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of a gleaming silver whistle around 9-year-old Tarun's neck as he puffs his cheeks and marches backward down the school hallway like a grand parade marshal.",
+            "graphics_and_overlays": "Comic sound burst: 'FWEEE-PEEP! 🎺'",
+            "audio_and_sfx": "Loud referee whistle trill + jaunty marching snare.",
+            "on_screen_caption_en": "Fweee-peep! One shiny whistle changed quiet Tarun fast! 🎺✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Flashback card shows calm Tarun acing every Hall Monitor rule test with gold stars—then snap-cut to Monday morning where he waves a clipboard directing bewildered kids in absurd triple zigzags.",
+            "graphics_and_overlays": "Split tag: 'On the Quiz: 100% Calm ✅ · With the Whistle: Bossy Zigzags! 🌀'",
+            "audio_and_sfx": "Gold-star ding morphing into comical tuba strut.",
+            "on_screen_caption_en": "Tarun aced every calm rule quiz, then invented bossy zigzag lanes!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Marching backward without looking, Tarun's heel hooks a rolled yoga mat, tipping a gym basket of bright coral foam balls bouncing everywhere as he tumbles softly into the sweater bin!",
+            "graphics_and_overlays": "Cartoon domino trail: 'Mat ➔ Foam Balls ➔ Sweater Bin PLOP!'",
+            "audio_and_sfx": "Xylophone slip + rapid rubber-ball boings + soft fabric thump.",
+            "on_screen_caption_en": "Marching backward, he tripped and landed in the sweater bin! 🧶"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Sitting with a fuzzy striped sleeve on his head, Tarun chuckles sheepishly, tucks the whistle into his pocket, and starts picking up foam balls calmly alongside his classmates.",
+            "graphics_and_overlays": "Tiny whistle squeak bubble floating up and opening the golden scroll.",
+            "audio_and_sfx": "Tiny humble whistle 'peep' + warm flute transition.",
+            "on_screen_caption_en": "Passing tests is easy; staying steady on the real job is harder!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous golden Olai Chuvadi unfurls across the sunlit school courtyard window. Each Tamil seer lights up in 4+3 rhythm with a bouncing golden star karaoke marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing gold-star marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "எனைவகையான் தேறியக் கண்ணும் வினைவகையான் / வேறாகும் மாந்தர் பலர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Two side-by-side storybook frames: Frame 1 shows a neat test paper full of checkmarks; Frame 2 shows Tarun now walking forward calmly, holding the door open for younger kids without blowing the whistle once.",
+            "graphics_and_overlays": "Visual equation: 'Pre-Tests Passed ≠ Job Finished ➔ Watch Real Action!'",
+            "audio_and_sfx": "Warm strings and steady marimba rhythm.",
+            "on_screen_caption_en": "Even after every test, real duties reveal how people truly act!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Tarun straightens his monitor badge with a humble grin and holds up the silver whistle cleanly at chest level, matching Scene 1's framing for a seamless loop.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #514 · Chapter 52: Selection and Employment'.",
+            "audio_and_sfx": "Bright clarinet-and-strings finish + single crisp bell ding.",
+            "on_screen_caption_en": "Passing the quiz is step one; real character shows on the job! ⭐"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 514,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "எல்லாத் தேர்வுகளிலும் தேர்ச்சி பெற்ற பிறகும் பதவி கைக்கு வந்ததும் மாறிவிடும் மனித இயல்பை, பள்ளிக்கூட வழித்தடக் கண்காணிப்பாளர் ஊதல் (whistle) பெற்ற சிறுவனின் நகைச்சுவைச் சம்பவமாகக் குழந்தைகளுக்கு ஏற்றவாறு வழங்குகிறது.",
+          "hook_0_to_3s": "பீப்-பீப்! பளபளக்கும் ஒரே ஒரு ஊதல் நான்காம் வகுப்பின் அமைதியான சிறுவனைத் தலைகீழாக மாற்றிவிட்டது.",
+          "story": "ஒன்பது வயது தருண் பள்ளி வரிசைக் கண்காணிப்பாளர் தேர்வில் முதல் மதிப்பெண் வாங்கியிருந்தான்: அழகான விதிமுறைப் பட்டியல், மென்மையான குரல், நேர்த்தியான நடை! ஆனால் திங்கட்கிழமை காலையில் கழுத்தில் வெள்ளி ஊதல் தொங்கிய அடுத்த நொடியே தருண் மாறிப்போனான். நெஞ்சை நிமிர்த்திப் பின்னோக்கி நடந்துகொண்டே தொடர்ச்சியாக ஊதலை ஊதி, வளைந்து செல்லும் புதிய பாதைக் கட்டளைகளைப் போட்டான். இரண்டே அடியில் சுருட்டி வைத்திருந்த பாயில் கால் தடுக்கி, பஞ்சுப் பந்துக் கூடை சரிந்து உருள, தருண் நேராகத் தொலைந்த ஆடைகள் கூடையில் பொத்தென்று விழுந்தான்! தாள் தேர்வில் வெல்வது எளிது; பொறுப்பில் அடக்கமாகச் செயல்படுவதே உண்மையான தேர்வு.",
+          "kural_recitation": {
+            "tamil_text": "எனைவகையான் தேறியக் கண்ணும் வினைவகையான்\nவேறாகும் மாந்தர் பலர்.",
+            "native_pronunciation_guide": "எனை-வகை-யான் · தேறி-யக் · கண்-ணும் · வினை-வகை-யான் | வே-றா-கும் · மாந்-தர் · பலர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒருவரை எத்தனை வழிகளில் சோதித்துத் தேர்ந்தெடுத்த பிறகும், நிஜமான பதவியும் செயலும் கைக்கு வந்ததும் குணம் மாறி வேறுபட்டு நடப்பவர்கள் உலகில் பலர் உண்டு என்கிறார் திருவள்ளுவர். எனவே பொறுப்பில் இறங்கிய பிறகும் செயலைக் கவனிக்க வேண்டும்!",
+          "closing_line": "தேர்வில் வெல்வது முதல் படி மட்டுமே; பொறுப்பில் நிலைத்து நிற்பதே உண்மையான பண்பு.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பீப்-பீப்! ஒரே ஒரு ஊதல் அமைதியான தருணை மாற்றிவிட்டதே! 🎺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தேர்வில் முதல் இடம் பெற்ற தருண், பதவி வந்ததும் அலட்டலானான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "பின்னோக்கி நடந்து தடுக்கி, நேராகத் துணிக் கூடையில் விழுந்தான்! 🧶"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தேர்வில் வெல்வது எளிது; பணியில் நிதானமாக இருப்பதே சிறப்பு!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எனைவகையான் தேறியக் கண்ணும் வினைவகையான் / வேறாகும் மாந்தர் பலர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பல சோதனைகளில் தேறினாலும், செயலில் இறங்கும்போது மாறுபவர் பலர்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "தேர்வை விட, செயலில் காட்டும் நிதானமே உண்மையான தகுதி! ⭐"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 514,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures Thiruvalluvar's insight that many who pass every preliminary test still change once placed in office ('vinaivagaiyaan veraagum maandhar palar') through a lighthearted school hall-monitor slapstick mishap.",
+          "hook_0_to_3s": "Fweee-peep! One shiny plastic whistle turned the quietest fourth-grader into a one-boy parade.",
+          "story": "Nine-year-old Tarun scored top marks on every Hall Monitor quiz: neatest rule chart, softest indoor voice, and straightest posture in class. Yet the second the silver whistle hung around his neck on Monday morning, everything changed. Puffing out his chest, Tarun marched backward down the corridor blowing triple referee trills and inventing a zigzag express lane past the gym door. Two steps later his heel clipped a rolled yoga mat, launching a crate of foam dodgeballs bouncing down the hall while Tarun landed plop inside the lost-and-found sweater bin, whistle still squeaking peep! Passing the test on paper was easy; staying humble on the actual job was the real test.",
+          "kural_recitation": {
+            "tamil_text": "எனைவகையான் தேறியக் கண்ணும் வினைவகையான்\nவேறாகும் மாந்தர் பலர்.",
+            "native_pronunciation_guide": "E-nai-va-gai-yaan THE-ri-yak KAN-num VI-nai-va-gai-yaan / VE-raa-gum MAAN-dhar PA-lar"
+          },
+          "meaning": "Thiruvalluvar warns that even after someone passes every kind of test beforehand, many people change once real power or real duty is in their hands. True steadiness shows in action!",
+          "closing_line": "Passing the quiz is step one, because real character shows up once the job begins.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Fweee-peep! One shiny whistle changed quiet Tarun fast! 🎺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Tarun aced every calm rule quiz, then invented bossy zigzag lanes!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Marching backward, he tripped and landed in the sweater bin! 🧶"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Passing tests is easy; staying steady on the real job is harder!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "எனைவகையான் தேறியக் கண்ணும் வினைவகையான் / வேறாகும் மாந்தர் பலர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even after every test, real duties reveal how people truly act!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Passing the quiz is step one; real character shows on the job! ⭐"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 515,
+      "chapter_number": 52,
+      "chapter_name_tamil": "தெரிந்துவினையாடல்",
+      "chapter_name_english": "Selection and Employment",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Best Friend vs. Best Knot-Tier on a Windy Evening",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Assign demanding tasks to those who truly know the craft and patiently endure difficulties, never simply out of personal fondness or favoritism.",
+      "master_script": {
+        "hook_0_to_3s": "Should you pick your best friend to tie the tallest lantern before a windy night?",
+        "story": "Evening wind swept across the courtyard tiles as twelve-year-old Nila prepared the tall bamboo star-lantern for Karthigai dusk. Her best friend Rohini, who shared every mango slice and secret joke at school, waved eagerly to tie the rooftop pole—even though Rohini's loose bow knots slipped apart at the first tug. On the steps sat quiet neighbor Dev, waxing hemp twine, testing the bamboo grain, and retying a stubborn cross-joint three times against the chill breeze without a single sigh. Nila invited Rohini to paint glowing rangoli borders beside her, and entrusted the high roof lashing to Dev, whose practiced knots held steady all night long.",
+        "kural_narration": {
+          "tamil_line1": "அறிந்தாற்றிச் செய்கிற்பாற்கு அல்லால் வினைதான்",
+          "tamil_line2": "சிறந்தானென்று ஏவற்பாற் றன்று.",
+          "pronunciation_syllables": "A-rin-dhaat-rich Sey-gir-paar-ku Al-laal Vi-nai-dhaan | Si-ran-dhaan-en-dru E-var-paat Ran-dru",
+          "iso_15919": "aṟintāṟṟic ceykiṟpāṟku allāl viṉaitāṉ / ciṟantāṉeṉṟu ēvaṟpāṟ ṟaṉṟu.",
+          "recitation_cadence_note": "Calm, discerning twilight cadence (~88 BPM). Give crisp strength to 'Arindhaatrich · seygirpaarku · allaal', pause lightly after 'vinaidhaan', and finish 'sirandhaanendru evarpaat randru' with gentle, fair-minded conviction."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar draws a clear boundary between friendship and tough responsibility: give demanding work only to someone who understands the method and patiently pushes through obstacles, not simply to someone because they are our favorite friend!",
+        "memorable_closing_line": "Affection makes wonderful friends, while real skill and patience finish tough work."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Serene 2.5D twilight slice-of-life courtyard animation with warm terracotta floor tiles, fluttering indigo evening breeze ribbons, glowing paper star-lanterns, and tactile bamboo-and-twine craft detail.",
+          "color_palette": [
+            "#F4A261 (Lantern Paper Amber)",
+            "#2B2D42 (Twilight Courtyard Indigo)",
+            "#8AB17D (Fresh Bamboo Sage)",
+            "#E76F51 (Rangoli Vermilion)",
+            "#EDF2F4 (Evening Starlight White)"
+          ],
+          "character_design": "Nila (age 12): thoughtful observant expression, mustard-gold kurta, holding the tall bamboo star-lantern frame. Rohini (age 12): cheerful grin, paint-dabbed fingers, bouncy ponytail. Dev (age 12): calm focused eyes, waxed twine spool in pocket, deft practiced hands.",
+          "motion_graphics_and_icons": "Close-up knot comparison overlay ('Loose Bow Knot ❌ vs. Waxed Square Lashing ✅'), subtle wind-gust streamlines testing the rooftop pole, and a golden Olai Chuvadi scroll glowing beside the lit star-lantern."
+        },
+        "audio_direction": {
+          "bgm": "Opens with a gentle evening breeze pad and plucked acoustic guitar harmonics (92 BPM); weaves in quiet tabla-tarang taps matching Dev's patient knot-tying; transitions at 0:24 to warm classical Tamil veena and bansuri flute; concludes at 0:43 with a peaceful glowing string chord.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Evening courtyard wind gust + fluttering paper lantern rustle"
+            },
+            {
+              "time": "0:06",
+              "cue": "Loose ribbon slipping 'fwoop' vs. crisp waxed-twine pull-tight creak"
+            },
+            {
+              "time": "0:14",
+              "cue": "Bamboo joint locking firmly + chalk brush swirl on courtyard tile"
+            },
+            {
+              "time": "0:20",
+              "cue": "Strong evening gust whistling harmlessly past the rock-steady lit star-lantern"
+            },
+            {
+              "time": "0:24",
+              "cue": "Soft temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm acoustic harmonic chime under gentle evening crickets"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Clean rounded storybook font with twilight-indigo outline, soft starlight-white fill, and '#F4A261' warm lantern-amber karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Dusk breeze ripples across a Tamil courtyard roof as 12-year-old Nila steadies a tall bamboo star-lantern between cheerful best friend Rohini and quiet knot-maker Dev.",
+            "graphics_and_overlays": "Gentle floating prompt: 'FAVORITE FRIEND or SKILLED HANDS? 🏮💨'",
+            "audio_and_sfx": "Breezy bamboo chime + fluttering lantern paper.",
+            "on_screen_caption_en": "Should your best friend tie the tall lantern on a windy night? 🏮"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Rohini laughs and ties a quick floppy shoelace bow on a spare stick—one light breeze tugs it right open! Nearby, quiet Dev patiently waxes hemp twine and tests the bamboo pole's balance.",
+            "graphics_and_overlays": "Close-up inset: 'Slipping Bow Knot vs. Waxed Square Knot'.",
+            "audio_and_sfx": "Soft string slip vs. taut hemp twine cinch.",
+            "on_screen_caption_en": "Best friend Rohini's knots slipped, while quiet Dev waxed strong twine."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Dev reties a tricky cross-joint three times in the cool wind until it refuses to budge; Nila hands Rohini the bright rangoli brushes and entrusts the tall roof pole to Dev.",
+            "graphics_and_overlays": "Two glowing role tags: 'Dev: Know-How + Patience · Rohini: Joyful Art!'",
+            "audio_and_sfx": "Firm bamboo click + warm acoustic guitar chord.",
+            "on_screen_caption_en": "Nila chose Dev's practiced patience to lash the tall roof frame!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "As night wind sweeps across the rooftops, the lit star-lantern shines rock-steady overhead while all three kids admire it above freshly painted rangoli swirls.",
+            "graphics_and_overlays": "Lantern light beams rising smoothly into the golden Olai Chuvadi scroll.",
+            "audio_and_sfx": "Breeze whoosh + steady lantern glow chime.",
+            "on_screen_caption_en": "Skill and patient grit kept the lantern shining through the wind! 🌟"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi unfurls against the indigo starlit sky beside the glowing bamboo star-lantern. Each Tamil seer lights up in 4+3 rhythm with a warm flame-dot marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing lantern-glow marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft bansuri accompanying clear Kural recitation.",
+            "on_screen_caption_en": "அறிந்தாற்றிச் செய்கிற்பாற்கு அல்லால் வினைதான் / சிறந்தானென்று ஏவற்பாற் றன்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Warm illustrated diptych: on one side, friends sharing mango slices and laughter; on the other, a skilled builder calmly anchoring a bridge cable against wind and rain.",
+            "graphics_and_overlays": "Clear takeaway banner: 'Entrust Work by Know-How & Endurance, Not Favoritism!'",
+            "audio_and_sfx": "Gentle uplifting strings + soft tabla pulse.",
+            "on_screen_caption_en": "Give tough jobs to true skill and patience, never just favoritism!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Nila, Rohini, and Dev stand together on the breezy courtyard terrace looking up at the steady star-lantern as evening wind rustles its tassels, looping smoothly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #515 · Chapter 52: Selection and Employment'.",
+            "audio_and_sfx": "Peaceful guitar harmonic finish + soft twilight bell.",
+            "on_screen_caption_en": "Affection makes sweet friends; skill and patience finish tough work! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 515,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "அறிவும் இடையூறு தாங்கும் பொறுமையும் உள்ளவரிடமே பணியை ஒப்படைக்க வேண்டுமே தவிர, 'நமக்குப் பிடித்தவர்' என்ற பாசத்தால் ஒப்படைக்கக் கூடாது என்ற குறள் கருத்தைக் கார்த்திகை மாலை நட்சத்திரக் கூண்டு கட்டும் இயல்பான காட்சியாக விவரிக்கிறது.",
+          "hook_0_to_3s": "காற்று வீசும் மாலையில் உயரமான நட்சத்திர விளக்கைக் கட்ட உங்கள் நெருங்கிய தோழியைத் தேர்ந்தெடுப்பீர்களா?",
+          "story": "கார்த்திகை மாலைக் காற்று முற்றத்தில் வீசத் தொடங்கியபோது, பன்னிரண்டு வயது நிலா உயரமான மூங்கில் நட்சத்திர விளக்கைக் கூரையில் கட்டத் தயாரானாள். மாங்காய்த் துண்டுகளையும் இரகசிய நகைச்சுவைகளையும் பகிர்ந்துகொள்ளும் அவளுடைய உயிர்த் தோழி ரோகிணி ஆர்வமாகக் கை தூக்கினாள்; ஆனால் ரோகிணி போட்ட தளர்வான முடிச்சு முதல் இழுப்பிலேயே அவிழ்ந்துவிட்டது. படிக்கட்டில் அமர்ந்திருந்த அமைதியான பக்கத்து வீட்டுச் சிறுவன் தேவ், சணல் கயிற்றில் மெழுகு தடவி, மூங்கிலின் வலிமையைச் சரிபார்த்து, குளிர் காற்றிலும் சலிக்காமல் மூன்று முறை உறுதியாக முடிச்சுப் போட்டான். நிலா ரோகிணியை வண்ணக் கோலமிட அழைத்துக்கொண்டு, உயரமான விளக்குக் கம்பத்தைக் கட்டும் பொறுப்பைத் தேவ்விடம் ஒப்படைத்தாள். இரவு முழுவதும் காற்றிலும் விளக்கு அசையாமல் சுடர்விட்டது.",
+          "kural_recitation": {
+            "tamil_text": "அறிந்தாற்றிச் செய்கிற்பாற்கு அல்லால் வினைதான்\nசிறந்தானென்று ஏவற்பாற் றன்று.",
+            "native_pronunciation_guide": "அறிந்-தாற்-றிச் · செய்-கிற்-பாற்கு · அல்-லால் · வினை-தான் | சிறந்-தானென்-று · ஏ-வற்-பாற் · றன்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரு செயலைச் செய்யும் வழிமுறையை நன்கு அறிந்து, இடையில் வரும் சிரமங்களையும் பொறுமையோடு தாங்கி முடிக்கும் திறமை உள்ளவரிடம்தான் அந்தப் பொறுப்பை ஒப்படைக்க வேண்டும்; 'இவர் எனக்கு மிகவும் பிடித்தவர்' என்ற பாசத்திற்காக மட்டுமே ஒரு பணியை ஒப்படைக்கக் கூடாது என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "அன்பு இனிய நட்பை வளர்க்கும்; அறிவும் பொறுமையுமே கடினமான பணியை முடிக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "காற்று வீசும் மாலையில் உயரமான விளக்கை யார் கட்டுவது? 🏮"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தோழி ரோகிணியின் முடிச்சு அவிழ்ந்தது; தேவ் உறுதியாகக் கயிறு திரித்தான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நிலா திறமையும் பொறுமையும் கொண்ட தேவ்விடமே பொறுப்பைத் தந்தாள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அறிவும் பொறுமையும் இரவுக் காற்றிலும் விளக்கை நிலையாக நிறுத்தின! 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிந்தாற்றிச் செய்கிற்பாற்கு அல்லால் வினைதான் / சிறந்தானென்று ஏவற்பாற் றன்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பாசத்தை விட, அறிவும் தாங்கும் திறனுமே பணிக்கு அடிப்படை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "அன்பு நட்பை வளர்க்கும்; அறிவும் பொறுமையுமே பணியை முடிக்கும்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 515,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Thiruvalluvar's distinction between personal affection ('sirandhaanendru') and proven capability plus endurance ('arindhaatrich seygirpaarku') through a quiet Karthigai twilight lantern-tying moment among neighborhood kids.",
+          "hook_0_to_3s": "Should you pick your best friend to tie the tallest lantern before a windy night?",
+          "story": "Evening wind swept across the courtyard tiles as twelve-year-old Nila prepared the tall bamboo star-lantern for Karthigai dusk. Her best friend Rohini, who shared every mango slice and secret joke at school, waved eagerly to tie the rooftop pole—even though Rohini's loose bow knots slipped apart at the first tug. On the steps sat quiet neighbor Dev, waxing hemp twine, testing the bamboo grain, and retying a stubborn cross-joint three times against the chill breeze without a single sigh. Nila invited Rohini to paint glowing rangoli borders beside her, and entrusted the high roof lashing to Dev, whose practiced knots held steady all night long.",
+          "kural_recitation": {
+            "tamil_text": "அறிந்தாற்றிச் செய்கிற்பாற்கு அல்லால் வினைதான்\nசிறந்தானென்று ஏவற்பாற் றன்று.",
+            "native_pronunciation_guide": "A-rin-DHAAT-rich SEY-gir-paar-ku AL-laal VI-nai-dhaan / SI-ran-dhaan-en-dru E-var-paat RAN-dru"
+          },
+          "meaning": "Thiruvalluvar teaches that demanding work should be given only to someone who truly knows how to do it and patiently endures obstacles—never merely because someone is our favorite friend.",
+          "closing_line": "Affection makes wonderful friends, while real skill and patience finish tough work.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Should your best friend tie the tall lantern on a windy night? 🏮"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Best friend Rohini's knots slipped, while quiet Dev waxed strong twine."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Nila chose Dev's practiced patience to lash the tall roof frame!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Skill and patient grit kept the lantern shining through the wind! 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "அறிந்தாற்றிச் செய்கிற்பாற்கு அல்லால் வினைதான் / சிறந்தானென்று ஏவற்பாற் றன்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Give tough jobs to true skill and patience, never just favoritism!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Affection makes sweet friends; skill and patience finish tough work! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 516,
+      "chapter_number": 52,
+      "chapter_name_tamil": "தெரிந்துவினையாடல்",
+      "chapter_name_english": "Selection and Employment",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Three Boats, One Rising Tide: The River Master's Secret",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Wise leadership means studying the person's skill, studying the nature of the task, and acting at the exact moment when person, task, and timing align.",
+      "master_script": {
+        "hook_0_to_3s": "At dawn on the river dock, three boats sat still while Boatman Muthu watched a stone post.",
+        "story": "Twelve-year-old apprentice Velan wanted to push the heavy bamboo timber-raft into the Kaveri right away with whoever stood closest. Master Boatman Muthu raised one calm hand toward the swirling bend. Light-footed Kannan was quick with tiny mail canoes, while broad-shouldered Senthil knew how to steer heavy timber. Even Senthil, though, needed high water over the hidden rocks. When the morning tide finally kissed the carved mark on the stone post, Muthu nodded to Senthil. Oar steady and water deep, the heavy raft glided cleanly across to the far bank without a single scrape.",
+        "kural_narration": {
+          "tamil_line1": "செய்வானை நாடி வினைநாடிக் காலத்தோடு",
+          "tamil_line2": "எய்த உணர்ந்து செயல்.",
+          "pronunciation_syllables": "Sey-vaa-nai Naa-di Vi-nai-naa-dik Kaa-lath-thoa-du | Ey-dha U-narn-dhu Se-yal",
+          "iso_15919": "ceyvāṉai nāṭi viṉaināṭik kālattōṭu / eyta uṇarntu ceyal.",
+          "recitation_cadence_note": "Measured, steady river-rhythm (~88 BPM). Articulate the three-fold inquiry clearly across Line 1 ('Seyvaanai naadi · vinainaadik · kaalaththodu'), take a poised breath, and land smoothly and decisively on 'eydha unarndhu seyal'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches a three-part secret for getting any important job done right: first understand the person's strengths, next understand what the task truly requires, and finally match both to the right moment before setting off!",
+        "memorable_closing_line": "Match the right person with the right task at just the right moment."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Painterly 2.5D/3D South Indian riverbank dawn aesthetic with misty golden morning light, textured bamboo rafts, carved stone tide-markers, and shimmering emerald river currents.",
+          "color_palette": [
+            "#1B9AAA (Kaveri Morning Teal)",
+            "#F4A261 (Sunrise Riverbank Amber)",
+            "#8D6E63 (Seasoned Bamboo Umber)",
+            "#E9C46A (Tide-Marker Sandstone Gold)",
+            "#264653 (Deep Current Slate)"
+          ],
+          "character_design": "Velan (age 12): eager river apprentice in rolled cotton dhoti-shorts and indigo vest holding a mooring rope. Master Muthu: weathered, observant ferry master with silver-streaked hair and cotton towel over shoulder. Senthil: sturdy timber oarsman; Kannan: agile courier youth.",
+          "motion_graphics_and_icons": "Three interlocking glowing rings above the river ('Who?' + 'What Task?' + 'Right Time?'), rising water-level line on the carved stone post, and golden Olai Chuvadi scroll floating over gentle river ripples."
+        },
+        "audio_direction": {
+          "bgm": "Opens with tranquil morning bamboo flute, soft tanpura drone, and lapping river water (92 BPM); adds gentle mridangam and plucked strings at 0:11 as the tide rises; transitions at 0:24 to classical veena and nadaswaram warmth for the Kural; resolves in a confident, flowing acoustic finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Gentle dawn river lap + distant egret call + wooden boat creak"
+            },
+            {
+              "time": "0:05",
+              "cue": "Taut coir rope tug + swirling water eddy whoosh"
+            },
+            {
+              "time": "0:12",
+              "cue": "Three soft wooden chimes marking oarsman, raft, and rising tide line"
+            },
+            {
+              "time": "0:18",
+              "cue": "Smooth oar dip + deep resonant glide through calm water"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell chime + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Clean wooden hull touch at far dock + bright morning chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Crisp rounded sans-serif font with deep river-slate outline, warm cream fill, and '#E9C46A' / '#1B9AAA' sunrise-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Misty golden dawn at a stone river landing: three wooden boats bob quietly while Master Muthu studies a carved stone tide-post in the swirling water.",
+            "graphics_and_overlays": "Subtle glowing water-level line pulsing on the carved stone marker.",
+            "audio_and_sfx": "Lapping river water + soft bamboo flute note + wooden hull creak.",
+            "on_screen_caption_en": "Three boats sat waiting at dawn while Muthu watched the tide. 🛶"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Twelve-year-old Velan tugs impatiently on a heavy bamboo timber-raft rope, pointing toward shallow rocks jutting out of the fast current, while Muthu raises a calm hand.",
+            "graphics_and_overlays": "Dotted warning ripple around submerged rocks: 'Heavy Raft + Low Tide = Scrape!'",
+            "audio_and_sfx": "Rope creak + rushing shallow-water swirl + gentle tabla tap.",
+            "on_screen_caption_en": "Velan wanted to launch the heavy raft right away—with anyone!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Muthu compares agile Kannan by a light mail canoe and sturdy Senthil beside the heavy timber raft, waiting until rising river water reaches the top line on the stone post.",
+            "graphics_and_overlays": "Three badges clicking together: 'Skilled Doer' + 'Right Task' + 'Ripe Timing'.",
+            "audio_and_sfx": "Three warm wooden marimba chimes + rising water shimmer.",
+            "on_screen_caption_en": "Sturdy Senthil fit the heavy raft, and high tide cleared the rocks."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "At Muthu's nod, Senthil poles the heavy raft smoothly across the deep golden current while Velan watches the clean wake ripple upward into a glowing palm-leaf scroll.",
+            "graphics_and_overlays": "Golden wake trail forming three linked circles unfurling the scroll.",
+            "audio_and_sfx": "Smooth oar dip + warm flute swell rising into scroll chime.",
+            "on_screen_caption_en": "Right person, right work, right moment: the raft glided straight across!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll hovers above the sunlit river bend. Each Tamil seer lights up in 4+3 cadence with a golden oar-ripple karaoke marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable bounce marker + transliteration strip.",
+            "audio_and_sfx": "Classical veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "செய்வானை நாடி வினைநாடிக் காலத்தோடு / எய்த உணர்ந்து செயல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split-screen storybook vignettes: a gardener planting seeds as first monsoon clouds arrive, a relay runner passing a baton in stride, and Senthil docking the raft safely.",
+            "graphics_and_overlays": "Clean visual equation: 'Know the Doer + Know the Deed + Pick the Right Time = Success!'",
+            "audio_and_sfx": "Warm acoustic strings + light rhythmic percussion.",
+            "on_screen_caption_en": "Study the doer, study the task, and act when the timing fits both!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Velan ties the mail canoe neatly at the morning dock beside the stone tide-post as sunrise bathes the river in gold, framing back toward the quiet boats of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #516 · Chapter 52: Selection and Employment'.",
+            "audio_and_sfx": "Gentle river chime + serene acoustic guitar and flute cadence.",
+            "on_screen_caption_en": "Match the right person with the right task at just the right moment. 🌅"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 516,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "காவிரிக் கரையின் விடியற்காலை பரிசல் துறையையும் நீர்மட்டக் கல் குறியீட்டையும் கொண்டு, 'செய்வான்', 'வினை', 'காலம்' ஆகிய மூன்றையும் பொருத்திச் செயல்படும் திருவள்ளுவரின் ஆட்சித் திறனைக் குழந்தைகளுக்கு எளிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "விடியற்காலை ஆற்றங்கரைத் துறையில் மூன்று படகுகள் அசையாமல் நிற்க, படகோட்டி முத்து நீர்மட்டக் கல்லையே கூர்ந்து பார்த்தார்.",
+          "story": "பன்னிரண்டு வயது வேலனுக்குக் கனமான மூங்கில் தெப்பத்தை உடனே யாராவது ஒருவரோடு ஆற்றில் இறக்கிவிட ஆசை. ஆனால் முத்து சுழன்றோடும் பாறை வளைவைச் சுட்டிக்காட்டி அமைதியாகக் கையை உயர்த்தினார். சுறுசுறுப்பான கண்ணன் சிறிய அஞ்சல் படகுக்கு ஏற்றவன்; வலிமையான செந்திலோ கனமான மரத் தெப்பத்தைச் செலுத்தத் தெரிந்தவன். செந்திலுக்கும்கூடப் பாறைகள் மூழ்கும் அளவு நீர்மட்டம் உயர வேண்டும். கல்லில் செதுக்கிய கோட்டை வெள்ளம் தொட்டதும் முத்து செந்திலைப் பார்த்துத் தலையசைத்தார்; தெப்பம் ஒரு பாறையில்கூட உரசாமல் அக்கரைக்குச் சீராகச் சென்றது.",
+          "kural_recitation": {
+            "tamil_text": "செய்வானை நாடி வினைநாடிக் காலத்தோடு\nஎய்த உணர்ந்து செயல்.",
+            "native_pronunciation_guide": "செய்-வானை · நா-டி · வினை-நாடிக் · காலத்-தோடு | எய்-த · உணர்ந்-து · செ-யல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "ஒரு செயலைத் தொடங்கும் முன், அதைச் செய்பவரின் திறமையை ஆராய வேண்டும், அந்தச் செயலின் தன்மையையும் ஆராய வேண்டும், இரண்டுக்கும் பொருத்தமான காலத்தையும் அறிந்து செயல்படுத்த வேண்டும் என்று திருவள்ளுவர் வழிகாட்டுகிறார்.",
+          "closing_line": "தக்க ஆளும் தக்க செயலும் தக்க காலமும் இணையும்போதே வெற்றி நிச்சயம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "விடியற்காலையில் முத்து ஆற்றின் நீர்மட்டக் கல்லைக் கவனித்தார். 🛶"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கனமான தெப்பத்தை உடனே யாரோடாவது அனுப்ப வேலன் அவசரப்பட்டான்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தெப்பத்திற்கு ஏற்றவன் செந்தில்; பாறை கடக்க ஏற்றது உயர்ந்த நீர்மட்டம்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "தக்க ஆள், தக்க செயல், தக்க காலம் கூடியதும் தெப்பம் கரை சேர்ந்தது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செய்வானை நாடி வினைநாடிக் காலத்தோடு / எய்த உணர்ந்து செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "செய்பவர், செயல், தக்க காலம் மூன்றையும் ஆராய்ந்து செயல்படுவோம்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "தக்க ஆளும் தக்க செயலும் தக்க காலமும் இணைந்தால் வெற்றி நிச்சயம். 🌅"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 516,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Thiruvalluvar's triad of person ('செய்வான்'), task ('வினை'), and timing ('காலம்') through a calm morning scene at a Kaveri river ferry dock so kids ages 5–12 see how skill, task difficulty, and timing work together.",
+          "hook_0_to_3s": "At dawn on the river dock, three boats sat still while Boatman Muthu watched a stone post.",
+          "story": "Twelve-year-old apprentice Velan wanted to push the heavy bamboo timber-raft into the river right away with whoever stood closest. Master Boatman Muthu raised one calm hand toward the rocky bend. Light-footed Kannan was quick with tiny mail canoes, while sturdy Senthil knew how to steer heavy timber. Even Senthil needed high water over the hidden rocks. Once the morning tide reached the carved mark on the stone post, Muthu nodded to Senthil, and the heavy raft glided cleanly across without a single scrape.",
+          "kural_recitation": {
+            "tamil_text": "செய்வானை நாடி வினைநாடிக் காலத்தோடு\nஎய்த உணர்ந்து செயல்.",
+            "native_pronunciation_guide": "SEY-vaa-nai NAA-di VI-nai-naa-dik KAA-lath-thoa-du / EY-dha OO-narn-dhu SE-yal"
+          },
+          "meaning": "Thiruvalluvar shares a three-part secret for any wise leader or team: first understand the doer's strengths, next study what the job really takes, and finally launch the work at the moment that fits them both!",
+          "closing_line": "Match the right person with the right task at just the right moment.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Three boats sat waiting at dawn while Muthu watched the tide. 🛶"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Velan wanted to launch the heavy raft right away—with anyone!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Sturdy Senthil fit the heavy raft, and high tide cleared the rocks."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Right person, right work, right moment: the raft glided across!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "செய்வானை நாடி வினைநாடிக் காலத்தோடு / எய்த உணர்ந்து செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Study the doer, study the task, and act when the timing fits both!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Match the right person with the right task at the right moment. 🌅"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 517,
+      "chapter_number": 52,
+      "chapter_name_tamil": "தெரிந்துவினையாடல்",
+      "chapter_name_english": "Selection and Employment",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Step Back and Let the Peacock Kite Fly!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Once you carefully determine that a specific person can accomplish a specific task with the right tools and methods, entrust that responsibility clearly to them without hovering.",
+      "master_script": {
+        "hook_0_to_3s": "\"Stop hovering over my elbow, Kavin, or this bamboo rib will snap!\"",
+        "story": "On terrace kite-day, ten-year-old Kavin tried directing every single knot on his friends' giant peacock kite, grabbing glue brushes and tugging strings mid-tie. Meena tapped her wooden ruler on the mat to pause the chaos. \"Think it through,\" she told him. \"What's the task? Balancing the spine knots. With what tool? Waxed silk spool. Who finishes that best? Nila, with her steady fingers. Once you know that, leave the knots in Nila's hands!\" Kavin finally took two steps back to trim the paper tail instead. Undisturbed, Nila locked the frame tight, and their peacock kite climbed higher than every roof on the street.",
+        "kural_narration": {
+          "tamil_line1": "இதனை இதனால் இவன்முடிக்கும் என்றாய்ந்து",
+          "tamil_line2": "அதனை அவன்கண் விடல்.",
+          "pronunciation_syllables": "I-dha-nai I-dha-naal I-van-mu-dik-kum En-draayn-dhu | A-dha-nai A-van-kan Vi-dal",
+          "iso_15919": "itaṉai itaṉāl ivaṉmuṭikkum eṉṟāyntu / ataṉai avaṉkaṇ viṭal.",
+          "recitation_cadence_note": "Crisp, rhythmic, and memorable (~92 BPM). Highlight the famous three-word alliteration at the opening ('Idhanai · idhanaal · ivan-mudikkum'), pause cleanly after 'endraayndhu', and deliver 'adhanai avankan vidal' with warm, trusting confidence."
+        },
+        "kid_friendly_meaning": "This is one of Thiruvalluvar's most famous verses on teamwork! Carefully check three things: THIS job, using THESE tools and skills, can be completed by THIS person. Once you are sure, place the work cleanly in their hands and trust them to do it!",
+        "memorable_closing_line": "Know the task, the tools, and the talent, then trust them to fly."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 3D animated rooftop workshop bathed in breezy afternoon sunlight, featuring colorful tissue-paper kites, split-bamboo splines, waxed thread spools, and fluttering festival pennants.",
+          "color_palette": [
+            "#00A896 (Peacock Plume Teal)",
+            "#FF6B6B (Festival Kite Coral)",
+            "#FFD166 (Afternoon Terrace Gold)",
+            "#4361EE (Clear Sky Cobalt)",
+            "#FAF3DD (Bamboo Spine Cream)"
+          ],
+          "character_design": "Kavin (age 10): energetic boy in a coral t-shirt with glue smudges on his cheek. Meena (age 11): level-headed organizer with braided hair and a wooden measuring ruler. Nila (age 10): calm craftsperson in a teal kurta holding a waxed silk thread spool.",
+          "motion_graphics_and_icons": "Three crisp check-cards snapping into place ('இதனை / This Task', 'இதனால் / By These Means', 'இவன் / This Doer') followed by an open-palm 'Entrust!' badge, plus a golden Olai Chuvadi scroll trailing peacock-colored ribbons in the sky."
+        },
+        "audio_direction": {
+          "bgm": "Starts with fast, jittery pizzicato strings and woodblocks (108 BPM) during Kavin's hovering; settles into a bright, groovy acoustic guitar and hand-drum teamwork beat at 0:11; transitions at 0:24 to classical Tamil veena and bamboo flute; soars with breezy strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Sharp bamboo flex creak + rustling kite paper"
+            },
+            {
+              "time": "0:06",
+              "cue": "Crisp double-tap of wooden ruler on woven mat"
+            },
+            {
+              "time": "0:12",
+              "cue": "Three bright bell-pops as task, tool, and talent align"
+            },
+            {
+              "time": "0:19",
+              "cue": "Snug silk-knot pull + brisk terrace breeze whoosh"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden chime flourish + palm-leaf scroll unfurl in open sky"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful kite-string hum in high wind + celebratory bell chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Bold rounded display type with deep cobalt outline, crisp white fill, and '#FFD166' / '#00A896' kite-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up on a sunny rooftop: Kavin reaches across Nila's hands to tug a bent bamboo kite rib while Nila pulls the frame back before it splinters.",
+            "graphics_and_overlays": "Comic tension lines around the bending bamboo spline.",
+            "audio_and_sfx": "Tense bamboo creak + paper flutter + playful woodblock pop.",
+            "on_screen_caption_en": "\"Stop hovering over my elbow, Kavin, or the frame will snap!\" 🪁"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavin juggles scissors, glue brush, and thread all at once, crowding Nila's workspace until Meena taps her wooden ruler twice on the mat to call a timeout.",
+            "graphics_and_overlays": "Tangled doodle arrows around Kavin clearing away at Meena's ruler tap.",
+            "audio_and_sfx": "Comedic scuttle notes + crisp double tap of ruler.",
+            "on_screen_caption_en": "Kavin tried micro-managing every knot until Meena called a halt."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Meena points cleanly to three things in order: the kite's center spine joint, the spool of waxed silk thread, and Nila's steady, practiced fingers.",
+            "graphics_and_overlays": "Three glowing cards: '1. Spine Knots · 2. Waxed Silk · 3. Nila's Steady Hands ✓'.",
+            "audio_and_sfx": "Three ascending marimba-chime pops + upbeat guitar groove.",
+            "on_screen_caption_en": "Right task, right tool, right friend—then step back and trust her!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Kavin steps back happily to trim the colorful tail ribbons while Nila ties crisp, balanced knots; they launch the radiant peacock kite straight into the blue sky toward a golden scroll.",
+            "graphics_and_overlays": "Peacock kite tail ribbons swirling into the unfurling golden palm-leaf scroll.",
+            "audio_and_sfx": "Crisp thread pull + uplifting wind swoosh into bamboo flute.",
+            "on_screen_caption_en": "Given space and trust, Nila locked the frame and the kite soared!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "High in the sunlit cobalt sky beside the hovering peacock kite, a golden Olai Chuvadi scroll unfurls. Each Tamil seer glows in 4+3 cadence with a kite-diamond marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable bounce marker + phonetic line below.",
+            "audio_and_sfx": "Classical Tamil veena and flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "இதனை இதனால் இவன்முடிக்கும் என்றாய்ந்து / அதனை அவன்கண் விடல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Three lively panels connect: identifying a project ('இதனை'), matching the right tools and method ('இதனால்'), choosing the capable teammate ('இவன்'), and handing over ownership cleanly.",
+            "graphics_and_overlays": "Four-step ribbon: 'This Task ➔ These Tools ➔ This Teammate ➔ Entrust Full Charge!'",
+            "audio_and_sfx": "Bright orchestral strings + cheerful hand-percussion groove.",
+            "on_screen_caption_en": "Check the task, the means, and the person—then entrust the job to them!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kavin, Meena, and Nila stand shoulder-to-shoulder on the breezy terrace watching their peacock kite dance smoothly above the rooftops, framing down toward the workbench loop.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #517 · Chapter 52: Selection and Employment'.",
+            "audio_and_sfx": "Soaring flute flourish + joyful acoustic chord.",
+            "on_screen_caption_en": "Know the task, the tools, and the talent, then trust them to fly. ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 517,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மொட்டைமாடியில் நண்பர்கள் சேர்ந்து மயில் பட்டம் கட்டும் இயல்பான உரையாடல் வழியாக, 'இதனை இதனால் இவன்முடிக்கும்' என்ற உலகப் புகழ்பெற்ற திருக்குறளின் பொறுப்பு ஒப்படைக்கும் நெறியைக் குழந்தைகளுக்குப் புரிய வைக்கிறது.",
+          "hook_0_to_3s": "\"கவின், என் தோள் மேலேயே எட்டிப் பார்த்து நூலை இழுக்காதே; மூங்கில் குச்சி ஒடிஞ்சிடப் போகுது!\"",
+          "story": "மொட்டைமாடியில் பெரிய மயில் பட்டம் செய்யும்போது பத்து வயது கவின் எல்லா முடிச்சுகளிலும் குறுக்கிட்டுப் பசையையும் நூலையும் மாற்றி மாற்றி இழுத்தான். மீனா தன் மர அளவுகோலால் பாயைத் தட்டி ஆட்டத்தை நிறுத்தினாள். \"கொஞ்சம் யோசி கவின்! செய்ய வேண்டிய செயல், பட்டத்தின் நடு முடிச்சு. அதற்கான கருவி, மெழுகு தடவிய பட்டு நூல். அதைச் சரியாக முடிப்பவர், நிதானமான விரல்கள் கொண்ட நிலா. இதைத் தெரிந்துகொண்ட பிறகு அந்தப் பொறுப்பை நிலாவிடமே முழுமையாக விட்டுவிடணும்!\" என்றாள். கவின் இரண்டடி நகர்ந்து பட்டத்தின் வாலை வெட்டத் தொடங்க, நிலா உறுதியாக முடிச்சுப் போட்டாள்; அவர்களின் மயில் பட்டம் தெருவிலேயே உயரமாகப் பறந்தது.",
+          "kural_recitation": {
+            "tamil_text": "இதனை இதனால் இவன்முடிக்கும் என்றாய்ந்து\nஅதனை அவன்கண் விடல்.",
+            "native_pronunciation_guide": "இத-னை · இத-னால் · இவன்-முடிக்கும் · என்-றாய்ந்து | அத-னை · அவன்-கண் · வி-டல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உலகப் புகழ்பெற்ற திருக்குறள் இது! இந்தச் செயலை, இந்தக் கருவியும் திறமையும் கொண்டு, இவர் சிறப்பாகச் செய்து முடிப்பார் என்று நன்கு ஆராய்ந்த பிறகு, அந்தப் பொறுப்பை முழு நம்பிக்கையோடு அவரிடமே ஒப்படைக்க வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "செயலையும் கருவியையும் திறமையையும் அறிந்தபின் முழு நம்பிக்கையோடு பொறுப்பை ஒப்படைப்போம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"குறுக்கே நூலை இழுக்காதே கவின், மூங்கில் ஒடிஞ்சிடும்!\" 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "ஒவ்வொரு முடிச்சிலும் கவின் தலையிட, மீனா தடுத்து நிறுத்தினாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "நடு முடிச்சு, பட்டு நூல், நிலாவின் கைத்திறன்: அவளிடமே ஒப்படை!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "முழுப் பொறுப்பு கிடைத்ததும் நிலா கட்டிய மயில் பட்டம் உயரே பறந்தது!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இதனை இதனால் இவன்முடிக்கும் என்றாய்ந்து / அதனை அவன்கண் விடல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "செயல், கருவி, செய்பவரை ஆராய்ந்து பொறுப்பை அவரிடம் ஒப்படைப்போம்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "திறமையை ஆய்ந்தபின் முழு நம்பிக்கையோடு பொறுப்பை ஒப்படைப்போம். ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 517,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's famous leadership maxim ('இதனை இதனால் இவன்முடிக்கும்...') to life through peer banter on a rooftop kite-building team, helping kids understand thoughtful delegation without micromanaging.",
+          "hook_0_to_3s": "\"Stop hovering over my elbow, Kavin, or this bamboo rib will snap!\"",
+          "story": "On terrace kite-day, ten-year-old Kavin tried directing every single knot on his friends' giant peacock kite, grabbing brushes and tugging strings mid-tie. Meena tapped her wooden ruler on the mat to pause the scramble. \"Think it through,\" she said. \"What is the job? Balancing the spine knots. With what tool? Waxed silk thread. Who finishes that best? Nila, with her steady fingers. Once we know that, leave the knots in Nila's hands!\" Kavin stepped back to trim the paper tail, Nila tied the frame tight, and their peacock kite climbed higher than every roof on the street.",
+          "kural_recitation": {
+            "tamil_text": "இதனை இதனால் இவன்முடிக்கும் என்றாய்ந்து\nஅதனை அவன்கண் விடல்.",
+            "native_pronunciation_guide": "IH-dha-nai IH-dha-naal IH-van-mu-dik-kum EN-draayn-dhu / UH-dha-nai UH-van-kan VI-dal"
+          },
+          "meaning": "This is one of Thiruvalluvar's most famous verses on teamwork! Carefully examine three things: THIS task, using THESE tools and skills, can be accomplished by THIS person. Once you are sure, entrust the job cleanly to their care!",
+          "closing_line": "Know the task, the tools, and the talent, then trust them to fly.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Stop hovering over my elbow, Kavin, or the frame will snap!\" 🪁"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin tried micro-managing every knot until Meena called a halt."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Right task, right tool, right friend—then step back and trust her!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Given space and trust, Nila locked the frame and the kite soared!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "இதனை இதனால் இவன்முடிக்கும் என்றாய்ந்து / அதனை அவன்கண் விடல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Check the task, the means, and the person—then entrust the job!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Know the task, the tools, and the talent, then trust them to fly. ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 518,
+      "chapter_number": 52,
+      "chapter_name_tamil": "தெரிந்துவினையாடல்",
+      "chapter_name_english": "Selection and Employment",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "Pip the Bridge-Ant and the Green Signal Leaf",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "After carefully verifying that someone is fit for a role, empower them with genuine ownership and authority so they can carry out that duty effectively.",
+      "master_script": {
+        "hook_0_to_3s": "Deep inside the red-earth mound, Queen Ant chose Pip as bridge-captain and handed over the signal leaf.",
+        "story": "A sudden rain trickle had split the mango-root trail in two, stranding fifty foraging weaver ants. First, the elder scouts tested three builders and saw nimble Pip understood wind sway, twig anchors, and leaf curl better than anyone. At first, two noisy elders still tried shouting contradictory orders over Pip's antennae, and the leaf-chain wobbled! Queen Ant tapped the bark for silence and placed the bright green signal-leaf squarely in Pip's grasp so every worker followed one clear captain. Empowered to truly own the role, Pip anchored three banyan leaves into a sturdy bridge before the next cloudburst arrived.",
+        "kural_narration": {
+          "tamil_line1": "வினைக்குரிமை நாடிய பின்றை அவனை",
+          "tamil_line2": "அதற்குரிய னாகச் செயல்.",
+          "pronunciation_syllables": "Vi-naik-ku-ri-mai Naa-di-ya Pin-drai A-va-nai | A-dhar-ku-ri-ya Naa-gach Che-yal",
+          "iso_15919": "viṉaikkurimai nāṭiya piṉṟai avaṉai / ataṟkuriya ṉākac ceyal.",
+          "recitation_cadence_note": "Clear, steady, empowering cadence (~90 BPM). Give thoughtful weight to 'Vinaikkurimai naadiya pindrai', pause briefly before 'avanai', and emphasize 'adharkuriya-naagach cheyal' with dignified certainty."
+        },
+        "kid_friendly_meaning": "Choosing a capable person is only step one! Thiruvalluvar explains that once you have tested someone and confirmed they fit a duty, you must also give them real authority and support so they can truly own that job and succeed!",
+        "memorable_closing_line": "Once you pick the right captain, hand over the helm."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Macro-world 3D nature storybook animation with jewel-bright banyan leaves, glistening rainwater streamlets, rich terracotta soil textures, and expressive weaver-ant characters.",
+          "color_palette": [
+            "#52B788 (Banyan Leaf Green)",
+            "#D95D39 (Weaver-Ant Terracotta)",
+            "#48CAE4 (Rain Trickle Sky Blue)",
+            "#FFB703 (Amber Resin Glow)",
+            "#3D2C2E (Mango Bark Espresso)"
+          ],
+          "character_design": "Pip: nimble cinnamon-orange weaver ant with bright curious eyes and a tiny glowing green signal-leaf badge. Queen Ant: dignified elder ant with golden-amber thorax stripes. Busy weaver-ant crew pulling glossy banyan leaf edges together.",
+          "motion_graphics_and_icons": "Glowing green leaf-emblem transferring cleanly to Pip, orderly golden dotted guide-lines aligning the leaf bridge, and a miniature golden Olai Chuvadi scroll unfurling above the mossy mango root."
+        },
+        "audio_direction": {
+          "bgm": "Begins with lively forest marimba, shakers, and plucked acoustic bass (102 BPM); shifts briefly into comedic overlapping woodwinds during the mixed orders; locks into a crisp, unified marching pizzicato and flute motif at 0:12; flows into classical veena at 0:24 and uplifting orchestral warmth at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Crisp leaf rustle + tiny rhythmic ant-footsteps on bark"
+            },
+            {
+              "time": "0:06",
+              "cue": "Babbling rainwater trickle + wobbly leaf-boing sound"
+            },
+            {
+              "time": "0:12",
+              "cue": "Authoritative bark-tap + shimmering chime as Pip receives signal leaf"
+            },
+            {
+              "time": "0:19",
+              "cue": "Three crisp silk-stitch zips locking banyan leaves into a bridge"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm temple chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Cheerful marching xylophone run across leaf bridge"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Rounded friendly bold font with dark bark-brown outline, crisp cream fill, and '#FFB703' / '#52B788' amber-leaf karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro close-up on a mossy mango root: dignified Queen Ant places a glowing green signal-leaf into nimble Pip's front legs beside a rushing rain trickle.",
+            "graphics_and_overlays": "Tiny golden crown-leaf icon pulsing above Pip: 'Bridge Captain!'",
+            "audio_and_sfx": "Crisp leaf chime + forest marimba flourish + water trickle.",
+            "on_screen_caption_en": "Queen Ant picked Pip as bridge-captain and handed over the signal leaf! 🐜"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Scouts nod at Pip's smart twig-anchor sketch, yet two bossy elder ants wave in opposite directions behind Pip, making the worker chain wobble over the stream.",
+            "graphics_and_overlays": "Crossed arrows ('Left?!' / 'Right?!') making the banyan leaf tilt.",
+            "audio_and_sfx": "Overlapping squeaky woodwinds + wobbly leaf spring sound.",
+            "on_screen_caption_en": "Scouts knew Pip was fit, yet noisy elders kept shouting mixed orders!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Queen Ant taps the root for quiet and raises Pip onto the front twig-post with the green signal-leaf held high, giving Pip full charge of the crew.",
+            "graphics_and_overlays": "Clean golden aura around Pip: 'Verified Skill ➔ Real Authority'.",
+            "audio_and_sfx": "Resonant bark tap + bright chime + unified marching beat.",
+            "on_screen_caption_en": "Queen Ant gave Pip true charge so every builder followed one clear lead."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "At Pip's crisp leaf-wave, weaver ants stitch three glossy banyan leaves across the trickle, and fifty stranded ants trot safely across as a golden scroll rises.",
+            "graphics_and_overlays": "Glowing green leaf-bridge arching smoothly into the golden scroll.",
+            "audio_and_sfx": "Three zippy stitch sounds + joyful flute trill rising into scroll chime.",
+            "on_screen_caption_en": "Empowered to own the job, Pip locked a sturdy bridge in place! 🍃"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "Above the emerald banyan-leaf bridge, a radiant Olai Chuvadi scroll unfurls in dappled forest sunlight. Each Tamil seer glows in 4+3 rhythm with a leaf-dew marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing dewdrop marker + phonetic guide.",
+            "audio_and_sfx": "Classical Tamil veena and soft percussion accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வினைக்குரிமை நாடிய பின்றை அவனை / அதற்குரிய னாகச் செயல்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook panels compare a captain with tied hands versus an empowered captain steering smoothly—showing a class librarian given the book-cart keys and Pip guiding the bridge.",
+            "graphics_and_overlays": "Two-step badge: '1. Confirm Fitness for the Role ➔ 2. Empower Them to Own It!'",
+            "audio_and_sfx": "Warm acoustic strings + cheerful marimba harmony.",
+            "on_screen_caption_en": "Once you confirm someone fits a role, empower them to truly own it!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Pip salutes with the green signal-leaf from the finished banyan bridge as gentle sunbeams glint off the stream, framing back to the mossy mango root of Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #518 · Chapter 52: Selection and Employment'.",
+            "audio_and_sfx": "Playful xylophone finish + warm forest chime.",
+            "on_screen_caption_en": "Once you pick the right captain, hand over the helm. 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 518,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மரத்தழைகளை இணைத்துப் பாலம் கட்டும் முசுறு எறும்புகளின் இயற்கைக் கதை வழியாக, தகுதியானவரைத் தேர்ந்தெடுத்த பின் அவருக்கு முழு அதிகாரமும் உரிமையும் அளிக்க வேண்டும் என்ற பரிமேலழகர் மற்றும் மு.வ. உரைக் கருத்தைக் குழந்தைகளுக்கு உணர்த்துகிறது.",
+          "hook_0_to_3s": "செம்மண் புற்றுக்குள் அரசி எறும்பு சுறுசுறுப்பான பிப் எறும்பைப் பாலத் தலைவனாகத் தேர்ந்தெடுத்துப் பச்சை இலைக் கொடியைக் கொடுத்தது.",
+          "story": "திடீர் மழைநீர் ஓடை மாமர வேர்ப் பாதையை இரண்டாகப் பிரிக்க, ஐம்பது எறும்புகள் அக்கரையில் சிக்கிக்கொண்டன. மூத்த எறும்புகள் மூன்று கட்டட எறும்புகளைச் சோதித்து, காற்றின் அசைவும் இலையின் பிடிப்பும் நன்கு அறிந்த பிப் எறும்பே தகுதியானது என்று கண்டறிந்தன. ஆனாலும் பின்னால் நின்ற இரண்டு பெரிய எறும்புகள் மாறி மாறிக் கட்டளையிட, இலைப் பாலம் தள்ளாடியது! உடனே அரசி எறும்பு மரப்பட்டையைத் தட்டி அமைதியாக்கி, தலைமைக் கொடியைப் பிப் கையிலேயே முழுமையாக ஒப்படைத்தது. முழு உரிமையும் வலிமையும் பெற்ற பிப், அடுத்த மழைக்குள் மூன்று ஆலிலைகளை இணைத்து உறுதியான பாலம் கட்டி முடித்தது.",
+          "kural_recitation": {
+            "tamil_text": "வினைக்குரிமை நாடிய பின்றை அவனை\nஅதற்குரிய னாகச் செயல்.",
+            "native_pronunciation_guide": "வினைக்-குரிமை · நா-டிய · பின்-றை · அவ-னை | அதற்-குரிய · னாகச் · செ-யல் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தகுதியானவரைத் தேர்ந்தெடுப்பது மட்டும் போதாது! ஒருவர் ஒரு செயலைச் செய்யத் தகுதியானவர் என்று ஆராய்ந்து துணிந்த பிறகு, அந்தச் செயலைத் தடையின்றிச் செய்து முடிக்கும் முழு உரிமையையும் அதிகாரத்தையும் அவருக்கு அளிக்க வேண்டும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "தகுதியான தலைவரைத் தேர்ந்தெடுத்த பின் சுக்கானை முழுமையாக அவரிடமே ஒப்படைப்போம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அரசி எறும்பு பிப் எறும்பிடம் பாலத் தலைமைக் கொடியை அளித்தது! 🐜"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "தகுதி இருந்தும் பலர் மாறி மாறி ஆணையிட்டதால் பாலம் தள்ளாடியது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அரசி எறும்பு முழு உரிமையையும் பிப் கையில் உறுதியாக வழங்கியது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "முழு அதிகாரம் பெற்ற பிப் உறுதியான ஆலிலைப் பாலம் கட்டியது! 🍃"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வினைக்குரிமை நாடிய பின்றை அவனை / அதற்குரிய னாகச் செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தகுதியை ஆய்ந்தபின் அச்செயலுக்கு உரிய முழு உரிமையையும் வழங்குவோம்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "தகுதியான தலைவரைத் தேர்ந்தபின் சுக்கானை அவரிடமே கொடுப்போம். 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 518,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Uses a weaver-ant nature fable to make Parimelazhagar's and Mu. Varadarajan's insight on 'அதற்குரிய னாகச் செயல்' (empowering the chosen person with full ownership and authority to carry out the work) concrete for children.",
+          "hook_0_to_3s": "Deep inside the red-earth mound, Queen Ant chose Pip as bridge-captain and handed over the signal leaf.",
+          "story": "A sudden rain trickle had split the mango-root trail in two, stranding fifty foraging weaver ants. First, the scouts tested three builders and saw nimble Pip understood wind sway, twig anchors, and leaf curl best. When two noisy elders still tried shouting mixed orders behind Pip, the leaf-chain wobbled! Queen Ant tapped the bark for quiet and placed the green signal-leaf squarely in Pip's grasp so every builder followed one clear captain. Empowered to truly own the job, Pip anchored three banyan leaves into a sturdy bridge before the next rain arrived.",
+          "kural_recitation": {
+            "tamil_text": "வினைக்குரிமை நாடிய பின்றை அவனை\nஅதற்குரிய னாகச் செயல்.",
+            "native_pronunciation_guide": "VI-naik-ku-ri-mai NAA-di-ya PIN-drai UH-va-nai / UH-dhar-ku-ri-ya NAA-gach CHE-yal"
+          },
+          "meaning": "Picking the right person is only half the job! Thiruvalluvar says that once you have tested someone and confirmed they are fit for a duty, you must empower them with the authority and support to truly own that role and succeed!",
+          "closing_line": "Once you pick the right captain, hand over the helm.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Queen Ant picked Pip as bridge-captain and gave the signal leaf! 🐜"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Scouts knew Pip was fit, yet noisy elders shouted mixed orders!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Queen Ant gave Pip true charge so the crew followed one clear lead."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Empowered to own the job, Pip locked a sturdy bridge in place! 🍃"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வினைக்குரிமை நாடிய பின்றை அவனை / அதற்குரிய னாகச் செயல்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Once you confirm someone fits a role, empower them to own it!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Once you pick the right captain, hand over the helm. 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 519,
+      "chapter_number": 52,
+      "chapter_name_tamil": "தெரிந்துவினையாடல்",
+      "chapter_name_english": "Selection and Employment",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The Great Mysore-Pak Smoke-Out at Boopathy's Sweet Shop!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Prosperity leaves any leader who misunderstands or doubts the warm, candid closeness of a tirelessly dedicated worker.",
+      "master_script": {
+        "hook_0_to_3s": "CLANG-CLATTER! Twelve brass ladles tumbled across the sweet-shop floor as pompous Boopathy folded his arms.",
+        "story": "Master cook Ponni worked heart and soul in Boopathy's festival sweet shop, stirring golden mysore-pak from dawn. Because she cared for the shop like her own home, she spoke with frank family warmth: \"Chief, lower that flame right now or the ghee will scorch!\" A lazy flatterer whispered to proud Boopathy that Ponni's friendly candor was rude, so Boopathy huffed, sent Ponni out to the courtyard, and handed the giant ladle to the flatterer. Within minutes, batter bubbled over like a volcano, trays skidded like roller-skates, smoky puffs sent customers marching next door, and the cash box sat empty until sheepish Boopathy hurried outside to welcome loyal Ponni back!",
+        "kural_narration": {
+          "tamil_line1": "வினைக்கண் வினையுடையான் கேண்மைவே றாக",
+          "tamil_line2": "நினைப்பானை நீங்கும் திரு.",
+          "pronunciation_syllables": "Vi-naik-kan Vi-nai-yu-dai-yaan Kaen-mai-vae Raa-ga | Ni-naip-paa-nai Neen-gum Thi-ru",
+          "iso_15919": "viṉaikkaṇ viṉaiyuṭaiyāṉ kēṇmaivē ṟāka / niṉaippāṉai nīṅkum tiru.",
+          "recitation_cadence_note": "Expressive, cautionary classical cadence (~88 BPM). Bring out the steady devotion in 'Vinaikkan vinaiyudaiyaan', give poignant weight to 'kaenmai vaeraaga ninaippaanai', and let 'neengum thiru' land cleanly and memorably."
+        },
+        "kid_friendly_meaning": "When someone works with tireless dedication, they often care enough to act and speak like close family. Thiruvalluvar warns that if a leader listens to jealousy and doubts such a loyal worker's friendly closeness, good fortune and success will quickly walk away!",
+        "memorable_closing_line": "Doubt a hardworking friend's loyal heart, and good fortune walks right out the door."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive 3D slapstick storybook animation set in a bustling South Indian festival sweet shop with gleaming brass uruli cauldrons, golden sweet stacks, comic smoke puffs, and warm lantern glow.",
+          "color_palette": [
+            "#F77F00 (Mysore-Pak Ghee Amber)",
+            "#D62828 (Festival Banner Crimson)",
+            "#FCBF49 (Polished Brass Gold)",
+            "#5C677D (Comic Smoke Slate)",
+            "#EAE2B7 (Cardamom Sugar Cream)"
+          ],
+          "character_design": "Ponni: diligent, quick-footed master sweet-maker in a tucked cotton sari-apron with flour on her sleeves and caring, honest eyes. Boopathy: round, pompous shop owner with twirled mustache and silk vest. Lazy Flatterer: grinning assistant holding a fan instead of working.",
+          "motion_graphics_and_icons": "Sparkling golden prosperity coins ('திரு / Fortune') fluttering out the shop door with comical tiny wings during the kitchen chaos, then returning warmly when Ponni restores order, plus a golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Kicks off with bouncy comedic tuba, woodblocks, and mischievous clarinet (112 BPM) for the kitchen mishap; tumbles through slapstick percussion fills at 0:11; settles at 0:24 into poised classical Tamil veena and mridangam; concludes with warm, cheerful nadaswaram-folk strings at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comedic brass ladle clatter + sliding tray rattle"
+            },
+            {
+              "time": "0:06",
+              "cue": "Gentle bubbling ghee sizzle + sneaky whisper sound"
+            },
+            {
+              "time": "0:13",
+              "cue": "Cartoon volcano-bubble pop + puffing smoke whoosh + shop bell ding-exit"
+            },
+            {
+              "time": "0:19",
+              "cue": "Fluttering coin-wings flying away + Boopathy's sheepish gulp"
+            },
+            {
+              "time": "0:24",
+              "cue": "Clear bronze bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Happy sweet-tray chime + warm welcoming applause rhythm"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Playful bold rounded font with deep crimson-brown outline, cream-white fill, and '#FCBF49' / '#F77F00' golden-sweet karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Twelve gleaming brass ladles bounce across the tiled sweet-shop floor in comical domino clatter while pompous shop-owner Boopathy stands arms-folded in a cloud of kitchen steam.",
+            "graphics_and_overlays": "Pop-art sound burst: 'CLANG-CLATTER!' with bouncing ladle icons.",
+            "audio_and_sfx": "Brass ladle cascade + comical tuba boing.",
+            "on_screen_caption_en": "CLANG! Twelve brass ladles tumbled across Boopathy's sweet shop! 🍯"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Earlier that morning, tireless cook Ponni urgently motions to lower the stove flame with caring familiarity, while a lazy flatterer whispers suspiciously into proud Boopathy's ear.",
+            "graphics_and_overlays": "Ponni's speech icon ('Heart + Care') twisted by the flatterer into a grumpy frown cloud.",
+            "audio_and_sfx": "Warm kitchen sizzle + sneaky clarinet whisper motif.",
+            "on_screen_caption_en": "Loyal Ponni warned him frankly, yet proud Boopathy doubted her care!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "With Ponni sent outside, the clueless flatterer cranks the flame: batter froths over like a cartoon volcano, trays slide across spilled ghee, and hungry customers U-turn right out the door!",
+            "graphics_and_overlays": "Winged golden prosperity stars ('Thiru / Good Fortune') flying out the shop window!",
+            "audio_and_sfx": "Comedic bubble-pop + skidding whistle + fluttering coin-wing swoosh.",
+            "on_screen_caption_en": "Batter boiled over, customers left, and good fortune flew right out!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Soot-dusted Boopathy rushes to the courtyard with folded hands to apologize; Ponni steps right back in, steadies the cauldron flame, and golden aroma swirls upward into a glowing scroll.",
+            "graphics_and_overlays": "Fragrant golden steam ribbon curling into the palm-leaf scroll.",
+            "audio_and_sfx": "Gentle relieved sigh + warm bamboo flute melody into scroll chime.",
+            "on_screen_caption_en": "True prosperity stays only where loyal, hardworking friends are trusted."
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "Above the restored, glowing festival sweet shop, an ornate Olai Chuvadi scroll unfurls. Each Tamil seer illuminates in 4+3 cadence with a golden lamp-flame marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + bouncing flame marker + phonetic line.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வினைக்கண் வினையுடையான் கேண்மைவே றாக / நினைப்பானை நீங்கும் திரு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side storybook contrast: on the left, doubting a devoted teammate makes the golden 'Thiru' lotus fade away; on the right, valuing their candid loyalty makes the whole team flourish.",
+            "graphics_and_overlays": "Visual contrast: 'Doubt Loyal Effort ➔ Fortune Leaves' vs. 'Value Loyal Effort ➔ Team Thrives!'",
+            "audio_and_sfx": "Uplifting strings + bright rhythmic bells.",
+            "on_screen_caption_en": "Prosperity leaves anyone who doubts a devoted worker's friendly care!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Ponni plates neat golden squares of mysore-pak as a humble Boopathy stacks clean brass ladles carefully on the rack, looping back cleanly toward Scene 1's ladle shelf.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #519 · Chapter 52: Selection and Employment'.",
+            "audio_and_sfx": "Joyful festive percussion + bright brass bell cadence.",
+            "on_screen_caption_en": "Doubt a hardworking friend's loyal heart, and fortune walks out the door! ✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 519,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "திருவிழா இனிப்புக் கடையின் நகைச்சுவைக் குழப்பம் வழியாக, கடமையில் அக்கறை கொண்ட உழைப்பாளியின் உரிமையான நட்பைத் தவறாக எண்ணினால் செல்வம் நீங்கிவிடும் என்ற பரிமேலழகர் மற்றும் மு.வ. உரைக் கருத்தைக் குழந்தைகளுக்குச் சுவையாகக் காட்டுகிறது.",
+          "hook_0_to_3s": "படார் தடார்! இனிப்புக் கடைத் தரையில் பன்னிரண்டு பித்தளைக் கரண்டிகள் உருண்டோட, முதலாளி பூபதி கைகட்டி நின்றார்!",
+          "story": "பூபதியின் இனிப்புக் கடையில் சமையல் கலைஞர் பொன்னி விடியற்காலையிலிருந்தே முழு அக்கறையோடு மைசூர்பாகு கிளறிக்கொண்டிருந்தாள். சொந்த வீடு போல நினைத்த உரிமையில், \"முதலாளி, அடுப்புத் தீயை உடனே குறையுங்க, நெய் தீய்ஞ்சிடப் போகுது!\" என்று அன்போடு சொன்னாள். அருகிலிருந்த சோம்பேறி ஒருவன், பொன்னி மரியாதை இல்லாமல் பேசுவதாகக் கோள் மூட்ட, கோபப்பட்ட பூபதி பொன்னியை வெளியே அனுப்பிவிட்டுச் சோம்பேறியிடம் கரண்டியைக் கொடுத்தார். ஐந்தே நிமிடத்தில் மாவு பொங்கி வழிந்தது, தட்டுகள் வழுக்கி விழுந்தன, புகையைப் பார்த்து வாடிக்கையாளர்கள் பக்கத்துக் கடைக்குப் போய்விட்டார்கள்! கடைசியில் பூபதி ஓடிப்போய்ப் பொன்னியிடம் மன்னிப்புக் கேட்டு அழைத்து வந்த பிறகே கடை மீண்டும் களைகட்டியது.",
+          "kural_recitation": {
+            "tamil_text": "வினைக்கண் வினையுடையான் கேண்மைவே றாக\nநினைப்பானை நீங்கும் திரு.",
+            "native_pronunciation_guide": "வினைக்-கண் · வினை-யுடையான் · கேண்மை-வே · றாக | நினைப்-பானை · நீங்-கும் · தி-ரு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "தன்னுடைய கடமையில் எப்போதும் கண்ணும் கருத்துமாக உழைப்பவர்கள், அக்கறையின் உரிமையால் நெருங்கிய நண்பரைப் போலப் பழகுவார்கள். அந்த நல்ல உறவைத் தவறாகச் சந்தேகிப்பவரை விட்டுச் செல்வமும் வெற்றியும் விலகிப் போய்விடும் என்று எச்சரிக்கிறார் திருவள்ளுவர்.",
+          "closing_line": "உண்மையாக உழைப்பவரின் உரிமையான அன்பைச் சந்தேகித்தால் செல்வம் வாசலை விட்டு வெளியேறிவிடும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "படார்! பூபதியின் இனிப்புக் கடையில் பன்னிரண்டு கரண்டிகள் உருண்டன! 🍯"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "அக்கறையோடு எச்சரித்த பொன்னியின் உரிமையைப் பூபதி தவறாக எண்ணினார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "மாவு பொங்கிப் புகை கிளம்ப, வாடிக்கையாளரும் செல்வமும் வெளியேறினர்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "உழைப்பவரின் உண்மையான நட்பை மதிக்கும் இடத்தில்தான் செல்வம் தங்கும்."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வினைக்கண் வினையுடையான் கேண்மைவே றாக / நினைப்பானை நீங்கும் திரு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "கடமை வீரரின் உரிமையான நட்பைச் சந்தேகித்தால் செல்வம் நீங்கிவிடும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "உண்மையான உழைப்பாளியின் அன்பை மதிப்போம்; வெற்றியைத் தக்கவைப்போம்! ✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 519,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Translates Thiruvalluvar's subtle warning about misunderstanding a dedicated worker's affectionate familiarity ('கேண்மை வேறாக நினைப்பானை நீங்கும் திரு') into a lively sweet-shop kitchen slapstick comedy for ages 5–12.",
+          "hook_0_to_3s": "CLANG-CLATTER! Twelve brass ladles tumbled across the sweet-shop floor as pompous Boopathy folded his arms.",
+          "story": "Master cook Ponni worked heart and soul in Boopathy's festival sweet shop, stirring golden mysore-pak since sunrise. Caring for the shop like her own home, she spoke with frank warmth: \"Chief, lower that flame now or the ghee will scorch!\" A lazy flatterer whispered that Ponni's friendly candor was rude, so proud Boopathy sent Ponni outside and gave the flatterer the ladle. Within minutes, batter bubbled over like a volcano, trays skidded across the tiles, smoky puffs sent customers marching next door, and good fortune vanished until sheepish Boopathy ran out to welcome loyal Ponni back!",
+          "kural_recitation": {
+            "tamil_text": "வினைக்கண் வினையுடையான் கேண்மைவே றாக\nநினைப்பானை நீங்கும் திரு.",
+            "native_pronunciation_guide": "VI-naik-kan VI-nai-yu-dai-yaan KAEN-mai-vae RAA-ga / NI-naip-paa-nai NEEN-gum THI-ru"
+          },
+          "meaning": "People who pour steady effort into their duties naturally care enough to speak and act like close friends. Thiruvalluvar warns that if a leader doubts or resents that loyal closeness, prosperity and success will quickly walk away!",
+          "closing_line": "Doubt a hardworking friend's loyal heart, and good fortune walks right out the door.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "CLANG! Twelve brass ladles tumbled across Boopathy's sweet shop! 🍯"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Loyal Ponni warned him frankly, yet proud Boopathy doubted her care!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Batter boiled over, customers left, and good fortune flew right out!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Prosperity stays only where loyal, hardworking friends are trusted."
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வினைக்கண் வினையுடையான் கேண்மைவே றாக / நினைப்பானை நீங்கும் திரு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Prosperity leaves anyone who doubts a devoted worker's friendly care!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "Doubt a hardworking friend's heart, and fortune walks out the door! ✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 520,
+      "chapter_number": 52,
+      "chapter_name_tamil": "தெரிந்துவினையாடல்",
+      "chapter_name_english": "Selection and Employment",
+      "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+      "video_title": "The King's Morning Walk and the Crooked Canal Pin",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "A good leader checks on people and duties every single day, because when those entrusted with work stay upright and supported, the whole community stays upright and thrives.",
+      "master_script": {
+        "hook_0_to_3s": "Why did wise King Valavan inspect a tiny iron canal-pin every single morning before breakfast?",
+        "story": "In an old Thanjavur folktale, young court scribes puzzled over why King Valavan rode out quietly at sunrise to check canal gates and granary scales instead of staying inside his marble hall. One morning at the main irrigation sluice, the king noticed the iron measuring-pin had bent slightly overnight, tilting half the water away from the eastern fields. Without scolding the tired gatekeeper, Valavan asked what tools were missing, called the smith for a straight new pin, and made sure the keeper had proper oil and rest. Because the king checked fairly every day, every officer stayed honest and alert, and every village down the valley flourished.",
+        "kural_narration": {
+          "tamil_line1": "நாடோறும் நாடுக மன்னன் வினைசெய்வான்",
+          "tamil_line2": "கோடாமை கோடா துலகு.",
+          "pronunciation_syllables": "Naa-doa-rum Naa-du-ga Man-nan Vi-nai-sey-vaan | Koa-daa-mai Koa-daa Dhu-la-gu",
+          "iso_15919": "nāṭōṟum nāṭuka maṉṉaṉ viṉaiceyvāṉ / kōṭāmai kōṭā tulaku.",
+          "recitation_cadence_note": "Regal, balanced, resonant cadence (~88 BPM). Emphasize the rhythmic echo in 'Naadorum naaduga mannan', pause lightly after 'vinaiseyvaan', and highlight the twin symmetry of 'kodaamai kodaa dhulagu' with steady dignity."
+        },
+        "kid_friendly_meaning": "Delegating doesn't mean disappearing! Thiruvalluvar concludes Chapter 52 by reminding leaders to check in on their helpers and their work every single day. As long as the people doing the work stay fair, steady, and well-supported, the whole community stays fair and happy too!",
+        "memorable_closing_line": "Daily care keeps helpers true, and true helpers keep the whole world steady."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Rich 2.5D/3D Chola-inspired historical folktale illustration with carved granite sluice gates, lush emerald paddy terraces, warm sandstone palace arches, and golden morning mist.",
+          "color_palette": [
+            "#2A9D8F (Irrigated Paddy Emerald)",
+            "#E9C46A (Chola Sandstone Gold)",
+            "#457B9D (Canal Sluice Sapphire)",
+            "#BC6C25 (Forged Iron Bronze)",
+            "#F1FAEE (Morning Mist Ivory)"
+          ],
+          "character_design": "King Valavan: observant, approachable Chola monarch in simple dawn riding attire with a modest golden headband and kind, attentive eyes. Sluice Gatekeeper: earnest village officer in cotton tunic holding an iron wrench and oil horn.",
+          "motion_graphics_and_icons": "Tilted red water-gauge straightening into a balanced green plumb-line as the new iron pin slides in, balanced scales rippling outward across green fields, and a regal golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Opens with mysterious, gentle santoor and morning birdsong (90 BPM) on the canal path; introduces steady mridangam and warm flute at 0:11 as the sluice gate balances; elevates into classical veena and tanpura at 0:24; blossoms into a majestic, peaceful orchestral finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft hoofbeats on stone path + flowing canal water + curious santoor pluck"
+            },
+            {
+              "time": "0:06",
+              "cue": "Metallic creak of tilted sluice pin + uneven water trickle"
+            },
+            {
+              "time": "0:13",
+              "cue": "Crisp blacksmith clink + smooth iron pin click + balanced rushing water flow"
+            },
+            {
+              "time": "0:19",
+              "cue": "Harmonic bell chord as twin canal channels flow equally"
+            },
+            {
+              "time": "0:24",
+              "cue": "Royal bronze chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Serene temple bell + flourishing countryside breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Clean classical-modern rounded font with deep sapphire-slate outline, warm ivory fill, and '#E9C46A' / '#2A9D8F' royal-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "At misty sunrise beside a carved stone canal gate, King Valavan kneels down to inspect a tiny iron measuring-pin before the palace breakfast gong even sounds.",
+            "graphics_and_overlays": "Glowing magnifying halo around the iron sluice-pin: 'Every Single Morning?'",
+            "audio_and_sfx": "Curious santoor pluck + flowing canal water + soft metallic chime.",
+            "on_screen_caption_en": "Why did King Valavan check a tiny canal-pin every morning at dawn? 👑"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Young scribes watch curiously as the king spots the overnight bend in the iron pin causing water to gush unevenly into one channel while leaving the eastern channel dry.",
+            "graphics_and_overlays": "Tilted plumb-line icon showing 'Crooked Pin ➔ Uneven Water!'",
+            "audio_and_sfx": "Metallic groan + uneven water splash + thoughtful woodwind phrase.",
+            "on_screen_caption_en": "He spotted a bent pin tilting water away from the eastern farms!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Calmly supporting the gatekeeper, Valavan has a straight iron pin fitted and hands over fresh tool-oil; the sluice levels out and equal silver streams nourish both channels.",
+            "graphics_and_overlays": "Plumb-line snapping dead-center green: 'Daily Care + Upright Officer = Fair Flow!'",
+            "audio_and_sfx": "Crisp iron click + balanced rushing water + warm flute swell.",
+            "on_screen_caption_en": "With daily care and a straight new pin, fair water flowed to all!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Aerial sweep from the upright sluice gate out over lush emerald rice valleys and bustling, peaceful village markets as golden sunlight unfurls a palm-leaf scroll.",
+            "graphics_and_overlays": "Balanced golden scale icon rising smoothly into the scroll.",
+            "audio_and_sfx": "Harmonic string swell + gentle bronze chime.",
+            "on_screen_caption_en": "When helpers stay straight and supported, the whole land thrives!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "Hovering above the sunlit Thanjavur valley and balanced canal waters, a radiant Olai Chuvadi scroll unfurls. Each Tamil seer glows in 4+3 cadence with a golden plumb-drop marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable bounce marker + phonetic strip.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நாடோறும் நாடுக மன்னன் வினைசெய்வான் / கோடாமை கோடா துலகு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook montage: a team captain checking in kindly with teammates each day, a gardener tending irrigation channels, and King Valavan's thriving green kingdom.",
+            "graphics_and_overlays": "Clear flow diagram: 'Daily Check-In ➔ Workers Stay Fair & Supported ➔ Whole World Stays Steady!'",
+            "audio_and_sfx": "Majestic warm strings + gentle mridangam pulse.",
+            "on_screen_caption_en": "Check in every day: when workers stay upright, the whole world stays steady!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "At dawn the next morning, King Valavan exchanges a respectful nod with the alert gatekeeper beside the gleaming straight canal-pin, looping seamlessly back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #520 · Chapter 52: Selection and Employment'.",
+            "audio_and_sfx": "Peaceful morning flute + resonant temple bell cadence.",
+            "on_screen_caption_en": "Daily care keeps helpers true, and true helpers keep the world steady. 🌾"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 520,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தஞ்சை வாய்க்கால் மதகு நாட்டுப்புறக் கதை வழியாக, பொறுப்பில் இருப்பவர்கள் நேர்மை தவறாமலும் குறைவின்றி உழைக்குமாறும் நாள்தோறும் கவனித்தால் நாடு செழிக்கும் என்ற மு.வ., பரிமேலழகர் மற்றும் கலைஞர் உரைக் கருத்துகளை இணைத்து விளக்குகிறது.",
+          "hook_0_to_3s": "அறிவுள்ள வளவன் மன்னர் தினமும் காலை உணவுக்கு முன்பே வாய்க்கால் மதகின் சிறிய இரும்பு ஆணியை ஏன் நேரில் போய்ப் பார்த்தார்?",
+          "story": "பழைய தஞ்சாவூர்க் கதை ஒன்றில், வளவன் மன்னர் அரண்மனைக்குள் அமராமல் தினமும் விடியற்காலையில் வாய்க்கால் மதகுகளையும் நெற்களஞ்சியத் தராசுகளையும் ஏன் பார்வையிடுகிறார் என்று இளம் கணக்கர்கள் வியந்தார்கள். ஒரு நாள் காலை பெரிய மதகில் அளவு காட்டும் இரும்பு ஆணி சற்றே வளைந்து, கிழக்கு வயல்களுக்குச் செல்ல வேண்டிய தண்ணீர் குறைந்ததை மன்னர் கண்டார். காவலரைக் கடிந்துகொள்ளாமல், என்ன கருவி தேவை என்று அன்போடு விசாரித்துப் புதிய நேரான ஆணியும் எண்ணெயும் ஏற்பாடு செய்தார். மன்னர் நாள்தோறும் அக்கறையோடு கவனித்ததால் பணியாளர்கள் அனைவரும் நேர்மையாகவும் விழிப்போடும் செயல்பட்டனர்; பள்ளத்தாக்கு முழுவதும் செழித்தது.",
+          "kural_recitation": {
+            "tamil_text": "நாடோறும் நாடுக மன்னன் வினைசெய்வான்\nகோடாமை கோடா துலகு.",
+            "native_pronunciation_guide": "நா-டோறும் · நா-டுக · மன்-னன் · வினை-செய்வான் | கோ-டாமை · கோ-டா · துல-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பொறுப்பை ஒப்படைத்த பிறகும் தலைவர் நாள்தோறும் பணியாளர்களின் நிலையையும் செயலையும் அக்கறையோடு ஆராய வேண்டும். கடமை செய்பவர்கள் நேர்மை தவறாமலும் மனம் சோராமலும் இருந்தால், உலகம் முழுவதும் நேர்வழியில் செழிக்கும் என்று இத்தலைப்பை நிறைவு செய்கிறார் திருவள்ளுவர்.",
+          "closing_line": "நாள்தோறும் கவனிக்கும் அக்கறையே பணியாளரை நேர்மையாய் நிறுத்தும்; நேர்மையான பணியே உலகைச் செழிக்கச் செய்யும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மன்னர் வளவன் தினமும் காலையில் மதகு ஆணியை ஏன் சரிபார்த்தார்? 👑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "வளைந்த ஆணியால் கிழக்கு வயல்களுக்குத் தண்ணீர் குறைந்ததைக் கண்டார்!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அக்கறையோடு புது ஆணி பொருத்தியதும் எல்லா வயலுக்கும் நீர் பாய்ந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பணியாளர்கள் கோணாமல் நேர்மையாய் நின்றால் நாடு முழுவதும் செழிக்கும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாடோறும் நாடுக மன்னன் வினைசெய்வான் / கோடாமை கோடா துலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நாள்தோறும் கவனிப்போம்: பணியாளர் நேர்மையானால் உலகமும் சீராகும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நாள்தோறும் காட்டும் அக்கறையே நேர்மையையும் உலகச் செழிப்பையும் காக்கும். 🌾"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 520,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Synthesizes Parimelazhagar's, Mu. Varadarajan's, and M. Karunanidhi's commentaries on 'நாடோறும் நாடுக' (both daily oversight of fairness and caring attention to workers' needs) through a Chola canal-sluice folktale.",
+          "hook_0_to_3s": "Why did wise King Valavan inspect a tiny iron canal-pin every single morning before breakfast?",
+          "story": "In an old Thanjavur folktale, young scribes wondered why King Valavan rode out quietly each dawn to inspect canal gates and granary scales instead of staying inside his palace. One morning at the main sluice, he spotted an iron measuring-pin that had bent slightly overnight, tilting water away from the eastern farms. Without scolding the tired gatekeeper, Valavan asked what tools were missing, called the smith for a straight new pin, and ensured the keeper had oil and rest. Because the king paid fair attention every day, every officer stayed upright and careful, and the whole valley prospered.",
+          "kural_recitation": {
+            "tamil_text": "நாடோறும் நாடுக மன்னன் வினைசெய்வான்\nகோடாமை கோடா துலகு.",
+            "native_pronunciation_guide": "NAA-doa-rum NAA-du-ga MAN-nan VI-nai-sey-vaan / KOA-daa-mai KOA-daa DHU-la-gu"
+          },
+          "meaning": "Trusting a team doesn't mean forgetting about them! Thiruvalluvar closes Chapter 52 by reminding leaders to check on their helpers and their duties every single day. As long as those doing the work stay fair, upright, and supported, the whole community thrives in harmony!",
+          "closing_line": "Daily care keeps helpers true, and true helpers keep the whole world steady.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Why did King Valavan check a tiny canal-pin every morning at dawn? 👑"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "He spotted a bent pin tilting water away from the eastern farms!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "With daily care and a straight new pin, fair water flowed to all!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "When helpers stay straight and supported, the whole land thrives!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நாடோறும் நாடுக மன்னன் வினைசெய்வான் / கோடாமை கோடா துலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Check in daily: when workers stay upright, the whole world stays steady!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Daily care keeps helpers true, and true helpers keep the world steady. 🌾"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

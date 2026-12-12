@@ -1,0 +1,2313 @@
+{
+  "chapter_number": 24,
+  "kural_range": [
+    231,
+    240
+  ],
+  "model_tier": "Chirp 3: HD voices (Google Cloud Text-to-Speech)",
+  "total_target_languages": 48,
+  "total_localized_scripts_compiled": 20,
+  "total_srt_files_compiled": 20,
+  "kurals": [
+    {
+      "kural_number": 231,
+      "chapter_number": 24,
+      "chapter_name_tamil": "புகழ்",
+      "chapter_name_english": "Renown",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Forty-Two Marbles and Zero Real Profit!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Giving generously to those in need and living a life of honorable renown is the greatest true profit a human life can ever earn.",
+      "master_script": {
+        "hook_0_to_3s": "\"Count it again—forty-two marbles, twelve stickers, and zero real profit!\"",
+        "story": "On the courtyard steps, ten-year-old Kavin rattled his locked tin box while his friend Nila held up an empty mango basket. \"You gave away every ripe mango and your spare pencils!\" Kavin teased. \"Now my box is full and yours has nothing!\" Right then, three younger kids trotted past flying patched-up paper kites, waving and calling out, \"Thank you, Nila!\" From the balcony next door, Auntie Meera lowered a plate of warm sweet kozhukattai: \"For Nila, who always shares first!\" Nila tossed Kavin a dumpling with a grin. Kavin looked down at his silent tin box, unlocked the latch, and rolled half his marbles out to share.",
+        "kural_narration": {
+          "tamil_line1": "ஈதல் இசைபட வாழ்தல் அதுவல்லது",
+          "tamil_line2": "ஊதியம் இல்லை உயிர்க்கு.",
+          "pronunciation_syllables": "Ee-dhal I-sai-pa-ta Vaazh-dhal A-dhu-val-la-dhu | Oo-dhi-yam Il-lai U-yirk-ku",
+          "iso_15919": "ītal icaipaṭa vāḻtal atuvallatu / ūtiyam illai uyirkku.",
+          "recitation_cadence_note": "Warm, buoyant, declarative cadence (~88 BPM). Articulate 'ஈதல்' ('Eedhal') and 'இசைபட வாழ்தல்' ('isaipata vaazhdhal') as two bright pillars of life, pause briefly after 'அதுவல்லது', then deliver 'ஊதியம் இல்லை உயிர்க்கு' with clear, heartfelt conviction."
+        },
+        "kid_friendly_meaning": "Opening Chapter Twenty-Four on Renown, Thiruvalluvar asks: what is the true profit of human life? It isn't locking treasures away for ourselves—it is giving kindly to people in need and earning a good, honorable name through generosity. Beyond that, life has no greater gain!",
+        "memorable_closing_line": "What you hoard stays in a box, what you share becomes your lasting name."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant 2.5D South Indian neighborhood courtyard animation with warm afternoon sunlight, tactile hand-painted stone steps, fluttering paper kites, and golden generosity aura accents.",
+          "color_palette": [
+            "#FFB703 (Ripe Mango Gold)",
+            "#FB8500 (Warm Terracotta Step)",
+            "#219EBC (Afternoon Kite Sky)",
+            "#2A9D8F (Courtyard Neem Leaf)",
+            "#FFF8E7 (Steamed Dumpling Cream)"
+          ],
+          "character_design": "Kavin (age 10): neat side-part hair, teal striped t-shirt, clutching a painted metal marble tin. Nila (age 10): braided pigtails with yellow ribbons, coral kurta over denim shorts, carrying a woven bamboo basket.",
+          "motion_graphics_and_icons": "Playful 'Profit Meter' doodle comparing a padlocked tin (0 joy sparks) vs. an open sharing basket (radiating golden song-notes of praise), transitioning into a luminous Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Lively plucked acoustic guitar and tabla groove (102 BPM) during the friends' courtyard banter; brightens with cheerful flute trills when neighbors greet Nila; transitions at 0:24 to classical veena and mridangam for the Kural; closes on a warm ensemble chord at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Metallic rattle of glass marbles inside a tin box"
+            },
+            {
+              "time": "0:06",
+              "cue": "Light rustle of an empty woven bamboo basket + playful comic 'boing'"
+            },
+            {
+              "time": "0:12",
+              "cue": "Fluttering paper kites overhead + cheerful kids cheering from down the lane"
+            },
+            {
+              "time": "0:18",
+              "cue": "Crisp click of tin latch opening + marbles rolling merrily onto stone steps"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Warm acoustic strum + shimmering golden sparkle flourish"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Bold rounded sans-serif font with deep indigo stroke, warm white fill, and '#FFB703' mango-gold active word karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up on sunlit courtyard steps: Kavin shakes a padlocked metal tin full of clinking glass marbles while Nila holds her empty woven basket upside down with a relaxed grin.",
+            "graphics_and_overlays": "Chalk-style scoreboard pop-up: '42 Marbles = 0 Real Profit?!'",
+            "audio_and_sfx": "Crisp marble clatter + upbeat plucked guitar riff.",
+            "on_screen_caption_en": "\"Forty-two marbles... and ZERO real profit!\" 🧺"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Kavin hugs his locked tin tightly, pointing playfully at Nila's empty mango basket as she dusts pencil shavings off her hands.",
+            "graphics_and_overlays": "Split thought-bubble showing Nila handing out mangoes and pencils earlier that afternoon.",
+            "audio_and_sfx": "Playful tabla groove + light basket tap.",
+            "on_screen_caption_en": "Kavin locked up his treasures, while Nila gave her extras away."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Three younger kids race by flying colorful repaired kites, cheering Nila's name, while a neighbor lowers a plate of warm sweet dumplings from a carved wooden balcony.",
+            "graphics_and_overlays": "Golden musical praise-ribbons ('இசை / Renown') swirling warmly around Nila.",
+            "audio_and_sfx": "Kite-tail wind flutter + happy voices + cheerful flute trill.",
+            "on_screen_caption_en": "All down the lane, happy voices cheered Nila's generous heart!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nila shares a warm dumpling with Kavin; Kavin pauses thoughtfully, clicks open his tin latch, and rolls sparkling marbles out toward the younger kids.",
+            "graphics_and_overlays": "Glowing marbles trace a golden arc upward that transforms into the palm-leaf scroll.",
+            "audio_and_sfx": "Latch click + rolling marble chime + rising bamboo flute.",
+            "on_screen_caption_en": "Kavin unlocked his tin—sharing earns life's truest reward! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls above the sunlit courtyard as colourful kites glide behind it. Each Tamil seer lights up in 4+3 rhythm with a golden mango-blossom marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable-synced golden karaoke highlight + transliteration bar.",
+            "audio_and_sfx": "Serene veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஈதல் இசைபட வாழ்தல் அதுவல்லது / ஊதியம் இல்லை உயிர்க்கு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook montage: hands sharing food, books, and shade across a lively village, sending ripples of warm golden light that outshine a dusty locked treasure chest.",
+            "graphics_and_overlays": "Icon equation: 'Kind Giving (ஈதல்) + Good Name (இசை) = Life's Greatest Gain (ஊதியம்)!'",
+            "audio_and_sfx": "Warm strings and acoustic guitar building gently.",
+            "on_screen_caption_en": "Giving kindly and earning a good name is life's greatest profit!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Kavin and Nila play a lively marble circle game together with the younger kids on the courtyard steps, ending on a close-up of the open tin to loop smoothly into Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #231 · Chapter 24: Renown (புகழ்)'.",
+            "audio_and_sfx": "Bright acoustic finale chord + cheerful marble clink.",
+            "on_screen_caption_en": "What you hoard stays in a box; what you share becomes your name! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 231,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மு. வரதராசன் மற்றும் பரிமேலழகர் உரைகளின்படி 'ஈதல்' (தேவையுள்ளோர்க்குக் கொடுத்தல்) மற்றும் 'இசைபட வாழ்தல்' (நற்புகழோடு வாழ்தல்) ஆகியவற்றையே உயிரின் உண்மையான 'ஊதியம்' (பயன்) எனத் திண்ணையில் பேசிக்கொள்ளும் கவின்–நிலா நட்பு உரையாடல் வழியே குழந்தைகளுக்கு எளிமையாக விளக்குகிறது.",
+          "hook_0_to_3s": "\"மறுபடியும் எண்ணிப் பார்—நாற்பத்திரண்டு கோலிகுண்டு, பன்னிரண்டு ஸ்டிக்கர், ஆனா உண்மையான லாபம் பூஜ்யம்!\"",
+          "story": "வீட்டுத் திண்ணையில் பத்து வயது கவின் பூட்டி வைத்த தகர டப்பாவைக் குலுக்கினான்; அவன் தோழி நிலாவோ காலியான மாம்பழக் கூடையை வைத்திருந்தாள். \"இருந்த மாம்பழத்தையும் பென்சிலையும் எல்லாருக்கும் கொடுத்துட்டியே! என் டப்பா நிரம்பி இருக்கு, உன் கூடை காலி!\" என்று கிண்டல் செய்தான் கவின். சரியாக அப்போது, ஒட்ட வைத்த காற்றாடிகளைப் பறக்கவிட்டபடி ஓடிவந்த சின்னப் பசங்க, \"நன்றி நிலா அக்கா!\" என்று உற்சாகமாய்க் கையசைத்தார்கள். பக்கத்து மாடியிலிருந்து மீரா மாமி சூடான கொழுக்கட்டைத் தட்டை இறக்கி, \"எப்பவும் பகிர்ந்து கொடுக்கும் நிலாவுக்கு!\" என்றார். நிலா ஒரு கொழுக்கட்டையைக் கவினிடம் நீட்ட, சத்தமில்லாத தன் தகர டப்பாவைத் திறந்து பாதிக் கோலிகுண்டுகளை எல்லாருக்கும் உருட்டி விட்டான் கவின்.",
+          "kural_recitation": {
+            "tamil_text": "ஈதல் இசைபட வாழ்தல் அதுவல்லது\nஊதியம் இல்லை உயிர்க்கு.",
+            "native_pronunciation_guide": "ஈ-தல் · இசை-பட · வாழ்-தல் · அது-வல்-லது | ஊதி-யம் · இல்-லை · உயிர்க்-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'புகழ்' என்ற அதிகாரத்தின் முதல் குறளில் திருவள்ளுவர் கேட்கிறார்: மனித வாழ்க்கையின் உண்மையான லாபம் எது தெரியுமா? பொருட்களைப் பூட்டி வைப்பது அல்ல; இல்லாதவர்களுக்குக் கொடுத்து உதவுவதும், அதனால் நற்புகழ் பெருக வாழ்வதும்தான்! அதைத் தவிர நம் உயிருக்கு வேறு எந்தப் பெரிய ஊதியமும் இல்லை.",
+          "closing_line": "பூட்டி வைத்தால் டப்பாவுக்குள் முடங்கும், பகிர்ந்து கொடுத்தால் நற்பெயராய் நிலைக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"42 கோலிகுண்டு இருந்தும்... உண்மையான லாபம் பூஜ்யம்!\" 🧺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கவின் டப்பாவைப் பூட்டி வைத்தான்; நிலாவோ பகிர்ந்து கொடுத்தாள்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தெருவே நிலாவின் கொடை உள்ளத்தைப் பாராட்டி மகிழ்ந்தது!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "கவின் டப்பாவைத் திறந்தான்; பகிர்வதே வாழ்வின் உண்மையான பயன்! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஈதல் இசைபட வாழ்தல் அதுவல்லது / ஊதியம் இல்லை உயிர்க்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பிறருக்கு உதவுவதும் நற்புகழ் பெறுவதுமே உயிரின் சிறந்த ஊதியம்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பூட்டினால் முடங்கும்; பகிர்ந்தால் நற்புகழாய் நிலைக்கும்! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 231,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Thiruvalluvar's pairing of 'Eedhal' (generous giving) and 'Isaipata Vaazhdhal' (living with honourable renown) into playful courtyard banter between two ten-year-old friends comparing a locked marble tin against shared mangoes and pencils.",
+          "hook_0_to_3s": "\"Count it again—forty-two marbles, twelve stickers, and zero real profit!\"",
+          "story": "On the courtyard steps, ten-year-old Kavin rattled his locked tin box while his friend Nila held up an empty mango basket. \"You gave away every ripe mango and your spare pencils!\" Kavin teased. \"My box is full and yours has nothing!\" Right then, three younger kids trotted past flying patched-up kites, waving and cheering, \"Thank you, Nila!\" From the balcony next door, Auntie Meera lowered warm sweet dumplings: \"For Nila, who always shares first!\" Nila tossed Kavin a dumpling with a grin. Kavin looked at his quiet tin box, clicked open the latch, and rolled half his marbles out to share.",
+          "kural_recitation": {
+            "tamil_text": "ஈதல் இசைபட வாழ்தல் அதுவல்லது\nஊதியம் இல்லை உயிர்க்கு.",
+            "native_pronunciation_guide": "EE-dhal I-sai-pa-da VAAZH-dhal UH-dhu-val-la-dhu / OO-dhi-yam IL-lai U-yirk-ku"
+          },
+          "meaning": "Opening Chapter Twenty-Four on Renown, poet Thiruvalluvar asks: what is the true profit of human life? It isn't locking treasures away for ourselves. It is giving kindly to those in need and earning an honorable name through generosity. Beyond that, life has no greater gain!",
+          "closing_line": "What you hoard stays in a box, what you share becomes your lasting name.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "\"Forty-two marbles... and ZERO real profit!\" 🧺"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin locked up his treasures, while Nila gave her extras away."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "All down the lane, happy voices cheered Nila's generous heart!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Kavin unlocked his tin—sharing earns life's truest reward! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஈதல் இசைபட வாழ்தல் அதுவல்லது / ஊதியம் இல்லை உயிர்க்கு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Giving kindly and earning a good name is life's greatest profit!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "What you hoard stays in a box; what you share becomes your name! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 232,
+      "chapter_number": 24,
+      "chapter_name_tamil": "புகழ்",
+      "chapter_name_english": "Renown",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Why Nobody Sang About Peacock's Shiny Speech!",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "All genuine praise spoken or sung across the world rests upon those who generously give to people in need.",
+      "master_script": {
+        "hook_0_to_3s": "Peacock cleared his throat three times and announced his own greatness to an empty meadow.",
+        "story": "All morning at the forest clearing, Peacock strutted atop a boulder reciting grand poems about his glittering tail, while Magpie bragged about her secret pile of shiny pebbles. Not one creature repeated their speeches. Across the meadow, quiet old Banyan Tree never said a word about himself. Instead, he dropped sweet figs for hungry squirrels, spread cool green shade over tired deer, and funneled morning dew into a mossy hollow for thirsty finches. By sunset, finches whistled Banyan's praises from the hilltops, deer told fawns about his gentle shade, and crickets chirped his song across the valley.",
+        "kural_narration": {
+          "tamil_line1": "உரைப்பார் உரைப்பவை எல்லாம் இரப்பார்க்கொன்று",
+          "tamil_line2": "ஈவார்மேல் நிற்கும் புகழ்.",
+          "pronunciation_syllables": "U-raip-paar U-raip-pa-vai El-laam I-rap-paark-kon-dru | Ee-vaar-mel Nir-kum Pu-kazh",
+          "iso_15919": "uraippār uraippavai ellām irappārkkoṉṟu / īvārmēl niṟkum pukaḻ.",
+          "recitation_cadence_note": "Lyrical, flowing storytelling cadence (~88 BPM). Let 'உரைப்பார் உரைப்பவை எல்லாம்' roll naturally like a chorus of voices, link smoothly into 'இரப்பார்க்கொன்று', and land with poised dignity on 'ஈவார்மேல் நிற்கும் புகழ்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar observes a wonderful truth: whenever people speak admiringly or poets sing songs of praise, what are they really celebrating? Not loud boasting! Every lasting word of praise in this world gathers around kind-hearted givers who help those in need.",
+        "memorable_closing_line": "Loud boasts fade by sundown, but a generous heart turns into everybody's favorite song."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush 2.5D illustrated woodland fable aesthetic with dappled banyan-canopy sunbeams, jewel-toned bird plumage, warm golden sunset light, and floating musical praise-motifs.",
+          "color_palette": [
+            "#2D6A4F (Banyan Canopy Emerald)",
+            "#40916C (Mossy Dew Hollow)",
+            "#F4A261 (Sunset Meadow Amber)",
+            "#0077B6 (Peacock Plume Sapphire)",
+            "#FFE6A7 (Golden Chorus Glow)"
+          ],
+          "character_design": "Expressive theatrical Peacock with fanned iridescent tail on a rock; chatty black-and-white Magpie guarding shiny pebbles; ancient gentle-hearted Banyan Tree with sweeping aerial roots sheltering squirrels, spotted fawns, and finches.",
+          "motion_graphics_and_icons": "Peacock's speech bubbles puffing away like soap bubbles vs. glowing golden music notes rising from every fig, leaf-shade, and dewdrop around the Banyan Tree."
+        },
+        "audio_direction": {
+          "bgm": "Playful bassoon and pizzicato strings (98 BPM) for Peacock and Magpie's comical boasting; shifts at 0:11 into warm harp, bamboo flute, and woodland bird-chorus harmonies around the Banyan Tree; classical veena and flute at 0:24; uplifting pastoral orchestra finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical throat-clearing 'ahem-ahem!' + solitary cricket chirp"
+            },
+            {
+              "time": "0:06",
+              "cue": "Pompous fan-whoosh of peacock feathers + clinking pebbles"
+            },
+            {
+              "time": "0:12",
+              "cue": "Gentle rustle of banyan leaves + soft plop of ripe figs and clear water drop"
+            },
+            {
+              "time": "0:18",
+              "cue": "Melodic chorus of finches and woodland creatures echoing across the valley"
+            },
+            {
+              "time": "0:24",
+              "cue": "Warm temple-chime swell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Soaring bird-song harmony + warm harp arpeggio"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Rounded storybook serif-sans hybrid with forest-green outline, cream-white letters, and '#FFE6A7' sun-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Peacock stands dramatically on a meadow boulder clearing his throat into a rolled-leaf megaphone—while the empty clearing stares back in comical silence.",
+            "graphics_and_overlays": "Pompous speech bubble: 'BEHOLD MY MAGNIFICENCE!' popping into thin air.",
+            "audio_and_sfx": "Dramatic 'Ahem!' + bassoon staccato + single cricket chirp.",
+            "on_screen_caption_en": "Peacock announced his own greatness to an empty meadow! 🦚"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Peacock struts back and forth admiring his tail while Magpie guards a tiny mound of shiny pebbles, chattering loudly as woodland animals walk right past them.",
+            "graphics_and_overlays": "Floating boast-bubbles drifting up and vanishing like smoke.",
+            "audio_and_sfx": "Playful pizzicato plucks + pebble clinks.",
+            "on_screen_caption_en": "Peacock and Magpie bragged all morning, yet nobody repeated a word."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Across the meadow, quiet old Banyan Tree gently drops sweet figs to hungry squirrels, shades resting deer, and trickles clear morning dew into a mossy cup for thirsty finches.",
+            "graphics_and_overlays": "Warm golden heart-ripples radiating from every gift of shade, fruit, and water.",
+            "audio_and_sfx": "Soothing leaf rustle + water-drop chime + gentle harp.",
+            "on_screen_caption_en": "Quiet Banyan Tree shared figs, cool shade, and fresh dew with all."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "As golden sunset bathes the valley, finches, squirrels, and deer sing and tell stories around Banyan's canopy while Peacock pauses on his rock to listen in awe.",
+            "graphics_and_overlays": "Golden song-ribbons rising from all the creatures to weave into the golden scroll.",
+            "audio_and_sfx": "Joyful finch-and-flute melody rising warmly.",
+            "on_screen_caption_en": "By sunset, the whole valley was singing about generous Banyan! 🌳🎶"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls beneath the glowing banyan branches at twilight. Each Tamil seer illuminates in 4+3 cadence with a bouncing golden leaf-and-note marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable-synced golden karaoke highlight + transliteration bar.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "உரைப்பார் உரைப்பவை எல்லாம் இரப்பார்க்கொன்று / ஈவார்மேல் நிற்கும் புகழ்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook tapestry of poets, storytellers, and villagers across ages: every glowing speech-ribbon and song flows directly toward kind hands sharing food and shelter.",
+            "graphics_and_overlays": "Visual flow: 'All True Praise Spoken (உரைப்பவை எல்லாம்) ➔ Rests on Generous Givers (ஈவார்மேல் நிற்கும் புகழ்)!'",
+            "audio_and_sfx": "Warm orchestral strings and flute swell.",
+            "on_screen_caption_en": "Every true song of praise in the world rests upon generous givers!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Peacock hops off his boulder to fan cool air over a tiny squirrel beneath the Banyan Tree, earning a cheerful chirp before camera pans back toward the meadow rock.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #232 · Chapter 24: Renown (புகழ்)'.",
+            "audio_and_sfx": "Uplifting woodland flute and harp cadence.",
+            "on_screen_caption_en": "Boasts fade by sundown, but generosity becomes everyone's song! 🌿"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 232,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் குறிப்பிடும் 'உரையும் பாட்டும்' ஆகிய இருவகைப் புகழும் தற்பெருமை பேசுபவரிடம் தங்காமல், தேவையறிந்து உதவும் வள்ளல்களிடமே நிலைக்கும் என்பதை மயில் மற்றும் ஆலமரக் காட்டுக் கதையின் வழியே குழந்தைகளுக்கு நயமாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "காட்டுப் புல்வெளியில் மயில் மூன்று முறை தொண்டையைச் செருமிக்கொண்டு தன் பெருமையைத் தானே அறிவித்தது—ஆனால் கேட்க ஒருத்தரும் இல்லை!",
+          "story": "காலை முழுவதும் பாறை மேல் நின்ற மயில் தன் பளபளக்கும் தோகையைப் பற்றிப் பெருமையாய்ப் பேசியது; மைனாவோ தான் சேர்த்த பளபளப்பான கூழாங்கற்களைப் பற்றித் தம்பட்டம் அடித்தது. ஆனால் காட்டில் ஒரு உயிர்கூட அந்தப் பேச்சைத் திரும்பச் சொல்லவில்லை. எதிர்முனையில் நின்ற பழைய ஆலமரமோ தன்னைப் பற்றி ஒரு வார்த்தைகூடப் பேசவில்லை. பசித்த அணில்களுக்கு இனிப்பான பழங்களை உதிர்த்தது, களைத்த மான்களுக்குக் குளிர்ந்த நிழல் தந்தது, தாகமாய் வந்த குருவிகளுக்குப் பாசிப் பொந்தில் பனிநீரைத் தேக்கி வைத்தது. மாலை மயங்கியதும் மலைமுகடு தொடங்கிப் பள்ளத்தாக்கு வரை எல்லாப் பறவைகளும் விலங்குகளும் ஆலமரத்தின் கருணையையே பாட்டாய்ப் பாடின!",
+          "kural_recitation": {
+            "tamil_text": "உரைப்பார் உரைப்பவை எல்லாம் இரப்பார்க்கொன்று\nஈவார்மேல் நிற்கும் புகழ்.",
+            "native_pronunciation_guide": "உரைப்-பார் · உரைப்-பவை · எல்-லாம் · இரப்-பார்க்-கொன்று | ஈவார்-மேல் · நிற்-கும் · புகழ் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "உலகத்தில் போற்றிப் பேசுபவர்கள் சொல்கின்ற பாராட்டு மொழிகளும் பாடல்களும் யாருக்குச் சொந்தம் தெரியுமா? தற்பெருமை பேசுபவர்களுக்கு அல்ல! உதவி என்று நாடி வந்தவர்களுக்குத் தன்னால் இயன்றதை மனமுவந்து கொடுப்பவர்களின் மேல்தான் எல்லாப் புகழும் நிலையாக நிற்கும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "தற்பெருமை மாலைக்குள் மறைந்து போகும், கொடை உள்ளமோ எல்லோர் நாவிலும் பாடலாய் ஒலிக்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "வெறும் புல்வெளியில் தன் பெருமையைத் தானே அறிவித்த மயில்! 🦚"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மயிலும் பறவையும் தம்பட்டம் அடித்தன; யாரும் அதைத் திரும்பச் சொல்லவில்லை."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அமைதியான ஆலமரம் பழமும் நிழலும் பனிநீரும் பகிர்ந்து அளித்தது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மாலைக்குள் காடு முழுக்க ஆலமரத்தின் புகழைப் பாடியது! 🌳🎶"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உரைப்பார் உரைப்பவை எல்லாம் இரப்பார்க்கொன்று / ஈவார்மேல் நிற்கும் புகழ்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "உலகோர் போற்றிச் சொல்லும் புகழெல்லாம் கொடையாளிகள் மேலேயே நிற்கும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "தற்பெருமை மறையும்; ஈகை குணம் எல்லோர் பாடலாய் நிலைக்கும்! 🌿"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 232,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Parimelazhagar's insight—that both everyday spoken praise ('urai') and poetic song ('paattu') naturally gather upon generous givers—through a woodland fable contrasting a boastful Peacock with a quietly generous Banyan Tree.",
+          "hook_0_to_3s": "Peacock cleared his throat three times and announced his own greatness to an empty meadow.",
+          "story": "All morning at the forest clearing, Peacock strutted atop a boulder reciting grand speeches about his glittering tail, while Magpie bragged about her secret pile of shiny pebbles. Not one creature repeated their words. Across the meadow, quiet old Banyan Tree never said a word about himself. Instead, he dropped sweet figs for hungry squirrels, spread cool green shade over tired deer, and funneled morning dew into a mossy cup for thirsty finches. By sunset, finches whistled Banyan's praises from the hilltops, and every breeze across the valley carried stories of his kindness.",
+          "kural_recitation": {
+            "tamil_text": "உரைப்பார் உரைப்பவை எல்லாம் இரப்பார்க்கொன்று\nஈவார்மேல் நிற்கும் புகழ்.",
+            "native_pronunciation_guide": "OO-raip-paar OO-raip-pa-vai EL-laam I-rap-paark-kon-dru / EE-vaar-mel NIR-kum PU-kazh"
+          },
+          "meaning": "Poet Thiruvalluvar points out a timeless truth: whenever people speak admiringly or sing songs of praise, what are they truly celebrating? Never empty boasting! All genuine praise spoken in this world rests upon kind-hearted givers who help those in need.",
+          "closing_line": "Loud boasts fade by sundown, but a generous heart turns into everybody's favorite song.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Peacock announced his own greatness to an empty meadow! 🦚"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Peacock and Magpie bragged all morning, yet nobody repeated a word."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Quiet Banyan Tree shared figs, cool shade, and fresh dew with all."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "By sunset, the whole valley was singing about generous Banyan! 🌳🎶"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "உரைப்பார் உரைப்பவை எல்லாம் இரப்பார்க்கொன்று / ஈவார்மேல் நிற்கும் புகழ்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Every true song of praise in the world rests upon generous givers!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Boasts fade by sundown, but generosity becomes everyone's song! 🌿"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 233,
+      "chapter_number": 24,
+      "chapter_name_tamil": "புகழ்",
+      "chapter_name_english": "Renown",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Three Unbreakable Statues That Melted by Lunch!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Every material thing on Earth eventually fades or crumbles; only peerless, lofty renown earned through noble deeds stands imperishable.",
+      "master_script": {
+        "hook_0_to_3s": "SPLAT! Down went the \"Forever Sand-King Statue\" in three seconds flat.",
+        "story": "Eleven-year-old Arul wanted to build something in the backyard that would last forever! First, his towering sandcastle throne flattened when the garden hose popped loose. Next, his giant stacked-biscuit monument disappeared inside three hungry squirrels and one very pleased crow. Finally, a sudden raincloud turned his taped cardboard trophy into soggy mush! Laughing at the mess, Arul folded the remaining dry cardboard into a little roof over a shivering stray puppy and ran his umbrella out to the soaked mail carrier. Months later, every backyard tower had vanished—yet the whole street still talked about Arul's rainy-day rescue.",
+        "kural_narration": {
+          "tamil_line1": "ஒன்றா உலகத்து உயர்ந்த புகழல்லால்",
+          "tamil_line2": "பொன்றாது நிற்பதொன் றில்.",
+          "pronunciation_syllables": "On-draa U-la-kath-thu U-yarn-dha Pu-ka-zhal-laal | Pon-draa-dhu Nir-pa-dhon Ril",
+          "iso_15919": "oṉṟā ulakattu uyarnta pukaḻallāl / poṉṟātu niṟpatoṉ ṟil.",
+          "recitation_cadence_note": "Majestic, steady, resonant tempo (~86 BPM). Emphasize the soaring height of 'ஒன்றா உலகத்து உயர்ந்த புகழல்லால்' across the first four seers, pause cleanly, and deliver 'பொன்றாது நிற்பதொன் றில்' with timeless, rock-solid finality."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar reminds us that castles, trophies, and material treasures on Earth all wear away over time. There is only one thing in the whole world that stands unmatched and never perishes—lofty renown earned through extraordinary kindness and noble deeds!",
+        "memorable_closing_line": "Towers crumble and trophies rust, yet noble renown outlasts them all."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Expressive, slapstick-friendly 2.5D storybook animation blending sunny backyard comedy with cozy rain-shower reflections and radiant timeless-gold scroll lighting.",
+          "color_palette": [
+            "#E9C46A (Sandcastle Ochre)",
+            "#E76F51 (Playful Umbrella Coral)",
+            "#457B9D (Raincloud Slate Blue)",
+            "#2A9D8F (Backyard Garden Teal)",
+            "#FFD166 (Imperishable Renown Gold)"
+          ],
+          "character_design": "Arul (age 11): tousled black hair, rolled-up mustard shirt sleeves, smudged nose from crafting, bright coral umbrella; three cheeky striped palm squirrels, a plump glossy crow, and a floppy-eared brown puppy.",
+          "motion_graphics_and_icons": "Comic 'Forever Attempt #1, #2, #3' stamp cards crossing out with splat/crumb animations, contrasting against an indestructible golden emblem of kindness."
+        },
+        "audio_direction": {
+          "bgm": "Bouncy clarinet, xylophone, and upright bass (108 BPM) driving the three comic statue mishaps; softens at 0:16 into tender acoustic guitar and warm strings during the rain rescue; classical veena and mridangam at 0:24; triumphant brass-and-string finish at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Comical garden-hose 'WHOOSH-SPLAT!' + slide-whistle drop"
+            },
+            {
+              "time": "0:06",
+              "cue": "Rapid squirrel crunching 'munch-munch-munch!' + happy crow 'caw!'"
+            },
+            {
+              "time": "0:12",
+              "cue": "Sudden raindrop patter + soggy cardboard 'flop' + tiny puppy whimper"
+            },
+            {
+              "time": "0:18",
+              "cue": "Crisp umbrella pop-open + cheerful bark + warm chime"
+            },
+            {
+              "time": "0:24",
+              "cue": "Golden bell resonance + palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Bright uplifting chime chord + playful puppy yip"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Bouncy bold display font with navy outline, pure white fill, and '#FFD166' golden karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A runaway garden hose sprays Arul's grand backyard 'Forever Sand-King Statue,' melting it into a pancake of wet mud in three seconds as Arul blinks with mud freckles on his cheek.",
+            "graphics_and_overlays": "Comic stamp: 'FOREVER STATUE #1: SPLAT!'",
+            "audio_and_sfx": "Water-jet whoosh + comical mud splat + clarinet squeak.",
+            "on_screen_caption_en": "SPLAT! Down went the \"Forever Statue\" in three seconds flat! 💦"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Fast-cut slapstick montage: Arul's stacked-biscuit tower gets munched down to crumbs by three squirrels and a crow; next, a rain shower wilts his giant cardboard trophy like a droopy noodle.",
+            "graphics_and_overlays": "Checklist pop-ups: 'Attempt #2: Eaten! 🐿️ · Attempt #3: Soggy! 🌧️'",
+            "audio_and_sfx": "Xylophone scramble + rapid squirrel munches + comical cardboard flop.",
+            "on_screen_caption_en": "Squirrels ate Tower Two, and rain melted Trophy Three!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Spotting a shivering puppy by the gate, Arul laughs off his ruined trophy, tents the dry cardboard pieces over the pup, and sprints his coral umbrella out to the drenched mail carrier.",
+            "graphics_and_overlays": "Warm golden glow spreading around the cozy puppy shelter and shared umbrella.",
+            "audio_and_sfx": "Umbrella pop + happy puppy tail-wag + gentle acoustic guitar.",
+            "on_screen_caption_en": "Arul turned his cardboard into a puppy shelter and shared his umbrella!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Seasons turn across the yard—leaves fall and sprout—while neighbors walking past still wave warmly to Arul and the trotting puppy, lifting a golden memory-ribbon into the sky.",
+            "graphics_and_overlays": "Golden memory-ribbon transforming seamlessly into the glowing palm-leaf scroll.",
+            "audio_and_sfx": "Rising bamboo flute and harp shimmer.",
+            "on_screen_caption_en": "Every statue crumbled, yet his kind deed stayed in everyone's heart! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi unfurls against a clearing post-rain sky with sunbeams breaking through clouds. Each Tamil seer glows in 4+3 cadence with a golden crown-star marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable-synced golden karaoke highlight + transliteration bar.",
+            "audio_and_sfx": "Classical veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "ஒன்றா உலகத்து உயர்ந்த புகழல்லால் / பொன்றாது நிற்பதொன் றில்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook panorama: stone towers and shiny trophies gently fading like sand on the left, while a radiant golden beacon of selfless renown shines undimmed across generations on the right.",
+            "graphics_and_overlays": "Icon comparison: 'Earthly Trophies = Fade Away · Noble Renown (உயர்ந்த புகழ்) = Lasts Forever!'",
+            "audio_and_sfx": "Noble strings and gentle brass harmony.",
+            "on_screen_caption_en": "Nothing on Earth lasts forever except unmatched, noble renown!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Arul and the happy puppy playfully hop over the coiled garden hose in the sunny backyard, framing cleanly back toward Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #233 · Chapter 24: Renown (புகழ்)'.",
+            "audio_and_sfx": "Crisp upbeat ensemble chord + happy puppy bark.",
+            "on_screen_caption_en": "Towers crumble and trophies rust, yet noble renown outlasts them all! 🏆"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 233,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் மற்றும் சாலமன் பாப்பையா உரைகளின்படி 'ஒன்றா உயர்ந்த புகழ்' (தனக்கு இணையில்லாத உயர்ந்த புகழ்) மட்டுமே இவ்வுலகில் 'பொன்றாது' (அழியாமல்) நிற்கும் என்பதை அருளின் நகைச்சுவையான கொல்லைப்புறச் சிலை முயற்சிகள் வழியே குழந்தைகளுக்கு உணர்த்துகிறது.",
+          "hook_0_to_3s": "பளார்! மூன்றே நொடிகளில் அருள் கட்டிய 'அழியாத மணல் கோட்டை' கரைந்து தரைமட்டமானது!",
+          "story": "பதினொரு வயது அருளுக்குக் கொல்லைப்புறத்தில் என்றென்றும் அழியாத ஒரு நினைவுச்சின்னம் கட்ட ஆசை! முதலில் அவன் எழுப்பிய பெரிய மணல் கோட்டை, தோட்டத்துக் குழாய் தெறித்த தண்ணீரில் கரைந்து போனது. அடுத்து பிஸ்கட்டுகளை அடுக்கிக் கட்டிய கோபுரத்தையோ மூன்று அணில்களும் ஒரு காகமும் நிமிடத்தில் தின்று தீர்த்தன. கடைசியாக அட்டையில் ஒட்டிச் செய்த கோப்பையும் திடீர் மழையில் நனைந்து குழைந்துவிட்டது! சிரித்துக்கொண்டே மீதமிருந்த காய்ந்த அட்டையை நடுங்கிய நாய்க்குட்டிக்குக் கூரையாக்கிவிட்டு, நனைந்து வந்த தபால்காரருக்குத் தன் குடையைக் கொடுத்தான் அருள். மாதங்கள் கடந்த பின்னும் அந்தக் கோபுரங்கள் எதுவும் இல்லை—ஆனால் அருளின் ஈரமான அன்பைத் தெருவே மறக்காமல் பேசியது!",
+          "kural_recitation": {
+            "tamil_text": "ஒன்றா உலகத்து உயர்ந்த புகழல்லால்\nபொன்றாது நிற்பதொன் றில்.",
+            "native_pronunciation_guide": "ஒன்-றா · உல-கத்-து · உயர்ந்த · புக-ழல்-லால் | பொன்-றா-து · நிற்-ப-தொன் · றில் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "மண்ணில் நாம் கட்டும் கோபுரங்களும் சேர்க்கும் பொருட்களும் காலப்போக்கில் தேய்ந்து மறைந்துவிடும். இந்த உலகத்தில் தனக்கு இணையில்லாமல் உயர்ந்து, என்றென்றும் அழியாமல் நிலைத்து நிற்கக்கூடியது ஒன்று மட்டும்தான்—அது பிறருக்கு உதவுவதால் கிடைக்கும் உயர்ந்த நற்புகழ்!",
+          "closing_line": "கோபுரங்கள் சரியும் கோப்பைகள் துருப்பிடிக்கும், உயர்ந்த நற்புகழோ காலத்தை வென்று நிற்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "பளார்! மூன்றே நொடியில் கரைந்து போன 'அழியாத மணல் சிலை'! 💦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பிஸ்கட் கோபுரத்தை அணில்கள் தின்றன; அட்டைக் கோப்பை மழையில் நனைந்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "அட்டையை நாய்க்குட்டிக்குக் கூரையாக்கி, தபால்காரருக்குக் குடை தந்தான் அருள்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "சிலைகள் அழிந்தன; அவன் செய்த உதவியோ எல்லோர் மனதிலும் நிலைத்தது! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒன்றா உலகத்து உயர்ந்த புகழல்லால் / பொன்றாது நிற்பதொன் றில்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "இணையில்லாத உயர்ந்த புகழைத் தவிர அழியாமல் நிற்பது எதுவுமில்லை!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "கோபுரங்கள் மறையும்; உயர்ந்த நற்புகழே என்றும் நிலைத்து நிற்கும்! 🏆"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 233,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's teaching on imperishable, peerless renown ('ondraa ulakaththu uyarndha pukazh') into a relatable backyard slapstick comedy where sand, biscuit, and cardboard monuments all collapse, while a simple act of rainy-day kindness is remembered for months.",
+          "hook_0_to_3s": "SPLAT! Down went the \"Forever Sand-King Statue\" in three seconds flat.",
+          "story": "Eleven-year-old Arul wanted to build something in the backyard that would last forever! First, his towering sandcastle flattened when the garden hose popped loose. Next, his giant stacked-biscuit monument vanished inside three hungry squirrels and one very pleased crow. Finally, a sudden raincloud turned his taped cardboard trophy into soggy mush! Laughing at the mess, Arul folded the dry cardboard pieces into a cozy roof over a shivering puppy and ran his umbrella out to the soaked mail carrier. Months later, every backyard tower was gone—yet the whole street still remembered Arul's rainy-day rescue.",
+          "kural_recitation": {
+            "tamil_text": "ஒன்றா உலகத்து உயர்ந்த புகழல்லால்\nபொன்றாது நிற்பதொன் றில்.",
+            "native_pronunciation_guide": "ON-draa OO-la-gath-thu U-yarn-dha PU-ka-zhal-laal / PON-draa-dhu NIR-pa-dhon RIL"
+          },
+          "meaning": "Poet Thiruvalluvar reminds us that towers, trophies, and material things on Earth all fade away over time. Only one thing in the entire world stands without rival and never perishes: lofty renown earned through noble, generous deeds!",
+          "closing_line": "Towers crumble and trophies rust, yet noble renown outlasts them all.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "SPLAT! Down went the \"Forever Statue\" in three seconds flat! 💦"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Squirrels ate Tower Two, and rain melted Trophy Three!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Arul turned his cardboard into a puppy shelter and shared his umbrella!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Every statue crumbled, yet his kind deed stayed in everyone's heart! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "ஒன்றா உலகத்து உயர்ந்த புகழல்லால் / பொன்றாது நிற்பதொன் றில்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Nothing on Earth lasts forever except unmatched, noble renown!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Towers crumble and trophies rust, yet noble renown outlasts them all! 🏆"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 234,
+      "chapter_number": 24,
+      "chapter_name_tamil": "புகழ்",
+      "chapter_name_english": "Renown",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Why the Starry Sky Cheered an Old Stone-Carver First!",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "When someone earns enduring renown across the earth through selfless service, even the celestial realm celebrates that giver above its own wise sages.",
+      "master_script": {
+        "hook_0_to_3s": "Why did the musicians of the starry sky suddenly pause their lutes and lean over the clouds?",
+        "story": "In a timeless Tamil folktale, golden clouds parted above the heavenly pavilion, and every celestial singer looked straight down toward a dusty mountain pass on Earth. Passed over for a moment, the wise sky-sages blinked in curiosity: who down there had earned louder applause than them? Below, an old stone-carver named Chezhiyan was finishing his twentieth roadside water trough and shady resting bench along the scorching hill trail. For forty summers, thirsty travelers, farmers, and tired bullocks drank cool spring water from his stone basins without ever paying a coin. Long after sunset, his selfless kindness echoed from village to village—and the starry sky itself sang his name first!",
+        "kural_narration": {
+          "tamil_line1": "நிலவரை நீள்புகழ் ஆற்றின் புலவரைப்",
+          "tamil_line2": "போற்றாது புத்தேள் உலகு.",
+          "pronunciation_syllables": "Ni-la-va-rai Neel-pu-kazh Aat-rin Pu-la-va-raip | Pot-raa-dhu Puth-thel U-la-ku",
+          "iso_15919": "nilavarai nīḷpukaḻ āṟṟiṉ pulavaraip / pōṟṟātu puttēḷ ulaku.",
+          "recitation_cadence_note": "Wondrous, elevated classical tempo (~86 BPM). Let the alliteration in 'நிலவரை நீள்புகழ்' ring spaciously like an open horizon, link gently through 'ஆற்றின் புலவரைப்', and conclude 'போற்றாது புத்தேள் உலகு' with luminous awe."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar paints an unforgettable picture: if a person performs such generous, selfless deeds on Earth that their good renown stretches across the land and lasts through time, even the heavenly world turns its full admiration toward that noble giver ahead of its own celestial sages!",
+        "memorable_closing_line": "When your kindness echoes across the earth, even the stars lean down to applaud."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Mythic-folktale 2.5D South Indian storybook illustration pairing an indigo-and-starlight cloud pavilion above with warm sun-baked granite hill trails and crystal-clear stone water cisterns below.",
+          "color_palette": [
+            "#1D3557 (Starry Pavilion Indigo)",
+            "#FFD166 (Celestial Lute Gold)",
+            "#E07A5F (Sunlit Hill-Trail Terracotta)",
+            "#48CAE4 (Cool Cistern Spring Blue)",
+            "#F4F1DE (Carved Granite Cream)"
+          ],
+          "character_design": "Graceful celestial musicians in shimmering starlight robes holding golden yazh harps in the clouds; below on Earth, Chezhiyan—a silver-haired Tamil stone-carver in a simple cotton dhoti and shoulder towel—chiseling smooth water troughs beside grateful travelers and bullocks.",
+          "motion_graphics_and_icons": "Golden starlight beams parting the clouds like a spotlight onto the mountain water trough, rippling across a map of Earth ('நிலவரை') before unfurling the Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Ethereal harp/yazh chimes and soft tanpura drone (88 BPM) opening in the starry clouds; warms at 0:11 with rhythmic stone-chisel taps, flowing spring water, and soulful bamboo flute; regal classical veena at 0:24; expansive celestial-and-earthly orchestral swell at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Hushed pause of golden harp strings + soft cloud-wind shimmer"
+            },
+            {
+              "time": "0:07",
+              "cue": "Steady, melodic 'tink-tink' of stone chisel + refreshing spring water trickle"
+            },
+            {
+              "time": "0:14",
+              "cue": "Cool water splashing as bullocks drink + travelers sighing with relief"
+            },
+            {
+              "time": "0:20",
+              "cue": "Starlight chime cascade echoing from mountain valley up to the clouds"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Luminous harp glissando + gentle evening star-twinkle chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Classic storybook rounded font with midnight-indigo outline, starlight-ivory text, and '#FFD166' celestial-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "High above in a glowing indigo cloud pavilion, celestial yazh-musicians stop mid-note and lean curiously over a balcony of golden clouds, gazing down toward Earth.",
+            "graphics_and_overlays": "Sparkling starlight arrow pointing down through the clouds: 'WHO WON THE SKY'S APPLAUSE?'",
+            "audio_and_sfx": "Sudden gentle pause of harp notes + curious starlight chime.",
+            "on_screen_caption_en": "Why did the sky's musicians pause and lean over the clouds? ✨☁️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Wise sky-sages peer through a swirling cloud-window, expecting a royal palace—instead zooming down onto a hot, winding mountain trail and a humble silver-haired stone-carver.",
+            "graphics_and_overlays": "Cloud-lens zoom frame focusing on the dusty hill pass below.",
+            "audio_and_sfx": "Soft wind whoosh + distant rhythmic 'tink-tink' of a stone chisel.",
+            "on_screen_caption_en": "Past palaces and sages, the sky looked down at a humble hill trail..."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Old Chezhiyan wipes sweat from his brow as clear spring water fills his twentieth carved stone trough; weary travelers rest on his shady stone bench while thirsty bullocks drink happily.",
+            "graphics_and_overlays": "Glowing ripples of gratitude spreading across hills and villages ('நீள்புகழ் — Enduring Renown').",
+            "audio_and_sfx": "Refreshing spring water splash + gentle bullock bells + warm bamboo flute.",
+            "on_screen_caption_en": "For forty years, Chezhiyan carved free water troughs for every traveler!"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Golden gratitude-lanterns of praise rise from dozens of villages across the horizon, joining the smiling celestial musicians who strike up a joyous song in Chezhiyan's honor.",
+            "graphics_and_overlays": "Earthly golden ripples rising to meet celestial starlight and unfurl the scroll.",
+            "audio_and_sfx": "Soaring yazh harp and flute duet.",
+            "on_screen_caption_en": "His lasting kindness across Earth won the applause of the skies! 🌟"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls halfway between the starry indigo sky and the sunlit hills below. Each Tamil seer glows in 4+3 cadence with a bouncing star-lotus marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable-synced golden karaoke highlight + transliteration bar.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நிலவரை நீள்புகழ் ஆற்றின் புலவரைப் / போற்றாது புத்தேள் உலகு."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Wide storybook illustration: a luminous ribbon of enduring renown circles the green Earth ('நிலவரை') while the starry heavens ('புத்தேள் உலகு') salute the selfless human giver first.",
+            "graphics_and_overlays": "Diagram flow: 'Lasting World-Wide Good Deeds (நீள்புகழ்) ➔ Celebrated First Even by the Heavens!'",
+            "audio_and_sfx": "Majestic strings and gentle temple chimes.",
+            "on_screen_caption_en": "Earn lasting renown through kindness on Earth, and even heaven cheers you first!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "Under a twilight sky, a young traveler scoops cool water from Chezhiyan's carved stone basin as golden stars twinkle brightly reflected in the water, tilting back up to the clouds.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #234 · Chapter 24: Renown (புகழ்)'.",
+            "audio_and_sfx": "Serene harp arpeggio + crystalline water-star chime.",
+            "on_screen_caption_en": "When kindness echoes across the earth, even the stars lean down to applaud! 🌌"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 234,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தமிழ் மரபில் வழிப்போக்கர்களுக்காகச் சுமைதாங்கிக் கல்லும் தண்ணீர்த் தொட்டியும் அமைக்கும் அறச்செயலைக் கதைக்களமாக்கி, பரிமேலழகர் மற்றும் மு. வரதராசன் விளக்கும் 'நிலவரை நீள்புகழ்' (பூமியில் நெடுங்காலம் நிலைக்கும் புகழ்) வானுலகத்தாராலும் முதன்மையாகப் போற்றப்படும் என்பதை விளக்குகிறது.",
+          "hook_0_to_3s": "நட்சத்திர வானத்து இசைக்கலைஞர்கள் திடீரென யாழ் மீட்டுவதை நிறுத்திவிட்டு மேகத்தின் விளிம்பில் எட்டிப் பார்த்தது ஏன்?",
+          "story": "பழங்காலக் கதை ஒன்றில், வானுலக மண்டபத்தின் பொன்மேகங்கள் விலக, விண்ணுலகப் பாடகர்கள் எல்லோரும் பூமியின் புழுதி படிந்த மலைப்பாதையைக் கூர்ந்து பார்த்தார்கள். அருகே அமர்ந்திருந்த வானத்து அறிஞர்களுக்கோ ஒரே வியப்பு—தங்களை விட அதிகப் பாராட்டைப் பெற்ற மனிதர் யார்? கீழே மலைப்பாதையில், முதிய கற்தச்சர் செழியன் வெயிலில் நடப்பவர்களுக்காகத் தன் இருபதாவது கல் தண்ணீர்த் தொட்டியையும் சுமைதாங்கி நிழல் மேடையையும் செதுக்கி முடித்திருந்தார். நாற்பது கோடைக்காலங்களாய் வழிப்போக்கர்களும் உழவர்களும் தாகம் தீர்த்த காளைகளும் ஒரு காசுகூடக் கொடுக்காமல் அங்கே குளிர்ந்த ஊற்றுநீர் பருகினார்கள். ஊர் ஊராய் எதிரொலித்த அந்தத் தன்னலமற்ற புகழை, விண்ணுலகமே முதலில் பாடிப் போற்றியது!",
+          "kural_recitation": {
+            "tamil_text": "நிலவரை நீள்புகழ் ஆற்றின் புலவரைப்\nபோற்றாது புத்தேள் உலகு.",
+            "native_pronunciation_guide": "நில-வரை · நீள்-புகழ் · ஆற்-றின் · புல-வரைப் | போற்-றா-து · புத்-தேள் · உல-கு (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "இந்தப் பூமியின் எல்லைக்குள் நெடுங்காலம் அழியாமல் நிற்கும் நற்புகழை ஒருவர் தன்னலமற்ற அறச்செயல்களால் ஈட்டினால், வானுலகம்கூடத் தன்னிடமுள்ள அறிஞர்களையும் தேவர்களையும் விட்டுவிட்டு, பூமியில் நற்புகழ் படைத்த அந்தப் பெருமக்களையே முதலில் போற்றிக் கொண்டாடும் என்கிறார் திருவள்ளுவர்!",
+          "closing_line": "நம் தன்னலமற்ற அன்பு பூமி எங்கும் எதிரொலித்தால், விண்மீன்களும் குனிந்து நின்று கைதட்டும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "வானத்து இசைக்கலைஞர்கள் மேகத்திலிருந்து எட்டிப் பார்த்தது ஏன்? ✨☁️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மாளிகைகளைத் தாண்டி எளிய மலைப்பாதையை உற்றுப் பார்த்தது வானம்..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "40 ஆண்டுகளாய் வழிப்போக்கர்களுக்கு இலவச நீர்த்தொட்டி செதுக்கிய செழியன்!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பூமியில் நிலைத்த அவரின் கருணையை வானுலகமே போற்றிப் பாடியது! 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நிலவரை நீள்புகழ் ஆற்றின் புலவரைப் / போற்றாது புத்தேள் உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பூமியில் நெடும்புகழ் ஈட்டியோரையே வானுலகமும் முதன்மையாய்ப் போற்றும்!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "தன்னலமற்ற கருணை பூமியில் ஒலித்தால் விண்மீன்களும் போற்றி வாழ்த்தும்! 🌌"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 234,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Parimelazhagar and Mu. Varadarajan's poetic commentary on 'Puththel Ulaku' (the celestial realm honoring those who leave behind an undying body of renown on Earth) through a classic Tamil folktale vignette about a selfless roadside stone-cistern carver.",
+          "hook_0_to_3s": "Why did the musicians of the starry sky suddenly pause their lutes and lean over the clouds?",
+          "story": "In an old Tamil folktale, golden clouds parted above the starry sky-pavilion, and every celestial singer looked straight down toward a dusty mountain pass on Earth. Curious, the wise sky-sages wondered who down there had earned louder applause than them! Below, an old stone-carver named Chezhiyan was finishing his twentieth roadside water trough and shady bench along the hot hill trail. For forty summers, thirsty travelers and tired bullocks drank cool spring water from his stone basins without ever paying a coin. His selfless kindness echoed across the land—and even the starry sky sang his name first!",
+          "kural_recitation": {
+            "tamil_text": "நிலவரை நீள்புகழ் ஆற்றின் புலவரைப்\nபோற்றாது புத்தேள் உலகு.",
+            "native_pronunciation_guide": "NI-la-va-rai NEEL-pu-kazh AAT-rin PU-la-va-raip / POT-raa-dhu PUTH-thel OO-la-gu"
+          },
+          "meaning": "Poet Thiruvalluvar paints a grand picture: if someone performs selfless deeds that build lasting renown across the bounds of this Earth, even the celestial realm celebrates that generous human giver ahead of its own wise sages!",
+          "closing_line": "When your kindness echoes across the earth, even the stars lean down to applaud.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Why did the sky's musicians pause and lean over the clouds? ✨☁️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Past palaces and sages, the sky looked down at a humble hill trail..."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "For forty years, Chezhiyan carved free water troughs for every traveler!"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "His lasting kindness across Earth won the applause of the skies! 🌟"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நிலவரை நீள்புகழ் ஆற்றின் புலவரைப் / போற்றாது புத்தேள் உலகு."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Earn lasting renown through kindness on Earth, and even heaven cheers you first!"
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "When kindness echoes across the earth, even the stars lean down to applaud! 🌌"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 235,
+      "chapter_number": 24,
+      "chapter_name_tamil": "புகழ்",
+      "chapter_name_english": "Renown",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Shrinking Candle and the Music That Never Ended",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Turning material loss into lasting renown—and leaving behind an undying legacy that outlives oneself—is a rare wisdom achieved only by the truly great-souled.",
+      "master_script": {
+        "hook_0_to_3s": "Golden jackfruit-wood shavings curled onto the workshop floor as the little wax candle burned down to its last drop.",
+        "story": "On a rainy evening inside an instrument workshop, nine-year-old Meena watched old luthier Velan mend the village school's cracked veena without charging a single coin. To finish before morning assembly, Velan carved down his prized block of seasoned jackfruit wood and burned his last beeswax candle down to the holder. \"Uncle Velan,\" Meena asked softly, \"didn't you just lose your best wood and your last candle?\" Velan plucked one string—a rich, golden note filled the room. \"The candle melted so we could see, and the wood shrank so music could live for fifty classes of children,\" he replied quietly. \"Spending what fades to build what endures isn't loss at all.\"",
+        "kural_narration": {
+          "tamil_line1": "நத்தம்போல் கேடும் உளதாகும் சாக்காடும்",
+          "tamil_line2": "வித்தகர்க் கல்லால் அரிது.",
+          "pronunciation_syllables": "Nath-tham-pol Ke-tum U-la-dhaa-kum Saak-kaa-tum | Vith-tha-kark Kal-laal A-ri-dhu",
+          "iso_15919": "nattampōl kēṭum uḷatākum cākkāṭum / vittakark kallāl aritu.",
+          "recitation_cadence_note": "Reflective, poised, deeply resonant cadence (~84 BPM). Give clear, thoughtful weight to the paradox in 'நத்தம்போல் கேடும்' (loss that is true gain) and 'உளதாகும் சாக்காடும்' (passing that becomes lasting life), then resolve firmly on 'வித்தகர்க் கல்லால் அரிது'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar shares a deep paradox: giving away our wealth or comfort for others may look like a 'loss,' yet it enriches our good name forever. Even when life eventually ends, living on eternally in grateful hearts through noble renown is a rare art achieved only by the truly wise!",
+        "memorable_closing_line": "Only the wise know how to turn what they give away into a light that never goes out."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Intimate, atmospheric 2.5D storybook animation set in a warm candlelit Tamil musical-instrument workshop while soft rain streaks the windowpane outside, opening into luminous concert-hall warmth.",
+          "color_palette": [
+            "#DDA15E (Seasoned Jackfruit Wood)",
+            "#BC6C25 (Polished Veena Gourds)",
+            "#FFB703 (Beeswax Candle Flame)",
+            "#1D3557 (Rainy Evening Window Blue)",
+            "#FEFAE0 (Resonant Soundwave Ivory)"
+          ],
+          "character_design": "Meena (age 9): attentive dark eyes, neat single braid, olive cardigan over a printed pavadai skirt, resting her chin gently near the workbench. Master Velan: calm elderly Tamil instrument-maker with silver spectacles, linen kurta, steady calloused hands tuning a traditional Saraswati veena.",
+          "motion_graphics_and_icons": "Delicate visual metamorphosis: curling wood shavings and a melting candle flame transforming into glowing golden musical soundwaves ('புகழுடம்பு — Enduring Body of Renown')."
+        },
+        "audio_direction": {
+          "bgm": "Quiet, contemplative solo acoustic guitar and gentle rain ambience (84 BPM); blooms at 0:15 when a single deep, resonant Saraswati veena string vibrates through the room; transitions smoothly at 0:24 into full classical veena and soft mridangam; concludes with a warm children's music-room ensemble at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Soft 'shhhk-shhhk' of a hand-plane curling wood shavings + gentle candle crackle"
+            },
+            {
+              "time": "0:07",
+              "cue": "Soothing evening rain tapping against wooden window shutters"
+            },
+            {
+              "time": "0:15",
+              "cue": "Single rich, resonant pluck of a newly mended veena string echoing warmly"
+            },
+            {
+              "time": "0:21",
+              "cue": "Shimmering harmonic overtone rising into golden scroll light"
+            },
+            {
+              "time": "0:24",
+              "cue": "Pure bronze bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful schoolroom veena melody + warm harmonic chord"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical lower-middle safe zone. Clean rounded humanist font with deep walnut-navy stroke, warm ivory fill, and '#FFB703' candle-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro shot on a wooden workbench: fragrant golden wood shavings curl smoothly off a hand-plane beside a tiny beeswax candle burning down to its final glowing drop.",
+            "graphics_and_overlays": "Subtle glowing caption tag: 'A Loss... or a Lasting Gift?'",
+            "audio_and_sfx": "Crisp wood-plane curl sound + cozy rain patter + soft candle flicker.",
+            "on_screen_caption_en": "Wood shavings fell as the little candle burned to its last drop... 🕯️"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nine-year-old Meena watches master craftsman Velan fit the carved jackfruit-wood bridge onto the village school's cracked veena, pointing curiously at the shrunken wood block and melted wax.",
+            "graphics_and_overlays": "Gentle visual labels: 'Prized Wood Used Up · Last Candle Melted'.",
+            "audio_and_sfx": "Quiet acoustic guitar + soft rain on shutters.",
+            "on_screen_caption_en": "Velan used his best wood and last candle to mend the school's veena free."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Velan plucks a single mended string; a wave of warm golden light ripples across the dim workshop, illuminating Meena's quiet wonder as the candle's last flame reflects in the polished veena.",
+            "graphics_and_overlays": "Golden soundwave rings turning wood curls and wax drops into living music notes.",
+            "audio_and_sfx": "Deep, luminous Saraswati veena pluck resonating across the room.",
+            "on_screen_caption_en": "One pluck filled the room: the melted wax and wood became living music! 🎶"
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Morning sunlight streams into the village school hall where dozens of children play and sing around the restored veena, while golden soundwaves rise to unfurl the palm-leaf scroll.",
+            "graphics_and_overlays": "Shimmering bridge text: 'Temporary Things Spent ➔ Enduring Renown Gained!'",
+            "audio_and_sfx": "Harmonic veena swell + warm morning chimes.",
+            "on_screen_caption_en": "Giving away what fades to build what endures isn't loss—it's wisdom! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi unfurls above the resonant strings of the veena bathed in golden morning light. Each Tamil seer illuminates in 4+3 cadence with a glowing flame-pearl marker.",
+            "graphics_and_overlays": "Canonical Tamil couplet on scroll + syllable-synced golden karaoke highlight + transliteration bar.",
+            "audio_and_sfx": "Classical Tamil veena and gentle mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "நத்தம்போல் கேடும் உளதாகும் சாக்காடும் / வித்தகர்க் கல்லால் அரிது."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Poetic storybook visual: a small candle lighting hundreds of enduring lanterns across generations, illustrating how selfless sacrifice enriches an undying legacy ('புகழுடம்பு').",
+            "graphics_and_overlays": "Icon pair: 'Loss That Grows Renown + Legacy That Outlives Time = Art of the Wise (வித்தகர்)!'",
+            "audio_and_sfx": "Warm, dignified strings and bamboo flute.",
+            "on_screen_caption_en": "Turning sacrifice into undying renown belongs only to the truly wise!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Back in the workshop, Meena gently sweeps a golden wood curl into her palm as warm sunlight gleams like a steady flame on the workbench, looping smoothly to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #235 · Chapter 24: Renown (புகழ்)'.",
+            "audio_and_sfx": "Resonant final veena harmonic + warm chime.",
+            "on_screen_caption_en": "Only the wise turn what they give away into a light that never goes out! 🪔"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 235,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பரிமேலழகர் மற்றும் சாலமன் பாப்பையா விளக்கும் 'நத்தம்போல் கேடும்' (புகழுடம்பு வளர்வதற்காகப் பொருள் தேய்தல்) மற்றும் 'உளதாகும் சாக்காடும்' (மறைந்த பின்னும் புகழால் உயிர்த்திருத்தல்) என்ற ஆழமான கருத்தை, பலாமர வீணை பழுதுபார்க்கும் வேலன் தாத்தாவின் பட்டறை நிகழ்வின் மூலம் குழந்தைகளுக்கு மென்மையாக உணர்த்துகிறது.",
+          "hook_0_to_3s": "பட்டறைத் தரையில் பொன்னிறப் பலாமரச் சீவல்கள் சுருண்டு விழ, சின்ன மெழுகுவர்த்தி தன் கடைசித் துளி வரை உருகி எரிந்தது.",
+          "story": "மழை பெய்த மாலை நேரத்தில், ஒன்பது வயது மீனா இசைக்கருவிப் பட்டறையில் முதிய கலைஞர் வேலன் அரசுப் பள்ளியின் உடைந்த வீணையை இலவசமாய்ச் சரிசெய்வதைக் கவனித்தாள். காலை இறைவணக்கத்திற்குள் முடிக்க வேண்டுமென்று, தான் பத்திரப்படுத்தி வைத்திருந்த சிறந்த பலாமரக் கட்டையைச் செதுக்கி, கடைசி மெழுகுவர்த்தியையும் முழுவதுமாய் எரித்து முடித்தார் வேலன். \"வேலன் மாமா, உங்க சிறந்த மரக்கட்டையும் மெழுகுவர்த்தியும் வீணாய்க் குறைஞ்சு போச்சே?\" என்று மெதுவாய்க் கேட்டாள் மீனா. வேலன் வீணையின் தந்தியை மீட்ட, அறை முழுக்க இனிய நாதம் நிறைந்தது! \"மெழுகு உருகியதால்தான் வெளிச்சம் வந்தது; மரம் தேய்ந்ததால்தான் தலைமுறை தலைமுறையாய்க் குழந்தைகள் பாடும் இசை பிறந்தது. அழியும் பொருளைக் கொடுத்து அழியாத நன்மையை உருவாக்குவது இழப்பே அல்ல\" என்றார் அமைதியாக.",
+          "kural_recitation": {
+            "tamil_text": "நத்தம்போல் கேடும் உளதாகும் சாக்காடும்\nவித்தகர்க் கல்லால் அரிது.",
+            "native_pronunciation_guide": "நத்-தம்-போல் · கே-டும் · உள-தா-கும் · சாக்-கா-டும் | வித்-த-கர்க் · கல்-லால் · அரி-து (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறருக்குக் கொடுத்து உதவுவதால் நம் செல்வம் குறைவது பார்ப்பதற்கு இழப்பு போலத் தோன்றலாம்; ஆனால் அதுவே நம் நற்புகழைப் பெருகச் செய்யும் உண்மையான ஆக்கம்! காலம் கடந்த பின்னும் மக்கள் மனதில் புகழுடம்போடு அழியாமல் வாழும் பெருமை, அறிவும் ஆற்றலும் நிறைந்த வித்தகர்களுக்கே கைகூடும் என்கிறார் திருவள்ளுவர்.",
+          "closing_line": "தான் கொடுப்பதை அணையாத ஒளியாக மாற்றும் கலை அறிவுடைய வித்தகர்களுக்கே தெரியும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "மரச்சீவல்கள் சுருண்டு விழ, கடைசித் துளி வரை எரிந்த மெழுகுவர்த்தி... 🕯️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "பள்ளி வீணையை இலவசமாய்ச் சரிசெய்யத் தன் சிறந்த மரத்தைத் தந்தார் வேலன்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "உருகிய மெழுகும் தேய்ந்த மரமும் அழியாத இனிய இசையாய் மாறின! 🎶"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அழியும் பொருளால் அழியாத நன்மை படைப்பது இழப்பல்ல—அதுவே பேரறிவு! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நத்தம்போல் கேடும் உளதாகும் சாக்காடும் / வித்தகர்க் கல்லால் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "இழப்பையும் அழியாப் புகழாய் மாற்றுவது அறிவுடைய வித்தகர்க்கே கூடும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "கொடுப்பதை அணையா ஒளியாய் மாற்றுவதே வித்தகர்களின் தனிச்சிறப்பு! 🪔"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 235,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Conveys Parimelazhagar and Solomon Pappaiya's classical distinction between temporary material things ('pootha udambu' / fading possessions) and enduring renown ('pukazh udambu') for ages 5–12 through a quiet workshop scene of a luthier using up his prized wood and last candle to restore a school veena.",
+          "hook_0_to_3s": "Golden jackfruit-wood shavings curled onto the workshop floor as the little wax candle burned down to its last drop.",
+          "story": "On a rainy evening inside an instrument workshop, nine-year-old Meena watched old master Velan mend the village school's cracked veena free of charge. To finish before morning assembly, Velan carved down his prized block of seasoned jackfruit wood and burned his last beeswax candle down to the holder. \"Uncle Velan,\" Meena asked softly, \"didn't you just lose your best wood and your last candle?\" Velan plucked one string, filling the room with a warm golden note. \"The candle melted so we could see, and the wood shrank so music could live for generations of children,\" he said quietly. \"Spending what fades to build what endures isn't loss at all.\"",
+          "kural_recitation": {
+            "tamil_text": "நத்தம்போல் கேடும் உளதாகும் சாக்காடும்\nவித்தகர்க் கல்லால் அரிது.",
+            "native_pronunciation_guide": "NATH-tham-pol KE-dum OO-la-dhaa-kum SAAK-kaa-dum / VITH-tha-gark KAL-laal UH-ri-dhu"
+          },
+          "meaning": "Poet Thiruvalluvar shares a deep truth: giving away wealth or comfort to help others may look like a loss, yet it makes a person's good renown flourish! Leaving behind an undying legacy that lives on forever in grateful hearts is a rare wisdom achieved only by the great-souled.",
+          "closing_line": "Only the wise know how to turn what they give away into a light that never goes out.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Wood shavings fell as the little candle burned to its last drop... 🕯️"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Velan used his best wood and last candle to mend the school's veena free."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "One pluck filled the room: the melted wax and wood became living music! 🎶"
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Giving away what fades to build what endures isn't loss—it's wisdom! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "நத்தம்போல் கேடும் உளதாகும் சாக்காடும் / வித்தகர்க் கல்லால் அரிது."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Turning sacrifice into undying renown belongs only to the truly wise!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Only the wise turn what they give away into a light that never goes out! 🪔"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 236,
+      "chapter_number": 24,
+      "chapter_name_tamil": "புகழ்",
+      "chapter_name_english": "Renown",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Brass Lamp on the Festival Pillar",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Whenever we step forward into any task or public role, we should strive to shine with honest skill and good renown; showing up carelessly without real merit is worse than waiting in the wings.",
+      "master_script": {
+        "hook_0_to_3s": "Don't hoist that brass lamp up the festival pillar yet, look at the wick!",
+        "story": "In old Thanjavur's courtyard before the evening lamp festival, eleven-year-old apprentice Kavin rushed to hang his brass peacock lamp atop the central stone pillar just so everyone would spot his craft first. Master artisan Senthil tested it behind the workshop curtain: because Kavin had skipped smoothing the spout and poured cloudy oil, thick black soot sputtered out and dimmed the wall! Embarrassed, Kavin took the lamp back, scrubbed the brass spout bright, twisted a clean cotton wick, and filled pure sesame oil. At dusk, his steady golden flame lit the entire square with true honor.",
+        "kural_narration": {
+          "tamil_line1": "தோன்றின் புகழொடு தோன்றுக அஃதிலார்",
+          "tamil_line2": "தோன்றலின் தோன்றாமை நன்று.",
+          "pronunciation_syllables": "Thon-drin Pu-ka-zho-du Thon-dru-ka Aq-dhi-laar | Thon-dra-lin Thon-draa-mai Nan-dru",
+          "iso_15919": "tōṉṟiṉ pukaḻoṭu tōṉṟuka aḵtilār / tōṉṟaliṉ tōṉṟāmai naṉṟu.",
+          "recitation_cadence_note": "Regal, clear, resonant festival cadence (~88 BPM). Give crisp articulation to the repeating root 'தோன்று' ('Thondrin · pukazhodu · thondruka') and the classical Aytham letter in 'அஃதிலார்' ('aqdhilaar'), pause briefly at the line break, then deliver 'தோன்றலின் · தோன்றாமை · நன்று' with calm conviction."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar teaches that if you step onto a stage or enter any field of work, step forward with real excellence and worthy renown. If someone won't put in the honest care to shine well, staying out of the spotlight is wiser than rushing forward unprepared.",
+        "memorable_closing_line": "When you step onto the stage, bring your brightest work along."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Warm 2.5D/3D South Indian heritage folktale animation with glowing hand-hammered brass textures, twilight indigo skies, and radiant golden sesame-oil flame reflections on carved Chola stonework.",
+          "color_palette": [
+            "#FFB703 (Polished Brass Gold)",
+            "#FB8500 (Sesame Flame Amber)",
+            "#1D3557 (Twilight Temple Indigo)",
+            "#E63946 (Festival Silk Crimson)",
+            "#F1FAEE (Warm Limestone Cream)"
+          ],
+          "character_design": "Kavin (age 11): keen dark eyes, smudge of charcoal on his cheek, cotton artisan vest and rolled-up dhoti trousers, carrying a sculpted brass peacock lamp. Master Senthil: calm middle-aged bronze-smith with silver-streaked hair tied back and a leather apron. Twilight Thanjavur stone courtyard with carved lamp pillars.",
+          "motion_graphics_and_icons": "Contrast split between sputtering gray smoke puff vs. steady star-like golden flame aura, sparkling polish-swirls along brass feathers, and a radiant Olai Chuvadi scroll illuminated by floating festival lamps."
+        },
+        "audio_direction": {
+          "bgm": "Opens with brisk mridangam taps and curious plucked veena (98 BPM) in the artisan workshop; dips softly with a comical bassoon puff when the unready wick sputters; rises at 0:18 into noble nadaswaram-inspired flute and warm strings; glows with classical tambura and veena for the Kural at 0:24; finishes in a festive temple-lamp crescendo at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Metallic brass chime + urgent rope-pulley creak"
+            },
+            {
+              "time": "0:06",
+              "cue": "Flint spark followed by smoky 'pffft-sputter!' cough"
+            },
+            {
+              "time": "0:13",
+              "cue": "Rhythmic brass-polishing cloth swish + clear oil pour"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm whoosh of a bright, steady flame igniting"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant bronze bell tone + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Courtyard crowd cheer + shimmering festival chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-third placement. Bold rounded serif-sans hybrid font with deep indigo outline, warm cream fill, and '#FFB703' / '#FB8500' flame-gold karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Close-up of eleven-year-old Kavin tugging a pulley rope to hoist an unpolished brass peacock lamp up a tall stone pillar before Master Senthil's steady hand taps the frayed wick.",
+            "graphics_and_overlays": "Glowing caution ring around the crooked wick: 'HOLD ON! READY TO SHINE?'",
+            "audio_and_sfx": "Sharp brass 'ting!' + taut rope creak.",
+            "on_screen_caption_en": "Don't hoist that brass lamp yet—check the wick! 🪔"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Behind the workshop curtain, Senthil touches a taper to Kavin's rushed lamp; instead of shining, it coughs a crooked puff of gray soot onto the stone wall while Kavin winces.",
+            "graphics_and_overlays": "Playful soot-cloud icon with a drooping meter: 'Rushed Craft = Smoky Mess!'",
+            "audio_and_sfx": "Flint strike + comical 'pffft-poof!' soot sputter.",
+            "on_screen_caption_en": "Kavin rushed to show off first, and his lamp sputtered soot!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Determined to earn real pride, Kavin sits cross-legged buffing the brass peacock feathers until they gleam, twisting a neat cotton wick, and pouring clear golden sesame oil.",
+            "graphics_and_overlays": "Sparkling craftsmanship stars popping along the polished brass spout.",
+            "audio_and_sfx": "Brisk polishing rhythm + soothing liquid pour + uplifting veena arpeggio.",
+            "on_screen_caption_en": "He took it back, polished the brass, and poured pure oil."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "As twilight falls, Kavin's lamp rises atop the central pillar, casting a steady, brilliant golden halo across admiring villagers below as warm sparks rise into a golden scroll.",
+            "graphics_and_overlays": "Golden banner ribbon: 'Step Forward with True Excellence (புகழ்)!'",
+            "audio_and_sfx": "Warm flame bloom + lyrical bamboo flute swell.",
+            "on_screen_caption_en": "At dusk, his steady golden flame lit the whole square with honor! ✨"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A luminous Olai Chuvadi scroll unfurls above the lamp-lit Thanjavur courtyard. Each Tamil seer lights up in 4+3 cadence with a bouncing golden flame karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing flame-drop highlight + transliteration below.",
+            "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "தோன்றின் புகழொடு தோன்றுக அஃதிலார் / தோன்றலின் தோன்றாமை நன்று."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Split storybook montage of young musicians practicing tuning, a potter shaping a smooth clay pot, and a runner tying laces tight before stepping onto a sunlit arena.",
+            "graphics_and_overlays": "Icon equation: 'Prepare Well ➔ Shine with Good Renown > Rushing Unprepared!'",
+            "audio_and_sfx": "Warm orchestral strings + gentle bronze bell chimes.",
+            "on_screen_caption_en": "In any task, step forward with real care and worthy renown!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Kavin nods proudly beside Master Senthil under a canopy of glowing festival lamps, raising a freshly polished lamp toward the camera to loop seamlessly to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #236 · Chapter 24: Renown (புகழ்)' + golden spark burst.",
+            "audio_and_sfx": "Festive symphonic finale + resonant brass chime.",
+            "on_screen_caption_en": "When you step onto the stage, bring your brightest work along! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 236,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "தஞ்சாவூர் பித்தளை மயில் விளக்கு மற்றும் கார்த்திகை தீபத் திருவிழா பின்னணியில், மு. வரதராசனார் உரையின்படி 'ஒரு துறையில் தோன்றுவதானால் புகழோடு தோன்ற வேண்டும்' என்ற கருத்தைக் குழந்தைகளுக்கு உணர்த்துகிறது.",
+          "hook_0_to_3s": "அவசரப்பட்டு அந்தப் பித்தளை விளக்கைத் தூணில் ஏற்றாதே, திரியைப் பார்!",
+          "story": "தஞ்சாவூர் தீபத் திருவிழா மாலையில், தன் மயில் விளக்குதான் எல்லோர் கண்ணிலும் முதலில் பட வேண்டும் என்ற அவசரத்தில் பதினொரு வயது கவின் அதை நடுத்தூணில் ஏற்ற ஓடினான். ஆசான் செந்தில் பட்டறைத் திரைக்குப் பின்னால் அதை ஏற்றிப் பார்த்தார். கவின் விளக்கின் மூக்கைத் தேய்க்காமல் கலங்கல் எண்ணெயை ஊற்றியதால், கரும்புகை கக்கிச் சுவரெல்லாம் கறையானது! வெட்கப்பட்ட கவின் விளக்கைத் திரும்ப எடுத்துப் பளபளப்பாகத் துலக்கி, சுத்தமான பருத்தித் திரியும் நல்லெண்ணெயும் இட்டான். அந்தி சாய்ந்ததும் அவன் விளக்கு சுடர்விட்டு ஊரையே பெருமையோடு ஒளிரச் செய்தது.",
+          "kural_recitation": {
+            "tamil_text": "தோன்றின் புகழொடு தோன்றுக அஃதிலார்\nதோன்றலின் தோன்றாமை நன்று.",
+            "native_pronunciation_guide": "தோன்-றின் · புக-ழொடு · தோன்-றுக · அஃ-திலார் | தோன்-றலின் · தோன்-றாமை · நன்-று (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் எந்தத் துறையில் இறங்கினாலும், முழு உழைப்போடு நற்புகழ் பெறுமாறு சிறப்பாக வெளிப்பட வேண்டும் என்கிறார் திருவள்ளுவர். அப்படிச் சிறப்பாகச் செய்யும் தகுதியை வளர்த்துக் கொள்ளாமல், பெயருக்காக மட்டும் முன்னால் வந்து நிற்பதைவிட ஒதுங்கி நிற்பதே நல்லது.",
+          "closing_line": "மேடையில் அடியெடுத்து வைத்தால், உன் சிறந்த உழைப்போடு சுடர்விடு.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அவசரப்பட்டு விளக்கைத் தூணில் ஏற்றாதே, திரியைப் பார்! 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "கவின் அவசரமாய்ச் செய்த விளக்கு கரும்புகையைக் கக்கியது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "விளக்கைப் பளபளப்பாகத் துலக்கி நல்லெண்ணெயும் புதுத் திரியும் இட்டான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "அந்தியில் அவன் விளக்கு ஊரையே பெருமையோடு ஒளிரச் செய்தது! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தோன்றின் புகழொடு தோன்றுக அஃதிலார் / தோன்றலின் தோன்றாமை நன்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "எந்தச் செயலிலும் நற்புகழ் தரும் சிறந்த உழைப்போடு வெளிப்பட வேண்டும்!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "மேடையில் அடியெடுத்து வைத்தால் சிறந்த உழைப்போடு சுடர்விடு! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 236,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Brings Mu. Varadarajan's and G.U. Pope's 'stepping onto the stage / entering a field with renown' interpretation to life through a South Indian Karthigai brass-lamp apprentice vignette for ages 5–12.",
+          "hook_0_to_3s": "Don't hoist that brass lamp up the festival pillar yet, look at the wick!",
+          "story": "In old Thanjavur's courtyard before the evening lamp festival, eleven-year-old apprentice Kavin rushed to hang his brass peacock lamp atop the central stone pillar just so everyone would spot his craft first. Master artisan Senthil tested it behind the workshop curtain: because Kavin had skipped smoothing the spout and poured cloudy oil, thick black soot sputtered out and dimmed the wall! Embarrassed, Kavin took the lamp back, scrubbed the brass spout bright, twisted a clean cotton wick, and filled pure sesame oil. At dusk, his steady golden flame lit the entire square with true honor.",
+          "kural_recitation": {
+            "tamil_text": "தோன்றின் புகழொடு தோன்றுக அஃதிலார்\nதோன்றலின் தோன்றாமை நன்று.",
+            "native_pronunciation_guide": "THOHN-drin POO-kuh-zho-doo THOHN-dru-kuh AQ-dhi-laar / THOHN-druh-lin THOHN-draa-mai NUN-dru"
+          },
+          "meaning": "Thiruvalluvar teaches that if you step onto a stage or enter any field of work, step forward with real excellence and worthy renown. If someone won't put in the honest care to shine well, staying out of the spotlight is wiser than rushing forward unprepared.",
+          "closing_line": "When you step onto the stage, bring your brightest work along.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Don't hoist that brass lamp yet—check the wick! 🪔"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Kavin rushed to show off first, and his lamp sputtered soot!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He took it back, polished the brass, and poured pure oil."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "At dusk, his steady golden flame lit the square with honor! ✨"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "தோன்றின் புகழொடு தோன்றுக அஃதிலார் / தோன்றலின் தோன்றாமை நன்று."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "In any task, step forward with real care and worthy renown!"
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "When you step onto the stage, bring your brightest work along! 🌟"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 237,
+      "chapter_number": 24,
+      "chapter_name_tamil": "புகழ்",
+      "chapter_name_english": "Renown",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Goat-Horn Kite Crash!",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "When we skip honest effort and fail to earn good standing, getting upset at critics makes no sense; real growth begins when we own and fix our own shortcomings.",
+      "master_script": {
+        "hook_0_to_3s": "Fwip-boing-bleat! A lopsided red kite just landed squarely on a sleepy goat's horns.",
+        "story": "Ten-year-old Rohan wanted trophies at the terrace kite festival, yet he munched crispy murukku instead of measuring his bamboo spine or tying tail-knots. Seconds after launch, his crooked kite pinwheeled sideways, snagged three drying papad mats, and crowned the neighborhood goat like a paper hat! When kids across the lane burst out giggling at the trotting 'goat-king,' Rohan puffed his cheeks to scold them. Then his own unknotted string spool rolled right over his sandal. Chuckling at himself, Rohan stopped blaming the crowd and sat down to tie his kite frame properly.",
+        "kural_narration": {
+          "tamil_line1": "புகழ்பட வாழாதார் தந்நோவார் தம்மை",
+          "tamil_line2": "இகழ்வாரை நோவது எவன்.",
+          "pronunciation_syllables": "Pu-kazh-pa-da Vaa-zhaa-dhaar Than-no-vaar Tham-mai | I-kazh-vaa-rai No-va-dhu E-van",
+          "iso_15919": "pukaḻpaṭa vāḻātār tannōvār tammai / ikaḻvārai nōvatu evaṉ.",
+          "recitation_cadence_note": "Witty, expressive, reflective rhythm (~92 BPM). Emphasize the internal contrast between 'தந்நோவார்' ('than-no-vaar' — not blaming oneself) and 'தம்மை இகழ்வாரை' ('thammai ikazhvaarai' — those who fault them), ending on a curious, gently questioning lift at 'நோவது எவன்' ('novadhu evan?')."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar asks a sharp, honest question: if someone doesn't put in the effort to live admirably, why do they get mad at people who point out their mistakes instead of asking themselves what they could have done better?",
+        "memorable_closing_line": "Fix your own crooked kite string before scolding the breeze!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Playful, bouncy 3D slapstick cartoon aesthetic set across colorful South Indian rooftop terraces filled with fluttering diamond kites, terracotta pots, and breezy blue skies.",
+          "color_palette": [
+            "#EF476F (Crimson Paper Kite)",
+            "#FFD166 (Crispy Murukku Gold)",
+            "#118AB2 (Breezy Terrace Sky Blue)",
+            "#06D6A0 (Mint Courtyard Wall)",
+            "#073B4C (Deep Ink Outline)"
+          ],
+          "character_design": "Rohan (age 10): Tousled hair, turquoise T-shirt with snack crumbs, expressive eyebrows, sandals. A chill white courtyard goat wearing Rohan's red paper kite snagged neatly across both horns like a crown. Cheerful neighborhood kids on adjacent colorful terraces.",
+          "motion_graphics_and_icons": "Dotted corkscrew flight-trail loops, comic 'WHOOPS!' knot diagrams, a playful mirror-check pop-up icon over Rohan's head, and a breezy golden Olai Chuvadi scroll flanked by miniature soaring kites."
+        },
+        "audio_direction": {
+          "bgm": "Upbeat, quirky pizzicato strings and tabla groove (108 BPM) with playful slide-whistle accents during the kite crash; mellows into a warm, good-humored acoustic guitar riff at 0:18; transitions to classical Tamil flute and veena at 0:24; rebounds into a cheerful high-flying melody at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Fluttering paper spin + springy 'boing!' + unbothered goat 'maa-aa!'"
+            },
+            {
+              "time": "0:06",
+              "cue": "Crunchy murukku bite + loose kite-tail ribbon flapping"
+            },
+            {
+              "time": "0:12",
+              "cue": "Clatter of papad mats + friendly terrace kids giggling"
+            },
+            {
+              "time": "0:18",
+              "cue": "Wooden string-spool rolling 'clack-clack-clack' against Rohan's toe"
+            },
+            {
+              "time": "0:24",
+              "cue": "Breezy wind chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crisp kite-string taut 'zzzip!' soaring smoothly into the breeze"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bouncy bold sans-serif font with deep navy outline, crisp white fill, and '#EF476F' / '#FFD166' kite-gold karaoke word highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "A crooked red diamond kite spirals down onto a courtyard and lands upside-down on a calm goat's horns as the goat chews a hibiscus leaf without blinking.",
+            "graphics_and_overlays": "Comic impact burst: 'FWIP! BOING! GOAT-CROWN?!'",
+            "audio_and_sfx": "Whistling dive + paper 'thwump' + deadpan goat bleat.",
+            "on_screen_caption_en": "A crooked red kite just crowned a sleepy goat's horns! 🪁🐐"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Quick flashback on the terrace: ten-year-old Rohan crunches murukku with one hand while tossing an unmeasured, unknotted kite into the wind—sending it skidding across three drying papad mats!",
+            "graphics_and_overlays": "Checklist pop-up: 'Knots tied? Nope! · Frame balanced? Nope!'",
+            "audio_and_sfx": "Loud murukku crunch + chaotic paper flutter + rattling bamboo mats.",
+            "on_screen_caption_en": "Rohan skipped tying knots—and his kite tangled everything!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Neighborhood kids point and giggle at the proud 'kite-wearing goat' below. Rohan crosses his arms ready to yell at them—until his loose wooden spool rolls over his own toes.",
+            "graphics_and_overlays": "Thought-bubble U-turn arrow pointing softly back at Rohan's untied spool.",
+            "audio_and_sfx": "Playful giggles + rolling wooden spool clatter + soft 'aha' guitar chord.",
+            "on_screen_caption_en": "He started to scold the laughing crowd—then spotted his loose spool."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Rohan laughs at his own shortcut, gently lifts the kite off the goat, and sits down with a ruler and twine to tie sturdy knots as golden breeze ribbons rise into the scroll.",
+            "graphics_and_overlays": "Friendly badge: 'Own Your Effort First!'",
+            "audio_and_sfx": "Warm chuckle + crisp knot-tying tug + gentle flute transition.",
+            "on_screen_caption_en": "Instead of blaming others, Rohan laughed and fixed his own work!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls high in the sunny blue sky amid steady, colorful kites. Each Tamil seer glows in 4+3 meter with a bouncing diamond-kite karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing kite marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and bamboo flute accompanying clear Kural recitation.",
+            "on_screen_caption_en": "புகழ்பட வாழாதார் தந்நோவார் தம்மை / இகழ்வாரை நோவது எவன்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Side-by-side comic panels: on the left, grumbling at others while holding a broken project; on the right, checking our own steps, practicing carefully, and earning genuine cheers.",
+            "graphics_and_overlays": "Visual flow: 'Check Own Effort ➔ Improve Skill ➔ Earn True Praise!'",
+            "audio_and_sfx": "Breezy acoustic strings + bright xylophone chimes.",
+            "on_screen_caption_en": "Why blame critics when we haven't put in our own best effort yet?"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Rohan's newly balanced red kite climbs straight and steady into the sky while the goat watches approvingly from below, framing the red kite cleanly to loop back to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #237 · Chapter 24: Renown (புகழ்)' + sky-sparkle trail.",
+            "audio_and_sfx": "Joyful tabla-guitar flourish + crisp wind whoosh.",
+            "on_screen_caption_en": "Fix your own crooked kite string before scolding the breeze! 🌤️"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 237,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மொட்டைமாடிப் பட்டப் போட்டி, முறுக்கு, அப்பளப் பாய் மற்றும் ஆட்டுக்கொம்பு நகைச்சுவைக் காட்சியின் வழியே, தன் முயற்சிக்குறையைத் திருத்தாமல் பிறரை நொந்துகொள்ளக் கூடாது என்ற குறள் கருத்தை எளிமையாக்குகிறது.",
+          "hook_0_to_3s": "சர்ர்-படார்-மேஏ! கோணலான சிவப்புப் பட்டம் நேராகத் தூங்கும் ஆட்டின் கொம்பில் போய் மாட்டிக்கொண்டதே!",
+          "story": "பத்து வயது ரோகனுக்கு மொட்டைமாடிப் பட்டப் போட்டியில் பரிசு வெல்ல ஆசை; ஆனால் குச்சியை அளந்து முடிச்சுப் போடாமல் முறுக்கு கொறித்துக்கொண்டே கோணலான பட்டத்தைப் பறக்கவிட்டான். பட்டம் சுழன்று மூன்று அப்பளப் பாய்களை இழுத்துக்கொண்டு, கீழே நின்ற ஆட்டின் கொம்பில் காகிதக் கிரீடம் போல மாட்டிக்கொண்டது! தெருப் பிள்ளைகள் சிரித்ததும் ரோகன் அவர்கள் மேல் கோபப்படத் தொடங்கினான். அப்போது முடிச்சிடாத நூல்கண்டு உருண்டு வந்து அவன் காலிலேயே இடித்தது! தன் தவறை உணர்ந்து சிரித்த ரோகன், மற்றவர்களைக் குறை சொல்வதை விட்டுவிட்டுப் பட்டத்தை ஒழுங்காகக் கட்ட அமர்ந்தான்.",
+          "kural_recitation": {
+            "tamil_text": "புகழ்பட வாழாதார் தந்நோவார் தம்மை\nஇகழ்வாரை நோவது எவன்.",
+            "native_pronunciation_guide": "புகழ்-பட · வாழா-தார் · தந்-நோவார் · தம்-மை | இகழ்-வாரை · நோவ-து · எவன் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நற்புகழ் கிடைக்கும்படி பொறுப்பாகச் செயல்படாதவர்கள், 'நம் முயற்சிக்குறைவால்தானே தவறு நடந்தது' என்று தம்மைத் திருத்திக்கொள்ளாமல், சுட்டிக்காட்டும் மற்றவர்கள் மீது கோபப்படுவதில் என்ன பயன் என்று கேட்கிறார் திருவள்ளுவர்!",
+          "closing_line": "காற்றைக் குறை சொல்லும் முன் உன் பட்டத்து நூலைச் சரியாக முடிச்சிடு!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "கோணலான சிவப்புப் பட்டம் ஆட்டின் கொம்பில் மாட்டிக்கொண்டதே! 🪁🐐"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "முடிச்சுப் போடாமல் ரோகன் விட்ட பட்டம் அப்பளப் பாயை இழுத்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "சிரித்தவர்களைத் திட்டப் போனவன் காலில் அவிழ்ந்த நூல்கண்டு இடித்தது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பிறரைக் குறை சொல்லாமல் தன் பட்டத்தை ஒழுங்காகக் கட்டினான்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "புகழ்பட வாழாதார் தந்நோவார் தம்மை / இகழ்வாரை நோவது எவன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "தம் தவறைத் திருத்தாமல் சுட்டிக்காட்டுபவரை நொந்துகொள்வது ஏன்?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "காற்றைக் குறை சொல்லும் முன் பட்டத்து நூலைச் சரியாகக் கட்டு! 🌤️"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 237,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Turns Thiruvalluvar's witty rhetorical question—why blame critics instead of examining one's own lack of effort?—into a lighthearted rooftop kite-and-goat slapstick story for ages 5–12.",
+          "hook_0_to_3s": "Fwip-boing-bleat! A lopsided red kite just landed squarely on a sleepy goat's horns.",
+          "story": "Ten-year-old Rohan wanted trophies at the terrace kite festival, yet he munched crispy murukku instead of measuring his bamboo spine or tying tail-knots. Seconds after launch, his crooked kite pinwheeled sideways, snagged three drying papad mats, and crowned the neighborhood goat like a paper hat! When kids across the lane burst out giggling at the trotting 'goat-king,' Rohan puffed his cheeks to scold them. Then his own unknotted string spool rolled right over his sandal. Chuckling at himself, Rohan stopped blaming the crowd and sat down to tie his kite frame properly.",
+          "kural_recitation": {
+            "tamil_text": "புகழ்பட வாழாதார் தந்நோவார் தம்மை\nஇகழ்வாரை நோவது எவன்.",
+            "native_pronunciation_guide": "POO-kuzh-puh-duh VAA-zhaa-dhaar THUN-noh-vaar THUM-mai / EE-kuzh-vaa-rai NOH-vuh-dhoo EH-vun"
+          },
+          "meaning": "Thiruvalluvar asks a sharp, honest question: if someone doesn't put in the effort to live admirably, why do they get mad at people who point out their mistakes instead of asking themselves what they could have done better?",
+          "closing_line": "Fix your own crooked kite string before scolding the breeze!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "A crooked red kite just crowned a sleepy goat's horns! 🪁🐐"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Rohan skipped tying knots—and his kite tangled everything!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "He started to scold the crowd—then spotted his loose spool."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Instead of blaming others, Rohan fixed his own kite frame!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "புகழ்பட வாழாதார் தந்நோவார் தம்மை / இகழ்வாரை நோவது எவன்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Why blame critics when we haven't tried our own best yet?"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Fix your own crooked kite string before scolding the breeze! 🌤️"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 238,
+      "chapter_number": 24,
+      "chapter_name_tamil": "புகழ்",
+      "chapter_name_english": "Renown",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Treasure That Lasted Sixty Summers",
+      "target_duration_seconds": 50,
+      "target_age_group": "5–12 years",
+      "core_moral": "Material wealth fades, so the wise consider a life incomplete unless it leaves behind the enduring legacy ('echcham') of good renown earned through kind, lasting service.",
+      "master_script": {
+        "hook_0_to_3s": "Cool neem shade and sweet well water waited beside the dusty bus stop, planted sixty summers ago.",
+        "story": "Waiting for the afternoon town bus on a scorching road, nine-year-old Meera and her twelve-year-old cousin Nila rested beneath five wide neem trees and dipped a brass ladle into a carved granite water basin. Even thirsty sparrows and a tired postal cyclist paused there for relief. Meera traced weathered Tamil letters carved near the stone rim—an old village weaver had planted those saplings and built the water trough decades earlier. Nobody knew how many coins that weaver once owned, Nila noted quietly, yet the whole road still blessed her good name—a living legacy that never ran dry.",
+        "kural_narration": {
+          "tamil_line1": "வசையென்ப வையத்தார்க் கெல்லாம் இசையென்னும்",
+          "tamil_line2": "எச்சம் பெறாஅ விடின்.",
+          "pronunciation_syllables": "Va-sai-yen-ba Vai-yat-thaark Kel-laam I-sai-yen-num | Ech-cham Pe-raaa Vi-din",
+          "iso_15919": "vacaiyeṉpa vaiyattārk kellām icaiyeṉṉum / eccam peṟāa viṭiṉ.",
+          "recitation_cadence_note": "Serene, poetic, resonant pace (~86 BPM). Highlight the rhyming contrast between 'வசையென்ப' ('vasaiyenba' — blame) and 'இசையென்னும்' ('isaiyennum' — renown), and sustain the classical vowel elongation (alapedai) gently on 'பெறாஅ' ('pe-raa-a') before closing smoothly on 'விடின்'."
+        },
+        "kid_friendly_meaning": "Thiruvalluvar calls good renown 'echcham'—the lasting gift that stays behind long after a moment passes. Wise people say a life misses its true purpose on Earth if we don't leave behind a good name built from helpful, caring deeds.",
+        "memorable_closing_line": "The kindest treasure we leave behind is a good name that keeps helping others."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Poetic, sunlit 2.5D watercolor-and-3D slice-of-life animation contrasting shimmering golden afternoon road heat against deep emerald neem shade and cool, rippling granite-basin water.",
+          "color_palette": [
+            "#2A9D8F (Cool Neem Canopy Teal-Green)",
+            "#E9C46A (Afternoon Sunlight Gold)",
+            "#8D99AE (Carved Granite Basin Gray)",
+            "#F4A261 (Terracotta Bus-Stop Dust)",
+            "#264653 (Deep Shade Slate)"
+          ],
+          "character_design": "Meera (age 9): braided pigtails with blue ribbons, cotton school tunic and canvas satchel. Nila (age 12): calm older cousin in a mustard kurta with spectacles, pointing gently at the carved stone inscription. Background postman with bicycle and drinking sparrows.",
+          "motion_graphics_and_icons": "Time-lapse ripple in the water basin showing a tiny sapling growing into five lush neem trees, glowing Tamil word-card 'எச்சம் (Lasting Legacy)', and a peaceful golden Olai Chuvadi scroll under fluttering neem leaves."
+        },
+        "audio_direction": {
+          "bgm": "Gentle, contemplative acoustic guitar and Carnatic flute (84 BPM) layered with rustling neem leaves and cool water trickles; deepens at 0:24 into classical veena and soft tambura drone; swells into a warm, hopeful string-and-flute harmony at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Breezy neem-leaf rustle + cool brass ladle dipping into water"
+            },
+            {
+              "time": "0:07",
+              "cue": "Bicycle bell 'tring-tring' + happy sparrow chirps at the stone rim"
+            },
+            {
+              "time": "0:13",
+              "cue": "Soft stone-tracing brush sound + shimmering time-ripple chime"
+            },
+            {
+              "time": "0:19",
+              "cue": "Warm harp arpeggio as tree-shade ripples across the road"
+            },
+            {
+              "time": "0:24",
+              "cue": "Serene temple-bell chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Distant friendly country-bus horn + gentle wind chime"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Clean rounded font with deep slate-teal outline, soft ivory fill, and '#E9C46A' / '#2A9D8F' sun-and-leaf karaoke syllable highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Heat waves shimmer over a dusty village road before the camera glides into cool emerald shade beneath five ancient neem trees where clear water ripples in a carved granite basin.",
+            "graphics_and_overlays": "Soft glowing date stamp rippling across the water: 'Planted 60 Summers Ago...'",
+            "audio_and_sfx": "Breezy leaf rustle + refreshing water splash.",
+            "on_screen_caption_en": "Cool neem shade and sweet water—gifted sixty summers ago. 🌿💧"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Nine-year-old Meera and twelve-year-old Nila sip cool water at the bus stop while two sparrows and a tired postal cyclist pause gratefully under the leafy canopy.",
+            "graphics_and_overlays": "Subtle coolness aura radiating across travelers resting in the shade.",
+            "audio_and_sfx": "Gentle bicycle bell + sparrow trills + soothing flute notes.",
+            "on_screen_caption_en": "Meera, Nila, birds, and travelers all rested in that cool shade."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Meera's fingertips trace weathered Tamil letters etched along the stone basin; in the water's reflection, a warm silhouette shows a village weaver planting young neem saplings decades ago.",
+            "graphics_and_overlays": "Water-reflection vignette morphing from tiny sapling to towering shade tree.",
+            "audio_and_sfx": "Soft stone-brush sound + crystalline memory harp shimmer.",
+            "on_screen_caption_en": "Carved letters showed a village weaver planted those trees long ago."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Nila points from the carved inscription up to the sunlit branches; falling golden neem blossoms swirl upward and weave into a glowing palm-leaf scroll.",
+            "graphics_and_overlays": "Glowing badge: 'இசை என்னும் எச்சம் = The Lasting Legacy of Good Renown!'",
+            "audio_and_sfx": "Warm acoustic guitar swell + lyrical flute bridge.",
+            "on_screen_caption_en": "Coins fade away, yet a helpful good name keeps blessing everyone!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll floats beneath the dappled neem canopy. Each Tamil seer illuminates in 4+3 cadence with a bouncing golden neem-leaf karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing leaf marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and soft tambura accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வசையென்ப வையத்தார்க் கெல்லாம் இசையென்னும் / எச்சம் பெறாஅ விடின்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook illustrations of lasting gifts—a shared neighborhood library shelf, a repaired footbridge, and planted fruit trees—glowing brightly while locked treasure chests fade like mist.",
+            "graphics_and_overlays": "Comparison graphic: 'Hoarded Things Fade · Good Renown (இசை எச்சம்) Endures!'",
+            "audio_and_sfx": "Uplifting string ensemble + delicate bell chimes.",
+            "on_screen_caption_en": "A life feels incomplete unless we leave behind a helpful good name."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:50",
+            "visual_action": "As their village bus rolls up in the distance, Meera waters a tiny new sapling beside the stone basin, panning back to the cool rippling water to loop seamlessly to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #238 · Chapter 24: Renown (புகழ்)' + green-gold leaf shimmer.",
+            "audio_and_sfx": "Warm symphonic cadence + gentle water chime.",
+            "on_screen_caption_en": "The kindest treasure we leave behind is a good name that helps others! 🌱"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 238,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "கிராமத்துப் பேருந்து நிறுத்தத்து வேப்பமர நிழல் மற்றும் கல் தண்ணீர்த் தொட்டி காட்சியின் வழியே, பரிமேலழகரும் மு. வரதராசனாரும் விளக்கும் 'இசை என்னும் எச்சம்' (அழியாமல் எஞ்சி நிற்கும் நற்புகழ்) என்ற கருத்தை குழந்தைகளுக்கு நெருக்கமாக்குகிறது.",
+          "hook_0_to_3s": "வெயில் கொளுத்தும் பேருந்து நிறுத்தத்தில் அறுபது வருடமாய்க் குளிர் வேப்ப நிழலும் இனிய நீரும் காத்திருந்தன.",
+          "story": "மதிய வெயிலில் ஊர்ப் பேருந்துக்காகக் காத்திருந்த ஒன்பது வயது மீராவும் அவள் அக்கா பன்னிரண்டு வயது நிலாவும் ஐந்து பெரிய வேப்பமரங்களின் நிழலில் ஒதுங்கி, கல் தொட்டியிலிருந்த குளிர்ந்த நீரைப் பருகினார்கள். சிட்டுக்குருவிகளும் களைத்த தபால்காரரும்கூட அங்கே இளைப்பாறினார்கள். கல் தொட்டியின் ஓரத்தில் தேய்ந்திருந்த தமிழ் எழுத்துகளை மீரா தடவிப் பார்த்தாள்; பல ஆண்டுகளுக்கு முன் ஒரு நெசவாளர் நட்ட மரங்களும் அமைத்த தண்ணீர்த் தொட்டியும் அவை! அவரிடம் எவ்வளவு பணம் இருந்தது என்று யாருக்கும் தெரியாது, ஆனால் அவர் விட்டுச் சென்ற நற்புகழ் இன்றும் எல்லோருக்கும் நிழல் தருகிறது என்றாள் நிலா.",
+          "kural_recitation": {
+            "tamil_text": "வசையென்ப வையத்தார்க் கெல்லாம் இசையென்னும்\nஎச்சம் பெறாஅ விடின்.",
+            "native_pronunciation_guide": "வசை-யென்ப · வையத்-தார்க் · கெல்-லாம் · இசை-யென்னும் | எச்-சம் · பெறா-அ · விடின் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "நாம் செய்யும் நற்செயல்களால் நமக்குப் பின்னும் நிலைத்து நிற்கும் நற்பெயரையே 'இசை என்னும் எச்சம்' என்கிறார் திருவள்ளுவர். அத்தகைய அழியாத நற்புகழைச் சம்பாதிக்காமல் வாழ்வது உலகத்தார் எல்லோருக்கும் குறையாகிவிடும் என்று சான்றோர் கூறுவர்.",
+          "closing_line": "மற்றவர்க்கு உதவும் நற்பெயரே நாம் விட்டுச் செல்லும் அழியாத செல்வம்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "அறுபது வருடமாய்க் குளிர் வேப்ப நிழலும் நீரும் காத்திருந்தன. 🌿💧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மீரா, நிலா, குருவிகள், வழிப்போக்கர் எல்லோரும் அங்கே இளைப்பாறினர்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "கல் எழுத்துகள் ஒரு நெசவாளர் நட்ட மரங்கள் என்று காட்டின."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "பணம் மறைந்தாலும் பிறருக்கு உதவிய நற்புகழ் என்றும் நிலைக்கும்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வசையென்ப வையத்தார்க் கெல்லாம் இசையென்னும் / எச்சம் பெறாஅ விடின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நிலைத்து நிற்கும் நற்புகழ் எனும் செல்வத்தைப் பெறுவதே வாழ்வின் சிறப்பு."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "பிறருக்கு உதவும் நற்பெயரே நாம் சேர்க்கும் அழியாத செல்வம்! 🌱"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 238,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Illustrates Parimelazhagar's and Mu. Varadarajan's explanation of 'இசை என்னும் எச்சம்' (fame/renown as the enduring legacy that remains behind) through a quiet South Indian roadside neem-shade and stone water-basin vignette.",
+          "hook_0_to_3s": "Cool neem shade and sweet well water waited beside the dusty bus stop, planted sixty summers ago.",
+          "story": "Waiting for the afternoon town bus on a scorching road, nine-year-old Meera and her twelve-year-old cousin Nila rested beneath five wide neem trees and dipped a brass ladle into a carved granite water basin. Even thirsty sparrows and a tired postal cyclist paused there for relief. Meera traced weathered Tamil letters carved near the stone rim—an old village weaver had planted those saplings and built the water trough decades earlier. Nobody knew how many coins that weaver once owned, Nila noted quietly, yet the whole road still blessed her good name—a living legacy that never ran dry.",
+          "kural_recitation": {
+            "tamil_text": "வசையென்ப வையத்தார்க் கெல்லாம் இசையென்னும்\nஎச்சம் பெறாஅ விடின்.",
+            "native_pronunciation_guide": "VUH-sai-yen-buh VAI-yuth-thaark KEL-laam EE-sai-yen-num / ECH-chum PEH-raa-uh VEE-din"
+          },
+          "meaning": "Thiruvalluvar calls good renown 'echcham'—the lasting gift that stays behind long after a moment passes. Wise people say a life misses its true purpose on Earth if we don't leave behind a good name built from helpful, caring deeds.",
+          "closing_line": "The kindest treasure we leave behind is a good name that keeps helping others.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Cool neem shade and sweet water—gifted sixty summers ago. 🌿💧"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Meera, Nila, birds, and travelers rested in that cool shade."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Carved letters showed a village weaver planted those trees long ago."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Coins fade away, yet a helpful good name keeps blessing everyone!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வசையென்ப வையத்தார்க் கெல்லாம் இசையென்னும் / எச்சம் பெறாஅ விடின்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "A life feels incomplete unless we leave behind a helpful good name."
+            },
+            {
+              "timestamp": "0:43–0:50",
+              "caption": "The kindest treasure we leave behind is a good name that helps others! 🌱"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 239,
+      "chapter_number": 24,
+      "chapter_name_tamil": "புகழ்",
+      "chapter_name_english": "Renown",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "The Orchard Patch That Forgot How to Bloom",
+      "target_duration_seconds": 49,
+      "target_age_group": "5–12 years",
+      "core_moral": "Even rich, generous Earth loses its abundance when weighed down by lives devoid of helpful deeds and good renown; land and community flourish when every creature gives back.",
+      "master_script": {
+        "hook_0_to_3s": "Can fertile earth itself grow weary of carrying creatures who only take and never give?",
+        "story": "In the west corner of a mango grove, Mannu the earthworm aerated damp soil while Theni the honeybee dusted golden pollen from blossom to blossom, earning the whole orchard's praise. Across the path, Boaster Buzz and his lazy beetle gang chewed every tender leaf, trampled fallen seeds, and bragged that the ground owed them endless feasts for free. Within weeks, their trampled patch baked hard, bare, and fruitless! Watching Mannu's side heavy with sweet mangoes, Boaster Buzz finally pitched in—rolling compost leaves back into the soil so the weary ground could breathe and bloom again.",
+        "kural_narration": {
+          "tamil_line1": "வசையிலா வண்பயன் குன்றும் இசையிலா",
+          "tamil_line2": "யாக்கை பொறுத்த நிலம்.",
+          "pronunciation_syllables": "Va-sai-yi-laa Van-pa-yan Kun-drum I-sai-yi-laa | Yaak-kai Po-rut-tha Ni-lam",
+          "iso_15919": "vacaiyilā vaṇpayaṉ kuṉṟum icaiyilā / yākkai poṟutta nilam.",
+          "recitation_cadence_note": "Grounded, vivid, nature-poetic cadence (~88 BPM). Bring out the musical parallel between 'வசையிலா வண்பயன்' ('vasaiyilaa vanpayan' — blameless rich harvest) and 'இசையிலா யாக்கை' ('isaiyilaa yaakkai' — body without renown), landing firmly and resonantly on 'பொறுத்த நிலம்' ('poruttha nilam')."
+        },
+        "kid_friendly_meaning": "Using a vivid nature image, Thiruvalluvar says that even faultless, fertile soil yields a smaller harvest when it has to carry people who never do a single kind or worthy deed. Our Earth thrives brightest when we give back and live usefully!",
+        "memorable_closing_line": "Even rich green earth blooms brightest under hands that give back."
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Lush macro-nature 3D storybook fable animation—eye-level among dewy clover, velvety honeybees, friendly earthworms, golden mango blossoms, and rich terracotta-loam textures.",
+          "color_palette": [
+            "#52B788 (Lush Orchard Leaf Green)",
+            "#FFB703 (Ripe Mango & Pollen Gold)",
+            "#7F5539 (Fertile Loam Earth Brown)",
+            "#D4A373 (Parched Cracked Clay Tan)",
+            "#90E0EF (Morning Dewdrop Sky)"
+          ],
+          "character_design": "Mannu the Earthworm: cheerful rosy-brown worm wearing a tiny leaf-stem bandana, fluffing dark soil. Theni the Honeybee: fuzzy amber-striped bee with pollen baskets glowing gold. Boaster Buzz: plump metallic-purple beetle lounging on a stripped twig before rolling up his sleeves to push leaf mulch. Zero human characters.",
+          "motion_graphics_and_icons": "Split-ground cross-section showing airy, glowing roots on the helpful side vs. compacted gray cracks under the takers' side, sprouting harvest meters, and a leaf-framed golden Olai Chuvadi scroll."
+        },
+        "audio_direction": {
+          "bgm": "Playful woodland marimba, plucked strings, and gentle flute (96 BPM); shifts briefly to a dry, sluggish tuba plod over Boaster Buzz's barren patch; blossoms at 0:24 into serene Tamil veena and bamboo flute; rises into a lush pastoral finale at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Deep, gentle earthen rumble + curious woodblock tap"
+            },
+            {
+              "time": "0:05",
+              "cue": "Soft soil-fluffing rustle + musical honeybee hum + blossom chime"
+            },
+            {
+              "time": "0:11",
+              "cue": "Greedy chomp-chomp crunches + dry cracking clay sound"
+            },
+            {
+              "time": "0:18",
+              "cue": "Leaf-mulch rolling whoosh + fresh green sprout 'pop!'"
+            },
+            {
+              "time": "0:24",
+              "cue": "Breezy orchard chime + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Joyful birdsong + ripe mango leaf rustle"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Organic rounded font with deep forest-brown outline, warm cream fill, and '#52B788' / '#FFB703' leaf-and-gold karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Macro split-shot of an orchard floor: one side bursts with dewy green clover and mango blossoms, while the neighboring patch sags dry and cracked beneath lounging purple beetles.",
+            "graphics_and_overlays": "Animated soil-pulse question badge: 'CAN THE EARTH GROW TIRED?'",
+            "audio_and_sfx": "Gentle earthen thrum + crisp marimba flourish.",
+            "on_screen_caption_en": "Can fertile earth grow tired of creatures who never give back? 🌍🌱"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Mannu the earthworm tunnels happily to loosen rich soil while Theni the honeybee pollinates blossoms; across the twig border, Boaster Buzz's gang strips leaves bare without lifting a claw to help.",
+            "graphics_and_overlays": "Left label: 'Givers = Thriving Grove!' · Right label: 'Only Takers!'",
+            "audio_and_sfx": "Happy bee hum + greedy leaf-chomping crunches + comical tuba.",
+            "on_screen_caption_en": "Mannu and Theni helped the grove, while Buzz's gang only took!"
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Boaster Buzz reaches for another snack, only to find hard, cracked dirt and barren twigs on his side while golden mangoes gleam right over Mannu and Theni's soft, fertile soil.",
+            "graphics_and_overlays": "Drooping harvest gauge over the parched clay: 'Rich Yield Shrinking!'",
+            "audio_and_sfx": "Dry clay crackle + hollow tummy rumble + gentle realization chord.",
+            "on_screen_caption_en": "Soon the takers' trampled ground grew barren and fruitless."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Humbled, Boaster Buzz joins Mannu to tuck compost leaves into the cracked soil; tiny green shoots spring up as golden pollen swirls into a radiant palm-leaf scroll.",
+            "graphics_and_overlays": "Shimmering leaf ribbon: 'Live Usefully so the Earth Thrives!'",
+            "audio_and_sfx": "Fresh sprout 'pop-zing!' + warm bamboo flute melody.",
+            "on_screen_caption_en": "When Buzz started giving back, green shoots returned to the soil!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A golden Olai Chuvadi scroll unfurls between two blossoming mango branches. Each Tamil seer glows in 4+3 rhythm with a bouncing golden pollen-drop karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing pollen drop + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and santoor accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வசையிலா வண்பயன் குன்றும் இசையிலா / யாக்கை பொறுத்த நிலம்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Storybook panorama of an entire green valley thriving as creatures and communities plant, care, share, and earn honest renown rather than weighing down their home.",
+            "graphics_and_overlays": "Icon flow: 'Worthy Deeds (இசை) ➔ Healthy Community & Bountiful Earth!'",
+            "audio_and_sfx": "Warm pastoral strings + gentle bell chimes.",
+            "on_screen_caption_en": "Even rich land loses its bounty under lives devoid of good deeds."
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:49",
+            "visual_action": "Mannu, Theni, and a hardworking Boaster Buzz high-five beneath ripening mangoes as golden sunlight dapples the orchard floor, framing the lush clover to loop to Scene 1.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #239 · Chapter 24: Renown (புகழ்)' + blossom burst.",
+            "audio_and_sfx": "Bright woodland-symphonic finish + cheerful bee trill.",
+            "on_screen_caption_en": "Even rich green earth blooms brightest under hands that give back! 🥭✨"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 239,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "மாந்தோப்பில் உழைக்கும் மண்புழு, தேனீ மற்றும் சோம்பேறி வண்டுகளின் இயற்கைக் கதை வழியே, 'நற்புகழ் தரும் செயல்கள் இல்லாதவரைச் சுமந்த நிலத்தின் வளமும் குன்றும்' என்ற வள்ளுவரின் உருவகத்தைக் குழந்தைகளுக்குப் புரியவைக்கிறது.",
+          "hook_0_to_3s": "ஒரு உதவியும் செய்யாமல் தின்றுகொண்டே இருப்பவர்களைச் சுமந்தால் செழிப்பான பூமிகூடச் சோர்வடையுமா?",
+          "story": "மாந்தோப்பின் மேற்குப் பக்கம் மண்ணு என்ற மண்புழு மண்ணைக் கிளறிக் கொடுக்க, தேனி என்ற தேனீ பூக்களில் மகரந்தம் சேர்த்துத் தோட்டத்தின் பாராட்டைப் பெற்றது. எதிர்ப் பக்கமோ வீம்பு வண்டும் அதன் கூட்டமும் தளிர்களையெல்லாம் தின்று தீர்த்து, விதைகளை மிதித்துவிட்டு, 'பூமி எங்களுக்குச் சும்மாவே விருந்து தர வேண்டும்' என்று பெருமை பேசின. சில வாரங்களில் அவை மிதித்த நிலம் இறுகிப் போய் ஒரு பூக்கூடப் பூக்கவில்லை! மண்புழுவின் பக்கம் மாம்பழங்கள் குலுங்குவதைப் பார்த்த வீம்பு வண்டு மனம் திருந்தி, சருகுகளை மண்ணில் சேர்த்து உரமாக்க உதவியதும் வறண்ட நிலம் மீண்டும் துளிர்த்தது.",
+          "kural_recitation": {
+            "tamil_text": "வசையிலா வண்பயன் குன்றும் இசையிலா\nயாக்கை பொறுத்த நிலம்.",
+            "native_pronunciation_guide": "வசை-யிலா · வண்-பயன் · குன்-றும் · இசை-யிலா | யாக்-கை · பொறுத்-த · நிலம் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "பிறருக்குப் பயன்படும் நற்செயல்களும் நற்புகழும் இல்லாமல் வீணாகக் கழியும் உடம்பைச் சுமந்தால், குறையற்ற வளமான பூமிகூடத் தன் நல்ல விளைச்சலை இழந்து குன்றிவிடும் என்று அழகான இயற்கை உவமையால் உணர்த்துகிறார் திருவள்ளுவர்!",
+          "closing_line": "நன்மை செய்து திருப்பிக் கொடுக்கும் கரங்களால்தான் செழிப்பான பூமியும் பூத்துக் குலுங்கும்.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "உதவாதவர்களைச் சுமந்தால் செழிப்பான பூமிகூடச் சோர்வடையுமா? 🌍🌱"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "மண்புழுவும் தேனீயும் உழைக்க, வீம்பு வண்டுக் கூட்டம் தின்று தீர்த்தது!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "விரைவில் வண்டுகள் மிதித்த நிலம் வறண்டு காய்கனியின்றிப் போனது."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "வீம்பு வண்டு மண்ணுக்கு உரமிட உதவியதும் தளிர்கள் துளிர்த்தன!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வசையிலா வண்பயன் குன்றும் இசையிலா / யாக்கை பொறுத்த நிலம்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "நற்புகழ் இல்லாதவரைச் சுமந்தால் வளமான நிலத்தின் விளைச்சலும் குன்றும்."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "நன்மை செய்யும் கரங்களால்தான் நம் பூமியும் பூத்துக் குலுங்கும்! 🥭✨"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 239,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Adapts Thiruvalluvar's ecological metaphor ('the land bearing bodies devoid of renown shrinks in its blameless yield') into a gentle mango-orchard nature fable with an earthworm, honeybee, and beetle.",
+          "hook_0_to_3s": "Can fertile earth itself grow weary of carrying creatures who only take and never give?",
+          "story": "In the west corner of a mango grove, Mannu the earthworm aerated damp soil while Theni the honeybee dusted golden pollen from blossom to blossom, earning the whole orchard's praise. Across the path, Boaster Buzz and his lazy beetle gang chewed every tender leaf, trampled fallen seeds, and bragged that the ground owed them endless feasts for free. Within weeks, their trampled patch baked hard, bare, and fruitless! Watching Mannu's side heavy with sweet mangoes, Boaster Buzz finally pitched in—rolling compost leaves back into the soil so the weary ground could breathe and bloom again.",
+          "kural_recitation": {
+            "tamil_text": "வசையிலா வண்பயன் குன்றும் இசையிலா\nயாக்கை பொறுத்த நிலம்.",
+            "native_pronunciation_guide": "VUH-sai-yee-laa VUN-puh-yun KOON-drum EE-sai-yee-laa / YAAK-kai POH-rooth-thuh NEE-lum"
+          },
+          "meaning": "Using a vivid nature image, Thiruvalluvar says that even faultless, fertile soil yields a smaller harvest when it has to carry people who never do a single kind or worthy deed. Our Earth thrives brightest when we give back and live usefully!",
+          "closing_line": "Even rich green earth blooms brightest under hands that give back.",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Can fertile earth grow tired of creatures who never give back? 🌍🌱"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Mannu and Theni helped the grove, while Buzz's gang only took!"
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Soon the takers' trampled ground grew barren and fruitless."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "When Buzz started giving back, green shoots returned to the soil!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வசையிலா வண்பயன் குன்றும் இசையிலா / யாக்கை பொறுத்த நிலம்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Even rich land loses its bounty under lives devoid of good deeds."
+            },
+            {
+              "timestamp": "0:43–0:49",
+              "caption": "Even rich green earth blooms brightest under hands that give back! 🥭✨"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "kural_number": 240,
+      "chapter_number": 24,
+      "chapter_name_tamil": "புகழ்",
+      "chapter_name_english": "Renown",
+      "book_name": "Aram (Virtue) — அறத்துப்பால்",
+      "video_title": "Two Twins, One Saturday—Who Truly Lived?",
+      "target_duration_seconds": 48,
+      "target_age_group": "5–12 years",
+      "core_moral": "Merely breathing and hoarding comfort is not real living; those who live free of blame and rich in helpful renown are the ones truly alive.",
+      "master_script": {
+        "hook_0_to_3s": "Two twin brothers breathed the exact same air all Saturday, yet only one of them truly lived it.",
+        "story": "Sitting on their front steps at sunset, ten-year-old twins Ilan and Aran debated whose Saturday won. Ilan bragged that he locked himself inside all day, kept every mango candy to himself, and hid his bicycle pump when a neighbor kid rolled by with a flat tire. Meanwhile, Aran had patched that tire, helped carry spilled oranges at the corner cart, and strung up the lane's badminton net. Right then, six cheerful kids ran past shouting Aran's name to start the match while nobody even noticed Ilan's pile of wrappers. Tossing his brother a spare racket, Aran grinned as Ilan jumped up to finally join life.",
+        "kural_narration": {
+          "tamil_line1": "வசையொழிய வாழ்வாரே வாழ்வார் இசையொழிய",
+          "tamil_line2": "வாழ்வாரே வாழா தவர்.",
+          "pronunciation_syllables": "Va-sai-yo-zhi-ya Vaazh-vaa-re Vaazh-vaar I-sai-yo-zhi-ya | Vaazh-vaa-re Vaa-zhaa Tha-var",
+          "iso_15919": "vacaiyoḻiya vāḻvārē vāḻvār icaiyoḻiya / vāḻvārē vāḻā tavar.",
+          "recitation_cadence_note": "Triumphant, balanced chapter-finale cadence (~90 BPM). Let the mirrored repetition of 'வாழ்வாரே வாழ்வார்' ('vaazhvaare vaazhvaar' — they alone truly live) ring out bright and warm, then contrast cleanly with 'இசையொழிய வாழ்வாரே வாழாதவர்' ('isaiyozhiya vaazhvaare vaazhaadhavar') for an unforgettable closing couplet."
+        },
+        "kid_friendly_meaning": "Closing his chapter on Renown, Thiruvalluvar sums it all up: people who live free from selfish blame and earn a kind, honorable name are the ones truly living. Living without doing any good for others isn't really living at all!",
+        "memorable_closing_line": "Living free of blame and full of kindness is what makes a life truly alive!"
+      },
+      "visual_and_entertainment_direction": {
+        "art_style_and_palette": {
+          "style": "Vibrant golden-hour 3D neighborhood animation contrasting a dim, cluttered indoor sofa corner against a lively, lantern-strung South Indian residential lane humming with twilight badminton and laughter.",
+          "color_palette": [
+            "#FF9F1C (Golden Sunset Street Glow)",
+            "#2EC4B6 (Vibrant Badminton Net Teal)",
+            "#E71D36 (Energetic Jersey Coral)",
+            "#6C757D (Dim Sofa-Corner Gray)",
+            "#FDFFFC (Shuttlecock Feather White)"
+          ],
+          "character_design": "Aran and Ilan (10-year-old twins): matching curly dark hair and sneakers; Aran wears a bright coral sporty tee with a bike-patch kit clipped to his shorts, while Ilan starts in a rumpled gray tee surrounded by candy wrappers on the front step before grabbing a racket. Lively neighborhood kids—no lecturing adults.",
+          "motion_graphics_and_icons": "Playful split-screen Saturday replay ('Hoarded Wrappers vs. Shared Smiles'), glowing 'TRULY ALIVE!' heartbeat meter, and a celebratory golden Olai Chuvadi scroll crowning Chapter 24."
+        },
+        "audio_direction": {
+          "bgm": "Lively acoustic guitar, cajon/mridangam groove, and bright flute (104 BPM) mirroring twin banter; softens into classical Tamil veena and tambura at 0:24 for the chapter's grand closing Kural; bursts into an uplifting neighborhood celebration anthem at 0:43.",
+          "sfx_cues": [
+            {
+              "time": "0:00",
+              "cue": "Rhythmic twin sneaker-tap + shuttlecock 'pop!' echo"
+            },
+            {
+              "time": "0:06",
+              "cue": "Crinkling candy wrappers vs. crisp bicycle-pump 'psssh-psssh!'"
+            },
+            {
+              "time": "0:13",
+              "cue": "Cheerful neighborhood kids calling out + rolling orange cart chime"
+            },
+            {
+              "time": "0:19",
+              "cue": "Whoosh of a tossed badminton racket caught cleanly in hand"
+            },
+            {
+              "time": "0:24",
+              "cue": "Resonant temple bell + golden palm-leaf scroll unfurl"
+            },
+            {
+              "time": "0:43",
+              "cue": "Crisp badminton rally 'thwack!' + joyful twilight cheer"
+            }
+          ]
+        },
+        "caption_styling": "9:16 vertical safe-zone lower-middle placement. Bold rounded sans-serif font with deep navy-slate outline, crisp white fill, and '#FF9F1C' / '#2EC4B6' sunset-teal karaoke highlight.",
+        "scenes": [
+          {
+            "scene_number": 1,
+            "phase": "3-Second Hook",
+            "timestamp": "0:00–0:03",
+            "visual_action": "Ten-year-old twins Ilan and Aran sit back-to-back on their front steps at sunset—Ilan monochrome-dull beside empty candy wrappers, Aran glowing in golden street light holding a badminton racket.",
+            "graphics_and_overlays": "Split tag above the twins: 'Same Saturday · Who Truly LIVED It?'",
+            "audio_and_sfx": "Snappy cajon beat + crisp shuttlecock 'pop!'",
+            "on_screen_caption_en": "Two twins shared one Saturday—yet only one truly lived it! 🏸✨"
+          },
+          {
+            "scene_number": 2,
+            "phase": "Story Setup & Mini-Conflict",
+            "timestamp": "0:03–0:11",
+            "visual_action": "Fast split-screen replay: Ilan pulls curtains shut, hoards candies, and hides his bike pump; Aran pumps a friend's flat tire, gathers spilled oranges, and ties up the street net.",
+            "graphics_and_overlays": "Left counter: '0 Helped' · Right counter: 'Whole Lane Helped!'",
+            "audio_and_sfx": "Wrapper crinkle on left + cheerful bike-pump 'psssh!' on right.",
+            "on_screen_caption_en": "Ilan hid indoors hoarding snacks; Aran pitched in all down the lane."
+          },
+          {
+            "scene_number": 3,
+            "phase": "Turning Point & Discovery",
+            "timestamp": "0:11–0:18",
+            "visual_action": "Six neighborhood kids jog up waving rackets and cheering Aran's name to start the twilight game; Ilan glances down at his silent pile of sticky wrappers and rubs his neck sheepishly.",
+            "graphics_and_overlays": "Warm golden friendship ripples surrounding Aran vs. tiny tumbleweed puff by Ilan's wrappers.",
+            "audio_and_sfx": "Happy kids cheering + comical quiet cricket chirp beside the wrappers.",
+            "on_screen_caption_en": "Half the street cheered Aran's name, while Ilan sat with empty wrappers."
+          },
+          {
+            "scene_number": 4,
+            "phase": "Story Moral Bridge",
+            "timestamp": "0:18–0:24",
+            "visual_action": "Ilan sweeps his wrappers into the bin and admits hiding away wasn't living at all; Aran tosses him a spare racket as their high-five sends golden sparks into the scroll.",
+            "graphics_and_overlays": "Glowing banner: 'Blameless & Helpful = Truly Alive!'",
+            "audio_and_sfx": "Racket catch whoosh + crisp high-five + warm flute rise.",
+            "on_screen_caption_en": "Ilan pitched in at last—ready to truly live alongside everyone!"
+          },
+          {
+            "scene_number": 5,
+            "phase": "Kural Narration (Golden Scroll Karaoke)",
+            "timestamp": "0:24–0:33",
+            "visual_action": "A radiant Olai Chuvadi scroll unfurls above the lantern-lit neighborhood lane. Each Tamil seer shines in 4+3 rhythm with a bouncing golden shuttlecock-star karaoke marker.",
+            "graphics_and_overlays": "Full Tamil couplet on scroll + bouncing star marker + phonetic guide below.",
+            "audio_and_sfx": "Classical Tamil veena and mridangam accompanying clear Kural recitation.",
+            "on_screen_caption_en": "வசையொழிய வாழ்வாரே வாழ்வார் இசையொழிய / வாழ்வாரே வாழா தவர்."
+          },
+          {
+            "scene_number": 6,
+            "phase": "Kid-Friendly Meaning Visualized",
+            "timestamp": "0:33–0:43",
+            "visual_action": "Chapter 24 finale montage: callbacks to shining lamps, soaring kites, shady neem trees, blooming orchards, and playing friends—all connected by ribbons of good renown ('புகழ்').",
+            "graphics_and_overlays": "Summary crest: 'Free of Blame (வசை ஒழிய) + Full of Good Renown (இசை) = True Life!'",
+            "audio_and_sfx": "Soaring orchestral strings + celebratory flute harmony.",
+            "on_screen_caption_en": "Those who live blamelessly and help others are the ones truly alive!"
+          },
+          {
+            "scene_number": 7,
+            "phase": "Memorable Closing Line & Loop",
+            "timestamp": "0:43–0:48",
+            "visual_action": "Ilan and Aran leap together to return a glowing shuttlecock across the twilight net, freezing briefly in sunset silhouette to loop cleanly back to Scene 1's front steps.",
+            "graphics_and_overlays": "Badge pop-up: 'Thirukkural #240 · Chapter 24 Finale: Renown (புகழ்)' + star burst.",
+            "audio_and_sfx": "Joyful acoustic-symphonic finale + crisp shuttlecock 'thwack!'",
+            "on_screen_caption_en": "Living free of blame and full of kindness makes a life truly alive! 🌟"
+          }
+        ]
+      },
+      "locales_count": 2,
+      "locales": {
+        "ta-IN": {
+          "kural_number": 240,
+          "bcp47": "ta-IN",
+          "language_name": "Tamil (தமிழ் — Original)",
+          "voice_persona": "Leda",
+          "tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "பத்து வயது இரட்டையர்களான இளன் மற்றும் அறனின் சனிக்கிழமை உரையாடல் வழியே, 'புகழ்' அதிகாரத்தின் முத்தாய்ப்பான 'பழியின்றிப் புகழோடு வாழ்பவரே உண்மையில் வாழ்பவர்' என்ற கருத்தை உற்சாகமாக வழங்குகிறது.",
+          "hook_0_to_3s": "இரட்டைச் சகோதரர்கள் இருவரும் ஒரே சனிக்கிழமையைக் கழித்தார்கள்; ஆனால் ஒருவன் மட்டும்தான் நிஜமாகவே வாழ்ந்தான்!",
+          "story": "மாலை வாசற்படியில் அமர்ந்திருந்த பத்து வயது இரட்டையர்களான இளனும் அறனும் யாருடைய சனிக்கிழமை சிறந்தது என்று விவாதித்தார்கள். இளன் நாள் முழுக்கக் கதவைச் சாத்திக்கொண்டு மாம்பழ மிட்டாய்களைத் தனியே தின்றதையும், பக்கத்து வீட்டுப் பையன் சைக்கிளுக்குக் காற்றுக் கேட்டபோது பம்ப்பை ஒளித்து வைத்ததையும் பெருமையாகச் சொன்னான். அறனோ அந்தச் சைக்கிளைச் சரிசெய்து, சிதறிய ஆரஞ்சுப் பழங்களை எடுத்துக் கொடுத்து, தெருவில் இறகுப்பந்து வலையையும் கட்டியிருந்தான். அப்போதே ஆறு நண்பர்கள் 'அறன்!' என்று உற்சாகமாய் அழைத்தபடி ஓடிவர, இளன் வெறும் மிட்டாய்த் தாள்களோடு தனியே அமர்ந்திருந்தான். அறன் வீசிய மட்டையைப் பிடித்த இளனும் உதவும் வாழ்க்கையைத் தொடங்கத் துள்ளி எழுந்தான்.",
+          "kural_recitation": {
+            "tamil_text": "வசையொழிய வாழ்வாரே வாழ்வார் இசையொழிய\nவாழ்வாரே வாழா தவர்.",
+            "native_pronunciation_guide": "வசை-யொழிய · வாழ்வா-ரே · வாழ்-வார் · இசை-யொழிய | வாழ்வா-ரே · வாழா · தவர் (4 + 3 சீர் குறள் வெண்பா சந்தம்)"
+          },
+          "meaning": "'புகழ்' அதிகாரத்தின் நிறைவாகத் திருவள்ளுவர் சொல்வது இதுதான்: தம் வாழ்வில் பழி ஏற்படாமல் பிறருக்கு நன்மை செய்து நற்புகழோடு வாழ்பவரே உண்மையில் உயிர் வாழ்பவர்; நற்புகழ் இல்லாமல் சுயநலமாய் வாழ்பவர் இருந்தும் வாழாதவரே!",
+          "closing_line": "பழியின்றி அன்பும் உதவியுமாய் வாழ்வதே ஒரு வாழ்க்கையை நிஜமாக உயிர்ப்பிக்கும்!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "இரட்டையரில் ஒருவன் மட்டும்தான் அன்று நிஜமாகவே வாழ்ந்தான்! 🏸✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "இளன் உள்ளே ஒளிந்து தின்றான்; அறன் தெருவெல்லாம் உதவினான்."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "தெருவே அறனை அழைக்க, இளன் வெறும் காகிதங்களோடு அமர்ந்திருந்தான்."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "மட்டையைப் பிடித்த இளனும் எல்லோரோடும் இணைந்து வாழ எழுந்தான்!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வசையொழிய வாழ்வாரே வாழ்வார் இசையொழிய / வாழ்வாரே வாழா தவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "பழியின்றி நற்புகழோடு வாழ்பவரே உண்மையில் உயிர் வாழ்பவர்!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "பழியின்றி உதவியாய் வாழ்வதே வாழ்வை நிஜமாக உயிர்ப்பிக்கும்! 🌟"
+            }
+          ]
+        },
+        "en-US": {
+          "kural_number": 240,
+          "bcp47": "en-US",
+          "language_name": "English",
+          "voice_persona": "Leda",
+          "tts_voice_name": "en-US-Chirp3-HD-Leda",
+          "kural_tts_voice_name": "ta-IN-Chirp3-HD-Leda",
+          "cultural_adaptation_note": "Captures the grand finale of Chapter 24 (Renown)—contrasting 'வசையொழிய வாழ்வார்' (truly living free of blame) with 'இசையொழிய வாழ்வார்' (merely existing without good renown)—through lively Saturday banter between ten-year-old twins.",
+          "hook_0_to_3s": "Two twin brothers breathed the exact same air all Saturday, yet only one of them truly lived it.",
+          "story": "Sitting on their front steps at sunset, ten-year-old twins Ilan and Aran debated whose Saturday won. Ilan bragged that he locked himself inside all day, kept every mango candy to himself, and hid his bicycle pump when a neighbor kid rolled by with a flat tire. Meanwhile, Aran had patched that tire, helped carry spilled oranges at the corner cart, and strung up the lane's badminton net. Right then, six cheerful kids ran past shouting Aran's name to start the match while nobody even noticed Ilan's pile of wrappers. Tossing his brother a spare racket, Aran grinned as Ilan jumped up to finally join life.",
+          "kural_recitation": {
+            "tamil_text": "வசையொழிய வாழ்வாரே வாழ்வார் இசையொழிய\nவாழ்வாரே வாழா தவர்.",
+            "native_pronunciation_guide": "VUH-sai-yoh-zhee-yuh VAAZH-vaa-ray VAAZH-vaar EE-sai-yoh-zhee-yuh / VAAZH-vaa-ray VAA-zhaa THUH-vur"
+          },
+          "meaning": "Closing his chapter on Renown, Thiruvalluvar sums it all up: people who live free from selfish blame and earn a kind, honorable name are the ones truly living. Living without doing any good for others isn't really living at all!",
+          "closing_line": "Living free of blame and full of kindness is what makes a life truly alive!",
+          "on_screen_captions": [
+            {
+              "timestamp": "0:00–0:03",
+              "caption": "Two twins shared one Saturday—yet only one truly lived it! 🏸✨"
+            },
+            {
+              "timestamp": "0:03–0:11",
+              "caption": "Ilan hid indoors hoarding snacks; Aran pitched in down the lane."
+            },
+            {
+              "timestamp": "0:11–0:18",
+              "caption": "Half the street cheered Aran's name; Ilan sat with empty wrappers."
+            },
+            {
+              "timestamp": "0:18–0:24",
+              "caption": "Ilan grabbed a racket at last—ready to truly live with everyone!"
+            },
+            {
+              "timestamp": "0:24–0:33",
+              "caption": "வசையொழிய வாழ்வாரே வாழ்வார் இசையொழிய / வாழ்வாரே வாழா தவர்."
+            },
+            {
+              "timestamp": "0:33–0:43",
+              "caption": "Those who live blamelessly and help others are truly alive!"
+            },
+            {
+              "timestamp": "0:43–0:48",
+              "caption": "Living free of blame and full of kindness makes life truly alive! 🌟"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
