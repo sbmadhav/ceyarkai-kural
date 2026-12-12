@@ -1,0 +1,133 @@
+{
+  "kural_number": 862,
+  "chapter_number": 87,
+  "chapter_name_tamil": "பகைமாட்சி",
+  "chapter_name_english": "The Might of Hatred",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Empty Sandstone Fort",
+  "target_duration_seconds": 49,
+  "target_age_group": "5–12 years",
+  "core_moral": "Without love for one's own people, reliable allies, and personal strength, no leader can withstand a strong opponent.",
+  "master_script": {
+    "hook_0_to_3s": "Three missing things can make the tallest stone fort crumble before a single drumbeat—can you guess them?",
+    "story": "Long ago, young Prince Maran ruled a tall sandstone fort overlooking a green valley. He boasted about his high walls, yet he treated his own townsfolk harshly, so no one felt affection for him. When neighboring villages offered friendship, he waved them away, leaving himself with zero allies. Worse still, he skipped his own training every afternoon, growing weak and unprepared. One autumn morning, when a disciplined rival banner marched to the valley gate for the boundary challenge, Maran looked around his courtyard—no townsfolk cheered, no allies arrived, and he had no strength left to stand alone.",
+    "kural_narration": {
+      "tamil_line1": "அன்பிலன் ஆன்ற துணையிலன் தான்துவ்வான்",
+      "tamil_line2": "என்பரியும் ஏதிலான் துப்பு.",
+      "pronunciation_syllables": "An-pi-lan Aan-dra Thu-nai-yi-lan Thaan-thuv-vaan | En-pa-ri-yum E-thi-laan Thup-pu",
+      "iso_15919": "aṉpilaṉ āṉṟa tuṇaiyilaṉ tāṉtuvvāṉ / eṉpariyum ētilāṉ tuppu.",
+      "recitation_cadence_note": "Resonant folktale cadence (~88 BPM). Count out the three missing pillars clearly in line 1 ('Anpilan · aandra thunaiyilan · thaanthuvvaan'), pause briefly, and deliver the rhetorical question 'Enpariyum ethilaan thuppu' with reflective gravity."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar asks a sharp question: if a leader has no love for the people around them, no strong friends or allies to help, and no personal strength of their own, how could they ever withstand a powerful rival? Real security comes from kindness, teamwork, and building your own skills.",
+    "memorable_closing_line": "Kindness, loyal friends, and inner strength are the real walls of any kingdom."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Warm miniature-painting inspired 2.5D historical folktale animation with sandstone battlements, terracotta banners, golden valley light, and expressive silhouette storytelling.",
+      "color_palette": [
+        "#C97B63 (Sandstone Fort Terracotta)",
+        "#3D5A80 (Valley Horizon Slate)",
+        "#E9C46A (Royal Banner Gold)",
+        "#2A9D8F (Neighboring Village Jade)",
+        "#264653 (Deep Courtyard Shadow)"
+      ],
+      "character_design": "Prince Maran: a proud young ruler in a tall silk turban and embroidered vest standing atop a wide battlement; townsfolk in bright cotton wraps turning quietly back to their cottages; friendly neighboring envoys holding olive-green banners.",
+      "motion_graphics_and_icons": "Three glowing stone pillars beneath the fort labeled 'Love', 'Allies', and 'Strength' that fade away one by one, leaving the fort wobbling; golden Olai Chuvadi scroll unfurling over the valley."
+    },
+    "audio_direction": {
+      "bgm": "Begins with rhythmic folktale mridangam and plucked oud/veena (96 BPM); softens into a hollow, echoing wind motif as the three pillars vanish; shifts into rich classical veena and nadaswaram-flute blend at 0:24; ends on a warm, hopeful chord at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Deep distant war-drum thump + stone pebble crumble"
+        },
+        {
+          "time": "0:07",
+          "cue": "Heavy wooden door closing + quiet footsteps walking away"
+        },
+        {
+          "time": "0:14",
+          "cue": "Crisp distant banner-horns echoing across the valley"
+        },
+        {
+          "time": "0:20",
+          "cue": "Hollow breeze sweeping through an empty courtyard"
+        },
+        {
+          "time": "0:24",
+          "cue": "Golden palm-leaf scroll unfurl + resonant temple bell"
+        },
+        {
+          "time": "0:43",
+          "cue": "Warm sunlit chime as three glowing pillars rise firmly"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Classic rounded storybook font with deep slate outline, ivory fill, and '#E9C46A' gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "A towering sandstone fort stands on a sunlit hill, while three glowing foundation icons beneath it flicker and crack at the sound of a distant drum.",
+        "graphics_and_overlays": "Three silhouette lock-slots: '? · ? · ?'",
+        "audio_and_sfx": "Deep drumbeat + subtle stone crack.",
+        "on_screen_caption_en": "3 missing things can make the tallest fort crumble—can you guess them?"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Prince Maran scowls at his townsfolk from the balcony, waves away friendly envoys from neighboring villages, and lounges on cushions while his practice shield gathers cobwebs.",
+        "graphics_and_overlays": "Three icons dimming out: 'No Love' · 'No Allies' · 'No Strength'",
+        "audio_and_sfx": "Plucked strings + doors shutting + lazy yawn.",
+        "on_screen_caption_en": "Prince Maran had no kindness, no allies, and never trained himself."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "A disciplined rival banner appears along the green valley road. Maran rushes down to his courtyard and looks left and right—the courtyard is completely empty except for drifting leaves.",
+        "graphics_and_overlays": "Echo ripples across the empty sandstone square.",
+        "audio_and_sfx": "Distant valley horn + hollow wind sweeping across stone.",
+        "on_screen_caption_en": "When a strong rival arrived, Maran stood completely alone!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Maran sets down his dusty crown and looks thoughtfully at the three empty foundation stones, realizing tall walls mean nothing without people, friends, and inner strength.",
+        "graphics_and_overlays": "Three stones re-lighting: 'Love + Allies + Personal Strength'",
+        "audio_and_sfx": "Gentle flute melody rising into a warm cadence.",
+        "on_screen_caption_en": "Tall walls can't save you if you lack love, friends, and strength."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A radiant Olai Chuvadi scroll unfurls across the golden valley sky. Each Tamil seer lights up in 4+3 rhythm with a glowing lantern karaoke marker.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + glowing lantern highlight + phonetic guide below.",
+        "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+        "on_screen_caption_en": "அன்பிலன் ஆன்ற துணையிலன் தான்துவ்வான் / என்பரியும் ஏதிலான் துப்பு."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Contrast view: a warm village where people help one another, neighbors shake hands across a bridge, and a young leader practices diligently—forming a bright, unshakable shield.",
+        "graphics_and_overlays": "Clean formula: 'Kindness + Strong Allies + Self-Strength = Unshakable!'",
+        "audio_and_sfx": "Uplifting strings + steady, warm percussion.",
+        "on_screen_caption_en": "Without love, allies, and strength, no one can face a strong rival!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:49",
+        "visual_action": "Sunlight washes over the sandstone fort, now resting firmly on three bright golden pillars as townsfolk and neighbors gather warmly at the open gate.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #862 · Chapter 87: The Might of Hatred'",
+        "audio_and_sfx": "Warm resonant chime + joyful acoustic cadence.",
+        "on_screen_caption_en": "Kindness, loyal friends, and inner strength are the real walls."
+      }
+    ]
+  }
+}

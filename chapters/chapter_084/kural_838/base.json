@@ -1,0 +1,133 @@
+{
+  "kural_number": 838,
+  "chapter_number": 84,
+  "chapter_name_tamil": "பேதைமை",
+  "chapter_name_english": "Folly",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Dizzy Trumpet Winner",
+  "target_duration_seconds": 50,
+  "target_age_group": "5–12 years",
+  "core_moral": "When a foolish person suddenly gains wealth or a prized possession, they lose all balance and act doubly wild—like someone already dizzy who spins even harder.",
+  "master_script": {
+    "hook_0_to_3s": "One shiny brass trumpet turned the calmest village fair upside down in sixty seconds.",
+    "story": "At the harvest festival, scatterbrained Gopi was already known for forgetting left from right and bumping into lantern posts. Then, by pure luck, his wooden ring landed on the top peg—and he won a gleaming brass trumpet! The instant he held it, Gopi lost his head completely. Puffing his cheeks, he marched backward blowing wild honks, spun in circles across the puppet stage, and tumbled straight into three baskets of marigold garlands. Already giddy before, the sudden prize made him spin right out of control.",
+    "kural_narration": {
+      "tamil_line1": "மையல் ஒருவன் களித்தற்றால் பேதைதன்",
+      "tamil_line2": "கையொன்று உடைமை பெறின்.",
+      "pronunciation_syllables": "Mai-yal O-ru-van Ka-lith-that-raal Pe-dhai-dhan | Kai-yon-dru U-dai-mai Pe-rin",
+      "iso_15919": "maiyal oruvaṉ kaḷittaṟṟāl pētaitaṉ / kaiyoṉṟu uṭaimai peṟiṉ.",
+      "recitation_cadence_note": "Vivid, expressive storytelling tempo (~90 BPM). Give buoyant rhythm to 'Maiyal oruvan kaliththatraal pedhaidhan', pause cleanly before line 2, and deliver 'Kaiyondru udaimai perin' with crisp, balanced poise."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar compares a fool who suddenly gets something valuable to someone who is already dizzy and then gets swept up in wild giddiness too! Without wisdom to stay grounded, a sudden prize makes a foolish mind lose all balance.",
+    "memorable_closing_line": "A prize only shines when a steady mind holds it."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Vibrant festive Tamil village-fair animation with glowing lantern garlands, warm marigold petals, and whimsical hand-painted woodblock textures.",
+      "color_palette": [
+        "#FFB703 (Marigold Festival Gold)",
+        "#D62828 (Fairground Crimson)",
+        "#1D3557 (Evening Indigo Sky)",
+        "#E09F3E (Gleaming Brass Horn)",
+        "#FFF3B0 (Lantern Warm Cream)"
+      ],
+      "character_design": "Gopi (a lanky, cheerful village drummer's helper with a crooked scarf and wide, easily distracted eyes) holding an oversized gleaming brass trumpet; lively fair stalls, wooden ring-toss pegs, and wicker baskets overflowing with orange marigolds.",
+      "motion_graphics_and_icons": "Swirling comic dizziness spirals around Gopi's head, brass sound-burst rings ('HONK! HONK!'), floating marigold petals, and an Olai Chuvadi scroll framed by festival lamps."
+    },
+    "audio_direction": {
+      "bgm": "Festive nadaswaram-inspired folk melody with light thavil percussion (110 BPM) during the ring-toss; comical wobbly bassoon and sliding brass flourishes at 0:11; serene classical veena and mridangam at 0:24; warm steady folk-flute close at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Festive village fair murmur + loud brass trumpet 'PARP!'"
+        },
+        {
+          "time": "0:07",
+          "cue": "Wooden ring landing cleanly on peg + cheerful prize bell 'DING!'"
+        },
+        {
+          "time": "0:12",
+          "cue": "Wild off-key trumpet honks + spinning whoosh + tumble into woven marigold baskets"
+        },
+        {
+          "time": "0:19",
+          "cue": "Soft shower of falling petals + comedic little trumpet squeak"
+        },
+        {
+          "time": "0:24",
+          "cue": "Golden palm-leaf scroll unfurl + resonant bronze chime"
+        },
+        {
+          "time": "0:43",
+          "cue": "Single calm, clear brass note + warm evening bells"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Festive bold rounded font with deep indigo outline, warm cream fill, and '#FFB703' marigold-gold karaoke highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Under strings of glowing fairground lanterns, a gleaming brass trumpet blasts a huge comic shockwave of musical notes that sends marigold petals fluttering.",
+        "graphics_and_overlays": "Bold banner pop-up: '60 SECONDS TO CHAOS!' with swirling brass notes.",
+        "audio_and_sfx": "Fairground chatter + comical brass trumpet blast.",
+        "on_screen_caption_en": "One shiny trumpet turned a calm village fair upside down!"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "Scatterbrained Gopi accidentally bumps a lantern pole, then tosses a wooden ring that bounces twice and lands by sheer luck on the grand-prize peg.",
+        "graphics_and_overlays": "Sparkling prize tag: 'LUCKY WIN: BRASS TRUMPET!'",
+        "audio_and_sfx": "Wooden ring clatter + prize bell + upbeat folk percussion.",
+        "on_screen_caption_en": "Already scatterbrained, Gopi won a shiny trumpet by luck!"
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Overwhelmed with giddy pride, Gopi marches backward blowing wild honks, spins like a top across the wooden stage, and crashes into three baskets of marigolds.",
+        "graphics_and_overlays": "Double dizziness spirals spinning above Gopi's head as petals fly.",
+        "audio_and_sfx": "Wobbly trumpet honks + dizzy slide-whistle + soft basket tumble.",
+        "on_screen_caption_en": "He marched backward, spun in circles, and crashed into marigolds!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "Gopi pokes his head out of a wreath of orange marigolds, blinking dizzily, as a golden lantern glow rises to unfurl the palm-leaf scroll.",
+        "graphics_and_overlays": "Clean graphic: 'Already Dizzy + Sudden Prize = Out of Control!'",
+        "audio_and_sfx": "Tiny comedic trumpet squeak + warm bamboo flute transition.",
+        "on_screen_caption_en": "Already dizzy before, the sudden prize sent him spinning wild."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A radiant Olai Chuvadi unfurls under warm festival lamps; each Tamil seer illuminates in 4+3 rhythm with a glowing golden lantern karaoke dot.",
+        "graphics_and_overlays": "Full Tamil couplet on scroll + glowing lantern highlight + phonetic guide.",
+        "audio_and_sfx": "Classical Tamil veena and soft mridangam accompanying clear Kural recitation.",
+        "on_screen_caption_en": "மையல் ஒருவன் களித்தற்றால் பேதைதன் / கையொன்று உடைமை பெறின்."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "Visual simile: a wobbly spinning top tips wildly when a heavy golden crown drops on it, then steadies smoothly once balanced on a firm wooden base.",
+        "graphics_and_overlays": "Icon flow: 'Fool + Sudden Treasure = Doubly Dizzy & Unsteady'",
+        "audio_and_sfx": "Calm rhythmic strings + gentle chime.",
+        "on_screen_caption_en": "A fool with sudden treasure loses all balance, like double dizziness!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:50",
+        "visual_action": "Gopi sets the trumpet gently on his lap, takes a slow breath, and plays one clear, steady musical note under the starry fairground sky.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #838 · Chapter 84: Folly' + golden music note.",
+        "audio_and_sfx": "One crisp, warm brass note + serene flute close.",
+        "on_screen_caption_en": "A prize only shines when a steady mind holds it. 🎺"
+      }
+    ]
+  }
+}

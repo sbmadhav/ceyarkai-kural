@@ -1,0 +1,133 @@
+{
+  "kural_number": 870,
+  "chapter_number": 87,
+  "chapter_name_tamil": "பகைமாட்சி",
+  "chapter_name_english": "The Might of Hatred",
+  "book_name": "Porul (Wealth & Polity) — பொருட்பால்",
+  "video_title": "The Apprentice Who Ran from the Easiest Riddle Match",
+  "target_duration_seconds": 48,
+  "target_age_group": "5–12 years",
+  "core_moral": "Honor and lasting respect never come to someone who refuses even the small, straightforward effort of standing up to an unlearned challenger.",
+  "master_script": {
+    "hook_0_to_3s": "If someone ducks out of the easiest riddle match in town, will anyone ever cheer their name?",
+    "story": "Long ago in a Tamil temple town, lanterns glowed at the Harvest Riddle Hall. A loud traveler who had never studied a single palm-leaf book swaggered in and threw down a clumsy, simple riddle challenge. Everyone looked toward Kavin, a proud young court apprentice who constantly boasted about earning future glory. Yet instead of stepping up for this easy, fair match, Kavin muttered about a loose sandal strap and slipped right out the side gate! The villagers shook their heads in quiet disappointment as the golden lamp of honor passed him by.",
+    "kural_narration": {
+      "tamil_line1": "கல்லான் வெகுளும் சிறுபொருள் எஞ்ஞான்றும்",
+      "tamil_line2": "ஒல்லானை ஒல்லா தொளி.",
+      "pronunciation_syllables": "Kal-laan Ve-ku-lum Si-ru-po-rul Eg-ngnaan-drum | Ol-laa-nai Ol-laa Tho-li",
+      "iso_15919": "kallāṉ vekuḷum ciṟuporuḷ eññāṉṟum / ollāṉai ollā toḷi.",
+      "recitation_cadence_note": "Resonant, classic storytelling tempo (~88 BPM). Articulate 'கல்லான் வெகுளும் சிறுபொருள்' ('kal-laan ve-ku-lum si-ru-po-rul') cleanly, carry 'எஞ்ஞான்றும்' ('eg-ngnaan-drum') with rhythmic poise, pause gently, and bring out the echoing wordplay of 'ஒல்லானை ஒல்லா தொளி' ('ol-laa-nai ol-laa tho-li')."
+    },
+    "kid_friendly_meaning": "Thiruvalluvar teaches that the bright light of fame and respect will never find someone who shrinks back even from the small, easy task of standing up to an unlearned rival. Showing up for simple, honest challenges is how real courage and honor begin!",
+    "memorable_closing_line": "Fame never knocks on the door of someone who runs from even the smallest test."
+  },
+  "visual_and_entertainment_direction": {
+    "art_style_and_palette": {
+      "style": "Rich 2.5D South Indian folktale storybook animation with carved sandstone pillared mandapams, glowing brass oil lamps, hand-woven silk borders, and warm twilight skies.",
+      "color_palette": [
+        "#FFB703 (Honor Lamp Gold)",
+        "#780000 (Courtyard Silk Maroon)",
+        "#1D3557 (Twilight Mandapam Indigo)",
+        "#C9ADA7 (Carved Sandstone Rose)",
+        "#FAF3DD (Palm-Leaf Parchment)"
+      ],
+      "character_design": "Kavin (age 12): ornate maroon silk shawl, neat hair bun, nervously tugging his sandal strap while backing toward the stone archway. The loud traveler: flamboyant mismatched turban, empty scroll tube. Villagers seated in a warm semicircle around glowing brass oil lamps.",
+      "motion_graphics_and_icons": "A glowing golden flame ('Oli' — the light of glory) hovering above the riddle podium that drifts away as Kavin sneaks out, carved stone-arch transitions, and a golden Olai Chuvadi scroll illuminated by floating brass-lamp embers."
+    },
+    "audio_direction": {
+      "bgm": "Opens with regal yet playful nadaswaram-flute motif and soft mridangam (92 BPM) in the lantern-lit courtyard; shifts to quiet tiptoeing pizzicato strings as Kavin slips out at 0:11; swells into classical Carnatic veena and tanpura drone at 0:24 for the Kural; closes with a noble, luminous flute cadence at 0:43.",
+      "sfx_cues": [
+        {
+          "time": "0:00",
+          "cue": "Soft temple-courtyard bell + warm crackling oil-lamp glow"
+        },
+        {
+          "time": "0:06",
+          "cue": "Boastful drum roll + unrolling of an empty scroll"
+        },
+        {
+          "time": "0:13",
+          "cue": "Squeaky sandal strap + quiet tiptoe footsteps fading out the stone gate"
+        },
+        {
+          "time": "0:19",
+          "cue": "Soft collective village murmur + lamp flame drifting gently away"
+        },
+        {
+          "time": "0:24",
+          "cue": "Resonant bronze chime + golden palm-leaf scroll unfurl"
+        },
+        {
+          "time": "0:43",
+          "cue": "Luminous brass-lamp shimmer + crisp flute closing note"
+        }
+      ]
+    },
+    "caption_styling": "9:16 vertical safe-zone lower-middle placement. Elegant rounded-classic sans-serif in warm parchment cream with deep twilight-indigo outline and '#FFB703' lamp-gold highlight.",
+    "scenes": [
+      {
+        "scene_number": 1,
+        "phase": "3-Second Hook",
+        "timestamp": "0:00–0:03",
+        "visual_action": "Inside a lantern-lit carved stone courtyard, a glowing golden spotlight shines on the empty riddle podium while a pair of sandals hurriedly tiptoes backward out the side arch.",
+        "graphics_and_overlays": "Glowing lamp icon with floating question: 'WHO WILL STEP UP?'",
+        "audio_and_sfx": "Temple courtyard bell + playful tiptoe plucks.",
+        "on_screen_caption_en": "Duck out of the easiest riddle match—will anyone cheer your name?"
+      },
+      {
+        "scene_number": 2,
+        "phase": "Story Setup & Mini-Conflict",
+        "timestamp": "0:03–0:11",
+        "visual_action": "At the Harvest Riddle Hall, a boastful traveler waves a completely blank palm-leaf bundle and shouts an easy, silly riddle while the crowd looks expectantly at proud apprentice Kavin.",
+        "graphics_and_overlays": "Subtle comic tag on the traveler's scroll: '0 Books Read · Easy Challenge!'.",
+        "audio_and_sfx": "Lively mridangam roll + crowd murmur.",
+        "on_screen_caption_en": "An unstudied traveler tossed out an easy riddle at the town hall."
+      },
+      {
+        "scene_number": 3,
+        "phase": "Turning Point & Discovery",
+        "timestamp": "0:11–0:18",
+        "visual_action": "Kavin, who always bragged about winning honors, tugs nervously at his perfectly fine sandal strap, makes a weak excuse, and slips quietly out the side gate into the shadows.",
+        "graphics_and_overlays": "Fading dotted footsteps leading away from the glowing lantern circle.",
+        "audio_and_sfx": "Sandal strap squeak + soft retreating footsteps.",
+        "on_screen_caption_en": "Proud Kavin made excuses and slipped right out the side gate!"
+      },
+      {
+        "scene_number": 4,
+        "phase": "Story Moral Bridge",
+        "timestamp": "0:18–0:24",
+        "visual_action": "The villagers shake their heads as a warm golden flame symbolizing honor ('Oli') floats gently away from the empty side gate and rises toward the sunlit mandapam roof.",
+        "graphics_and_overlays": "Golden flame label: 'Oli (ஒளி) = The Light of Honor & Respect'.",
+        "audio_and_sfx": "Soft courtyard sigh + resonant tanpura and rising veena.",
+        "on_screen_caption_en": "The bright lamp of honor passed him by without a second glance."
+      },
+      {
+        "scene_number": 5,
+        "phase": "Kural Narration (Golden Scroll Karaoke)",
+        "timestamp": "0:24–0:33",
+        "visual_action": "A radiant Olai Chuvadi unfurls beneath the carved sandstone arches. Each Tamil seer glows in 4+3 rhythm as a tiny golden oil-lamp spark glides smoothly along the words.",
+        "graphics_and_overlays": "Full Tamil couplet on golden scroll + lamp-gold highlight + phonetic guide below.",
+        "audio_and_sfx": "Classical Carnatic veena and tanpura supporting clear Kural recitation.",
+        "on_screen_caption_en": "கல்லான் வெகுளும் சிறுபொருள் எஞ்ஞான்றும் / ஒல்லானை ஒல்லா தொளி."
+      },
+      {
+        "scene_number": 6,
+        "phase": "Kid-Friendly Meaning Visualized",
+        "timestamp": "0:33–0:43",
+        "visual_action": "A young challenger steps calmly onto a small stepping-stone test; as they meet it with honest effort, the golden light of honor brightens around them, while a shadow retreating from the stone stays dim.",
+        "graphics_and_overlays": "Clean graphic: 'Step Up to Small Honest Tests ➔ True Honor Shines!'",
+        "audio_and_sfx": "Warm flute melody + gentle ceremonial chimes.",
+        "on_screen_caption_en": "Glory never visits someone who won't face even a small, easy test!"
+      },
+      {
+        "scene_number": 7,
+        "phase": "Memorable Closing Line & Loop",
+        "timestamp": "0:43–0:48",
+        "visual_action": "Back in the Harvest Riddle Hall, a confident young villager steps up to the golden podium as the lantern light blooms warmly, looping seamlessly back to Scene 1.",
+        "graphics_and_overlays": "Badge pop-up: 'Thirukkural #870 · Chapter 87: The Might of Hatred'.",
+        "audio_and_sfx": "Luminous brass-lamp shimmer + crisp flute resolution.",
+        "on_screen_caption_en": "Fame never knocks on the door of someone who runs from the smallest test."
+      }
+    ]
+  }
+}
