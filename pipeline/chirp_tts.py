@@ -138,25 +138,98 @@ def _read_pcm_frames(wav_bytes: bytes) -> tuple[bytes, int, int, int]:
         )
 
 
+HUMAN_TAMIL_OVERRIDES_DIR = Path(__file__).resolve().parent.parent / "audio_overrides" / "tamil_kural"
+
+
+def _human_tamil_override_path(kural_num: int) -> Path | None:
+    """Return a drop-in human Tamil Kural recording (`audio_overrides/tamil_kural/kural_XXX.{wav,mp3,m4a}`) if present."""
+    for ext in (".wav", ".mp3", ".m4a", ".flac"):
+        candidate = HUMAN_TAMIL_OVERRIDES_DIR / f"kural_{kural_num:03d}{ext}"
+        if candidate.exists():
+            return candidate
+    return None
+
+
+def _convert_override_to_24k_mono_wav(src_path: Path, dst_wav: Path) -> Path:
+    """Normalize a human Tamil Kural recording to 24 kHz 16-bit mono LINEAR16 WAV for lossless stitching."""
+    ffmpeg_bin = shutil.which("ffmpeg")
+    if not ffmpeg_bin:
+        raise RuntimeError("`ffmpeg` is required to normalize human Tamil Kural audio overrides.")
+    dst_wav.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(
+        [
+            ffmpeg_bin,
+            "-y",
+            "-i",
+            str(src_path),
+            "-ac",
+            "1",
+            "-ar",
+            str(SAMPLE_RATE_HZ),
+            "-sample_fmt",
+            "s16",
+            str(dst_wav),
+        ],
+        check=True,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    return dst_wav
+
+
+def _build_natural_tamil_recitation_text(kural_num: int, db_entry: dict[str, Any]) -> str:
+    """
+    Build natural spoken Tamil Kural text without artificial line-break commas
+    (e.g., never split 'ஆதி பகவன்' with a comma) and honor any `spoken_tamil_tts`
+    override in `locales/ta-IN.json` that rejoins poetic Venpa seer-split words.
+    """
+    ta_path = locale_json_path(kural_num, "ta-IN")
+    if ta_path.exists():
+        try:
+            with ta_path.open("r", encoding="utf-8") as f:
+                ta_data = json.load(f)
+            spoken = str(ta_data.get("kural_recitation", {}).get("spoken_tamil_tts", "")).strip()
+            if spoken:
+                return spoken
+        except Exception:
+            pass
+    # Join line1 and line2 with a single space (not a comma) so cross-line compounds flow naturally
+    l1 = str(db_entry["line1_tamil"]).strip()
+    l2 = str(db_entry["line2_tamil"]).strip()
+    return f"{l1} {l2}"
+
+
 def ensure_shared_tamil_kural_wav(
     kural_num: int,
     persona: str,
     overwrite: bool = False,
-) -> Path:
+) -> tuple[Path, str]:
+    """
+    Ensure the canonical Tamil Kural WAV exists.
+    Returns `(wav_path, source_label)` where `source_label` is either `"human-override"` or the Chirp3 voice name.
+    """
     shared_path = shared_tamil_audio_path(kural_num, persona)
-    if shared_path.exists() and not overwrite:
-        return shared_path
 
-    db_entry = load_kural_db()[kural_num]
+    # First-class human Tamil recitation override takes precedence over AI TTS
+    human_src = _human_tamil_override_path(kural_num)
+    if human_src is not None:
+        human_wav = shared_path.parent / f"kural_{kural_num:03d}_human.wav"
+        if not human_wav.exists() or overwrite or human_src.stat().st_mtime > human_wav.stat().st_mtime:
+            _convert_override_to_24k_mono_wav(human_src, human_wav)
+        return human_wav, f"human-override:{human_src.name}"
+
     tamil_bcp47 = load_locale_registry().get("tamil_canonical_locale", "ta-IN")
     tamil_voice = format_chirp3_voice_name(tamil_bcp47, persona)
-    # Slight natural pause between the 4-seer first line and 3-seer second line
-    recitation_text = f"{db_entry['line1_tamil']}, {db_entry['line2_tamil']}"
+    if shared_path.exists() and not overwrite:
+        return shared_path, tamil_voice
+
+    db_entry = load_kural_db()[kural_num]
+    recitation_text = _build_natural_tamil_recitation_text(kural_num, db_entry)
     wav_bytes = synthesize_chirp3_wav_bytes(recitation_text, tamil_bcp47, tamil_voice)
 
     shared_path.parent.mkdir(parents=True, exist_ok=True)
     shared_path.write_bytes(wav_bytes)
-    return shared_path
+    return shared_path, tamil_voice
 
 
 def synthesize_matched_persona_kural_locale(
@@ -185,7 +258,9 @@ def synthesize_matched_persona_kural_locale(
     seg3_text = f"{loc_data['meaning']} {loc_data['closing_line']}"
 
     seg1_wav = synthesize_chirp3_wav_bytes(seg1_text, bcp47, local_voice)
-    shared_ta_path = ensure_shared_tamil_kural_wav(kural_num, chosen_persona, overwrite=False)
+    shared_ta_path, tamil_source_label = ensure_shared_tamil_kural_wav(
+        kural_num, chosen_persona, overwrite=overwrite
+    )
     seg2_wav = shared_ta_path.read_bytes()
     seg3_wav = synthesize_chirp3_wav_bytes(seg3_text, bcp47, local_voice)
 
@@ -215,7 +290,7 @@ def synthesize_matched_persona_kural_locale(
         "bcp47": bcp47,
         "voice_persona": chosen_persona,
         "local_voice": local_voice,
-        "tamil_kural_voice": format_chirp3_voice_name("ta-IN", chosen_persona),
+        "tamil_kural_voice": tamil_source_label,
         "sample_rate_hz": fr,
         "pause_ms": pause_ms,
         "seg1_start_sec": 0.0,

@@ -21,6 +21,52 @@ from .models_and_paths import (
 )
 
 TIMESTAMP_RE = re.compile(r"^\d{1,2}:\d{2}\s*[–\-]\s*\d{1,2}:\d{2}$")
+REPEATED_LATIN_RE = re.compile(r"\b[A-Za-z]*([A-Za-z])\1{2,}[A-Za-z]*\b")
+ALL_CAPS_WORD_RE = re.compile(r"\b[A-Z]{3,}\b")
+TAMIL_CHAR_RE = re.compile(r"[\u0B80-\u0BFF]")
+EMOJI_RE = re.compile(r"[\U0001F300-\U0001FAFF\U00002600-\U000027BF\U0001F1E6-\U0001F1FF]")
+
+
+def validate_tts_hygiene(locale_data: dict[str, Any], bcp47: str) -> list[str]:
+    """
+    Check spoken-first TTS hygiene rules:
+      1. No 3+ repeated Latin letters (e.g. 'Aaa', 'Oooo', 'Shhh') that TTS spells out ('triple A').
+      2. No inline Tamil script inside non-Tamil voice segments.
+      3. No ALL-CAPS emphasis words (3+ letters like 'WITHOUT', 'CRASH', 'EVERY') in spoken fields.
+      4. No heavy em-dashes ('—') in spoken fields (use natural commas/periods for smooth TTS cadence).
+      5. No raw Unicode emojis in spoken fields or on-screen captions.
+    """
+    issues: list[str] = []
+    spoken_fields = ("hook_0_to_3s", "story", "meaning", "closing_line")
+    for field in spoken_fields:
+        text = str(locale_data.get(field, ""))
+        if not text:
+            continue
+        for m in REPEATED_LATIN_RE.finditer(text):
+            issues.append(
+                f"[{bcp47}] {field}: repeated letters '{m.group(0)}' can be misread by TTS (e.g. 'triple A')"
+            )
+        if bcp47 != "ta-IN" and TAMIL_CHAR_RE.search(text):
+            issues.append(
+                f"[{bcp47}] {field}: contains inline Tamil script inside a non-Tamil TTS segment"
+            )
+        for m in ALL_CAPS_WORD_RE.finditer(text):
+            issues.append(
+                f"[{bcp47}] {field}: ALL-CAPS word '{m.group(0)}' can cause unnatural TTS spelling/shouting"
+            )
+        if "—" in text:
+            issues.append(
+                f"[{bcp47}] {field}: contains em-dash '—' (use natural commas or periods for smooth TTS)"
+            )
+        if EMOJI_RE.search(text):
+            issues.append(f"[{bcp47}] {field}: contains raw emoji")
+
+    for idx, cap in enumerate(locale_data.get("on_screen_captions", [])):
+        txt = str(cap.get("caption", ""))
+        if EMOJI_RE.search(txt):
+            issues.append(f"[{bcp47}] on_screen_captions[{idx}]: contains raw emoji")
+
+    return issues
 
 
 def _find_dollar_signs(obj: Any, path: str = "root") -> list[str]:
