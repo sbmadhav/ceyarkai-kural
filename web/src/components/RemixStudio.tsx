@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { fitSingleLineFont, fitWrappedTextBlock } from '../utils/canvasText';
 import {
   Award,
   Camera,
@@ -239,40 +240,69 @@ export const RemixStudio: React.FC<RemixStudioProps> = ({ kural, script, audioTr
         ctx.stroke();
       }
 
-      // Top Golden Scroll Card
-      ctx.fillStyle = 'rgba(255, 248, 231, 0.95)';
+      // Top Golden Scroll Card (auto-fit both Tamil lines with zero slicing)
+      const topCardW = layout === 'pip' ? W - 190 : W - 44;
+      const topInnerW = topCardW - 32;
+      const tamilFam = '"Noto Serif Tamil", "Noto Sans Tamil", Georgia, serif';
+      const uiFam = '"Plus Jakarta Sans", "Noto Sans Tamil", system-ui, sans-serif';
+      const taSize = Math.min(
+        fitSingleLineFont(ctx, kural.l1, topInnerW, 18, 11, 700, tamilFam),
+        fitSingleLineFont(ctx, kural.l2, topInnerW, 18, 11, 700, tamilFam)
+      );
+
+      ctx.fillStyle = 'rgba(255, 251, 241, 0.95)';
       ctx.beginPath();
-      ctx.roundRect(22, 24, layout === 'pip' ? W - 190 : W - 44, 114, 22);
+      ctx.roundRect(22, 24, topCardW, 114, 22);
       ctx.fill();
-      ctx.fillStyle = '#B45309';
-      ctx.font = '800 14px system-ui, sans-serif';
+      ctx.fillStyle = '#8C4A1C';
+      ctx.font = `800 13px ${uiFam}`;
       ctx.textAlign = 'left';
-      ctx.fillText(`THIRUKKURAL #${kural.n} · KIDS OF ALL AGES`, 38, 50);
-      ctx.fillStyle = '#0F172A';
-      ctx.font = '700 18px "Noto Sans Tamil", system-ui, sans-serif';
-      ctx.fillText(kural.l1.slice(0, 38), 38, 82);
-      ctx.fillText(kural.l2.slice(0, 38), 38, 112);
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillText(`THIRUKKURAL #${kural.n} · KIDS OF ALL AGES`, 38, 49);
+      ctx.fillStyle = '#221B16';
+      ctx.font = `700 ${taSize}px ${tamilFam}`;
+      ctx.fillText(kural.l1, 38, 81);
+      ctx.fillText(kural.l2, 38, 110);
 
-      // Drawn Vector Seal Badge
-      drawVectorSeal(ctx, seal, 62, H - 196);
+      // Bottom Thought + Full Wrapped Takeaway Banner (ZERO text clipping)
+      const bannerW = W - 44;
+      const bannerInnerW = bannerW - 36;
+      const thoughtBlock = fitWrappedTextBlock(ctx, `“${thought}”`, bannerInnerW, 2, 19, 13, 700, uiFam, 1.26);
+      const takeawayBlock = fitWrappedTextBlock(ctx, script.c, bannerInnerW, 4, 15, 11, 600, uiFam, 1.32);
 
-      // Bottom Thought + Branded Banner
-      ctx.fillStyle = 'rgba(255, 248, 231, 0.96)';
+      const bannerH = 22 + thoughtBlock.totalHeight + 10 + takeawayBlock.totalHeight + 32;
+      const bannerY = H - 22 - bannerH;
+
+      // Drawn Vector Seal Badge placed cleanly above the dynamic banner
+      drawVectorSeal(ctx, seal, 62, bannerY - 42);
+
+      ctx.fillStyle = 'rgba(255, 251, 241, 0.96)';
       ctx.beginPath();
-      ctx.roundRect(22, H - 154, W - 44, 130, 24);
+      ctx.roundRect(22, bannerY, bannerW, bannerH, 24);
       ctx.fill();
-      ctx.fillStyle = '#0F172A';
-      ctx.font = '700 21px system-ui, sans-serif';
-      ctx.textAlign = rtl ? 'right' : 'left';
+
       const tx = rtl ? W - 40 : 40;
-      ctx.fillText(`“${thought.slice(0, 44)}”`, tx, H - 106);
-      ctx.fillStyle = '#475569';
-      ctx.font = '600 15px system-ui, sans-serif';
-      ctx.fillText(script.c.slice(0, 56), tx, H - 68);
-      ctx.fillStyle = '#118AB2';
-      ctx.font = '800 13px system-ui, sans-serif';
+      ctx.textAlign = rtl ? 'right' : 'left';
+      let cy = bannerY + 20 + thoughtBlock.fontSize;
+      ctx.fillStyle = '#221B16';
+      ctx.font = `700 ${thoughtBlock.fontSize}px ${uiFam}`;
+      for (const line of thoughtBlock.lines) {
+        ctx.fillText(line, tx, cy);
+        cy += thoughtBlock.lineHeight;
+      }
+
+      cy += 8;
+      ctx.fillStyle = '#5C4938';
+      ctx.font = `600 ${takeawayBlock.fontSize}px ${uiFam}`;
+      for (const line of takeawayBlock.lines) {
+        ctx.fillText(line, tx, cy);
+        cy += takeawayBlock.lineHeight;
+      }
+
+      ctx.fillStyle = '#0E6B78';
+      ctx.font = `800 12px ${uiFam}`;
       ctx.textAlign = 'left';
-      ctx.fillText('Thirukkural for kids of all ages · #Thirukkural', 40, H - 38);
+      ctx.fillText('Thirukkural for kids of all ages · #Thirukkural', 40, bannerY + bannerH - 14);
 
       rafRef.current = requestAnimationFrame(drawFrame);
     };

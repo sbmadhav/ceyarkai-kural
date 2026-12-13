@@ -1,7 +1,12 @@
 import React, { useState } from 'react';
-import { BookOpen, Info, Lightbulb, Sparkles, Star, Volume2, X } from 'lucide-react';
+import { BookOpen, Info, Volume2, X } from 'lucide-react';
 import type { KuralItem, KuralLocaleScript } from '../types';
-import { KuralKiliEmblem } from './BrandIcons';
+import {
+  KuralKiliEmblem,
+  LotusMedallion,
+  SunburstMedallion,
+  WisdomLampMedallion,
+} from './BrandIcons';
 
 interface LivingInfographicProps {
   kural: KuralItem;
@@ -47,16 +52,16 @@ export const LivingInfographic: React.FC<LivingInfographicProps> = ({
       num: '1',
       x: '22%',
       y: '42%',
-      title: 'The Story Spark',
+      title: '1. The Spark',
       body: script.h,
-      accent: '#B8422B',
+      accent: '#C4841D',
     },
     {
       id: 'meaning',
       num: '2',
       x: '78%',
       y: '54%',
-      title: 'Ancient Wisdom',
+      title: '2. The Wisdom',
       body: script.m,
       accent: '#0E6B78',
     },
@@ -65,18 +70,18 @@ export const LivingInfographic: React.FC<LivingInfographicProps> = ({
       num: '3',
       x: '48%',
       y: '68%',
-      title: 'Takeaway for Today',
+      title: '3. Takeaway',
       body: script.c,
-      accent: '#C4841D',
+      accent: '#B8422B',
     },
   ];
 
   const selectedPin = pins.find((p) => p.id === activePin) || null;
 
   const renderPinIcon = (id: StoryPin['id']) => {
-    if (id === 'hook') return <Sparkles className="w-3.5 h-3.5 text-[#B8422B]" />;
-    if (id === 'meaning') return <Lightbulb className="w-3.5 h-3.5 text-[#0E6B78]" />;
-    return <Star className="w-3.5 h-3.5 text-[#C4841D] fill-[#F3C969]" />;
+    if (id === 'hook') return <SunburstMedallion className="w-5 h-5 shrink-0" />;
+    if (id === 'meaning') return <WisdomLampMedallion className="w-5 h-5 shrink-0" />;
+    return <LotusMedallion className="w-5 h-5 shrink-0" />;
   };
 
   return (

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Check, Copy, Download, Lock, MessageCircle, Share2, Video, X } from 'lucide-react';
 import type { KuralItem, KuralLocaleScript } from '../types';
+import { fitSingleLineFont, fitWrappedTextBlock } from '../utils/canvasText';
 
 interface ShareCardModalProps {
   open: boolean;
@@ -90,34 +91,85 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
         });
       }
 
-      // Top Tamil Couplet Card
-      ctx.fillStyle = 'rgba(255, 248, 231, 0.95)';
-      ctx.beginPath();
-      ctx.roundRect(56, 64, W - 112, 248, 40);
-      ctx.fill();
-      ctx.fillStyle = '#B45309';
-      ctx.font = '800 28px system-ui, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillText(`THIRUKKURAL FOR KIDS OF ALL AGES · #${kural.n}`, W / 2, 126);
-      ctx.fillStyle = '#0F172A';
-      ctx.font = '800 38px system-ui, sans-serif';
-      ctx.fillText(kural.l1, W / 2, 198);
-      ctx.fillText(kural.l2, W / 2, 258);
+      const tamilFamily = '"Noto Serif Tamil", "Noto Sans Tamil", Georgia, serif';
+      const bodyFamily = '"Plus Jakarta Sans", "Noto Sans Tamil", system-ui, sans-serif';
+      const cardX = 56;
+      const cardW = W - 112;
+      const innerMaxW = cardW - 72;
 
-      // Bottom Meaning Card
-      ctx.fillStyle = 'rgba(26, 31, 54, 0.88)';
+      // Top Tamil Couplet Card — dynamically sized so neither Venpa line ever overflows
+      const l1Size = fitSingleLineFont(ctx, kural.l1, innerMaxW, 38, 22, 700, tamilFamily);
+      const l2Size = fitSingleLineFont(ctx, kural.l2, innerMaxW, 38, 22, 700, tamilFamily);
+      const kuralFontSize = Math.min(l1Size, l2Size);
+      const kuralLineGap = Math.round(kuralFontSize * 1.48);
+      const topCardH = 112 + kuralLineGap * 2 + 28;
+
+      ctx.fillStyle = 'rgba(255, 251, 241, 0.96)';
       ctx.beginPath();
-      ctx.roundRect(56, H - 300, W - 112, 236, 40);
+      ctx.roundRect(cardX, 60, cardW, topCardH, 36);
       ctx.fill();
-      ctx.fillStyle = '#FFD166';
-      ctx.font = '800 30px system-ui, sans-serif';
-      ctx.fillText(kural.t.slice(0, 48), W / 2, H - 224);
-      ctx.fillStyle = '#FFFFFF';
-      ctx.font = '600 28px system-ui, sans-serif';
-      ctx.fillText(script.c.slice(0, 62), W / 2, H - 156);
-      ctx.fillStyle = '#06D6A0';
-      ctx.font = '700 24px system-ui, sans-serif';
-      ctx.fillText('#Thirukkural #ThirukkuralForKidsOfAllAges', W / 2, H - 96);
+      ctx.strokeStyle = '#D9B46A';
+      ctx.lineWidth = 4;
+      ctx.stroke();
+
+      ctx.fillStyle = '#8C4A1C';
+      ctx.font = `800 26px ${bodyFamily}`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'alphabetic';
+      ctx.fillText(`THIRUKKURAL FOR KIDS OF ALL AGES · #${kural.n}`, W / 2, 118);
+
+      ctx.fillStyle = '#221B16';
+      ctx.font = `700 ${kuralFontSize}px ${tamilFamily}`;
+      ctx.fillText(kural.l1, W / 2, 118 + kuralLineGap);
+      ctx.fillText(kural.l2, W / 2, 118 + kuralLineGap * 2);
+
+      // Bottom Title + Full Takeaway Card — dynamically wrapped & auto-sized (ZERO truncation)
+      const titleBlock = fitWrappedTextBlock(ctx, kural.t, innerMaxW, 2, 32, 22, 800, bodyFamily, 1.28);
+      const takeawayBlock = fitWrappedTextBlock(ctx, script.c, innerMaxW, 5, 28, 20, 600, bodyFamily, 1.36);
+
+      const bottomPadTop = 44;
+      const gapAfterTitle = 22;
+      const gapBeforeTag = 26;
+      const tagHeight = 28;
+      const bottomPadBottom = 38;
+      const bottomCardH =
+        bottomPadTop +
+        titleBlock.totalHeight +
+        gapAfterTitle +
+        takeawayBlock.totalHeight +
+        gapBeforeTag +
+        tagHeight +
+        bottomPadBottom;
+      const bottomCardY = H - 60 - bottomCardH;
+
+      ctx.fillStyle = 'rgba(34, 27, 22, 0.90)';
+      ctx.beginPath();
+      ctx.roundRect(cardX, bottomCardY, cardW, bottomCardH, 36);
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(217, 180, 106, 0.65)';
+      ctx.lineWidth = 3;
+      ctx.stroke();
+
+      let cursorY = bottomCardY + bottomPadTop + titleBlock.fontSize;
+      ctx.fillStyle = '#F3C969';
+      ctx.font = `800 ${titleBlock.fontSize}px ${bodyFamily}`;
+      ctx.textAlign = 'center';
+      for (const line of titleBlock.lines) {
+        ctx.fillText(line, W / 2, cursorY);
+        cursorY += titleBlock.lineHeight;
+      }
+
+      cursorY += gapAfterTitle - (titleBlock.lineHeight - titleBlock.fontSize);
+      ctx.fillStyle = '#FFFDF7';
+      ctx.font = `600 ${takeawayBlock.fontSize}px ${bodyFamily}`;
+      for (const line of takeawayBlock.lines) {
+        ctx.fillText(line, W / 2, cursorY);
+        cursorY += takeawayBlock.lineHeight;
+      }
+
+      ctx.fillStyle = '#6AD5D1';
+      ctx.font = `700 22px ${bodyFamily}`;
+      ctx.fillText('#Thirukkural · #ThirukkuralForKidsOfAllAges', W / 2, bottomCardY + bottomCardH - bottomPadBottom);
 
       const url = canvas.toDataURL('image/png');
       const a = document.createElement('a');
