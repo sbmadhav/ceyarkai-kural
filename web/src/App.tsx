@@ -12,6 +12,7 @@ import { KuralLeafTiles } from './components/KuralLeafTiles';
 import { ListenView } from './components/ListenView';
 import { MakeView } from './components/MakeView';
 import { cleanDisplayTitle, formatNum, getCssToken, getUiStrings } from './utils/i18n';
+import { buildKuralPath, parseAppRoute } from './utils/routes';
 
 interface BeforeInstallPromptEvent extends Event {
   prompt: () => Promise<void>;
@@ -19,13 +20,11 @@ interface BeforeInstallPromptEvent extends Event {
 }
 
 function getInitialParams() {
-  const params = new URLSearchParams(window.location.search);
-  const k = Number(params.get('kural'));
-  const validK = Number.isInteger(k) && k >= 1 && k <= 1330 ? k : Number(localStorage.getItem('kural_last') || '1') || 1;
-  const lang = params.get('lang') || localStorage.getItem('kural_lang') || 'en-US';
-  const rawMode = params.get('mode') || localStorage.getItem('kural_mode') || 'read';
-  const mode: AgeMode = rawMode === 'listen' || rawMode === 'make' ? rawMode : 'read';
-  return { kural: validK, chapter: Math.floor((validK - 1) / 10) + 1, lang, mode };
+  const savedK = Number(localStorage.getItem('kural_last') || '1') || 1;
+  const savedLang = localStorage.getItem('kural_lang') || 'en-US';
+  const rawSavedMode = localStorage.getItem('kural_mode') || 'read';
+  const savedMode: AgeMode = rawSavedMode === 'listen' || rawSavedMode === 'make' ? rawSavedMode : 'read';
+  return parseAppRoute(window.location.pathname, window.location.search, savedLang, savedK, savedMode);
 }
 
 function loadCompletedKurals(): number[] {
@@ -98,17 +97,30 @@ export default function App() {
       .catch(console.error);
   }, [activeChapter]);
 
-  // Persist state & sync URL
+  // Persist state & sync clean per-Kural URL (/kural/:id or /:lang/kural/:id)
   useEffect(() => {
     localStorage.setItem('kural_last', String(activeKuralNum));
     localStorage.setItem('kural_lang', activeLang);
     localStorage.setItem('kural_mode', mode);
-    const url = new URL(window.location.href);
-    url.searchParams.set('kural', String(activeKuralNum));
-    url.searchParams.set('lang', activeLang);
-    url.searchParams.set('mode', mode);
-    window.history.replaceState({}, '', url.toString());
+    const nextPath = buildKuralPath(activeKuralNum, activeLang, mode);
+    const currentFull = `${window.location.pathname}${window.location.search}`;
+    if (currentFull !== nextPath) {
+      window.history.replaceState({}, '', nextPath);
+    }
   }, [activeKuralNum, activeLang, mode]);
+
+  // Handle browser Back / Forward navigation across Kural URLs
+  useEffect(() => {
+    const onPopState = () => {
+      const parsed = parseAppRoute(window.location.pathname, window.location.search, activeLang, activeKuralNum, mode);
+      setActiveChapter(parsed.chapter);
+      setActiveKuralNum(parsed.kural);
+      setActiveLang(parsed.lang);
+      setMode(parsed.mode);
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, [activeLang, activeKuralNum, mode]);
 
   useEffect(() => {
     localStorage.setItem('kural_progress', JSON.stringify({ completed: completedKurals }));
@@ -215,7 +227,45 @@ export default function App() {
     audioRef.current.play().then(() => setIsPlaying(true)).catch(() => {});
   };
 
+  // Update document title per Kural & predictively prefetch neighbor audio/chapters
+  useEffect(() => {
+    if (!kural) return;
+    document.title = `${t.kural} ${formatNum(resolvedLang, kural.n)}: ${cleanDisplayTitle(kural.t)} · ${t.appName}`;
+
+    const idleCb = (window as unknown as { requestIdleCallback?: (fn: () => void) => number }).requestIdleCallback;
+    const prefetchNeighbors = () => {
+      const neighborNums = [kural.n + 1, kural.n + 2, kural.n - 1].filter((n) => n >= 1 && n <= 1330);
+      const neighborChapters = new Set(neighborNums.map((n) => Math.floor((n - 1) / 10) + 1));
+      neighborChapters.forEach((ch) => {
+        if (ch !== activeChapter) {
+          const padded = String(ch).padStart(3, '0');
+          fetch(`/data/chapters/ch_${padded}.json`).catch(() => {});
+        }
+      });
+      if (chapterData) {
+        neighborNums.forEach((n) => {
+          const item = chapterData.kurals.find((x) => x.n === n);
+          const track = item?.audio[resolvedLang];
+          if (track?.url) {
+            fetch(track.url).catch(() => {});
+          }
+        });
+      }
+    };
+
+    if (idleCb) {
+      idleCb(prefetchNeighbors);
+    } else {
+      const timer = window.setTimeout(prefetchNeighbors, 800);
+      return () => window.clearTimeout(timer);
+    }
+  }, [kural, resolvedLang, activeChapter, chapterData, t.kural, t.appName]);
+
   const jumpToKural = (ch: number, kNum: number) => {
+    const nextPath = buildKuralPath(kNum, activeLang, mode);
+    if (`${window.location.pathname}${window.location.search}` !== nextPath) {
+      window.history.pushState({}, '', nextPath);
+    }
     setActiveChapter(ch);
     setActiveKuralNum(kNum);
     window.scrollTo({ top: 0, behavior: 'auto' });
@@ -348,7 +398,7 @@ export default function App() {
       {/* Kalvettu Granite App Bar (not sticky on phone, plinth rule underneath) */}
       <header className="kv-bar">
         <a
-          href="/?kural=1"
+          href={buildKuralPath(1, resolvedLang)}
           onClick={(e) => {
             e.preventDefault();
             jumpToKural(1, 1);
@@ -489,10 +539,10 @@ export default function App() {
                     return (
                       <a
                         key={item.n}
-                        href={`?kural=${item.n}&lang=${encodeURIComponent(resolvedLang)}&mode=read`}
+                        href={buildKuralPath(item.n, resolvedLang, 'read')}
                         onClick={(e) => {
                           e.preventDefault();
-                          setActiveKuralNum(item.n);
+                          jumpToKural(activeChapter, item.n);
                         }}
                         aria-current={isCurrent ? 'page' : undefined}
                         aria-label={`${t.kural} ${formatNum(resolvedLang, item.n)}`}

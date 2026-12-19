@@ -19,7 +19,7 @@ const INDEX_HTML = path.join(ROOT, 'index.html');
 const RULES = [
   { name: 'arbitrary hex class', re: /\[#[0-9a-fA-F]{3,8}\]/g },
   { name: 'raw hex color', re: /#[0-9a-fA-F]{6}\b/g, onlyExts: ['.tsx', '.ts'] },
-  { name: 'physical Tailwind class', re: /\b(ml|mr|pl|pr|left|right|rounded-l|rounded-r|border-l|border-r)-/g },
+  { name: 'physical Tailwind class', re: /\b((ml|mr|pl|pr)-(\d|\[|auto|px)|(left|right|rounded-l|rounded-r|border-l|border-r)-)/g },
   { name: 'physical text alignment', re: /\btext-(left|right)\b/g },
   { name: 'forbidden typography utility', re: /\b(uppercase|tracking-[\w\[\]-]+|truncate|line-clamp-\d)\b/g },
   { name: 'em dash in copy', re: /\u2014/g, onlyExts: ['.tsx', '.ts'] },

@@ -3,6 +3,7 @@ import { Check, Copy, Download, Moon, RotateCcw, Share2, Sun, X } from 'lucide-r
 import type { KuralItem, KuralLocaleScript } from '../types';
 import { fitSingleLineFont, fitWrappedTextBlock } from '../utils/canvasText';
 import { cleanDisplayTitle, formatNum, getCssToken, getUiStrings } from '../utils/i18n';
+import { buildKuralPath } from '../utils/routes';
 
 interface GrownUpsSheetProps {
   open: boolean;
@@ -46,7 +47,7 @@ export const GrownUpsSheet: React.FC<GrownUpsSheetProps> = ({
   if (!open) return null;
 
   const titleText = cleanDisplayTitle(kural.t);
-  const shareUrl = `${window.location.origin}/?kural=${kural.n}&lang=${encodeURIComponent(langCode)}`;
+  const shareUrl = `${window.location.origin}${buildKuralPath(kural.n, langCode)}`;
   const shareText = `${t.kural} ${formatNum(langCode, kural.n)}: ${titleText}\n\n${kural.l1}\n${kural.l2}\n\n${script.c}\n${shareUrl}`;
 
   const handleCopy = async () => {
