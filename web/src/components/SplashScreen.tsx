@@ -29,11 +29,11 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
   const t = getUiStrings(activeLang);
 
   return (
-    <div className="kv-splash" onClick={onBegin} role="dialog" aria-label={t.appName}>
+    <div className="kv-splash" role="dialog" aria-label={t.appName}>
       <div className="kv-splash__figure">
         <div className="w-full max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Start side: visible from frame 1 */}
-          <div className="lg:col-span-6 space-y-6" onClick={(e) => e.stopPropagation()}>
+          <div className="lg:col-span-6 space-y-6">
             <div className="flex items-center gap-3 text-manjal">
               <BookMarkIcon className="w-6 h-6" />
               <span className="kv-text-verse-m" lang="ta" dir="ltr">

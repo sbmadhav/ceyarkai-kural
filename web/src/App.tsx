@@ -50,7 +50,11 @@ export default function App() {
   const [mode, setMode] = useState<AgeMode>(init.mode);
   const [activeLang, setActiveLang] = useState<string>(init.lang);
   const [bedtime, setBedtime] = useState<boolean>(false);
-  const [showSplash, setShowSplash] = useState<boolean>(() => localStorage.getItem('kural_splash_seen') !== '1');
+  const [showSplash, setShowSplash] = useState<boolean>(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('splash') === '1' || window.location.pathname === '/welcome') return true;
+    return localStorage.getItem('kural_splash_seen_v2') !== '1';
+  });
 
   const [libraryOpen, setLibraryOpen] = useState<boolean>(false);
   const [langSheetOpen, setLangSheetOpen] = useState<boolean>(false);
@@ -332,7 +336,7 @@ export default function App() {
           activeLang={resolvedLang}
           activeLangNative={localeMeta?.nat || 'English'}
           onBegin={() => {
-            localStorage.setItem('kural_splash_seen', '1');
+            localStorage.setItem('kural_splash_seen_v2', '1');
             setShowSplash(false);
           }}
           onOpenLanguage={() => setLangSheetOpen(true)}
