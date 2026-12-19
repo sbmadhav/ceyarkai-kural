@@ -85,12 +85,26 @@ function buildSitemapXml(origin: string): string {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>`;
 }
 
+const CANONICAL_HOST = 'thirukkuralforkids.com';
+const CANONICAL_ORIGIN = `https://${CANONICAL_HOST}`;
+const REDIRECT_HOSTS = new Set([
+  'www.thirukkuralforkids.com',
+  'kuralkids.com',
+  'www.kuralkids.com',
+]);
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
 
+    // 301 redirect alias & www hostnames to canonical https://thirukkuralforkids.com (consolidates SEO equity)
+    if (REDIRECT_HOSTS.has(url.hostname.toLowerCase())) {
+      const target = `${CANONICAL_ORIGIN}${url.pathname}${url.search}`;
+      return Response.redirect(target, 301);
+    }
+
     if (url.pathname === '/sitemap.xml') {
-      return new Response(buildSitemapXml(url.origin), {
+      return new Response(buildSitemapXml(CANONICAL_ORIGIN), {
         status: 200,
         headers: {
           'Content-Type': 'application/xml; charset=utf-8',
@@ -139,11 +153,11 @@ export default {
       ? 'Explore all 1,330 Thirukkural couplets by Thiruvalluvar as kid-friendly stories with Tamil pronunciation, meanings, and audio in 48 languages.'
       : `${entry.l1} / ${entry.l2}: ${entry.c}`;
     const canonicalUrl = isHome
-      ? `${url.origin}/`
+      ? `${CANONICAL_ORIGIN}/`
       : lang === 'en-US'
-        ? `${url.origin}/kural/${kuralNum}`
-        : `${url.origin}/${encodeURIComponent(lang)}/kural/${kuralNum}`;
-    const imageUrl = entry.img ? `${url.origin}${entry.img}` : `${url.origin}/icon.svg`;
+        ? `${CANONICAL_ORIGIN}/kural/${kuralNum}`
+        : `${CANONICAL_ORIGIN}/${encodeURIComponent(lang)}/kural/${kuralNum}`;
+    const imageUrl = entry.img ? `${CANONICAL_ORIGIN}${entry.img}` : `${CANONICAL_ORIGIN}/icon.svg`;
 
     const jsonLd = {
       '@context': 'https://schema.org',
@@ -152,7 +166,7 @@ export default {
           '@type': 'WebSite',
           name: 'Thirukkural for kids of all ages',
           alternateName: 'திருக்குறள்',
-          url: `${url.origin}/`,
+          url: `${CANONICAL_ORIGIN}/`,
           inLanguage: lang,
         },
         {
@@ -172,21 +186,21 @@ export default {
         {
           '@type': 'BreadcrumbList',
           itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Thirukkural', item: `${url.origin}/` },
-            { '@type': 'ListItem', position: 2, name: `Chapter ${chapterNum}`, item: `${url.origin}/chapter/${chapterNum}` },
-            { '@type': 'ListItem', position: 3, name: `Kural ${kuralNum}`, item: `${url.origin}/kural/${kuralNum}` },
+            { '@type': 'ListItem', position: 1, name: 'Thirukkural', item: `${CANONICAL_ORIGIN}/` },
+            { '@type': 'ListItem', position: 2, name: `Chapter ${chapterNum}`, item: `${CANONICAL_ORIGIN}/chapter/${chapterNum}` },
+            { '@type': 'ListItem', position: 3, name: `Kural ${kuralNum}`, item: `${CANONICAL_ORIGIN}/kural/${kuralNum}` },
           ],
         },
       ],
     };
 
     const hreflangs = [
-      `<link rel="alternate" hreflang="x-default" href="${escapeAttr(`${url.origin}/kural/${kuralNum}`)}" />`,
-      `<link rel="alternate" hreflang="en" href="${escapeAttr(`${url.origin}/kural/${kuralNum}`)}" />`,
-      `<link rel="alternate" hreflang="ta" href="${escapeAttr(`${url.origin}/ta-IN/kural/${kuralNum}`)}" />`,
-      `<link rel="alternate" hreflang="hi" href="${escapeAttr(`${url.origin}/hi-IN/kural/${kuralNum}`)}" />`,
-      `<link rel="alternate" hreflang="ar" href="${escapeAttr(`${url.origin}/ar-XA/kural/${kuralNum}`)}" />`,
-      `<link rel="alternate" hreflang="es" href="${escapeAttr(`${url.origin}/es-US/kural/${kuralNum}`)}" />`,
+      `<link rel="alternate" hreflang="x-default" href="${escapeAttr(`${CANONICAL_ORIGIN}/kural/${kuralNum}`)}" />`,
+      `<link rel="alternate" hreflang="en" href="${escapeAttr(`${CANONICAL_ORIGIN}/kural/${kuralNum}`)}" />`,
+      `<link rel="alternate" hreflang="ta" href="${escapeAttr(`${CANONICAL_ORIGIN}/ta-IN/kural/${kuralNum}`)}" />`,
+      `<link rel="alternate" hreflang="hi" href="${escapeAttr(`${CANONICAL_ORIGIN}/hi-IN/kural/${kuralNum}`)}" />`,
+      `<link rel="alternate" hreflang="ar" href="${escapeAttr(`${CANONICAL_ORIGIN}/ar-XA/kural/${kuralNum}`)}" />`,
+      `<link rel="alternate" hreflang="es" href="${escapeAttr(`${CANONICAL_ORIGIN}/es-US/kural/${kuralNum}`)}" />`,
     ].join('\n    ');
 
     const headInjection = [
