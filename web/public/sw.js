@@ -1,10 +1,16 @@
-const CACHE_NAME = 'kural-kids-kalvettu-v3';
+const CACHE_NAME = 'kural-kids-kalvettu-v4';
 const SHELL_ASSETS = [
   '/',
   '/manifest.webmanifest',
   '/icon.svg',
   '/data/manifest.json',
   '/data/chapter-titles-48l.json',
+  '/fonts/fredoka-latin-500.woff2',
+  '/fonts/fredoka-latin-600.woff2',
+  '/fonts/nunito-latin-400.woff2',
+  '/fonts/nunito-latin-600.woff2',
+  '/fonts/baloo-thambi-2-tamil-400.woff2',
+  '/fonts/baloo-thambi-2-tamil-600.woff2',
   '/design-system/kalvettu/v/1.0.0/tokens.css',
   '/design-system/kalvettu/v/1.0.0/components.css',
   '/design-system/kalvettu/motifs/kolam.svg',
@@ -43,9 +49,11 @@ self.addEventListener('activate', (event) => {
 
 function isImmutableMedia(pathname) {
   return (
+    pathname.startsWith('/fonts/') ||
     pathname.startsWith('/design-system/kalvettu/fonts/') ||
     pathname.startsWith('/audio/') ||
-    pathname.startsWith('/infographics/')
+    pathname.startsWith('/infographics/') ||
+    pathname.startsWith('/r2/')
   );
 }
 

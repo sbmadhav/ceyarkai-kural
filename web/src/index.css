@@ -1,5 +1,59 @@
 @import "tailwindcss";
 
+/* Self-hosted soft-edged, rounded OFL fonts (offline-safe, zero Google Fonts) */
+@font-face {
+  font-family: "Fredoka";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/fredoka-latin-500.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Fredoka";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/fredoka-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nunito";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/nunito-latin-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Nunito";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/nunito-latin-600.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Baloo Thambi 2";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/baloo-thambi-2-tamil-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Baloo Thambi 2";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/baloo-thambi-2-tamil-600.woff2") format("woff2");
+}
+
+/* Soft, rounded Kalvettu typography & corner softness */
+:root {
+  --font-display: "Fredoka", "Baloo Thambi 2", "Amiri", "Noto Sans", ui-rounded, system-ui, sans-serif;
+  --font-verse: "Baloo Thambi 2", "Tiro Tamil", "Noto Sans Tamil", ui-rounded, sans-serif;
+  --font-text: "Nunito", "Baloo Thambi 2", "Noto Sans Arabic", "Noto Sans Tamil", "Noto Sans", ui-rounded, system-ui, sans-serif;
+  --radius-leaf: 12px;
+  --radius-tile: 14px;
+  --radius-card: 20px;
+}
+
 /* Kalvettu tokens mapped into Tailwind v4 utilities (tokens only, zero stray palette classes) */
 @theme inline {
   --color-*: initial;
