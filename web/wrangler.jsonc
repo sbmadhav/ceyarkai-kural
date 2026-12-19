@@ -4,6 +4,24 @@
   "main": "worker/index.ts",
   "compatibility_date": "2026-12-18",
   "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "thirukkuralforkids.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.thirukkuralforkids.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "kuralkids.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.kuralkids.com",
+      "custom_domain": true
+    }
+  ],
   "observability": {
     "enabled": true,
     "traces": {
