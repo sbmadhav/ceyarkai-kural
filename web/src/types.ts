@@ -1,4 +1,4 @@
-export type AgeMode = 'sprout' | 'explorer' | 'creator';
+export type AgeMode = 'listen' | 'read' | 'make';
 
 export interface LocaleMeta {
   code: string;

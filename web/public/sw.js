@@ -1,5 +1,28 @@
-const CACHE_NAME = 'kural-kids-v1';
-const SHELL_ASSETS = ['/', '/manifest.webmanifest', '/icon.svg', '/data/manifest.json'];
+const CACHE_NAME = 'kural-kids-kalvettu-v2';
+const SHELL_ASSETS = [
+  '/',
+  '/manifest.webmanifest',
+  '/icon.svg',
+  '/data/manifest.json',
+  '/design-system/kalvettu/v/1.0.0/tokens.css',
+  '/design-system/kalvettu/v/1.0.0/components.css',
+  '/design-system/kalvettu/motifs/kolam.svg',
+  '/design-system/kalvettu/fonts/castoro-latin-400-normal.woff2',
+  '/design-system/kalvettu/fonts/castoro-latin-ext-400-normal.woff2',
+  '/design-system/kalvettu/fonts/tiro-tamil-tamil-400-normal.woff2',
+  '/design-system/kalvettu/fonts/noto-sans-latin-400-normal.woff2',
+  '/design-system/kalvettu/fonts/noto-sans-latin-600-normal.woff2',
+  '/design-system/kalvettu/fonts/noto-sans-latin-ext-400-normal.woff2',
+  '/design-system/kalvettu/fonts/noto-sans-latin-ext-600-normal.woff2',
+  '/design-system/kalvettu/fonts/noto-sans-tamil-tamil-400-normal.woff2',
+  '/design-system/kalvettu/fonts/noto-sans-tamil-tamil-600-normal.woff2',
+  '/design-system/kalvettu/fonts/amiri-arabic-400-normal.woff2',
+  '/design-system/kalvettu/fonts/amiri-arabic-700-normal.woff2',
+  '/design-system/kalvettu/fonts/noto-sans-arabic-arabic-400-normal.woff2',
+  '/design-system/kalvettu/fonts/noto-sans-arabic-arabic-600-normal.woff2',
+  '/design-system/kalvettu/fonts/noto-sans-vietnamese-400-normal.woff2',
+  '/design-system/kalvettu/fonts/noto-sans-vietnamese-600-normal.woff2',
+];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

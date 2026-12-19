@@ -1,71 +1,223 @@
 @import "tailwindcss";
 
-@layer base {
-  body {
-    background-color: #FBF4E4;
-    color: #221B16;
-    font-family: 'Plus Jakarta Sans', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
-    overflow-x: hidden;
+/* Kalvettu tokens mapped into Tailwind v4 utilities (tokens only, zero stray palette classes) */
+@theme inline {
+  --color-*: initial;
+  --color-olai: var(--olai);
+  --color-olai-deep: var(--olai-deep);
+  --color-sangu: var(--sangu);
+  --color-mai: var(--mai);
+  --color-mai-soft: var(--mai-soft);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-karungal: var(--karungal);
+  --color-karungal-raised: var(--karungal-raised);
+  --color-on-karungal: var(--on-karungal);
+  --color-on-karungal-soft: var(--on-karungal-soft);
+  --color-karungal-line: var(--karungal-line);
+  --color-kaavi: var(--kaavi);
+  --color-on-kaavi: var(--on-kaavi);
+  --color-manjal: var(--manjal);
+  --color-on-manjal: var(--on-manjal);
+  --color-manjal-wash: var(--manjal-wash);
+  --color-venkalam: var(--venkalam);
+  --color-patina: var(--patina);
+  --color-tinai-kurinji: var(--tinai-kurinji);
+  --color-tinai-mullai: var(--tinai-mullai);
+  --color-tinai-marutham: var(--tinai-marutham);
+  --color-tinai-neithal: var(--tinai-neithal);
+  --color-tinai-paalai: var(--tinai-paalai);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --font-*: initial;
+  --font-kv-display: var(--font-display);
+  --font-kv-verse: var(--font-verse);
+  --font-kv-text: var(--font-text);
+  --font-kv-nastaliq: var(--font-nastaliq);
+
+  --radius-kv-leaf: var(--radius-leaf);
+  --radius-kv-tile: var(--radius-tile);
+  --radius-kv-card: var(--radius-card);
+  --radius-kv-bead: var(--radius-bead);
+
+  --shadow-incise: var(--incise);
+  --shadow-lift: var(--lift);
+}
+
+/* Script-aware line height and readability adjustments */
+:root:is([lang^="ar"], [lang^="he"]) {
+  line-height: 1.85;
+}
+
+:root[lang^="ur"] {
+  font-family: var(--font-nastaliq), var(--font-text);
+  line-height: 2.2;
+}
+
+:root:is([lang^="ta"], [lang^="hi"], [lang^="mr"]) {
+  line-height: 1.65;
+}
+
+/* Splash ink-sweep overlay and proportional layout (71.4% figure / 28.6% pedestal) */
+.kv-splash {
+  min-block-size: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--karungal);
+  color: var(--on-karungal);
+}
+
+.kv-splash__figure {
+  flex: 714 1 0;
+  display: flex;
+  align-items: center;
+  padding-block: var(--space-8);
+  padding-inline: var(--space-8);
+}
+
+.kv-splash__plinth {
+  flex: 286 1 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-4);
+  padding-block: var(--space-6);
+  padding-inline: var(--space-8);
+}
+
+.kv-splash__leaf {
+  position: relative;
+  padding-block: var(--space-4);
+  padding-inline: var(--space-8);
+  border-radius: var(--radius-leaf);
+  background: var(--olai-deep);
+  box-shadow: var(--incise);
+  direction: ltr;
+}
+
+.kv-splash__leaf::before,
+.kv-splash__leaf::after {
+  content: "";
+  position: absolute;
+  inset-block-start: calc(50% - 5px);
+  inline-size: 10px;
+  block-size: 10px;
+  border-radius: 50%;
+  background: var(--karungal);
+}
+
+.kv-splash__leaf::before {
+  inset-inline-start: 10px;
+}
+
+.kv-splash__leaf::after {
+  inset-inline-end: 10px;
+}
+
+.kv-splash__cut {
+  font: var(--text-verse-l);
+  color: var(--mai-soft);
+  opacity: 0.45;
+  margin: 0;
+}
+
+.kv-splash__ink {
+  position: absolute;
+  inset-block-start: var(--space-4);
+  inset-inline: var(--space-8);
+  font: var(--text-verse-l);
+  color: var(--mai);
+  margin: 0;
+}
+
+/* Listen mode proportional layout (71.4% picture / 28.6% granite plinth) */
+.kv-listen {
+  min-block-size: calc(100dvh - 76px);
+  display: flex;
+  flex-direction: column;
+}
+
+.kv-listen__figure {
+  flex: 714 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+}
+
+.kv-listen__plinth {
+  flex: 286 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  padding-block: var(--space-6);
+  padding-inline: var(--space-4);
+  background: var(--karungal);
+  color: var(--on-karungal);
+}
+
+/* Drawer & modal sheet surfaces */
+.kv-sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--karungal) 72%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4);
+}
+
+.kv-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--karungal) 72%, transparent);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.kv-drawer {
+  inline-size: min(440px, 100vw);
+  block-size: 100dvh;
+  background: var(--olai);
+  color: var(--mai);
+  border-inline-start: 2px solid var(--venkalam);
+  display: flex;
+  flex-direction: column;
+}
+
+.kv-story-sentence {
+  display: inline;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 150ms ease-out;
+}
+
+.kv-story-sentence:hover {
+  background: var(--manjal-wash);
+}
+
+/* Hold-to-open grown-ups progress bar */
+.kv-hold-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.kv-hold-btn__fill {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  background: var(--manjal);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kv-story-sentence {
+    transition: none;
   }
-
-  h1, h2, h3, .font-display {
-    font-family: 'Fraunces', 'Noto Serif Tamil', Georgia, serif;
-  }
-
-  .font-tamil {
-    font-family: 'Noto Serif Tamil', 'Noto Sans Tamil', Georgia, serif;
-  }
 }
-
-/* Warm Olai Chuvadi (palm-leaf manuscript) header & surface */
-.heritage-bar {
-  background: rgba(255, 251, 241, 0.94);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1.5px solid #E5D1A7;
-  box-shadow:
-    0 10px 26px -14px rgba(68, 44, 18, 0.22),
-    inset 0 1px 0 rgba(255, 255, 255, 0.9);
-}
-
-.olai-card {
-  background: #FFFDF7;
-  border: 1.5px solid #E5D1A7;
-  box-shadow:
-    0 10px 28px -16px rgba(68, 44, 18, 0.22),
-    0 4px 0 #E8D5AE;
-}
-
-.olai-plaque {
-  background: linear-gradient(180deg, #FFF9EB 0%, #F7E8C6 100%);
-  border: 1.5px solid #D9B46A;
-  box-shadow:
-    0 8px 20px -10px rgba(68, 44, 18, 0.28),
-    inset 0 1px 0 rgba(255, 255, 255, 0.85);
-}
-
-/* Tactile button press — motion ONLY on user interaction */
-.tactile-btn {
-  transition: transform 130ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 130ms ease, background-color 140ms ease;
-  box-shadow: 0 3px 0 rgba(34, 27, 22, 0.16);
-}
-
-.tactile-btn:hover:not(:disabled) {
-  transform: translateY(-1px);
-}
-
-.tactile-btn:active:not(:disabled) {
-  transform: translateY(2px);
-  box-shadow: 0 1px 0 rgba(34, 27, 22, 0.16);
-}
-
-/* Audio equalizer bars — only active while audio is playing */
-@keyframes eq-bar {
-  0%, 100% { transform: scaleY(0.3); }
-  50% { transform: scaleY(1); }
-}
-
-.animate-eq-1 { animation: eq-bar 0.78s ease-in-out infinite; }
-.animate-eq-2 { animation: eq-bar 0.58s ease-in-out 0.14s infinite; }
-.animate-eq-3 { animation: eq-bar 0.86s ease-in-out 0.28s infinite; }
-.animate-eq-4 { animation: eq-bar 0.64s ease-in-out 0.08s infinite; }
