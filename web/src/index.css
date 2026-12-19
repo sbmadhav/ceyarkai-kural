@@ -99,12 +99,14 @@
   --shadow-lift: var(--lift);
 }
 
-/* Script-aware line height and readability adjustments */
+/* Script-aware line height and +10% optical size bump for Arabic, Hebrew, and Urdu (Kalvettu README) */
 :root:is([lang^="ar"], [lang^="he"]) {
+  font-size: 110%;
   line-height: 1.85;
 }
 
 :root[lang^="ur"] {
+  font-size: 110%;
   font-family: var(--font-nastaliq), var(--font-text);
   line-height: 2.2;
 }
@@ -225,20 +227,23 @@ h3 {
   inset-inline-end: 10px;
 }
 
-.kv-splash__cut {
+.kv-splash__text-stack {
+  display: grid;
+}
+
+.kv-splash__cut,
+.kv-splash__ink {
+  grid-area: 1 / 1;
   font: var(--text-verse-l);
-  color: var(--mai-soft);
-  opacity: 0.45;
   margin: 0;
 }
 
+.kv-splash__cut {
+  color: var(--mai-soft);
+}
+
 .kv-splash__ink {
-  position: absolute;
-  inset-block-start: var(--space-4);
-  inset-inline: var(--space-8);
-  font: var(--text-verse-l);
   color: var(--mai);
-  margin: 0;
 }
 
 /* Listen mode proportional layout (71.4% picture / 28.6% granite plinth) */

@@ -735,25 +735,29 @@ export default function App() {
 
                   {/* Mobile previous/next bar */}
                   <div className="kv-card flex items-center justify-between gap-2 lg:hidden">
-                    <button
-                      type="button"
-                      disabled={kural.n <= 1}
-                      onClick={() => jumpToKuralNum(kural.n - 1)}
-                      className="kv-btn disabled:opacity-40"
-                    >
-                      <ChevronLeft className="w-4 h-4 kv-points" />
-                      <span>{t.prevKural}</span>
-                    </button>
+                    {kural.n > 1 ? (
+                      <button
+                        type="button"
+                        onClick={() => jumpToKuralNum(kural.n - 1)}
+                        className="kv-btn"
+                      >
+                        <ChevronLeft className="w-4 h-4 kv-points" />
+                        <span>{t.prevKural}</span>
+                      </button>
+                    ) : (
+                      <span />
+                    )}
 
-                    <button
-                      type="button"
-                      disabled={kural.n >= 1330}
-                      onClick={() => jumpToKuralNum(kural.n + 1)}
-                      className="kv-btn disabled:opacity-40"
-                    >
-                      <span>{formatNum(resolvedLang, Math.min(1330, kural.n + 1))}</span>
-                      <ChevronRight className="w-4 h-4 kv-points" />
-                    </button>
+                    {kural.n < 1330 && (
+                      <button
+                        type="button"
+                        onClick={() => jumpToKuralNum(kural.n + 1)}
+                        className="kv-btn"
+                      >
+                        <span>{formatNum(resolvedLang, kural.n + 1)}</span>
+                        <ChevronRight className="w-4 h-4 kv-points" />
+                      </button>
+                    )}
                   </div>
                 </div>
               </div>

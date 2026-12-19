@@ -58,7 +58,7 @@ export const KalvettuPlayer: React.FC<KalvettuPlayerProps> = ({
         className="kv-play"
         aria-label={isPlaying ? t.pauseStory : t.playStory}
       >
-        {isPlaying ? <Pause className="w-7 h-7" /> : <Play className="w-7 h-7" />}
+        {isPlaying ? <Pause className="w-7 h-7" /> : <Play className="w-7 h-7 kv-points" />}
       </button>
 
       <div className="kv-track">

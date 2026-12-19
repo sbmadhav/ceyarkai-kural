@@ -69,35 +69,38 @@ export const ListenView: React.FC<ListenViewProps> = ({
         </p>
 
         <div className="flex items-center justify-center gap-6">
-          <button
-            type="button"
-            disabled={!hasPrev}
-            onClick={() => hasPrev && onJumpToKuralNum(narratedKurals[safeIdx - 1])}
-            className="w-16 h-16 rounded-kv-bead border border-karungal-line bg-karungal-raised text-on-karungal flex items-center justify-center disabled:opacity-40 cursor-pointer"
-            aria-label={t.prevKural}
-          >
-            <ChevronLeft className="w-7 h-7 kv-points" />
-          </button>
+          {hasPrev && (
+            <button
+              type="button"
+              onClick={() => onJumpToKuralNum(narratedKurals[safeIdx - 1])}
+              className="w-16 h-16 rounded-kv-bead border border-karungal-line bg-karungal-raised text-on-karungal flex items-center justify-center cursor-pointer"
+              aria-label={t.prevKural}
+            >
+              <ChevronLeft className="w-7 h-7 kv-points" />
+            </button>
+          )}
 
-          <button
-            type="button"
-            disabled={!audioTrack}
-            onClick={onTogglePlay}
-            className="kv-play kv-play--xl disabled:opacity-40"
-            aria-label={isPlaying ? t.pauseStory : t.playStory}
-          >
-            {isPlaying ? <Pause className="w-10 h-10" /> : <Play className="w-10 h-10" />}
-          </button>
+          {audioTrack && (
+            <button
+              type="button"
+              onClick={onTogglePlay}
+              className="kv-play kv-play--xl"
+              aria-label={isPlaying ? t.pauseStory : t.playStory}
+            >
+              {isPlaying ? <Pause className="w-10 h-10" /> : <Play className="w-10 h-10 kv-points" />}
+            </button>
+          )}
 
-          <button
-            type="button"
-            disabled={!hasNext}
-            onClick={() => hasNext && onJumpToKuralNum(narratedKurals[safeIdx + 1])}
-            className="w-16 h-16 rounded-kv-bead border border-karungal-line bg-karungal-raised text-on-karungal flex items-center justify-center disabled:opacity-40 cursor-pointer"
-            aria-label={t.nextKural}
-          >
-            <ChevronRight className="w-7 h-7 kv-points" />
-          </button>
+          {hasNext && (
+            <button
+              type="button"
+              onClick={() => onJumpToKuralNum(narratedKurals[safeIdx + 1])}
+              className="w-16 h-16 rounded-kv-bead border border-karungal-line bg-karungal-raised text-on-karungal flex items-center justify-center cursor-pointer"
+              aria-label={t.nextKural}
+            >
+              <ChevronRight className="w-7 h-7 kv-points" />
+            </button>
+          )}
         </div>
 
         {narratedKurals.length > 0 && (

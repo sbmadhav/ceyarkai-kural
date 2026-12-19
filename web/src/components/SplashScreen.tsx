@@ -69,32 +69,36 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
             </div>
           </div>
 
-          {/* End side: two palm-leaf strips with incise -> ink animation (splash-only Kural 1 break) */}
+          {/* End side: two palm-leaf strips with pixel-aligned grid stack for incise -> ink sweep */}
           <div className="lg:col-span-6 space-y-4" dir="ltr" lang="ta">
             <div className="kv-splash__leaf kv-leaf-in">
-              <p className="kv-splash__cut kv-cut" style={{ animationDelay: '0.7s' }}>
-                அகர முதல எழுத்தெல்லாம்
-              </p>
-              <p
-                className="kv-splash__ink kv-ink"
-                style={{ animationDelay: '1.6s' }}
-                aria-hidden="true"
-              >
-                அகர முதல எழுத்தெல்லாம்
-              </p>
+              <div className="kv-splash__text-stack">
+                <p className="kv-splash__cut kv-cut" style={{ animationDelay: '0.7s' }}>
+                  அகர முதல எழுத்தெல்லாம்
+                </p>
+                <p
+                  className="kv-splash__ink kv-ink"
+                  style={{ animationDelay: '1.6s' }}
+                  aria-hidden="true"
+                >
+                  அகர முதல எழுத்தெல்லாம்
+                </p>
+              </div>
             </div>
 
             <div className="kv-splash__leaf kv-leaf-in" style={{ animationDelay: '0.2s' }}>
-              <p className="kv-splash__cut kv-cut" style={{ animationDelay: '0.9s' }}>
-                ஆதி பகவன் முதற்றே உலகு.
-              </p>
-              <p
-                className="kv-splash__ink kv-ink"
-                style={{ animationDelay: '1.9s' }}
-                aria-hidden="true"
-              >
-                ஆதி பகவன் முதற்றே உலகு.
-              </p>
+              <div className="kv-splash__text-stack">
+                <p className="kv-splash__cut kv-cut" style={{ animationDelay: '0.9s' }}>
+                  ஆதி பகவன் முதற்றே உலகு.
+                </p>
+                <p
+                  className="kv-splash__ink kv-ink"
+                  style={{ animationDelay: '1.9s' }}
+                  aria-hidden="true"
+                >
+                  ஆதி பகவன் முதற்றே உலகு.
+                </p>
+              </div>
             </div>
           </div>
         </div>
