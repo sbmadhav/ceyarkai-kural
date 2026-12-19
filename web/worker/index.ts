@@ -17,6 +17,7 @@ interface OgEntry {
 
 interface Env {
   ASSETS: Fetcher;
+  ASSETS_R2: R2Bucket;
 }
 
 let cachedOgIndex: Record<string, OgEntry> | null = null;
@@ -96,6 +97,26 @@ export default {
           'Cache-Control': 'public, max-age=3600, s-maxage=86400',
         },
       });
+    }
+
+    // Serve illustrations, audio, and future data assets directly from Cloudflare R2
+    if (url.pathname.startsWith('/r2/')) {
+      const key = decodeURIComponent(url.pathname.slice(4));
+      if (!key) return new Response('Not found', { status: 404 });
+      const obj = await env.ASSETS_R2.get(key);
+      if (!obj) return new Response('Asset not found', { status: 404 });
+      const headers = new Headers();
+      obj.writeHttpMetadata(headers);
+      headers.set('etag', obj.httpEtag);
+      headers.set('Cache-Control', 'public, max-age=31536000, immutable');
+      headers.set('Accept-Ranges', 'bytes');
+      if (!headers.has('Content-Type')) {
+        if (key.endsWith('.webp')) headers.set('Content-Type', 'image/webp');
+        else if (key.endsWith('.jpg') || key.endsWith('.jpeg')) headers.set('Content-Type', 'image/jpeg');
+        else if (key.endsWith('.png')) headers.set('Content-Type', 'image/png');
+        else if (key.endsWith('.mp3')) headers.set('Content-Type', 'audio/mpeg');
+      }
+      return new Response(obj.body, { headers });
     }
 
     const { kuralNum, lang, isHome } = parseKuralFromPath(url.pathname);
