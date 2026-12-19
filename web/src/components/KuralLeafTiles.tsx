@@ -73,10 +73,9 @@ export const KuralLeafTiles: React.FC<KuralLeafTilesProps> = ({
   return (
     <div className="space-y-3">
       <div className="kv-olai-bundle" dir="ltr">
-        <span className="kv-olai-cord kv-olai-cord--start" aria-hidden="true" />
-        <span className="kv-olai-cord kv-olai-cord--end" aria-hidden="true" />
-
-        <div className="kv-leaf kv-olai-strip" dir="ltr" role="group" aria-label={t.lineOne}>
+        <div className="kv-leaf kv-olai-strip kv-olai-strip--top" dir="ltr" role="group" aria-label={t.lineOne}>
+          <span className="kv-olai-stitch kv-olai-stitch--start kv-olai-stitch--down" aria-hidden="true" />
+          <span className="kv-olai-stitch kv-olai-stitch--end kv-olai-stitch--down" aria-hidden="true" />
           {line1.map((w) => (
             <button
               key={w.id}
@@ -93,7 +92,9 @@ export const KuralLeafTiles: React.FC<KuralLeafTilesProps> = ({
           ))}
         </div>
 
-        <div className="kv-leaf kv-olai-strip" dir="ltr" role="group" aria-label={t.lineTwo}>
+        <div className="kv-leaf kv-olai-strip kv-olai-strip--bottom" dir="ltr" role="group" aria-label={t.lineTwo}>
+          <span className="kv-olai-stitch kv-olai-stitch--start kv-olai-stitch--up" aria-hidden="true" />
+          <span className="kv-olai-stitch kv-olai-stitch--end kv-olai-stitch--up" aria-hidden="true" />
           {line2.map((w) => (
             <button
               key={w.id}

@@ -163,34 +163,12 @@
   gap: 12px;
 }
 
-.kv-olai-cord {
-  position: absolute;
-  inset-block-start: 46px;
-  inset-block-end: 46px;
-  inline-size: 3px;
-  z-index: 2;
-  pointer-events: none;
-  border-radius: 999px;
-  background: repeating-linear-gradient(
-    -35deg,
-    var(--venkalam) 0 3px,
-    color-mix(in srgb, var(--olai-deep) 60%, var(--venkalam)) 3px 6px
-  );
-  box-shadow: 0 1px 2px color-mix(in srgb, var(--mai) 30%, transparent);
-}
-
-.kv-olai-cord--start {
-  inset-inline-start: 15.5px;
-}
-
-.kv-olai-cord--end {
-  inset-inline-end: 15.5px;
-}
-
 .kv-olai-strip {
-  padding-block: 14px;
-  padding-inline: 36px;
-  border-radius: 26px 26px 22px 22px / 14px 14px 12px 12px;
+  padding-block: 12px;
+  padding-inline: 34px;
+  gap: 6px;
+  overflow: visible;
+  border-radius: 22px / 14px;
   border: 1.5px solid color-mix(in srgb, var(--venkalam) 52%, var(--line-strong));
   background-color: var(--olai-deep);
   background-image:
@@ -231,6 +209,7 @@
   inline-size: 12px;
   block-size: 12px;
   inset-block-start: calc(50% - 6px);
+  z-index: 2;
   background: var(--karungal);
   border: 1.5px solid color-mix(in srgb, var(--venkalam) 70%, var(--mai));
   box-shadow: inset 0 2px 3px color-mix(in srgb, var(--mai) 50%, transparent);
@@ -244,10 +223,50 @@
   inset-inline-end: 11px;
 }
 
+/* Hole-anchored binding cord: mathematically connects Strip 1 hole center to Strip 2 hole center regardless of row wrapping */
+.kv-olai-stitch {
+  position: absolute;
+  inline-size: 3px;
+  z-index: 3;
+  pointer-events: none;
+  border-radius: 999px;
+  background: repeating-linear-gradient(
+    -35deg,
+    var(--venkalam) 0 3px,
+    color-mix(in srgb, var(--olai-deep) 60%, var(--venkalam)) 3px 6px
+  );
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--mai) 30%, transparent);
+}
+
+.kv-olai-stitch--start {
+  inset-inline-start: 15.5px;
+}
+
+.kv-olai-stitch--end {
+  inset-inline-end: 15.5px;
+}
+
+.kv-olai-stitch--down {
+  inset-block-start: 50%;
+  block-size: calc(50% + 14px);
+}
+
+.kv-olai-stitch--up {
+  inset-block-start: -2px;
+  block-size: calc(50% + 2px);
+}
+
 .kv-olai-word {
+  min-block-size: 68px;
+  padding-block: 8px;
+  padding-inline: 10px;
   background: color-mix(in srgb, var(--sangu) 90%, var(--olai));
   border: 1.5px solid color-mix(in srgb, var(--venkalam) 35%, var(--line));
   box-shadow: inset 0 1px 0 color-mix(in srgb, var(--sangu) 85%, transparent);
+}
+
+.kv-olai-word .kv-word__ta {
+  font-size: clamp(16px, 1.35vw, 20px);
 }
 
 .kv-olai-word[aria-pressed="true"] {

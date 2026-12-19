@@ -66,7 +66,6 @@ export default function App() {
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [audioTime, setAudioTime] = useState<number>(0);
   const [audioDur, setAudioDur] = useState<number>(0);
-  const [quizChoice, setQuizChoice] = useState<number | null>(null);
   const [installEvent, setInstallEvent] = useState<BeforeInstallPromptEvent | null>(null);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -193,7 +192,6 @@ export default function App() {
   useEffect(() => {
     setIsPlaying(false);
     setAudioTime(0);
-    setQuizChoice(null);
     if (audioRef.current) {
       audioRef.current.pause();
       audioRef.current.currentTime = 0;
@@ -630,50 +628,6 @@ export default function App() {
                       </div>
                     </div>
                   )}
-
-                  {/* Your turn (1 question, 3 localized chapter options, clear text feedback) */}
-                  <section className="kv-card space-y-4" aria-label={t.yourTurn}>
-                    <h2 className="kv-text-title text-mai">{t.yourTurn}</h2>
-                    <p className="kv-text-body text-mai-soft">{t.yourTurnPrompt}</p>
-                    <div className="flex flex-col gap-2">
-                      {[
-                        localizedChapterName,
-                        chapterData.chapter_number === 1
-                          ? localizedChapterTitles?.[1] || 'The Blessing of Rain'
-                          : localizedChapterTitles?.[0] || 'The Praise of God',
-                        chapterData.chapter_number === 3
-                          ? localizedChapterTitles?.[4] || 'Domestic Life'
-                          : localizedChapterTitles?.[2] || 'The Greatness of Ascetics',
-                      ].map((opt, idx) => {
-                        const chosen = quizChoice === idx;
-                        const correct = idx === 0;
-                        return (
-                          <button
-                            key={`${idx}-${opt}`}
-                            type="button"
-                            onClick={() => {
-                              setQuizChoice(idx);
-                              if (correct) markCompleted(kural.n);
-                            }}
-                            className={`min-h-[48px] px-4 py-2 rounded-kv-tile border-2 text-start kv-text-body ${
-                              chosen
-                                ? correct
-                                  ? 'bg-manjal-wash border-mai text-mai'
-                                  : 'bg-kaavi border-kaavi text-on-kaavi'
-                                : 'bg-olai border-line-strong text-mai hover:bg-olai-deep'
-                            }`}
-                          >
-                            {opt}
-                          </button>
-                        );
-                      })}
-                    </div>
-                    {quizChoice !== null && (
-                      <p className="kv-text-body text-mai" role="status">
-                        {quizChoice === 0 ? t.correctFeedback : t.wrongFeedback}
-                      </p>
-                    )}
-                  </section>
                 </div>
 
                 {/* End Column: Word tiles -> Story -> What it means -> Actions */}
