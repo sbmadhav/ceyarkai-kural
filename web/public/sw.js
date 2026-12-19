@@ -1,9 +1,10 @@
-const CACHE_NAME = 'kural-kids-kalvettu-v2';
+const CACHE_NAME = 'kural-kids-kalvettu-v3';
 const SHELL_ASSETS = [
   '/',
   '/manifest.webmanifest',
   '/icon.svg',
   '/data/manifest.json',
+  '/data/chapter-titles-48l.json',
   '/design-system/kalvettu/v/1.0.0/tokens.css',
   '/design-system/kalvettu/v/1.0.0/components.css',
   '/design-system/kalvettu/motifs/kolam.svg',
@@ -40,18 +41,46 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
+function isImmutableMedia(pathname) {
+  return (
+    pathname.startsWith('/design-system/kalvettu/fonts/') ||
+    pathname.startsWith('/audio/') ||
+    pathname.startsWith('/infographics/')
+  );
+}
+
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
+  const url = new URL(event.request.url);
+  if (url.origin !== self.location.origin) return;
+
+  if (isImmutableMedia(url.pathname)) {
+    // Cache-first for immutable fonts, audio, and illustrations
+    event.respondWith(
+      caches.match(event.request).then((cached) => {
+        if (cached) return cached;
+        return fetch(event.request).then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          }
+          return res;
+        });
+      })
+    );
+    return;
+  }
+
+  // Network-first for HTML, JS/CSS, and chapter JSON data so deploys take effect immediately
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      if (cached) return cached;
-      return fetch(event.request).then((res) => {
-        if (res.ok && event.request.url.startsWith(self.location.origin)) {
+    fetch(event.request)
+      .then((res) => {
+        if (res.ok) {
           const copy = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
         }
         return res;
-      });
-    })
+      })
+      .catch(() => caches.match(event.request))
   );
 });
