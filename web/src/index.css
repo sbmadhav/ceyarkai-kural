@@ -138,6 +138,123 @@
   mask: url(/design-system/kalvettu/motifs/kolam.svg) 0 0 / 56px 56px repeat;
 }
 
+/* Outer-margin heritage motifs (jasmine, Thiruvalluvar face, Valluvar Kottam, Olai Chuvadi) */
+.kv-ground-motifs {
+  z-index: 0;
+}
+
+/* Hide margin motifs on narrow phones so they never crowd card edges */
+@media (max-width: 1120px) {
+  .kv-ground-motifs {
+    opacity: 0.45;
+  }
+}
+@media (max-width: 760px) {
+  .kv-ground-motifs {
+    display: none;
+  }
+}
+
+/* Authentic aged Olai Chuvadi (cured palm-leaf manuscript bundle) */
+.kv-olai-bundle {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.kv-olai-cord {
+  position: absolute;
+  inset-block-start: 46px;
+  inset-block-end: 46px;
+  inline-size: 3px;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: 999px;
+  background: repeating-linear-gradient(
+    -35deg,
+    var(--venkalam) 0 3px,
+    color-mix(in srgb, var(--olai-deep) 60%, var(--venkalam)) 3px 6px
+  );
+  box-shadow: 0 1px 2px color-mix(in srgb, var(--mai) 30%, transparent);
+}
+
+.kv-olai-cord--start {
+  inset-inline-start: 15.5px;
+}
+
+.kv-olai-cord--end {
+  inset-inline-end: 15.5px;
+}
+
+.kv-olai-strip {
+  padding-block: 14px;
+  padding-inline: 36px;
+  border-radius: 26px 26px 22px 22px / 14px 14px 12px 12px;
+  border: 1.5px solid color-mix(in srgb, var(--venkalam) 52%, var(--line-strong));
+  background-color: var(--olai-deep);
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      color-mix(in srgb, var(--venkalam) 9%, transparent) 0 1px,
+      transparent 1px 4px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      color-mix(in srgb, var(--mai) 4%, transparent) 0 1px,
+      transparent 1px 11px
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--venkalam) 18%, transparent) 0%,
+      color-mix(in srgb, var(--olai) 22%, transparent) 22%,
+      transparent 55%,
+      color-mix(in srgb, var(--venkalam) 20%, transparent) 100%
+    ),
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--venkalam) 22%, transparent) 0%,
+      transparent 9%,
+      transparent 91%,
+      color-mix(in srgb, var(--venkalam) 22%, transparent) 100%
+    );
+  box-shadow:
+    inset 0 2px 4px color-mix(in srgb, var(--mai) 14%, transparent),
+    inset 0 -2px 4px color-mix(in srgb, var(--venkalam) 22%, transparent),
+    0 4px 0 -1px color-mix(in srgb, var(--olai-deep) 88%, var(--venkalam)),
+    0 5px 0 -1px color-mix(in srgb, var(--venkalam) 45%, transparent),
+    var(--lift);
+}
+
+.kv-olai-strip::before,
+.kv-olai-strip::after {
+  inline-size: 12px;
+  block-size: 12px;
+  inset-block-start: calc(50% - 6px);
+  background: var(--karungal);
+  border: 1.5px solid color-mix(in srgb, var(--venkalam) 70%, var(--mai));
+  box-shadow: inset 0 2px 3px color-mix(in srgb, var(--mai) 50%, transparent);
+}
+
+.kv-olai-strip::before {
+  inset-inline-start: 11px;
+}
+
+.kv-olai-strip::after {
+  inset-inline-end: 11px;
+}
+
+.kv-olai-word {
+  background: color-mix(in srgb, var(--sangu) 90%, var(--olai));
+  border: 1.5px solid color-mix(in srgb, var(--venkalam) 35%, var(--line));
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--sangu) 85%, transparent);
+}
+
+.kv-olai-word[aria-pressed="true"] {
+  background: var(--manjal);
+  border-color: var(--mai);
+}
+
 /* Guarantee all foreground surfaces are 100% solid opaque and sit above the fixed ground */
 .kv-foreground {
   position: relative;

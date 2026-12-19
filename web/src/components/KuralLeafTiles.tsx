@@ -71,39 +71,44 @@ export const KuralLeafTiles: React.FC<KuralLeafTilesProps> = ({
   };
 
   return (
-    <div className="space-y-2">
-      <div className="kv-leaf" dir="ltr" role="group" aria-label={t.lineOne}>
-        {line1.map((w) => (
-          <button
-            key={w.id}
-            type="button"
-            className="kv-word"
-            aria-pressed={selectedId === w.id}
-            onClick={() => setSelectedId(selectedId === w.id ? null : w.id)}
-          >
-            <span className="kv-word__ta" lang="ta">
-              {w.ta}
-            </span>
-            {w.say && <span className="kv-word__say">{w.say}</span>}
-          </button>
-        ))}
-      </div>
+    <div className="space-y-3">
+      <div className="kv-olai-bundle" dir="ltr">
+        <span className="kv-olai-cord kv-olai-cord--start" aria-hidden="true" />
+        <span className="kv-olai-cord kv-olai-cord--end" aria-hidden="true" />
 
-      <div className="kv-leaf" dir="ltr" role="group" aria-label={t.lineTwo}>
-        {line2.map((w) => (
-          <button
-            key={w.id}
-            type="button"
-            className="kv-word"
-            aria-pressed={selectedId === w.id}
-            onClick={() => setSelectedId(selectedId === w.id ? null : w.id)}
-          >
-            <span className="kv-word__ta" lang="ta">
-              {w.ta}
-            </span>
-            {w.say && <span className="kv-word__say">{w.say}</span>}
-          </button>
-        ))}
+        <div className="kv-leaf kv-olai-strip" dir="ltr" role="group" aria-label={t.lineOne}>
+          {line1.map((w) => (
+            <button
+              key={w.id}
+              type="button"
+              className="kv-word kv-olai-word"
+              aria-pressed={selectedId === w.id}
+              onClick={() => setSelectedId(selectedId === w.id ? null : w.id)}
+            >
+              <span className="kv-word__ta" lang="ta">
+                {w.ta}
+              </span>
+              {w.say && <span className="kv-word__say">{w.say}</span>}
+            </button>
+          ))}
+        </div>
+
+        <div className="kv-leaf kv-olai-strip" dir="ltr" role="group" aria-label={t.lineTwo}>
+          {line2.map((w) => (
+            <button
+              key={w.id}
+              type="button"
+              className="kv-word kv-olai-word"
+              aria-pressed={selectedId === w.id}
+              onClick={() => setSelectedId(selectedId === w.id ? null : w.id)}
+            >
+              <span className="kv-word__ta" lang="ta">
+                {w.ta}
+              </span>
+              {w.say && <span className="kv-word__say">{w.say}</span>}
+            </button>
+          ))}
+        </div>
       </div>
 
       {selectedWord && (

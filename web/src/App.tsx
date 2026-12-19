@@ -386,7 +386,12 @@ export default function App() {
 
   return (
     <div className="relative min-h-dvh flex flex-col">
-      {mode !== 'listen' && <KalvettuGround />}
+      {mode !== 'listen' && (
+        <KalvettuGround
+          chapterNumber={chapterData.chapter_number}
+          bookNumber={chapterData.book_number}
+        />
+      )}
 
       {audioTrack && (
         <audio
