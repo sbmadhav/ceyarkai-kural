@@ -59,6 +59,62 @@
   line-height: 1.65;
 }
 
+/* Fixed stationary background while solid foreground cards scroll smoothly over it */
+.kv-fixed-ground {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: var(--olai);
+  background-image: repeating-linear-gradient(
+    0deg,
+    color-mix(in srgb, var(--venkalam) 4%, transparent) 0 1px,
+    transparent 1px 8px
+  );
+}
+
+.kv-fixed-ground__kolam {
+  position: absolute;
+  inset: 0;
+  background-color: var(--venkalam);
+  opacity: 0.085;
+  -webkit-mask: url(/design-system/kalvettu/motifs/kolam.svg) 0 0 / 56px 56px repeat;
+  mask: url(/design-system/kalvettu/motifs/kolam.svg) 0 0 / 56px 56px repeat;
+}
+
+/* Guarantee all foreground surfaces are 100% solid opaque and sit above the fixed ground */
+.kv-foreground {
+  position: relative;
+  z-index: 1;
+}
+
+.kv-card,
+.kv-leaf,
+.kv-word,
+.kv-gloss,
+.kv-slab,
+.kv-stage,
+.kv-player,
+.kv-bar {
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+}
+
+.kv-card {
+  background-color: var(--sangu);
+  box-shadow: var(--lift);
+}
+
+.kv-card p,
+.kv-slab p,
+.kv-leaf,
+h1,
+h2,
+h3 {
+  user-select: text;
+}
+
 /* Splash ink-sweep overlay and proportional layout (71.4% figure / 28.6% pedestal) */
 .kv-splash {
   min-block-size: 100dvh;

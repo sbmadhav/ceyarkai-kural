@@ -33,6 +33,7 @@ export interface PwaManifest {
 }
 
 export interface KuralLocaleScript {
+  t?: string;
   h: string;
   s: string;
   m: string;

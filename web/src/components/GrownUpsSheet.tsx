@@ -46,7 +46,7 @@ export const GrownUpsSheet: React.FC<GrownUpsSheetProps> = ({
 
   if (!open) return null;
 
-  const titleText = cleanDisplayTitle(kural.t);
+  const titleText = cleanDisplayTitle(script.t || kural.t);
   const shareUrl = `${window.location.origin}${buildKuralPath(kural.n, langCode)}`;
   const shareText = `${t.kural} ${formatNum(langCode, kural.n)}: ${titleText}\n\n${kural.l1}\n${kural.l2}\n\n${script.c}\n${shareUrl}`;
 

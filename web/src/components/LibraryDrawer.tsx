@@ -7,6 +7,7 @@ interface LibraryDrawerProps {
   open: boolean;
   onClose: () => void;
   chapters: ChapterSummary[];
+  localizedChapterTitles: string[] | null;
   activeChapter: number;
   activeKuralNum: number;
   completedKurals: number[];
@@ -32,6 +33,7 @@ export const LibraryDrawer: React.FC<LibraryDrawerProps> = ({
   open,
   onClose,
   chapters,
+  localizedChapterTitles,
   activeChapter,
   activeKuralNum,
   completedKurals,
@@ -50,9 +52,10 @@ export const LibraryDrawer: React.FC<LibraryDrawerProps> = ({
       // When typing a search query, search across ALL books (fixes D12)
       if (!q && bookFilter !== 0 && c.book !== bookFilter) return false;
       if (!q) return true;
-      return `chapter ${c.ch} ${c.en} ${c.ta} ${c.kStart} ${c.kEnd}`.toLowerCase().includes(q);
+      const locTitle = localizedChapterTitles?.[c.ch - 1] || c.en;
+      return `chapter ${c.ch} ${c.en} ${c.ta} ${locTitle} ${c.kStart} ${c.kEnd}`.toLowerCase().includes(q);
     });
-  }, [chapters, bookFilter, query]);
+  }, [chapters, localizedChapterTitles, bookFilter, query]);
 
   if (!open) return null;
 
@@ -184,7 +187,9 @@ export const LibraryDrawer: React.FC<LibraryDrawerProps> = ({
                   <div className="kv-text-verse-m text-mai" lang="ta" dir="ltr">
                     {c.ta}
                   </div>
-                  <div className="kv-text-body text-mai-soft">{c.en}</div>
+                  <div className="kv-text-body text-mai-soft">
+                    {localizedChapterTitles?.[c.ch - 1] || c.en}
+                  </div>
 
                   {/* 10-bead progress strip */}
                   <div className="flex items-center gap-1 pt-1" aria-hidden="true">

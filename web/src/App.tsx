@@ -43,6 +43,7 @@ function loadCompletedKurals(): number[] {
 export default function App() {
   const init = useMemo(getInitialParams, []);
   const [manifest, setManifest] = useState<PwaManifest | null>(null);
+  const [chapterTitles48, setChapterTitles48] = useState<Record<string, string[]> | null>(null);
   const [chapterData, setChapterData] = useState<ChapterData | null>(null);
   const [activeChapter, setActiveChapter] = useState<number>(init.chapter);
   const [activeKuralNum, setActiveKuralNum] = useState<number>(init.kural);
@@ -72,6 +73,10 @@ export default function App() {
     fetch('/data/manifest.json')
       .then((r) => r.json())
       .then((m: PwaManifest) => setManifest(m))
+      .catch(console.error);
+    fetch('/data/chapter-titles-48l.json')
+      .then((r) => r.json())
+      .then((ct: Record<string, string[]>) => setChapterTitles48(ct))
       .catch(console.error);
   }, []);
 
@@ -230,7 +235,8 @@ export default function App() {
   // Update document title per Kural & predictively prefetch neighbor audio/chapters
   useEffect(() => {
     if (!kural) return;
-    document.title = `${t.kural} ${formatNum(resolvedLang, kural.n)}: ${cleanDisplayTitle(kural.t)} · ${t.appName}`;
+    const locTitle = cleanDisplayTitle(kural.locales[resolvedLang]?.t || kural.t);
+    document.title = `${t.kural} ${formatNum(resolvedLang, kural.n)}: ${locTitle} · ${t.appName}`;
 
     const idleCb = (window as unknown as { requestIdleCallback?: (fn: () => void) => number }).requestIdleCallback;
     const prefetchNeighbors = () => {
@@ -359,25 +365,24 @@ export default function App() {
   const availableLocaleCodes = Object.keys(kural.locales);
   const audioCodesForKural = Object.keys(kural.audio);
   const completedSet = new Set(completedKurals);
+  const localizedChapterTitles = chapterTitles48?.[resolvedLang] || null;
+  const localizedChapterName =
+    localizedChapterTitles?.[chapterData.chapter_number - 1] ||
+    (resolvedLang === 'ta-IN' ? chapterData.chapter_tamil : chapterData.chapter_english);
   const bookName =
     chapterData.book_number === 1
       ? t.bookVirtue
       : chapterData.book_number === 2
         ? t.bookWealth
         : t.bookLove;
-  const displayTitle = cleanDisplayTitle(kural.t);
+  const displayTitle = cleanDisplayTitle(script.t || kural.t);
   const hasPicture = Boolean(kural.infographic);
   const hasAudio = Boolean(audioTrack);
   const canListen = narratedKuralsForLang.length > 0;
 
   return (
     <div className="relative min-h-dvh flex flex-col">
-      {mode !== 'listen' && (
-        <KalvettuGround
-          chapterNumber={chapterData.chapter_number}
-          bookNumber={chapterData.book_number}
-        />
-      )}
+      {mode !== 'listen' && <KalvettuGround />}
 
       {audioTrack && (
         <audio
@@ -395,7 +400,7 @@ export default function App() {
         />
       )}
 
-      {/* Kalvettu Granite App Bar (not sticky on phone, plinth rule underneath) */}
+      {/* Kalvettu Granite App Bar (solid foreground, no age text next to tabs) */}
       <header className="kv-bar">
         <a
           href={buildKuralPath(1, resolvedLang)}
@@ -405,7 +410,7 @@ export default function App() {
           }}
           className="kv-bar__brand"
         >
-          <BookMarkIcon className="w-6 h-6" />
+          <BookMarkIcon className="w-8 h-6" />
           <span>{t.brandShort}</span>
         </a>
 
@@ -417,7 +422,6 @@ export default function App() {
               onClick={() => handleModeChange('listen')}
             >
               <span>{t.modeListen}</span>
-              <span className="kv-text-caption hidden sm:inline">{t.ageListen}</span>
             </button>
           )}
           <button
@@ -426,7 +430,6 @@ export default function App() {
             onClick={() => handleModeChange('read')}
           >
             <span>{t.modeRead}</span>
-            <span className="kv-text-caption hidden sm:inline">{t.ageRead}</span>
           </button>
           <button
             type="button"
@@ -434,7 +437,6 @@ export default function App() {
             onClick={() => handleModeChange('make')}
           >
             <span>{t.modeMake}</span>
-            <span className="kv-text-caption hidden sm:inline">{t.ageMake}</span>
           </button>
         </nav>
 
@@ -502,9 +504,9 @@ export default function App() {
         />
       )}
 
-      {/* MODE 2: READ (ages 5 to 8) & MODE 3: MAKE (ages 9 to 12) */}
+      {/* MODE 2: READ & MODE 3: MAKE */}
       {mode !== 'listen' && (
-        <main className="w-full max-w-6xl mx-auto px-4 sm:px-8 py-6 sm:py-8 space-y-6 flex-1">
+        <main className="kv-foreground w-full max-w-6xl mx-auto px-4 sm:px-8 py-6 sm:py-8 space-y-6 flex-1">
           {mode === 'make' ? (
             <MakeView
               kural={kural}
@@ -515,16 +517,16 @@ export default function App() {
               onOpenGrownUps={() => setGrownUpsOpen(true)}
             />
           ) : (
-            <>
-              {/* Title Block + Garland Pager */}
-              <div className="space-y-4">
+            <article className="space-y-6">
+              {/* Solid Opaque Title + Garland Plate (never transparent over background) */}
+              <div className="kv-card space-y-4">
                 <div className="space-y-2">
                   <button
                     type="button"
                     onClick={() => setLibraryOpen(true)}
                     className="kv-btn kv-btn--quiet p-0 min-h-[44px] kv-text-caption text-mai-soft"
                   >
-                    {bookName} · {t.chapter} {formatNum(resolvedLang, chapterData.chapter_number)} · {chapterData.chapter_english} · {t.kural} {formatNum(resolvedLang, kural.n)}
+                    {bookName} · {t.chapter} {formatNum(resolvedLang, chapterData.chapter_number)} · {localizedChapterName} · {t.kural} {formatNum(resolvedLang, kural.n)}
                   </button>
                   <h1 className="kv-text-display-m lg:kv-text-display-l text-mai">
                     {displayTitle}
@@ -555,7 +557,7 @@ export default function App() {
                 </nav>
               </div>
 
-              {/* 2-Column Read Stage (1024px+): Start 480px (Stage + Your turn), End fluid (Words, Meaning, Story, Actions) */}
+              {/* 2-Column Read Stage (1024px+): Start 480px (Stage + Your turn), End fluid (Words, Story, What it means, Actions) */}
               <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,480px)_minmax(0,1fr)] gap-8 items-start">
                 {/* Start Column: Stage (or Slab for text-only) + Your turn */}
                 <div className="space-y-6">
@@ -593,11 +595,11 @@ export default function App() {
                       <div className="kv-plinth" />
                     </div>
                   ) : (
-                    /* Text-first default (Section 7.3): Granite Slab + Plinth + Read this one together */
+                    /* Text-first default: Granite Slab + Plinth + Read this one together */
                     <div className="space-y-3">
                       <div className="kv-slab">
                         <span className="kv-slab__label">
-                          {t.kural} {formatNum(resolvedLang, kural.n)} · {chapterData.chapter_english}
+                          {t.kural} {formatNum(resolvedLang, kural.n)} · {localizedChapterName}
                         </span>
                         <p className="kv-verse" lang="ta" dir="ltr">
                           {kural.l1}
@@ -620,21 +622,25 @@ export default function App() {
                     </div>
                   )}
 
-                  {/* Your turn (1 question, 3 options, clear text feedback) */}
+                  {/* Your turn (1 question, 3 localized chapter options, clear text feedback) */}
                   <section className="kv-card space-y-4" aria-label={t.yourTurn}>
                     <h2 className="kv-text-title text-mai">{t.yourTurn}</h2>
                     <p className="kv-text-body text-mai-soft">{t.yourTurnPrompt}</p>
                     <div className="flex flex-col gap-2">
                       {[
-                        chapterData.chapter_english,
-                        chapterData.chapter_number === 1 ? 'The Blessing of Rain' : 'The Praise of God',
-                        chapterData.chapter_number === 3 ? 'Domestic Life' : 'The Greatness of Ascetics',
+                        localizedChapterName,
+                        chapterData.chapter_number === 1
+                          ? localizedChapterTitles?.[1] || 'The Blessing of Rain'
+                          : localizedChapterTitles?.[0] || 'The Praise of God',
+                        chapterData.chapter_number === 3
+                          ? localizedChapterTitles?.[4] || 'Domestic Life'
+                          : localizedChapterTitles?.[2] || 'The Greatness of Ascetics',
                       ].map((opt, idx) => {
                         const chosen = quizChoice === idx;
                         const correct = idx === 0;
                         return (
                           <button
-                            key={opt}
+                            key={`${idx}-${opt}`}
                             type="button"
                             onClick={() => {
                               setQuizChoice(idx);
@@ -661,7 +667,7 @@ export default function App() {
                   </section>
                 </div>
 
-                {/* End Column: Word tiles -> What it means -> Story -> Actions */}
+                {/* End Column: Word tiles -> Story -> What it means -> Actions */}
                 <div className="space-y-6">
                   <KuralLeafTiles
                     kural={kural}
@@ -670,14 +676,7 @@ export default function App() {
                     onHearKural={hasAudio ? handleJumpToKuralAudio : undefined}
                   />
 
-                  {/* What it means: Takeaway once (display-m) + Meaning once */}
-                  <section className="kv-card space-y-3" aria-label={t.whatItMeans}>
-                    <h2 className="kv-text-title text-mai">{t.whatItMeans}</h2>
-                    <p className="kv-text-display-m text-mai">{script.c}</p>
-                    <p className="kv-text-body-l text-mai-soft max-w-[65ch]">{script.m}</p>
-                  </section>
-
-                  {/* Story: Full tale once (tapping a sentence seeks story audio) */}
+                  {/* Story comes BEFORE What it means */}
                   <section ref={storyCardRef} className="kv-card space-y-3" aria-label={t.story}>
                     <h2 className="kv-text-title text-mai">{displayTitle}</h2>
                     <p className="kv-text-body-l text-mai max-w-[65ch]">
@@ -699,8 +698,15 @@ export default function App() {
                     </p>
                   </section>
 
+                  {/* What it means (placed BELOW the story) */}
+                  <section className="kv-card space-y-3" aria-label={t.whatItMeans}>
+                    <h2 className="kv-text-title text-mai">{t.whatItMeans}</h2>
+                    <p className="kv-text-display-m text-mai">{script.c}</p>
+                    <p className="kv-text-body-l text-mai-soft max-w-[65ch]">{script.m}</p>
+                  </section>
+
                   {/* Actions */}
-                  <div className="flex flex-wrap items-center gap-3">
+                  <div className="kv-card flex flex-wrap items-center gap-3">
                     <button
                       type="button"
                       onClick={() => setGrownUpsOpen(true)}
@@ -723,8 +729,8 @@ export default function App() {
                     )}
                   </div>
 
-                  {/* Mobile previous/next bar for text-only kurals */}
-                  <div className="flex items-center justify-between gap-2 pt-2 lg:hidden">
+                  {/* Mobile previous/next bar */}
+                  <div className="kv-card flex items-center justify-between gap-2 lg:hidden">
                     <button
                       type="button"
                       disabled={kural.n <= 1}
@@ -747,7 +753,7 @@ export default function App() {
                   </div>
                 </div>
               </div>
-            </>
+            </article>
           )}
         </main>
       )}
@@ -788,6 +794,7 @@ export default function App() {
         open={libraryOpen}
         onClose={() => setLibraryOpen(false)}
         chapters={manifest.chapters}
+        localizedChapterTitles={localizedChapterTitles}
         activeChapter={activeChapter}
         activeKuralNum={kural.n}
         completedKurals={completedKurals}

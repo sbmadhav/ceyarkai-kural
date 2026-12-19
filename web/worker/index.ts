@@ -1,14 +1,10 @@
 /**
  * Cloudflare Worker for Thirukkural for kids of all ages.
  *
- * Serves the Vite SPA static assets via `env.ASSETS` and intercepts clean per-Kural URLs:
- *   - /kural/:id
- *   - /:lang/kural/:id
- *   - /chapter/:ch
- *
- * Streams `/index.html` through `HTMLRewriter` to inject per-Kural Open Graph & Twitter Card
- * metadata (title, Tamil couplet, takeaway, and Nano Banana illustration) so WhatsApp,
- * iMessage, X, and Slack unfurl rich per-Kural previews at the edge.
+ * - Serves dynamic `/sitemap.xml` covering all 1,330 Kurals and 133 chapters for Google/Bing SEO.
+ * - Intercepts `/`, `/kural/:id`, `/:lang/kural/:id`, and `/chapter/:ch` to inject rich
+ *   Open Graph, Twitter Card, hreflang alternates, and Schema.org JSON-LD (`WebSite`, `Article`,
+ *   `LearningResource`, `BreadcrumbList`) via streaming `HTMLRewriter`.
  */
 
 interface OgEntry {
@@ -39,23 +35,26 @@ async function getOgIndex(env: Env, origin: string): Promise<Record<string, OgEn
   return {};
 }
 
-function parseKuralFromPath(pathname: string): { kuralNum: number | null; lang: string } {
+function parseKuralFromPath(pathname: string): { kuralNum: number | null; lang: string; isHome: boolean } {
   const parts = pathname.split('/').filter(Boolean);
+  if (parts.length === 0) {
+    return { kuralNum: 1, lang: 'en-US', isHome: true };
+  }
   if (parts[0] === 'kural' && parts[1]) {
     const n = Number(parts[1]);
-    if (Number.isInteger(n) && n >= 1 && n <= 1330) return { kuralNum: n, lang: 'en-US' };
+    if (Number.isInteger(n) && n >= 1 && n <= 1330) return { kuralNum: n, lang: 'en-US', isHome: false };
   }
   if (parts.length >= 3 && parts[1] === 'kural') {
     const n = Number(parts[2]);
-    if (Number.isInteger(n) && n >= 1 && n <= 1330) return { kuralNum: n, lang: parts[0] };
+    if (Number.isInteger(n) && n >= 1 && n <= 1330) return { kuralNum: n, lang: parts[0], isHome: false };
   }
   if (parts[0] === 'chapter' && parts[1]) {
     const ch = Number(parts[1]);
     if (Number.isInteger(ch) && ch >= 1 && ch <= 133) {
-      return { kuralNum: (ch - 1) * 10 + 1, lang: 'en-US' };
+      return { kuralNum: (ch - 1) * 10 + 1, lang: 'en-US', isHome: false };
     }
   }
-  return { kuralNum: null, lang: 'en-US' };
+  return { kuralNum: null, lang: 'en-US', isHome: false };
 }
 
 function escapeAttr(val: string): string {
@@ -66,12 +65,40 @@ function escapeAttr(val: string): string {
     .replace(/>/g, '&gt;');
 }
 
+function buildSitemapXml(origin: string): string {
+  const today = '2026-12-18';
+  const urls: string[] = [
+    `<url><loc>${origin}/</loc><lastmod>${today}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>`,
+  ];
+  for (let ch = 1; ch <= 133; ch++) {
+    urls.push(
+      `<url><loc>${origin}/chapter/${ch}</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>`
+    );
+  }
+  for (let k = 1; k <= 1330; k++) {
+    const prio = k === 1 || k === 11 || k === 24 || k === 30 ? '0.9' : '0.7';
+    urls.push(
+      `<url><loc>${origin}/kural/${k}</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>${prio}</priority></url>`
+    );
+  }
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>`;
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
-    const { kuralNum, lang } = parseKuralFromPath(url.pathname);
 
-    // Non-Kural routes fall straight through to static assets / SPA fallback
+    if (url.pathname === '/sitemap.xml') {
+      return new Response(buildSitemapXml(url.origin), {
+        status: 200,
+        headers: {
+          'Content-Type': 'application/xml; charset=utf-8',
+          'Cache-Control': 'public, max-age=3600, s-maxage=86400',
+        },
+      });
+    }
+
+    const { kuralNum, lang, isHome } = parseKuralFromPath(url.pathname);
     if (!kuralNum) {
       return env.ASSETS.fetch(request);
     }
@@ -83,21 +110,72 @@ export default {
     const entry = ogIndex[String(kuralNum)];
     if (!entry) return indexRes;
 
-    const pageTitle = `Kural ${kuralNum}: ${entry.t} · Thirukkural for kids of all ages`;
-    const description = `${entry.l1} / ${entry.l2}: ${entry.c}`;
-    const canonicalUrl =
-      lang === 'en-US'
+    const chapterNum = Math.floor((kuralNum - 1) / 10) + 1;
+    const pageTitle = isHome
+      ? 'Thirukkural for kids of all ages · 1,330 Tamil Kurals in 48 Languages'
+      : `Thirukkural ${kuralNum} (திருக்குறள் ${kuralNum}): ${entry.t} · Thirukkural for kids of all ages`;
+    const description = isHome
+      ? 'Explore all 1,330 Thirukkural couplets by Thiruvalluvar as kid-friendly stories with Tamil pronunciation, meanings, and audio in 48 languages.'
+      : `${entry.l1} / ${entry.l2}: ${entry.c}`;
+    const canonicalUrl = isHome
+      ? `${url.origin}/`
+      : lang === 'en-US'
         ? `${url.origin}/kural/${kuralNum}`
         : `${url.origin}/${encodeURIComponent(lang)}/kural/${kuralNum}`;
-    const imageUrl = entry.img
-      ? `${url.origin}${entry.img}`
-      : `${url.origin}/icon.svg`;
+    const imageUrl = entry.img ? `${url.origin}${entry.img}` : `${url.origin}/icon.svg`;
 
-    const ogTags = [
+    const jsonLd = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'WebSite',
+          name: 'Thirukkural for kids of all ages',
+          alternateName: 'திருக்குறள்',
+          url: `${url.origin}/`,
+          inLanguage: lang,
+        },
+        {
+          '@type': 'Article',
+          headline: pageTitle,
+          description,
+          image: imageUrl,
+          inLanguage: lang,
+          author: {
+            '@type': 'Person',
+            name: 'Thiruvalluvar',
+            alternateName: 'திருவள்ளுவர்',
+          },
+          about: ['Thirukkural', 'திருக்குறள்', 'Tamil literature', `Kural ${kuralNum}`, `Chapter ${chapterNum}`],
+          mainEntityOfPage: canonicalUrl,
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Thirukkural', item: `${url.origin}/` },
+            { '@type': 'ListItem', position: 2, name: `Chapter ${chapterNum}`, item: `${url.origin}/chapter/${chapterNum}` },
+            { '@type': 'ListItem', position: 3, name: `Kural ${kuralNum}`, item: `${url.origin}/kural/${kuralNum}` },
+          ],
+        },
+      ],
+    };
+
+    const hreflangs = [
+      `<link rel="alternate" hreflang="x-default" href="${escapeAttr(`${url.origin}/kural/${kuralNum}`)}" />`,
+      `<link rel="alternate" hreflang="en" href="${escapeAttr(`${url.origin}/kural/${kuralNum}`)}" />`,
+      `<link rel="alternate" hreflang="ta" href="${escapeAttr(`${url.origin}/ta-IN/kural/${kuralNum}`)}" />`,
+      `<link rel="alternate" hreflang="hi" href="${escapeAttr(`${url.origin}/hi-IN/kural/${kuralNum}`)}" />`,
+      `<link rel="alternate" hreflang="ar" href="${escapeAttr(`${url.origin}/ar-XA/kural/${kuralNum}`)}" />`,
+      `<link rel="alternate" hreflang="es" href="${escapeAttr(`${url.origin}/es-US/kural/${kuralNum}`)}" />`,
+    ].join('\n    ');
+
+    const headInjection = [
       `<link rel="canonical" href="${escapeAttr(canonicalUrl)}" />`,
+      hreflangs,
       `<meta name="description" content="${escapeAttr(description)}" />`,
-      `<meta property="og:type" content="article" />`,
+      `<meta name="keywords" content="${escapeAttr(`Thirukkural, திருக்குறள், Thiruvalluvar, Kural ${kuralNum}, Tamil wisdom, kids stories, 48 languages`)}" />`,
+      `<meta property="og:type" content="${isHome ? 'website' : 'article'}" />`,
       `<meta property="og:site_name" content="Thirukkural for kids of all ages" />`,
+      `<meta property="og:locale" content="${escapeAttr(lang.replace('-', '_'))}" />`,
       `<meta property="og:title" content="${escapeAttr(pageTitle)}" />`,
       `<meta property="og:description" content="${escapeAttr(description)}" />`,
       `<meta property="og:url" content="${escapeAttr(canonicalUrl)}" />`,
@@ -106,6 +184,7 @@ export default {
       `<meta name="twitter:title" content="${escapeAttr(pageTitle)}" />`,
       `<meta name="twitter:description" content="${escapeAttr(description)}" />`,
       `<meta name="twitter:image" content="${escapeAttr(imageUrl)}" />`,
+      `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`,
     ].join('\n    ');
 
     const rewritten = new HTMLRewriter()
@@ -116,7 +195,7 @@ export default {
       })
       .on('head', {
         element(el) {
-          el.append(`\n    ${ogTags}\n  `, { html: true });
+          el.append(`\n    ${headInjection}\n  `, { html: true });
         },
       })
       .transform(indexRes);
