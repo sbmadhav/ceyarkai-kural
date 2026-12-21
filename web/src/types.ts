@@ -34,6 +34,7 @@ export interface PwaManifest {
 
 export interface KuralLocaleScript {
   t?: string;
+  ct?: string;
   h: string;
   s: string;
   m: string;

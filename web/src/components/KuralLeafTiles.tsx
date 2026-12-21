@@ -10,28 +10,18 @@ interface KuralLeafTilesProps {
   onHearKural?: () => void;
 }
 
-interface WordPair {
-  id: string;
-  ta: string;
-  say: string;
-}
-
-function splitSyllables(guide: string, line1Len: number, line2Len: number): [string[], string[]] {
-  const cleaned = guide.replace(/\(.*?\)/g, '').trim();
-  const parts = cleaned.split(/\s*[/|]\s*/);
-  const raw1 = (parts[0] || '').split(/\s+/).filter(Boolean);
-  const raw2 = (parts[1] || '').split(/\s+/).filter(Boolean);
-  const l1 = Array.from({ length: line1Len }, (_, i) => raw1[i] || '');
-  const l2 = Array.from({ length: line2Len }, (_, i) => raw2[i] || '');
-  return [l1, l2];
-}
+const HOW_TO_SAY_LABELS: Record<string, { show: string; hide: string; tapHint: string }> = {
+  'en-US': { show: 'How to say it', hide: 'Hide pronunciation', tapHint: 'Tap any Tamil word to hear it' },
+  'ta-IN': { show: 'உச்சரிப்பு', hide: 'உச்சரிப்பை மறை', tapHint: 'எந்தச் சொல்லையும் தொட்டுக் கேளுங்கள்' },
+  'mr-IN': { show: 'कसं वाचायचं', hide: 'उच्चार लपवा', tapHint: 'कोणत्याही तमिळ शब्दावर टॅप करून ऐका' },
+  'hi-IN': { show: 'कैसे बोलें', hide: 'उच्चारण छिपाएँ', tapHint: 'सुनने के लिए किसी भी तमिल शब्द पर टैप करें' },
+};
 
 /**
- * Kalvettu Palm-Leaf Strips & Word Tiles (Section 6.4):
- * - Always dir="ltr" (Tamil island)
- * - Uses exact l1 / l2 from data (never re-splits the couplet)
- * - Tiles size to their word and wrap; Tamil never clips or breaks mid-word
- * - Selecting a word opens the .kv-gloss row with <bdi lang="ta"> and a 48px "Hear this word" button
+ * Clean Aged Olai Chuvadi Couplet Card:
+ * - Clean 2-line Tamil couplet on aged palm-leaf strips (always dir="ltr"), each word gently tappable to hear it
+ * - Crisp kid-simple translation in the chosen language right underneath
+ * - Tiny optional "How to say it" toggle for phonetic syllables (no heavy boxed grid clutter)
  */
 export const KuralLeafTiles: React.FC<KuralLeafTilesProps> = ({
   kural,
@@ -40,27 +30,27 @@ export const KuralLeafTiles: React.FC<KuralLeafTilesProps> = ({
   onHearKural,
 }) => {
   const t = getUiStrings(langCode);
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const labels = HOW_TO_SAY_LABELS[langCode] || HOW_TO_SAY_LABELS['en-US'];
+  const [showPronunciation, setShowPronunciation] = useState<boolean>(false);
+  const [activeWord, setActiveWord] = useState<string | null>(null);
 
   const [line1, line2] = useMemo(() => {
     const w1 = kural.l1.trim().split(/\s+/).filter(Boolean);
     const w2 = kural.l2.trim().split(/\s+/).filter(Boolean);
-    const [s1, s2] = splitSyllables(script.p || kural.syl || '', w1.length, w2.length);
-    const pairs1: WordPair[] = w1.map((ta, i) => ({ id: `l1-${i}`, ta, say: s1[i] || '' }));
-    const pairs2: WordPair[] = w2.map((ta, i) => ({ id: `l2-${i}`, ta, say: s2[i] || '' }));
-    return [pairs1, pairs2];
-  }, [kural.l1, kural.l2, kural.syl, script.p]);
+    return [w1, w2];
+  }, [kural.l1, kural.l2]);
 
-  const allWords = useMemo(() => [...line1, ...line2], [line1, line2]);
-  const selectedWord = allWords.find((w) => w.id === selectedId) || null;
+  const translatedCouplet = (script.ct || script.c || '').trim();
+  const phoneticGuide = (script.p || kural.syl || '').trim();
 
   const speakWord = (word: string) => {
+    setActiveWord(word);
     if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       try {
         window.speechSynthesis.cancel();
         const utter = new SpeechSynthesisUtterance(word);
         utter.lang = 'ta-IN';
-        utter.rate = 0.85;
+        utter.rate = 0.82;
         window.speechSynthesis.speak(utter);
         return;
       } catch {
@@ -71,68 +61,70 @@ export const KuralLeafTiles: React.FC<KuralLeafTilesProps> = ({
   };
 
   return (
-    <div className="space-y-3">
-      <div className="kv-olai-bundle" dir="ltr">
-        <div className="kv-leaf kv-olai-strip kv-olai-strip--top" dir="ltr" role="group" aria-label={t.lineOne}>
-          <span className="kv-olai-stitch kv-olai-stitch--start kv-olai-stitch--down" aria-hidden="true" />
-          <span className="kv-olai-stitch kv-olai-stitch--end kv-olai-stitch--down" aria-hidden="true" />
-          {line1.map((w) => (
+    <section className="space-y-3" aria-label={t.kural}>
+      {/* Aged Olai Chuvadi palm-leaf strip holding the clean 2-line Tamil couplet */}
+      <div className="kv-olai-manuscript" dir="ltr">
+        <div className="kv-olai-line" role="group" aria-label={t.lineOne}>
+          {line1.map((word, idx) => (
             <button
-              key={w.id}
+              key={`l1-${idx}`}
               type="button"
-              className="kv-word kv-olai-word"
-              aria-pressed={selectedId === w.id}
-              onClick={() => setSelectedId(selectedId === w.id ? null : w.id)}
+              onClick={() => speakWord(word)}
+              className={`kv-olai-token ${activeWord === word ? 'is-active' : ''}`}
+              lang="ta"
             >
-              <span className="kv-word__ta" lang="ta">
-                {w.ta}
-              </span>
-              {w.say && <span className="kv-word__say">{w.say}</span>}
+              {word}
             </button>
           ))}
         </div>
 
-        <div className="kv-leaf kv-olai-strip kv-olai-strip--bottom" dir="ltr" role="group" aria-label={t.lineTwo}>
-          <span className="kv-olai-stitch kv-olai-stitch--start kv-olai-stitch--up" aria-hidden="true" />
-          <span className="kv-olai-stitch kv-olai-stitch--end kv-olai-stitch--up" aria-hidden="true" />
-          {line2.map((w) => (
+        <div className="kv-olai-line" role="group" aria-label={t.lineTwo}>
+          {line2.map((word, idx) => (
             <button
-              key={w.id}
+              key={`l2-${idx}`}
               type="button"
-              className="kv-word kv-olai-word"
-              aria-pressed={selectedId === w.id}
-              onClick={() => setSelectedId(selectedId === w.id ? null : w.id)}
+              onClick={() => speakWord(word)}
+              className={`kv-olai-token ${activeWord === word ? 'is-active' : ''}`}
+              lang="ta"
             >
-              <span className="kv-word__ta" lang="ta">
-                {w.ta}
-              </span>
-              {w.say && <span className="kv-word__say">{w.say}</span>}
+              {word}
             </button>
           ))}
         </div>
       </div>
 
-      {selectedWord && (
-        <div className="kv-gloss">
-          <button
-            type="button"
-            onClick={() => speakWord(selectedWord.ta)}
-            className="kv-gloss__say"
-            aria-label={t.hearThisWord}
-          >
-            <Volume2 className="w-5 h-5" />
-          </button>
-          <div className="space-y-0.5 min-w-0">
-            <div className="kv-text-label">
-              <bdi lang="ta">{selectedWord.ta}</bdi>
-              {selectedWord.say ? ` · ${selectedWord.say}` : ''}
-            </div>
-            <div className="kv-text-caption text-mai-soft">
-              {t.hearThisWord}
-            </div>
+      {/* Crisp kid-friendly translation in the user's chosen language right underneath */}
+      {translatedCouplet && (
+        <div className="kv-card px-5 py-4 space-y-2">
+          <p className="kv-text-body-l text-mai font-semibold">
+            {translatedCouplet}
+          </p>
+
+          <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <span className="kv-text-caption text-mai-soft inline-flex items-center gap-1.5">
+              <Volume2 className="w-3.5 h-3.5 text-venkalam" />
+              <span>{labels.tapHint}</span>
+            </span>
+
+            {phoneticGuide && langCode !== 'ta-IN' && (
+              <button
+                type="button"
+                onClick={() => setShowPronunciation((v) => !v)}
+                className="kv-btn kv-btn--quiet text-sm"
+                aria-expanded={showPronunciation}
+              >
+                {showPronunciation ? labels.hide : labels.show}
+              </button>
+            )}
           </div>
+
+          {showPronunciation && phoneticGuide && (
+            <p className="kv-text-caption text-mai-soft bg-olai px-3 py-2 rounded-kv-tile border border-line">
+              {phoneticGuide}
+            </p>
+          )}
         </div>
       )}
-    </div>
+    </section>
   );
 };

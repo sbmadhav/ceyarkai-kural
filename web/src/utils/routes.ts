@@ -36,6 +36,7 @@ export function normalizeLangSegment(raw: string | null | undefined): string | n
 }
 
 export interface ParsedRoute {
+  isHome: boolean;
   kural: number;
   chapter: number;
   lang: string;
@@ -44,6 +45,7 @@ export interface ParsedRoute {
 
 /**
  * Parses clean per-Kural URLs:
+ *   / -> visual Home page (unless ?kural= is provided)
  *   /kural/:id
  *   /:lang/kural/:id
  *   /chapter/:ch
@@ -63,6 +65,7 @@ export function parseAppRoute(
   const mode: AgeMode = rawMode === 'listen' || rawMode === 'make' ? rawMode : 'read';
 
   const parts = pathname.split('/').filter(Boolean);
+  let isHome = false;
 
   if (parts[0] === 'kural' && parts[1]) {
     const n = Number(parts[1]);
@@ -77,10 +80,15 @@ export function parseAppRoute(
     if (Number.isInteger(ch) && ch >= 1 && ch <= 133) kural = (ch - 1) * 10 + 1;
   } else {
     const qk = Number(params.get('kural'));
-    if (Number.isInteger(qk) && qk >= 1 && qk <= 1330) kural = qk;
+    if (Number.isInteger(qk) && qk >= 1 && qk <= 1330) {
+      kural = qk;
+    } else if (parts.length === 0) {
+      isHome = true;
+    }
   }
 
   return {
+    isHome,
     kural,
     chapter: Math.floor((kural - 1) / 10) + 1,
     lang,

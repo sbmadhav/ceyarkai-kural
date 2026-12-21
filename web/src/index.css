@@ -44,14 +44,57 @@
   src: url("/fonts/baloo-thambi-2-tamil-600.woff2") format("woff2");
 }
 
-/* Soft, rounded Kalvettu typography & corner softness */
-:root {
+/* Sunlit Modern Family Storybook palette (day) + cozy Bedtime (night) */
+:root,
+:root[data-theme="day"] {
+  --olai: #fffaf0;
+  --olai-deep: #f6e7c8;
+  --sangu: #ffffff;
+  --mai: #2b2118;
+  --mai-soft: #6b5847;
+  --line: #ebd9b5;
+  --line-strong: #c8ab76;
+  --karungal: #fff3d6;
+  --karungal-raised: #f3e0b8;
+  --on-karungal: #2b2118;
+  --on-karungal-soft: #6b5847;
+  --karungal-line: #c8ab76;
+  --kaavi: #d9532f;
+  --on-kaavi: #ffffff;
+  --manjal: #f5b301;
+  --on-manjal: #2b2118;
+  --manjal-wash: #fff0c2;
+  --venkalam: #9a6d2a;
+  --patina: #1f7a6e;
+  --lift: 0 8px 24px color-mix(in srgb, #9a6d2a 11%, transparent);
   --font-display: "Fredoka", "Baloo Thambi 2", "Amiri", "Noto Sans", ui-rounded, system-ui, sans-serif;
   --font-verse: "Baloo Thambi 2", "Tiro Tamil", "Noto Sans Tamil", ui-rounded, sans-serif;
   --font-text: "Nunito", "Baloo Thambi 2", "Noto Sans Arabic", "Noto Sans Tamil", "Noto Sans", ui-rounded, system-ui, sans-serif;
-  --radius-leaf: 12px;
-  --radius-tile: 14px;
-  --radius-card: 20px;
+  --radius-leaf: 16px;
+  --radius-tile: 16px;
+  --radius-card: 24px;
+}
+
+:root[data-theme="night"] {
+  --olai: #1f1b18;
+  --olai-deep: #2b2622;
+  --sangu: #332d28;
+  --mai: #f1e5c4;
+  --mai-soft: #cdbb98;
+  --line: #4a4038;
+  --line-strong: #9a8d78;
+  --karungal: #141210;
+  --karungal-raised: #262220;
+  --on-karungal: #f1e5c4;
+  --on-karungal-soft: #b5a68a;
+  --karungal-line: #7d766b;
+  --kaavi: #e07a52;
+  --on-kaavi: #211812;
+  --manjal: #f0b93a;
+  --on-manjal: #211812;
+  --manjal-wash: #4a3a14;
+  --venkalam: #c9a24e;
+  --patina: #6fb5a8;
 }
 
 /* Kalvettu tokens mapped into Tailwind v4 utilities (tokens only, zero stray palette classes) */
@@ -155,123 +198,139 @@
   }
 }
 
-/* Authentic aged Olai Chuvadi (cured palm-leaf manuscript bundle) */
-.kv-olai-bundle {
+/* Home hero & kid-friendly topic cards */
+.kv-home-hero {
+  background: linear-gradient(
+    135deg,
+    var(--sangu) 0%,
+    color-mix(in srgb, var(--manjal-wash) 45%, var(--sangu)) 100%
+  );
+  border: 1.5px solid var(--line);
+}
+
+.kv-home-play-badge {
+  position: absolute;
+  inset-block-end: 12px;
+  inset-inline-end: 12px;
+  display: grid;
+  place-items: center;
+  inline-size: 52px;
+  block-size: 52px;
+  border-radius: 50%;
+  background: var(--manjal);
+  color: var(--on-manjal);
+  border: 2px solid var(--mai);
+  box-shadow: var(--lift);
+}
+
+.kv-topic-card {
+  transition: transform 160ms ease-out, border-color 160ms ease-out;
+}
+
+.kv-topic-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--venkalam);
+}
+
+/* Sunlit stage card for Kural artwork + player */
+.kv-stage {
+  border: 1.5px solid var(--line);
+  box-shadow: var(--lift);
+}
+
+.kv-bar {
+  border-block-end: 1.5px solid var(--line);
+}
+
+/* Clean, natural aged Olai Chuvadi manuscript holding the 2-line Tamil couplet */
+.kv-olai-manuscript {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-}
-
-.kv-olai-strip {
-  padding-block: 12px;
-  padding-inline: 34px;
-  gap: 6px;
-  overflow: visible;
-  border-radius: 22px / 14px;
+  gap: 8px;
+  padding-block: 18px;
+  padding-inline: 38px;
+  border-radius: 26px / 16px;
   border: 1.5px solid color-mix(in srgb, var(--venkalam) 52%, var(--line-strong));
   background-color: var(--olai-deep);
   background-image:
     repeating-linear-gradient(
       0deg,
-      color-mix(in srgb, var(--venkalam) 9%, transparent) 0 1px,
+      color-mix(in srgb, var(--venkalam) 8%, transparent) 0 1px,
       transparent 1px 4px
     ),
     repeating-linear-gradient(
       0deg,
-      color-mix(in srgb, var(--mai) 4%, transparent) 0 1px,
-      transparent 1px 11px
+      color-mix(in srgb, var(--mai) 3.5%, transparent) 0 1px,
+      transparent 1px 12px
     ),
     linear-gradient(
       180deg,
-      color-mix(in srgb, var(--venkalam) 18%, transparent) 0%,
-      color-mix(in srgb, var(--olai) 22%, transparent) 22%,
-      transparent 55%,
-      color-mix(in srgb, var(--venkalam) 20%, transparent) 100%
+      color-mix(in srgb, var(--venkalam) 16%, transparent) 0%,
+      color-mix(in srgb, var(--sangu) 25%, transparent) 24%,
+      transparent 58%,
+      color-mix(in srgb, var(--venkalam) 18%, transparent) 100%
     ),
     linear-gradient(
       90deg,
-      color-mix(in srgb, var(--venkalam) 22%, transparent) 0%,
-      transparent 9%,
-      transparent 91%,
-      color-mix(in srgb, var(--venkalam) 22%, transparent) 100%
+      color-mix(in srgb, var(--venkalam) 20%, transparent) 0%,
+      transparent 8%,
+      transparent 92%,
+      color-mix(in srgb, var(--venkalam) 20%, transparent) 100%
     );
   box-shadow:
-    inset 0 2px 4px color-mix(in srgb, var(--mai) 14%, transparent),
-    inset 0 -2px 4px color-mix(in srgb, var(--venkalam) 22%, transparent),
+    inset 0 2px 4px color-mix(in srgb, var(--mai) 12%, transparent),
+    inset 0 -2px 4px color-mix(in srgb, var(--venkalam) 20%, transparent),
     0 4px 0 -1px color-mix(in srgb, var(--olai-deep) 88%, var(--venkalam)),
-    0 5px 0 -1px color-mix(in srgb, var(--venkalam) 45%, transparent),
+    0 5px 0 -1px color-mix(in srgb, var(--venkalam) 42%, transparent),
     var(--lift);
 }
 
-.kv-olai-strip::before,
-.kv-olai-strip::after {
-  inline-size: 12px;
-  block-size: 12px;
-  inset-block-start: calc(50% - 6px);
-  z-index: 2;
-  background: var(--karungal);
-  border: 1.5px solid color-mix(in srgb, var(--venkalam) 70%, var(--mai));
-  box-shadow: inset 0 2px 3px color-mix(in srgb, var(--mai) 50%, transparent);
-}
-
-.kv-olai-strip::before {
-  inset-inline-start: 11px;
-}
-
-.kv-olai-strip::after {
-  inset-inline-end: 11px;
-}
-
-/* Hole-anchored binding cord: mathematically connects Strip 1 hole center to Strip 2 hole center regardless of row wrapping */
-.kv-olai-stitch {
+.kv-olai-manuscript::before,
+.kv-olai-manuscript::after {
+  content: "";
   position: absolute;
-  inline-size: 3px;
-  z-index: 3;
-  pointer-events: none;
-  border-radius: 999px;
-  background: repeating-linear-gradient(
-    -35deg,
-    var(--venkalam) 0 3px,
-    color-mix(in srgb, var(--olai-deep) 60%, var(--venkalam)) 3px 6px
-  );
-  box-shadow: 0 1px 2px color-mix(in srgb, var(--mai) 30%, transparent);
+  inline-size: 13px;
+  block-size: 13px;
+  border-radius: 50%;
+  inset-block-start: calc(50% - 6.5px);
+  background: var(--olai);
+  border: 2px solid color-mix(in srgb, var(--venkalam) 72%, var(--mai));
+  box-shadow: inset 0 2px 3px color-mix(in srgb, var(--mai) 35%, transparent);
 }
 
-.kv-olai-stitch--start {
-  inset-inline-start: 15.5px;
+.kv-olai-manuscript::before {
+  inset-inline-start: 12px;
 }
 
-.kv-olai-stitch--end {
-  inset-inline-end: 15.5px;
+.kv-olai-manuscript::after {
+  inset-inline-end: 12px;
 }
 
-.kv-olai-stitch--down {
-  inset-block-start: 50%;
-  block-size: calc(50% + 14px);
+.kv-olai-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
 }
 
-.kv-olai-stitch--up {
-  inset-block-start: -2px;
-  block-size: calc(50% + 2px);
+.kv-olai-token {
+  border: 0;
+  background: transparent;
+  padding-block: 3px;
+  padding-inline: 6px;
+  border-radius: 8px;
+  color: var(--mai);
+  font: var(--text-verse-l);
+  font-size: clamp(19px, 2.2vw, 24px);
+  line-height: 1.45;
+  cursor: pointer;
+  transition: background-color 140ms ease-out;
 }
 
-.kv-olai-word {
-  min-block-size: 68px;
-  padding-block: 8px;
-  padding-inline: 10px;
-  background: color-mix(in srgb, var(--sangu) 90%, var(--olai));
-  border: 1.5px solid color-mix(in srgb, var(--venkalam) 35%, var(--line));
-  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--sangu) 85%, transparent);
-}
-
-.kv-olai-word .kv-word__ta {
-  font-size: clamp(16px, 1.35vw, 20px);
-}
-
-.kv-olai-word[aria-pressed="true"] {
-  background: var(--manjal);
-  border-color: var(--mai);
+.kv-olai-token:hover,
+.kv-olai-token.is-active {
+  background: var(--manjal-wash);
 }
 
 /* Guarantee all foreground surfaces are 100% solid opaque and sit above the fixed ground */
