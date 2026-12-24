@@ -19,7 +19,7 @@ import { ListenView } from './components/ListenView';
 import { MakeView } from './components/MakeView';
 import { SavedView } from './components/SavedView';
 import { VoiceModeToggle } from './components/VoiceModeToggle';
-import { getTodaysStarterKural } from './data/starterTopics';
+import { getDailyKuralId } from './utils/dailyKural';
 import { cleanDisplayTitle, getCssToken, getReelStrings, getUiStrings } from './utils/i18n';
 import {
   loadSavedKurals,
@@ -50,7 +50,7 @@ function hasExplicitUrlLang(pathname: string, search: string): boolean {
 }
 
 function getInitialParams() {
-  const defaultK = Number(localStorage.getItem('kural_last') || '') || getTodaysStarterKural();
+  const defaultK = getDailyKuralId();
   const savedLang = localStorage.getItem('kural_lang') || 'en-US';
   const rawSavedMode = localStorage.getItem('kural_mode') || 'read';
   const savedMode: AgeMode = rawSavedMode === 'listen' || rawSavedMode === 'make' ? rawSavedMode : 'read';
