@@ -21,6 +21,7 @@ import { SavedView } from './components/SavedView';
 import { InstallAppSheet } from './components/InstallAppSheet';
 import { VoiceModeToggle } from './components/VoiceModeToggle';
 import { getDailyKuralId } from './utils/dailyKural';
+import { getAdjacentKuralNum } from './data/starterTopics';
 import { cleanDisplayTitle, getCssToken, getReelStrings, getUiStrings } from './utils/i18n';
 import { usePwaInstall } from './utils/usePwaInstall';
 import {
@@ -128,6 +129,7 @@ export default function App() {
   const userPausedRef = useRef<boolean>(false);
   const splashUnlockedUrlRef = useRef<string | null>(null);
   const justUnlockedAtRef = useRef<number>(0);
+  const chapterCacheRef = useRef<Map<number, ChapterData>>(new Map());
 
   useEffect(() => {
     fetch('/data/manifest.json')
@@ -141,16 +143,30 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    const cached = chapterCacheRef.current.get(activeChapter);
+    if (cached) {
+      setChapterData(cached);
+      if (!cached.kurals.some((k) => k.n === activeKuralNum) && cached.kurals.length > 0) {
+        setActiveKuralNum(cached.kurals[0].n);
+      }
+      return;
+    }
+    let cancelled = false;
     const padded = String(activeChapter).padStart(3, '0');
     fetch(`/data/chapters/ch_${padded}.json`)
       .then((r) => r.json())
       .then((d: ChapterData) => {
+        chapterCacheRef.current.set(activeChapter, d);
+        if (cancelled) return;
         setChapterData(d);
         if (!d.kurals.some((k) => k.n === activeKuralNum) && d.kurals.length > 0) {
           setActiveKuralNum(d.kurals[0].n);
         }
       })
       .catch(console.error);
+    return () => {
+      cancelled = true;
+    };
   }, [activeChapter]);
 
   // Persist state & sync clean per-Kural URL (/kural/:id or /:lang/kural/:id)
@@ -306,16 +322,32 @@ export default function App() {
     attemptAutoplay(el, true);
   }, [activeKuralNum, effectiveAudioUrl, showSplash, showLangSplash]);
 
-  // Retry autoplay when tab becomes visible again if user has not manually paused
+  // Stop audio immediately when user moves out of the app (tab switch, Home Screen, app switcher, lock)
   useEffect(() => {
+    const pauseOnLeave = () => {
+      const el = audioRef.current;
+      if (el && !el.paused) {
+        userPausedRef.current = true;
+        el.pause();
+      }
+      setAudioStatus((prev) => (prev === 'ended' ? 'ended' : 'paused'));
+    };
+
     const onVisibilityChange = () => {
-      if (document.visibilityState === 'visible') {
-        attemptAutoplay(audioRef.current, false);
+      if (document.hidden || document.visibilityState === 'hidden') {
+        pauseOnLeave();
       }
     };
+
     document.addEventListener('visibilitychange', onVisibilityChange);
-    return () => document.removeEventListener('visibilitychange', onVisibilityChange);
-  }, [showSplash, showLangSplash, effectiveAudioUrl, playbackRate]);
+    window.addEventListener('pagehide', pauseOnLeave);
+    document.addEventListener('freeze', pauseOnLeave);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisibilityChange);
+      window.removeEventListener('pagehide', pauseOnLeave);
+      document.removeEventListener('freeze', pauseOnLeave);
+    };
+  }, []);
 
   // Unlock autoplay on the very first user micro-interaction anywhere on the page
   useEffect(() => {
@@ -469,26 +501,33 @@ export default function App() {
     const title = cleanDisplayTitle(loc?.t || kural.t);
     document.title = `${t.kural} ${kural.n}: ${title} · ${t.appName}`;
 
-    const neighborNums = [kural.n + 1, kural.n - 1].filter((n) => n >= 1 && n <= 1330);
+    const neighborNums = Array.from(
+      new Set([getAdjacentKuralNum(kural.n, 1), getAdjacentKuralNum(kural.n, -1)])
+    );
     const idleCb = (window as unknown as { requestIdleCallback?: (cb: () => void) => number }).requestIdleCallback;
     const prefetchNeighbors = () => {
       neighborNums.forEach((n) => {
         const ch = Math.floor((n - 1) / 10) + 1;
-        if (ch !== activeChapter) {
+        const cachedCh = chapterCacheRef.current.get(ch);
+        if (!cachedCh) {
           const padded = String(ch).padStart(3, '0');
-          fetch(`/data/chapters/ch_${padded}.json`).catch(() => {});
-        }
-      });
-      if (chapterData) {
-        neighborNums.forEach((n) => {
-          const item = chapterData.kurals.find((x) => x.n === n);
+          fetch(`/data/chapters/ch_${padded}.json`)
+            .then((r) => r.json())
+            .then((d: ChapterData) => {
+              chapterCacheRef.current.set(ch, d);
+              const item = d.kurals.find((x) => x.n === n);
+              const track = item?.audio[resolvedLang];
+              const url = resolveAudioUrl(track?.url, n, resolvedLang, voiceMode);
+              if (url) fetch(url).catch(() => {});
+            })
+            .catch(() => {});
+        } else {
+          const item = cachedCh.kurals.find((x) => x.n === n);
           const track = item?.audio[resolvedLang];
           const url = resolveAudioUrl(track?.url, n, resolvedLang, voiceMode);
-          if (url) {
-            fetch(url).catch(() => {});
-          }
-        });
-      }
+          if (url) fetch(url).catch(() => {});
+        }
+      });
     };
 
     if (idleCb) {

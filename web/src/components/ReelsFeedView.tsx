@@ -18,6 +18,7 @@ import {
   STARTER_TOPICS,
   artUrlForKural,
   findTopicForKural,
+  getAdjacentKuralNum,
 } from '../data/starterTopics';
 import { cleanDisplayTitle, formatNum, getReelStrings, getUiStrings } from '../utils/i18n';
 import {
@@ -115,6 +116,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   const [dragY, setDragY] = useState(0);
   const [slidePhase, setSlidePhase] = useState<'idle' | 'dragging' | 'snap' | 'exit-up' | 'exit-down'>('idle');
   const [enterDir, setEnterDir] = useState<'up' | 'down' | null>(null);
+  const [loadedArtUrl, setLoadedArtUrl] = useState<string | null>(null);
   const [showSwipeHint, setShowSwipeHint] = useState<boolean>(() => {
     try {
       return sessionStorage.getItem('kural_swiped_once') !== '1';
@@ -128,6 +130,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   const activeWordRef = useRef<HTMLSpanElement | null>(null);
   const exitTimerRef = useRef<number | null>(null);
   const lastWheelAtRef = useRef<number>(0);
+  const pendingNavRef = useRef<{ targetNum: number; dir: 'up' | 'down' } | null>(null);
 
   const isLiked = likedKurals.includes(kural.n);
   const activeTopic = findTopicForKural(kural.n);
@@ -182,10 +185,24 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
     activeWordRef.current.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }, [expanded, activeStoryIdx, activeMeaningIdx]);
 
-  // Collapse inline story & speed menu when moving to a new Kural
+  // Reset slide transform ONLY once the NEW kural.n has actually arrived (prevents old infographic flash)
   useEffect(() => {
     setExpanded(false);
     setSpeedMenuOpen(false);
+    if (pendingNavRef.current) {
+      setEnterDir(pendingNavRef.current.dir);
+      pendingNavRef.current = null;
+    }
+    setDragY(0);
+    setSlidePhase('idle');
+
+    // Proactively preload adjacent Kural artwork so swiping is instant with zero flash
+    const nextNum = getAdjacentKuralNum(kural.n, 1);
+    const prevNum = getAdjacentKuralNum(kural.n, -1);
+    [nextNum, prevNum].forEach((n) => {
+      const preload = new Image();
+      preload.src = artUrlForKural(n);
+    });
   }, [kural.n]);
 
   // Gently fade out the landing "Swipe up for next" cue after 5.5s
@@ -223,14 +240,6 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
     };
   }, [speedMenuOpen]);
 
-  const canStepPrev = activeTopic
-    ? activeTopic.kurals.indexOf(kural.n) > 0
-    : kural.n > 1;
-  const canStepNext = activeTopic
-    ? activeTopic.kurals.indexOf(kural.n) >= 0 &&
-      activeTopic.kurals.indexOf(kural.n) < activeTopic.kurals.length - 1
-    : kural.n < 1330;
-
   const dismissSwipeHint = () => {
     setShowSwipeHint(false);
     try {
@@ -240,47 +249,29 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
     }
   };
 
-  // Step to previous/next Kural (stays inside Starter Topic if inside one, otherwise sequential)
+  // Endless step to previous/next Kural (flows across Starter Topics and wraps 1330 <-> 1)
   const stepKural = (delta: -1 | 1) => {
-    if (activeTopic) {
-      const idx = activeTopic.kurals.indexOf(kural.n);
-      if (idx >= 0) {
-        const nextIdx = idx + delta;
-        if (nextIdx >= 0 && nextIdx < activeTopic.kurals.length) {
-          onJumpToKuralNum(activeTopic.kurals[nextIdx]);
-          return;
-        }
-      }
-    }
-    const next = Math.max(1, Math.min(1330, kural.n + delta));
-    if (next !== kural.n) onJumpToKuralNum(next);
+    onJumpToKuralNum(getAdjacentKuralNum(kural.n, delta));
   };
 
   const triggerAnimatedStep = (delta: -1 | 1) => {
-    if (delta === 1 && !canStepNext) return;
-    if (delta === -1 && !canStepPrev) return;
+    const targetNum = getAdjacentKuralNum(kural.n, delta);
     dismissSwipeHint();
+    pendingNavRef.current = { targetNum, dir: delta === 1 ? 'up' : 'down' };
     setSlidePhase(delta === 1 ? 'exit-up' : 'exit-down');
     if (exitTimerRef.current) window.clearTimeout(exitTimerRef.current);
     exitTimerRef.current = window.setTimeout(() => {
-      setEnterDir(delta === 1 ? 'up' : 'down');
-      setDragY(0);
-      setSlidePhase('idle');
-      stepKural(delta);
+      onJumpToKuralNum(targetNum);
     }, 190);
   };
 
   // Keep fresh refs for the native non-passive touch listeners (critical for Chrome on iOS)
   const swipeStateRef = useRef({
     expanded,
-    canStepPrev,
-    canStepNext,
     triggerAnimatedStep,
   });
   swipeStateRef.current = {
     expanded,
-    canStepPrev,
-    canStepNext,
     triggerAnimatedStep,
   };
 
@@ -327,9 +318,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
       if (lockedAxis === 'y') {
         // Prevent Chrome on iOS / Safari rubber-band & pull-to-refresh while dragging vertically
         if (e.cancelable) e.preventDefault();
-        const { canStepPrev: prevOk, canStepNext: nextOk } = swipeStateRef.current;
-        const atBoundary = (dy > 0 && !prevOk) || (dy < 0 && !nextOk);
-        currentDy = atBoundary ? dy * 0.25 : dy;
+        currentDy = dy;
         setEnterDir(null);
         setSlidePhase('dragging');
         setDragY(currentDy);
@@ -344,12 +333,11 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
       const elapsed = Math.max(1, Date.now() - startTime);
       const velocity = Math.abs(currentDy) / elapsed;
       const triggered = Math.abs(currentDy) > 56 || (Math.abs(currentDy) > 22 && velocity > 0.35);
-      const { canStepPrev: prevOk, canStepNext: nextOk, triggerAnimatedStep: stepFn } =
-        swipeStateRef.current;
+      const { triggerAnimatedStep: stepFn } = swipeStateRef.current;
 
-      if (triggered && currentDy < 0 && nextOk) {
+      if (triggered && currentDy < 0) {
         stepFn(1);
-      } else if (triggered && currentDy > 0 && prevOk) {
+      } else if (triggered && currentDy > 0) {
         stepFn(-1);
       } else {
         setSlidePhase('snap');
@@ -634,13 +622,24 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
               }`}
               style={stageMotionStyle}
             >
-              {/* Full-bleed 9:16 R2 Artwork */}
+              {/* Full-bleed 9:16 R2 Artwork (keyed by kural.n so previous bitmap never flashes) */}
               {kural.infographic && (
                 <img
+                  key={kural.n}
                   src={kural.infographic}
                   alt={displayTitle}
-                  className={`absolute inset-0 w-full h-full object-cover pointer-events-none transition-transform duration-500 ${
-                    expanded ? 'scale-105 opacity-70' : 'scale-100 opacity-100'
+                  ref={(el) => {
+                    if (el && el.complete && el.naturalWidth > 0 && loadedArtUrl !== kural.infographic) {
+                      setLoadedArtUrl(kural.infographic);
+                    }
+                  }}
+                  onLoad={() => setLoadedArtUrl(kural.infographic)}
+                  className={`absolute inset-0 w-full h-full object-cover pointer-events-none transition-all duration-300 ${
+                    loadedArtUrl !== kural.infographic
+                      ? 'opacity-0 scale-100'
+                      : expanded
+                        ? 'scale-105 opacity-70'
+                        : 'scale-100 opacity-100'
                   }`}
                 />
               )}
@@ -967,13 +966,12 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
             </div>
           </div>
 
-          {/* Desktop Up / Down Reel Steppers */}
+          {/* Desktop Up / Down Reel Steppers (endless navigation, never disabled) */}
           <div className="hidden lg:flex flex-col gap-2">
             <button
               type="button"
               onClick={() => stepKural(-1)}
-              disabled={kural.n <= 1 && !activeTopic}
-              className="w-12 h-12 rounded-full bg-sangu border border-line-strong text-mai grid place-items-center shadow-lift cursor-pointer disabled:opacity-40"
+              className="w-12 h-12 rounded-full bg-sangu border border-line-strong text-mai grid place-items-center shadow-lift cursor-pointer kv-tap"
               aria-label={t.prevKural}
             >
               <ChevronUp className="w-5 h-5" />
@@ -981,8 +979,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
             <button
               type="button"
               onClick={() => stepKural(1)}
-              disabled={kural.n >= 1330 && !activeTopic}
-              className="w-12 h-12 rounded-full bg-sangu border border-line-strong text-mai grid place-items-center shadow-lift cursor-pointer disabled:opacity-40"
+              className="w-12 h-12 rounded-full bg-sangu border border-line-strong text-mai grid place-items-center shadow-lift cursor-pointer kv-tap"
               aria-label={t.nextKural}
             >
               <ChevronDown className="w-5 h-5" />

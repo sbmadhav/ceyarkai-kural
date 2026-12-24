@@ -166,3 +166,36 @@ export function findTopicForKural(kuralNum: number): StarterTopic | null {
 export function artUrlForKural(kuralNum: number): string {
   return `/r2/art/kural_${String(kuralNum).padStart(4, '0')}.webp`;
 }
+
+/**
+ * Endless adjacent Kural navigation:
+ * - Inside a Starter Topic: steps through the topic, then flows seamlessly into the next/prev Starter Topic.
+ * - After the last Starter Topic (or outside Starter Topics): continues sequentially and wraps 1330 <-> 1.
+ */
+export function getAdjacentKuralNum(currentNum: number, delta: -1 | 1): number {
+  const topicIdx = STARTER_TOPICS.findIndex((t) => t.kurals.includes(currentNum));
+  if (topicIdx >= 0) {
+    const topic = STARTER_TOPICS[topicIdx];
+    const idx = topic.kurals.indexOf(currentNum);
+    const nextIdx = idx + delta;
+    if (nextIdx >= 0 && nextIdx < topic.kurals.length) {
+      return topic.kurals[nextIdx];
+    }
+    if (delta === 1) {
+      if (topicIdx + 1 < STARTER_TOPICS.length) {
+        return STARTER_TOPICS[topicIdx + 1].kurals[0];
+      }
+      return currentNum >= 1330 ? 1 : currentNum + 1;
+    }
+    if (topicIdx - 1 >= 0) {
+      const prevTopic = STARTER_TOPICS[topicIdx - 1];
+      return prevTopic.kurals[prevTopic.kurals.length - 1];
+    }
+    return currentNum <= 1 ? 1330 : currentNum - 1;
+  }
+
+  if (delta === 1) {
+    return currentNum >= 1330 ? 1 : currentNum + 1;
+  }
+  return currentNum <= 1 ? 1330 : currentNum - 1;
+}
