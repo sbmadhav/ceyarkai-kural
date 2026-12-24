@@ -262,6 +262,35 @@ export default function App() {
     }
   }, [mode, manifest, narratedKuralsForLang.length]);
 
+  const attemptAutoplay = (el: HTMLAudioElement | null, resetTime = false) => {
+    if (showSplash || showLangSplash || !el || !effectiveAudioUrl || userPausedRef.current) return;
+    if (!resetTime && (!el.paused || el.ended)) return;
+    if (resetTime) {
+      el.load();
+      el.currentTime = 0;
+    }
+    el.muted = false;
+    el.playbackRate = playbackRate;
+    const playPromise = el.play();
+    if (playPromise && typeof playPromise.then === 'function') {
+      playPromise
+        .then(() => {
+          setAudioStatus('playing');
+          setAutoplayBlocked(false);
+        })
+        .catch((err: unknown) => {
+          setAudioStatus('paused');
+          const name =
+            err && typeof err === 'object' && 'name' in err
+              ? String((err as { name?: string }).name)
+              : '';
+          if (name === 'NotAllowedError') {
+            setAutoplayBlocked(true);
+          }
+        });
+    }
+  };
+
   useEffect(() => {
     setAudioTime(0);
     userPausedRef.current = false;
@@ -279,25 +308,19 @@ export default function App() {
       return;
     }
     splashUnlockedUrlRef.current = null;
-    el.load();
-    el.currentTime = 0;
-    el.playbackRate = playbackRate;
-    const playPromise = el.play();
-    if (playPromise && typeof playPromise.then === 'function') {
-      playPromise
-        .then(() => {
-          setAudioStatus('playing');
-          setAutoplayBlocked(false);
-        })
-        .catch((err: unknown) => {
-          setAudioStatus('paused');
-          const name = err && typeof err === 'object' && 'name' in err ? String((err as { name?: string }).name) : '';
-          if (name === 'NotAllowedError') {
-            setAutoplayBlocked(true);
-          }
-        });
-    }
+    attemptAutoplay(el, true);
   }, [activeKuralNum, effectiveAudioUrl, showSplash, showLangSplash]);
+
+  // Retry autoplay when tab becomes visible again if user has not manually paused
+  useEffect(() => {
+    const onVisibilityChange = () => {
+      if (document.visibilityState === 'visible') {
+        attemptAutoplay(audioRef.current, false);
+      }
+    };
+    document.addEventListener('visibilitychange', onVisibilityChange);
+    return () => document.removeEventListener('visibilitychange', onVisibilityChange);
+  }, [showSplash, showLangSplash, effectiveAudioUrl, playbackRate]);
 
   // Unlock autoplay on the very first user micro-interaction anywhere on the page
   useEffect(() => {
@@ -319,6 +342,7 @@ export default function App() {
       }
       const el = audioRef.current;
       if (!el) return;
+      el.muted = false;
       el.playbackRate = playbackRate;
       const playPromise = el.play();
       if (playPromise && typeof playPromise.then === 'function') {
@@ -335,7 +359,7 @@ export default function App() {
 
     events.forEach((ev) => window.addEventListener(ev, unlock, { capture: true }));
     return cleanup;
-  }, [autoplayBlocked, showSplash, effectiveAudioUrl, playbackRate]);
+  }, [autoplayBlocked, showSplash, showLangSplash, effectiveAudioUrl, playbackRate]);
 
   useEffect(() => {
     if (audioRef.current) {
@@ -527,25 +551,11 @@ export default function App() {
       autoPlay={!showSplash && !showLangSplash && Boolean(effectiveAudioUrl)}
       preload="auto"
       loop={mode === 'listen'}
+      onLoadedData={(e) => {
+        attemptAutoplay(e.currentTarget, false);
+      }}
       onCanPlay={(e) => {
-        const el = e.currentTarget;
-        if (!showSplash && !showLangSplash && effectiveAudioUrl && !userPausedRef.current && el.paused && !el.ended) {
-          el.playbackRate = playbackRate;
-          el.play()
-            .then(() => {
-              setAudioStatus('playing');
-              setAutoplayBlocked(false);
-            })
-            .catch((err: unknown) => {
-              const name =
-                err && typeof err === 'object' && 'name' in err
-                  ? String((err as { name?: string }).name)
-                  : '';
-              if (name === 'NotAllowedError') {
-                setAutoplayBlocked(true);
-              }
-            });
-        }
+        attemptAutoplay(e.currentTarget, false);
       }}
       onPlay={() => {
         setAudioStatus('playing');

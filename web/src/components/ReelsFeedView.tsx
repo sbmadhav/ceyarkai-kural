@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ChevronDown, ChevronUp, Globe, Pause, Play, RotateCcw, Sun } from 'lucide-react';
+import { ChevronDown, ChevronUp, Globe, Pause, Play, RotateCcw, Sun, Volume2 } from 'lucide-react';
 import type { AgeMode, ChapterData, KuralAudioTrack, KuralItem, KuralLocaleScript } from '../types';
 import { BookMarkIcon } from './BookMarkIcon';
 import {
@@ -454,6 +454,24 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                 })}
               </div>
             </div>
+
+            {/* Autoplay-Blocked Floating Pill (vanishes immediately once playback starts) */}
+            {audioTrack && autoplayBlocked && audioStatus !== 'playing' && (
+              <div
+                className="absolute inset-x-0 top-1/2 -translate-y-1/2 z-20 flex justify-center px-4 pointer-events-none"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <button
+                  type="button"
+                  onClick={onTogglePlay}
+                  className="pointer-events-auto min-h-[44px] px-5 py-2.5 rounded-kv-bead bg-manjal text-on-manjal border-2 border-mai shadow-lift inline-flex items-center gap-2 kv-text-label cursor-pointer"
+                  aria-label={t.playStory}
+                >
+                  <Volume2 className="w-5 h-5 shrink-0" aria-hidden="true" />
+                  <span>{t.playStory}</span>
+                </button>
+              </div>
+            )}
 
             {/* Double-tap Jasmine Blossom Burst */}
             {heartBurst && (
