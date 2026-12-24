@@ -129,10 +129,15 @@ export function usePwaInstall() {
     setHelpOpen(false);
   }, []);
 
+  const canPromptInstall = Boolean(deferredPrompt);
+  const showInstallButton = !isInstalled && (canPromptInstall || isIos);
+
   return {
     isInstalled,
     isIos,
-    canNativePrompt: Boolean(deferredPrompt),
+    canPromptInstall,
+    canNativePrompt: canPromptInstall,
+    showInstallButton,
     helpOpen,
     closeHelp,
     triggerInstall,

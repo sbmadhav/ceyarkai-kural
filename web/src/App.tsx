@@ -117,8 +117,8 @@ export default function App() {
   const [failedAudioUrl, setFailedAudioUrl] = useState<string | null>(null);
   const [autoplayBlocked, setAutoplayBlocked] = useState<boolean>(false);
   const {
-    isInstalled,
     isIos,
+    showInstallButton,
     helpOpen: installHelpOpen,
     closeHelp: closeInstallHelp,
     triggerInstall,
@@ -758,7 +758,7 @@ export default function App() {
           </button>
 
           <div className="flex items-center gap-1.5 shrink-0">
-            {!isInstalled && (
+            {showInstallButton && (
               <button
                 type="button"
                 onClick={triggerInstall}
@@ -849,7 +849,7 @@ export default function App() {
                 onChange={handleChangeVoiceMode}
                 variant="surface"
               />
-              {!isInstalled && (
+              {showInstallButton && (
                 <button
                   type="button"
                   onClick={triggerInstall}
@@ -954,7 +954,7 @@ export default function App() {
             onOpenSaved={() => setSavedOpen(true)}
             onOpenMode={openMode}
             canListen={canListen}
-            isInstalled={isInstalled}
+            showInstallButton={showInstallButton}
             onInstallApp={triggerInstall}
           />
         </div>
@@ -1068,7 +1068,7 @@ export default function App() {
           setGrownUpsOpen(false);
           openMode('make');
         }}
-        canInstall={!isInstalled}
+        canInstall={showInstallButton}
         onInstall={triggerInstall}
         onResetProgress={() => {
           setCompletedKurals([]);

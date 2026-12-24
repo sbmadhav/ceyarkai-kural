@@ -65,7 +65,7 @@ interface ReelsFeedViewProps {
   onOpenSaved: () => void;
   onOpenMode: (mode: AgeMode) => void;
   canListen: boolean;
-  isInstalled: boolean;
+  showInstallButton: boolean;
   onInstallApp: () => void;
 }
 
@@ -102,7 +102,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   onOpenSaved,
   onOpenMode,
   canListen,
-  isInstalled,
+  showInstallButton,
   onInstallApp,
 }) => {
   const t = getUiStrings(langCode);
@@ -500,7 +500,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
 
         {/* Bottom Controls: Install + Voice Mode + Language + Day/Night Lamp + Streak */}
         <div className="space-y-2 pt-3 border-t border-line">
-          {!isInstalled && (
+          {showInstallButton && (
             <button
               type="button"
               onClick={onInstallApp}
