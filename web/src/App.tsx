@@ -35,7 +35,6 @@ import {
   type VoiceMode,
 } from './utils/voiceMode';
 
-const PLAYBACK_RATES = [0.5, 0.75, 1, 1.25, 1.5] as const;
 const LANG_SPLASH_KEY = 'kural_splash_seen_v2';
 
 interface BeforeInstallPromptEvent extends Event {
@@ -352,11 +351,11 @@ export default function App() {
     });
   };
 
-  const cyclePlaybackRate = () => {
-    setPlaybackRate((prev) => {
-      const idx = PLAYBACK_RATES.indexOf(prev as (typeof PLAYBACK_RATES)[number]);
-      return PLAYBACK_RATES[(idx + 1) % PLAYBACK_RATES.length];
-    });
+  const handleSelectPlaybackRate = (rate: number) => {
+    setPlaybackRate(rate);
+    if (audioRef.current) {
+      audioRef.current.playbackRate = rate;
+    }
   };
 
   const markCompleted = (kNum: number) => {
@@ -786,7 +785,7 @@ export default function App() {
           onToggleLike={toggleLike}
           onToggleSave={toggleSaveCurrentKural}
           onTogglePlay={togglePlay}
-          onCyclePlaybackRate={cyclePlaybackRate}
+          onSelectPlaybackRate={handleSelectPlaybackRate}
           onChangeVoiceMode={handleChangeVoiceMode}
           onToggleBedtime={toggleBedtime}
           onSeek={handleSeek}

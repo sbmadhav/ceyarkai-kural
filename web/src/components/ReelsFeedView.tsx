@@ -25,6 +25,8 @@ import type { VoiceMode } from '../utils/voiceMode';
 
 export type AudioStatus = 'playing' | 'paused' | 'ended';
 
+const SPEED_OPTIONS = [0.5, 0.75, 1, 1.25, 1.5] as const;
+
 interface ReelsFeedViewProps {
   kural: KuralItem;
   chapterData: ChapterData;
@@ -47,7 +49,7 @@ interface ReelsFeedViewProps {
   onToggleLike: (kuralNum: number) => void;
   onToggleSave: () => void;
   onTogglePlay: () => void;
-  onCyclePlaybackRate: () => void;
+  onSelectPlaybackRate: (rate: number) => void;
   onChangeVoiceMode: (mode: VoiceMode) => void;
   onToggleBedtime: () => void;
   onSeek: (sec: number) => void;
@@ -82,7 +84,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   onToggleLike,
   onToggleSave,
   onTogglePlay,
-  onCyclePlaybackRate,
+  onSelectPlaybackRate,
   onChangeVoiceMode,
   onToggleBedtime,
   onSeek,
@@ -98,8 +100,10 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   const rt = getReelStrings(langCode);
   const [expanded, setExpanded] = useState(false);
   const [heartBurst, setHeartBurst] = useState(false);
+  const [speedMenuOpen, setSpeedMenuOpen] = useState(false);
   const lastTapRef = useRef<number>(0);
   const touchStartYRef = useRef<number | null>(null);
+  const speedControlRef = useRef<HTMLDivElement | null>(null);
 
   const isLiked = likedKurals.includes(kural.n);
   const activeTopic = findTopicForKural(kural.n);
@@ -108,10 +112,32 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   const totalDur = Math.max(1, audioDur || audioTrack?.dur || 32);
   const progressPct = Math.min(100, Math.max(0, (audioTime / totalDur) * 100));
 
-  // Collapse inline story when moving to a new Kural
+  // Collapse inline story & speed menu when moving to a new Kural
   useEffect(() => {
     setExpanded(false);
+    setSpeedMenuOpen(false);
   }, [kural.n]);
+
+  // Close speed popover on outside tap or Escape key
+  useEffect(() => {
+    if (!speedMenuOpen) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (speedControlRef.current && !speedControlRef.current.contains(e.target as Node)) {
+        setSpeedMenuOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setSpeedMenuOpen(false);
+      }
+    };
+    document.addEventListener('pointerdown', onPointerDown);
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', onPointerDown);
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [speedMenuOpen]);
 
   // Step to previous/next Kural (stays inside Starter Topic if inside one, otherwise sequential)
   const stepKural = (delta: -1 | 1) => {
@@ -512,21 +538,59 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
               )}
 
               {audioTrack && (
-                <button
-                  type="button"
-                  onClick={onCyclePlaybackRate}
-                  aria-label={`${rt.speed} ${playbackRate}x`}
-                  className="flex flex-col items-center gap-1 cursor-pointer"
-                >
-                  <span
-                    className={`w-11 h-11 rounded-full grid place-items-center kv-text-caption font-semibold ${
-                      playbackRate !== 1 ? 'bg-manjal text-on-manjal' : 'kv-reel-hud text-on-karungal'
-                    }`}
+                <div ref={speedControlRef} className="relative flex flex-col items-center">
+                  {speedMenuOpen && (
+                    <div
+                      role="radiogroup"
+                      aria-label={rt.speed}
+                      dir="ltr"
+                      className="absolute end-full me-2 top-1/2 -translate-y-1/2 z-30 kv-reel-hud rounded-kv-bead p-1 flex items-center gap-1 shadow-lift"
+                    >
+                      {SPEED_OPTIONS.map((rate) => {
+                        const active = playbackRate === rate;
+                        return (
+                          <button
+                            key={rate}
+                            type="button"
+                            role="radio"
+                            aria-checked={active}
+                            onClick={() => {
+                              onSelectPlaybackRate(rate);
+                              setSpeedMenuOpen(false);
+                            }}
+                            className={`min-h-[36px] px-2 py-1 rounded-kv-bead kv-text-caption font-semibold cursor-pointer transition-colors whitespace-nowrap ${
+                              active
+                                ? 'bg-manjal text-on-manjal'
+                                : 'text-on-karungal hover:bg-karungal-raised'
+                            }`}
+                          >
+                            {rate}x
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => setSpeedMenuOpen((open) => !open)}
+                    aria-label={`${rt.speed} ${playbackRate}x`}
+                    aria-expanded={speedMenuOpen}
+                    aria-haspopup="true"
+                    className="flex flex-col items-center gap-1 cursor-pointer"
                   >
-                    {playbackRate}x
-                  </span>
-                  <span className="kv-text-caption text-on-karungal kv-reel-rail__label">{rt.speed}</span>
-                </button>
+                    <span
+                      dir="ltr"
+                      className={`w-11 h-11 rounded-full grid place-items-center kv-text-caption font-semibold ${
+                        speedMenuOpen || playbackRate !== 1
+                          ? 'bg-manjal text-on-manjal'
+                          : 'kv-reel-hud text-on-karungal'
+                      }`}
+                    >
+                      {playbackRate}x
+                    </span>
+                    <span className="kv-text-caption text-on-karungal kv-reel-rail__label">{rt.speed}</span>
+                  </button>
+                </div>
               )}
             </div>
 
