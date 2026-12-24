@@ -24,6 +24,7 @@ import { getDailyKuralId } from './utils/dailyKural';
 import { getAdjacentKuralNum } from './data/starterTopics';
 import { cleanDisplayTitle, getCssToken, getReelStrings, getUiStrings } from './utils/i18n';
 import { usePwaInstall } from './utils/usePwaInstall';
+import { useWakeLock } from './utils/useWakeLock';
 import {
   loadSavedKurals,
   removeSavedKural,
@@ -130,6 +131,9 @@ export default function App() {
   const splashUnlockedUrlRef = useRef<string | null>(null);
   const justUnlockedAtRef = useRef<number>(0);
   const chapterCacheRef = useRef<Map<number, ChapterData>>(new Map());
+
+  // Keep screen awake while audio is playing; release immediately when paused/ended
+  useWakeLock(audioStatus === 'playing');
 
   useEffect(() => {
     fetch('/data/manifest.json')
