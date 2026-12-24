@@ -373,6 +373,53 @@ body {
   animation: kv-swipe-bob 1.4s ease-in-out infinite;
 }
 
+/* Native-app tactile press & micro-animations */
+.kv-tap {
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1), background-color 160ms ease-out, border-color 160ms ease-out;
+}
+
+.kv-tap:active {
+  transform: scale(0.90);
+}
+
+@keyframes kv-action-pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.28); }
+  70% { transform: scale(0.94); }
+  100% { transform: scale(1); }
+}
+
+.kv-action-pop {
+  animation: kv-action-pop 340ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes kv-pop-in {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.kv-pop-in {
+  animation: kv-pop-in 180ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes kv-view-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.kv-view-enter {
+  animation: kv-view-enter 200ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes kv-sheet-enter {
+  from { opacity: 0; transform: translateY(18px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.kv-sheet-backdrop > .kv-card {
+  animation: kv-sheet-enter 240ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
 .kv-reel-scrim-top {
   background: linear-gradient(
     to bottom,
@@ -521,8 +568,18 @@ body {
   .kv-live-dot,
   .kv-reel-enter-up,
   .kv-reel-enter-down,
-  .kv-swipe-bob {
+  .kv-swipe-bob,
+  .kv-action-pop,
+  .kv-pop-in,
+  .kv-view-enter,
+  .kv-sheet-backdrop > .kv-card {
     animation: none !important;
+  }
+  .kv-tap {
+    transition: none !important;
+  }
+  .kv-tap:active {
+    transform: none !important;
   }
 }
 
@@ -701,6 +758,7 @@ h3 {
 .kv-drawer {
   inline-size: min(440px, 100vw);
   block-size: 100dvh;
+  padding-block-start: 60px;
   padding-block-end: 74px;
   background: var(--olai);
   color: var(--mai);
@@ -711,6 +769,7 @@ h3 {
 
 @media (min-width: 1024px) {
   .kv-drawer {
+    padding-block-start: 0;
     padding-block-end: 0;
   }
 }

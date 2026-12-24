@@ -1,8 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, Globe } from 'lucide-react';
+import { ArrowLeft, Download, Globe, Sun } from 'lucide-react';
 import type { AgeMode, ChapterData, KuralItem, PwaManifest } from './types';
-import { BookMarkIcon } from './components/BookMarkIcon';
 import {
+  AgalLampIcon,
   KalvettuShareIcon,
   KolamExploreIcon,
   LotusSavedIcon,
@@ -716,6 +716,8 @@ export default function App() {
           : 'feed';
 
   const isListenScreen = !savedOpen && mode === 'listen';
+  const isFeedOverlayHeader = !savedOpen && mode === 'read' && !libraryOpen;
+  const activeViewKey = savedOpen ? 'saved' : mode;
 
   return (
     <div
@@ -725,24 +727,118 @@ export default function App() {
     >
       {audioElement}
 
-      {/* Secondary Views (Saved / Listen / Make Remix) with clean Back-to-Feed Kalvettu Bar */}
+      {/* Persistent Mobile Header (always visible on <1024px across Feed, Explore, Listen, Saved, and Remix) */}
+      <header
+        className={`lg:hidden z-40 shrink-0 px-4 transition-colors duration-200 ${
+          isFeedOverlayHeader
+            ? 'fixed inset-x-0 top-0 pt-3 pb-3 kv-reel-scrim-top'
+            : libraryOpen
+              ? 'fixed inset-x-0 top-0 py-2.5 bg-sangu border-b border-line'
+              : 'sticky top-0 py-2.5 bg-sangu border-b border-line'
+        }`}
+      >
+        <div className="flex items-center justify-between gap-2">
+          <button
+            type="button"
+            onClick={() => {
+              setLibraryOpen(false);
+              setGrownUpsOpen(false);
+              setSavedOpen(false);
+              setMode('read');
+            }}
+            className="min-w-0 flex-1 text-start cursor-pointer kv-tap"
+          >
+            <span
+              className={`kv-text-label leading-tight break-words ${
+                isFeedOverlayHeader ? 'text-on-karungal' : 'text-mai'
+              }`}
+            >
+              {t.brandShort}
+            </span>
+          </button>
+
+          <div className="flex items-center gap-1.5 shrink-0">
+            {!isInstalled && (
+              <button
+                type="button"
+                onClick={triggerInstall}
+                className={`w-9 h-9 rounded-full grid place-items-center cursor-pointer kv-tap ${
+                  isFeedOverlayHeader
+                    ? 'kv-reel-hud'
+                    : 'bg-olai border border-line-strong text-mai'
+                }`}
+                aria-label={rt.installApp}
+                title={rt.installApp}
+              >
+                <Download className="w-4 h-4 text-manjal" aria-hidden="true" />
+              </button>
+            )}
+            <button
+              type="button"
+              onClick={() => setLangSheetOpen(true)}
+              className={`min-h-[36px] px-2.5 py-1 rounded-kv-bead kv-text-caption font-semibold inline-flex items-center gap-1 cursor-pointer kv-tap ${
+                isFeedOverlayHeader
+                  ? 'kv-reel-hud'
+                  : 'bg-olai border border-line-strong text-mai'
+              }`}
+              aria-label={t.chooseLanguage}
+            >
+              <Globe className="w-3.5 h-3.5 text-manjal" />
+              <span>{localeMeta?.nat || resolvedLang}</span>
+            </button>
+            <button
+              type="button"
+              onClick={toggleBedtime}
+              className={`w-9 h-9 rounded-full grid place-items-center cursor-pointer kv-tap ${
+                isFeedOverlayHeader
+                  ? 'kv-reel-hud'
+                  : 'bg-olai border border-line-strong text-mai'
+              }`}
+              aria-label={bedtime ? rt.dayTheme : rt.nightLabel}
+            >
+              {bedtime ? (
+                <Sun className="w-4 h-4 text-manjal" />
+              ) : (
+                <AgalLampIcon className="w-4 h-4 text-manjal" />
+              )}
+            </button>
+          </div>
+        </div>
+
+        {resolvedLang === 'en-US' && !libraryOpen && !savedOpen && (
+          <div className="mt-2 flex items-center justify-end">
+            <VoiceModeToggle
+              langCode={resolvedLang}
+              voiceMode={voiceMode}
+              onChange={handleChangeVoiceMode}
+              variant={isFeedOverlayHeader ? 'hud' : 'surface'}
+            />
+          </div>
+        )}
+      </header>
+
+      {/* Secondary Views (Saved / Listen / Make Remix) with clean Desktop Back-to-Feed Bar */}
       {savedOpen || mode !== 'read' ? (
-        <>
-          <header className="kv-bar">
+        <div
+          key={activeViewKey}
+          className={`kv-view-enter flex flex-col flex-1 ${
+            isListenScreen ? 'min-h-0 overflow-hidden' : ''
+          }`}
+        >
+          <header className="hidden lg:flex kv-bar shrink-0">
             <button
               type="button"
               onClick={() => {
                 setSavedOpen(false);
                 setMode('read');
               }}
-              className="kv-btn"
+              className="kv-btn kv-tap"
             >
               <ArrowLeft className="w-4 h-4 kv-points" />
               <span>{rt.navFeed}</span>
             </button>
 
             <span className="kv-bar__brand">
-              <BookMarkIcon className="w-7 h-5" />
               <span>{t.brandShort}</span>
             </span>
 
@@ -753,10 +849,29 @@ export default function App() {
                 onChange={handleChangeVoiceMode}
                 variant="surface"
               />
+              {!isInstalled && (
+                <button
+                  type="button"
+                  onClick={triggerInstall}
+                  className="kv-btn kv-tap"
+                  aria-label={rt.installApp}
+                >
+                  <Download className="w-4 h-4 text-manjal" />
+                  <span>{rt.installApp}</span>
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={toggleBedtime}
+                className="kv-btn kv-tap"
+                aria-label={bedtime ? rt.dayTheme : rt.nightLabel}
+              >
+                {bedtime ? <Sun className="w-4 h-4 text-manjal" /> : <AgalLampIcon className="w-4 h-4 text-venkalam" />}
+              </button>
               <button
                 type="button"
                 onClick={() => setLangSheetOpen(true)}
-                className="kv-btn"
+                className="kv-btn kv-tap"
                 aria-label={t.chooseLanguage}
               >
                 <Globe className="w-4 h-4" />
@@ -802,45 +917,47 @@ export default function App() {
               />
             </main>
           )}
-        </>
+        </div>
       ) : (
         /* Primary Live-App Kalvettu x Instagram Reels View */
-        <ReelsFeedView
-          kural={kural}
-          chapterData={chapterData}
-          localizedChapterName={localizedChapterName}
-          script={script}
-          audioTrack={audioTrack}
-          langCode={resolvedLang}
-          localeNativeName={localeMeta?.nat || resolvedLang}
-          audioStatus={audioStatus}
-          autoplayBlocked={autoplayBlocked}
-          audioTime={audioTime}
-          audioDur={audioDur}
-          playbackRate={playbackRate}
-          voiceMode={voiceMode}
-          bedtime={bedtime}
-          completedCount={completedKurals.length}
-          likedKurals={likedKurals}
-          isSaved={isCurrentKuralSaved}
-          savedCount={savedKurals.length}
-          onToggleLike={toggleLike}
-          onToggleSave={toggleSaveCurrentKural}
-          onTogglePlay={togglePlay}
-          onSelectPlaybackRate={handleSelectPlaybackRate}
-          onChangeVoiceMode={handleChangeVoiceMode}
-          onToggleBedtime={toggleBedtime}
-          onSeek={handleSeek}
-          onJumpToKuralNum={jumpToKuralNum}
-          onOpenLanguage={() => setLangSheetOpen(true)}
-          onOpenLibrary={() => setLibraryOpen(true)}
-          onOpenShare={() => setGrownUpsOpen(true)}
-          onOpenSaved={() => setSavedOpen(true)}
-          onOpenMode={openMode}
-          canListen={canListen}
-          isInstalled={isInstalled}
-          onInstallApp={triggerInstall}
-        />
+        <div key="feed" className="kv-view-enter flex-1">
+          <ReelsFeedView
+            kural={kural}
+            chapterData={chapterData}
+            localizedChapterName={localizedChapterName}
+            script={script}
+            audioTrack={audioTrack}
+            langCode={resolvedLang}
+            localeNativeName={localeMeta?.nat || resolvedLang}
+            audioStatus={audioStatus}
+            autoplayBlocked={autoplayBlocked}
+            audioTime={audioTime}
+            audioDur={audioDur}
+            playbackRate={playbackRate}
+            voiceMode={voiceMode}
+            bedtime={bedtime}
+            completedCount={completedKurals.length}
+            likedKurals={likedKurals}
+            isSaved={isCurrentKuralSaved}
+            savedCount={savedKurals.length}
+            onToggleLike={toggleLike}
+            onToggleSave={toggleSaveCurrentKural}
+            onTogglePlay={togglePlay}
+            onSelectPlaybackRate={handleSelectPlaybackRate}
+            onChangeVoiceMode={handleChangeVoiceMode}
+            onToggleBedtime={toggleBedtime}
+            onSeek={handleSeek}
+            onJumpToKuralNum={jumpToKuralNum}
+            onOpenLanguage={() => setLangSheetOpen(true)}
+            onOpenLibrary={() => setLibraryOpen(true)}
+            onOpenShare={() => setGrownUpsOpen(true)}
+            onOpenSaved={() => setSavedOpen(true)}
+            onOpenMode={openMode}
+            canListen={canListen}
+            isInstalled={isInstalled}
+            onInstallApp={triggerInstall}
+          />
+        </div>
       )}
 
       {/* Persistent Mobile Bottom Dock (always visible on <1024px across Feed, Explore, Share, Listen, Saved, and Remix) */}
@@ -856,7 +973,7 @@ export default function App() {
             setSavedOpen(false);
             setMode('read');
           }}
-          className={`flex flex-col items-center justify-center min-w-[48px] min-h-[44px] cursor-pointer ${
+          className={`flex flex-col items-center justify-center min-w-[48px] min-h-[44px] cursor-pointer kv-tap ${
             activeDockTab === 'feed' ? 'text-manjal' : 'text-on-karungal'
           }`}
         >
@@ -871,7 +988,7 @@ export default function App() {
             setSavedOpen(false);
             setLibraryOpen((open) => !open);
           }}
-          className={`flex flex-col items-center justify-center min-w-[48px] min-h-[44px] cursor-pointer ${
+          className={`flex flex-col items-center justify-center min-w-[48px] min-h-[44px] cursor-pointer kv-tap ${
             activeDockTab === 'explore' ? 'text-manjal' : 'text-on-karungal'
           }`}
         >
@@ -885,7 +1002,7 @@ export default function App() {
             setLibraryOpen(false);
             setGrownUpsOpen(true);
           }}
-          className="w-11 h-9 rounded-kv-bead bg-manjal text-on-manjal grid place-items-center shrink-0 cursor-pointer"
+          className="w-11 h-9 rounded-kv-bead bg-manjal text-on-manjal grid place-items-center shrink-0 cursor-pointer kv-tap shadow-lift"
           aria-label={rt.share}
         >
           <KalvettuShareIcon className="w-5 h-5" />
@@ -903,7 +1020,7 @@ export default function App() {
               togglePlay();
             }
           }}
-          className={`flex flex-col items-center justify-center min-w-[48px] min-h-[44px] cursor-pointer ${
+          className={`flex flex-col items-center justify-center min-w-[48px] min-h-[44px] cursor-pointer kv-tap ${
             activeDockTab === 'listen' ? 'text-manjal' : 'text-on-karungal'
           }`}
         >
@@ -918,7 +1035,7 @@ export default function App() {
             setGrownUpsOpen(false);
             setSavedOpen(true);
           }}
-          className={`flex flex-col items-center justify-center min-w-[48px] min-h-[44px] cursor-pointer ${
+          className={`flex flex-col items-center justify-center min-w-[48px] min-h-[44px] cursor-pointer kv-tap ${
             activeDockTab === 'saved' ? 'text-manjal' : 'text-on-karungal'
           }`}
         >

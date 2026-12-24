@@ -1,7 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronDown, ChevronsUp, ChevronUp, Download, Globe, Pause, Play, RotateCcw, Sun, Volume2 } from 'lucide-react';
 import type { AgeMode, ChapterData, KuralAudioTrack, KuralItem, KuralLocaleScript } from '../types';
-import { BookMarkIcon } from './BookMarkIcon';
 import {
   AgalLampIcon,
   JasmineLikeIcon,
@@ -110,6 +109,8 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   const rt = getReelStrings(langCode);
   const [expanded, setExpanded] = useState(false);
   const [heartBurst, setHeartBurst] = useState(false);
+  const [likePop, setLikePop] = useState(false);
+  const [savePop, setSavePop] = useState(false);
   const [speedMenuOpen, setSpeedMenuOpen] = useState(false);
   const [dragY, setDragY] = useState(0);
   const [slidePhase, setSlidePhase] = useState<'idle' | 'dragging' | 'snap' | 'exit-up' | 'exit-down'>('idle');
@@ -426,22 +427,13 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
       {/* 1. DESKTOP LEFT SIDEBAR (Instagram Web style, 100% Kalvettu tokens & logical properties) */}
       <aside className="hidden lg:flex flex-col justify-between p-4 bg-sangu border-e border-line sticky top-0 h-dvh">
         <div className="space-y-6">
-          {/* Brand */}
+          {/* Brand (clean text, no Feed icon badge or Live indicator) */}
           <button
             type="button"
             onClick={() => onJumpToKuralNum(95)}
-            className="flex items-center gap-3 px-2 pt-1 text-start cursor-pointer"
+            className="flex items-center px-2 pt-1 text-start cursor-pointer kv-tap"
           >
-            <span className="w-10 h-10 rounded-kv-tile bg-manjal text-on-manjal border-2 border-mai grid place-items-center shrink-0">
-              <BookMarkIcon className="w-6 h-5" />
-            </span>
-            <span className="min-w-0">
-              <span className="block kv-text-label text-mai">{t.brandShort}</span>
-              <span className="inline-flex items-center gap-1.5 kv-text-caption text-kaavi font-semibold">
-                <span className="kv-live-dot" />
-                <span>{rt.liveBadge}</span>
-              </span>
-            </span>
+            <span className="kv-text-title text-mai leading-tight break-words">{t.brandShort}</span>
           </button>
 
           {/* Primary Nav (Custom Kalvettu Heritage Icons) */}
@@ -593,69 +585,13 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
             onWheel={handleStageWheel}
             className="kv-reel-stage w-full h-dvh lg:w-[390px] lg:h-[min(740px,calc(100dvh-120px))] lg:rounded-[28px] lg:border-2 lg:border-venkalam lg:shadow-lift flex flex-col justify-end"
           >
-            {/* Mobile Floating Top Bar + Stories Rings (stays anchored cleanly during vertical Reel swipes) */}
+            {/* Mobile Stories Topic Rings (positioned cleanly below the persistent Mobile Header) */}
             <div
-              className="lg:hidden absolute inset-x-0 top-0 z-20 px-4 pt-3 pb-6 kv-reel-scrim-top"
+              className={`lg:hidden absolute inset-x-0 z-20 px-4 pb-3 ${
+                langCode === 'en-US' ? 'top-[96px]' : 'top-[58px]'
+              }`}
               onClick={(e) => e.stopPropagation()}
             >
-              <div className="flex items-center justify-between gap-2 mb-3">
-                <div className="flex items-center gap-2 min-w-0 flex-1">
-                  <span className="w-8 h-8 rounded-kv-tile bg-manjal text-on-manjal grid place-items-center shrink-0">
-                    <BookMarkIcon className="w-5 h-4" />
-                  </span>
-                  <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 min-w-0">
-                    <span className="kv-text-label text-on-karungal leading-tight break-words">{t.brandShort}</span>
-                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-kv-bead kv-reel-hud kv-text-caption shrink-0">
-                      <span className="kv-live-dot" />
-                      <span>{rt.liveBadge}</span>
-                    </span>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-1.5 shrink-0">
-                  {!isInstalled && (
-                    <button
-                      type="button"
-                      onClick={onInstallApp}
-                      className="kv-reel-hud w-9 h-9 rounded-full grid place-items-center cursor-pointer"
-                      aria-label={rt.installApp}
-                      title={rt.installApp}
-                    >
-                      <Download className="w-4 h-4 text-manjal" aria-hidden="true" />
-                    </button>
-                  )}
-                  <button
-                    type="button"
-                    onClick={onOpenLanguage}
-                    className="kv-reel-hud min-h-[36px] px-2.5 py-1 rounded-kv-bead kv-text-caption font-semibold inline-flex items-center gap-1 cursor-pointer"
-                    aria-label={t.chooseLanguage}
-                  >
-                    <Globe className="w-3.5 h-3.5 text-manjal" />
-                    <span>{localeNativeName}</span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={onToggleBedtime}
-                    className="kv-reel-hud w-9 h-9 rounded-full grid place-items-center cursor-pointer"
-                    aria-label={bedtime ? rt.dayTheme : rt.nightLabel}
-                  >
-                    {bedtime ? <Sun className="w-4 h-4 text-manjal" /> : <AgalLampIcon className="w-4 h-4 text-manjal" />}
-                  </button>
-                </div>
-              </div>
-
-              {langCode === 'en-US' && (
-                <div className="mb-2.5 flex items-center justify-end">
-                  <VoiceModeToggle
-                    langCode={langCode}
-                    voiceMode={voiceMode}
-                    onChange={onChangeVoiceMode}
-                    variant="hud"
-                  />
-                </div>
-              )}
-
-              {/* Mobile Stories Topic Rings */}
               <div
                 data-reel-scroll="x"
                 className="kv-reel-scroll-x flex items-center gap-3 overflow-x-auto pb-1 kv-no-scrollbar"
@@ -668,7 +604,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                       key={topic.id}
                       type="button"
                       onClick={() => onJumpToKuralNum(topic.coverKural)}
-                      className="flex flex-col items-center gap-1 shrink-0 cursor-pointer"
+                      className="flex flex-col items-center gap-1 shrink-0 cursor-pointer kv-tap"
                     >
                       <span className={`kv-reel-ring ${isCurrentTopic ? 'scale-105' : ''}`}>
                         <span className="kv-reel-ring__inner kv-reel-ring__inner--dark block">
@@ -745,14 +681,22 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
             <div className="kv-reel-rail" onClick={(e) => e.stopPropagation()}>
               <button
                 type="button"
-                onClick={() => onToggleLike(kural.n)}
-                className="flex flex-col items-center gap-1 cursor-pointer"
+                onClick={() => {
+                  if (!isLiked) {
+                    setLikePop(true);
+                    window.setTimeout(() => setLikePop(false), 360);
+                  }
+                  onToggleLike(kural.n);
+                }}
+                className="flex flex-col items-center gap-1 cursor-pointer kv-tap"
                 aria-label={rt.like}
                 aria-pressed={isLiked}
               >
                 <span className="w-11 h-11 rounded-full kv-reel-hud grid place-items-center">
                   <JasmineLikeIcon
-                    className={`w-5 h-5 ${isLiked ? 'text-manjal' : 'text-on-karungal'}`}
+                    className={`w-5 h-5 ${isLiked ? 'text-manjal' : 'text-on-karungal'} ${
+                      likePop ? 'kv-action-pop' : ''
+                    }`}
                     filled={isLiked}
                   />
                 </span>
@@ -761,14 +705,22 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
 
               <button
                 type="button"
-                onClick={onToggleSave}
-                className="flex flex-col items-center gap-1 cursor-pointer"
+                onClick={() => {
+                  if (!isSaved) {
+                    setSavePop(true);
+                    window.setTimeout(() => setSavePop(false), 360);
+                  }
+                  onToggleSave();
+                }}
+                className="flex flex-col items-center gap-1 cursor-pointer kv-tap"
                 aria-label={isSaved ? rt.savedOffline : rt.save}
                 aria-pressed={isSaved}
               >
                 <span className="w-11 h-11 rounded-full kv-reel-hud grid place-items-center">
                   <LotusSavedIcon
-                    className={`w-5 h-5 ${isSaved ? 'text-manjal' : 'text-on-karungal'}`}
+                    className={`w-5 h-5 ${isSaved ? 'text-manjal' : 'text-on-karungal'} ${
+                      savePop ? 'kv-action-pop' : ''
+                    }`}
                     filled={isSaved}
                   />
                 </span>
@@ -781,11 +733,11 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                 <button
                   type="button"
                   onClick={onTogglePlay}
-                  className="flex flex-col items-center gap-1 cursor-pointer"
+                  className="flex flex-col items-center gap-1 cursor-pointer kv-tap"
                   aria-label={audioStatus === 'playing' ? t.pauseStory : t.playStory}
                 >
                   <span
-                    className={`w-11 h-11 rounded-full bg-manjal text-on-manjal shadow-lift grid place-items-center ${
+                    className={`w-11 h-11 rounded-full bg-manjal text-on-manjal shadow-lift grid place-items-center transition-transform duration-150 ${
                       autoplayBlocked && audioStatus !== 'playing'
                         ? 'animate-pulse ring-4 ring-manjal/50'
                         : ''
@@ -815,7 +767,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                     <div
                       role="radiogroup"
                       aria-label={rt.speed}
-                      className="absolute end-full me-2 top-1/2 -translate-y-1/2 z-30 bg-karungal border border-karungal-line rounded-kv-bead p-1 shadow-lift"
+                      className="kv-pop-in absolute end-full me-2 top-1/2 -translate-y-1/2 z-30 bg-karungal border border-karungal-line rounded-kv-bead p-1 shadow-lift"
                     >
                       <div dir="ltr" className="flex items-center gap-1">
                         {SPEED_OPTIONS.map((rate) => {
@@ -830,7 +782,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                                 onSelectPlaybackRate(rate);
                                 setSpeedMenuOpen(false);
                               }}
-                              className={`min-h-[36px] px-2 py-1 rounded-kv-bead kv-text-caption font-semibold cursor-pointer transition-colors whitespace-nowrap ${
+                              className={`min-h-[36px] px-2 py-1 rounded-kv-bead kv-text-caption font-semibold cursor-pointer kv-tap whitespace-nowrap ${
                                 active
                                   ? 'bg-manjal text-on-manjal'
                                   : 'text-on-karungal hover:bg-karungal-raised'
@@ -849,7 +801,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                     aria-label={`${rt.speed} ${playbackRate}x`}
                     aria-expanded={speedMenuOpen}
                     aria-haspopup="true"
-                    className="flex flex-col items-center gap-1 cursor-pointer"
+                    className="flex flex-col items-center gap-1 cursor-pointer kv-tap"
                   >
                     <span
                       dir="ltr"
