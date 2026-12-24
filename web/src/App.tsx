@@ -124,6 +124,7 @@ export default function App() {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const userPausedRef = useRef<boolean>(false);
   const splashUnlockedUrlRef = useRef<string | null>(null);
+  const justUnlockedAtRef = useRef<number>(0);
 
   useEffect(() => {
     fetch('/data/manifest.json')
@@ -344,16 +345,20 @@ export default function App() {
       if (!el) return;
       el.muted = false;
       el.playbackRate = playbackRate;
+      justUnlockedAtRef.current = Date.now();
       const playPromise = el.play();
       if (playPromise && typeof playPromise.then === 'function') {
         playPromise
           .then(() => {
             unlocked = true;
+            justUnlockedAtRef.current = Date.now();
             setAudioStatus('playing');
             setAutoplayBlocked(false);
             cleanup();
           })
-          .catch(() => {});
+          .catch(() => {
+            justUnlockedAtRef.current = 0;
+          });
       }
     };
 
@@ -414,6 +419,9 @@ export default function App() {
         })
         .catch(() => setAudioStatus('paused'));
     } else {
+      if (Date.now() - justUnlockedAtRef.current < 400) {
+        return;
+      }
       userPausedRef.current = true;
       setAutoplayBlocked(false);
       el.pause();
