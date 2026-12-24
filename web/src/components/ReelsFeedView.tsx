@@ -1,5 +1,5 @@
-import React, { useEffect, useRef, useState } from 'react';
-import { ChevronDown, ChevronUp, Download, Globe, Pause, Play, RotateCcw, Sun, Volume2 } from 'lucide-react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { ChevronDown, ChevronsUp, ChevronUp, Download, Globe, Pause, Play, RotateCcw, Sun, Volume2 } from 'lucide-react';
 import type { AgeMode, ChapterData, KuralAudioTrack, KuralItem, KuralLocaleScript } from '../types';
 import { BookMarkIcon } from './BookMarkIcon';
 import {
@@ -21,6 +21,12 @@ import {
   findTopicForKural,
 } from '../data/starterTopics';
 import { cleanDisplayTitle, formatNum, getReelStrings, getUiStrings } from '../utils/i18n';
+import {
+  buildTimedTokens,
+  computeAudioSegments,
+  getActiveWordIndex,
+  getSubtitleWindow,
+} from '../utils/subtitleSync';
 import type { VoiceMode } from '../utils/voiceMode';
 
 export type AudioStatus = 'playing' | 'paused' | 'ended';
@@ -105,9 +111,22 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   const [expanded, setExpanded] = useState(false);
   const [heartBurst, setHeartBurst] = useState(false);
   const [speedMenuOpen, setSpeedMenuOpen] = useState(false);
+  const [dragY, setDragY] = useState(0);
+  const [slidePhase, setSlidePhase] = useState<'idle' | 'dragging' | 'snap' | 'exit-up' | 'exit-down'>('idle');
+  const [enterDir, setEnterDir] = useState<'up' | 'down' | null>(null);
+  const [showSwipeHint, setShowSwipeHint] = useState<boolean>(() => {
+    try {
+      return sessionStorage.getItem('kural_swiped_once') !== '1';
+    } catch {
+      return true;
+    }
+  });
   const lastTapRef = useRef<number>(0);
-  const touchStartYRef = useRef<number | null>(null);
+  const stageRef = useRef<HTMLDivElement | null>(null);
   const speedControlRef = useRef<HTMLDivElement | null>(null);
+  const activeWordRef = useRef<HTMLSpanElement | null>(null);
+  const exitTimerRef = useRef<number | null>(null);
+  const lastWheelAtRef = useRef<number>(0);
 
   const isLiked = likedKurals.includes(kural.n);
   const activeTopic = findTopicForKural(kural.n);
@@ -116,11 +135,71 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   const totalDur = Math.max(1, audioDur || audioTrack?.dur || 32);
   const progressPct = Math.min(100, Math.max(0, (audioTime / totalDur) * 100));
 
+  const segments = useMemo(
+    () => computeAudioSegments(audioTrack, audioDur),
+    [audioTrack, audioDur]
+  );
+
+  const storyTokens = useMemo(
+    () => buildTimedTokens(script.s, segments.storyStart, segments.storyEnd, langCode),
+    [script.s, segments.storyStart, segments.storyEnd, langCode]
+  );
+
+  const meaningTokens = useMemo(
+    () =>
+      script.m
+        ? buildTimedTokens(script.m, segments.meaningStart, segments.meaningEnd, langCode)
+        : [],
+    [script.m, segments.meaningStart, segments.meaningEnd, langCode]
+  );
+
+  const hasActivePlayback = Boolean(audioTrack) && (audioStatus === 'playing' || audioTime > 0.05);
+  const activeStoryIdx = hasActivePlayback ? getActiveWordIndex(storyTokens, audioTime) : -1;
+  const activeMeaningIdx = hasActivePlayback ? getActiveWordIndex(meaningTokens, audioTime) : -1;
+  const isInKuralSegment =
+    hasActivePlayback &&
+    segments.kuralEnd > segments.kuralStart &&
+    audioTime >= segments.kuralStart &&
+    audioTime < segments.kuralEnd;
+
+  const activeSubtitleWindow = useMemo(() => {
+    if (activeMeaningIdx >= 0 && meaningTokens.length > 0) {
+      return {
+        window: getSubtitleWindow(meaningTokens, activeMeaningIdx, 9),
+        activeIdx: activeMeaningIdx,
+      };
+    }
+    return {
+      window: getSubtitleWindow(storyTokens, activeStoryIdx, 9),
+      activeIdx: activeStoryIdx,
+    };
+  }, [storyTokens, meaningTokens, activeStoryIdx, activeMeaningIdx]);
+
+  // Gently auto-scroll the active highlighted word into view when story card is expanded
+  useEffect(() => {
+    if (!expanded || !activeWordRef.current) return;
+    activeWordRef.current.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }, [expanded, activeStoryIdx, activeMeaningIdx]);
+
   // Collapse inline story & speed menu when moving to a new Kural
   useEffect(() => {
     setExpanded(false);
     setSpeedMenuOpen(false);
   }, [kural.n]);
+
+  // Gently fade out the landing "Swipe up for next" cue after 5.5s
+  useEffect(() => {
+    if (!showSwipeHint) return;
+    const timer = window.setTimeout(() => setShowSwipeHint(false), 5500);
+    return () => window.clearTimeout(timer);
+  }, [showSwipeHint]);
+
+  // Clean up any pending slide-exit timeout on unmount
+  useEffect(() => {
+    return () => {
+      if (exitTimerRef.current) window.clearTimeout(exitTimerRef.current);
+    };
+  }, []);
 
   // Close speed popover on outside tap or Escape key
   useEffect(() => {
@@ -143,6 +222,23 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
     };
   }, [speedMenuOpen]);
 
+  const canStepPrev = activeTopic
+    ? activeTopic.kurals.indexOf(kural.n) > 0
+    : kural.n > 1;
+  const canStepNext = activeTopic
+    ? activeTopic.kurals.indexOf(kural.n) >= 0 &&
+      activeTopic.kurals.indexOf(kural.n) < activeTopic.kurals.length - 1
+    : kural.n < 1330;
+
+  const dismissSwipeHint = () => {
+    setShowSwipeHint(false);
+    try {
+      sessionStorage.setItem('kural_swiped_once', '1');
+    } catch {
+      // ignore storage errors
+    }
+  };
+
   // Step to previous/next Kural (stays inside Starter Topic if inside one, otherwise sequential)
   const stepKural = (delta: -1 | 1) => {
     if (activeTopic) {
@@ -158,6 +254,120 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
     const next = Math.max(1, Math.min(1330, kural.n + delta));
     if (next !== kural.n) onJumpToKuralNum(next);
   };
+
+  const triggerAnimatedStep = (delta: -1 | 1) => {
+    if (delta === 1 && !canStepNext) return;
+    if (delta === -1 && !canStepPrev) return;
+    dismissSwipeHint();
+    setSlidePhase(delta === 1 ? 'exit-up' : 'exit-down');
+    if (exitTimerRef.current) window.clearTimeout(exitTimerRef.current);
+    exitTimerRef.current = window.setTimeout(() => {
+      setEnterDir(delta === 1 ? 'up' : 'down');
+      setDragY(0);
+      setSlidePhase('idle');
+      stepKural(delta);
+    }, 190);
+  };
+
+  // Keep fresh refs for the native non-passive touch listeners (critical for Chrome on iOS)
+  const swipeStateRef = useRef({
+    expanded,
+    canStepPrev,
+    canStepNext,
+    triggerAnimatedStep,
+  });
+  swipeStateRef.current = {
+    expanded,
+    canStepPrev,
+    canStepNext,
+    triggerAnimatedStep,
+  };
+
+  useEffect(() => {
+    const el = stageRef.current;
+    if (!el) return;
+
+    let startX = 0;
+    let startY = 0;
+    let startTime = 0;
+    let currentDy = 0;
+    let lockedAxis: 'x' | 'y' | null = null;
+    let activeTouch = false;
+
+    const onTouchStart = (e: TouchEvent) => {
+      if (e.touches.length !== 1) return;
+      const target = e.target as HTMLElement | null;
+      if (
+        swipeStateRef.current.expanded ||
+        target?.closest('[data-reel-scroll="x"]') ||
+        target?.closest('[data-reel-scroll="y"]')
+      ) {
+        activeTouch = false;
+        return;
+      }
+      activeTouch = true;
+      lockedAxis = null;
+      currentDy = 0;
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+      startTime = Date.now();
+    };
+
+    const onTouchMove = (e: TouchEvent) => {
+      if (!activeTouch || e.touches.length !== 1) return;
+      const dx = e.touches[0].clientX - startX;
+      const dy = e.touches[0].clientY - startY;
+
+      if (!lockedAxis) {
+        if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+        lockedAxis = Math.abs(dy) >= Math.abs(dx) ? 'y' : 'x';
+      }
+
+      if (lockedAxis === 'y') {
+        // Prevent Chrome on iOS / Safari rubber-band & pull-to-refresh while dragging vertically
+        if (e.cancelable) e.preventDefault();
+        const { canStepPrev: prevOk, canStepNext: nextOk } = swipeStateRef.current;
+        const atBoundary = (dy > 0 && !prevOk) || (dy < 0 && !nextOk);
+        currentDy = atBoundary ? dy * 0.25 : dy;
+        setEnterDir(null);
+        setSlidePhase('dragging');
+        setDragY(currentDy);
+      }
+    };
+
+    const onTouchEnd = () => {
+      if (!activeTouch) return;
+      activeTouch = false;
+      if (lockedAxis !== 'y') return;
+
+      const elapsed = Math.max(1, Date.now() - startTime);
+      const velocity = Math.abs(currentDy) / elapsed;
+      const triggered = Math.abs(currentDy) > 56 || (Math.abs(currentDy) > 22 && velocity > 0.35);
+      const { canStepPrev: prevOk, canStepNext: nextOk, triggerAnimatedStep: stepFn } =
+        swipeStateRef.current;
+
+      if (triggered && currentDy < 0 && nextOk) {
+        stepFn(1);
+      } else if (triggered && currentDy > 0 && prevOk) {
+        stepFn(-1);
+      } else {
+        setSlidePhase('snap');
+        setDragY(0);
+      }
+    };
+
+    el.addEventListener('touchstart', onTouchStart, { passive: true });
+    el.addEventListener('touchmove', onTouchMove, { passive: false });
+    el.addEventListener('touchend', onTouchEnd, { passive: true });
+    el.addEventListener('touchcancel', onTouchEnd, { passive: true });
+
+    return () => {
+      el.removeEventListener('touchstart', onTouchStart);
+      el.removeEventListener('touchmove', onTouchMove);
+      el.removeEventListener('touchend', onTouchEnd);
+      el.removeEventListener('touchcancel', onTouchEnd);
+    };
+  }, []);
 
   // Keyboard Up/Down navigation on Desktop
   useEffect(() => {
@@ -175,6 +385,15 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
     return () => window.removeEventListener('keydown', onKey);
   });
 
+  const handleStageWheel = (e: React.WheelEvent) => {
+    if (expanded) return;
+    if (Math.abs(e.deltaY) < 35) return;
+    const now = Date.now();
+    if (now - lastWheelAtRef.current < 450) return;
+    lastWheelAtRef.current = now;
+    triggerAnimatedStep(e.deltaY > 0 ? 1 : -1);
+  };
+
   const handleStageTap = () => {
     const now = Date.now();
     if (now - lastTapRef.current < 300) {
@@ -185,22 +404,16 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
     lastTapRef.current = now;
   };
 
-  const handleTouchStart = (e: React.TouchEvent) => {
-    touchStartYRef.current = e.touches[0]?.clientY ?? null;
-  };
-
-  const handleTouchEnd = (e: React.TouchEvent) => {
-    if (touchStartYRef.current == null || expanded) return;
-    const endY = e.changedTouches[0]?.clientY ?? touchStartYRef.current;
-    const diff = touchStartYRef.current - endY;
-    touchStartYRef.current = null;
-    if (Math.abs(diff) > 64) {
-      stepKural(diff > 0 ? 1 : -1);
-    }
-  };
-
-  const storyPreview =
-    script.s.length > 68 ? `${script.s.slice(0, 68).trim()}...` : script.s;
+  const stageMotionStyle: React.CSSProperties =
+    slidePhase === 'dragging'
+      ? { transform: `translateY(${dragY}px)`, transition: 'none' }
+      : slidePhase === 'exit-up'
+        ? { transform: 'translateY(-100%)', transition: 'transform 200ms ease-out' }
+        : slidePhase === 'exit-down'
+          ? { transform: 'translateY(100%)', transition: 'transform 200ms ease-out' }
+          : slidePhase === 'snap'
+            ? { transform: 'translateY(0)', transition: 'transform 240ms cubic-bezier(0.22, 1, 0.36, 1)' }
+            : {};
 
   const badgeTopicTitle = activeTopic
     ? rt.topics[activeTopic.id] || localizedChapterName
@@ -375,23 +588,12 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
         {/* 9:16 Live Reel Frame + Desktop Up/Down Steppers */}
         <div className="w-full lg:w-auto flex items-center justify-center gap-3">
           <div
+            ref={stageRef}
             onClick={handleStageTap}
-            onTouchStart={handleTouchStart}
-            onTouchEnd={handleTouchEnd}
+            onWheel={handleStageWheel}
             className="kv-reel-stage w-full h-dvh lg:w-[390px] lg:h-[min(740px,calc(100dvh-120px))] lg:rounded-[28px] lg:border-2 lg:border-venkalam lg:shadow-lift flex flex-col justify-end"
           >
-            {/* Full-bleed 9:16 R2 Artwork */}
-            {kural.infographic && (
-              <img
-                src={kural.infographic}
-                alt={displayTitle}
-                className={`absolute inset-0 w-full h-full object-cover pointer-events-none transition-transform duration-500 ${
-                  expanded ? 'scale-105 opacity-70' : 'scale-100 opacity-100'
-                }`}
-              />
-            )}
-
-            {/* Mobile Floating Top Bar + Stories Rings (merged right over the top gradient!) */}
+            {/* Mobile Floating Top Bar + Stories Rings (stays anchored cleanly during vertical Reel swipes) */}
             <div
               className="lg:hidden absolute inset-x-0 top-0 z-20 px-4 pt-3 pb-6 kv-reel-scrim-top"
               onClick={(e) => e.stopPropagation()}
@@ -454,7 +656,10 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
               )}
 
               {/* Mobile Stories Topic Rings */}
-              <div className="flex items-center gap-3 overflow-x-auto pb-1 kv-no-scrollbar">
+              <div
+                data-reel-scroll="x"
+                className="kv-reel-scroll-x flex items-center gap-3 overflow-x-auto pb-1 kv-no-scrollbar"
+              >
                 {STARTER_TOPICS.map((topic) => {
                   const label = rt.topics[topic.id] || topic.titles['en-US'];
                   const isCurrentTopic = activeTopic?.id === topic.id;
@@ -480,6 +685,29 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                 })}
               </div>
             </div>
+
+            {/* Finger-Following Vertical Swipe Layer (1:1 drag + smooth slide transition) */}
+            <div
+              key={kural.n}
+              className={`absolute inset-0 flex flex-col justify-end ${
+                enterDir === 'up'
+                  ? 'kv-reel-enter-up'
+                  : enterDir === 'down'
+                    ? 'kv-reel-enter-down'
+                    : ''
+              }`}
+              style={stageMotionStyle}
+            >
+              {/* Full-bleed 9:16 R2 Artwork */}
+              {kural.infographic && (
+                <img
+                  src={kural.infographic}
+                  alt={displayTitle}
+                  className={`absolute inset-0 w-full h-full object-cover pointer-events-none transition-transform duration-500 ${
+                    expanded ? 'scale-105 opacity-70' : 'scale-100 opacity-100'
+                  }`}
+                />
+              )}
 
             {/* Autoplay-Blocked Floating Pill (vanishes immediately once playback starts) */}
             {audioTrack && autoplayBlocked && audioStatus !== 'playing' && (
@@ -641,6 +869,15 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
 
             {/* MERGED BOTTOM CAPTION INSIDE THE REEL (Tamil Couplet + Translation + Inline-Expanding Story!) */}
             <div className="kv-reel-caption-wrap space-y-2" onClick={(e) => e.stopPropagation()}>
+              {showSwipeHint && !expanded && (
+                <div className="lg:hidden flex justify-start pb-0.5 pointer-events-none">
+                  <span className="kv-reel-hud kv-swipe-bob px-3 py-1 rounded-kv-bead inline-flex items-center gap-1.5 kv-text-caption text-manjal font-semibold shadow-lift">
+                    <ChevronsUp className="w-4 h-4 shrink-0" aria-hidden="true" />
+                    <span>{rt.swipeUpHint}</span>
+                  </span>
+                </div>
+              )}
+
               <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-kv-bead kv-reel-hud kv-text-caption text-manjal">
                 <span>
                   {t.kural} {formatNum(langCode, kural.n)} · {badgeTopicTitle}
@@ -669,18 +906,89 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                 )}
 
                 {expanded ? (
-                  <div className="pt-2 border-t border-karungal-line space-y-2 max-h-[220px] overflow-y-auto">
-                    <p className="kv-text-caption text-on-karungal">{script.s}</p>
+                  <div
+                    data-reel-scroll="y"
+                    className="kv-reel-scroll-y pt-2 border-t border-karungal-line space-y-2 max-h-[220px] overflow-y-auto"
+                  >
+                    <p className="kv-text-caption text-on-karungal leading-relaxed">
+                      {storyTokens.map((tok) => {
+                        const isActive = tok.isWord && tok.index === activeStoryIdx;
+                        return (
+                          <span
+                            key={tok.index}
+                            ref={isActive ? activeWordRef : undefined}
+                            className={
+                              isActive
+                                ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
+                                : undefined
+                            }
+                          >
+                            {tok.text}
+                          </span>
+                        );
+                      })}
+                    </p>
                     {script.m && (
-                      <p className="kv-text-caption text-manjal font-semibold">{script.m}</p>
+                      <p className="kv-text-caption text-manjal font-semibold leading-relaxed">
+                        {meaningTokens.map((tok) => {
+                          const isActive = tok.isWord && tok.index === activeMeaningIdx;
+                          return (
+                            <span
+                              key={tok.index}
+                              ref={isActive ? activeWordRef : undefined}
+                              className={
+                                isActive
+                                  ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
+                                  : undefined
+                              }
+                            >
+                              {tok.text}
+                            </span>
+                          );
+                        })}
+                      </p>
                     )}
                     <div className="kv-text-caption text-manjal text-end font-semibold">
                       {rt.showLess}
                     </div>
                   </div>
                 ) : (
-                  <div className="flex items-center justify-between gap-2 pt-1.5 border-t border-karungal-line kv-text-caption">
-                    <span className="text-on-karungal-soft">{storyPreview}</span>
+                  <div className="flex items-end justify-between gap-2 pt-1.5 border-t border-karungal-line kv-text-caption">
+                    <span className="min-w-0 leading-snug break-words" aria-live="off">
+                      {isInKuralSegment ? (
+                        <span className="text-manjal font-semibold" dir="ltr" lang="ta">
+                          {kural.l1} {kural.l2}
+                        </span>
+                      ) : (
+                        <>
+                          {activeSubtitleWindow.window.hasLeadingEllipsis && (
+                            <span className="text-on-karungal-soft">... </span>
+                          )}
+                          {activeSubtitleWindow.window.tokens.map((tok) => {
+                            const activeIdx = activeSubtitleWindow.activeIdx;
+                            const isCurrent = tok.isWord && activeIdx >= 0 && tok.index === activeIdx;
+                            const isSpoken = activeIdx >= 0 && tok.index < activeIdx;
+                            return (
+                              <span
+                                key={tok.index}
+                                className={
+                                  isCurrent
+                                    ? 'text-manjal font-semibold transition-colors duration-100'
+                                    : isSpoken
+                                      ? 'text-on-karungal transition-colors duration-100'
+                                      : 'text-on-karungal-soft'
+                                }
+                              >
+                                {tok.text}
+                              </span>
+                            );
+                          })}
+                          {activeSubtitleWindow.window.hasTrailingEllipsis && (
+                            <span className="text-on-karungal-soft"> ...</span>
+                          )}
+                        </>
+                      )}
+                    </span>
                     <span className="text-manjal font-semibold shrink-0">{rt.more}</span>
                   </div>
                 )}
@@ -703,6 +1011,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                   <div className="kv-reel-progress__fill" style={{ inlineSize: `${progressPct}%` }} />
                 </div>
               )}
+            </div>
             </div>
           </div>
 
@@ -751,13 +1060,45 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
             onHearKural={audioTrack ? onTogglePlay : undefined}
           />
 
-          {/* 30-Second Story + Takeaway */}
+          {/* 30-Second Story + Takeaway (with live word-by-word karaoke highlight) */}
           <div className="kv-card space-y-3 p-4">
             <div className="kv-text-caption text-kaavi font-semibold">{rt.storyLabel}</div>
-            <p className="kv-text-body text-mai">{script.s}</p>
+            <p className="kv-text-body text-mai leading-relaxed">
+              {storyTokens.map((tok) => {
+                const isActive = tok.isWord && tok.index === activeStoryIdx;
+                return (
+                  <span
+                    key={tok.index}
+                    className={
+                      isActive
+                        ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
+                        : undefined
+                    }
+                  >
+                    {tok.text}
+                  </span>
+                );
+              })}
+            </p>
             {script.m && (
               <div className="p-3 rounded-kv-tile bg-manjal-wash text-mai">
-                <p className="kv-text-caption text-mai font-semibold">{script.m}</p>
+                <p className="kv-text-caption text-mai font-semibold leading-relaxed">
+                  {meaningTokens.map((tok) => {
+                    const isActive = tok.isWord && tok.index === activeMeaningIdx;
+                    return (
+                      <span
+                        key={tok.index}
+                        className={
+                          isActive
+                            ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
+                            : undefined
+                        }
+                      >
+                        {tok.text}
+                      </span>
+                    );
+                  })}
+                </p>
               </div>
             )}
           </div>

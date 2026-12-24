@@ -366,6 +366,27 @@ export default function App() {
     }
   }, [playbackRate, effectiveAudioUrl]);
 
+  // Smooth ~15fps audioTime updates while playing for silky karaoke word-by-word highlighting
+  useEffect(() => {
+    if (audioStatus !== 'playing') return;
+    let rafId = 0;
+    let lastTick = 0;
+    const tick = (ts: number) => {
+      const el = audioRef.current;
+      if (el && !el.paused) {
+        if (ts - lastTick >= 64) {
+          lastTick = ts;
+          setAudioTime(el.currentTime);
+        }
+        rafId = window.requestAnimationFrame(tick);
+      }
+    };
+    rafId = window.requestAnimationFrame(tick);
+    return () => {
+      if (rafId) window.cancelAnimationFrame(rafId);
+    };
+  }, [audioStatus]);
+
   const toggleBedtime = () => {
     setBedtime((prev) => {
       const next = !prev;
@@ -694,8 +715,14 @@ export default function App() {
           ? 'listen'
           : 'feed';
 
+  const isListenScreen = !savedOpen && mode === 'listen';
+
   return (
-    <div className="relative min-h-dvh flex flex-col">
+    <div
+      className={`relative flex flex-col ${
+        isListenScreen ? 'h-dvh overflow-hidden' : 'min-h-dvh'
+      }`}
+    >
       {audioElement}
 
       {/* Secondary Views (Saved / Listen / Make Remix) with clean Back-to-Feed Kalvettu Bar */}
@@ -755,8 +782,11 @@ export default function App() {
               langCode={resolvedLang}
               isPlaying={audioStatus === 'playing'}
               autoplayBlocked={autoplayBlocked}
+              audioTime={audioTime}
+              audioDur={audioDur}
               narratedKurals={narratedKuralsForLang}
               onTogglePlay={togglePlay}
+              onSeek={handleSeek}
               onJumpToKuralNum={jumpToKuralNum}
             />
           ) : (

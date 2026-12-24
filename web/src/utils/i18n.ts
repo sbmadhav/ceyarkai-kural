@@ -39,6 +39,7 @@ export interface ReelStrings {
   installStep1Ios: string;
   installStep2Ios: string;
   installStepGeneric: string;
+  swipeUpHint: string;
   topics: Record<string, string>;
 }
 
