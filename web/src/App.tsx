@@ -1,19 +1,16 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, BookOpen, ChevronLeft, ChevronRight, Globe, Share2 } from 'lucide-react';
+import { ArrowLeft, Globe } from 'lucide-react';
 import type { AgeMode, ChapterData, KuralItem, PwaManifest } from './types';
 import { BookMarkIcon } from './components/BookMarkIcon';
-import { KalvettuGround } from './components/KalvettuGround';
 import { SplashScreen } from './components/SplashScreen';
-import { HomeView } from './components/HomeView';
+import { ReelsFeedView } from './components/ReelsFeedView';
 import { LanguageSheet } from './components/LanguageSheet';
 import { GrownUpsSheet } from './components/GrownUpsSheet';
 import { LibraryDrawer } from './components/LibraryDrawer';
-import { KalvettuPlayer } from './components/KalvettuPlayer';
-import { KuralLeafTiles } from './components/KuralLeafTiles';
 import { ListenView } from './components/ListenView';
 import { MakeView } from './components/MakeView';
-import { findTopicForKural, getTopicLabel } from './data/starterTopics';
-import { cleanDisplayTitle, formatNum, getCssToken, getUiStrings } from './utils/i18n';
+import { getTodaysStarterKural } from './data/starterTopics';
+import { cleanDisplayTitle, getCssToken, getReelStrings, getUiStrings } from './utils/i18n';
 import { buildKuralPath, parseAppRoute } from './utils/routes';
 
 interface BeforeInstallPromptEvent extends Event {
@@ -22,20 +19,20 @@ interface BeforeInstallPromptEvent extends Event {
 }
 
 function getInitialParams() {
-  const savedK = Number(localStorage.getItem('kural_last') || '1') || 1;
+  const defaultK = Number(localStorage.getItem('kural_last') || '') || getTodaysStarterKural();
   const savedLang = localStorage.getItem('kural_lang') || 'en-US';
   const rawSavedMode = localStorage.getItem('kural_mode') || 'read';
   const savedMode: AgeMode = rawSavedMode === 'listen' || rawSavedMode === 'make' ? rawSavedMode : 'read';
-  return parseAppRoute(window.location.pathname, window.location.search, savedLang, savedK, savedMode);
+  return parseAppRoute(window.location.pathname, window.location.search, savedLang, defaultK, savedMode);
 }
 
-function loadCompletedKurals(): number[] {
+function loadNumberList(key: string): number[] {
   try {
-    const raw = localStorage.getItem('kural_progress');
-    if (raw) {
-      const parsed = JSON.parse(raw);
-      if (Array.isArray(parsed?.completed)) return parsed.completed;
-    }
+    const raw = localStorage.getItem(key);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    if (Array.isArray(parsed)) return parsed;
+    if (Array.isArray(parsed?.completed)) return parsed.completed;
   } catch {
     // ignore storage errors
   }
@@ -47,7 +44,6 @@ export default function App() {
   const [manifest, setManifest] = useState<PwaManifest | null>(null);
   const [chapterTitles48, setChapterTitles48] = useState<Record<string, string[]> | null>(null);
   const [chapterData, setChapterData] = useState<ChapterData | null>(null);
-  const [view, setView] = useState<'home' | 'kural'>(init.isHome ? 'home' : 'kural');
   const [activeChapter, setActiveChapter] = useState<number>(init.chapter);
   const [activeKuralNum, setActiveKuralNum] = useState<number>(init.kural);
   const [mode, setMode] = useState<AgeMode>(init.mode);
@@ -62,7 +58,8 @@ export default function App() {
   const [langSheetOpen, setLangSheetOpen] = useState<boolean>(false);
   const [grownUpsOpen, setGrownUpsOpen] = useState<boolean>(false);
 
-  const [completedKurals, setCompletedKurals] = useState<number[]>(loadCompletedKurals);
+  const [completedKurals, setCompletedKurals] = useState<number[]>(() => loadNumberList('kural_progress'));
+  const [likedKurals, setLikedKurals] = useState<number[]>(() => loadNumberList('kural_likes'));
   const [slowMode, setSlowMode] = useState<boolean>(false);
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
   const [audioTime, setAudioTime] = useState<number>(0);
@@ -70,7 +67,6 @@ export default function App() {
   const [installEvent, setInstallEvent] = useState<BeforeInstallPromptEvent | null>(null);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
-  const storyCardRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     fetch('/data/manifest.json')
@@ -105,29 +101,22 @@ export default function App() {
       .catch(console.error);
   }, [activeChapter]);
 
-  // Persist state & sync clean URL (/ for Home, /kural/:id or /:lang/kural/:id for Kural)
+  // Persist state & sync clean per-Kural URL (/kural/:id or /:lang/kural/:id)
   useEffect(() => {
     localStorage.setItem('kural_last', String(activeKuralNum));
     localStorage.setItem('kural_lang', activeLang);
     localStorage.setItem('kural_mode', mode);
-    if (view === 'home') {
-      if (window.location.pathname !== '/' || window.location.search !== '') {
-        window.history.replaceState({}, '', '/');
-      }
-      return;
-    }
     const nextPath = buildKuralPath(activeKuralNum, activeLang, mode);
     const currentFull = `${window.location.pathname}${window.location.search}`;
     if (currentFull !== nextPath) {
       window.history.replaceState({}, '', nextPath);
     }
-  }, [view, activeKuralNum, activeLang, mode]);
+  }, [activeKuralNum, activeLang, mode]);
 
-  // Handle browser Back / Forward navigation across Home & Kural URLs
+  // Handle browser Back / Forward navigation
   useEffect(() => {
     const onPopState = () => {
       const parsed = parseAppRoute(window.location.pathname, window.location.search, activeLang, activeKuralNum, mode);
-      setView(parsed.isHome ? 'home' : 'kural');
       setActiveChapter(parsed.chapter);
       setActiveKuralNum(parsed.kural);
       setActiveLang(parsed.lang);
@@ -140,6 +129,10 @@ export default function App() {
   useEffect(() => {
     localStorage.setItem('kural_progress', JSON.stringify({ completed: completedKurals }));
   }, [completedKurals]);
+
+  useEffect(() => {
+    localStorage.setItem('kural_likes', JSON.stringify(likedKurals));
+  }, [likedKurals]);
 
   const kural: KuralItem | null = useMemo(() => {
     if (!chapterData) return null;
@@ -156,8 +149,9 @@ export default function App() {
   const localeMeta = manifest?.locales.find((l) => l.code === resolvedLang);
   const isRtl = Boolean(localeMeta?.rtl);
   const t = useMemo(() => getUiStrings(resolvedLang), [resolvedLang]);
+  const rt = useMemo(() => getReelStrings(resolvedLang), [resolvedLang]);
 
-  // Set root lang, dir, theme, and dynamic theme-color meta (Section 4.4 & 8)
+  // Set root lang, dir, theme, and dynamic theme-color meta
   useEffect(() => {
     const root = document.documentElement;
     root.lang = resolvedLang;
@@ -173,13 +167,11 @@ export default function App() {
     }
   }, [showSplash, mode, bedtime]);
 
-  // Strict language-matched audio only (Section 6.6: never silently play en-US under translated text)
   const audioTrack = useMemo(() => {
     if (!kural) return null;
     return kural.audio[resolvedLang] || null;
   }, [kural, resolvedLang]);
 
-  // Kurals narrated in the currently selected language (for Listen mode stepping)
   const narratedKuralsForLang = useMemo(() => {
     if (!manifest) return [];
     const list: number[] = [];
@@ -189,7 +181,6 @@ export default function App() {
     return list.sort((a, b) => a - b);
   }, [manifest, resolvedLang]);
 
-  // If user switches to a language with no narrated kurals while in Listen mode, switch to Read
   useEffect(() => {
     if (mode === 'listen' && manifest && narratedKuralsForLang.length === 0) {
       setMode('read');
@@ -215,43 +206,47 @@ export default function App() {
     setCompletedKurals((prev) => (prev.includes(kNum) ? prev : [...prev, kNum]));
   };
 
+  const toggleLike = (kNum: number) => {
+    setLikedKurals((prev) =>
+      prev.includes(kNum) ? prev.filter((x) => x !== kNum) : [...prev, kNum]
+    );
+  };
+
   const togglePlay = () => {
     const el = audioRef.current;
     if (!el || !audioTrack) return;
-    if (isPlaying) {
+    if (el.paused) {
+      el.play().then(() => setIsPlaying(true)).catch(() => setIsPlaying(false));
+    } else {
       el.pause();
       setIsPlaying(false);
-    } else {
-      el.play().then(() => setIsPlaying(true)).catch(() => {});
     }
   };
 
   const handleSeek = (timeSec: number) => {
-    if (!audioRef.current) return;
-    const clamped = Math.max(0, Math.min(audioDur || audioTrack?.dur || 999, timeSec));
-    audioRef.current.currentTime = clamped;
-    setAudioTime(clamped);
+    const el = audioRef.current;
+    if (!el || !audioTrack) return;
+    el.currentTime = Math.max(0, timeSec);
+    setAudioTime(el.currentTime);
+    if (el.paused) {
+      el.play().then(() => setIsPlaying(true)).catch(() => {});
+    }
   };
 
-  const handleJumpToKuralAudio = () => {
-    if (!audioRef.current || !audioTrack) return;
-    const target = audioTrack.kuralStart ?? 0;
-    audioRef.current.currentTime = target;
-    setAudioTime(target);
-    audioRef.current.play().then(() => setIsPlaying(true)).catch(() => {});
-  };
+  const script = kural ? kural.locales[resolvedLang] || kural.locales['en-US'] : null;
 
-  // Update document title per Kural & predictively prefetch neighbor audio/chapters
+  // Dynamic document title & idle prefetch of neighbor Kurals
   useEffect(() => {
     if (!kural) return;
-    const locTitle = cleanDisplayTitle(kural.locales[resolvedLang]?.t || kural.t);
-    document.title = `${t.kural} ${formatNum(resolvedLang, kural.n)}: ${locTitle} · ${t.appName}`;
+    const loc = kural.locales[resolvedLang] || kural.locales['en-US'];
+    const title = cleanDisplayTitle(loc?.t || kural.t);
+    document.title = `${t.kural} ${kural.n}: ${title} · ${t.appName}`;
 
-    const idleCb = (window as unknown as { requestIdleCallback?: (fn: () => void) => number }).requestIdleCallback;
+    const neighborNums = [kural.n + 1, kural.n - 1].filter((n) => n >= 1 && n <= 1330);
+    const idleCb = (window as unknown as { requestIdleCallback?: (cb: () => void) => number }).requestIdleCallback;
     const prefetchNeighbors = () => {
-      const neighborNums = [kural.n + 1, kural.n + 2, kural.n - 1].filter((n) => n >= 1 && n <= 1330);
-      const neighborChapters = new Set(neighborNums.map((n) => Math.floor((n - 1) / 10) + 1));
-      neighborChapters.forEach((ch) => {
+      neighborNums.forEach((n) => {
+        const ch = Math.floor((n - 1) / 10) + 1;
         if (ch !== activeChapter) {
           const padded = String(ch).padStart(3, '0');
           fetch(`/data/chapters/ch_${padded}.json`).catch(() => {});
@@ -276,26 +271,12 @@ export default function App() {
     }
   }, [kural, resolvedLang, activeChapter, chapterData, t.kural, t.appName]);
 
-  const goHome = () => {
-    if (audioRef.current) {
-      audioRef.current.pause();
-      setIsPlaying(false);
-    }
-    if (window.location.pathname !== '/' || window.location.search !== '') {
-      window.history.pushState({}, '', '/');
-    }
-    setMode('read');
-    setView('home');
-    window.scrollTo({ top: 0, behavior: 'auto' });
-  };
-
   const jumpToKural = (ch: number, kNum: number) => {
     const nextPath = buildKuralPath(kNum, activeLang, 'read');
     if (`${window.location.pathname}${window.location.search}` !== nextPath) {
       window.history.pushState({}, '', nextPath);
     }
     setMode('read');
-    setView('kural');
     setActiveChapter(ch);
     setActiveKuralNum(kNum);
     window.scrollTo({ top: 0, behavior: 'auto' });
@@ -307,14 +288,12 @@ export default function App() {
     jumpToKural(ch, clamped);
   };
 
-  const script = kural?.locales[resolvedLang] || null;
-
-  // Split story into sentences so tapping a sentence seeks the story portion of audio
-  const storySentences = useMemo(() => {
-    if (!script?.s) return [];
-    const parts = script.s.match(/[^.!?।。！？]+[.!?।。！？]?/g);
-    return parts ? parts.map((s) => s.trim()).filter(Boolean) : [script.s];
-  }, [script?.s]);
+  const openMode = (nextMode: AgeMode) => {
+    if (nextMode === 'listen' && narratedKuralsForLang.length > 0 && !narratedKuralsForLang.includes(activeKuralNum)) {
+      jumpToKuralNum(narratedKuralsForLang[0]);
+    }
+    setMode(nextMode);
+  };
 
   if (showSplash) {
     return (
@@ -345,7 +324,7 @@ export default function App() {
 
   if (!manifest || !chapterData || !kural || !script) {
     return (
-      <div className="min-h-dvh flex items-center justify-center p-6">
+      <div className="min-h-dvh flex items-center justify-center p-6 bg-olai">
         <div className="kv-card text-center kv-text-body text-mai">
           {t.appName}
         </div>
@@ -355,32 +334,14 @@ export default function App() {
 
   const availableLocaleCodes = Object.keys(kural.locales);
   const audioCodesForKural = Object.keys(kural.audio);
-  const completedSet = new Set(completedKurals);
   const localizedChapterTitles = chapterTitles48?.[resolvedLang] || null;
   const localizedChapterName =
     localizedChapterTitles?.[chapterData.chapter_number - 1] ||
     (resolvedLang === 'ta-IN' ? chapterData.chapter_tamil : chapterData.chapter_english);
-  const bookName =
-    chapterData.book_number === 1
-      ? t.bookVirtue
-      : chapterData.book_number === 2
-        ? t.bookWealth
-        : t.bookLove;
-  const displayTitle = cleanDisplayTitle(script.t || kural.t);
-  const hasPicture = Boolean(kural.infographic);
-  const hasAudio = Boolean(audioTrack);
-  const activeTopic = findTopicForKural(kural.n);
-  const activeTopicLabel = activeTopic ? getTopicLabel(activeTopic, resolvedLang) : null;
+  const canListen = narratedKuralsForLang.length > 0;
 
   return (
     <div className="relative min-h-dvh flex flex-col">
-      {mode !== 'listen' && (
-        <KalvettuGround
-          chapterNumber={chapterData.chapter_number}
-          bookNumber={chapterData.book_number}
-        />
-      )}
-
       {audioTrack && (
         <audio
           ref={audioRef}
@@ -397,254 +358,90 @@ export default function App() {
         />
       )}
 
-      {/* Clean, sunlit 3-button family header */}
-      <header className="kv-bar">
-        <a
-          href="/"
-          onClick={(e) => {
-            e.preventDefault();
-            goHome();
-          }}
-          className="kv-bar__brand"
-        >
-          <BookMarkIcon className="w-8 h-6" />
-          <span>{t.brandShort}</span>
-        </a>
+      {/* Secondary Modes (Listen / Make Remix) with clean Back-to-Feed Kalvettu Bar */}
+      {mode !== 'read' ? (
+        <>
+          <header className="kv-bar">
+            <button
+              type="button"
+              onClick={() => setMode('read')}
+              className="kv-btn"
+            >
+              <ArrowLeft className="w-4 h-4 kv-points" />
+              <span>{rt.navFeed}</span>
+            </button>
 
-        <div className="kv-bar__end">
-          <button
-            type="button"
-            onClick={() => setLangSheetOpen(true)}
-            className="kv-btn"
-            aria-label={t.chooseLanguage}
-          >
-            <Globe className="w-4 h-4" />
-            <span>{localeMeta?.nat || resolvedLang}</span>
-          </button>
+            <span className="kv-bar__brand">
+              <BookMarkIcon className="w-7 h-5" />
+              <span>{t.brandShort}</span>
+            </span>
 
-          <button
-            type="button"
-            onClick={() => setLibraryOpen(true)}
-            className="kv-btn"
-          >
-            <BookOpen className="w-4 h-4" />
-            <span>{t.library}</span>
-          </button>
+            <div className="kv-bar__end">
+              <button
+                type="button"
+                onClick={() => setLangSheetOpen(true)}
+                className="kv-btn"
+                aria-label={t.chooseLanguage}
+              >
+                <Globe className="w-4 h-4" />
+                <span>{localeMeta?.nat || resolvedLang}</span>
+              </button>
+            </div>
+          </header>
 
-          <button
-            type="button"
-            onClick={() => setGrownUpsOpen(true)}
-            className="kv-btn"
-            aria-label={t.shareLink}
-          >
-            <Share2 className="w-4 h-4" />
-            <span className="hidden sm:inline">{t.shareLink}</span>
-          </button>
-        </div>
-      </header>
-
-      {/* HOME PAGE: Today's Story + 8 Kid-Friendly Topic Cards */}
-      {view === 'home' ? (
-        <main className="kv-foreground flex-1">
-          <HomeView
-            langCode={resolvedLang}
-            onOpenKural={(kNum) => jumpToKuralNum(kNum)}
-            onOpenLibrary={() => setLibraryOpen(true)}
-          />
-        </main>
-      ) : mode === 'listen' ? (
-        <ListenView
-          kural={kural}
-          script={script}
-          audioTrack={audioTrack}
-          langCode={resolvedLang}
-          isPlaying={isPlaying}
-          narratedKurals={narratedKuralsForLang}
-          onTogglePlay={togglePlay}
-          onJumpToKuralNum={jumpToKuralNum}
-        />
-      ) : (
-        <main className="kv-foreground w-full max-w-[1040px] mx-auto px-4 sm:px-6 py-5 sm:py-8 space-y-6 flex-1">
-          {mode === 'make' ? (
-            <MakeView
+          {mode === 'listen' ? (
+            <ListenView
               kural={kural}
               script={script}
               audioTrack={audioTrack}
               langCode={resolvedLang}
-              isRtl={isRtl}
-              onOpenGrownUps={() => setGrownUpsOpen(true)}
+              isPlaying={isPlaying}
+              narratedKurals={narratedKuralsForLang}
+              onTogglePlay={togglePlay}
+              onJumpToKuralNum={jumpToKuralNum}
             />
           ) : (
-            <article className="space-y-6">
-              {/* Quiet top navigation row: Back to Home + Topic/Chapter label + Prev/Next */}
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <div className="flex flex-wrap items-center gap-2">
-                  <button
-                    type="button"
-                    onClick={goHome}
-                    className="kv-btn kv-btn--quiet px-2 min-h-[44px]"
-                  >
-                    <ArrowLeft className="w-4 h-4 kv-points" />
-                    <span>{t.brandShort}</span>
-                  </button>
-                  <span className="kv-text-caption text-mai-soft">
-                    · {activeTopicLabel ? activeTopicLabel.title : localizedChapterName} · #{formatNum(resolvedLang, kural.n)}
-                  </span>
-                </div>
-
-                <div className="flex items-center gap-2">
-                  {kural.n > 1 && (
-                    <button
-                      type="button"
-                      onClick={() => jumpToKuralNum(kural.n - 1)}
-                      className="kv-btn px-3 min-h-[44px]"
-                      aria-label={t.prevKural}
-                    >
-                      <ChevronLeft className="w-4 h-4 kv-points" />
-                    </button>
-                  )}
-                  {kural.n < 1330 && (
-                    <button
-                      type="button"
-                      onClick={() => jumpToKuralNum(kural.n + 1)}
-                      className="kv-btn px-3 min-h-[44px]"
-                      aria-label={t.nextKural}
-                    >
-                      <ChevronRight className="w-4 h-4 kv-points" />
-                    </button>
-                  )}
-                </div>
-              </div>
-
-              {/* Topic story switcher pills when browsing a Starter Topic */}
-              {activeTopic && (
-                <nav className="flex flex-wrap items-center gap-2" aria-label={activeTopicLabel?.title}>
-                  {activeTopic.kurals.map((num, idx) => {
-                    const isCurrent = num === kural.n;
-                    const isDone = completedSet.has(num);
-                    return (
-                      <button
-                        key={num}
-                        type="button"
-                        onClick={() => jumpToKuralNum(num)}
-                        aria-current={isCurrent ? 'page' : undefined}
-                        className={`kv-bead ${isDone ? 'is-done' : ''}`}
-                      >
-                        {formatNum(resolvedLang, idx + 1)}
-                      </button>
-                    );
-                  })}
-                </nav>
-              )}
-
-              {/* ULTRA-CLEAN 3-PART KURAL PAGE */}
-              <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,430px)_minmax(0,1fr)] gap-6 sm:gap-8 items-start">
-                {/* PART 1: Illustration + Big Friendly Play Button */}
-                <div className="kv-stage">
-                  {hasPicture && (
-                    <img
-                      src={kural.infographic!}
-                      alt={displayTitle}
-                      className="w-full aspect-[4/5] object-cover rounded-kv-leaf"
-                    />
-                  )}
-                  {hasAudio && audioTrack ? (
-                    <KalvettuPlayer
-                      audioTrack={audioTrack}
-                      langCode={resolvedLang}
-                      isPlaying={isPlaying}
-                      currentTime={audioTime}
-                      duration={audioDur}
-                      slowMode={slowMode}
-                      onTogglePlay={togglePlay}
-                      onSeek={handleSeek}
-                      onToggleSlow={() => setSlowMode((s) => !s)}
-                    />
-                  ) : (
-                    <div className="p-4 rounded-kv-tile bg-karungal-raised text-on-karungal space-y-1">
-                      <div className="kv-text-label">{t.readTogether}</div>
-                      <p className="kv-text-caption text-on-karungal-soft">
-                        {t.readTogetherHint}
-                      </p>
-                    </div>
-                  )}
-                </div>
-
-                {/* PART 2 (Olai Chuvadi Tamil + Translated Couplet) & PART 3 (Short Story + Takeaway) */}
-                <div className="space-y-5">
-                  <h1 className="kv-text-display-m lg:kv-text-display-l text-mai">
-                    {displayTitle}
-                  </h1>
-
-                  <KuralLeafTiles
-                    kural={kural}
-                    script={script}
-                    langCode={resolvedLang}
-                    onHearKural={hasAudio ? handleJumpToKuralAudio : undefined}
-                  />
-
-                  <section ref={storyCardRef} className="kv-card space-y-4" aria-label={t.story}>
-                    <p className="kv-text-body-l text-mai max-w-[60ch]">
-                      {storySentences.map((sentence, idx) => (
-                        <React.Fragment key={idx}>
-                          <span
-                            className="kv-story-sentence"
-                            onClick={() => {
-                              if (!hasAudio || !audioTrack) return;
-                              const storyEnd = audioTrack.kuralStart ?? (audioDur || 30) * 0.5;
-                              const target = (idx / Math.max(1, storySentences.length)) * storyEnd;
-                              handleSeek(target);
-                            }}
-                          >
-                            {sentence}
-                          </span>{' '}
-                        </React.Fragment>
-                      ))}
-                    </p>
-
-                    {script.m && (
-                      <div className="p-4 rounded-kv-tile bg-manjal-wash text-mai space-y-1">
-                        <p className="kv-text-body text-mai font-semibold">{script.m}</p>
-                      </div>
-                    )}
-                  </section>
-
-                  {/* Clean Next Story action */}
-                  <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
-                    <button
-                      type="button"
-                      onClick={() => setGrownUpsOpen(true)}
-                      className="kv-btn"
-                    >
-                      <Share2 className="w-4 h-4" />
-                      <span>{t.makePoster}</span>
-                    </button>
-
-                    {kural.n < 1330 && (
-                      <button
-                        type="button"
-                        onClick={() => {
-                          if (activeTopic) {
-                            const idx = activeTopic.kurals.indexOf(kural.n);
-                            if (idx >= 0 && idx < activeTopic.kurals.length - 1) {
-                              jumpToKuralNum(activeTopic.kurals[idx + 1]);
-                              return;
-                            }
-                          }
-                          jumpToKuralNum(kural.n + 1);
-                        }}
-                        className="kv-btn kv-btn--primary"
-                      >
-                        <span>{t.nextKural}</span>
-                        <ChevronRight className="w-5 h-5 kv-points" />
-                      </button>
-                    )}
-                  </div>
-                </div>
-              </div>
-            </article>
+            <main className="kv-foreground w-full max-w-5xl mx-auto px-4 sm:px-6 py-6 flex-1">
+              <MakeView
+                kural={kural}
+                script={script}
+                audioTrack={audioTrack}
+                langCode={resolvedLang}
+                isRtl={isRtl}
+                onOpenGrownUps={() => setGrownUpsOpen(true)}
+              />
+            </main>
           )}
-        </main>
+        </>
+      ) : (
+        /* Primary Live-App Kalvettu x Instagram Reels View */
+        <ReelsFeedView
+          kural={kural}
+          chapterData={chapterData}
+          localizedChapterName={localizedChapterName}
+          script={script}
+          audioTrack={audioTrack}
+          langCode={resolvedLang}
+          localeNativeName={localeMeta?.nat || resolvedLang}
+          isPlaying={isPlaying}
+          audioTime={audioTime}
+          audioDur={audioDur}
+          slowMode={slowMode}
+          bedtime={bedtime}
+          completedCount={completedKurals.length}
+          likedKurals={likedKurals}
+          onToggleLike={toggleLike}
+          onTogglePlay={togglePlay}
+          onToggleSlow={() => setSlowMode((s) => !s)}
+          onToggleBedtime={() => setBedtime((b) => !b)}
+          onSeek={handleSeek}
+          onJumpToKuralNum={jumpToKuralNum}
+          onOpenLanguage={() => setLangSheetOpen(true)}
+          onOpenLibrary={() => setLibraryOpen(true)}
+          onOpenShare={() => setGrownUpsOpen(true)}
+          onOpenMode={openMode}
+          canListen={canListen}
+        />
       )}
 
       {/* Sheets & Library Drawer */}
@@ -675,7 +472,9 @@ export default function App() {
         }}
         onResetProgress={() => {
           setCompletedKurals([]);
+          setLikedKurals([]);
           localStorage.removeItem('kural_progress');
+          localStorage.removeItem('kural_likes');
         }}
       />
 

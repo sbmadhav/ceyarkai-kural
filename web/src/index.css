@@ -44,57 +44,15 @@
   src: url("/fonts/baloo-thambi-2-tamil-600.woff2") format("woff2");
 }
 
-/* Sunlit Modern Family Storybook palette (day) + cozy Bedtime (night) */
-:root,
-:root[data-theme="day"] {
-  --olai: #fffaf0;
-  --olai-deep: #f6e7c8;
-  --sangu: #ffffff;
-  --mai: #2b2118;
-  --mai-soft: #6b5847;
-  --line: #ebd9b5;
-  --line-strong: #c8ab76;
-  --karungal: #fff3d6;
-  --karungal-raised: #f3e0b8;
-  --on-karungal: #2b2118;
-  --on-karungal-soft: #6b5847;
-  --karungal-line: #c8ab76;
-  --kaavi: #d9532f;
-  --on-kaavi: #ffffff;
-  --manjal: #f5b301;
-  --on-manjal: #2b2118;
-  --manjal-wash: #fff0c2;
-  --venkalam: #9a6d2a;
-  --patina: #1f7a6e;
-  --lift: 0 8px 24px color-mix(in srgb, #9a6d2a 11%, transparent);
+/* Authentic Kalvettu tokens come from /design-system/kalvettu/v/1.0.0/tokens.css.
+   Only apply soft rounded Kalvettu v1.1 typography & corner softness on top. */
+:root {
   --font-display: "Fredoka", "Baloo Thambi 2", "Amiri", "Noto Sans", ui-rounded, system-ui, sans-serif;
   --font-verse: "Baloo Thambi 2", "Tiro Tamil", "Noto Sans Tamil", ui-rounded, sans-serif;
   --font-text: "Nunito", "Baloo Thambi 2", "Noto Sans Arabic", "Noto Sans Tamil", "Noto Sans", ui-rounded, system-ui, sans-serif;
-  --radius-leaf: 16px;
-  --radius-tile: 16px;
-  --radius-card: 24px;
-}
-
-:root[data-theme="night"] {
-  --olai: #1f1b18;
-  --olai-deep: #2b2622;
-  --sangu: #332d28;
-  --mai: #f1e5c4;
-  --mai-soft: #cdbb98;
-  --line: #4a4038;
-  --line-strong: #9a8d78;
-  --karungal: #141210;
-  --karungal-raised: #262220;
-  --on-karungal: #f1e5c4;
-  --on-karungal-soft: #b5a68a;
-  --karungal-line: #7d766b;
-  --kaavi: #e07a52;
-  --on-kaavi: #211812;
-  --manjal: #f0b93a;
-  --on-manjal: #211812;
-  --manjal-wash: #4a3a14;
-  --venkalam: #c9a24e;
-  --patina: #6fb5a8;
+  --radius-leaf: 12px;
+  --radius-tile: 14px;
+  --radius-card: 20px;
 }
 
 /* Kalvettu tokens mapped into Tailwind v4 utilities (tokens only, zero stray palette classes) */
@@ -331,6 +289,195 @@
 .kv-olai-token:hover,
 .kv-olai-token.is-active {
   background: var(--manjal-wash);
+}
+
+/* ---------- Kalvettu x Instagram Reels Live-App Layout (100% logical properties, full RTL mirroring) ---------- */
+.kv-reel-ring {
+  background: conic-gradient(
+    from 180deg,
+    var(--kaavi),
+    var(--manjal),
+    var(--venkalam),
+    var(--patina),
+    var(--kaavi)
+  );
+  padding: 2.5px;
+  border-radius: 999px;
+}
+
+.kv-reel-ring__inner {
+  background: var(--olai);
+  padding: 2px;
+  border-radius: 999px;
+}
+
+.kv-reel-ring__inner--dark {
+  background: var(--karungal);
+}
+
+.kv-reel-hud {
+  background: color-mix(in srgb, var(--karungal) 72%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid color-mix(in srgb, var(--on-karungal) 22%, transparent);
+  color: var(--on-karungal);
+}
+
+.kv-reel-stage {
+  position: relative;
+  overflow: hidden;
+  background: var(--karungal);
+  color: var(--on-karungal);
+}
+
+.kv-reel-scrim-top {
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--karungal) 85%, transparent) 0%,
+    color-mix(in srgb, var(--karungal) 42%, transparent) 55%,
+    transparent 100%
+  );
+}
+
+.kv-reel-scrim-bottom {
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--karungal) 96%, transparent) 0%,
+    color-mix(in srgb, var(--karungal) 72%, transparent) 52%,
+    transparent 100%
+  );
+}
+
+.kv-reel-rail {
+  position: absolute;
+  inset-inline-end: 8px;
+  inset-block-end: 82px;
+  z-index: 20;
+  inline-size: 68px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.kv-reel-rail__label {
+  max-inline-size: 68px;
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 1024px) {
+  .kv-reel-rail {
+    inset-block-end: 24px;
+  }
+}
+
+.kv-reel-caption-wrap {
+  position: relative;
+  z-index: 15;
+  padding-inline-start: 16px;
+  padding-inline-end: 84px;
+  padding-block-end: 74px;
+}
+
+@media (min-width: 1024px) {
+  .kv-reel-caption-wrap {
+    padding-block-end: 18px;
+  }
+}
+
+.kv-reel-dock {
+  position: absolute;
+  inset-inline: 12px;
+  inset-block-end: 10px;
+  z-index: 30;
+  min-block-size: 52px;
+  border-radius: 999px;
+  padding-inline: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+@media (min-width: 1024px) {
+  .kv-reel-dock {
+    display: none;
+  }
+}
+
+.kv-reel-progress {
+  block-size: 4px;
+  inline-size: 100%;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--on-karungal) 24%, transparent);
+  overflow: hidden;
+}
+
+.kv-reel-progress__fill {
+  block-size: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--kaavi), var(--manjal), var(--patina));
+}
+
+@keyframes kv-eq-bounce {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+.kv-eq-bar {
+  inline-size: 3px;
+  block-size: 14px;
+  border-radius: 999px;
+  transform-origin: bottom;
+  animation: kv-eq-bounce 0.78s ease-in-out infinite;
+}
+
+.kv-eq-paused .kv-eq-bar {
+  animation-play-state: paused;
+  transform: scaleY(0.35);
+}
+
+@keyframes kv-heart-pop {
+  0% { transform: scale(0.3); opacity: 0; }
+  35% { transform: scale(1.25); opacity: 1; }
+  75% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.35) translateY(-18px); opacity: 0; }
+}
+
+.kv-heart-burst {
+  animation: kv-heart-pop 0.72s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes kv-live-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(1.3); }
+}
+
+.kv-live-dot {
+  inline-size: 7px;
+  block-size: 7px;
+  border-radius: 50%;
+  background: var(--kaavi);
+  animation: kv-live-pulse 1.5s ease-in-out infinite;
+}
+
+.kv-no-scrollbar {
+  scrollbar-width: none;
+}
+
+.kv-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kv-eq-bar,
+  .kv-heart-burst,
+  .kv-live-dot {
+    animation: none !important;
+  }
 }
 
 /* Guarantee all foreground surfaces are 100% solid opaque and sit above the fixed ground */

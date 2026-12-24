@@ -1,4 +1,31 @@
 import uiStrings48 from './ui-strings-48l.json';
+import reelStrings48 from './reel-strings-48l.json';
+
+export interface ReelStrings {
+  navFeed: string;
+  navExplore: string;
+  navCreate: string;
+  navListen: string;
+  navSaved: string;
+  liveBadge: string;
+  forYou: string;
+  allChapters: string;
+  more: string;
+  showLess: string;
+  like: string;
+  share: string;
+  playing: string;
+  paused: string;
+  dayTheme: string;
+  nightLabel: string;
+  synced: string;
+  storyLabel: string;
+  meaningInLang: string;
+  howToSay: string;
+  hidePronunciation: string;
+  tapWordHint: string;
+  topics: Record<string, string>;
+}
 
 export interface UiStrings {
   appName: string;
@@ -78,8 +105,15 @@ export interface UiStrings {
 const ALL_STRINGS = uiStrings48 as Record<string, UiStrings>;
 const EN_FALLBACK = ALL_STRINGS['en-US'];
 
+const ALL_REEL_STRINGS = reelStrings48 as Record<string, ReelStrings>;
+const EN_REEL_FALLBACK = ALL_REEL_STRINGS['en-US'];
+
 export function getUiStrings(bcp47: string): UiStrings {
   return ALL_STRINGS[bcp47] || EN_FALLBACK;
+}
+
+export function getReelStrings(bcp47: string): ReelStrings {
+  return ALL_REEL_STRINGS[bcp47] || EN_REEL_FALLBACK;
 }
 
 export function formatNum(bcp47: string, value: number): string {

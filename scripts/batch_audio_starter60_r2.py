@@ -62,13 +62,43 @@ VOICES: dict[str, tuple[str, str]] = {
 }
 
 EMOJI_RE = re.compile(r"[\U00010000-\U0010ffff\u2600-\u27bf]", flags=re.UNICODE)
+ALL_CAPS_WORD_RE = re.compile(r"\b[A-Z]{2,}\b")
+INTERJECTION_FIXES: list[tuple[re.Pattern[str], str]] = [
+    # en-US-AnaNeural spells "Ew" as "E-W"; replace with kid-friendly "Yuck"
+    (re.compile(r"\bEw+\b"), "Yuck"),
+    (re.compile(r"\bew+\b"), "yuck"),
+    (re.compile(r"\bEW+\b"), "Yuck"),
+]
+
+
+def _decap_all_caps(text: str) -> str:
+    """Convert ALL-CAPS words (e.g. CRASH, DO, MY, WET PAINT) to natural case so TTS won't spell them out."""
+    def _repl(match: re.Match[str]) -> str:
+        word = match.group(0)
+        start = match.start()
+        prefix = text[:start].rstrip()
+        if not prefix or prefix[-1] in '.!?"\u201c\u2018:':
+            return word.capitalize()
+        return word.lower()
+
+    return ALL_CAPS_WORD_RE.sub(_repl, text)
 
 
 def clean_text(text: str) -> str:
     if not text:
         return ""
     text = EMOJI_RE.sub("", text)
-    text = text.replace("\u2014", ", ").replace("$", "")
+    # Normalize interjections that Neural TTS spells letter-by-letter
+    for pattern, repl in INTERJECTION_FIXES:
+        text = pattern.sub(repl, text)
+    # De-capitalize ALL-CAPS words so TTS never spells them as acronyms
+    text = _decap_all_caps(text)
+    # Clean dashes & ellipses without creating double-punctuation pauses (e.g. "!—" -> "! ")
+    text = re.sub(r"([!?.,;:])\s*[\u2014\u2013]\s*", r"\1 ", text)
+    text = re.sub(r"\s*[\u2014\u2013]\s*", ", ", text)
+    text = re.sub(r"\u2026|\.{2,}", ", ", text)
+    text = text.replace("$", "")
+    text = re.sub(r",\s*,+", ",", text)
     return re.sub(r"\s{2,}", " ", text).strip()
 
 

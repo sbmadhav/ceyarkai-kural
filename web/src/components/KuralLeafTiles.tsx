@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import type { KuralItem, KuralLocaleScript } from '../types';
-import { getUiStrings } from '../utils/i18n';
+import { getReelStrings, getUiStrings } from '../utils/i18n';
 
 interface KuralLeafTilesProps {
   kural: KuralItem;
@@ -10,18 +10,11 @@ interface KuralLeafTilesProps {
   onHearKural?: () => void;
 }
 
-const HOW_TO_SAY_LABELS: Record<string, { show: string; hide: string; tapHint: string }> = {
-  'en-US': { show: 'How to say it', hide: 'Hide pronunciation', tapHint: 'Tap any Tamil word to hear it' },
-  'ta-IN': { show: 'உச்சரிப்பு', hide: 'உச்சரிப்பை மறை', tapHint: 'எந்தச் சொல்லையும் தொட்டுக் கேளுங்கள்' },
-  'mr-IN': { show: 'कसं वाचायचं', hide: 'उच्चार लपवा', tapHint: 'कोणत्याही तमिळ शब्दावर टॅप करून ऐका' },
-  'hi-IN': { show: 'कैसे बोलें', hide: 'उच्चारण छिपाएँ', tapHint: 'सुनने के लिए किसी भी तमिल शब्द पर टैप करें' },
-};
-
 /**
  * Clean Aged Olai Chuvadi Couplet Card:
  * - Clean 2-line Tamil couplet on aged palm-leaf strips (always dir="ltr"), each word gently tappable to hear it
  * - Crisp kid-simple translation in the chosen language right underneath
- * - Tiny optional "How to say it" toggle for phonetic syllables (no heavy boxed grid clutter)
+ * - Tiny optional "How to say it" toggle for phonetic syllables (all 48 languages)
  */
 export const KuralLeafTiles: React.FC<KuralLeafTilesProps> = ({
   kural,
@@ -30,7 +23,7 @@ export const KuralLeafTiles: React.FC<KuralLeafTilesProps> = ({
   onHearKural,
 }) => {
   const t = getUiStrings(langCode);
-  const labels = HOW_TO_SAY_LABELS[langCode] || HOW_TO_SAY_LABELS['en-US'];
+  const rt = getReelStrings(langCode);
   const [showPronunciation, setShowPronunciation] = useState<boolean>(false);
   const [activeWord, setActiveWord] = useState<string | null>(null);
 
@@ -103,7 +96,7 @@ export const KuralLeafTiles: React.FC<KuralLeafTilesProps> = ({
           <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
             <span className="kv-text-caption text-mai-soft inline-flex items-center gap-1.5">
               <Volume2 className="w-3.5 h-3.5 text-venkalam" />
-              <span>{labels.tapHint}</span>
+              <span>{rt.tapWordHint}</span>
             </span>
 
             {phoneticGuide && langCode !== 'ta-IN' && (
@@ -113,7 +106,7 @@ export const KuralLeafTiles: React.FC<KuralLeafTilesProps> = ({
                 className="kv-btn kv-btn--quiet text-sm"
                 aria-expanded={showPronunciation}
               >
-                {showPronunciation ? labels.hide : labels.show}
+                {showPronunciation ? rt.hidePronunciation : rt.howToSay}
               </button>
             )}
           </div>
