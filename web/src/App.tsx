@@ -10,6 +10,7 @@ import {
   YaazhListenIcon,
 } from './components/KalvettuIcons';
 import { SplashScreen } from './components/SplashScreen';
+import { LanguageSplash } from './components/LanguageSplash';
 import { ReelsFeedView, type AudioStatus } from './components/ReelsFeedView';
 import { LanguageSheet } from './components/LanguageSheet';
 import { GrownUpsSheet } from './components/GrownUpsSheet';
@@ -35,10 +36,18 @@ import {
 } from './utils/voiceMode';
 
 const PLAYBACK_RATES = [0.5, 0.75, 1, 1.25, 1.5] as const;
+const LANG_SPLASH_KEY = 'kural_splash_seen_v2';
 
 interface BeforeInstallPromptEvent extends Event {
   prompt: () => Promise<void>;
   userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
+}
+
+function hasExplicitUrlLang(pathname: string, search: string): boolean {
+  const params = new URLSearchParams(search);
+  if (params.get('lang')) return true;
+  const parts = pathname.split('/').filter(Boolean);
+  return parts.length >= 3 && parts[1] === 'kural';
 }
 
 function getInitialParams() {
@@ -78,6 +87,23 @@ export default function App() {
     const params = new URLSearchParams(window.location.search);
     return params.get('splash') === '1' || window.location.pathname === '/welcome';
   });
+  const [showLangSplash, setShowLangSplash] = useState<boolean>(() => {
+    try {
+      localStorage.removeItem('kural_lang_chosen');
+      localStorage.removeItem('kural_first_visit');
+    } catch {
+      // ignore storage errors
+    }
+    if (hasExplicitUrlLang(window.location.pathname, window.location.search)) {
+      try {
+        localStorage.setItem(LANG_SPLASH_KEY, '1');
+      } catch {
+        // ignore storage errors
+      }
+      return false;
+    }
+    return localStorage.getItem(LANG_SPLASH_KEY) !== '1';
+  });
 
   const [libraryOpen, setLibraryOpen] = useState<boolean>(false);
   const [langSheetOpen, setLangSheetOpen] = useState<boolean>(false);
@@ -98,6 +124,7 @@ export default function App() {
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const userPausedRef = useRef<boolean>(false);
+  const splashUnlockedUrlRef = useRef<string | null>(null);
 
   useEffect(() => {
     fetch('/data/manifest.json')
@@ -190,13 +217,13 @@ export default function App() {
   }, [resolvedLang, isRtl]);
 
   useEffect(() => {
-    const theme = showSplash || mode === 'listen' || bedtime ? 'night' : 'day';
+    const theme = showSplash || showLangSplash || mode === 'listen' || bedtime ? 'night' : 'day';
     document.documentElement.dataset.theme = theme;
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) {
       meta.setAttribute('content', getCssToken('--karungal'));
     }
-  }, [showSplash, mode, bedtime]);
+  }, [showSplash, showLangSplash, mode, bedtime]);
 
   const audioTrack = useMemo(() => {
     if (!kural) return null;
@@ -240,11 +267,19 @@ export default function App() {
     setAudioTime(0);
     userPausedRef.current = false;
     const el = audioRef.current;
-    if (showSplash || !el || !effectiveAudioUrl) {
+    if (showSplash || showLangSplash || !el || !effectiveAudioUrl) {
       setAudioStatus('paused');
       setAutoplayBlocked(false);
       return;
     }
+    // If splash click gesture already unlocked & started this exact URL, keep it playing smoothly
+    if (splashUnlockedUrlRef.current === effectiveAudioUrl && !el.paused) {
+      splashUnlockedUrlRef.current = null;
+      setAudioStatus('playing');
+      setAutoplayBlocked(false);
+      return;
+    }
+    splashUnlockedUrlRef.current = null;
     el.load();
     el.currentTime = 0;
     el.playbackRate = playbackRate;
@@ -263,11 +298,11 @@ export default function App() {
           }
         });
     }
-  }, [activeKuralNum, effectiveAudioUrl, showSplash]);
+  }, [activeKuralNum, effectiveAudioUrl, showSplash, showLangSplash]);
 
   // Unlock autoplay on the very first user micro-interaction anywhere on the page
   useEffect(() => {
-    if (!autoplayBlocked || showSplash || !effectiveAudioUrl) return;
+    if (!autoplayBlocked || showSplash || showLangSplash || !effectiveAudioUrl) return;
     const events: (keyof WindowEventMap)[] = ['pointerdown', 'touchstart', 'keydown', 'click'];
     let unlocked = false;
 
@@ -446,9 +481,109 @@ export default function App() {
     setMode(nextMode);
   };
 
+  const selectLanguage = (code: string) => {
+    localStorage.setItem(LANG_SPLASH_KEY, '1');
+    localStorage.setItem('kural_lang', code);
+    setActiveLang(code);
+  };
+
+  const handleSelectSplashLanguage = (code: string) => {
+    localStorage.setItem(LANG_SPLASH_KEY, '1');
+    localStorage.setItem('kural_lang', code);
+    userPausedRef.current = false;
+    setAutoplayBlocked(false);
+    setFailedAudioUrl(null);
+    setActiveLang(code);
+    setShowLangSplash(false);
+
+    // Synchronously unlock & play first Kural audio inside this real user click gesture
+    const el = audioRef.current;
+    if (el && kural) {
+      const targetTrack = kural.audio[code] || null;
+      const targetUrl = resolveAudioUrl(targetTrack?.url, kural.n, code, voiceMode);
+      if (targetUrl) {
+        splashUnlockedUrlRef.current = targetUrl;
+        el.src = targetUrl;
+        el.currentTime = 0;
+        el.playbackRate = playbackRate;
+        const playPromise = el.play();
+        if (playPromise && typeof playPromise.then === 'function') {
+          playPromise
+            .then(() => {
+              setAudioStatus('playing');
+              setAutoplayBlocked(false);
+            })
+            .catch(() => {
+              splashUnlockedUrlRef.current = null;
+            });
+        }
+      }
+    }
+  };
+
+  const audioElement = (
+    <audio
+      ref={audioRef}
+      src={effectiveAudioUrl || undefined}
+      autoPlay={!showSplash && !showLangSplash && Boolean(effectiveAudioUrl)}
+      preload="auto"
+      loop={mode === 'listen'}
+      onCanPlay={(e) => {
+        const el = e.currentTarget;
+        if (!showSplash && !showLangSplash && effectiveAudioUrl && !userPausedRef.current && el.paused && !el.ended) {
+          el.playbackRate = playbackRate;
+          el.play()
+            .then(() => {
+              setAudioStatus('playing');
+              setAutoplayBlocked(false);
+            })
+            .catch((err: unknown) => {
+              const name =
+                err && typeof err === 'object' && 'name' in err
+                  ? String((err as { name?: string }).name)
+                  : '';
+              if (name === 'NotAllowedError') {
+                setAutoplayBlocked(true);
+              }
+            });
+        }
+      }}
+      onPlay={() => {
+        setAudioStatus('playing');
+        setAutoplayBlocked(false);
+      }}
+      onPause={(e) => {
+        if (!e.currentTarget.ended) {
+          setAudioStatus('paused');
+        }
+      }}
+      onTimeUpdate={(e) => setAudioTime(e.currentTarget.currentTime)}
+      onLoadedMetadata={(e) => setAudioDur(e.currentTarget.duration)}
+      onError={() => {
+        if (
+          voiceMode === 'kid' &&
+          resolvedLang === 'en-US' &&
+          resolvedAudioUrl &&
+          audioTrack?.url &&
+          resolvedAudioUrl !== audioTrack.url &&
+          failedAudioUrl !== resolvedAudioUrl
+        ) {
+          setFailedAudioUrl(resolvedAudioUrl);
+        }
+      }}
+      onEnded={() => {
+        if (mode !== 'listen' && kural) {
+          setAudioStatus('ended');
+          markCompleted(kural.n);
+        }
+      }}
+    />
+  );
+
   if (showSplash) {
     return (
-      <>
+      <div className="relative min-h-dvh flex flex-col">
+        {audioElement}
         <SplashScreen
           activeLang={resolvedLang}
           activeLangNative={localeMeta?.nat || 'English'}
@@ -466,18 +601,42 @@ export default function App() {
             availableCodes={manifest.locales.map((l) => l.code)}
             audioCodes={manifest.audioKurals[String(activeKuralNum)] || []}
             activeLang={resolvedLang}
-            onSelect={(code) => setActiveLang(code)}
+            onSelect={selectLanguage}
           />
         )}
-      </>
+      </div>
+    );
+  }
+
+  if (showLangSplash) {
+    return (
+      <div className="relative min-h-dvh flex flex-col">
+        {audioElement}
+        {manifest ? (
+          <LanguageSplash
+            locales={manifest.locales}
+            audioCodes={manifest.audioKurals[String(activeKuralNum)] || []}
+            onSelect={handleSelectSplashLanguage}
+          />
+        ) : (
+          <div className="min-h-dvh flex items-center justify-center p-6 bg-olai">
+            <div className="kv-card text-center kv-text-body text-mai">
+              {t.appName}
+            </div>
+          </div>
+        )}
+      </div>
     );
   }
 
   if (!manifest || !chapterData || !kural || !script) {
     return (
-      <div className="min-h-dvh flex items-center justify-center p-6 bg-olai">
-        <div className="kv-card text-center kv-text-body text-mai">
-          {t.appName}
+      <div className="relative min-h-dvh flex flex-col">
+        {audioElement}
+        <div className="min-h-dvh flex items-center justify-center p-6 bg-olai">
+          <div className="kv-card text-center kv-text-body text-mai">
+            {t.appName}
+          </div>
         </div>
       </div>
     );
@@ -526,64 +685,7 @@ export default function App() {
 
   return (
     <div className="relative min-h-dvh flex flex-col">
-      {effectiveAudioUrl && (
-        <audio
-          ref={audioRef}
-          src={effectiveAudioUrl}
-          autoPlay
-          preload="auto"
-          loop={mode === 'listen'}
-          onCanPlay={(e) => {
-            const el = e.currentTarget;
-            if (!showSplash && !userPausedRef.current && el.paused && !el.ended) {
-              el.playbackRate = playbackRate;
-              el.play()
-                .then(() => {
-                  setAudioStatus('playing');
-                  setAutoplayBlocked(false);
-                })
-                .catch((err: unknown) => {
-                  const name =
-                    err && typeof err === 'object' && 'name' in err
-                      ? String((err as { name?: string }).name)
-                      : '';
-                  if (name === 'NotAllowedError') {
-                    setAutoplayBlocked(true);
-                  }
-                });
-            }
-          }}
-          onPlay={() => {
-            setAudioStatus('playing');
-            setAutoplayBlocked(false);
-          }}
-          onPause={(e) => {
-            if (!e.currentTarget.ended) {
-              setAudioStatus('paused');
-            }
-          }}
-          onTimeUpdate={(e) => setAudioTime(e.currentTarget.currentTime)}
-          onLoadedMetadata={(e) => setAudioDur(e.currentTarget.duration)}
-          onError={() => {
-            if (
-              voiceMode === 'kid' &&
-              resolvedLang === 'en-US' &&
-              resolvedAudioUrl &&
-              audioTrack?.url &&
-              resolvedAudioUrl !== audioTrack.url &&
-              failedAudioUrl !== resolvedAudioUrl
-            ) {
-              setFailedAudioUrl(resolvedAudioUrl);
-            }
-          }}
-          onEnded={() => {
-            if (mode !== 'listen') {
-              setAudioStatus('ended');
-              markCompleted(kural.n);
-            }
-          }}
-        />
-      )}
+      {audioElement}
 
       {/* Secondary Views (Saved / Listen / Make Remix) with clean Back-to-Feed Kalvettu Bar */}
       {savedOpen || mode !== 'read' ? (
@@ -790,7 +892,7 @@ export default function App() {
         availableCodes={availableLocaleCodes}
         audioCodes={audioCodesForKural}
         activeLang={resolvedLang}
-        onSelect={(code) => setActiveLang(code)}
+        onSelect={selectLanguage}
       />
 
       <GrownUpsSheet

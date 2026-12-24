@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kural-kids-kalvettu-v5';
+const CACHE_NAME = 'kural-kids-kalvettu-v6';
 const OFFLINE_CACHE = 'kural-kids-offline-v1';
 const SHELL_ASSETS = [
   '/',
