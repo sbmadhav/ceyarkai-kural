@@ -543,31 +543,32 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                     <div
                       role="radiogroup"
                       aria-label={rt.speed}
-                      dir="ltr"
-                      className="absolute end-full me-2 top-1/2 -translate-y-1/2 z-30 kv-reel-hud rounded-kv-bead p-1 flex items-center gap-1 shadow-lift"
+                      className="absolute end-full me-2 top-1/2 -translate-y-1/2 z-30 bg-karungal border border-karungal-line rounded-kv-bead p-1 shadow-lift"
                     >
-                      {SPEED_OPTIONS.map((rate) => {
-                        const active = playbackRate === rate;
-                        return (
-                          <button
-                            key={rate}
-                            type="button"
-                            role="radio"
-                            aria-checked={active}
-                            onClick={() => {
-                              onSelectPlaybackRate(rate);
-                              setSpeedMenuOpen(false);
-                            }}
-                            className={`min-h-[36px] px-2 py-1 rounded-kv-bead kv-text-caption font-semibold cursor-pointer transition-colors whitespace-nowrap ${
-                              active
-                                ? 'bg-manjal text-on-manjal'
-                                : 'text-on-karungal hover:bg-karungal-raised'
-                            }`}
-                          >
-                            {rate}x
-                          </button>
-                        );
-                      })}
+                      <div dir="ltr" className="flex items-center gap-1">
+                        {SPEED_OPTIONS.map((rate) => {
+                          const active = playbackRate === rate;
+                          return (
+                            <button
+                              key={rate}
+                              type="button"
+                              role="radio"
+                              aria-checked={active}
+                              onClick={() => {
+                                onSelectPlaybackRate(rate);
+                                setSpeedMenuOpen(false);
+                              }}
+                              className={`min-h-[36px] px-2 py-1 rounded-kv-bead kv-text-caption font-semibold cursor-pointer transition-colors whitespace-nowrap ${
+                                active
+                                  ? 'bg-manjal text-on-manjal'
+                                  : 'text-on-karungal hover:bg-karungal-raised'
+                              }`}
+                            >
+                              {rate}x
+                            </button>
+                          );
+                        })}
+                      </div>
                     </div>
                   )}
                   <button
