@@ -1,4 +1,5 @@
-const CACHE_NAME = 'kural-kids-kalvettu-v4';
+const CACHE_NAME = 'kural-kids-kalvettu-v5';
+const OFFLINE_CACHE = 'kural-kids-offline-v1';
 const SHELL_ASSETS = [
   '/',
   '/manifest.webmanifest',
@@ -41,7 +42,11 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+      Promise.all(
+        keys
+          .filter((k) => k !== CACHE_NAME && k !== OFFLINE_CACHE)
+          .map((k) => caches.delete(k))
+      )
     )
   );
   self.clients.claim();
@@ -79,7 +84,8 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Network-first for HTML, JS/CSS, and chapter JSON data so deploys take effect immediately
+  // Network-first for HTML, JS/CSS, and chapter JSON data so deploys take effect immediately;
+  // falls back to caches.match across ALL caches (including kural-kids-offline-v1) when offline
   event.respondWith(
     fetch(event.request)
       .then((res) => {

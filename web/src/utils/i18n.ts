@@ -24,6 +24,13 @@ export interface ReelStrings {
   howToSay: string;
   hidePronunciation: string;
   tapWordHint: string;
+  ended: string;
+  speed: string;
+  save: string;
+  savedOffline: string;
+  offlineReady: string;
+  noSavedYet: string;
+  sharePreview: string;
   topics: Record<string, string>;
 }
 

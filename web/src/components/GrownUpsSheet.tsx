@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { Check, Copy, Download, Moon, RotateCcw, Share2, Sun, X } from 'lucide-react';
+import { Check, Copy, Download, Moon, RotateCcw, Share2, Sparkles, Sun, X } from 'lucide-react';
 import type { KuralItem, KuralLocaleScript } from '../types';
 import { fitSingleLineFont, fitWrappedTextBlock } from '../utils/canvasText';
-import { cleanDisplayTitle, formatNum, getCssToken, getUiStrings } from '../utils/i18n';
+import { cleanDisplayTitle, formatNum, getCssToken, getReelStrings, getUiStrings } from '../utils/i18n';
 import { buildKuralPath } from '../utils/routes';
 
 interface GrownUpsSheetProps {
@@ -17,6 +17,7 @@ interface GrownUpsSheetProps {
   canInstall: boolean;
   onInstall: () => void;
   onResetProgress: () => void;
+  onOpenRemix?: () => void;
 }
 
 /**
@@ -37,8 +38,10 @@ export const GrownUpsSheet: React.FC<GrownUpsSheetProps> = ({
   canInstall,
   onInstall,
   onResetProgress,
+  onOpenRemix,
 }) => {
   const t = getUiStrings(langCode);
+  const r = getReelStrings(langCode);
   const [copied, setCopied] = useState(false);
   const [posterSaved, setPosterSaved] = useState(false);
   const [exporting, setExporting] = useState(false);
@@ -218,9 +221,9 @@ export const GrownUpsSheet: React.FC<GrownUpsSheetProps> = ({
 
   return (
     <div className="kv-sheet-backdrop" onClick={onClose} role="dialog" aria-modal="true" aria-label={t.grownUps}>
-      <div className="kv-card w-full max-w-md space-y-4" onClick={(e) => e.stopPropagation()}>
+      <div className="kv-card w-full max-w-md max-h-[90dvh] overflow-y-auto space-y-4" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-center justify-between gap-2 border-b border-line pb-3">
-          <h2 className="kv-text-title text-mai">{t.grownUps}</h2>
+          <h2 className="kv-text-title text-mai">{r.share} · {t.grownUps}</h2>
           <button
             type="button"
             onClick={onClose}
@@ -231,26 +234,58 @@ export const GrownUpsSheet: React.FC<GrownUpsSheetProps> = ({
           </button>
         </div>
 
-        <div className="p-3 rounded-kv-tile bg-olai-deep text-mai space-y-1">
-          <div className="kv-text-label">
-            {t.kural} {formatNum(langCode, kural.n)}: {titleText}
+        {/* Live Share Preview Card (9:16 artwork + frosted Kalvettu overlay) */}
+        <div className="space-y-2">
+          <div className="kv-text-caption font-semibold text-mai-soft text-start">
+            {r.sharePreview}
           </div>
-          <div className="kv-text-verse-m" lang="ta" dir="ltr">
-            {kural.l1}
-            <br />
-            {kural.l2}
+          <div className="kv-reel-stage relative w-full max-w-[240px] mx-auto aspect-[9/16] rounded-kv-card overflow-hidden border border-line shadow-lift flex flex-col justify-between p-3">
+            {kural.infographic && (
+              <img
+                src={kural.infographic}
+                alt={titleText}
+                className="absolute inset-0 w-full h-full object-cover"
+              />
+            )}
+            <div className="kv-reel-scrim-top absolute inset-x-0 top-0 h-20 pointer-events-none" />
+            <div className="kv-reel-scrim-bottom absolute inset-x-0 bottom-0 h-3/5 pointer-events-none" />
+
+            <div className="relative z-10 flex items-center justify-between gap-1.5">
+              <span className="kv-reel-hud px-2.5 py-1 rounded-kv-bead kv-text-caption font-semibold">
+                {t.kural} #{formatNum(langCode, kural.n)}
+              </span>
+              <span className="kv-reel-hud px-2.5 py-1 rounded-kv-bead kv-text-caption font-semibold">
+                thirukkuralforkids.com
+              </span>
+            </div>
+
+            <div className="relative z-10 kv-reel-hud rounded-kv-tile p-3 space-y-1.5 text-start">
+              <div className="kv-text-caption font-semibold text-manjal">
+                {titleText}
+              </div>
+              <div className="kv-text-verse-m text-on-karungal" dir="ltr" lang="ta">
+                {kural.l1}
+                <br />
+                {kural.l2}
+              </div>
+              <p className="kv-text-caption text-on-karungal-soft">
+                {script.ct || script.c}
+              </p>
+            </div>
           </div>
         </div>
 
         <div className="flex flex-col gap-2">
           <button
             type="button"
-            onClick={handleDownloadPoster}
-            disabled={exporting}
+            onClick={() => {
+              onClose();
+              onOpenRemix?.();
+            }}
             className="kv-btn kv-btn--primary w-full"
           >
-            {posterSaved ? <Check className="w-5 h-5" /> : <Download className="w-5 h-5" />}
-            <span>{posterSaved ? t.posterSaved : t.downloadPoster}</span>
+            <Sparkles className="w-5 h-5" />
+            <span>{langCode === 'en-US' ? 'Remix Video Card' : `${r.navCreate} · ${t.makeHeading}`}</span>
           </button>
 
           <div className="grid grid-cols-2 gap-2">
@@ -265,9 +300,19 @@ export const GrownUpsSheet: React.FC<GrownUpsSheetProps> = ({
             </button>
           </div>
 
+          <button
+            type="button"
+            onClick={handleDownloadPoster}
+            disabled={exporting}
+            className="kv-btn w-full"
+          >
+            {posterSaved ? <Check className="w-4 h-4" /> : <Download className="w-4 h-4" />}
+            <span>{posterSaved ? t.posterSaved : t.downloadPoster}</span>
+          </button>
+
           <button type="button" onClick={onToggleBedtime} className="kv-btn w-full">
             {bedtime ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
-            <span>{t.nightTheme}</span>
+            <span>{bedtime ? r.dayTheme : r.nightLabel} · {t.nightTheme}</span>
           </button>
 
           {canInstall && (

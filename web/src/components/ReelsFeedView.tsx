@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ChevronDown, ChevronUp, Globe, Sun } from 'lucide-react';
+import { ChevronDown, ChevronUp, Globe, Pause, Play, RotateCcw, Sun } from 'lucide-react';
 import type { AgeMode, ChapterData, KuralAudioTrack, KuralItem, KuralLocaleScript } from '../types';
 import { BookMarkIcon } from './BookMarkIcon';
 import {
@@ -21,6 +21,8 @@ import {
 } from '../data/starterTopics';
 import { cleanDisplayTitle, formatNum, getReelStrings, getUiStrings } from '../utils/i18n';
 
+export type AudioStatus = 'playing' | 'paused' | 'ended';
+
 interface ReelsFeedViewProps {
   kural: KuralItem;
   chapterData: ChapterData;
@@ -29,22 +31,26 @@ interface ReelsFeedViewProps {
   audioTrack: KuralAudioTrack | null;
   langCode: string;
   localeNativeName: string;
-  isPlaying: boolean;
+  audioStatus: AudioStatus;
   audioTime: number;
   audioDur: number;
-  slowMode: boolean;
+  playbackRate: number;
   bedtime: boolean;
   completedCount: number;
   likedKurals: number[];
+  isSaved: boolean;
+  savedCount: number;
   onToggleLike: (kuralNum: number) => void;
+  onToggleSave: () => void;
   onTogglePlay: () => void;
-  onToggleSlow: () => void;
+  onCyclePlaybackRate: () => void;
   onToggleBedtime: () => void;
   onSeek: (sec: number) => void;
   onJumpToKuralNum: (kuralNum: number) => void;
   onOpenLanguage: () => void;
   onOpenLibrary: () => void;
   onOpenShare: () => void;
+  onOpenSaved: () => void;
   onOpenMode: (mode: AgeMode) => void;
   canListen: boolean;
 }
@@ -57,22 +63,26 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   audioTrack,
   langCode,
   localeNativeName,
-  isPlaying,
+  audioStatus,
   audioTime,
   audioDur,
-  slowMode,
+  playbackRate,
   bedtime,
   completedCount,
   likedKurals,
+  isSaved,
+  savedCount,
   onToggleLike,
+  onToggleSave,
   onTogglePlay,
-  onToggleSlow,
+  onCyclePlaybackRate,
   onToggleBedtime,
   onSeek,
   onJumpToKuralNum,
   onOpenLanguage,
   onOpenLibrary,
   onOpenShare,
+  onOpenSaved,
   onOpenMode,
   canListen,
 }) => {
@@ -234,12 +244,12 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
 
             <button
               type="button"
-              onClick={onOpenShare}
+              onClick={onOpenSaved}
               className="w-full min-h-[44px] flex items-center gap-3 px-3 py-2 rounded-kv-tile text-mai-soft hover:bg-olai-deep hover:text-mai kv-text-body cursor-pointer"
             >
-              <LotusSavedIcon className="w-5 h-5 shrink-0" filled={likedKurals.length > 0} />
+              <LotusSavedIcon className="w-5 h-5 shrink-0" filled={savedCount > 0} />
               <span>
-                {rt.navSaved} · {formatNum(langCode, likedKurals.length)}
+                {rt.navSaved} · {formatNum(langCode, savedCount)}
               </span>
             </button>
           </nav>
@@ -414,6 +424,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                 onClick={() => onToggleLike(kural.n)}
                 className="flex flex-col items-center gap-1 cursor-pointer"
                 aria-label={rt.like}
+                aria-pressed={isLiked}
               >
                 <span className="w-11 h-11 rounded-full kv-reel-hud grid place-items-center">
                   <JasmineLikeIcon
@@ -424,26 +435,46 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                 <span className="kv-text-caption text-on-karungal kv-reel-rail__label">{rt.like}</span>
               </button>
 
+              <button
+                type="button"
+                onClick={onToggleSave}
+                className="flex flex-col items-center gap-1 cursor-pointer"
+                aria-label={isSaved ? rt.savedOffline : rt.save}
+                aria-pressed={isSaved}
+              >
+                <span className="w-11 h-11 rounded-full kv-reel-hud grid place-items-center">
+                  <LotusSavedIcon
+                    className={`w-5 h-5 ${isSaved ? 'text-manjal' : 'text-on-karungal'}`}
+                    filled={isSaved}
+                  />
+                </span>
+                <span className="kv-text-caption text-on-karungal kv-reel-rail__label">
+                  {isSaved ? rt.savedOffline : rt.save}
+                </span>
+              </button>
+
               {audioTrack && (
                 <button
                   type="button"
                   onClick={onTogglePlay}
                   className="flex flex-col items-center gap-1 cursor-pointer"
-                  aria-label={isPlaying ? t.pauseStory : t.playStory}
+                  aria-label={audioStatus === 'playing' ? t.pauseStory : t.playStory}
                 >
-                  <span
-                    className={`w-11 h-11 rounded-full kv-reel-hud grid place-items-center ${
-                      isPlaying ? '' : 'kv-eq-paused'
-                    }`}
-                  >
-                    <span className="flex items-end gap-[3px] h-4">
-                      <span className="kv-eq-bar bg-manjal" />
-                      <span className="kv-eq-bar bg-kaavi" style={{ animationDelay: '160ms' }} />
-                      <span className="kv-eq-bar bg-patina" style={{ animationDelay: '320ms' }} />
-                    </span>
+                  <span className="w-11 h-11 rounded-full bg-manjal text-on-manjal shadow-lift grid place-items-center">
+                    {audioStatus === 'playing' ? (
+                      <Pause className="w-5 h-5" />
+                    ) : audioStatus === 'ended' ? (
+                      <RotateCcw className="w-5 h-5" />
+                    ) : (
+                      <Play className="w-5 h-5 fill-current" />
+                    )}
                   </span>
                   <span className="kv-text-caption text-on-karungal kv-reel-rail__label">
-                    {isPlaying ? rt.playing : rt.paused}
+                    {audioStatus === 'playing'
+                      ? rt.playing
+                      : audioStatus === 'ended'
+                        ? rt.ended
+                        : rt.paused}
                   </span>
                 </button>
               )}
@@ -451,32 +482,20 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
               {audioTrack && (
                 <button
                   type="button"
-                  onClick={onToggleSlow}
-                  aria-pressed={slowMode}
+                  onClick={onCyclePlaybackRate}
+                  aria-label={`${rt.speed} ${playbackRate}x`}
                   className="flex flex-col items-center gap-1 cursor-pointer"
                 >
                   <span
                     className={`w-11 h-11 rounded-full grid place-items-center kv-text-caption font-semibold ${
-                      slowMode ? 'bg-manjal text-on-manjal' : 'kv-reel-hud text-on-karungal'
+                      playbackRate !== 1 ? 'bg-manjal text-on-manjal' : 'kv-reel-hud text-on-karungal'
                     }`}
                   >
-                    0.75x
+                    {playbackRate}x
                   </span>
-                  <span className="kv-text-caption text-on-karungal kv-reel-rail__label">{t.slow}</span>
+                  <span className="kv-text-caption text-on-karungal kv-reel-rail__label">{rt.speed}</span>
                 </button>
               )}
-
-              <button
-                type="button"
-                onClick={onOpenShare}
-                className="flex flex-col items-center gap-1 cursor-pointer"
-                aria-label={rt.share}
-              >
-                <span className="w-11 h-11 rounded-full kv-reel-hud grid place-items-center">
-                  <KalvettuShareIcon className="w-5 h-5 text-on-karungal" />
-                </span>
-                <span className="kv-text-caption text-on-karungal kv-reel-rail__label">{rt.share}</span>
-              </button>
             </div>
 
             {/* MERGED BOTTOM CAPTION INSIDE THE REEL (Tamil Couplet + Translation + Inline-Expanding Story!) */}
@@ -544,58 +563,6 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                 </div>
               )}
             </div>
-
-            {/* MOBILE MERGED TRANSLUCENT FLOATING BOTTOM DOCK (Kalvettu Heritage Icons + 48L!) */}
-            <nav
-              className="lg:hidden kv-reel-dock kv-reel-hud"
-              aria-label={rt.navFeed}
-              onClick={(e) => e.stopPropagation()}
-            >
-              <button
-                type="button"
-                onClick={() => stepKural(1)}
-                className="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] text-manjal cursor-pointer"
-              >
-                <OlaiFeedIcon className="w-5 h-5" />
-                <span className="kv-text-caption">{rt.navFeed}</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={onOpenLibrary}
-                className="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] text-on-karungal cursor-pointer"
-              >
-                <KolamExploreIcon className="w-5 h-5" />
-                <span className="kv-text-caption">{rt.navExplore}</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => onOpenMode('make')}
-                className="w-11 h-9 rounded-kv-bead bg-manjal text-on-manjal grid place-items-center shrink-0 cursor-pointer"
-                aria-label={rt.navCreate}
-              >
-                <StylusRemixIcon className="w-5 h-5" />
-              </button>
-
-              <button
-                type="button"
-                onClick={() => (canListen ? onOpenMode('listen') : onTogglePlay())}
-                className="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] text-on-karungal cursor-pointer"
-              >
-                <YaazhListenIcon className="w-5 h-5" />
-                <span className="kv-text-caption">{rt.navListen}</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={onOpenShare}
-                className="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] text-on-karungal cursor-pointer"
-              >
-                <LotusSavedIcon className="w-5 h-5" filled={likedKurals.length > 0} />
-                <span className="kv-text-caption">{rt.navSaved}</span>
-              </button>
-            </nav>
           </div>
 
           {/* Desktop Up / Down Reel Steppers */}
