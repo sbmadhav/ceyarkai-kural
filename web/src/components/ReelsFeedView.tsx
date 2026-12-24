@@ -14,12 +14,14 @@ import {
   YaazhListenIcon,
 } from './KalvettuIcons';
 import { KuralLeafTiles } from './KuralLeafTiles';
+import { VoiceModeToggle } from './VoiceModeToggle';
 import {
   STARTER_TOPICS,
   artUrlForKural,
   findTopicForKural,
 } from '../data/starterTopics';
 import { cleanDisplayTitle, formatNum, getReelStrings, getUiStrings } from '../utils/i18n';
+import type { VoiceMode } from '../utils/voiceMode';
 
 export type AudioStatus = 'playing' | 'paused' | 'ended';
 
@@ -32,9 +34,11 @@ interface ReelsFeedViewProps {
   langCode: string;
   localeNativeName: string;
   audioStatus: AudioStatus;
+  autoplayBlocked: boolean;
   audioTime: number;
   audioDur: number;
   playbackRate: number;
+  voiceMode: VoiceMode;
   bedtime: boolean;
   completedCount: number;
   likedKurals: number[];
@@ -44,6 +48,7 @@ interface ReelsFeedViewProps {
   onToggleSave: () => void;
   onTogglePlay: () => void;
   onCyclePlaybackRate: () => void;
+  onChangeVoiceMode: (mode: VoiceMode) => void;
   onToggleBedtime: () => void;
   onSeek: (sec: number) => void;
   onJumpToKuralNum: (kuralNum: number) => void;
@@ -64,9 +69,11 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   langCode,
   localeNativeName,
   audioStatus,
+  autoplayBlocked,
   audioTime,
   audioDur,
   playbackRate,
+  voiceMode,
   bedtime,
   completedCount,
   likedKurals,
@@ -76,6 +83,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   onToggleSave,
   onTogglePlay,
   onCyclePlaybackRate,
+  onChangeVoiceMode,
   onToggleBedtime,
   onSeek,
   onJumpToKuralNum,
@@ -255,8 +263,15 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
           </nav>
         </div>
 
-        {/* Bottom Controls: Language + Day/Night Lamp + Streak */}
+        {/* Bottom Controls: Voice Mode + Language + Day/Night Lamp + Streak */}
         <div className="space-y-2 pt-3 border-t border-line">
+          <VoiceModeToggle
+            langCode={langCode}
+            voiceMode={voiceMode}
+            onChange={onChangeVoiceMode}
+            variant="surface"
+            fullWidth
+          />
           <button
             type="button"
             onClick={onOpenLanguage}
@@ -375,6 +390,17 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                 </div>
               </div>
 
+              {langCode === 'en-US' && (
+                <div className="mb-2.5 flex items-center justify-end">
+                  <VoiceModeToggle
+                    langCode={langCode}
+                    voiceMode={voiceMode}
+                    onChange={onChangeVoiceMode}
+                    variant="hud"
+                  />
+                </div>
+              )}
+
               {/* Mobile Stories Topic Rings */}
               <div className="flex items-center gap-3 overflow-x-auto pb-1 kv-no-scrollbar">
                 {STARTER_TOPICS.map((topic) => {
@@ -460,7 +486,13 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                   className="flex flex-col items-center gap-1 cursor-pointer"
                   aria-label={audioStatus === 'playing' ? t.pauseStory : t.playStory}
                 >
-                  <span className="w-11 h-11 rounded-full bg-manjal text-on-manjal shadow-lift grid place-items-center">
+                  <span
+                    className={`w-11 h-11 rounded-full bg-manjal text-on-manjal shadow-lift grid place-items-center ${
+                      autoplayBlocked && audioStatus !== 'playing'
+                        ? 'animate-pulse ring-4 ring-manjal/50'
+                        : ''
+                    }`}
+                  >
                     {audioStatus === 'playing' ? (
                       <Pause className="w-5 h-5" />
                     ) : audioStatus === 'ended' ? (

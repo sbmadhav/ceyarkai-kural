@@ -17,6 +17,7 @@ import { LibraryDrawer } from './components/LibraryDrawer';
 import { ListenView } from './components/ListenView';
 import { MakeView } from './components/MakeView';
 import { SavedView } from './components/SavedView';
+import { VoiceModeToggle } from './components/VoiceModeToggle';
 import { getTodaysStarterKural } from './data/starterTopics';
 import { cleanDisplayTitle, getCssToken, getReelStrings, getUiStrings } from './utils/i18n';
 import {
@@ -26,6 +27,12 @@ import {
   type SavedKuralEntry,
 } from './utils/offlineSave';
 import { buildKuralPath, parseAppRoute } from './utils/routes';
+import {
+  loadVoiceMode,
+  resolveAudioUrl,
+  saveVoiceMode,
+  type VoiceMode,
+} from './utils/voiceMode';
 
 const PLAYBACK_RATES = [0.5, 0.75, 1, 1.25, 1.5] as const;
 
@@ -84,9 +91,13 @@ export default function App() {
   const [audioStatus, setAudioStatus] = useState<AudioStatus>('paused');
   const [audioTime, setAudioTime] = useState<number>(0);
   const [audioDur, setAudioDur] = useState<number>(0);
+  const [voiceMode, setVoiceMode] = useState<VoiceMode>(() => loadVoiceMode());
+  const [failedAudioUrl, setFailedAudioUrl] = useState<string | null>(null);
+  const [autoplayBlocked, setAutoplayBlocked] = useState<boolean>(false);
   const [installEvent, setInstallEvent] = useState<BeforeInstallPromptEvent | null>(null);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const userPausedRef = useRef<boolean>(false);
 
   useEffect(() => {
     fetch('/data/manifest.json')
@@ -192,6 +203,24 @@ export default function App() {
     return kural.audio[resolvedLang] || null;
   }, [kural, resolvedLang]);
 
+  const resolvedAudioUrl = useMemo(() => {
+    if (!kural) return null;
+    return resolveAudioUrl(audioTrack?.url, kural.n, resolvedLang, voiceMode);
+  }, [audioTrack?.url, kural, resolvedLang, voiceMode]);
+
+  const effectiveAudioUrl =
+    resolvedAudioUrl && failedAudioUrl === resolvedAudioUrl
+      ? (audioTrack?.url ?? null)
+      : resolvedAudioUrl;
+
+  const handleChangeVoiceMode = (nextMode: VoiceMode) => {
+    userPausedRef.current = false;
+    setAutoplayBlocked(false);
+    setFailedAudioUrl(null);
+    setVoiceMode(nextMode);
+    saveVoiceMode(nextMode);
+  };
+
   const narratedKuralsForLang = useMemo(() => {
     if (!manifest) return [];
     const list: number[] = [];
@@ -209,26 +238,76 @@ export default function App() {
 
   useEffect(() => {
     setAudioTime(0);
+    userPausedRef.current = false;
     const el = audioRef.current;
-    if (showSplash || !el || !audioTrack?.url) {
+    if (showSplash || !el || !effectiveAudioUrl) {
       setAudioStatus('paused');
+      setAutoplayBlocked(false);
       return;
     }
+    el.load();
     el.currentTime = 0;
     el.playbackRate = playbackRate;
     const playPromise = el.play();
     if (playPromise && typeof playPromise.then === 'function') {
       playPromise
-        .then(() => setAudioStatus('playing'))
-        .catch(() => setAudioStatus('paused'));
+        .then(() => {
+          setAudioStatus('playing');
+          setAutoplayBlocked(false);
+        })
+        .catch((err: unknown) => {
+          setAudioStatus('paused');
+          const name = err && typeof err === 'object' && 'name' in err ? String((err as { name?: string }).name) : '';
+          if (name === 'NotAllowedError') {
+            setAutoplayBlocked(true);
+          }
+        });
     }
-  }, [activeKuralNum, audioTrack?.url, showSplash]);
+  }, [activeKuralNum, effectiveAudioUrl, showSplash]);
+
+  // Unlock autoplay on the very first user micro-interaction anywhere on the page
+  useEffect(() => {
+    if (!autoplayBlocked || showSplash || !effectiveAudioUrl) return;
+    const events: (keyof WindowEventMap)[] = ['pointerdown', 'touchstart', 'keydown', 'click'];
+    let unlocked = false;
+
+    const cleanup = () => {
+      events.forEach((ev) => window.removeEventListener(ev, unlock, true));
+    };
+
+    const unlock = () => {
+      if (unlocked) return;
+      if (userPausedRef.current) {
+        unlocked = true;
+        setAutoplayBlocked(false);
+        cleanup();
+        return;
+      }
+      const el = audioRef.current;
+      if (!el) return;
+      el.playbackRate = playbackRate;
+      const playPromise = el.play();
+      if (playPromise && typeof playPromise.then === 'function') {
+        playPromise
+          .then(() => {
+            unlocked = true;
+            setAudioStatus('playing');
+            setAutoplayBlocked(false);
+            cleanup();
+          })
+          .catch(() => {});
+      }
+    };
+
+    events.forEach((ev) => window.addEventListener(ev, unlock, { capture: true }));
+    return cleanup;
+  }, [autoplayBlocked, showSplash, effectiveAudioUrl, playbackRate]);
 
   useEffect(() => {
     if (audioRef.current) {
       audioRef.current.playbackRate = playbackRate;
     }
-  }, [playbackRate, audioTrack?.url]);
+  }, [playbackRate, effectiveAudioUrl]);
 
   const toggleBedtime = () => {
     setBedtime((prev) => {
@@ -257,18 +336,28 @@ export default function App() {
 
   const togglePlay = () => {
     const el = audioRef.current;
-    if (!el || !audioTrack) return;
+    if (!el || !effectiveAudioUrl) return;
     if (el.ended || audioStatus === 'ended') {
+      userPausedRef.current = false;
       el.currentTime = 0;
       setAudioTime(0);
       el.play()
-        .then(() => setAudioStatus('playing'))
+        .then(() => {
+          setAudioStatus('playing');
+          setAutoplayBlocked(false);
+        })
         .catch(() => setAudioStatus('paused'));
     } else if (el.paused) {
+      userPausedRef.current = false;
       el.play()
-        .then(() => setAudioStatus('playing'))
+        .then(() => {
+          setAudioStatus('playing');
+          setAutoplayBlocked(false);
+        })
         .catch(() => setAudioStatus('paused'));
     } else {
+      userPausedRef.current = true;
+      setAutoplayBlocked(false);
       el.pause();
       setAudioStatus('paused');
     }
@@ -276,12 +365,16 @@ export default function App() {
 
   const handleSeek = (timeSec: number) => {
     const el = audioRef.current;
-    if (!el || !audioTrack) return;
+    if (!el || !effectiveAudioUrl) return;
+    userPausedRef.current = false;
     el.currentTime = Math.max(0, timeSec);
     setAudioTime(el.currentTime);
     if (el.paused) {
       el.play()
-        .then(() => setAudioStatus('playing'))
+        .then(() => {
+          setAudioStatus('playing');
+          setAutoplayBlocked(false);
+        })
         .catch(() => setAudioStatus('paused'));
     }
   };
@@ -309,8 +402,9 @@ export default function App() {
         neighborNums.forEach((n) => {
           const item = chapterData.kurals.find((x) => x.n === n);
           const track = item?.audio[resolvedLang];
-          if (track?.url) {
-            fetch(track.url).catch(() => {});
+          const url = resolveAudioUrl(track?.url, n, resolvedLang, voiceMode);
+          if (url) {
+            fetch(url).catch(() => {});
           }
         });
       }
@@ -322,7 +416,7 @@ export default function App() {
       const timer = window.setTimeout(prefetchNeighbors, 800);
       return () => window.clearTimeout(timer);
     }
-  }, [kural, resolvedLang, activeChapter, chapterData, t.kural, t.appName]);
+  }, [kural, resolvedLang, activeChapter, chapterData, voiceMode, t.kural, t.appName]);
 
   const jumpToKural = (ch: number, kNum: number) => {
     const nextPath = buildKuralPath(kNum, activeLang, 'read');
@@ -413,7 +507,7 @@ export default function App() {
         meaning: script.m,
         lang: resolvedLang,
         infographic: kural.infographic,
-        audioUrl: audioTrack?.url || null,
+        audioUrl: effectiveAudioUrl,
         savedAt: Date.now(),
       };
       saveKuralOffline(entry).then(setSavedKurals).catch(console.error);
@@ -432,12 +526,37 @@ export default function App() {
 
   return (
     <div className="relative min-h-dvh flex flex-col">
-      {audioTrack && (
+      {effectiveAudioUrl && (
         <audio
           ref={audioRef}
-          src={audioTrack.url}
+          src={effectiveAudioUrl}
+          autoPlay
+          preload="auto"
           loop={mode === 'listen'}
-          onPlay={() => setAudioStatus('playing')}
+          onCanPlay={(e) => {
+            const el = e.currentTarget;
+            if (!showSplash && !userPausedRef.current && el.paused && !el.ended) {
+              el.playbackRate = playbackRate;
+              el.play()
+                .then(() => {
+                  setAudioStatus('playing');
+                  setAutoplayBlocked(false);
+                })
+                .catch((err: unknown) => {
+                  const name =
+                    err && typeof err === 'object' && 'name' in err
+                      ? String((err as { name?: string }).name)
+                      : '';
+                  if (name === 'NotAllowedError') {
+                    setAutoplayBlocked(true);
+                  }
+                });
+            }
+          }}
+          onPlay={() => {
+            setAudioStatus('playing');
+            setAutoplayBlocked(false);
+          }}
           onPause={(e) => {
             if (!e.currentTarget.ended) {
               setAudioStatus('paused');
@@ -445,6 +564,18 @@ export default function App() {
           }}
           onTimeUpdate={(e) => setAudioTime(e.currentTarget.currentTime)}
           onLoadedMetadata={(e) => setAudioDur(e.currentTarget.duration)}
+          onError={() => {
+            if (
+              voiceMode === 'kid' &&
+              resolvedLang === 'en-US' &&
+              resolvedAudioUrl &&
+              audioTrack?.url &&
+              resolvedAudioUrl !== audioTrack.url &&
+              failedAudioUrl !== resolvedAudioUrl
+            ) {
+              setFailedAudioUrl(resolvedAudioUrl);
+            }
+          }}
           onEnded={() => {
             if (mode !== 'listen') {
               setAudioStatus('ended');
@@ -475,7 +606,13 @@ export default function App() {
               <span>{t.brandShort}</span>
             </span>
 
-            <div className="kv-bar__end">
+            <div className="kv-bar__end flex items-center gap-2">
+              <VoiceModeToggle
+                langCode={resolvedLang}
+                voiceMode={voiceMode}
+                onChange={handleChangeVoiceMode}
+                variant="surface"
+              />
               <button
                 type="button"
                 onClick={() => setLangSheetOpen(true)}
@@ -504,6 +641,7 @@ export default function App() {
               audioTrack={audioTrack}
               langCode={resolvedLang}
               isPlaying={audioStatus === 'playing'}
+              autoplayBlocked={autoplayBlocked}
               narratedKurals={narratedKuralsForLang}
               onTogglePlay={togglePlay}
               onJumpToKuralNum={jumpToKuralNum}
@@ -515,6 +653,7 @@ export default function App() {
                 script={script}
                 audioTrack={audioTrack}
                 langCode={resolvedLang}
+                voiceMode={voiceMode}
                 isRtl={isRtl}
                 onOpenGrownUps={() => setGrownUpsOpen(true)}
               />
@@ -532,9 +671,11 @@ export default function App() {
           langCode={resolvedLang}
           localeNativeName={localeMeta?.nat || resolvedLang}
           audioStatus={audioStatus}
+          autoplayBlocked={autoplayBlocked}
           audioTime={audioTime}
           audioDur={audioDur}
           playbackRate={playbackRate}
+          voiceMode={voiceMode}
           bedtime={bedtime}
           completedCount={completedKurals.length}
           likedKurals={likedKurals}
@@ -544,6 +685,7 @@ export default function App() {
           onToggleSave={toggleSaveCurrentKural}
           onTogglePlay={togglePlay}
           onCyclePlaybackRate={cyclePlaybackRate}
+          onChangeVoiceMode={handleChangeVoiceMode}
           onToggleBedtime={toggleBedtime}
           onSeek={handleSeek}
           onJumpToKuralNum={jumpToKuralNum}

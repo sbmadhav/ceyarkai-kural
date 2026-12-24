@@ -31,6 +31,9 @@ export interface ReelStrings {
   offlineReady: string;
   noSavedYet: string;
   sharePreview: string;
+  voiceStoryteller: string;
+  voiceKid: string;
+  voiceMode: string;
   topics: Record<string, string>;
 }
 

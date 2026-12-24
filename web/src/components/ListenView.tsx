@@ -9,6 +9,7 @@ interface ListenViewProps {
   audioTrack: KuralAudioTrack | null;
   langCode: string;
   isPlaying: boolean;
+  autoplayBlocked?: boolean;
   narratedKurals: number[];
   onTogglePlay: () => void;
   onJumpToKuralNum: (kNum: number) => void;
@@ -28,6 +29,7 @@ export const ListenView: React.FC<ListenViewProps> = ({
   audioTrack,
   langCode,
   isPlaying,
+  autoplayBlocked = false,
   narratedKurals,
   onTogglePlay,
   onJumpToKuralNum,
@@ -84,7 +86,9 @@ export const ListenView: React.FC<ListenViewProps> = ({
             <button
               type="button"
               onClick={onTogglePlay}
-              className="kv-play kv-play--xl"
+              className={`kv-play kv-play--xl ${
+                autoplayBlocked && !isPlaying ? 'animate-pulse ring-4 ring-manjal/50' : ''
+              }`}
               aria-label={isPlaying ? t.pauseStory : t.playStory}
             >
               {isPlaying ? <Pause className="w-10 h-10" /> : <Play className="w-10 h-10 kv-points" />}

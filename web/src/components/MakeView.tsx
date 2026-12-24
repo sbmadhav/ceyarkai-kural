@@ -3,12 +3,14 @@ import { Camera, CameraOff, RotateCcw, Share2, Square, Video } from 'lucide-reac
 import type { KuralAudioTrack, KuralItem, KuralLocaleScript } from '../types';
 import { fitSingleLineFont, fitWrappedTextBlock } from '../utils/canvasText';
 import { formatNum, getCssToken, getUiStrings } from '../utils/i18n';
+import { resolveAudioUrl, type VoiceMode } from '../utils/voiceMode';
 
 interface MakeViewProps {
   kural: KuralItem;
   script: KuralLocaleScript;
   audioTrack: KuralAudioTrack | null;
   langCode: string;
+  voiceMode: VoiceMode;
   isRtl: boolean;
   onOpenGrownUps: () => void;
 }
@@ -96,10 +98,17 @@ export const MakeView: React.FC<MakeViewProps> = ({
   script,
   audioTrack,
   langCode,
+  voiceMode,
   isRtl,
   onOpenGrownUps,
 }) => {
   const t = getUiStrings(langCode);
+  const [failedAudioUrl, setFailedAudioUrl] = useState<string | null>(null);
+  const resolvedAudioUrl = resolveAudioUrl(audioTrack?.url, kural.n, langCode, voiceMode);
+  const effectiveAudioUrl =
+    resolvedAudioUrl && failedAudioUrl === resolvedAudioUrl
+      ? (audioTrack?.url ?? null)
+      : resolvedAudioUrl;
   const [thought, setThought] = useState('Wisdom I want to remember today');
   const [sticker, setSticker] = useState<StickerId>('akaram');
   const [faceSpot, setFaceSpot] = useState<'corner' | 'bottom'>('corner');
@@ -374,7 +383,25 @@ export const MakeView: React.FC<MakeViewProps> = ({
   return (
     <div className="space-y-6">
       <video ref={videoRef} muted playsInline className="hidden" />
-      {audioTrack && <audio ref={audioElRef} src={audioTrack.url} className="hidden" />}
+      {effectiveAudioUrl && (
+        <audio
+          ref={audioElRef}
+          src={effectiveAudioUrl}
+          className="hidden"
+          onError={() => {
+            if (
+              voiceMode === 'kid' &&
+              langCode === 'en-US' &&
+              resolvedAudioUrl &&
+              audioTrack?.url &&
+              resolvedAudioUrl !== audioTrack.url &&
+              failedAudioUrl !== resolvedAudioUrl
+            ) {
+              setFailedAudioUrl(resolvedAudioUrl);
+            }
+          }}
+        />
+      )}
 
       <h1 className="kv-text-display-m text-mai">{t.makeHeading}</h1>
 
