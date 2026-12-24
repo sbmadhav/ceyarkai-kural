@@ -3,8 +3,7 @@ import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
 import type { KuralAudioTrack, KuralItem, KuralLocaleScript } from '../types';
 import { cleanDisplayTitle, formatNum, getReelStrings, getUiStrings } from '../utils/i18n';
 import {
-  buildTimedTokens,
-  computeAudioSegments,
+  buildSpokenTimeline,
   getActiveWordIndex,
   getSubtitleWindow,
 } from '../utils/subtitleSync';
@@ -52,49 +51,29 @@ export const ListenView: React.FC<ListenViewProps> = ({
   const hasNext = safeIdx < narratedKurals.length - 1;
   const displayTitle = cleanDisplayTitle(script.t || kural.t);
 
-  const segments = useMemo(
-    () => computeAudioSegments(audioTrack, audioDur),
-    [audioTrack, audioDur]
+  const timeline = useMemo(
+    () => buildSpokenTimeline(kural, script, audioTrack, audioDur, langCode),
+    [kural, script, audioTrack, audioDur, langCode]
   );
 
+  const { segments, seg1Tokens, seg2Tokens, seg3Tokens } = timeline;
   const totalDur = Math.max(1, audioDur || audioTrack?.dur || 32);
   const progressPct = Math.min(100, Math.max(0, (audioTime / totalDur) * 100));
-
-  const storyTokens = useMemo(
-    () => buildTimedTokens(script.s || script.c || '', segments.storyStart, segments.storyEnd, langCode),
-    [script.s, script.c, segments.storyStart, segments.storyEnd, langCode]
-  );
-
-  const kuralText = `${kural.l1} ${kural.l2}`.trim();
-  const hasKuralSpan = segments.kuralEnd > segments.kuralStart;
-
-  const kuralTokens = useMemo(
-    () =>
-      hasKuralSpan
-        ? buildTimedTokens(kuralText, segments.kuralStart, segments.kuralEnd, 'ta-IN')
-        : [],
-    [hasKuralSpan, kuralText, segments.kuralStart, segments.kuralEnd]
-  );
-
-  const meaningText = (script.m || script.c || '').trim();
-  const meaningTokens = useMemo(
-    () => buildTimedTokens(meaningText, segments.meaningStart, segments.meaningEnd, langCode),
-    [meaningText, segments.meaningStart, segments.meaningEnd, langCode]
-  );
+  const hasKuralSpan = segments.kuralEnd > segments.kuralStart && seg2Tokens.length > 0;
 
   const activeSegment: 'story' | 'kural' | 'meaning' =
     hasKuralSpan && audioTime >= segments.kuralStart && audioTime < segments.kuralEnd
       ? 'kural'
-      : audioTime >= segments.meaningStart && meaningTokens.length > 0
+      : audioTime >= segments.meaningStart && seg3Tokens.length > 0
         ? 'meaning'
         : 'story';
 
   const activeTokens =
     activeSegment === 'kural'
-      ? kuralTokens
+      ? seg2Tokens
       : activeSegment === 'meaning'
-        ? meaningTokens
-        : storyTokens;
+        ? seg3Tokens
+        : seg1Tokens;
 
   const activeWordIdx = getActiveWordIndex(activeTokens, audioTime);
   const subtitleWindow = getSubtitleWindow(

@@ -22,10 +22,10 @@ import {
 } from '../data/starterTopics';
 import { cleanDisplayTitle, formatNum, getReelStrings, getUiStrings } from '../utils/i18n';
 import {
-  buildTimedTokens,
-  computeAudioSegments,
+  buildSpokenTimeline,
   getActiveWordIndex,
   getSubtitleWindow,
+  type TimedToken,
 } from '../utils/subtitleSync';
 import type { VoiceMode } from '../utils/voiceMode';
 
@@ -139,51 +139,64 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   const totalDur = Math.max(1, audioDur || audioTrack?.dur || 32);
   const progressPct = Math.min(100, Math.max(0, (audioTime / totalDur) * 100));
 
-  const segments = useMemo(
-    () => computeAudioSegments(audioTrack, audioDur),
-    [audioTrack, audioDur]
+  const timeline = useMemo(
+    () => buildSpokenTimeline(kural, script, audioTrack, audioDur, langCode),
+    [kural, script, audioTrack, audioDur, langCode]
   );
 
-  const storyTokens = useMemo(
-    () => buildTimedTokens(script.s, segments.storyStart, segments.storyEnd, langCode),
-    [script.s, segments.storyStart, segments.storyEnd, langCode]
-  );
-
-  const meaningTokens = useMemo(
-    () =>
-      script.m
-        ? buildTimedTokens(script.m, segments.meaningStart, segments.meaningEnd, langCode)
-        : [],
-    [script.m, segments.meaningStart, segments.meaningEnd, langCode]
-  );
-
+  const { segments, seg1Tokens, seg2Tokens, seg3Tokens } = timeline;
   const hasActivePlayback = Boolean(audioTrack) && (audioStatus === 'playing' || audioTime > 0.05);
-  const activeStoryIdx = hasActivePlayback ? getActiveWordIndex(storyTokens, audioTime) : -1;
-  const activeMeaningIdx = hasActivePlayback ? getActiveWordIndex(meaningTokens, audioTime) : -1;
+  const activeSeg1Idx = hasActivePlayback ? getActiveWordIndex(seg1Tokens, audioTime) : -1;
+  const activeSeg2Idx = hasActivePlayback ? getActiveWordIndex(seg2Tokens, audioTime) : -1;
+  const activeSeg3Idx = hasActivePlayback ? getActiveWordIndex(seg3Tokens, audioTime) : -1;
   const isInKuralSegment =
     hasActivePlayback &&
     segments.kuralEnd > segments.kuralStart &&
     audioTime >= segments.kuralStart &&
     audioTime < segments.kuralEnd;
 
-  const activeSubtitleWindow = useMemo(() => {
-    if (activeMeaningIdx >= 0 && meaningTokens.length > 0) {
+  const activeSubtitleState = useMemo(() => {
+    if (isInKuralSegment && seg2Tokens.length > 0) {
       return {
-        window: getSubtitleWindow(meaningTokens, activeMeaningIdx, 9),
-        activeIdx: activeMeaningIdx,
+        isKural: true,
+        window: getSubtitleWindow(seg2Tokens, activeSeg2Idx, 8),
+        activeIdx: activeSeg2Idx,
+      };
+    }
+    if (activeSeg3Idx >= 0 && seg3Tokens.length > 0) {
+      return {
+        isKural: false,
+        window: getSubtitleWindow(seg3Tokens, activeSeg3Idx, 9),
+        activeIdx: activeSeg3Idx,
       };
     }
     return {
-      window: getSubtitleWindow(storyTokens, activeStoryIdx, 9),
-      activeIdx: activeStoryIdx,
+      isKural: false,
+      window: getSubtitleWindow(seg1Tokens, activeSeg1Idx, 9),
+      activeIdx: activeSeg1Idx,
     };
-  }, [storyTokens, meaningTokens, activeStoryIdx, activeMeaningIdx]);
+  }, [isInKuralSegment, seg1Tokens, seg2Tokens, seg3Tokens, activeSeg1Idx, activeSeg2Idx, activeSeg3Idx]);
+
+  const hookTokens = useMemo(() => seg1Tokens.filter((tok) => tok.part === 'h'), [seg1Tokens]);
+  const storyBodyTokens = useMemo(() => seg1Tokens.filter((tok) => tok.part === 's'), [seg1Tokens]);
+  const seg3Groups = useMemo(() => {
+    const groups: { part: TimedToken['part']; tokens: TimedToken[] }[] = [];
+    for (const tok of seg3Tokens) {
+      const last = groups[groups.length - 1];
+      if (last && last.part === tok.part) {
+        last.tokens.push(tok);
+      } else {
+        groups.push({ part: tok.part, tokens: [tok] });
+      }
+    }
+    return groups;
+  }, [seg3Tokens]);
 
   // Gently auto-scroll the active highlighted word into view when story card is expanded
   useEffect(() => {
     if (!expanded || !activeWordRef.current) return;
     activeWordRef.current.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-  }, [expanded, activeStoryIdx, activeMeaningIdx]);
+  }, [expanded, activeSeg1Idx, activeSeg2Idx, activeSeg3Idx]);
 
   // Reset slide transform ONLY once the NEW kural.n has actually arrived (prevents old infographic flash)
   useEffect(() => {
@@ -861,28 +874,10 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                     data-reel-scroll="y"
                     className="kv-reel-scroll-y pt-2 border-t border-karungal-line space-y-2 max-h-[220px] overflow-y-auto"
                   >
-                    <p className="kv-text-caption text-on-karungal leading-relaxed">
-                      {storyTokens.map((tok) => {
-                        const isActive = tok.isWord && tok.index === activeStoryIdx;
-                        return (
-                          <span
-                            key={tok.index}
-                            ref={isActive ? activeWordRef : undefined}
-                            className={
-                              isActive
-                                ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
-                                : undefined
-                            }
-                          >
-                            {tok.text}
-                          </span>
-                        );
-                      })}
-                    </p>
-                    {script.m && (
+                    {hookTokens.length > 0 && (
                       <p className="kv-text-caption text-manjal font-semibold leading-relaxed">
-                        {meaningTokens.map((tok) => {
-                          const isActive = tok.isWord && tok.index === activeMeaningIdx;
+                        {hookTokens.map((tok) => {
+                          const isActive = tok.isWord && tok.index === activeSeg1Idx;
                           return (
                             <span
                               key={tok.index}
@@ -899,45 +894,89 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                         })}
                       </p>
                     )}
+                    {storyBodyTokens.length > 0 && (
+                      <p className="kv-text-caption text-on-karungal leading-relaxed">
+                        {storyBodyTokens.map((tok) => {
+                          const isActive = tok.isWord && tok.index === activeSeg1Idx;
+                          return (
+                            <span
+                              key={tok.index}
+                              ref={isActive ? activeWordRef : undefined}
+                              className={
+                                isActive
+                                  ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
+                                  : undefined
+                              }
+                            >
+                              {tok.text}
+                            </span>
+                          );
+                        })}
+                      </p>
+                    )}
+                    {seg3Groups.map((group) => (
+                      <p
+                        key={group.part}
+                        className={`kv-text-caption leading-relaxed ${
+                          group.part === 'm' || group.part === 'c'
+                            ? 'text-manjal font-semibold'
+                            : 'text-on-karungal font-semibold'
+                        }`}
+                      >
+                        {group.tokens.map((tok) => {
+                          const isActive = tok.isWord && tok.index === activeSeg3Idx;
+                          return (
+                            <span
+                              key={tok.index}
+                              ref={isActive ? activeWordRef : undefined}
+                              className={
+                                isActive
+                                  ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
+                                  : undefined
+                              }
+                            >
+                              {tok.text}
+                            </span>
+                          );
+                        })}
+                      </p>
+                    ))}
                     <div className="kv-text-caption text-manjal text-end font-semibold">
                       {rt.showLess}
                     </div>
                   </div>
                 ) : (
                   <div className="flex items-end justify-between gap-2 pt-1.5 border-t border-karungal-line kv-text-caption">
-                    <span className="min-w-0 leading-snug break-words" aria-live="off">
-                      {isInKuralSegment ? (
-                        <span className="text-manjal font-semibold" dir="ltr" lang="ta">
-                          {kural.l1} {kural.l2}
-                        </span>
-                      ) : (
-                        <>
-                          {activeSubtitleWindow.window.hasLeadingEllipsis && (
-                            <span className="text-on-karungal-soft">... </span>
-                          )}
-                          {activeSubtitleWindow.window.tokens.map((tok) => {
-                            const activeIdx = activeSubtitleWindow.activeIdx;
-                            const isCurrent = tok.isWord && activeIdx >= 0 && tok.index === activeIdx;
-                            const isSpoken = activeIdx >= 0 && tok.index < activeIdx;
-                            return (
-                              <span
-                                key={tok.index}
-                                className={
-                                  isCurrent
-                                    ? 'text-manjal font-semibold transition-colors duration-100'
-                                    : isSpoken
-                                      ? 'text-on-karungal transition-colors duration-100'
-                                      : 'text-on-karungal-soft'
-                                }
-                              >
-                                {tok.text}
-                              </span>
-                            );
-                          })}
-                          {activeSubtitleWindow.window.hasTrailingEllipsis && (
-                            <span className="text-on-karungal-soft"> ...</span>
-                          )}
-                        </>
+                    <span
+                      className="min-w-0 leading-snug break-words"
+                      aria-live="off"
+                      lang={activeSubtitleState.isKural ? 'ta' : undefined}
+                      dir={activeSubtitleState.isKural ? 'ltr' : undefined}
+                    >
+                      {activeSubtitleState.window.hasLeadingEllipsis && (
+                        <span className="text-on-karungal-soft">... </span>
+                      )}
+                      {activeSubtitleState.window.tokens.map((tok) => {
+                        const activeIdx = activeSubtitleState.activeIdx;
+                        const isCurrent = tok.isWord && activeIdx >= 0 && tok.index === activeIdx;
+                        const isSpoken = activeIdx >= 0 && tok.index < activeIdx;
+                        return (
+                          <span
+                            key={tok.index}
+                            className={
+                              isCurrent
+                                ? 'text-manjal font-semibold transition-colors duration-100'
+                                : isSpoken
+                                  ? 'text-on-karungal transition-colors duration-100'
+                                  : 'text-on-karungal-soft'
+                            }
+                          >
+                            {tok.text}
+                          </span>
+                        );
+                      })}
+                      {activeSubtitleState.window.hasTrailingEllipsis && (
+                        <span className="text-on-karungal-soft"> ...</span>
                       )}
                     </span>
                     <span className="text-manjal font-semibold shrink-0">{rt.more}</span>
@@ -1009,45 +1048,68 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
             onHearKural={audioTrack ? onTogglePlay : undefined}
           />
 
-          {/* 30-Second Story + Takeaway (with live word-by-word karaoke highlight) */}
+          {/* 30-Second Story + Takeaway (with full spoken word-by-word karaoke highlight) */}
           <div className="kv-card space-y-3 p-4">
             <div className="kv-text-caption text-kaavi font-semibold">{rt.storyLabel}</div>
-            <p className="kv-text-body text-mai leading-relaxed">
-              {storyTokens.map((tok) => {
-                const isActive = tok.isWord && tok.index === activeStoryIdx;
-                return (
-                  <span
-                    key={tok.index}
-                    className={
-                      isActive
-                        ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
-                        : undefined
-                    }
-                  >
-                    {tok.text}
-                  </span>
-                );
-              })}
-            </p>
-            {script.m && (
-              <div className="p-3 rounded-kv-tile bg-manjal-wash text-mai">
-                <p className="kv-text-caption text-mai font-semibold leading-relaxed">
-                  {meaningTokens.map((tok) => {
-                    const isActive = tok.isWord && tok.index === activeMeaningIdx;
-                    return (
-                      <span
-                        key={tok.index}
-                        className={
-                          isActive
-                            ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
-                            : undefined
-                        }
-                      >
-                        {tok.text}
-                      </span>
-                    );
-                  })}
-                </p>
+            {hookTokens.length > 0 && (
+              <p className="kv-text-body text-mai font-semibold leading-relaxed">
+                {hookTokens.map((tok) => {
+                  const isActive = tok.isWord && tok.index === activeSeg1Idx;
+                  return (
+                    <span
+                      key={tok.index}
+                      className={
+                        isActive
+                          ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
+                          : undefined
+                      }
+                    >
+                      {tok.text}
+                    </span>
+                  );
+                })}
+              </p>
+            )}
+            {storyBodyTokens.length > 0 && (
+              <p className="kv-text-body text-mai leading-relaxed">
+                {storyBodyTokens.map((tok) => {
+                  const isActive = tok.isWord && tok.index === activeSeg1Idx;
+                  return (
+                    <span
+                      key={tok.index}
+                      className={
+                        isActive
+                          ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
+                          : undefined
+                      }
+                    >
+                      {tok.text}
+                    </span>
+                  );
+                })}
+              </p>
+            )}
+            {seg3Groups.length > 0 && (
+              <div className="p-3 rounded-kv-tile bg-manjal-wash text-mai space-y-2">
+                {seg3Groups.map((group) => (
+                  <p key={group.part} className="kv-text-caption text-mai font-semibold leading-relaxed">
+                    {group.tokens.map((tok) => {
+                      const isActive = tok.isWord && tok.index === activeSeg3Idx;
+                      return (
+                        <span
+                          key={tok.index}
+                          className={
+                            isActive
+                              ? 'bg-manjal text-on-manjal rounded px-1 font-semibold transition-colors duration-100'
+                              : undefined
+                          }
+                        >
+                          {tok.text}
+                        </span>
+                      );
+                    })}
+                  </p>
+                ))}
               </div>
             )}
           </div>

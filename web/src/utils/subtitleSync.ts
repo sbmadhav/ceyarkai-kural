@@ -1,9 +1,12 @@
+export type SpokenPart = 'h' | 's' | 'kural' | 'ct' | 'm' | 'c';
+
 export interface TimedToken {
   text: string;
   isWord: boolean;
   start: number;
   end: number;
   index: number;
+  part: SpokenPart;
 }
 
 export interface AudioSegments {
@@ -15,6 +18,13 @@ export interface AudioSegments {
   meaningEnd: number;
 }
 
+export interface SpokenTimeline {
+  segments: AudioSegments;
+  seg1Tokens: TimedToken[];
+  seg2Tokens: TimedToken[];
+  seg3Tokens: TimedToken[];
+}
+
 export interface SubtitleWindow {
   tokens: TimedToken[];
   hasLeadingEllipsis: boolean;
@@ -23,9 +33,10 @@ export interface SubtitleWindow {
 
 const STRONG_PAUSE_RE = /[.!?।。؟]/;
 const MEDIUM_PAUSE_RE = /[,;:،、]/;
+const STITCH_SILENCE_SEC = 0.32;
 
 export function computeAudioSegments(
-  audioTrack: { dur?: number; kuralStart?: number; kuralEnd?: number } | null,
+  audioTrack: { url?: string; dur?: number; kuralStart?: number; kuralEnd?: number } | null,
   actualDur: number
 ): AudioSegments {
   const trackDur = audioTrack?.dur && audioTrack.dur > 0 ? audioTrack.dur : 0;
@@ -40,12 +51,15 @@ export function computeAudioSegments(
     const scale = trackDur > 0 ? totalDur / trackDur : 1;
     const kStart = Math.min(totalDur * 0.9, audioTrack.kuralStart * scale);
     const kEnd = Math.min(totalDur, Math.max(kStart + 0.5, audioTrack.kuralEnd * scale));
+    const silence = STITCH_SILENCE_SEC * scale;
+    const storyEnd = Math.max(0.2, kStart - silence);
+    const meaningStart = Math.min(Math.max(kEnd, totalDur - 0.2), kEnd + silence);
     return {
       storyStart: 0,
-      storyEnd: kStart,
+      storyEnd,
       kuralStart: kStart,
       kuralEnd: kEnd,
-      meaningStart: kEnd,
+      meaningStart,
       meaningEnd: totalDur,
     };
   }
@@ -96,13 +110,34 @@ function tokenizeText(text: string, langCode: string): { text: string; isWord: b
   return out;
 }
 
-export function buildTimedTokens(
-  text: string,
+export function buildMultiPartTimedTokens(
+  parts: { part: SpokenPart; text: string }[],
   startSec: number,
   endSec: number,
   langCode: string
 ): TimedToken[] {
-  const raw = tokenizeText(text, langCode);
+  const cleanParts = parts
+    .map((p) => ({ part: p.part, text: (p.text || '').trim() }))
+    .filter((p) => p.text.length > 0);
+
+  if (cleanParts.length === 0) return [];
+
+  const raw: { text: string; isWord: boolean; part: SpokenPart; partBoundaryAfter?: boolean }[] = [];
+  cleanParts.forEach((p, partIdx) => {
+    if (partIdx > 0) {
+      raw.push({ text: ' ', isWord: false, part: p.part });
+    }
+    const toks = tokenizeText(p.text, langCode);
+    toks.forEach((tok, idx) => {
+      raw.push({
+        text: tok.text,
+        isWord: tok.isWord,
+        part: p.part,
+        partBoundaryAfter: partIdx < cleanParts.length - 1 && idx === toks.length - 1,
+      });
+    });
+  });
+
   if (raw.length === 0) return [];
 
   const span = Math.max(0.1, endSec - startSec);
@@ -118,6 +153,7 @@ export function buildTimedTokens(
       start: startSec,
       end: endSec,
       index: idx,
+      part: item.part,
     }));
   }
 
@@ -128,13 +164,18 @@ export function buildTimedTokens(
     const nextWordTokIdx = w + 1 < wordIndices.length ? wordIndices[w + 1] : raw.length;
     const base = Math.min(14, Math.max(2, raw[tokIdx].text.length));
     let pauseBonus = 0;
+    let crossesPartBoundary = Boolean(raw[tokIdx].partBoundaryAfter);
     for (let k = tokIdx + 1; k < nextWordTokIdx; k += 1) {
+      if (raw[k].partBoundaryAfter) crossesPartBoundary = true;
       const sep = raw[k].text;
       if (STRONG_PAUSE_RE.test(sep)) {
         pauseBonus = Math.max(pauseBonus, 4);
       } else if (MEDIUM_PAUSE_RE.test(sep)) {
         pauseBonus = Math.max(pauseBonus, 2);
       }
+    }
+    if (crossesPartBoundary) {
+      pauseBonus = Math.max(pauseBonus, 5);
     }
     const weight = base + pauseBonus;
     weights.push(weight);
@@ -147,6 +188,7 @@ export function buildTimedTokens(
     start: startSec,
     end: startSec,
     index: idx,
+    part: item.part,
   }));
 
   let cumWeight = 0;
@@ -166,6 +208,95 @@ export function buildTimedTokens(
   }
 
   return result;
+}
+
+export function buildTimedTokens(
+  text: string,
+  startSec: number,
+  endSec: number,
+  langCode: string,
+  part: SpokenPart = 's'
+): TimedToken[] {
+  return buildMultiPartTimedTokens([{ part, text }], startSec, endSec, langCode);
+}
+
+/**
+ * Builds the exact 3-segment spoken timeline matching our TTS synthesis scripts:
+ * - Segment 1 (0 -> kuralStart - 0.32s): [h, s] (deduplicated if s already begins with h)
+ * - Segment 2 (kuralStart -> kuralEnd): Tamil Kural couplet (l1 + l2)
+ * - Segment 3 (kuralEnd + 0.32s -> dur):
+ *     - Starter 60 (_v2/_v3/_v4 or _kid with ct): [ct, m]
+ *     - Standard 1,270 (.mp3): [m, c]
+ */
+export function buildSpokenTimeline(
+  kural: { l1: string; l2: string },
+  script: { h?: string; s?: string; ct?: string; m?: string; c?: string },
+  audioTrack: { url?: string; dur?: number; kuralStart?: number; kuralEnd?: number } | null,
+  actualDur: number,
+  langCode: string
+): SpokenTimeline {
+  const segments = computeAudioSegments(audioTrack, actualDur);
+
+  // Segment 1: hook (h) + story (s)
+  const hText = (script.h || '').trim();
+  const sText = (script.s || '').trim();
+  const seg1Parts: { part: SpokenPart; text: string }[] = [];
+  if (hText && (!sText || !sText.startsWith(hText))) {
+    seg1Parts.push({ part: 'h', text: hText });
+  }
+  if (sText) {
+    seg1Parts.push({ part: 's', text: sText });
+  }
+
+  const seg1Tokens = buildMultiPartTimedTokens(
+    seg1Parts,
+    segments.storyStart,
+    segments.storyEnd,
+    langCode
+  );
+
+  // Segment 2: Tamil Kural couplet
+  const kuralText = `${kural.l1 || ''} ${kural.l2 || ''}`.trim();
+  const seg2Tokens =
+    segments.kuralEnd > segments.kuralStart && kuralText
+      ? buildMultiPartTimedTokens(
+          [{ part: 'kural', text: kuralText }],
+          segments.kuralStart,
+          segments.kuralEnd,
+          'ta-IN'
+        )
+      : [];
+
+  // Segment 3: Starter 60 (_v2/_v3/_v4/_kid with ct) speaks [ct, m]; standard speaks [m, c]
+  const ctText = (script.ct || '').trim();
+  const mText = (script.m || '').trim();
+  const cText = (script.c || '').trim();
+  const url = audioTrack?.url || '';
+  const isStarterUpgradedAudio = Boolean(ctText) && /(_v[234]|_kid)\.mp3$/i.test(url);
+
+  const seg3Parts: { part: SpokenPart; text: string }[] = [];
+  if (isStarterUpgradedAudio) {
+    seg3Parts.push({ part: 'ct', text: ctText });
+    if (mText && mText !== ctText) {
+      seg3Parts.push({ part: 'm', text: mText });
+    }
+  } else {
+    if (mText) {
+      seg3Parts.push({ part: 'm', text: mText });
+    }
+    if (cText && cText !== mText) {
+      seg3Parts.push({ part: 'c', text: cText });
+    }
+  }
+
+  const seg3Tokens = buildMultiPartTimedTokens(
+    seg3Parts,
+    segments.meaningStart,
+    segments.meaningEnd,
+    langCode
+  );
+
+  return { segments, seg1Tokens, seg2Tokens, seg3Tokens };
 }
 
 export function getActiveWordIndex(tokens: TimedToken[], currentTime: number): number {
