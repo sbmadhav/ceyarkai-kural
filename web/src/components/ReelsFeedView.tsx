@@ -648,7 +648,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
             {/* Autoplay-Blocked Floating Pill (vanishes immediately once playback starts) */}
             {audioTrack && autoplayBlocked && audioStatus !== 'playing' && (
               <div
-                className="absolute inset-x-0 top-1/2 -translate-y-1/2 z-20 flex justify-center px-4 pointer-events-none"
+                className="absolute inset-x-0 top-[38%] -translate-y-1/2 z-20 flex justify-center px-4 pointer-events-none"
                 onClick={(e) => e.stopPropagation()}
               >
                 <button
@@ -821,7 +821,7 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
 
             {/* MERGED BOTTOM CAPTION INSIDE THE REEL (Tamil Couplet + Translation + Inline-Expanding Story!) */}
             <div className="kv-reel-caption-wrap space-y-2" onClick={(e) => e.stopPropagation()}>
-              {showSwipeHint && !expanded && (
+              {showSwipeHint && !expanded && !(audioTrack && autoplayBlocked && audioStatus !== 'playing') && (
                 <div className="lg:hidden flex justify-start pb-0.5 pointer-events-none">
                   <span className="kv-reel-hud kv-swipe-bob px-3 py-1 rounded-kv-bead inline-flex items-center gap-1.5 kv-text-caption text-manjal font-semibold shadow-lift">
                     <ChevronsUp className="w-4 h-4 shrink-0" aria-hidden="true" />

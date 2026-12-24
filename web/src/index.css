@@ -200,6 +200,12 @@
   border-block-end: 1.5px solid var(--line);
 }
 
+@media (max-width: 1023px) {
+  .kv-bar {
+    display: none;
+  }
+}
+
 /* Clean, natural aged Olai Chuvadi manuscript holding the 2-line Tamil couplet */
 .kv-olai-manuscript {
   position: relative;
