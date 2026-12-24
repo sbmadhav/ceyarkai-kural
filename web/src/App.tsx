@@ -18,9 +18,11 @@ import { LibraryDrawer } from './components/LibraryDrawer';
 import { ListenView } from './components/ListenView';
 import { MakeView } from './components/MakeView';
 import { SavedView } from './components/SavedView';
+import { InstallAppSheet } from './components/InstallAppSheet';
 import { VoiceModeToggle } from './components/VoiceModeToggle';
 import { getDailyKuralId } from './utils/dailyKural';
 import { cleanDisplayTitle, getCssToken, getReelStrings, getUiStrings } from './utils/i18n';
+import { usePwaInstall } from './utils/usePwaInstall';
 import {
   loadSavedKurals,
   removeSavedKural,
@@ -36,11 +38,6 @@ import {
 } from './utils/voiceMode';
 
 const LANG_SPLASH_KEY = 'kural_splash_seen_v2';
-
-interface BeforeInstallPromptEvent extends Event {
-  prompt: () => Promise<void>;
-  userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
-}
 
 function hasExplicitUrlLang(pathname: string, search: string): boolean {
   const params = new URLSearchParams(search);
@@ -119,7 +116,13 @@ export default function App() {
   const [voiceMode, setVoiceMode] = useState<VoiceMode>(() => loadVoiceMode());
   const [failedAudioUrl, setFailedAudioUrl] = useState<string | null>(null);
   const [autoplayBlocked, setAutoplayBlocked] = useState<boolean>(false);
-  const [installEvent, setInstallEvent] = useState<BeforeInstallPromptEvent | null>(null);
+  const {
+    isInstalled,
+    isIos,
+    helpOpen: installHelpOpen,
+    closeHelp: closeInstallHelp,
+    triggerInstall,
+  } = usePwaInstall();
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const userPausedRef = useRef<boolean>(false);
@@ -135,15 +138,6 @@ export default function App() {
       .then((r) => r.json())
       .then((ct: Record<string, string[]>) => setChapterTitles48(ct))
       .catch(console.error);
-  }, []);
-
-  useEffect(() => {
-    const handler = (e: Event) => {
-      e.preventDefault();
-      setInstallEvent(e as BeforeInstallPromptEvent);
-    };
-    window.addEventListener('beforeinstallprompt', handler);
-    return () => window.removeEventListener('beforeinstallprompt', handler);
   }, []);
 
   useEffect(() => {
@@ -814,6 +808,8 @@ export default function App() {
           onOpenSaved={() => setSavedOpen(true)}
           onOpenMode={openMode}
           canListen={canListen}
+          isInstalled={isInstalled}
+          onInstallApp={triggerInstall}
         />
       )}
 
@@ -925,18 +921,21 @@ export default function App() {
           setGrownUpsOpen(false);
           openMode('make');
         }}
-        canInstall={Boolean(installEvent)}
-        onInstall={async () => {
-          if (!installEvent) return;
-          await installEvent.prompt();
-          setInstallEvent(null);
-        }}
+        canInstall={!isInstalled}
+        onInstall={triggerInstall}
         onResetProgress={() => {
           setCompletedKurals([]);
           setLikedKurals([]);
           localStorage.removeItem('kural_progress');
           localStorage.removeItem('kural_likes');
         }}
+      />
+
+      <InstallAppSheet
+        open={installHelpOpen}
+        onClose={closeInstallHelp}
+        langCode={resolvedLang}
+        isIos={isIos}
       />
 
       <LibraryDrawer

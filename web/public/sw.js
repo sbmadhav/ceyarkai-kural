@@ -1,9 +1,11 @@
-const CACHE_NAME = 'kural-kids-kalvettu-v6';
+const CACHE_NAME = 'kural-kids-kalvettu-v7';
 const OFFLINE_CACHE = 'kural-kids-offline-v1';
 const SHELL_ASSETS = [
   '/',
   '/manifest.webmanifest',
   '/icon.svg',
+  '/icon-192.png',
+  '/icon-512.png',
   '/data/manifest.json',
   '/data/chapter-titles-48l.json',
   '/fonts/fredoka-latin-500.woff2',

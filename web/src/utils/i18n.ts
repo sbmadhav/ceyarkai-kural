@@ -34,6 +34,11 @@ export interface ReelStrings {
   voiceStoryteller: string;
   voiceKid: string;
   voiceMode: string;
+  installApp: string;
+  installTitle: string;
+  installStep1Ios: string;
+  installStep2Ios: string;
+  installStepGeneric: string;
   topics: Record<string, string>;
 }
 

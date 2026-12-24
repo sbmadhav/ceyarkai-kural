@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { ChevronDown, ChevronUp, Globe, Pause, Play, RotateCcw, Sun, Volume2 } from 'lucide-react';
+import { ChevronDown, ChevronUp, Download, Globe, Pause, Play, RotateCcw, Sun, Volume2 } from 'lucide-react';
 import type { AgeMode, ChapterData, KuralAudioTrack, KuralItem, KuralLocaleScript } from '../types';
 import { BookMarkIcon } from './BookMarkIcon';
 import {
@@ -60,6 +60,8 @@ interface ReelsFeedViewProps {
   onOpenSaved: () => void;
   onOpenMode: (mode: AgeMode) => void;
   canListen: boolean;
+  isInstalled: boolean;
+  onInstallApp: () => void;
 }
 
 export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
@@ -95,6 +97,8 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
   onOpenSaved,
   onOpenMode,
   canListen,
+  isInstalled,
+  onInstallApp,
 }) => {
   const t = getUiStrings(langCode);
   const rt = getReelStrings(langCode);
@@ -289,8 +293,19 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
           </nav>
         </div>
 
-        {/* Bottom Controls: Voice Mode + Language + Day/Night Lamp + Streak */}
+        {/* Bottom Controls: Install + Voice Mode + Language + Day/Night Lamp + Streak */}
         <div className="space-y-2 pt-3 border-t border-line">
+          {!isInstalled && (
+            <button
+              type="button"
+              onClick={onInstallApp}
+              className="w-full min-h-[44px] flex items-center justify-center gap-2 px-3 py-2 rounded-kv-tile bg-manjal text-on-manjal border-2 border-mai kv-text-caption font-semibold cursor-pointer shadow-lift"
+              aria-label={rt.installApp}
+            >
+              <Download className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>{rt.installApp}</span>
+            </button>
+          )}
           <VoiceModeToggle
             langCode={langCode}
             voiceMode={voiceMode}
@@ -396,6 +411,17 @@ export const ReelsFeedView: React.FC<ReelsFeedViewProps> = ({
                 </div>
 
                 <div className="flex items-center gap-1.5 shrink-0">
+                  {!isInstalled && (
+                    <button
+                      type="button"
+                      onClick={onInstallApp}
+                      className="kv-reel-hud w-9 h-9 rounded-full grid place-items-center cursor-pointer"
+                      aria-label={rt.installApp}
+                      title={rt.installApp}
+                    >
+                      <Download className="w-4 h-4 text-manjal" aria-hidden="true" />
+                    </button>
+                  )}
                   <button
                     type="button"
                     onClick={onOpenLanguage}
